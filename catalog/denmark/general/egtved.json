@@ -7,7 +7,8 @@
   "region": "欧洲",
   "place": "丹麦埃格特韦德 · 入葬地",
   "group": [
-    "女性"
+    "女性",
+    "青少年"
   ],
   "tags": [
     "裙装",
@@ -27,5 +28,15 @@
   ],
   "country": "丹麦",
   "reference": "images/egtved-reference.webp",
-  "referenceKind": "结构示意"
+  "referenceKind": "结构示意",
+  "denmarkPeriod": "青铜时代",
+  "denmarkRegion": "日德兰半岛",
+  "yearRange": [
+    -1370,
+    -1370
+  ],
+  "indexPlace": "丹麦 · 埃格特韦德",
+  "evidence": true,
+  "evidenceType": "入葬衣物与原位记录",
+  "background": "这座墓冢位于日德兰半岛的瓦埃勒以西。橡木棺保存了编成裙身的绳股，也保留了腰饰在腹部的位置。"
 }

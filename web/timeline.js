@@ -22,6 +22,7 @@ const featuredPlaces = [
   ["韩国", "kr-joseon-yeongjo-dragon-robe"],
   ["埃及", "egypt-pair"],
   ["墨西哥", "tehuantepec-embroidered-ensemble"],
+  ["丹麦", "egtved"],
 ];
 const calendarStages = [
   ["公元前", -Infinity, -1], ["1–1000 年", 1, 1000], ["1001–1500 年", 1001, 1500],
@@ -113,6 +114,18 @@ const historicalStageRanges = {
     "日本殖民统治时期": "公元 1910–1945 年",
     "大韩民国": "公元 1948 年至今",
   },
+  "丹麦": {
+    "石器时代": "约公元前 12500–1700 年",
+    "青铜时代": "约公元前 1700–500 年",
+    "铁器时代": "约公元前 500 年至公元 800 年",
+    "维京时代": "约公元 800–1050 年",
+    "中世纪": "约公元 1051–1535 年",
+    "宗教改革与早期王权": "公元 1536–1659 年",
+    "绝对王权时期": "公元 1660–1848 年",
+    "立宪与工业化": "公元 1849–1913 年",
+    "两次世界大战时期": "公元 1914–1945 年",
+    "战后与当代": "1945 年战后至今",
+  },
   "墨西哥": {
     "史前狩猎采集": "公元前 2500 年以前",
     "前古典期": "约公元前 2500 年至公元 200 年",
@@ -129,6 +142,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "丹麦": "按今丹麦本土的出土、制作或穿用地点索引。史前分期采用丹麦国家博物馆年表，中世纪起参照《丹麦史一百讲》分期。1945 年依战时或战后场景归组。",
   "印度": "各地政权与服饰传统并行发展，分期可重叠。吠陀时期暂缺有实物或图像支持的穿着条目。",
   "韩国": "收录朝鲜半岛及周边相关政权的服饰史料。各时期可并存，图录地点注明实际出土地或图像所涉地点。",
   "中国": "分期为概略范围，部分朝代与历史时期并存。",
@@ -137,6 +151,10 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "丹麦": [
+    ["丹麦国家博物馆 · 史前年代与实物", "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/"],
+    ["奥胡斯大学出版社《丹麦史一百讲》年表 · Lex", "https://lex.dk/Tidslinje_for_100_Danmarkshistorier"],
+  ],
   "印度": [
     ["联合国教科文组织 · 多拉维拉遗址", "https://whc.unesco.org/en/list/1645/"],
     ["印度英迪拉·甘地国立开放大学 · 吠陀文化", "https://egyankosh.ac.in/bitstream/123456789/115655/3/Unit-3.pdf"],
@@ -188,7 +206,7 @@ function japanArea(item) {
 
 const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
-  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod",
+  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod",
 };
 
 function catalogPeriod(item) {

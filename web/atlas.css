@@ -64,7 +64,7 @@
 .hero-actions { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 20px; }
 .feature-link { border: 0; background: transparent; padding: 8px 0; text-decoration: underline; text-underline-offset: .26em; }
 #timeline-tools[hidden], #chapters[hidden], .timeline-options [hidden] { display: none; }
-.featured-places { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(8px, 1.8vw, 22px); }
+.featured-places { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(145px, 100%), 1fr)); gap: clamp(8px, 1.8vw, 22px); }
 .place-card {
   display: block; position: relative; width: 100%; min-height: 125px;
   padding: 0; overflow: hidden; isolation: isolate; color: #fffdf4;
