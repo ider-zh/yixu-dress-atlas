@@ -1,0 +1,40 @@
+{
+  "id": "mx-linati-young-worker-1828",
+  "title": "林纳蒂笔下年轻女工的棉披巾与印花裙",
+  "era": "近现代",
+  "mexicoPeriod": "独立与建国",
+  "date": 1828,
+  "yearRange": [
+    1828,
+    1828
+  ],
+  "when": "1828 年（石版画出版年）",
+  "country": "墨西哥",
+  "region": "北美洲",
+  "indexPlace": "墨西哥 · 精确地点未详",
+  "place": "墨西哥（石版画描绘的地方，馆方未指明具体城市；画集在布鲁塞尔出版）",
+  "group": [
+    "女性",
+    "劳动者"
+  ],
+  "tags": [
+    "历史图画",
+    "裙装",
+    "披肩",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "手工上色石版画",
+  "short": "画中文字写明人物裹棉质 tápalo 披巾，穿印花棉布衣裙和缎鞋。上色图显示披巾带细条纹，裙下缘有两道饰边。",
+  "background": "意大利画家克劳迪奥·林纳蒂在墨西哥活动后出版服饰画集，按当时风俗画的方式描绘人物。这一幅题为《年轻女工》。",
+  "caveat": "作品将人物归为风俗画中的职业类型，个人身份与工种不详。复原按画中色块和衣物轮廓处理，纺织密度与背面为推定。",
+  "sources": [
+    [
+      "阿蒙·卡特美国艺术博物馆 · Jeune Ouvrière，1985.31.1",
+      "https://www.cartermuseum.org/collection/costumes-mexicains-jeune-ouvriere-1985311"
+    ]
+  ],
+  "reference": "images/mx-linati-young-worker-1828-reference.webp",
+  "caption": "克劳迪奥·林纳蒂，《年轻女工》，1985.31.1。阿蒙·卡特美国艺术博物馆标记为公有领域。",
+  "referenceKind": "证据参考图"
+}

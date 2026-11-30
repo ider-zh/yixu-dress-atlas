@@ -1,0 +1,39 @@
+{
+  "id": "mx-regina-coeli-nun-profession-1797",
+  "title": "墨西哥城修女成愿礼的蓝袍与花冠",
+  "era": "近现代",
+  "mexicoPeriod": "征服与新西班牙",
+  "date": 1797,
+  "yearRange": [
+    1797,
+    1797
+  ],
+  "when": "1797 年（画作纪年）",
+  "country": "墨西哥",
+  "region": "北美洲",
+  "indexPlace": "今墨西哥 · 墨西哥城",
+  "place": "新西班牙墨西哥城，雷希娜·科埃利修院（Regina Coeli，画中人物成愿地点）",
+  "group": [
+    "女性",
+    "修女"
+  ],
+  "tags": [
+    "历史图画",
+    "仪式服饰",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民时期肖像画",
+  "short": "胡安娜修女穿蓝色会袍，戴花冠和誓愿戒指，在心口佩绘有圣母与圣徒的椭圆形圣徽。",
+  "background": "多明戈·奥尔蒂斯为 16 岁的索尔·胡安娜·德·努埃斯特拉·塞尼奥拉·德·瓜达卢佩绘制这件纪念肖像。花冠、戒指和圣徽可见于圣母无原罪始胎修会的成愿礼。",
+  "caveat": "图像记录成愿礼装束。复原图按肖像重现会袍颜色和大件装饰，花冠的花种、衣料和人物面容为演绎。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · 胡安娜修女肖像，2021.430",
+      "https://www.metmuseum.org/art/collection/search/853449"
+    ]
+  ],
+  "reference": "images/mx-regina-coeli-nun-profession-1797-reference.webp",
+  "caption": "多明戈·奥尔蒂斯的胡安娜修女成愿肖像，2021.430。馆藏主图由大都会艺术博物馆标记为 Public Domain，可按其 Open Access 政策使用。",
+  "referenceKind": "证据参考图"
+}

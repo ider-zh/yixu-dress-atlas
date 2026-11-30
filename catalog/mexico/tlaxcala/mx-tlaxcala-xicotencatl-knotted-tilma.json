@@ -1,0 +1,42 @@
+{
+  "id": "mx-tlaxcala-xicotencatl-knotted-tilma",
+  "title": "特拉斯卡拉图卷中的领袖结饰披布",
+  "era": "工业革命前",
+  "mexicoPeriod": "征服与新西班牙",
+  "date": 1530,
+  "yearRange": [
+    1530,
+    1550
+  ],
+  "when": "约 1530–1550 年（早期图卷残片断代）",
+  "country": "墨西哥",
+  "region": "北美洲",
+  "indexPlace": "今墨西哥 · 特拉斯卡拉州",
+  "place": "特拉斯卡拉（图卷所记人物及结盟场景的地域）",
+  "group": [
+    "男性",
+    "原住民领袖"
+  ],
+  "tags": [
+    "历史图画",
+    "披肩",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民初期图卷残片与后世摹本",
+  "short": "图卷版本描绘萨科滕卡特尔（Xicoténcatl）穿前系的 tilma 披布，披面布有小结饰。彩色摹本将结饰画为红色。",
+  "background": "德克萨斯大学所藏树皮纸残片追述了 1521 年特拉斯卡拉人与卡斯蒂利亚人的结盟。墨西哥国立自治大学的项目对照《特拉斯卡拉图卷》的摹本，记录了披布的系结与纹样。",
+  "caveat": "年份对应树皮纸线描残片，图中所叙事件更早。复原使用摹本中的红色结饰，布料质地、长宽与素色底衣是展示推定。",
+  "sources": [
+    [
+      "墨西哥国立自治大学 · 特拉斯卡拉图卷服饰与饰物专题",
+      "https://lienzodetlaxcala.unam.mx/vestimenta-y-ornamentos-indigenas/"
+    ],
+    [
+      "德克萨斯大学图书馆 · 特拉斯卡拉图卷树皮纸残片",
+      "https://collections.lib.utexas.edu/asset/39823"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}

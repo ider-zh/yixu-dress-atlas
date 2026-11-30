@@ -1,0 +1,46 @@
+{
+  "id": "mx-tula-toltec-warrior-dress",
+  "title": "图拉托尔特克武士石柱的头饰与蝶形胸饰",
+  "era": "工业革命前",
+  "mexicoPeriod": "后古典期",
+  "date": 900,
+  "yearRange": [
+    900,
+    1150
+  ],
+  "when": "约公元 900–1150 年（图兰时期）",
+  "country": "墨西哥",
+  "region": "北美洲",
+  "indexPlace": "墨西哥 · 伊达尔戈州图拉",
+  "place": "伊达尔戈州图拉遗址（Tula，石柱原立地点）",
+  "group": [
+    "男性",
+    "武士"
+  ],
+  "tags": [
+    "俑像与雕刻",
+    "仪式服饰",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古遗址石雕",
+  "short": "柱身刻出高筒形头饰、蝶形胸饰和宽腰带，腰下垂短围布。",
+  "background": "图拉金字塔 B 上的托尔特克武士形石柱属于图兰时期。柱像上的服装和饰件构成了一套有辨识度的武士形象。",
+  "caveat": "石刻能确定轮廓和部件位置，纺织材料、配色和内搭为复原推定。图像聚焦衣饰及正面，原石柱另有背饰与其他随身物。",
+  "sources": [
+    [
+      "墨西哥国家人类学与历史研究所 · 图拉遗址与图兰时期",
+      "https://lugares.inah.gob.mx/es/node/5542"
+    ],
+    [
+      "墨西哥国家人类学与历史研究所 · 图拉石柱与服饰",
+      "https://lugares.inah.gob.mx/es/node/4360"
+    ],
+    [
+      "墨西哥国家人类学博物馆 · 托尔特克武士石柱",
+      "https://mna.inah.gob.mx/detalle_pieza_mes.php?id=262"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mx-mixtec-gold-bell-necklace",
+  "title": "米斯特克美洲豹牙形金珠与铃铛项链",
+  "era": "工业革命前",
+  "mexicoPeriod": "后古典期",
+  "date": 1325,
+  "yearRange": [
+    1325,
+    1521
+  ],
+  "when": "公元 1325–1521 年（馆方断代）",
+  "country": "墨西哥",
+  "region": "北美洲",
+  "indexPlace": "墨西哥 · 今瓦哈卡州一带",
+  "place": "今墨西哥瓦哈卡州一带（米斯特克文化归属，具体出土地未详）",
+  "group": [
+    "未限定"
+  ],
+  "tags": [
+    "饰品",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏饰品实物",
+  "short": "一排排以美洲豹臼齿为形的金珠组成项链，弧形下缘悬有梨形小铃。",
+  "background": "馆方指出这件金饰与瓦哈卡蒙特阿尔班 7 号墓所见的项链类型相近。牙形金珠与铃铛显示出米斯特克金匠的熔模铸造工艺。",
+  "caveat": "本件具体出土地及穿者身份未详。复原图用现代素色底衣衬托饰品，珠列绕颈的松紧和铃铛垂坠为推定。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · Necklace with jaguar teeth-shaped beads，2017.675",
+      "https://www.metmuseum.org/art/collection/search/705547"
+    ]
+  ],
+  "reference": "images/mx-mixtec-gold-bell-necklace-reference.webp",
+  "caption": "米斯特克金项链，2017.675。馆藏主图由大都会艺术博物馆标记为 Public Domain，可按其 Open Access 政策使用。",
+  "referenceKind": "证据参考图",
+  "material": "金"
+}

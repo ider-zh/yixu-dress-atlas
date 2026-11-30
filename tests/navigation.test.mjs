@@ -127,3 +127,22 @@ test("Population terms are searchable within selected country and period", () =>
   const reiwa = load("?view=time&country=日本&period=令和&q=配送员");
   assert(reiwa.evaluate("getItems().some(item => item.id === 'jp-reiwa-yamato-delivery-uniform-2020')"));
 });
+
+test("Mexico’s local chronology covers all of its catalog records and supports filtering", () => {
+  const mexico = load("?view=time&country=墨西哥");
+  const rail = mexico.node("#period-rail");
+  const periods = rail.children.slice(1).map(button => button.dataset.period);
+  assert.equal(periods.join(","), mexico.evaluate('Object.keys(historicalStageRanges["墨西哥"]).join(",")'));
+  const sections = mexico.node("#results").children;
+  assert.equal(sections.flatMap(section => section.children[1].children).length, mexico.evaluate("getItems().length"));
+  assert(mexico.node("#period-note").children.some(link => link.href.includes("inah.gob.mx")));
+
+  const market = load("?view=time&country=墨西哥&period=波菲里奥时期&who=儿童#mx-mexico-city-market-girl-1885");
+  assert.equal(market.evaluate("getItems().map(item => item.id).join()"), "mx-mexico-city-market-girl-1885");
+  assert(market.node("#detail").open);
+  assert(market.node("#detail-body").children.some(element => element.textContent === "资料出处"));
+
+  const search = load("?view=time&country=墨西哥&q=公元前1100");
+  assert(search.evaluate('getItems().some(item => item.id === "bce-america-3")'));
+  assert(search.evaluate('getItems().every(item => item.mexicoPeriod === "前古典期")'));
+});

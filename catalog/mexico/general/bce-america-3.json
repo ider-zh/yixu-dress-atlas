@@ -30,5 +30,11 @@
     "馆方地理及文化归属；同类型陶俑见于当地遗址"
   ],
   "evidenceType": "同期人物图像",
-  "country": "墨西哥"
+  "country": "墨西哥",
+  "mexicoPeriod": "前古典期",
+  "yearRange": [
+    -1200,
+    -1000
+  ],
+  "indexPlace": "墨西哥 · 特拉帕科亚"
 }

@@ -1,0 +1,39 @@
+{
+  "id": "mx-zapotec-seer-feather-regalia",
+  "title": "萨波特克人像陶瓮上的祭司羽冠与胸饰",
+  "era": "工业革命前",
+  "mexicoPeriod": "古典期",
+  "date": 350,
+  "yearRange": [
+    350,
+    600
+  ],
+  "when": "公元 350–600 年（馆方断代）",
+  "country": "墨西哥",
+  "region": "北美洲",
+  "indexPlace": "墨西哥 · 瓦哈卡州",
+  "place": "瓦哈卡州（萨波特克文化区，陶瓮的地理归属）",
+  "group": [
+    "男性",
+    "祭司"
+  ],
+  "tags": [
+    "俑像与雕刻",
+    "仪式服饰",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期人像陶瓮",
+  "short": "坐像戴羽冠、垂肩羽穗、口部面具与大耳饰。宽胸饰与腰布上可见 U 形装饰。",
+  "background": "蒙特阿尔班墓葬中发现过成组的同类人像陶瓮。大都会艺术博物馆把这件人物释读为身着祭司服的祖先形象，研究者依据面部和服饰标记将其认作 7 Ñ。",
+  "caveat": "具体出土墓室未详。陶塑提供服饰轮廓和饰件位置。复原图的底衣、羽毛色彩、面具质地及陶瓮未塑出的衣片均为推定。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · Effigy urn，2014.632.2",
+      "https://www.metmuseum.org/art/collection/search/319468"
+    ]
+  ],
+  "reference": "images/mx-zapotec-seer-feather-regalia-reference.webp",
+  "caption": "萨波特克人像陶瓮，2014.632.2。馆藏主图由大都会艺术博物馆标记为 Public Domain，可按其 Open Access 政策使用。",
+  "referenceKind": "证据参考图"
+}

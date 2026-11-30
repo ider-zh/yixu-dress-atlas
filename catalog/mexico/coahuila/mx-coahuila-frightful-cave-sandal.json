@@ -1,0 +1,38 @@
+{
+  "id": "mx-coahuila-frightful-cave-sandal",
+  "title": "惊惧洞穴的植物纤维凉鞋",
+  "era": "公元前证据",
+  "mexicoPeriod": "史前狩猎采集",
+  "date": -5000,
+  "yearRange": [
+    -5000,
+    -5000
+  ],
+  "when": "约公元前 5000 年（馆方依地层估计）",
+  "country": "墨西哥",
+  "region": "北美洲",
+  "indexPlace": "墨西哥 · 科阿韦拉州",
+  "place": "科阿韦拉州夸特罗谢内加斯附近的惊惧洞穴（Cueva Espantosa，出土地）",
+  "group": [
+    "未限定"
+  ],
+  "tags": [
+    "出土衣物",
+    "鞋履",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土鞋履",
+  "short": "保存下来的凉鞋以编织植物纤维形成鞋底。鞋面只保留局部，鞋底纹理仍清楚。",
+  "background": "密歇根大学人类学考古博物馆所藏的这件凉鞋来自洞穴的较深地层。当地狩猎采集人群把可取得的植物纤维用在鞋履等用品上。",
+  "caveat": "馆方按地层推估年代。穿用者的性别、年龄及单件鞋的精确植物种属未定，复原图中的带子走向按可见结构推定。",
+  "sources": [
+    [
+      "密歇根大学人类学考古博物馆 · 出土凉鞋 UMMAA 24489",
+      "https://lsa.umich.edu/ummaa/news-events/all-news/200-objects-in-200-days/day-74--200-objects-in-200-days.html"
+    ]
+  ],
+  "reference": null,
+  "caption": null,
+  "material": "植物纤维"
+}

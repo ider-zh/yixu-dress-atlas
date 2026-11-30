@@ -30,5 +30,11 @@
     "馆方文化与地域归属；墓葬背景适用于同类型陶俑"
   ],
   "evidenceType": "同期人物图像",
-  "country": "墨西哥"
+  "country": "墨西哥",
+  "mexicoPeriod": "前古典期",
+  "yearRange": [
+    -1200,
+    -400
+  ],
+  "indexPlace": "墨西哥 · 特拉蒂尔科"
 }

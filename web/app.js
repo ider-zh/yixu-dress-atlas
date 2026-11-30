@@ -48,7 +48,7 @@ function getItems(){
  if (view === "region" && selection !== defaultChoice(view) && i.region !== selection) return false;
  if (view === "design" && selection !== defaultChoice(view) &&
      !(selection === "当代穿搭" ? i.date === null : i.tags.includes(selection))) return false;
- const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.group,...i.tags,i.id].join(" ").toLowerCase();
+ const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",i.mexicoPeriod,i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.group,...i.tags,i.id].join(" ").toLowerCase();
  return (who==="全部人群"||i.group.includes(who))&&terms.every(term=>{
    const year=/^(公元前?)?([0-9]{1,4})(年)?$/.exec(term);
    if (!year || !i.yearRange || (!year[1] && !year[3] && year[2].length<3)) return searchable.includes(term);
@@ -86,7 +86,7 @@ function cardFor(item) {
   }, {once: true});
   thumb.append(image, label);
   const copy = make("div", "card-copy");
-  copy.append(make("small", "", [item.dynasty || item.japanPeriod, item.when, item.indexPlace || item.place].filter(Boolean).join(" · ")), make("h3", "", item.title), make("p", "", item.short));
+  copy.append(make("small", "", [item.dynasty || item.japanPeriod || item.mexicoPeriod, item.when, item.indexPlace || item.place].filter(Boolean).join(" · ")), make("h3", "", item.title), make("p", "", item.short));
   button.append(thumb, copy);
   article.append(button);
   return article;
@@ -162,6 +162,7 @@ function availableStages() {
 function timelineStageOrder() {
   if (inJapanChapter()) return japanPeriodOptions;
   if (inChineseCatalog()) return dynastyOptions;
+  if (state.country === "墨西哥") return Object.keys(historicalStageRanges["墨西哥"]);
   return calendarStages.map(([period]) => period);
 }
 
@@ -221,9 +222,7 @@ function timelineOptions(stages) {
   note.hidden = !sources;
   if (sources && note.dataset.country !== state.country) {
     note.dataset.country = state.country;
-    note.textContent = state.country === "日本"
-      ? "分期为概略范围，考古时期可因地区而异。"
-      : "分期为概略范围，部分朝代与历史时期并存。";
+    note.textContent = chronologyNotes[state.country];
     for (const [label, url] of sources) {
       const link = make("a", "", label + " ↗");
       link.href = url;
@@ -354,7 +353,7 @@ function render() {
 function openDetail(id){
  const i=catalog.find(x=>x.id===id);if(!i)return;
  const wrap=$("#detail-body");wrap.replaceChildren();const h=make("h2","",i.title);h.id="dtitle";
- wrap.append(make("span","eyebrow",(i.dynasty || i.japanPeriod || i.era)+"　／　"+i.when),h);
+ wrap.append(make("span","eyebrow",(i.dynasty || i.japanPeriod || i.mexicoPeriod || i.era)+"　／　"+i.when),h);
  const generated = window.wornNotes?.[id] || {};
  const comparison = make("div", "image-comparison");
  const caption = i.evidence

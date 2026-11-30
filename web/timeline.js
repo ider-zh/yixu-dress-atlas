@@ -61,6 +61,25 @@ const historicalStageRanges = {
     "民国": "公元 1912–1949 年",
     "20世纪中叶": "约公元 20 世纪中叶",
   },
+  "墨西哥": {
+    "史前狩猎采集": "公元前 2500 年以前",
+    "前古典期": "约公元前 2500 年至公元 200 年",
+    "古典期": "约公元 200–900 年",
+    "后古典期": "约公元 900–1521 年",
+    "征服与新西班牙": "公元 1521–1810 年",
+    "独立战争": "公元 1810–1821 年",
+    "独立与建国": "公元 1821–1876 年",
+    "波菲里奥时期": "公元 1876–1911 年",
+    "墨西哥革命": "约公元 1910–1920 年",
+    "革命后重建": "公元 1920–1939 年",
+    "20 世纪中后期": "公元 1940–1999 年",
+    "当代": "公元 2000 年至今",
+  },
+};
+const chronologyNotes = {
+  "日本": "分期为概略范围，考古时期可因地区而异。",
+  "中国": "分期为概略范围，部分朝代与历史时期并存。",
+  "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
   "日本": [
@@ -70,6 +89,13 @@ const chronologySources = {
   "中国": [
     ["大都会艺术博物馆中国年表", "https://www.metmuseum.org/toah/hd/chem/hd_chem.htm"],
     ["华盛顿大学出版社中国朝代年表", "https://uw.manifoldapp.org/read/d332dd96-5a42-480b-98c2-5693df4642ef/section/df464c0c-3cc7-4c96-81c5-9df3a1e9e015"],
+  ],
+  "墨西哥": [
+    ["墨西哥国家人类学与历史研究所考古分期", "https://proyectos2020.inah.gob.mx/Proyectos/data/avancesAdjuntos/11611_Realizado.pdf"],
+    ["大都会艺术博物馆征服时期年表", "https://www.metmuseum.org/toah/ht/08/canm"],
+    ["墨西哥国家革命史研究所年表", "https://inehrm.gob.mx/es/inehrm/Cronologias"],
+    ["美国国会图书馆墨西哥革命年表", "https://loc.gov/exhibits/mexican-revolution-and-the-united-states/timeline-sp.html"],
+    ["墨西哥国家革命史研究所革命后年表", "https://www.inehrm.gob.mx/work/models/inehrm/Resource/437/1/images/posrevolucion_estabilidad.pdf"],
   ],
 };
 
@@ -88,6 +114,7 @@ function japanArea(item) {
 function timelineStage(item, country) {
   if (country === "中国") return item.dynasty;
   if (country === "日本") return item.japanPeriod;
+  if (country === "墨西哥") return item.mexicoPeriod;
   return calendarStages.find(([, from, to]) => item.date >= from && item.date <= to)?.[0];
 }
 
