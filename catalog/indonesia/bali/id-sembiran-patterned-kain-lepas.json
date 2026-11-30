@@ -1,0 +1,38 @@
+{
+  "id": "id-sembiran-patterned-kain-lepas",
+  "title": "瑟姆比兰织物的几何纹带与围裹",
+  "date": 1850,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "公元 19 世纪",
+  "era": "近现代",
+  "region": "东亚与东南亚",
+  "country": "印度尼西亚",
+  "indonesiaRegion": "巴厘岛",
+  "indonesiaPeriod": "荷属东印度与地方诸政权",
+  "indexPlace": "印度尼西亚 · 瑟姆比兰",
+  "place": "今巴厘岛瑟姆比兰（馆方标注地理）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "馆藏围布",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "织物大部分为深色素面，较窄的横带有毗邻的几何纹，可与大片底纹区分。",
+  "background": "大都会艺术博物馆将这件巴厘织物登记为 kain lepas，即未缝成筒的围布。",
+  "caveat": "图以一幅围布示范包裹。围布织纹随折褶的位置、穿用者及配色以实物照片可证范围为限。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 瑟姆比兰围布 1988.104.26",
+      "https://www.metmuseum.org/art/collection/search/315940"
+    ]
+  ],
+  "reference": "images/id-sembiran-patterned-kain-lepas-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "瑟姆比兰围布 1988.104.26，大都会艺术博物馆 Open Access（CC0）。图像已缩放并转为 WebP。"
+}

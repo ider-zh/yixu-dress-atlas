@@ -1,0 +1,38 @@
+{
+  "id": "id-java-bronze-waist-drape",
+  "title": "早期爪哇小铜像上的腰部包裹",
+  "date": -100,
+  "yearRange": [
+    -500,
+    300
+  ],
+  "when": "约公元前 500 年至公元 300 年（馆方宽断代）",
+  "era": "公元前证据",
+  "region": "东亚与东南亚",
+  "country": "印度尼西亚",
+  "indonesiaRegion": "爪哇岛",
+  "indonesiaPeriod": "早期群岛与金属器传统",
+  "indexPlace": "印度尼西亚 · 爪哇",
+  "place": "爪哇岛（馆方所标地理，具体地点未详）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "铜质立像",
+  "evidence": true,
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "小像腰部较宽，髋侧见横向突起，腿部轮廓在其下分开。",
+  "background": "馆方将此像列为爪哇的青铜与铁器时代作品。可据小像比较腰部装饰的体积和位置。",
+  "caveat": "腰部包裹是对铜像轮廓的一种着装解读。裁法、面料、颜色与是否属于服装均缺少直接证据，复原只画腰腿。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 爪哇铜质立像 2001.433.530",
+      "https://www.metmuseum.org/art/collection/search/51354"
+    ]
+  ],
+  "reference": "images/id-java-bronze-waist-drape-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "爪哇铜质立像 2001.433.530，大都会艺术博物馆 Open Access（CC0）。图像已缩放并转为 WebP。"
+}

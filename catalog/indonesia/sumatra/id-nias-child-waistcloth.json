@@ -1,0 +1,38 @@
+{
+  "id": "id-nias-child-waistcloth",
+  "title": "尼亚斯岛旧照片中儿童的双道腰带与围布",
+  "date": 1905,
+  "yearRange": [
+    1895,
+    1915
+  ],
+  "when": "约公元 1895–1915 年（照片断代）",
+  "era": "近现代",
+  "region": "东亚与东南亚",
+  "country": "印度尼西亚",
+  "indonesiaRegion": "苏门答腊岛",
+  "indonesiaPeriod": "荷属东印度与地方诸政权",
+  "indexPlace": "印度尼西亚 · 尼亚斯岛",
+  "place": "今北苏门答腊省尼亚斯岛（照片场景）",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "历史照片局部",
+  "evidence": true,
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "照片左侧儿童穿深色及小腿的围布，高腰处有两道浅色横带，围布边缘在一侧交叠。",
+  "background": "馆方将照片中的人辨作两位男子与一名儿童，儿童性别及家庭关系未详。",
+  "caveat": "复原限于腰下，利用照片的色阶示意布面的明暗。织物、颜色与围布固定方法未知。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 尼亚斯照片 RP-F-00-5346-15",
+      "https://id.rijksmuseum.nl/200478553"
+    ]
+  ],
+  "reference": "images/id-nias-child-waistcloth-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "荷兰国立博物馆藏 RP-F-00-5346-15，馆方标为公有领域。裁取原图左侧儿童的腰带和下装并转为 WebP。"
+}

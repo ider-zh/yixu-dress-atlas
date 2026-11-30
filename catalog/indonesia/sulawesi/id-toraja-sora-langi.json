@@ -1,0 +1,38 @@
+{
+  "id": "id-toraja-sora-langi",
+  "title": "托拉查女子的索拉朗吉礼裙",
+  "date": 1750,
+  "yearRange": [
+    1700,
+    1799
+  ],
+  "when": "可能为公元 18 世纪",
+  "era": "工业革命前",
+  "region": "东亚与东南亚",
+  "country": "印度尼西亚",
+  "indonesiaRegion": "苏拉威西岛",
+  "indonesiaPeriod": "荷兰东印度公司与地方诸政权",
+  "indexPlace": "印度尼西亚 · 加隆邦或龙孔",
+  "place": "苏拉威西岛加隆邦或龙孔（馆方标注服饰归属）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "棉质礼仪裙布",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "棕红细条之间有两条深地浅纹带，几何纹由套叠菱线和旋折纹组成。",
+  "background": "馆方将这件礼裙登记为托拉查人的 sora langi’，年代和两个可能地点均保留馆方判断。",
+  "caveat": "复原只示范裙布的着装体量。包裹方向、前后纹带在人体上的位置为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 托拉查女子礼裙 1999.47.182",
+      "https://www.metmuseum.org/art/collection/search/318098"
+    ]
+  ],
+  "reference": "images/id-toraja-sora-langi-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "托拉查女子礼裙 1999.47.182，大都会艺术博物馆 Open Access（CC0）。图像已缩放并转为 WebP。"
+}

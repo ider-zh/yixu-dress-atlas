@@ -1,0 +1,43 @@
+{
+  "id": "id-karo-batak-older-woman-headwrap",
+  "title": "卡罗巴塔克老年女子的宽幅卷折头巾",
+  "date": 1916,
+  "yearRange": [
+    1914,
+    1919
+  ],
+  "when": "公元 1914–1919 年（照片断代）",
+  "era": "近现代",
+  "region": "东亚与东南亚",
+  "country": "印度尼西亚",
+  "indonesiaRegion": "苏门答腊岛",
+  "indonesiaPeriod": "荷属东印度与地方诸政权",
+  "indexPlace": "印度尼西亚 · 卡罗巴塔克地区",
+  "place": "北苏门答腊（照片人物的卡罗巴塔克归属）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidenceType": "黑白人物肖像",
+  "evidence": true,
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "头巾横向外展，向一侧鼓起，另一侧布端下折。布面可以辨认浅深相间的细线。",
+  "background": "塔西洛·亚当的照片呈现了卡罗巴塔克一位老年妇女的包头形态。",
+  "caveat": "复原集中表现头巾。色彩与头巾内部的层数未详。",
+  "sources": [
+    [
+      "热带博物馆档案与参考图 TM 10005389",
+      "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Portret_van_een_oude_vrouw_van_Karo-Batak_afkomst_Noord-Sumatra_TMnr_10005389.jpg"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ]
+  ],
+  "reference": "images/id-karo-batak-older-woman-headwrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "塔西洛·亚当摄，热带博物馆 TM 10005389，CC BY-SA 3.0。原图缩放并转为 WebP。"
+}

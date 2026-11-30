@@ -128,6 +128,16 @@ const historicalStageRanges = {
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
   },
+  "印度尼西亚": {
+    "早期群岛与金属器传统": "约公元前 500 年至公元 7 世纪",
+    "三佛齐与中爪哇诸王国": "约公元 7–10 世纪",
+    "东爪哇诸王国与满者伯夷": "约公元 10 世纪至 16 世纪初",
+    "苏丹国与海上贸易": "约公元 15 世纪至 17 世纪初",
+    "荷兰东印度公司与地方诸政权": "公元 1602–1799 年",
+    "荷属东印度与地方诸政权": "公元 1800–1942 年",
+    "日占、独立宣言与独立战争": "公元 1942–1949 年",
+    "印度尼西亚共和国": "1949 年底至今",
+  },
   "法国": {
     "铁器时代与高卢诸部族": "约公元前 800–52 年",
     "罗马高卢": "约公元前 52 年至公元 5 世纪末",
@@ -209,6 +219,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "印度尼西亚": "按今印度尼西亚的岛屿与群岛索引，历史政权边界、贸易网络与今日国界不同。王国、苏丹国及地方政权长期并存；殖民时期标签只是导航。独立于 1945 年宣告，1949 年荷兰移交主权。零条目的阶段仍会显示。",
   "法国": "本轮按法国欧洲本土的今地理索引。高卢、罗马和法兰克时期的疆域与今法国不同，地方政权、服饰传统与导览分期可以交叠。条目注明地点是制作地、穿用地、出土地还是图像场景。零条目的时期仍会显示。",
   "伊朗": "按今伊朗地理索引。古代政权范围与今国界不同，地方政权和服饰传统可并存。分期用于导览，实际断代及地点性质见条目，零条目的时期仍会显示。",
   "荷兰": "本时间线按今荷兰欧洲本土地理索引。历史政权范围随时期变化，各地纳入勃艮第领地的时间不同。1945 年条目按战时或战后场景归组，零条目的时期仍会显示。",
@@ -223,6 +234,11 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "印度尼西亚": [
+    ["大都会艺术博物馆 · 东南亚公元 500–1000 年", "https://www.metmuseum.org/toah/ht/06/sse.html"],
+    ["大英百科全书 · 印度尼西亚历史", "https://www.britannica.com/place/Indonesia/History"],
+    ["夏威夷大学出版社 · 东印度群岛简明年表", "https://www.degruyterbrill.com/document/doi/10.1515/9780824839116-004/html"],
+  ],
   "法国": [
     ["法国国家考古博物馆 · 铁器时代", "https://musee-archeologienationale.fr/collection/periode/ages-du-fer"],
     ["法国国家考古博物馆 · 罗马高卢", "https://musee-archeologienationale.fr/la-gaule-romaine"],
@@ -307,7 +323,7 @@ function japanArea(item) {
 
 const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
-  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod",
+  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod",
 };
 
 function catalogPeriod(item) {

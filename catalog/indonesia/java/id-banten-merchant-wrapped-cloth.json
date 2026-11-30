@@ -1,0 +1,38 @@
+{
+  "id": "id-banten-merchant-wrapped-cloth",
+  "title": "万丹港版画里男子的宽袖外衣与围布",
+  "date": 1596,
+  "yearRange": [
+    1596,
+    1596
+  ],
+  "when": "公元 1596 年（画中所指场景）",
+  "era": "工业革命前",
+  "region": "东亚与东南亚",
+  "country": "印度尼西亚",
+  "indonesiaRegion": "爪哇岛",
+  "indonesiaPeriod": "苏丹国与海上贸易",
+  "indexPlace": "印度尼西亚 · 万丹",
+  "place": "今爪哇岛万丹（版画场景），版画在尼德兰制作",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "旅行记版画",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "画面右数第二位成人戴包头布，襟口敞开，宽袖外衣下可见及小腿的交叠围布。",
+  "background": "版画据 1597–1598 年首次荷兰赴东印度航行记的插图版加工印制。馆方同时列有 1646 年版次。",
+  "caveat": "图为欧洲旅行出版物，人物衣色、材质及剪裁不能从线条确认。复原仅针对右侧儿童左边的成年男子。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 万丹人群与商人版画 RP-P-OB-80.254",
+      "https://www.rijksmuseum.nl/nl/collectie/object/Javanen-en-een-koopman-te-Bantam-1596--f44e95c42b18d9e67c2149da6a5c4819"
+    ]
+  ],
+  "reference": "images/id-banten-merchant-wrapped-cloth-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "荷兰国立博物馆藏 RP-P-OB-80.254，馆方标为公有领域，原图缩放并转为 WebP。"
+}

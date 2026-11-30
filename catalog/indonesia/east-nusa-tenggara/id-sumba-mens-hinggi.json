@@ -1,0 +1,38 @@
+{
+  "id": "id-sumba-mens-hinggi",
+  "title": "松巴岛男子的欣吉肩布",
+  "date": 1900,
+  "yearRange": [
+    1890,
+    1910
+  ],
+  "when": "约公元 1900 年",
+  "era": "近现代",
+  "region": "东亚与东南亚",
+  "country": "印度尼西亚",
+  "indonesiaRegion": "东努沙登加拉群岛",
+  "indonesiaPeriod": "荷属东印度与地方诸政权",
+  "indexPlace": "印度尼西亚 · 松巴岛",
+  "place": "今东努沙登加拉省松巴岛（馆方所标服饰归属）",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "棉质肩布或腰布",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "夹在两端流苏与密纹段之间的布地较浅，边段连续排列成组的几何和具象纹样。",
+  "background": "馆方登记这种 hinggi 可披肩也可系腰。此件为棉织物。",
+  "caveat": "复原选取披肩方式，具体裹法与内搭为示意，馆方图像为单色。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 松巴男用肩布或腰布 30.87.10",
+      "https://www.metmuseum.org/art/collection/search/308003"
+    ]
+  ],
+  "reference": "images/id-sumba-mens-hinggi-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "松巴男用肩布或腰布 30.87.10，大都会艺术博物馆 Open Access（CC0）。图像已缩放并转为 WebP。"
+}
