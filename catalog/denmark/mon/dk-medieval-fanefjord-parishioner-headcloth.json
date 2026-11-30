@@ -1,0 +1,28 @@
+{
+  "id": "dk-medieval-fanefjord-parishioner-headcloth",
+  "title": "默恩岛村妇赴礼拜时的裹头巾与长裙",
+  "country": "丹麦",
+  "region": "欧洲",
+  "denmarkPeriod": "中世纪",
+  "denmarkRegion": "默恩岛",
+  "indexPlace": "丹麦 · 默恩岛法讷峡湾教堂",
+  "place": "默恩岛西部法讷峡湾教堂（Fanefjord Kirke），壁画保存地。图中人物没有留下姓名。",
+  "era": "工业革命前",
+  "date": 1500,
+  "yearRange": [1480, 1520],
+  "when": "约 1500 年（各家对壁画的断代合计约 1480–1520 年）",
+  "group": ["女性", "成人", "乡村教众"],
+  "tags": ["历史图画", "教堂壁画", "头巾", "裙装", "考古与馆藏证据"],
+  "evidence": true,
+  "evidenceType": "留存原址的中世纪教堂壁画，附服饰研究的局部图版",
+  "short": "壁画中左侧站着的女子用浅色头巾包住头发、下颌与颈部。身前露出红褐色及地长裙，浅色外层垂在肩背，一只手伸向同伴。",
+  "background": "壁画画了两位在礼拜中交谈的妇人，旁边有魔鬼记下她们的话。服饰史研究将两人辨为穿赴礼拜衣装的农妇。教堂借这个场面劝诫会众，画师也留下了妇女怎样把头巾绕过颈部的图像。",
+  "caveat": "服饰研究图版约定为 1480 年，教区修复简报定为 1490–1500 年，丹麦国家百科全书将中殿这一批壁画定在 1500–1520 年。人物为劝诫场景中的类型。复原据现存画面表现衣装长短、深浅与裹头方式；织物材质、背部剪裁、头巾固定方式和真实染色均属推定。",
+  "sources": [
+    ["丹麦历史地图集 · 法讷峡湾教堂，图组第 4 幅 Sladrende kvinder（交谈的妇人）", "https://historiskatlas.dk/Fanefjord_Kirke_(7812)"],
+    ["丹麦服饰史学会《Dragtjournalen》· 印刷页 131 图 10（Camilla Luise Dahl 摄），两位农妇的礼拜衣装与裹头巾", "https://dragt.dk/wp-content/uploads/2025/01/dragtjournalen3.pdf#page=132"],
+    ["法讷峡湾教区 · 壁画修复简报及工作坊断代", "https://www.fanefjordsogn.dk/onewebmedia/Kalkmalerierne%20i%20Fanefjord%20Kirke%20renoveret.pdf"],
+    ["丹麦国家百科全书 · 法讷峡湾教堂，中殿壁画断代与题材", "https://lex.dk/Fanefjord_Kirke"]
+  ],
+  "reference": null
+}

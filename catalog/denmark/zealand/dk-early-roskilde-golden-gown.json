@@ -1,0 +1,54 @@
+{
+  "id": "dk-early-roskilde-golden-gown",
+  "title": "罗斯基勒旧藏的石榴纹金锦长裙",
+  "country": "丹麦",
+  "region": "欧洲",
+  "denmarkRegion": "西兰岛",
+  "denmarkPeriod": "中世纪",
+  "era": "中世纪",
+  "when": "公元 1403–1439 年（织物碳十四测年）",
+  "yearRange": [
+    1403,
+    1439
+  ],
+  "date": 1420,
+  "indexPlace": "丹麦 · 罗斯基勒",
+  "place": "西兰岛罗斯基勒主教座堂为有记载的旧藏地。金锦织于意大利，原件今藏瑞典乌普萨拉主教座堂。",
+  "group": [
+    "女性",
+    "宫廷"
+  ],
+  "tags": [
+    "长裙",
+    "织金锦",
+    "丝绸",
+    "石榴纹",
+    "考古与馆藏证据",
+    "馆藏成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "传世成衣",
+  "short": "金线在紫红色丝地上织出石榴纹。上身合体，四片纵向衣料在腰部以下展开，宽大的裙摆在脚边形成褶裥。",
+  "background": "长裙在罗斯基勒作为与玛格丽特一世有关的遗物展出，后移至瑞典。织物测年晚于女王的婚礼，仅与她的晚年部分重合。女王于 1412 年去世。",
+  "caveat": "具体穿者及穿用场合仍不确定。图中仅示意穿着比例。实物袖子仅存上部，部分裙缘金锦也已脱失，下袖和欠缺的纹样由复原图补足。",
+  "sources": [
+    [
+      "瑞典皇家文史古物学院 · 修复专著与碳十四断代结论",
+      "https://www.vitterhetsakademien.se/publikationer/publikationskatalog/monografier-fristaende/drottning-margaretas-gyllene-kjortel-i-uppsala-domkyrka.-andra-uppl.-omarbetad-av-m.-nockert.html"
+    ],
+    [
+      "华盛顿大学 Silk Road Seattle · 乌普萨拉原件实物照片与断代",
+      "https://depts.washington.edu/silkroad/museums/upcath/upcath.html"
+    ],
+    [
+      "塔尔萨大学特藏 · 依据 Geijer 研究整理的裁片图与保存状态",
+      "https://lib.utulsa.edu/speccoll/marccarlson/cloth/uppsala.html"
+    ],
+    [
+      "丹麦百科 Lex · 女王生卒、长裙测年及旧藏记录",
+      "https://lex.dk/Margrete_1."
+    ]
+  ],
+  "reference": null,
+  "caption": "穿搭图为据史料制作的真人风格复原。原始图版见出处。"
+}

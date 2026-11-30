@@ -1,0 +1,51 @@
+{
+  "id": "dk-stone-vedbaek-tooth-shell-girdle",
+  "title": "韦兹贝克女性的鹿牙与螺壳腰饰",
+  "era": "公元前证据",
+  "denmarkPeriod": "石器时代",
+  "denmarkRegion": "西兰岛",
+  "date": -5035,
+  "yearRange": [
+    -5210,
+    -4860
+  ],
+  "when": "约公元前 5210–4860 年（第 8 号墓女性人骨校正测年）",
+  "country": "丹麦",
+  "region": "欧洲",
+  "indexPlace": "丹麦 · 西兰岛韦兹贝克",
+  "place": "西兰岛东北海岸韦兹贝克（Vedbæk），Bøgebakken 墓地第 8 号墓，腰饰出土地。",
+  "group": [
+    "女性"
+  ],
+  "tags": [
+    "腰饰",
+    "原位穿戴记录",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬原位佩饰与发掘照片",
+  "short": "年轻女性的骨盆背侧保存了平行排列的小螺壳，旁边横排着成束的穿孔赤鹿牙。它们的位置让考古学家得以重建腰饰的背面。",
+  "background": "1975 年，考古人员在韦兹贝克发现这座中石器时代合葬墓。与女性一同入葬的还有一名婴儿。研究者翻转带土提取的遗存，从背侧清理腰部，辨认出壳饰和牙饰的排列。本条复原女性腰后这一组佩饰。",
+  "caveat": "年代取自女性人骨样本 Ua-23791；佩饰制作年份未知。腰饰的底带、固着方法以及展示用皮衣的颜色和裁剪属于推定，图中牙饰数量仅作排列示意。女性头旁另有一组饰物，其用途仍有多种解释。",
+  "sources": [
+    [
+      "丹麦国家博物馆 · Bøgebakken 第 8 号墓发掘照片，1047/75，DO-806",
+      "https://samlinger.natmus.dk/do/asset/806"
+    ],
+    [
+      "Peter Vang Petersen · Tooth and amber amulets，图 5a 为该女性腰后实物，图 7b 为腰饰牙齿",
+      "https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/1678/3092/132585"
+    ],
+    [
+      "Søllerødbogen 发掘记录 · 图 13 为骨盆背侧牙饰与螺壳照片，第 34 页",
+      "https://slaegtsbibliotek.dk/2024/944080.pdf#page=32"
+    ],
+    [
+      "丹麦国家博物馆自然科学调查报告 15/2014 · 表 1，Bøgebakken 第 8A 号个体测年",
+      "https://natmus.dk/fileadmin/user_upload/Editor/natmus/bevaringsafdelingen/billeder/M_M/Arkaeobotanisk_rapportoversigt/2014/2014__NNU_15__Havniveauaendringer_6000-3000_f.Kr._i_Vedbaek-omraadet__NOE-Sjaelland_-_fortsatte_geobotaniske_undersoegelser_i_aarene_1982-1990..pdf"
+    ]
+  ],
+  "reference": "images/dk-stone-vedbaek-tooth-shell-girdle-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "丹麦国家博物馆藏第 8 号合葬墓现场照片，Erik Brinch Petersen 摄，DO-806。馆方标记为 No known rights。保留全幅并缩小；腰饰背侧细节另见来源图 5a 与发掘记录图 13。"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "dk-early-huldremose",
+  "title": "胡尔德沼泽女性的格纹毛裙与双层羊皮披肩",
+  "country": "丹麦",
+  "region": "欧洲",
+  "denmarkRegion": "日德兰半岛",
+  "denmarkPeriod": "铁器时代",
+  "era": "铁器时代",
+  "when": "公元前 350–41 年（毛织物测年）",
+  "yearRange": [
+    -350,
+    -41
+  ],
+  "date": -150,
+  "indexPlace": "丹麦 · 久斯兰半岛拉姆滕",
+  "place": "日德兰东部久斯兰半岛，拉姆滕附近的胡尔德沼泽（Huldremose I），衣物随穿者出土地。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "tags": [
+    "裙装",
+    "披肩",
+    "羊皮",
+    "格纹",
+    "考古与馆藏证据",
+    "出土衣物"
+  ],
+  "evidence": true,
+  "evidenceType": "原位穿戴记录",
+  "short": "腰头穿入细皮条，系住蓝色格纹毛裙。红色格纹围巾绕颈，以鸟骨别针固定在左腋下。两件羊皮披肩内外相叠，外层毛面朝外，浅色领缘与深棕皮身相接。",
+  "background": "泥炭沼泽保存了这位四十岁以上女性的成套衣物。今天织物呈褐色，色素分析仍辨认出围巾的红色与裙身的蓝色。",
+  "caveat": "年表采用毛织物 C3473 的校正测年区间（95.4%）。馆方概述以公元前二世纪介绍穿者。图中颜色的深浅、裙摆垂落和足部造型属于复原。",
+  "sources": [
+    [
+      "丹麦国家博物馆 · C3471–74，出土衣物实物照 DO-2194",
+      "https://samlinger.natmus.dk/do/asset/2194"
+    ],
+    [
+      "丹麦国家博物馆 · 披肩层次、染色与别针",
+      "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-early-iron-age/the-woman-from-huldremose/the-huldremose-womans-clothes/"
+    ],
+    [
+      "丹麦国家博物馆 · 出土地、穿者年龄与断代简介",
+      "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-early-iron-age/the-woman-from-huldremose/"
+    ],
+    [
+      "Mannering 等，2010 · 表 1，AAR-11675 号测年样本",
+      "https://pure.kb.dk/ws/files/7401968/Mannering_Dating_Danish_textiles_and_skins_from_bog_finds_by_means_of_14C_AMS_2010.pdf"
+    ],
+    [
+      "参考图许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/dk-early-huldremose-reference.webp",
+  "caption": "胡尔德沼泽衣物实物，C3471–74，照片 DO-2194。Lennart Larsen 摄，丹麦国家博物馆。CC BY-SA 4.0；全幅转为 WebP，参考图沿用同一许可。",
+  "referenceKind": "证据参考图"
+}

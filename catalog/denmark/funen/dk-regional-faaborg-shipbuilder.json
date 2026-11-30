@@ -1,0 +1,42 @@
+{
+  "id": "dk-regional-faaborg-shipbuilder",
+  "title": "菲英岛船匠搬运木料时的浅色衬衫与工裤",
+  "era": "近现代",
+  "denmarkPeriod": "两次世界大战时期",
+  "denmarkRegion": "菲英岛",
+  "when": "1915 年（油画创作年）",
+  "date": 1915,
+  "yearRange": [
+    1915,
+    1915
+  ],
+  "country": "丹麦",
+  "region": "欧洲",
+  "indexPlace": "丹麦 · 菲英岛 · 福堡",
+  "place": "丹麦菲英岛南部福堡港，画中造船场所在的港口。",
+  "group": [
+    "男性",
+    "劳动者",
+    "船匠"
+  ],
+  "tags": [
+    "历史图画",
+    "工作服",
+    "裤装",
+    "帽饰",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "布面油画",
+  "short": "四位船匠合力移动一根方木。画面最左的工人身体向后倾，手臂前伸，浅色长袖外露在深浅分明的背心两侧；深蓝色长裤垂至鞋面，浅色檐帽上束一道深色帽带。",
+  "background": "彼得·汉森生于福堡，经常描绘家乡船厂工人的劳动。画面既留下了造船场的船肋骨架、运料车与木料，也保留了四个人工作时的不同穿着。",
+  "caveat": "此条只取画面最左侧的人物。明暗与姿态据原作，画家的笔触没有交代衣物纤维、裤子的开合与鞋底结构，复原按可见轮廓补全。",
+  "sources": [
+    [
+      "戴维收藏馆 · Peter Hansen，Shipbuilding in Faaborg，1915，馆藏编号 B 327",
+      "https://www.davidmus.dk/nyere-dansk-kunst/maleri-og-tegninger/item/1731?culture=en-us"
+    ]
+  ],
+  "reference": null,
+  "caption": "可从下方出处查看原图。"
+}

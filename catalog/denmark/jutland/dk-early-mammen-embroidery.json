@@ -1,0 +1,55 @@
+{
+  "id": "dk-early-mammen-embroidery",
+  "title": "马门显贵的刺绣羊毛长衣与皮衬披风",
+  "country": "丹麦",
+  "region": "欧洲",
+  "denmarkRegion": "日德兰半岛",
+  "denmarkPeriod": "维京时代",
+  "era": "维京时代",
+  "when": "公元 970–971 年之冬（墓葬断代）",
+  "yearRange": [
+    970,
+    971
+  ],
+  "date": 970,
+  "indexPlace": "丹麦 · 马门",
+  "place": "日德兰中部维堡附近马门的 Bjerringhøj 墓冢，墓室衣料残片出土地。",
+  "group": [
+    "男性",
+    "贵族"
+  ],
+  "tags": [
+    "刺绣",
+    "羊毛",
+    "披风",
+    "毛皮",
+    "考古与馆藏证据",
+    "出土衣物"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬织物残片",
+  "short": "墓中毛料绣有四足兽、鸟面和叶形纹等图案，绣线用到红、蓝、黄等色。馆方将部分残片解释为长上衣和带旱獭皮衬里的羊毛披风。",
+  "background": "墓室里还发现了紫色织带和织入金银线的丝带。墓主的高等级身份由整座墓的营造与随葬物判断。",
+  "caveat": "1868 年发现时缺少原位记录，部分织物可能来自寝具。图中上衣的全形、刺绣位置和披风尺寸属于推定，织带如何缀于衣上仍不清楚。",
+  "sources": [
+    [
+      "丹麦国家博物馆 · C135a，马门刺绣毛料实物照 DO-940",
+      "https://samlinger.natmus.dk/do/asset/940"
+    ],
+    [
+      "丹麦国家博物馆 · 马门服装织物与图版",
+      "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-grave-from-mammen/the-costume/"
+    ],
+    [
+      "丹麦国家博物馆 · Bjerringhøj 墓及断代",
+      "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-grave-from-mammen/"
+    ],
+    [
+      "参考图许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/dk-early-mammen-embroidery-reference.webp",
+  "caption": "马门 Bjerringhøj 出土刺绣毛料，C135a，照片 DO-940。Lennart Larsen 摄，丹麦国家博物馆。CC BY-SA 4.0；全幅转为 WebP，参考图沿用同一许可。",
+  "referenceKind": "证据参考图"
+}

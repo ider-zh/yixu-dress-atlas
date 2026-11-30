@@ -1,0 +1,43 @@
+{
+  "id": "dk-early-sorte-muld-robe",
+  "title": "索尔特穆尔德金箔人像的长袍与斜纹饰边",
+  "country": "丹麦",
+  "region": "欧洲",
+  "denmarkRegion": "博恩霍尔姆岛",
+  "denmarkPeriod": "铁器时代",
+  "era": "铁器时代",
+  "when": "约公元 550–600 年（遗址金箔像群的比较断代）",
+  "yearRange": [
+    550,
+    600
+  ],
+  "date": 575,
+  "indexPlace": "丹麦 · 伊布斯克",
+  "place": "博恩霍尔姆岛东部伊布斯克附近的索尔特穆尔德（Sorte Muld），金箔人物像出土地。",
+  "group": [
+    "男性"
+  ],
+  "tags": [
+    "长袍",
+    "金箔人物",
+    "饰边",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "出土金箔人物图像",
+  "short": "依据论文图 14 左侧的右向侧身男子。长发与胡须分开刻画，躯干前有一条宽斜带，衣摆横带内可见交叉刻线。",
+  "background": "这两件小像各高约 1.5 厘米。博恩霍尔姆博物馆用同时期欧洲材料为当地金箔像群断代，形象可能具有礼仪或象征意义。",
+  "caveat": "金箔上的刻线能辨识衣形和饰纹所在的位置。织料、衣片接缝和颜色没有保留下来。图中的织物及纹带宽度为示意，模特也不指向具体历史人物。",
+  "sources": [
+    [
+      "Tom Christensen，《A silver figurine from Lejre》· 第 71 页图 14，取左侧金箔像",
+      "https://tidsskrift.dk/dja/article/download/124951/171765/262458#page=7"
+    ],
+    [
+      "博恩霍尔姆博物馆 · 索尔特穆尔德金箔像群与比较断代",
+      "https://bornholmsmuseum.dk/en/visit/bornholm-museum/permanent-exhibitions/gullgubber-and-archaeology/"
+    ]
+  ],
+  "reference": null,
+  "caption": "穿搭图为据史料制作的真人风格复原。原始图版见出处。"
+}

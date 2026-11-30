@@ -1,0 +1,40 @@
+{
+  "id": "dk-early-gonge-roe-skin",
+  "title": "韦兹贝克女性的狍皮裹身与骨簪",
+  "country": "丹麦",
+  "region": "欧洲",
+  "denmarkRegion": "西兰岛",
+  "denmarkPeriod": "石器时代",
+  "era": "石器时代",
+  "when": "约公元前 5000 年",
+  "yearRange": [
+    -5000,
+    -5000
+  ],
+  "date": -5000,
+  "indexPlace": "丹麦 · 韦兹贝克",
+  "place": "西兰岛东北岸韦兹贝克 Gøngehusvej 7 号遗址，双人墓出土地。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "tags": [
+    "皮毛",
+    "骨簪",
+    "墓葬",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "原位考古遗存",
+  "short": "女子胸前留下狍蹄骨，头边有骨簪。博物馆据蹄骨的位置判断，下葬时曾用一张狍皮包裹她的身体。",
+  "background": "同墓安葬了一位约四十岁的女性和一名约三岁的孩子。本条复原女性身上的皮料，儿童的衣着没有足够线索。",
+  "caveat": "皮张的轮廓、原色和固定方式均未知。图中以骨簪绾发，将皮张拢在肩前；内层衣物仅用于现代模特演示。头旁发现的䴙䴘鸟喙曾被解释为鸟皮帽遗存，帽形无从复原。",
+  "sources": [
+    [
+      "丹麦国家博物馆 · Gøngehusvej 双人墓的展陈照片与原位说明",
+      "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-mesolithic-period/a-woman-and-a-child-from-goengehusvej/"
+    ]
+  ],
+  "reference": null,
+  "caption": "穿搭图为据史料制作的真人风格复原。原始图版见出处。"
+}
