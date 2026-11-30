@@ -1,0 +1,42 @@
+{
+  "id": "id-jakarta-1945-sukarno-peci",
+  "title": "1945 年雅加达独立宣言照片中的白装与佩奇帽",
+  "date": 1945,
+  "yearRange": [
+    1945,
+    1945
+  ],
+  "when": "公元 1945 年 8 月 17 日",
+  "era": "近现代",
+  "region": "东亚与东南亚",
+  "country": "印度尼西亚",
+  "indonesiaRegion": "爪哇岛",
+  "indonesiaPeriod": "日占、独立宣言与独立战争",
+  "indexPlace": "印度尼西亚 · 雅加达",
+  "place": "今雅加达原 Pegangsaan Timur 56 号（照片场景）",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "历史事件照片",
+  "evidence": true,
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "照片中央苏加诺戴黑色无檐佩奇帽，头帽和白色长袖上衣及长裤形成对照。",
+  "background": "照片记录苏加诺宣读独立宣言的场景。佩奇帽在此与白色正装搭穿。",
+  "caveat": "复原针对持纸宣读的苏加诺，白装的面料、暗扣和影像未显出的鞋款为推定。",
+  "sources": [
+    [
+      "印度尼西亚国家档案馆 · 独立宣言照片与场景",
+      "https://anri.go.id/download/naskah-sumber-arsip-jejak-ibu-kota-negara-dari-batavia-ke-nusantara-1766009384#page=84"
+    ],
+    [
+      "维基共享资源 · 弗朗斯·门杜尔照片及公版信息",
+      "https://commons.wikimedia.org/wiki/File:SukarnoBacaProklamasi.jpg"
+    ]
+  ],
+  "reference": "images/id-jakarta-1945-sukarno-peci-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "弗朗斯·门杜尔摄，维基共享资源标为公有领域，原图缩放并转为 WebP。"
+}

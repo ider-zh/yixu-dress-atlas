@@ -381,3 +381,37 @@ test("France combines its historical stages, regions, and age filters", () => {
   assert(legacy.node("#detail").open);
   assert(legacy.evaluate('getItems().some(item => item.id === "pre-europe-2")'));
 });
+
+test("Indonesia exposes each historical stage, eight island groups, and age filters", () => {
+  const atlas = load("?view=time&country=印度尼西亚");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 8);
+  assert.deepEqual(stages.map(button => button.dataset.period),
+    Array.from(atlas.evaluate('Object.keys(historicalStageRanges["印度尼西亚"])')));
+  assert(stages.every(button => !button.disabled));
+  assert.equal(atlas.evaluate("new Set(getItems().map(item => item.indonesiaRegion)).size"), 8);
+  assert(atlas.evaluate("getItems().every(item => item.indonesiaPeriod && item.indonesiaRegion)"));
+  assert(atlas.node("#period-note").children.some(link => link.href.includes("britannica")));
+
+  const child = load("?view=time&country=印度尼西亚&who=儿童");
+  assert.deepEqual(Array.from(child.evaluate("getItems().map(item => item.id).sort()")), [
+    "id-mandar-boys-ceremonial-sarong",
+    "id-nias-child-waistcloth",
+  ]);
+
+  const elder = load("?view=time&country=印度尼西亚&indonesiaRegion=苏门答腊岛&period=荷属东印度与地方诸政权&who=年长者#id-karo-batak-older-woman-headwrap");
+  assert.equal(elder.evaluate("getItems().length"), 2);
+  assert(elder.node("#detail").open);
+  assert.equal(elder.node("#indonesia-region-filter").hidden, false);
+  elder.node("#indonesia-region").onchange({target: {value: "苏拉威西岛"}});
+  assert.equal(elder.writtenUrl().searchParams.get("indonesiaRegion"), "苏拉威西岛");
+  assert.equal(elder.writtenUrl().searchParams.has("period"), false);
+  assert(elder.node("#period-rail").children.find(button => button.dataset.period === "荷属东印度与地方诸政权").disabled);
+  elder.evaluate('setCountry("法国")');
+  assert.equal(elder.node("#indonesia-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("indonesiaRegion"), false);
+
+  const legacy = load("?view=time&country=印度尼西亚&period=1800–1899 年#hist-cephas-java-batik");
+  assert(legacy.node("#detail").open);
+  assert(legacy.evaluate('getItems().some(item => item.id === "hist-cephas-java-batik")'));
+});

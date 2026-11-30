@@ -1,0 +1,38 @@
+{
+  "id": "id-ternate-blue-waist-wrap",
+  "title": "特尔纳特水彩画里的蓝围布与白头带",
+  "date": 1700,
+  "yearRange": [
+    1675,
+    1725
+  ],
+  "when": "约公元 1675–1725 年（绘画断代）",
+  "era": "工业革命前",
+  "region": "东亚与东南亚",
+  "country": "印度尼西亚",
+  "indonesiaRegion": "马鲁古群岛",
+  "indonesiaPeriod": "荷兰东印度公司与地方诸政权",
+  "indexPlace": "印度尼西亚 · 特尔纳特",
+  "place": "马鲁古群岛特尔纳特（图中人物归属），或在尼德兰绘制",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "水彩人物画",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "男子束白色头带，腰部包蓝色短围布，前部的折褶聚拢。",
+  "background": "馆方把此图归为依安德里斯·贝克曼的构图绘制。",
+  "caveat": "图像来自欧洲绘画传统。围布结法和材质是推定，复原聚焦头带与围布。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 特尔纳特男子水彩画 NG-2016-37-16",
+      "https://www.rijksmuseum.nl/nl/collectie/object/Krijger-uit-Ternate--31a8feb8b8c7157e56934786a3247681"
+    ]
+  ],
+  "reference": "images/id-ternate-blue-waist-wrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "荷兰国立博物馆藏特尔纳特男子水彩画 NG-2016-37-16，馆方标为公有领域，原图缩放并转为 WebP。"
+}

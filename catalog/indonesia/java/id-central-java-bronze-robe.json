@@ -1,0 +1,38 @@
+{
+  "id": "id-central-java-bronze-robe",
+  "title": "中爪哇站佛铜像里的垂褶衣袍",
+  "date": 825,
+  "yearRange": [
+    800,
+    849
+  ],
+  "when": "公元 9 世纪上半叶",
+  "era": "工业革命前",
+  "region": "东亚与东南亚",
+  "country": "印度尼西亚",
+  "indonesiaRegion": "爪哇岛",
+  "indonesiaPeriod": "三佛齐与中爪哇诸王国",
+  "indexPlace": "印度尼西亚 · 爪哇",
+  "place": "爪哇岛（馆方所标地理，并按中爪哇时期编目）",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "佛教铜质立像",
+  "evidence": true,
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "立像下半身有垂直下落的袍边，在小腿位置可见里外两层轮廓。",
+  "background": "站佛铜像为中爪哇佛教造像中的袍服提供形制线索。",
+  "caveat": "复原把造像袍褶转为布料演示，配色、织物和具体披裹手法是推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 中爪哇站佛 1987.142.200",
+      "https://www.metmuseum.org/art/collection/search/39017"
+    ]
+  ],
+  "reference": "images/id-central-java-bronze-robe-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "中爪哇站佛 1987.142.200，大都会艺术博物馆 Open Access（CC0）。图像已缩放并转为 WebP。"
+}
