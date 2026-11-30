@@ -1,0 +1,42 @@
+{
+  "id": "nl-liberation-patchwork-skirt",
+  "title": "战后解放纪念拼布裙",
+  "date": 1952,
+  "yearRange": [
+    1945,
+    1960
+  ],
+  "when": "公元 1945–1960 年（馆方断代）",
+  "era": "近现代",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "战后与当代",
+  "netherlandsRegion": "地点未详",
+  "indexPlace": "荷兰 · 荷兰解放纪念服饰",
+  "place": "荷兰（纪念的历史事件和服饰用途）；此件制作地及实际穿用地未详",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "传世拼布刺绣裙",
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "多色不规则布块拼成裙身，深色裙摆上有刺绣；原件另配橙色饰带与黑腰带。",
+  "background": "馆方记录 C. E. de Visser 的这件纪念裙，用于国家节庆和追念战争。刺绣包括 1948 年印记、年份和图像。",
+  "caveat": "为看清拼接，复原以日常上衣搭配。细小刺绣与原件的纪念图案应以馆藏图核对。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · Nationale feestrok 馆藏档案",
+      "https://www.rijksmuseum.nl/nl/collectie/object/Nationale-feestrok--1d2ceb5cdb2cab48622d217406a6bf00"
+    ],
+    [
+      "阿姆斯特丹博物馆 · 解放纪念裙缘起",
+      "https://www.amsterdammuseum.nl/en/stories-and-collections/themes/women-of-amsterdam/contribution/176497-verzetsvrouw-en-bedenker-bevrijdingsrok"
+    ]
+  ],
+  "reference": "images/nl-liberation-patchwork-skirt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "C. E. de Visser 的解放纪念拼布裙实物。荷兰国立博物馆标为公有领域。已缩放并转换为 WebP。"
+}

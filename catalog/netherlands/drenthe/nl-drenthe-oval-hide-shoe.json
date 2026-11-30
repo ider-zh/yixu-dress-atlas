@@ -1,0 +1,36 @@
+{
+  "id": "nl-drenthe-oval-hide-shoe",
+  "title": "德伦特出土的整片牛皮鞋",
+  "date": -1000,
+  "yearRange": [
+    -1050,
+    -950
+  ],
+  "when": "约公元前 1000 年（区间为导航约数）",
+  "era": "公元前证据",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "史前时期",
+  "netherlandsRegion": "德伦特省",
+  "indexPlace": "荷兰 · 埃门 · 埃尔夫斯海登芬",
+  "place": "今德伦特省埃门的埃尔默－埃尔夫斯海登芬泥炭地（出土地）",
+  "group": [
+    "穿者未详"
+  ],
+  "evidence": true,
+  "evidenceType": "出土皮鞋实物",
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "short": "鞋由单片椭圆形牛皮围成，鞋头有收紧的褶和皮绳，外侧仍残留少量毛。",
+  "background": "国家古物博物馆登记这件约 25 厘米长的鞋，认为它可能是右脚鞋。酸性泥炭环境保存了皮革。",
+  "caveat": "皮革有残损，鞋跟形态、内层搭配和上脚时的褶皱只能示意。残留毛发可能与未完全脱毛或有意保留有关。",
+  "sources": [
+    [
+      "荷兰国家古物博物馆 · 皮鞋 c 1990/12.1",
+      "https://www.rmo.nl/collectie/topstukken/lederen-schoen/"
+    ]
+  ],
+  "reference": null
+}

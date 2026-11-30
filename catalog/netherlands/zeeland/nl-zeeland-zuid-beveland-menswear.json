@@ -1,0 +1,38 @@
+{
+  "id": "nl-zeeland-zuid-beveland-menswear",
+  "title": "南贝弗兰男子的暗色短外衣与长裤",
+  "date": 1904,
+  "yearRange": [
+    1904,
+    1905
+  ],
+  "when": "公元 1904–1905 年（馆方断代）",
+  "era": "近现代",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "王国与工业化",
+  "netherlandsRegion": "泽兰省",
+  "indexPlace": "荷兰 · 南贝弗兰",
+  "place": "今泽兰省南贝弗兰（相册照片底部印注的服饰地区），拍摄地点未详",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "历史相册照片",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "画面中央男子戴低圆顶有檐帽，穿深色短外衣、较宽长裤和低鞋。",
+  "background": "此照来自饼干制造商出品的集图相册。卡片印有泽兰省和南贝弗兰，记录当时如何展现地方服饰。",
+  "caveat": "单色照片的暗色不能确定染料。腰间的系结、钮扣数量和面料为示意，不能从照片确认穿者姓名或年龄。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 南贝弗兰男子 RP-F-F01186-E",
+      "https://www.rijksmuseum.nl/nl/collectie/object/Portret-van-een-man-in-Hollandse-klederdracht--eed260b30c465b8133ed0e7c69f3400a"
+    ]
+  ],
+  "reference": "images/nl-zeeland-zuid-beveland-menswear-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "南贝弗兰男子 RP-F-F01186-E；取相册页中部印注南贝弗兰者。荷兰国立博物馆标为公有领域。已缩放并转换为 WebP。"
+}

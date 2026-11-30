@@ -1,0 +1,38 @@
+{
+  "id": "nl-volendam-harbor-child",
+  "title": "福伦丹港合影中孩子的尖帽与裙装",
+  "date": 1905,
+  "yearRange": [
+    1900,
+    1910
+  ],
+  "when": "约公元 1900–1910 年（馆方断代）",
+  "era": "近现代",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "王国与工业化",
+  "netherlandsRegion": "北荷兰省",
+  "indexPlace": "荷兰 · 福伦丹港",
+  "place": "今北荷兰省福伦丹港（照片拍摄地）",
+  "group": [
+    "儿童"
+  ],
+  "evidence": true,
+  "evidenceType": "港口合影档案照片",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "最右侧孩子戴带侧翼的白尖帽，格纹袖衣上斜搭深披巾，深长裙前的腰际有一条浅色布。",
+  "background": "五名身份未详的儿童在福伦丹港合影。馆方将摄影者暂归为乔治·希德利。",
+  "caveat": "以最右人物为依据，复原用灰阶表现。衣下结构、面料和标志性衣饰的实际配色未明。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 福伦丹港五名儿童 RP-F-2002-105-120",
+      "https://www.rijksmuseum.nl/en/collection/object/Groepsportret-van-vijf-onbekende-kinderen-in-klederdracht-in-de-haven-van-Volendam--8069b6545bc191f3fe1ad9d6deff85d2"
+    ]
+  ],
+  "reference": "images/nl-volendam-harbor-child-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "福伦丹港合影 RP-F-2002-105-120，照片最右为复原依据；可能由乔治·希德利摄。荷兰国立博物馆标为公有领域。已缩放并转换为 WebP。"
+}

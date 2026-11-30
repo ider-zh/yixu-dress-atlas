@@ -288,3 +288,29 @@ test("Turkey exposes its regional chronology and preserves the Ottoman legacy li
   assert.equal(old.evaluate("state.period"), "奥斯曼古典时期");
   assert(old.node("#detail").open);
 });
+
+test("The Netherlands combines its own chronology, provinces, and age filters", () => {
+  const netherlands = load("?view=time&country=荷兰");
+  const stages = netherlands.node("#period-rail").children.slice(1);
+  assert.deepEqual(stages.map(button => button.dataset.period),
+    Array.from(netherlands.evaluate('Object.keys(historicalStageRanges["荷兰"])')));
+  assert(stages.every(button => !button.disabled));
+  assert(netherlands.evaluate("getItems().every(item => item.netherlandsPeriod && item.netherlandsRegion && item.evidence)"));
+  assert(netherlands.node("#period-note").children.some(link => link.href.includes("canonvannederland")));
+
+  const elder = load("?view=time&country=荷兰&netherlandsRegion=南荷兰省&period=联省共和国&who=年长者#nl-leiden-elder-high-headdress");
+  assert.equal(elder.evaluate("getItems().map(item => item.id).join()"), "nl-leiden-elder-high-headdress");
+  assert(elder.node("#detail").open);
+  assert.equal(elder.node("#netherlands-region-filter").hidden, false);
+  elder.node("#netherlands-region").onchange({target: {value: "泽兰省"}});
+  assert.equal(elder.writtenUrl().searchParams.get("netherlandsRegion"), "泽兰省");
+  assert.equal(elder.writtenUrl().searchParams.has("period"), false);
+  assert(elder.node("#period-rail").children.find(button => button.dataset.period === "联省共和国").disabled);
+  elder.evaluate('setCountry("土耳其")');
+  assert.equal(elder.node("#netherlands-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("netherlandsRegion"), false);
+
+  const lowCountries = load("?view=time&country=低地地区#pre-europe-4");
+  assert.equal(lowCountries.evaluate("getItems().map(item => item.id).join()"), "pre-europe-4");
+  assert(lowCountries.node("#detail").open);
+});

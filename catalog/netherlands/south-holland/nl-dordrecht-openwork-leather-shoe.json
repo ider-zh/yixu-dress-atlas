@@ -1,0 +1,40 @@
+{
+  "id": "nl-dordrecht-openwork-leather-shoe",
+  "title": "多德雷赫特十四世纪镂空皮鞋",
+  "date": 1349,
+  "yearRange": [
+    1300,
+    1399
+  ],
+  "when": "约公元 14 世纪（馆方图注）",
+  "era": "工业革命前",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "中世纪城市与诸领地",
+  "netherlandsRegion": "南荷兰省",
+  "indexPlace": "荷兰 · 多德雷赫特",
+  "place": "今南荷兰省多德雷赫特市内（出土地，馆方展览语境）",
+  "group": [
+    "穿者未详"
+  ],
+  "evidence": true,
+  "evidenceType": "考古皮鞋与博物馆复作品对照照",
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "short": "馆方图组左端的示例展示尖圆形鞋头和鞋面放射状花形镂空，孔洞从表面可直接辨认。",
+  "background": "多德雷赫特泥湿地层保留了大量中世纪皮革制品，馆方展示配合出土皮鞋制作的复作品。",
+  "caveat": "真人图以馆方照片中最左边的款式为依据。蓝色袜面借用现代比较图以凸显孔眼，原袜色、穿者与细部缝法未知。",
+  "sources": [
+    [
+      "Hof van Nederland 博物馆 · 中世纪皮革和镂空鞋照片",
+      "https://www.hofvannederland.nl/beleven/hofcollege-leer-en-leven/"
+    ],
+    [
+      "多德雷赫特博物馆 · Statenplein 皮革发掘及十四世纪制鞋展",
+      "https://www.dordrechtsmuseum.nl/nu-te-zien-en-te-doen/leven-van-leer/"
+    ]
+  ],
+  "reference": null
+}

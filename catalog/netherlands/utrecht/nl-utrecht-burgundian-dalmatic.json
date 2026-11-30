@@ -1,0 +1,37 @@
+{
+  "id": "nl-utrecht-burgundian-dalmatic",
+  "title": "乌得勒支勃艮第礼服组的红金达尔马提卡袍",
+  "date": 1497,
+  "yearRange": [
+    1490,
+    1504
+  ],
+  "when": "约 1490–1504 年（纹饰与成衣组合跨期）",
+  "era": "工业革命前",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "勃艮第与哈布斯堡时期",
+  "netherlandsRegion": "乌得勒支省",
+  "indexPlace": "荷兰 · 乌得勒支 · 圣约翰堂",
+  "place": "今乌得勒支圣约翰堂（原定使用地）；面料约 1500 年织于意大利，部分刺绣在乌得勒支制作",
+  "group": [
+    "男性",
+    "礼仪人员"
+  ],
+  "evidence": true,
+  "evidenceType": "传世教会礼仪袍及正反面图",
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "红色丝绒地，以金线织成大石榴和蓟纹。宽袖和衣身附有圣徒刺绣、细流苏及徽章。",
+  "background": "馆方将它列入乌得勒支主教勃艮第的达维德所赠礼服组。较早的圣徒绣条后来纳入两件达尔马提卡袍；袖部刺绣定于 1504 年。",
+  "caveat": "图以馆页背面为依据。主教捐赠关系不能确定个别实际穿者。打底白袍、不同线材在光线下的色差与穿着垂坠为示意。",
+  "sources": [
+    [
+      "卡塔里讷修道院博物馆 · 红色达尔马提卡袍 OKM t90a",
+      "https://adlib.catharijneconvent.nl/Details/collect/41319"
+    ]
+  ],
+  "reference": null
+}

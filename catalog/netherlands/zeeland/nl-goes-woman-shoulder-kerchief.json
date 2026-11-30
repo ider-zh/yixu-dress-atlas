@@ -1,0 +1,38 @@
+{
+  "id": "nl-goes-woman-shoulder-kerchief",
+  "title": "胡斯女子的白帽与条纹披肩",
+  "date": 1875,
+  "yearRange": [
+    1860,
+    1890
+  ],
+  "when": "公元 1860–1890 年（馆方断代）",
+  "era": "近现代",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "王国与工业化",
+  "netherlandsRegion": "泽兰省",
+  "indexPlace": "荷兰 · 胡斯",
+  "place": "今泽兰省胡斯（照片标注的服饰所属地），卡片出版者在阿姆斯特丹",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "历史台卡照片",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "贴头浅色帽两侧外展，披肩斜交胸前，红绿条纹在着色照片中清楚可见。",
+  "background": "卡片上写有胡斯与泽兰服饰，馆方将照片摄影者可能归为安德里斯·雅赫尔。复原取坐姿半身。",
+  "caveat": "配色依档案图像的着色层，无法单凭图像确认实际织物色相；帽饰金属、披肩材质和裙身细部不确定。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 胡斯女士台卡照 RP-F-F20226",
+      "https://www.rijksmuseum.nl/en/collection/object/Portret-van-een-onbekende-vrouw-in-klederdracht-van-Goes-Zeeland--92bdc8577214da90d29d78890c6f84b7"
+    ]
+  ],
+  "reference": "images/nl-goes-woman-shoulder-kerchief-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "胡斯女士台卡照 RP-F-F20226，可能为安德里斯·雅赫尔摄。荷兰国立博物馆标为公有领域。已缩放并转换为 WebP。"
+}
