@@ -1,0 +1,37 @@
+{
+  "id": "cn-turn-of-century-guangzhou-badge-portrait",
+  "title": "晚清广州合影中右座男子的补服与朝珠",
+  "date": 1890,
+  "yearRange": [
+    1890,
+    1900
+  ],
+  "when": "约1890–1900年（布里斯托大学档案估年）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "晚清至20世纪初",
+  "chinaRegion": "华南",
+  "indexPlace": "中国 · 广东广州",
+  "place": "广东广州（照片拍摄地，原摄影场所未详）",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "档案照片",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "short": "选取照片右座男子。他戴深色圆帽，宽袖外褂胸前缀方补，挂长串朝珠，浅色翻袖露出，外褂下可见及踝袍与白边鞋。",
+  "background": "这张广州双人肖像由布里斯托大学历史照片档案编目，提供晚清岭南城市正式摄影场景里的穿戴细节。两位坐者的胸前装饰有明显区别。",
+  "caveat": "照片呈现的是摆拍时的组合。黑白影像只保留深浅，复原的颜色、织物种类、补纹与珠料为推定，人物实际品级待查。",
+  "sources": [
+    [
+      "布里斯托大学 · 中国历史照片 UB01-09",
+      "https://hpcbristol.net/visual/ub01-09"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}

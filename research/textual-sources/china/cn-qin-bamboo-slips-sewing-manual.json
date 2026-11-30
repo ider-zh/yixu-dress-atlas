@@ -1,0 +1,41 @@
+{
+  "id": "cn-qin-bamboo-slips-sewing-manual",
+  "title": "北大藏秦简《制衣》的上襦与下裙",
+  "date": -221,
+  "yearRange": [
+    -221,
+    -207
+  ],
+  "when": "秦代（按秦简断代，制法形成时间未详）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "秦",
+  "chinaRegion": "地点未详",
+  "indexPlace": "中国 · 秦简原出土地未详",
+  "place": "北京大学藏秦简《制衣》（藏地在北京，原出土地未详）",
+  "group": [
+    "未限定"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "文献史料",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "简牍制衣文献",
+  "short": "简文区分三种尺寸的上襦和三种斜裁下裙，记有幅数、背缝长度及上下衣搭配。上襦三式用布均为四幅，裙的幅数随规格不同。",
+  "background": "秦陵俑可见兵士穿着的外观，《制衣》则保留了裁片和缝合的语言，可从制作角度补充秦代服装。简文中的尺寸有助于研究，但不足以定位某个穿者或作坊。",
+  "caveat": "学界尚不能确认上襦与下裙是分穿还是分裁相连。复原采用分穿示意，领形、布料宽度、配色和鞋履从简推定，示意图无意呈现可直接打版的尺寸。",
+  "sources": [
+    [
+      "中国社会科学院 · 一部失传的秦代制衣手册",
+      "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/202307/t20230713_5667712.shtml"
+    ],
+    [
+      "东华大学学报 · 北大藏秦简《制衣》襦服裁制研究",
+      "https://dhds.cbpt.cnki.net/portal/journal/portal/client/paper/30166f53e8a0bb86548adcba8c0c8a18"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}

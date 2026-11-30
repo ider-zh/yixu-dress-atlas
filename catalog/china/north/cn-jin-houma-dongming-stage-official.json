@@ -1,0 +1,41 @@
+{
+  "id": "cn-jin-houma-dongming-stage-official",
+  "title": "侯马董明墓戏俑中装孤的黑幞头与宽袖红衣",
+  "date": 1210,
+  "yearRange": [
+    1210,
+    1210
+  ],
+  "when": "1210年（金大安二年，董明墓纪年）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "金",
+  "chinaRegion": "华北",
+  "indexPlace": "中国 · 山西侯马",
+  "place": "山西侯马西郊董明墓北壁砖雕戏台（出土地）",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期立体人物图像",
+  "short": "取山西博物院释读中台上最左侧人物。人物戴黑幞头，穿宽袖红衣，衣襟敞开，右手执卷，脸上绘有蝴蝶状彩饰。",
+  "background": "董明墓的五件戏俑以衣冠、妆面、动作区别行当。装孤扮作官员，提供一件金代晋南舞台服装图像，可和同期墓画中表现官员的衣冠对照。",
+  "caveat": "按馆方采访中的角色排列取像。各行当的旧释有异。复原中的襟口开度、妆纹轮廓、衣色深浅和鞋履为示意。",
+  "sources": [
+    [
+      "山西博物院张慧国访谈 · 侯马董氏墓戏俑衣饰与行当",
+      "https://sx.cri.cn/2022-05-20/ac10a526-6771-733e-5586-92a4bdb1738c.html"
+    ],
+    [
+      "山西大学考古文博学院 · 董明墓及出土戏俑",
+      "https://archaeology.sxu.edu.cn/rcpy/yxsx/199ac6ba62514d118ef56d7d17add238.htm"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}

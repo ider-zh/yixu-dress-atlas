@@ -105,7 +105,9 @@ test("Legacy timelines, regional endpoints, design and the evidence dialog still
   const japan = load("?view=time&section=日本历代&japanPeriod=令和");
   assert(japan.evaluate("getItems().length >= 2 && getItems().every(item => item.japanPeriod === '令和')"));
   const china = load("?view=time&section=中国历代");
-  assert.equal(china.evaluate("getItems().length"), 69);
+  assert(china.evaluate('getItems().length > 0 && getItems().every(i => i.country === "中国")'));
+  assert.equal(china.evaluate("getItems().length"),
+    china.evaluate('historicalItems.filter(i => i.country === "中国").length'));
   const frontier = load("?view=time&section=边疆服饰");
   assert(frontier.evaluate("getItems().length > 0 && getItems().every(i=>i.frontier)"));
   const egypt = load("?view=time&section=古埃及");
