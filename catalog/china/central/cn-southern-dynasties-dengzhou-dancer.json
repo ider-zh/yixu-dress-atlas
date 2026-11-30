@@ -1,0 +1,41 @@
+{
+  "id": "cn-southern-dynasties-dengzhou-dancer",
+  "title": "邓州南朝乐舞砖中舞者的双髻与长裙",
+  "date": 475,
+  "yearRange": [
+    475,
+    525
+  ],
+  "when": "约公元5世纪末至6世纪初（研究所定萧齐至萧梁初范围）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "南北朝",
+  "chinaRegion": "华中",
+  "indexPlace": "中国 · 河南邓州",
+  "place": "河南邓州学庄彩色画像砖墓（出土地）",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "图像史料",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期墓葬彩绘",
+  "short": "选取乐舞画砖上与乐人同场的双髻舞者。图中舞者以长裙和举臂时伸展的宽袖表现动作。",
+  "background": "邓州虽在今河南，墓葬位于南朝时期的南阳盆地。院刊研究把部分乐舞形象放在荆襄的表演传统中讨论，可与北魏墓葬图像并看。",
+  "caveat": "砖面保存的服装结构有限。舞姿以图中双髻舞者为据，复原的袖口、配色、面料、襟式与裙褶为推定。",
+  "sources": [
+    [
+      "故宫博物院院刊 · 西曲歌与文康舞：邓县南朝画像砖墓乐舞图新释",
+      "https://www.dpm.org.cn/journal/246897.html"
+    ],
+    [
+      "中国国家博物馆 · 邓县画像砖的出土背景",
+      "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33109.shtml"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}

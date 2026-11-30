@@ -1,0 +1,38 @@
+{
+  "id": "cn-five-dynasties-dunhuang-cao-yijin",
+  "title": "莫高窟第100窟曹议金供养像的展角幞头与襕衫",
+  "date": 935,
+  "yearRange": [
+    935,
+    940
+  ],
+  "when": "935–940年（敦煌研究院据窟文书所定营建期）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "五代十国",
+  "chinaRegion": "西北",
+  "indexPlace": "中国 · 甘肃敦煌",
+  "place": "甘肃敦煌莫高窟第100窟甬道南壁西起第一身供养像（原壁画位置）",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期石窟壁画",
+  "short": "供养像以展角幞头和襕衫呈现曹议金。他的腰间插象笏，手执香炉，姿态为礼佛。",
+  "background": "该窟是曹氏归义军的功德窟之一，由曹元德主持修建。甬道南壁并列描绘多名男性供养人，题记抄录可辨认曹议金和曹元德父子。",
+  "caveat": "原壁画多处漫漶。复原着重展示幞头和袍服，袍色、服缘、腰带、鞋履为推定，手持香炉及象笏从略。",
+  "sources": [
+    [
+      "敦煌研究院 · 莫高窟第100窟及曹议金供养像",
+      "https://www.dha.ac.cn/info/1425/3592.htm"
+    ]
+  ],
+  "reference": null,
+  "caption": null,
+  "frontier": true
+}
