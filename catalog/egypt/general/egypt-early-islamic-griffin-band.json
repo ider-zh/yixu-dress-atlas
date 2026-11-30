@@ -1,0 +1,42 @@
+{
+  "id": "egypt-early-islamic-griffin-band",
+  "title": "对生狮鹫纹罩衫织带",
+  "date": 701,
+  "yearRange": [
+    701,
+    900
+  ],
+  "when": "公元 8–9 世纪",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "伊斯兰早期",
+  "indexPlace": "埃及 · 地点未详",
+  "place": "埃及 · 馆方归属地，地点未载",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "织带",
+    "罩衫",
+    "狮鹫纹"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服装织带残件",
+  "short": "深色带面反复排列相向的浅色狮鹫，以交错细线团成纹框，两边可见红棕窄边。",
+  "background": "馆方把这条亚麻与羊毛的织物辨识为罩衫饰带。埃及古代晚期以来的罩衫常以织带装饰，织带有时在衣身之外另制。",
+  "caveat": "原衣和穿者未详。图上将单条饰带附在一件素色罩衫肩前，织带方向、位置以及整件轮廓为演示推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 31.48",
+      "https://www.metmuseum.org/art/collection/search/448584"
+    ],
+    [
+      "大都会艺术博物馆 · 拜占庭与伊斯兰交接期穿着",
+      "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/topical-essays/posts/fashion"
+    ]
+  ],
+  "reference": "images/egypt-early-islamic-griffin-band-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "狮鹫纹罩衫带 · 大都会艺术博物馆 31.48 · 公有领域"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "egypt-menna-harvest-kilt",
+  "title": "门纳墓收割图中的劳动短围裙",
+  "date": -1396,
+  "yearRange": [
+    -1396,
+    -1347
+  ],
+  "when": "第十八王朝，原壁画约公元前 1396–1347 年",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "新王国",
+  "indexPlace": "埃及 · 底比斯",
+  "place": "埃及底比斯 · 谢赫阿卜杜勒库尔纳门纳墓 TT 69，原壁画所在",
+  "group": [
+    "男性",
+    "农业劳动者"
+  ],
+  "era": "古埃及",
+  "tags": [
+    "围裹",
+    "短裙",
+    "劳动服"
+  ],
+  "evidence": true,
+  "evidenceType": "墓室壁画的近现代临摹",
+  "short": "取上排最右侧挥镰的收割者。图中腰间的白色围裙至大腿，前幅斜叠，活动时双腿露出。",
+  "background": "门纳墓壁画把收割等农事安排在横向画带中。本条依据大都会收藏的威尔金森等人所作临摹，断代取原壁画。",
+  "caveat": "绘画支持白色、斜叠轮廓和长度，纤维与背面系法无从确认。图中以亚麻示意，素色上衣用于现代展示。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 30.4.44 · 门纳墓收割图摹本",
+      "https://www.metmuseum.org/art/collection/search/548574"
+    ]
+  ],
+  "reference": "images/egypt-menna-harvest-kilt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "门纳墓收割图摹本 · 大都会艺术博物馆 30.4.44 · 公有领域"
+}

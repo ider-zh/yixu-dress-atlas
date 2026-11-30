@@ -19,26 +19,29 @@
   ],
   "sources": [
     [
-      "Stevenson 与 Dee，Antiquity（2016），图1、2；UCL 皮特里博物馆藏",
-      "https://www.antiquity.ac.uk/projgall/stevenson349"
+      "Stevenson 与 Dee，《Antiquity》2016，图1、2",
+      "https://www.cambridge.org/core/journals/antiquity-project-gallery/article/confirmation-of-the-worlds-oldest-woven-garment-the-tarkhan-dress/636299B93635A4EC09BCB17553DBA73A"
     ],
     [
-      "补充资料",
-      "https://www.ucl.ac.uk/news/2016/feb/ucl-petrie-museums-tarkhan-dress-worlds-oldest-woven-garment"
-    ],
-    [
-      "地点定位资料",
-      "https://en.wikipedia.org/wiki/Tarkhan_(Egypt)"
+      "伦敦大学学院皮特里博物馆 · 塔尔罕衣",
+      "https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology/top-objects-petrie-museum/tarkhan-dress"
     ]
   ],
   "evidence": true,
   "reference": null,
   "caption": "原始资料与图版见下方出处。",
-  "material": "",
+  "material": "亚麻",
   "geography": [
     "出土地；墓室曾被扰动",
     "墓地代表点，2050号墓未单独定位"
   ],
   "evidenceType": "成衣与鞋履实物",
-  "country": "埃及"
+  "country": "埃及",
+  "egyptPeriod": "前王朝晚期",
+  "yearRange": [
+    -3482,
+    -3102
+  ],
+  "indexPlace": "埃及 · 塔尔罕",
+  "background": "衣料的碳十四测年早于或接近王朝开始。墓葬则属第一王朝，藏衣的亚麻布堆来自受过扰动的墓室。"
 }

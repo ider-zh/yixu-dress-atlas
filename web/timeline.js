@@ -32,6 +32,28 @@ const calendarStages = [
 // Broad chronology for orientation. Catalog dates are stored on the records.
 const historicalStageRanges = {
   "印度": indiaTimeline,
+  "埃及": {
+    "前王朝晚期": "约公元前 3500–3100 年",
+    "早王朝": "约公元前 3100–2686 年",
+    "古王国": "约公元前 2686–2181 年",
+    "第一中间期": "约公元前 2181–2025 年",
+    "中王国": "约公元前 2025–1700 年",
+    "第二中间期": "约公元前 1700–1550 年",
+    "新王国": "约公元前 1550–1069 年",
+    "第三中间期": "约公元前 1069–664 年",
+    "后期王朝": "约公元前 664–332 年",
+    "马其顿与托勒密时期": "公元前 332–30 年",
+    "罗马时期": "公元前 30 年至约公元 330 年",
+    "拜占庭时期": "约公元 330–641 年",
+    "拜占庭至伊斯兰早期": "跨期史料，约公元 4–9 世纪",
+    "伊斯兰早期": "约公元 641–969 年",
+    "法蒂玛时期": "公元 969–1171 年",
+    "阿尤布时期": "公元 1171–1250 年",
+    "马穆鲁克时期": "公元 1250–1517 年",
+    "奥斯曼时期": "公元 1517–1805 年",
+    "穆罕默德·阿里王朝": "公元 1805–1953 年",
+    "共和国时期": "公元 1953 年至今",
+  },
   "日本": {
     "绳文": "约公元前 13000–900 年",
     "弥生": "约公元前 900 年至公元 300 年",
@@ -92,12 +114,27 @@ const historicalStageRanges = {
     "大韩民国": "公元 1948 年至今",
   },
 };
+const chronologyNotes = {
+  "印度": "各地政权与服饰传统并行发展，分期可重叠。吠陀时期暂缺有实物或图像支持的穿着条目。",
+  "韩国": "收录朝鲜半岛及周边相关政权的服饰史料。各时期可并存，图录地点注明实际出土地或图像所涉地点。",
+  "中国": "分期为概略范围，部分朝代与历史时期并存。",
+  "日本": "分期为概略范围，考古时期可因地区而异。",
+  "埃及": "分期为概略范围，古代分期在不同年表中略有出入。时代标签依据馆藏定年或历史背景，跨期史料另有标注。",
+};
 const chronologySources = {
   "印度": [
     ["联合国教科文组织 · 多拉维拉遗址", "https://whc.unesco.org/en/list/1645/"],
     ["印度英迪拉·甘地国立开放大学 · 吠陀文化", "https://egyankosh.ac.in/bitstream/123456789/115655/3/Unit-3.pdf"],
     ["大都会艺术博物馆 · 南亚历史年表", "https://www.metmuseum.org/toah/chronology"],
     ["维多利亚与阿尔伯特博物馆 · 印度纺织品", "https://www.vam.ac.uk/articles/indian-textiles"],
+  ],
+  "埃及": [
+    ["伦敦大学学院古埃及年表", "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/index.html"],
+    ["芝加哥大学古埃及年表", "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oimp39.pdf"],
+    ["大都会艺术博物馆埃及年表", "https://www.metmuseum.org/toah/ht/06/afe.html"],
+    ["中世纪埃及年表", "https://www.metmuseum.org/toah/ht/07/afe.html"],
+    ["奥斯曼时期埃及年表", "https://www.metmuseum.org/toah/ht/09/afe.html"],
+    ["埃及旅游与文物部近代分期", "https://egymonuments.gov.eg/en/historical-periods/muhammad-ali-dynasty-khedival-period/"],
   ],
   "日本": [
     ["日本博历史分期", "https://japanculturalexpo.ntj.jac.go.jp/en/article/feature/202509_index/"],
@@ -132,6 +169,7 @@ function timelineStage(item, country) {
   if (country === "日本") return item.japanPeriod;
   if (country === "韩国") return item.koreaPeriod;
   if (country === "印度") return item.indiaPeriod;
+  if (country === "埃及") return item.egyptPeriod;
   return calendarStages.find(([, from, to]) => item.date >= from && item.date <= to)?.[0];
 }
 

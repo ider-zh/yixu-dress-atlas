@@ -1,0 +1,44 @@
+{
+  "id": "egypt-ottoman-coptic-scribe",
+  "title": "《埃及志》版画中的科普特书吏长袍",
+  "date": 1798,
+  "yearRange": [
+    1798,
+    1801
+  ],
+  "when": "约公元 1798–1801 年（记录场景，版画后刊）",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "奥斯曼时期",
+  "indexPlace": "埃及 · 开罗",
+  "place": "埃及开罗 · 服饰资料采录与人物所绘地点",
+  "group": [
+    "男性",
+    "书吏",
+    "科普特人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "长袍",
+    "叠穿",
+    "缠头"
+  ],
+  "evidence": true,
+  "evidenceType": "服饰铜版画",
+  "short": "取图版 K 下排第 28 号、标作「科普特书吏」的男子。图中可辨缠头、及踝衣摆、敞开的外袍与腰间系束。",
+  "background": "法国远征时期采录的开罗服饰资料后来收入《埃及志》。图版 K 以编号并列不同职业和社会身份的穿着。",
+  "caveat": "铜版画记录的是出版者选择的服装形象。配色参考馆方对当时城市科普特男性深色缠头的说明，内层、织物与鞋履为推定。",
+  "sources": [
+    [
+      "《埃及志》近代卷 II · 图版 K 第 28 号",
+      "https://nypl.getarchive.net/media/costumes-et-portraits-12411-costumes-militaires-3-janissaire-58-beys-717-mamlouks-9d0c7e"
+    ],
+    [
+      "田纳西大学麦克朗博物馆 · 《埃及志》服饰图版 K",
+      "https://mcclungmuseum.utk.edu/wp-content/uploads/sites/78/2020/09/NapoleonEgyptomainia.pdf"
+    ]
+  ],
+  "reference": "images/egypt-ottoman-coptic-scribe-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《埃及志》图版 K · 纽约公共图书馆藏图 · 公有领域 · 裁取第 28 号人物"
+}

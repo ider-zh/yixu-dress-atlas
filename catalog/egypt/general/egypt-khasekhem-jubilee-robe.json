@@ -1,0 +1,41 @@
+{
+  "id": "egypt-khasekhem-jubilee-robe",
+  "title": "哈塞赫姆王的厚领礼袍",
+  "date": -2700,
+  "yearRange": [
+    -2700,
+    -2686
+  ],
+  "when": "第二王朝末，约公元前 2700–2686 年",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "早王朝",
+  "indexPlace": "埃及 · 希拉孔波利斯",
+  "place": "埃及希拉孔波利斯（奈肯）荷鲁斯神庙 · 雕像出土地",
+  "group": [
+    "男性",
+    "王室"
+  ],
+  "era": "古埃及",
+  "tags": [
+    "礼服",
+    "围裹",
+    "王冠"
+  ],
+  "evidence": true,
+  "evidenceType": "出土王室坐像",
+  "short": "坐像上的国王戴上埃及白冠，紧裹长袍，厚领绕颈，长袍在胸前交叠，覆盖腿部。",
+  "background": "阿什莫林博物馆藏石灰岩坐像是希拉孔波利斯神庙藏坑中发现的两件同类作品之一。馆方研究将长袍与庆祝王权更新的塞德节礼袍作类比。",
+  "caveat": "礼袍用途依据造型类比。石灰岩提供围裹外形，复原的亚麻、浅色及领部做法均为推定。",
+  "sources": [
+    [
+      "阿什莫林博物馆策展人 Liam McNamara · AN1896–1908 E.517",
+      "https://www.academia.edu/102584647/Ashmolean_object_in_focus_limestone_statue_of_King_Khasekhem"
+    ],
+    [
+      "格伦凯恩博物馆 · 王像及白冠，图4",
+      "https://www.glencairnmuseum.org/newsletter/2024/7/9/sculpting-the-afterlife-a-ka-statue-at-glencairn-museum"
+    ]
+  ],
+  "reference": null
+}

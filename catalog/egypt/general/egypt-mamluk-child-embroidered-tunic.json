@@ -1,0 +1,36 @@
+{
+  "id": "egypt-mamluk-child-embroidered-tunic",
+  "title": "马穆鲁克时期的 Y 纹童罩衫",
+  "date": 1345,
+  "yearRange": [
+    1345,
+    1435
+  ],
+  "when": "公元 1390 ± 45 年（馆方所列放射性碳测年）",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "马穆鲁克时期",
+  "indexPlace": "埃及 · 福斯塔特（可能）",
+  "place": "埃及 · 馆方将福斯塔特列为可能的发现地",
+  "group": [
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "亚麻",
+    "罩衫",
+    "刺绣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "short": "宽袖、开缝领口、拼接衣片。深棕色丝线绣成成排的细小 Y 纹，领缘的绣线下收成小菱形。",
+  "background": "阿什莫林博物馆把 EA1984.353 编目为童装。其窄幅布料缝接工艺与较早整幅织成的罩衫不同，也能看出刺绣图案如何配合不同衣片排布。",
+  "caveat": "童装判定依据尺寸，年龄、性别、确切地点与穿衣场合未详。演示所见打底衣和衣长落点为推定。",
+  "sources": [
+    [
+      "阿什莫林博物馆 · EA1984.353",
+      "https://jameelcentre.ashmolean.org/collection/7/1252/1253/all/per_page/25/offset/0/sort_by/seqn./object/10780"
+    ]
+  ],
+  "reference": null
+}

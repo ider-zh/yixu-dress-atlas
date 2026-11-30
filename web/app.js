@@ -11,7 +11,7 @@ const views={
  time:{title:"服饰时间线",label:"国家与地区",hint:"从国家或地区进入，再沿时间线查找有史料的穿着。",choices:["全部时期",chinaChapter,frontierChapter,japanChapter,"区域史前","古埃及","近现代","公元前证据","工业革命前"]},
  region:{title:"地区地图",label:"地域与交流",hint:"选择区域，查看服装的制作、穿用、设计或出土记录。地图标记代表区域入口。",choices:["全部地区",...markers.map(([region])=>region)]},
  design:{title:"设计索引",label:"设计与穿着",hint:"从一件衣服的用途、轮廓或结构开始。没有特定年代和地区的穿搭也可在这里找到。",choices:["全部设计","当代穿搭","海滨","通勤","户外","围裹","裙装","皮革","图案","结构","考古与馆藏证据","历史图画","历史照片","出土衣物","馆藏成衣","俑像与雕刻","民族服饰"]}};
-const notes={[japanChapter]:"按时期浏览日本列岛的穿着。年代和地点以出土、制作或图像记录为依据。",[chinaChapter]:"朝代和地区可组合筛选。地区按今天的地理位置归类，地点的性质见条目详情。",[frontierChapter]:"从出土衣物、历史图像和馆藏成衣浏览各地的穿着。地区按今天的地理位置索引。","区域史前":"本章包含阿尔卑斯铜石并用时代、丹麦青铜时代和奥地利铁器时代的个案。各地年代独立。","古埃及":"本章从新王国时期开始。男性与女性可对照同一件雕像，儿童服饰则有实际保存下来的亚麻衣物。","近现代":"这一章并列不同地区有年代可考的作品、设计交流与穿着风格。","当代穿搭":"衣绪原创搭配示例。按场景与结构浏览，适合与后续接入的衣橱期数并列。"};
+const notes={[japanChapter]:"按时期浏览日本列岛的穿着。年代和地点以出土、制作或图像记录为依据。",[chinaChapter]:"朝代和地区可组合筛选。地区按今天的地理位置归类，地点的性质见条目详情。",[frontierChapter]:"从出土衣物、历史图像和馆藏成衣浏览各地的穿着。地区按今天的地理位置索引。","区域史前":"本章包含阿尔卑斯铜石并用时代、丹麦青铜时代和奥地利铁器时代的个案。各地年代独立。","古埃及":"按埃及历史分期浏览成衣、雕像、壁画和档案照片。各件史料的年代与地点见详情。","近现代":"这一章并列不同地区有年代可考的作品、设计交流与穿着风格。","当代穿搭":"衣绪原创搭配示例。按场景与结构浏览，适合与后续接入的衣橱期数并列。"};
 const detail=$("#detail");
 const state = {
   view: "time", selection: "全部时期", country: "", period: "",
@@ -50,7 +50,7 @@ function getItems(){
  if (view === "region" && selection !== defaultChoice(view) && i.region !== selection) return false;
  if (view === "design" && selection !== defaultChoice(view) &&
      !(selection === "当代穿搭" ? i.date === null : i.tags.includes(selection))) return false;
- const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",i.koreaPeriod,i.indiaPeriod,i.indiaRegion,i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.group,...i.tags,i.id].join(" ").toLowerCase();
+ const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",i.koreaPeriod,i.indiaPeriod,i.indiaRegion,i.egyptPeriod,i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.group,...i.tags,i.id].join(" ").toLowerCase();
  return (who==="全部人群"||i.group.includes(who))&&terms.every(term=>{
    const year=/^(公元前?)?([0-9]{1,4})(年)?$/.exec(term);
    if (!year || !i.yearRange || (!year[1] && !year[3] && year[2].length<3)) return searchable.includes(term);
@@ -88,7 +88,7 @@ function cardFor(item) {
   }, {once: true});
   thumb.append(image, label);
   const copy = make("div", "card-copy");
-  copy.append(make("small", "", [item.dynasty || item.japanPeriod || item.koreaPeriod || item.indiaPeriod, item.when, item.indexPlace || item.place].filter(Boolean).join(" · ")), make("h3", "", item.title), make("p", "", item.short));
+  copy.append(make("small", "", [item.dynasty || item.japanPeriod || item.koreaPeriod || item.indiaPeriod || item.egyptPeriod, item.when, item.indexPlace || item.place].filter(Boolean).join(" · ")), make("h3", "", item.title), make("p", "", item.short));
   button.append(thumb, copy);
   article.append(button);
   return article;
@@ -167,6 +167,7 @@ function timelineStageOrder() {
   if (inIndiaTimeline()) return indiaPeriodOptions;
   if (inChineseCatalog()) return dynastyOptions;
   if (state.country === "韩国") return Object.keys(historicalStageRanges["韩国"]);
+  if (state.country === "埃及") return Object.keys(historicalStageRanges["埃及"]);
   return calendarStages.map(([period]) => period);
 }
 
@@ -228,12 +229,7 @@ function timelineOptions(stages) {
   note.hidden = !sources;
   if (sources && note.dataset.country !== state.country) {
     note.dataset.country = state.country;
-    const scopeNotes = {
-      "日本": "分期为概略范围，考古时期可因地区而异。",
-      "印度": "各地政权与服饰传统并行发展，分期可重叠。吠陀时期暂缺有实物或图像支持的穿着条目。",
-      "韩国": "收录朝鲜半岛及周边相关政权的服饰史料。各时期可并存，图录地点注明实际出土地或图像所涉地点。",
-    };
-    note.textContent = scopeNotes[state.country] || "分期为概略范围，部分朝代与历史时期并存。";
+    note.textContent = chronologyNotes[state.country];
     for (const [label, url] of sources) {
       const link = make("a", "", label + " ↗");
       link.href = url;
@@ -368,7 +364,7 @@ function render() {
 function openDetail(id){
  const i=catalog.find(x=>x.id===id);if(!i)return;
  const wrap=$("#detail-body");wrap.replaceChildren();const h=make("h2","",i.title);h.id="dtitle";
- wrap.append(make("span","eyebrow",(i.dynasty || i.japanPeriod || i.koreaPeriod || i.indiaPeriod || i.era)+"　／　"+i.when),h);
+ wrap.append(make("span","eyebrow",(i.dynasty || i.japanPeriod || i.koreaPeriod || i.indiaPeriod || i.egyptPeriod || i.era)+"　／　"+i.when),h);
  const generated = window.wornNotes?.[id] || {};
  const comparison = make("div", "image-comparison");
  const caption = i.evidence
@@ -501,7 +497,7 @@ if (Object.hasOwn(views, params.get("view"))) state.view = params.get("view");
 const section = params.get("section");
 state.selection = views[state.view].choices.includes(section) ? section : defaultChoice(state.view);
 if (state.view === "time") {
-  const legacyCountries = {[chinaChapter]: "中国", [frontierChapter]: "中国", [japanChapter]: "日本"};
+  const legacyCountries = {[chinaChapter]: "中国", [frontierChapter]: "中国", [japanChapter]: "日本", "古埃及": "埃及"};
   state.country = placeNames.includes(params.get("country")) ? params.get("country") : (Object.hasOwn(legacyCountries, section) ? legacyCountries[section] : "");
   if (inChineseCatalog() && chinaRegions.includes(params.get("chinaRegion"))) state.chinaRegion = params.get("chinaRegion");
   if (inJapanChapter() && japanAreas.includes(params.get("japanRegion"))) state.japanArea = params.get("japanRegion");

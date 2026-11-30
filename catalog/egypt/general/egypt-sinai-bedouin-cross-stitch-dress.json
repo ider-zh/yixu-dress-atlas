@@ -1,0 +1,41 @@
+{
+  "id": "egypt-sinai-bedouin-cross-stitch-dress",
+  "title": "北西奈贝都因妇女的红绣长衣",
+  "date": 1960,
+  "yearRange": [
+    1960,
+    1969
+  ],
+  "when": "公元 1960 年代",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "共和国时期",
+  "indexPlace": "埃及 · 北西奈",
+  "place": "埃及北西奈 · 馆方所记服饰来源地区",
+  "group": [
+    "女性",
+    "贝都因人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "长衣",
+    "十字绣",
+    "刺绣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "short": "黑色长衣呈平展宽袖的 T 形，红橙色几何绣纹集中在胸前、袖面、下侧和下摆，前身中央保留大块素黑。",
+  "background": "莱顿纺织研究中心把 TRC 2013.0297 收录在北西奈贝都因服饰中。馆方展览指出这类衣饰在不同部落、地点和年代之间存在区别。",
+  "caveat": "具体穿者、部落及衣物使用场合未详。图中头巾、内搭、衣长落点和鞋履为演示推定。",
+  "sources": [
+    [
+      "莱顿纺织研究中心 · TRC 2013.0297",
+      "https://trc-leiden.nl/collection/?trc=&zoek=TRC+2013.0297&cat=&subcat=&g=&s=24&f=0&id=7908"
+    ],
+    [
+      "莱顿纺织研究中心 · 贝都因服饰展及实物照片",
+      "https://trc-leiden.nl/trc-digital-exhibition/index.php/from-kaftan-to-kippa/item/55-04-the-bedouin"
+    ]
+  ],
+  "reference": null
+}
