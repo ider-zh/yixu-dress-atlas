@@ -1,0 +1,51 @@
+{
+  "id": "india-sarnath-gupta-buddha-robe",
+  "title": "鹿野苑笈多立佛的贴身薄袍",
+  "era": "工业革命前",
+  "date": 450,
+  "yearRange": [
+    400,
+    499
+  ],
+  "when": "约公元 5 世纪（馆藏断代）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度北部",
+  "indiaPeriod": "笈多及同时期诸王国",
+  "indexPlace": "印度 · 北方邦 · 鹿野苑",
+  "place": "北方邦鹿野苑（来源地），加尔各答印度博物馆藏",
+  "group": [
+    "男性"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "俑像与雕刻",
+    "围裹"
+  ],
+  "evidence": true,
+  "evidenceType": "砂岩雕像",
+  "short": "立佛左手捏住衣缘，袍服贴合躯干，以薄衣轮廓和少量衣缘线显出身体形态。",
+  "background": "印度博物馆将贴体薄衣列为笈多时期鹿野苑造像的特点。它可与安得拉深褶石像比较佛衣在雕刻中的两种表现方式。",
+  "caveat": "石雕只能表现视觉效果。复原以不透肤织物表现贴体轮廓，衣色、材质与隐蔽处的叠层均为演示选择。",
+  "sources": [
+    [
+      "加尔各答印度博物馆 · S/14",
+      "https://museumsofindia.gov.in/repository/record/im_kol-S-14-10408"
+    ],
+    [
+      "大都会艺术博物馆 · 佛教与佛教艺术",
+      "https://www.metmuseum.org/essays/buddhism-and-buddhist-art"
+    ],
+    [
+      "Biswarup Ganguly · 鹿野苑立佛全身照",
+      "https://commons.wikimedia.org/wiki/File:Buddha_-_Sandstone_-_ca_5th_Century_CE_-_Gupta_Period_-_Sarnath_-_ACCN_S_16-A25085_-_Indian_Museum_-_Kolkata_2016-03-06_1492.JPG"
+    ],
+    [
+      "照片许可 · CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ]
+  ],
+  "reference": "images/india-sarnath-gupta-buddha-robe-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "加尔各答印度博物馆藏鹿野苑立佛。Biswarup Ganguly 摄，CC BY 3.0，保留来源画面并转换为 WebP。"
+}

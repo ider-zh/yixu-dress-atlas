@@ -149,3 +149,29 @@ test("Population terms are searchable within selected country and period", () =>
   const reiwa = load("?view=time&country=日本&period=令和&q=配送员");
   assert(reiwa.evaluate("getItems().some(item => item.id === 'jp-reiwa-yamato-delivery-uniform-2020')"));
 });
+
+test("India's historical stages and regional links expose every Indian record", () => {
+  const india = load("?view=time&country=印度");
+  assert.equal(india.node("#india-region-filter").hidden, false);
+  assert.equal(india.node("#japan-area-filter").hidden, true);
+  assert(india.evaluate('getItems().every(item => indiaPeriodOptions.includes(item.indiaPeriod) && indiaRegionsOrder.includes(item.indiaRegion))'));
+  assert.equal(india.node("#results").children.flatMap(section => section.children[1].children).length,
+    india.evaluate("getItems().length"));
+  assert.equal(india.node("#results").children.length, india.evaluate("new Set(getItems().map(item => item.indiaPeriod)).size"));
+  assert.equal(india.node("#period-note").hidden, false);
+
+  const northeast = load("?view=time&country=印度&indiaRegion=印度东北部&period=殖民扩张与英属印度#india-nagaland-khiamniungan-shawl");
+  assert.equal(northeast.evaluate("getItems().map(item => item.id).join()"), "india-nagaland-khiamniungan-shawl");
+  assert.equal(northeast.node("#detail").open, true);
+  assert(northeast.node("#detail-body").children.some(element => element.textContent === "资料出处"));
+  northeast.node("#india-region").onchange({target:{value:"印度西部"}});
+  assert.equal(northeast.writtenUrl().searchParams.get("indiaRegion"), "印度西部");
+  assert.equal(northeast.writtenUrl().searchParams.get("period"), "殖民扩张与英属印度");
+  northeast.evaluate('setCountry("日本")');
+  assert.equal(northeast.node("#india-region-filter").hidden, true);
+  assert.equal(northeast.writtenUrl().searchParams.has("indiaRegion"), false);
+
+  const legacy = load("?view=time&country=印度&period=1501–1799 年#shah-jahan-jama");
+  assert.equal(legacy.evaluate("state.period"), "莫卧儿及同时期地方政权");
+  assert.equal(legacy.node("#detail").open, true);
+});

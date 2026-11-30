@@ -1,0 +1,45 @@
+{
+  "id": "india-gandhi-salt-march-dhoti",
+  "title": "食盐进军中甘地的白披巾与 dhoti 围裤",
+  "era": "近现代",
+  "date": 1930,
+  "yearRange": [
+    1930,
+    1930
+  ],
+  "when": "1930 年（食盐进军照片）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度西部",
+  "indiaPeriod": "殖民扩张与英属印度",
+  "indexPlace": "印度 · 古吉拉特邦 · 食盐进军沿线",
+  "place": "古吉拉特邦食盐进军沿线（拍摄事件，具体路段未载）",
+  "group": [
+    "男性"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "历史照片",
+    "围裹"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "short": "照片中央行进中的甘地以白披巾裹肩，腰下为露小腿的白色 dhoti 围裤。他戴眼镜，手杖触地。",
+  "background": "1930 年，甘地从萨巴尔马蒂出发步行至丹迪，以抗议英属印度的盐法。推广手纺手织布 khadi 是他倡导自给与抵抗的做法之一。",
+  "caveat": "照片可辨色值、叠穿关系和围裤轮廓。织物纤维、隐蔽处系结及演示所用鞋款属推定。演示用虚拟模特并保留单色效果。",
+  "sources": [
+    [
+      "甘地食盐进军照片 · 公开档案影印",
+      "https://commons.wikimedia.org/wiki/File:Marche_sel.jpg"
+    ],
+    [
+      "印度国家教育研究与培训委员会 · 食盐进军",
+      "https://bhuvan-app1.nrsc.gov.in/moe_ncert/help/Dandi_march.pdf"
+    ],
+    [
+      "维多利亚与阿尔伯特博物馆 · 印度纺织品与 khadi",
+      "https://www.vam.ac.uk/articles/indian-textiles"
+    ]
+  ],
+  "reference": null
+}

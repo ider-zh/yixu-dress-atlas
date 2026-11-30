@@ -1,0 +1,40 @@
+{
+  "id": "india-dholavira-shell-bangle",
+  "title": "多拉维拉的贝壳腕镯残片",
+  "era": "公元前证据",
+  "date": -2400,
+  "yearRange": [
+    -3000,
+    -1500
+  ],
+  "when": "公元前 3 千纪至前 2 千纪中叶（遗址活动年代）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度西部",
+  "indiaPeriod": "印度河文明",
+  "indexPlace": "印度 · 古吉拉特邦 · 卡奇",
+  "place": "古吉拉特邦卡奇，多拉维拉遗址（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "出土饰物"
+  ],
+  "evidence": true,
+  "evidenceType": "出土饰物",
+  "short": "贝壳镯残片呈圆弧，表面细致，截面呈一侧凹、一侧凸。",
+  "background": "多拉维拉位于卡奇盐沼中的卡迪尔岛。贝壳、石料等原料见于当地遗址，饰物是认识该城穿戴习惯的实物线索。",
+  "caveat": "登记定为哈拉帕文化，本条以遗址活动年代索引。仅存残片，完整直径、实际穿者与衣装未知。演示图补成一只腕镯，底布仅用于衬托。",
+  "sources": [
+    [
+      "印度国家古迹与文物名录 · 贝壳腕镯残片",
+      "https://nmma.nic.in/nmma/antiqDetail.do?mat=100&refId=703494"
+    ],
+    [
+      "联合国教科文组织 · 多拉维拉遗址",
+      "https://whc.unesco.org/en/list/1645/"
+    ]
+  ],
+  "reference": null
+}

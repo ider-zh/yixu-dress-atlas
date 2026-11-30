@@ -1,0 +1,39 @@
+{
+  "id": "india-andhra-ikshvaku-buddha-robe",
+  "title": "安得拉伊克什瓦库时期佛像的深褶袍",
+  "era": "工业革命前",
+  "date": 200,
+  "yearRange": [
+    200,
+    299
+  ],
+  "when": "公元 3 世纪（馆藏断代）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度南部",
+  "indiaPeriod": "贵霜与南部早期王国",
+  "indexPlace": "印度 · 安得拉邦",
+  "place": "安得拉邦（馆藏归属，具体出土地未载）",
+  "group": [
+    "男性"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "俑像与雕刻",
+    "围裹"
+  ],
+  "evidence": true,
+  "evidenceType": "石灰岩雕像",
+  "short": "袍布贴着腿和髋部斜过躯干。深刻的密褶从抬起的手臂一侧垂至脚踝。",
+  "background": "大都会艺术博物馆将这尊立像归于南部伊克什瓦库时期。塑像用密褶和垂边表现袍布的重量、走向与包覆方式。",
+  "caveat": "纹路来自石雕。图中赭色、厚薄和局部叠层为复原选择，所示穿法限于这一佛像造型。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 2016.700",
+      "https://www.metmuseum.org/art/collection/search/38237"
+    ]
+  ],
+  "reference": "images/india-andhra-ikshvaku-buddha-robe-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆藏 2016.700。馆方标注公有领域，整件转 WebP。"
+}
