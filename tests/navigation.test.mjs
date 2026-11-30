@@ -239,3 +239,27 @@ test("Denmark groups every record by local period and keeps regional and age lin
   assert.equal(elder.writtenUrl().searchParams.has("denmarkRegion"), false);
   assert.equal(load("?view=time&country=丹麦&period=公元前#egtved").evaluate("state.period"), "青铜时代");
 });
+
+test("Sweden exposes its full chronology and combines region, period and age filters", () => {
+  const sweden = load("?view=time&country=瑞典");
+  const stops = sweden.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(button => button.dataset.period),
+    Array.from(sweden.evaluate('Object.keys(historicalStageRanges["瑞典"])')));
+  const records = sweden.evaluate("getItems()");
+  assert(records.every(item => item.swedenRegion && item.swedenPeriod && item.sources.length));
+  assert(sweden.node("#featured-places").children.some(button => button.dataset.country === "瑞典"));
+  assert(sweden.node("#period-note").children.some(link => link.href.includes("riksdagen.se")));
+
+  const child = load("?view=time&country=瑞典&swedenRegion=乌普兰&period=维京时代&who=儿童#se-birka-child-bj463");
+  assert.equal(child.evaluate("getItems().map(item => item.id).join()"), "se-birka-child-bj463");
+  assert(child.node("#detail").open);
+  assert.equal(child.node("#sweden-region-filter").hidden, false);
+  child.node("#sweden-region").onchange({target: {value: "达拉纳"}});
+  assert.equal(child.writtenUrl().searchParams.get("swedenRegion"), "达拉纳");
+  assert.equal(child.writtenUrl().searchParams.has("period"), false);
+  assert(child.node("#period-rail").children.find(button => button.dataset.period === "青铜时代").disabled);
+  child.evaluate('setCountry("丹麦")');
+  assert.equal(child.node("#sweden-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("swedenRegion"), false);
+  assert.equal(load("?view=time&country=瑞典&period=1001–1500 年#bocksten-wool-outfit").evaluate("state.period"), "中世纪");
+});

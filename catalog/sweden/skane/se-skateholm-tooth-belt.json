@@ -1,0 +1,45 @@
+{
+  "id": "se-skateholm-tooth-belt",
+  "title": "斯卡特霍尔姆 II 女子墓的鹿牙腰饰",
+  "date": -5000,
+  "yearRange": [
+    -5200,
+    -4800
+  ],
+  "when": "约公元前 5200–4800 年（墓地校正年代范围）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "石器时代",
+  "swedenRegion": "斯科讷",
+  "era": "公元前证据",
+  "indexPlace": "瑞典 · 特雷勒堡 · 斯卡特霍尔姆",
+  "place": "今斯科讷省特雷勒堡市斯卡特霍尔姆 II 墓地（第 VIII 号墓出土地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬穿孔兽牙",
+  "tags": [
+    "考古与馆藏证据"
+  ],
+  "short": "第 VIII 号墓的女子髋部出土逾百枚穿孔马鹿牙珠，集中分布支持腰饰的解释。",
+  "background": "斯卡特霍尔姆的中石器时代墓葬留下了可辨认位置的衣饰。第 VIII 号墓的马鹿牙珠至少来自 27 只鹿，其他墓葬也有头部的牙珠装饰。",
+  "caveat": "原有束带及衣身未保存。图中只示意髋部位置，简化了牙珠数量。皮革、剪裁、缀法和排列密度为推定。",
+  "sources": [
+    [
+      "原始考古研究 · Larsson 与 Price 2022，第 57 页图 2",
+      "https://d-nb.info/1262944198/34#page=3"
+    ],
+    [
+      "隆德大学 · Lars Larsson 墓葬服饰装饰研究",
+      "https://www.lu.se/publikation/6ab11817-9d42-44fa-986a-8f5fce00fcb1"
+    ],
+    [
+      "参考图许可 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/se-skateholm-tooth-belt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "斯卡特霍尔姆 II 第 VIII 号墓髋部鹿牙珠。照片 Lars Larsson，载 Larsson 与 Price《Animal Teeth and Mesolithic Society》（2022），第 57 页图 2，CC BY 4.0。自论文提取并缩放。"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "se-dalarna-mora-woman",
+  "title": "莫拉女子的格纹头巾和绿围裙",
+  "date": 1800,
+  "yearRange": [
+    1750,
+    1850
+  ],
+  "when": "约公元 1750–1850 年（馆藏图像断代）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "自由时代与古斯塔夫时代",
+  "swedenRegion": "达拉纳",
+  "era": "工业革命前",
+  "indexPlace": "瑞典 · 莫拉",
+  "place": "今达拉纳省莫拉（所绘服饰所属地域）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏水彩服饰全身图",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "格子头巾 trasu、白上衣 waittråjö、黑裙、绿色围裙 magd，搭配长袜和鞋。",
+  "background": "北欧博物馆记录的莫拉服饰图用色和图注直接辨认各件衣物。配色属于这张图所示组合。",
+  "caveat": "图像断代跨越 1809 年，代表年取约 1800 年。围裙系法、织物纤维及背面结构为推定。",
+  "sources": [
+    [
+      "北欧博物馆馆藏图像 · 莫拉女性服饰（DigitaltMuseum 公开镜像）",
+      "https://picryl.com/media/akvarellerad-handteckning-kvinnodrakt-fran-mora-dalarna-kvinnan-bar-en-rutig-80e65f"
+    ]
+  ],
+  "reference": null
+}

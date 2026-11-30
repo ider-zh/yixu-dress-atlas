@@ -1,0 +1,46 @@
+{
+  "id": "se-stockholm-vasaship-red-cap",
+  "title": "瓦萨号沉船所见女性红帽",
+  "date": 1628,
+  "yearRange": [
+    1628,
+    1628
+  ],
+  "when": "公元 1628 年（沉船年代）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "大国时代",
+  "swedenRegion": "斯德哥尔摩",
+  "era": "工业革命前",
+  "indexPlace": "瑞典 · 斯德哥尔摩 · 瓦萨号沉船",
+  "place": "斯德哥尔摩港瓦萨号沉船（出水地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "沉船纺织物与博物馆复原展",
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "short": "瓦萨博物馆的女性复原像戴向后倾的高红软帽，前沿露出浅色布边，下方搭白色系带衣领。",
+  "background": "瓦萨号于 1628 年在首航中沉没。沉船保存了不同乘船者的鞋履及衣物残片，馆方以出水材料和研究复原了若干乘船者形象。",
+  "caveat": "帽形与衣领参考博物馆依据研究制作的展陈复原。AI 图呈现同一局部，帽身色调、衣料细节和人物形象为演示。展陈照片拍摄的是现代复原像。",
+  "sources": [
+    [
+      "瓦萨博物馆 · 《生与死》展览及图像",
+      "https://www.vasamuseet.se/en/visit/exhibitions/in-life-and-death"
+    ],
+    [
+      "瓦萨博物馆 · 船上衣物研究",
+      "https://www.vasamuseet.se/utforska/forskning/draktforskning"
+    ],
+    [
+      "瓦萨博物馆 · 明示图像授权的瑞典语展览页",
+      "https://www.vasamuseet.se/besok/utstallningar/i-liv-och-dod"
+    ]
+  ],
+  "reference": "images/se-stockholm-vasaship-red-cap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "瓦萨博物馆《生与死》展陈复原像，左侧为红帽人物。Lovisa Brämming／Vasamuseet／SMTM，馆方标为 CC BY。已缩放。"
+}

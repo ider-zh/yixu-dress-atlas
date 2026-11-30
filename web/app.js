@@ -15,10 +15,11 @@ const notes={[japanChapter]:"按时期浏览日本列岛的穿着。年代和地
 const detail=$("#detail");
 const state = {
   view: "time", selection: "全部时期", country: "", period: "",
-  chinaRegion: "", japanArea: "", indiaRegion: "", denmarkRegion: "", who: "全部人群", q: "",
+  chinaRegion: "", japanArea: "", indiaRegion: "", denmarkRegion: "", swedenRegion: "", who: "全部人群", q: "",
 };
 const inJapanChapter = () => state.view === "time" && state.country === "日本";
 const inDenmarkTimeline = () => state.view === "time" && state.country === "丹麦";
+const inSwedenTimeline = () => state.view === "time" && state.country === "瑞典";
 const inIndiaTimeline = () => state.view === "time" && state.country === "印度";
 const inChineseCatalog = () => state.view === "time" && state.country === "中国";
 const inFrontierChapter = () => inChineseCatalog() && state.selection === frontierChapter;
@@ -37,6 +38,7 @@ function matchesTimelinePlace(item) {
   if (inChineseCatalog() && state.chinaRegion && item.chinaRegion !== state.chinaRegion) return false;
   if (inJapanChapter() && state.japanArea && japanArea(item) !== state.japanArea) return false;
   if (inDenmarkTimeline() && state.denmarkRegion && item.denmarkRegion !== state.denmarkRegion) return false;
+  if (inSwedenTimeline() && state.swedenRegion && item.swedenRegion !== state.swedenRegion) return false;
   if (inIndiaTimeline() && state.indiaRegion && item.indiaRegion !== state.indiaRegion) return false;
   return state.selection === defaultChoice("time") ||
     [chinaChapter, japanChapter, frontierChapter].includes(state.selection) ||
@@ -52,7 +54,7 @@ function getItems(){
  if (view === "region" && selection !== defaultChoice(view) && i.region !== selection) return false;
  if (view === "design" && selection !== defaultChoice(view) &&
      !(selection === "当代穿搭" ? i.date === null : i.tags.includes(selection))) return false;
- const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",catalogPeriod(i),i.indiaRegion,i.denmarkRegion,i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.group,...i.tags,i.id].join(" ").toLowerCase();
+ const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",catalogPeriod(i),i.indiaRegion,i.denmarkRegion,i.swedenRegion,i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.group,...i.tags,i.id].join(" ").toLowerCase();
  return (who==="全部人群"||i.group.includes(who))&&terms.every(term=>{
    const year=/^(公元前?)?([0-9]{1,4})(年)?$/.exec(term);
    if (!year || !i.yearRange || (!year[1] && !year[3] && year[2].length<3)) return searchable.includes(term);
@@ -121,7 +123,7 @@ function setChoice(choice) {
 
 function setCountry(country) {
   if (country === state.country && state.selection === defaultChoice("time")) return;
-  Object.assign(state, {country, selection: defaultChoice("time"), period: "", chinaRegion: "", japanArea: "", indiaRegion: "", denmarkRegion: ""});
+  Object.assign(state, {country, selection: defaultChoice("time"), period: "", chinaRegion: "", japanArea: "", indiaRegion: "", denmarkRegion: "", swedenRegion: ""});
   sync();
   render();
 }
@@ -129,7 +131,7 @@ function setCountry(country) {
 function pickView(view) {
   Object.assign(state, {
     view, selection: defaultChoice(view), country: "", period: "",
-    chinaRegion: "", japanArea: "", indiaRegion: "", denmarkRegion: "", who: "全部人群", q: "",
+    chinaRegion: "", japanArea: "", indiaRegion: "", denmarkRegion: "", swedenRegion: "", who: "全部人群", q: "",
   });
   sync();
   render();
@@ -148,6 +150,7 @@ function sync() {
   if (inChineseCatalog() && state.chinaRegion) url.searchParams.set("chinaRegion", state.chinaRegion);
   if (inJapanChapter() && state.japanArea) url.searchParams.set("japanRegion", state.japanArea);
   if (inDenmarkTimeline() && state.denmarkRegion) url.searchParams.set("denmarkRegion", state.denmarkRegion);
+  if (inSwedenTimeline() && state.swedenRegion) url.searchParams.set("swedenRegion", state.swedenRegion);
   if (inIndiaTimeline() && state.indiaRegion) url.searchParams.set("indiaRegion", state.indiaRegion);
   if (state.who !== "全部人群") url.searchParams.set("who", state.who);
   if (state.q) url.searchParams.set("q", state.q);
@@ -181,6 +184,8 @@ function timelineOptions(stages) {
   $("#japan-area").value = state.japanArea;
   $("#denmark-region-filter").hidden = !inDenmarkTimeline();
   $("#denmark-region").value = state.denmarkRegion;
+  $("#sweden-region-filter").hidden = !inSwedenTimeline();
+  $("#sweden-region").value = state.swedenRegion;
   $("#india-region-filter").hidden = !inIndiaTimeline();
   $("#india-region").value = state.indiaRegion;
   const frontier = $("#frontier-toggle");
@@ -195,7 +200,9 @@ function timelineOptions(stages) {
   const rail = $("#period-rail");
   const buttons = [
     ["", stages.reduce((total, [, entries]) => total + entries.length, 0)],
-    ...stages.map(([label, items]) => [label, items.length]),
+    ...(inSwedenTimeline()
+      ? timelineStageOrder().map(period => [period, stages.find(([stage]) => stage === period)?.[1].length ?? 0])
+      : stages.map(([label, items]) => [label, items.length])),
   ];
   const signature = JSON.stringify([state.country, buttons]);
   if (rail.dataset.periods !== signature) {
@@ -204,6 +211,7 @@ function timelineOptions(stages) {
       const button = make("button", "period-stop");
       button.type = "button";
       button.dataset.period = period;
+      button.disabled = Boolean(period && count === 0);
       const mark = make("span", "period-mark");
       mark.setAttribute("aria-hidden", "true");
       const years = historicalStageRange(state.country, period);
@@ -356,7 +364,7 @@ function render() {
     const empty = make("div", "no-results");
     const reset = make("button", "reset", "清除筛选");
     reset.onclick = () => {
-      Object.assign(state, {selection: defaultChoice(state.view), period: "", japanArea: "", chinaRegion: "", indiaRegion: "", denmarkRegion: "", q: "", who: "全部人群"});
+      Object.assign(state, {selection: defaultChoice(state.view), period: "", japanArea: "", chinaRegion: "", indiaRegion: "", denmarkRegion: "", swedenRegion: "", q: "", who: "全部人群"});
       sync();
       render();
     };
@@ -434,11 +442,14 @@ const japanAreas = japanAreasOrder.filter(region =>
   historicalItems.some(item => item.japanPeriod && japanArea(item) === region));
 const denmarkRegions = [...new Set(historicalItems.filter(item => item.country === "丹麦").map(item => item.denmarkRegion).filter(Boolean))]
   .sort((a, b) => a.localeCompare(b, "zh-CN"));
+const swedenRegions = [...new Set(historicalItems.filter(item => item.country === "瑞典").map(item => item.swedenRegion).filter(Boolean))]
+  .sort((a, b) => a.localeCompare(b, "zh-CN"));
 const indiaRegions = indiaRegionsOrder.filter(region => historicalItems.some(item => item.indiaRegion === region));
 addOptions($("#country"), placeNames);
 addOptions($("#china-region"), chinaRegions);
 addOptions($("#japan-area"), japanAreas);
 addOptions($("#denmark-region"), denmarkRegions);
+addOptions($("#sweden-region"), swedenRegions);
 addOptions($("#india-region"), indiaRegions);
 $("#featured-places").append(...featuredPlaces.map(([place, imageId]) => {
   const button = make("button", "place-card");
@@ -465,6 +476,10 @@ $("#japan-area").onchange = event => {
 };
 $("#denmark-region").onchange = event => {
   state.denmarkRegion = event.target.value;
+  updateLocationFilter();
+};
+$("#sweden-region").onchange = event => {
+  state.swedenRegion = event.target.value;
   updateLocationFilter();
 };
 $("#india-region").onchange = event => {
@@ -513,6 +528,7 @@ if (state.view === "time") {
   if (inChineseCatalog() && chinaRegions.includes(params.get("chinaRegion"))) state.chinaRegion = params.get("chinaRegion");
   if (inJapanChapter() && japanAreas.includes(params.get("japanRegion"))) state.japanArea = params.get("japanRegion");
   if (inDenmarkTimeline() && denmarkRegions.includes(params.get("denmarkRegion"))) state.denmarkRegion = params.get("denmarkRegion");
+  if (inSwedenTimeline() && swedenRegions.includes(params.get("swedenRegion"))) state.swedenRegion = params.get("swedenRegion");
   if (inIndiaTimeline() && indiaRegions.includes(params.get("indiaRegion"))) state.indiaRegion = params.get("indiaRegion");
   const legacyPeriod = inChineseCatalog() ? params.get("dynasty") : inJapanChapter() ? params.get("japanPeriod") : "";
   const period = params.get("period") || legacyPeriod;
@@ -521,6 +537,10 @@ if (state.view === "time") {
     availableStages().some(([stage]) => stage === "青铜时代")) {
     // Both Danish records reachable through the original BCE link are Bronze Age finds.
     state.period = "青铜时代";
+  }
+  else if (inSwedenTimeline() && period === "1001–1500 年" &&
+    availableStages().some(([stage]) => stage === "中世纪")) {
+    state.period = "中世纪";
   }
   else if (inIndiaTimeline() && period === "1501–1799 年" &&
     availableStages().some(([stage]) => stage === "莫卧儿及同时期地方政权")) {

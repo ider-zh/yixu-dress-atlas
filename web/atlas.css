@@ -64,7 +64,7 @@
 .hero-actions { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 20px; }
 .feature-link { border: 0; background: transparent; padding: 8px 0; text-decoration: underline; text-underline-offset: .26em; }
 #timeline-tools[hidden], #chapters[hidden], .timeline-options [hidden] { display: none; }
-.featured-places { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(8px, 1.8vw, 22px); }
+.featured-places { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: clamp(8px, 1.8vw, 22px); }
 .place-card {
   display: block; position: relative; width: 100%; min-height: 125px;
   padding: 0; overflow: hidden; isolation: isolate; color: #fffdf4;
@@ -135,7 +135,8 @@
 .period-years { grid-row: 3; color: #4a594d; font: 550 11px/1.35 var(--sans); font-variant-numeric: tabular-nums; }
 .period-count { grid-row: 4; color: #4a594d; font-size: 11px; white-space: nowrap; }
 .period-stop:not(:has(.period-years)) .period-count { grid-row: 3; }
-.period-stop:hover { background: #e7e9df; }
+.period-stop:not(:disabled):hover { background: #e7e9df; }
+.period-stop:disabled { opacity: .62; cursor: default; }
 .period-stop[aria-pressed="true"] {
   background: #dfe8db; box-shadow: inset 0 -2px #546e59;
 }
@@ -161,7 +162,7 @@
   .period-rail { scroll-behavior: auto; }
 }
 @media (max-width: 960px) {
-  .featured-places { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .featured-places { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
   .featured-places { grid-template-columns: repeat(2, minmax(0, 1fr)); }

@@ -1,0 +1,42 @@
+{
+  "id": "se-vastergotland-gerum-cloak",
+  "title": "盖鲁姆椭圆羊毛披衣",
+  "date": -230,
+  "yearRange": [
+    -360,
+    -100
+  ],
+  "when": "约公元前 360–100 年（馆方研究断代）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "铁器时代前段",
+  "swedenRegion": "西约特兰",
+  "era": "公元前证据",
+  "indexPlace": "瑞典 · 东盖鲁姆",
+  "place": "今西约特兰东盖鲁姆教区（泥炭沼泽出土地）",
+  "group": [
+    "穿者未详"
+  ],
+  "evidence": true,
+  "evidenceType": "沼泽保存的羊毛披衣",
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "short": "一片约 2.5 米长、2 米宽的椭圆形羊毛披衣，以未染色的棕、白羊毛织出犬牙纹。",
+  "background": "沼泽环境保存了羊毛织物。瑞典历史博物馆将其列为迄今在今瑞典境内发现的最早完整存世衣物。",
+  "caveat": "泥炭使原物转成褐色。复原按馆方检测示意棕白织纹，披法、内层衣物和模特均为推定。原穿者身份未知。",
+  "sources": [
+    [
+      "瑞典历史博物馆 · 盖鲁姆披衣 266931_HST",
+      "https://historiska.se/en/explore-history/history-hub/the-gerum-cloak-swedens-oldest-preserved-garment/"
+    ],
+    [
+      "参考图许可 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/se-vastergotland-gerum-cloak-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "披衣原物展陈照，266931_HST。Gabriel Hildebrand／瑞典历史博物馆，CC BY 4.0。已缩放。"
+}

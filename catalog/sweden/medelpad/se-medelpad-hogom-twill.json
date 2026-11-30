@@ -1,0 +1,40 @@
+{
+  "id": "se-medelpad-hogom-twill",
+  "title": "赫格姆墓葬男子的斜纹羊毛服",
+  "date": 500,
+  "yearRange": [
+    475,
+    500
+  ],
+  "when": "约公元 500 年或略早（区间为索引约数）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "铁器时代前段",
+  "swedenRegion": "梅代尔帕德",
+  "era": "工业革命前",
+  "indexPlace": "瑞典 · 松兹瓦尔 · 赫格姆",
+  "place": "今梅代尔帕德松兹瓦尔市塞隆厄教区赫格姆（出土地）",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬出土纺织物及带饰",
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "short": "羊毛长衣、裤与披衣用二上二下斜纹，另有毛皮头衣和装饰腰带。",
+  "background": "赫格姆室墓的纺织残片保存了部分织物组织。研究将随葬的衣物残片辨为两件长衣、两件披衣、裤及海狸毛皮头衣。",
+  "caveat": "整套穿着的衣片衔接、色彩分配、腰带的装饰细节与鞋履均有补全。墓葬服装代表特定高地位穿者。",
+  "sources": [
+    [
+      "斯德哥尔摩大学 · Malmius 纺织考古研究",
+      "https://www.su.se/download/18.11777a0b1993704a0586b85/1758028107414/MalmiusJ13_malmius.pdf"
+    ],
+    [
+      "西诺尔兰省行政委员会 · 赫格姆墓地及出土物",
+      "https://www.lansstyrelsen.se/download/18.8cd5a1b19362fb4fc22f9f/1732538520147/Bilaga%25202.pdf"
+    ]
+  ],
+  "reference": null
+}

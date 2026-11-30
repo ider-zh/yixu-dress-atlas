@@ -1,0 +1,40 @@
+{
+  "id": "se-birka-child-bj463",
+  "title": "比尔卡 Bj 463 墓葬儿童的圆胸针与珠饰",
+  "date": 900,
+  "yearRange": [
+    875,
+    925
+  ],
+  "when": "约公元 900 年（按馆方约数设置索引范围）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "维京时代",
+  "swedenRegion": "乌普兰",
+  "era": "工业革命前",
+  "indexPlace": "瑞典 · 比尔卡 · 比约克岛",
+  "place": "今梅拉伦湖比约克岛比尔卡 Bj 463 墓（出土地，乌普兰）",
+  "group": [
+    "儿童"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬出土胸针、串珠与针盒",
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "short": "镀金圆胸针扣在领口，胸前悬金银装饰珠，腰间有骨针盒。",
+  "background": "这座约五岁儿童的墓葬保留了佩饰位置，可用于判断穿戴方式。圆胸针的纹样属博雷风格。",
+  "caveat": "馆方依据随葬品推测为女孩，性别尚无定论。面料、配色、衣摆和腰带基材为推定，模型用来展示饰件位置。",
+  "sources": [
+    [
+      "瑞典历史博物馆 · Bj 463 墓及分项出土物图录",
+      "https://vikingar.historiska.se/objects.php?e=&l=en&showcase=ae048473-ebc0-4f75-ab22-f5488173d3d1"
+    ],
+    [
+      "瑞典历史博物馆 · 比尔卡儿童研究",
+      "https://historiska.se/en/explore-history/history-hub/the-birka-girl-and-other-children-of-the-viking-age/"
+    ]
+  ],
+  "reference": null
+}

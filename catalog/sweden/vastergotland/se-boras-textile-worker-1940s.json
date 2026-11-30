@@ -1,0 +1,37 @@
+{
+  "id": "se-boras-textile-worker-1940s",
+  "title": "布罗斯制衣厂女工的工作着装",
+  "date": 1942,
+  "yearRange": [
+    1940,
+    1945
+  ],
+  "when": "约 20 世纪 40 年代前半（依资料语境）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "两次世界大战时期",
+  "swedenRegion": "西约特兰",
+  "era": "近现代",
+  "indexPlace": "瑞典 · 布罗斯 · Adebolaget 制衣厂",
+  "place": "今西约特兰布罗斯市 Adebolaget 工厂（档案照片所示地点）",
+  "group": [
+    "女性",
+    "劳动者"
+  ],
+  "evidence": true,
+  "evidenceType": "历史工厂照片（档案图版）",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "据机台前排工人的浅色工作上衣示意，采用黑白重绘。",
+  "background": "瑞典战时动员史资料收录了布罗斯制衣厂的缝纫机台照片。照片记录了制衣行业女性在工厂内的着装和劳动环境。",
+  "caveat": "资料未给出确切拍摄年，取战时语境内的约数。黑白照片仅能核对明暗，站姿、下装、鞋和部分上衣细节为推定。",
+  "sources": [
+    [
+      "《我们的战备》· 布罗斯 Adebolaget 工厂照片，第 18 页",
+      "https://mojsen.se/wp-content/uploads/2020/05/Granges_VarBeredskap_web.pdf#page=19"
+    ]
+  ],
+  "reference": null
+}
