@@ -1,0 +1,52 @@
+{
+  "id": "japan-kamakura-ishiyama-temple-construction-worker",
+  "japanPeriod": "镰仓",
+  "japanRegion": "近畿",
+  "title": "《石山寺缘起绘卷》中的营造工人",
+  "yearRange": [
+    1324,
+    1326
+  ],
+  "when": "约1324–1326年（镰仓末期，绘卷第一卷年代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 滋贺县大津市石山寺",
+  "place": "日本近江国石山寺（今滋贺县大津市，绘卷所叙寺院营造地点）",
+  "group": [
+    "男性",
+    "营造工人"
+  ],
+  "evidenceType": "传世绘卷图像",
+  "short": "营造场上，一名男子弯身握长柄工具。他袒露上身，腰缠浅色短布，小腿以深蓝护胫包住。",
+  "background": "《石山寺缘起绘卷》第一卷第三段叙述石山寺营造时掘出宝铎的故事，画中可见木材加工棚、牛车和劳作者。所取人物在左侧载木车辆旁，俯身持一柄长柄工具。绘卷在镰仓末期描绘这则更早的寺院故事，画中的木料与工序为观察中世寺院营造提供了图像线索。",
+  "caveat": "画面描绘的是约8世纪的创寺故事，穿搭索引采用绘卷创作年代。人物的姓名、具体工种、长柄工具的确切分类、短布材质及脚部细节仍不明。",
+  "sources": [
+    [
+      "石山寺 · 寺藏《石山寺缘起绘卷》第一至三卷断代",
+      "https://www.ishiyamadera.or.jp/about/treasure"
+    ],
+    [
+      "大津市历史博物馆 · 石山寺展与绘卷第一卷",
+      "https://www.rekihaku.otsu.shiga.jp/news/2408_k96.html"
+    ],
+    [
+      "石山寺 · 创寺与绘卷中的铜铎故事",
+      "https://www.ishiyamadera.or.jp/about/history"
+    ],
+    [
+      "维基共享资源 · 第一卷第三段公有领域图像",
+      "https://commons.wikimedia.org/wiki/File:Ishiyamadera_engi_emaki_-_Scroll_1_Section_3.jpg"
+    ]
+  ],
+  "caption": "石山寺藏《石山寺缘起绘卷》卷一第三段，木料车旁手持长柄工具的劳动者局部。公有领域图像，源自维基共享资源。",
+  "date": 1324,
+  "era": "工业革命前",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "腰布与护胫",
+    "考古与馆藏证据"
+  ],
+  "country": "日本",
+  "reference": "images/japan-kamakura-ishiyama-temple-construction-worker-reference.webp",
+  "referenceKind": "证据参考图"
+}

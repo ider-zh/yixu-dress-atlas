@@ -1,0 +1,42 @@
+{
+  "id": "cn-tubo-dunhuang-cave-159-king",
+  "title": "莫高窟第159窟吐蕃赞普的红毡帽与长袍",
+  "date": 786,
+  "yearRange": [
+    786,
+    848
+  ],
+  "when": "约8世纪末至9世纪中叶（敦煌处于吐蕃统治时期）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "吐蕃",
+  "chinaRegion": "西北",
+  "indexPlace": "中国 · 甘肃敦煌",
+  "place": "甘肃敦煌莫高窟第159窟东壁南侧《维摩诘经变》局部（原壁画位置）",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期石窟壁画",
+  "short": "取东壁南侧听法行列前方体量最大的赞普像。敦煌研究院认出红毡帽、右衽长袍、腰间皮带和乌靴。",
+  "background": "第159窟开凿于吐蕃统治敦煌时期。画家把赞普和随行大臣编入经变听法场景，使高原上层礼服有了区别于都兰出土衣物的图像资料。",
+  "caveat": "图像塑造的是宗教叙事中的王者，个人身份与原始配色仍有讨论。复原补足袍面织物和裁片，腰间小件从略。",
+  "sources": [
+    [
+      "敦煌研究院 · 莫高窟第159窟及赞普服饰",
+      "https://www.dha.ac.cn/info/1425/3587.htm"
+    ],
+    [
+      "敦煌研究 · 吐蕃赞普礼佛图中吐蕃族服饰初探",
+      "https://dlbs.liberal.ntu.edu.tw/DLMBS/en/search/search_detail.jsp?seq=562381"
+    ]
+  ],
+  "reference": null,
+  "caption": null,
+  "frontier": true
+}

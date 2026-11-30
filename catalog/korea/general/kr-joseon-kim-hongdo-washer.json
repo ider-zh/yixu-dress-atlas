@@ -1,0 +1,41 @@
+{
+  "id": "kr-joseon-kim-hongdo-washer",
+  "title": "金弘道《洗衣处》中洗衣女子挽起的下衣",
+  "date": 1780,
+  "yearRange": [
+    1751,
+    1800
+  ],
+  "when": "18世纪后半（画册约略年代）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "朝鲜半岛 · 地点未详",
+  "place": "朝鲜王朝时期的溪边洗衣场景（图绘地点未详）",
+  "group": [
+    "女性"
+  ],
+  "koreaPeriod": "朝鲜王朝",
+  "era": "工业革命前",
+  "tags": [
+    "历史图画",
+    "劳作",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "风俗画册",
+  "material": "衣料未详",
+  "short": "取左下方俯身拧洗衣物的女子。浅色交领衣随弯腰动作起褶，下衣挽束到膝上或近膝处，小腿露出。",
+  "background": "金弘道《檀园风俗图帖》以各色人物和日常劳作为题材。《洗衣处》并列描绘打洗、拧洗及梳头等动作。",
+  "caveat": "画幅采用简淡设色，衣物的纤维和内外层裁法均难以辨别。复原以劳作姿态及挽束轮廓为依据补全颜色和穿法。",
+  "sources": [
+    [
+      "韩国国立中央博物馆 · 《洗衣处》，本馆6504-10",
+      "https://www.museum.go.kr/ENG/contents/E0403000000.do?relicId=539&schM=view&searchId=represent"
+    ],
+    [
+      "韩国国立中央博物馆 · 金弘道《檀园风俗图帖》专题",
+      "https://www.museum.go.kr/ENG/contents/E0401000000.do?relicRecommendId=519683&schM=view"
+    ]
+  ],
+  "reference": null
+}

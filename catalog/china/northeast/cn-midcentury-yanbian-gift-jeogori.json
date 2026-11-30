@@ -1,0 +1,41 @@
+{
+  "id": "cn-midcentury-yanbian-gift-jeogori",
+  "title": "延边馆藏1958年受赠的淡黄缎则羔利",
+  "date": 1958,
+  "yearRange": [
+    1958,
+    1958
+  ],
+  "when": "1958年（受赠记录，制作年月未详）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "20世纪中叶",
+  "chinaRegion": "东北",
+  "indexPlace": "中国 · 吉林延边",
+  "place": "吉林延边历史博物馆（收藏地，原件由朝鲜民主主义人民共和国赠送，制作城市及穿用地点未详）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "成衣与鞋履实物",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "short": "淡黄花缎短上衣作右衽，弧形下摆，长袖由袖腹收至腕口，斜领有可拆换的白边。紫色领边、袖口与两条右胸系带带有金色装饰。",
+  "background": "藏品资料将它归为半回装则羔利，是朝鲜族服饰中一种有特定穿者语境的女上衣。这件跨境交流藏品以1958年受赠入藏为时间锚点，延边索引对应馆藏。",
+  "caveat": "实物为单件上衣。复原中的下裙、发式、金饰分布与系结方式作示意。地方馆藏记录没有提供个体穿者或延边穿用记录。",
+  "sources": [
+    [
+      "延边历史博物馆珍贵馆藏 · 半回装则羔利",
+      "https://www.chinajilin.com.cn/ai/content/2015-07/30/content_3727519.htm"
+    ],
+    [
+      "中国非物质文化遗产网 · 吉林延边朝鲜族服饰",
+      "https://www.ihchina.cn/project_details/15253/"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}

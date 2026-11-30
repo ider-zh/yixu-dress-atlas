@@ -1,0 +1,46 @@
+{
+  "id": "jp-nara-shomu-nine-panel-bark-coloured-kesa",
+  "title": "圣武天皇旧藏的九条刺纳树皮色袈裟",
+  "japanPeriod": "奈良",
+  "japanRegion": "近畿",
+  "yearRange": [
+    710,
+    756
+  ],
+  "when": "公元 8 世纪，最迟 756 年（东大寺献纳记录）",
+  "region": "东亚",
+  "indexPlace": "日本 · 奈良东大寺",
+  "place": "日本奈良县奈良市东大寺（756 年献纳地点）；正仓院（收藏地）；织造地点未详",
+  "group": [
+    "受戒贵人"
+  ],
+  "evidenceType": "正仓院传世袈裟实物，北仓 1 第 1 号",
+  "short": "红、青、黄、绿、茶色平绢叠缀成九条纵向布栏，细密缝线固定不规则小片。深色绢包边，表面色泽有如树皮。",
+  "background": "756 年，光明皇后在圣武天皇去世第四十九日，将这件袈裟与其他遗物献给奈良东大寺。《国家珍宝帐》把它列在首位。正仓院把这种细密缝制称为刺纳，展方将它与佛教以碎布缝成的糞扫衣传统联系起来，并认为这批袈裟曾由圣武天皇等受戒贵人穿用。",
+  "caveat": "756 年是有记载的献纳年，具体制作年、制作地点和穿用场合未详。袈裟长约 253 厘米、宽约 147 厘米。复原的披搭、内衣与人物面貌为示意，采用原件现存色彩作为参考。",
+  "sources": [
+    [
+      "日本宫内厅正仓院 · 九条刺纳树皮色袈裟，北仓 1 第 1 号",
+      "https://shosoin.kunaicho.go.jp/treasures/?id=0000010001"
+    ],
+    [
+      "奈良国立博物馆 · 正仓院展及 756 年献纳记录",
+      "https://www.narahaku.go.jp/chinese/exhibition/special/202310_shosoin/"
+    ],
+    [
+      "正仓院展 · 九条布局、刺纳与受戒贵人的穿用解读",
+      "https://shosoin-ten.jp/articles/detail/000309.html"
+    ]
+  ],
+  "caption": null,
+  "date": 710,
+  "era": "工业革命前",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "九条刺纳袈裟",
+    "考古与馆藏证据"
+  ],
+  "country": "日本",
+  "reference": null
+}

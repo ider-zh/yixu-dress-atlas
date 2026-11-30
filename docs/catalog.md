@@ -16,6 +16,7 @@
 | `group` | 人群标签字符串数组。按证据填写性别、职业或角色等。 |
 | `japanPeriod` | 日本条目的时期，如「平安」「江户」。 |
 | `japanRegion` | 日本条目的地区分组，如「中部」「近畿」。地点未详时用「地点未详」。 |
+| `koreaPeriod` | 韩国时间线的历史分期，如「三国时代」「统一新罗」「渤海」「朝鲜王朝」。使用 `web/timeline.js` 中的分期名称，实际断代仍写入 `yearRange`。 |
 | `indiaPeriod` | 印度条目的历史分组，采用 `web/timeline.js` 中的印度分期名称。各地分期可重叠，条目的断代另填在 `yearRange`。 |
 | `indiaRegion` | 印度条目的地区分组，如「印度西部」「印度东北部」「德干高原」。具体地点及其性质见 `place`。 |
 | `era`、`tags`、`evidence` | 原有索引时期、设计或证据标签数组及证据条目标记。新增考证条目令 `evidence` 为 `true`。 |

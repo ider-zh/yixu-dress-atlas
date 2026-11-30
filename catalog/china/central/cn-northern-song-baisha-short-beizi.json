@@ -1,0 +1,41 @@
+{
+  "id": "cn-northern-song-baisha-short-beizi",
+  "title": "白沙宋墓伎乐图中女乐师的短褙",
+  "date": 1099,
+  "yearRange": [
+    1099,
+    1099
+  ],
+  "when": "1099年（墓葬题记，北宋元符二年）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "北宋",
+  "chinaRegion": "华中",
+  "indexPlace": "中国 · 河南禹州",
+  "place": "河南禹州白沙一号宋墓《伎乐图》（原壁画位置）",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "图像史料",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期墓葬彩绘",
+  "short": "选取伎乐图中着短褙的女乐师。短外衣罩在及地长裙之上，衣身较裙短，对襟垂线可辨。",
+  "background": "白沙一号墓壁画表现室内宴乐。女乐师的短外衣让北宋服装索引在宫廷花钗冠与褘衣之外，多一处民间墓室里的宴乐穿着实例。",
+  "caveat": "短褙是服饰研究对图像的释读。复原仅提示短外衣与长裙的比例，发式细节、配色、鞋履和持物作示意。",
+  "sources": [
+    [
+      "故宫博物院院刊 · 张择端《清明上河图》卷新探（引白沙《伎乐图》为服饰对照）",
+      "https://www.dpm.org.cn/journal/247214.html"
+    ],
+    [
+      "故宫博物院 · 《歌乐图》卷时代及内容考（北宋白沙一号墓）",
+      "https://www.dpm.org.cn/study_detail/100194.html"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}
