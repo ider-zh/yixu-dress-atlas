@@ -1,0 +1,46 @@
+{
+  "id": "kr-baekje-muryeong-diadem",
+  "title": "百济武宁王的火焰形金冠饰",
+  "date": 525,
+  "yearRange": [
+    525,
+    525
+  ],
+  "when": "525年（墓志所载入葬年）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "韩国 · 公州",
+  "place": "今韩国忠清南道公州市，武宁王陵王棺头端（出土地）",
+  "group": [
+    "男性",
+    "君主"
+  ],
+  "koreaPeriod": "三国时代",
+  "era": "工业革命前",
+  "tags": [
+    "出土实物",
+    "冠饰",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物·冠饰",
+  "material": "金",
+  "short": "成对金片高约30.7厘米，外缘如火焰上升，内部镂刻忍冬纹，并缀有小圆金片。",
+  "background": "王陵中两组成对冠饰分别出于武宁王和王妃的头端。馆方结合记载中的黑色丝冠，推测武宁王的金饰曾插装于冠上。",
+  "caveat": "饰片原有的安装角度、帽体轮廓和袍服形制均为复原中的推定。",
+  "sources": [
+    [
+      "韩国国立中央博物馆 · 武宁王陵金冠饰",
+      "https://www.museum.go.kr/ENG/contents/E0401000000.do?relicRecommendId=519709&schM=view"
+    ],
+    [
+      "《公州地区熊津时期百济墓葬金属器》",
+      "https://doi.org/10.23158/jkaa.2014.v8_04_f025o"
+    ],
+    [
+      "《武宁王陵与百济史研究》· 王与王妃入葬年",
+      "https://doi.org/10.23158/jkaa.2022.v16_01"
+    ]
+  ],
+  "reference": null
+}

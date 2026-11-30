@@ -1,0 +1,45 @@
+{
+  "id": "kr-unified-silla-yonggang-woman",
+  "title": "统一新罗庆州龙江洞女俑的齐胸长裙",
+  "date": 700,
+  "yearRange": [
+    676,
+    750
+  ],
+  "when": "约7世纪后期至8世纪前半（墓葬断代）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "韩国 · 庆州",
+  "place": "今韩国庆尚北道庆州市龙江洞1130号石室墓，陶俑出土地",
+  "group": [
+    "女性"
+  ],
+  "koreaPeriod": "统一新罗",
+  "era": "工业革命前",
+  "tags": [
+    "俑像与雕刻",
+    "裙装",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土陶俑",
+  "material": "陶俑所绘衣料未详",
+  "short": "取馆藏龙江洞女俑。头发向上梳束，长裙提到胸部，裙身垂近地面，只露出鞋尖。",
+  "background": "龙江洞石室墓出土多种男女陶俑。同组女俑有窄袖或宽袖等不同组合，其中一些还加披帛，可供观察当时不同的上衣与裙装搭配。",
+  "caveat": "着衣层次与裙长取自陶俑；织物、颜色、裙褶的精确数量和穿着者的身份均为推定。",
+  "sources": [
+    [
+      "韩国国立庆州博物馆 · 龙江洞女俑",
+      "https://gyeongju.museum.go.kr/site/kor/html/sub04/0402.html?dvs_code=c020113&mng_no=225&mode=V"
+    ],
+    [
+      "韩国传统文化门户 · 龙江洞女俑服饰与断代",
+      "https://www.kculture.or.kr/clothes/code/941/menu/921/idx/241/currentPage/5"
+    ],
+    [
+      "韩国国史编纂委员会 · 统一新罗的衣生活",
+      "https://contents.history.go.kr/front/nh/view.do?levelId=nh_009_0040_0050"
+    ]
+  ],
+  "reference": null
+}

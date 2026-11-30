@@ -81,6 +81,26 @@ test("Japan's region and period combine, survive in the URL and preserve referen
   assert(details.node("#detail-body").children.some(element => element.textContent === "资料出处"));
 });
 
+test("Korea groups every record by historical period and supports direct links", () => {
+  const {evaluate, node, writtenUrl} = load("?view=time&country=韩国");
+  assert.equal(node("#heading").textContent, "韩国服饰时间线");
+  assert(node("#featured-places").children.some(button => button.dataset.country === "韩国"));
+  const rail = node("#period-rail");
+  assert.deepEqual(rail.children.slice(1).map(button => button.dataset.period),
+    Array.from(evaluate('Object.keys(historicalStageRanges["韩国"])')));
+  assert.equal(node("#results").children.flatMap(section => section.children[1].children).length,
+    evaluate("getItems().length"));
+  const balhae = rail.children.find(button => button.dataset.period === "渤海");
+  balhae.onclick();
+  assert.equal(writtenUrl().searchParams.get("period"), "渤海");
+  assert.equal(evaluate('getItems().map(item => item.id).join()'), "kr-balhae-jeonghyo-attendant");
+  assert(balhae.children.some(child => child.textContent === "公元 698–926 年"));
+  const detail = load("?view=time&country=韩国&period=三国时代#pre-east-1");
+  assert(detail.node("#detail").open);
+  assert(detail.evaluate('getItems().every(item => item.koreaPeriod === "三国时代")'));
+  assert(detail.node("#detail-body").children.some(element => element.textContent === "资料出处"));
+});
+
 test("Legacy timelines, regional endpoints, design and the evidence dialog still work", () => {
   const japan = load("?view=time&section=日本历代&japanPeriod=令和");
   assert(japan.evaluate("getItems().length >= 2 && getItems().every(item => item.japanPeriod === '令和')"));
