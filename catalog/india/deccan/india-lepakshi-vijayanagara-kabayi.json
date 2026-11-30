@@ -1,0 +1,44 @@
+{
+  "id": "india-lepakshi-vijayanagara-kabayi",
+  "title": "莱帕克希壁画捐建人的长袖 kabayi 与高帽",
+  "era": "工业革命前",
+  "date": 1530,
+  "yearRange": [
+    1530,
+    1539
+  ],
+  "when": "约 1530 年代（壁画断代）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "德干高原",
+  "indiaPeriod": "苏丹国与毗奢耶那伽",
+  "indexPlace": "印度 · 安得拉邦 · 莱帕克希",
+  "place": "安得拉邦莱帕克希维拉巴德拉神庙（原位壁画，德干高原南部）",
+  "group": [
+    "男性"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "evidence": true,
+  "evidenceType": "神庙壁画与服饰研究",
+  "short": "研究辨认出捐建人维鲁帕纳与维兰纳穿长袖及踝袍，腰间束花纹腰布。画中侍从所穿的长袖上衣较短，约及膝。",
+  "background": "毗奢耶那伽宫廷采用了 kabayi 长衣与 kullayi 高帽组合。莱帕克希壁画展示了捐建人与侍从在衣长上的差异。",
+  "caveat": "演示取捐建人服装的长袖轮廓与高帽，衣色、衣面纹样、内搭及帽形细节为补全，腰间系束的具体形态需对照壁画。",
+  "sources": [
+    [
+      "马克斯·普朗克研究文库 · 毗奢耶那伽时期的丝织与着装",
+      "https://www.mprl-series.mpg.de/studies/13/5/index.html"
+    ],
+    [
+      "IIACD · 莱帕克希壁画叙事",
+      "https://www.iiacd.org/South-Indian-Murals/Lepakshi/Veerabhadraswamy-temple/Natyamandapa/Ceiling/history.html"
+    ],
+    [
+      "联合国教科文组织世界遗产预备名录 · 维拉巴德拉神庙",
+      "https://whc.unesco.org/en/tentativelists/6607/"
+    ]
+  ],
+  "reference": null
+}

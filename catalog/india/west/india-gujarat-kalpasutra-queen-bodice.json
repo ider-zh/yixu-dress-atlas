@@ -1,0 +1,42 @@
+{
+  "id": "india-gujarat-kalpasutra-queen-bodice",
+  "title": "古吉拉特《劫波经》特里莎拉王后的绿上衣",
+  "era": "工业革命前",
+  "date": 1475,
+  "yearRange": [
+    1475,
+    1499
+  ],
+  "when": "约 1475–1499 年（手稿制作年代）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度西部",
+  "indiaPeriod": "苏丹国与毗奢耶那伽",
+  "indexPlace": "印度 · 古吉拉特邦",
+  "place": "古吉拉特邦（手稿制作归属），所绘为耆那教叙事",
+  "group": [
+    "女性"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "evidence": true,
+  "evidenceType": "纸本设色手稿",
+  "short": "画面右侧的特里莎拉王后坐着与王交谈。馆方辨认出绿色短上衣，画中另见蓝地金点下装与首饰。",
+  "background": "晚 15 世纪的古吉拉特耆那教手稿用当时的绘画程式表现更早的宗教故事。含铜绿颜料损伤纸面，馆方在手稿背页说明中辨认出上衣。",
+  "caveat": "画中下装受坐姿和画幅遮蔽，绿色上衣的颜料亦有脱落。复原补齐下裳和披覆的长度，配色参考画页及颜料说明。",
+  "sources": [
+    [
+      "克利夫兰艺术博物馆 · 1932.119.24.a，图绘正面",
+      "https://www.clevelandart.org/art/1932.119.24.a"
+    ],
+    [
+      "克利夫兰艺术博物馆 · 1932.119.24.b，颜料说明",
+      "https://www.clevelandart.org/art/1932.119.24.b"
+    ]
+  ],
+  "reference": "images/india-gujarat-kalpasutra-queen-bodice-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "克利夫兰艺术博物馆藏 1932.119.24.a。馆方以 CC0 开放，整页转 WebP。"
+}

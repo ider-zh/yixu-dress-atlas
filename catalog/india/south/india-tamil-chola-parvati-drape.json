@@ -1,0 +1,39 @@
+{
+  "id": "india-tamil-chola-parvati-drape",
+  "title": "泰米尔地区朱罗铜像的腰饰与贴体下裳",
+  "era": "工业革命前",
+  "date": 950,
+  "yearRange": [
+    900,
+    999
+  ],
+  "when": "公元 10 世纪（馆藏断代）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度南部",
+  "indiaPeriod": "区域王国与早期中世纪",
+  "indexPlace": "印度 · 泰米尔纳德邦",
+  "place": "泰米尔纳德邦（馆藏归属），史密森学会国立亚洲艺术博物馆藏",
+  "group": [
+    "女性"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "俑像与雕刻",
+    "围裹"
+  ],
+  "evidence": true,
+  "evidenceType": "朱罗青铜雕像",
+  "short": "铜像腰际有装饰带，贴腿下衣在两腿间留下垂布。演示集中在腰饰和垂布。",
+  "background": "馆方将造像题为「以帕尔瓦蒂女神形象塑造的森比扬·摩诃黛维王后」，并指出作品体现了朱罗王室肖像与神像的交融。",
+  "caveat": "王后身份是馆方对造像的解读。演示以腰下局部呈现，布色、纤维、褶量和系结细节均属推定。",
+  "sources": [
+    [
+      "史密森学会国立亚洲艺术博物馆 · F1929.84",
+      "https://asia-archive.si.edu/object/F1929.84/"
+    ]
+  ],
+  "reference": "images/india-tamil-chola-parvati-drape-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "史密森学会国立亚洲艺术博物馆藏 F1929.84。馆方标注 CC0 1.0，整件转 WebP。"
+}

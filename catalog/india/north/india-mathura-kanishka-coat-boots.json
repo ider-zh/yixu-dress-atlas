@@ -1,0 +1,50 @@
+{
+  "id": "india-mathura-kanishka-coat-boots",
+  "title": "马图拉迦腻色伽立像的长外衣与厚靴",
+  "era": "工业革命前",
+  "date": 100,
+  "yearRange": [
+    100,
+    199
+  ],
+  "when": "公元 2 世纪（贵霜时期雕像）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度北部",
+  "indiaPeriod": "贵霜与南部早期王国",
+  "indexPlace": "印度 · 北方邦 · 马图拉",
+  "place": "北方邦马图拉附近马特（出土地），马图拉政府博物馆藏",
+  "group": [
+    "男性"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "俑像与雕刻"
+  ],
+  "evidence": true,
+  "evidenceType": "出土砂岩雕像",
+  "short": "无首立像显示腰间束带、向下展开的长外衣与厚靴，外衣下仍可见衣层。",
+  "background": "雕像出自贵霜王朝位于马特的神祠。铭文指明人物为迦腻色伽，长外衣和靴是该王室形象中可见的着装要素。",
+  "caveat": "石作无法确认衣物纤维、颜色和内层裁片。演示从颈部以下取景，以织物、靴筒和腰带重现可见轮廓。",
+  "sources": [
+    [
+      "印度国家博物馆 · 钱币展厅资料与迦腻色伽立像",
+      "https://nationalmuseumindia.gov.in/assets/pdf/GALLERY-SHEET-COINS.pdf"
+    ],
+    [
+      "MAP 艺术百科 · 马特神祠出土的迦腻色伽像",
+      "https://imp-art.org/articles/headless-kanishka-statue/"
+    ],
+    [
+      "Biswarup Ganguly · 立像照片",
+      "https://commons.wikimedia.org/wiki/File:Kanishka_enhanced.jpg"
+    ],
+    [
+      "照片许可 · CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ]
+  ],
+  "reference": "images/india-mathura-kanishka-coat-boots-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "迦腻色伽无首立像。Biswarup Ganguly 摄，CC BY-SA 3.0。保留来源画面并转换为 WebP，以相同许可发布。"
+}

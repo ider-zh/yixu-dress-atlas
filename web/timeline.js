@@ -1,6 +1,21 @@
 "use strict";
 
 const japanAreasOrder = ["北海道", "东北", "关东", "中部", "近畿", "中国地方", "四国", "九州", "冲绳・琉球", "地点未详"];
+const indiaRegionsOrder = ["印度北部", "印度西部", "印度中部", "印度东部", "印度东北部", "印度南部", "德干高原", "地点未详"];
+const indiaTimeline = {
+  "印度河文明": "约公元前 3300–1300 年",
+  "吠陀时期": "约公元前 1500–600 年",
+  "早期国家与孔雀、巽伽时代": "约公元前 600 年至公元 1 世纪",
+  "贵霜与南部早期王国": "约公元前 1 世纪至公元 4 世纪",
+  "笈多及同时期诸王国": "约公元 4–7 世纪",
+  "区域王国与早期中世纪": "约公元 7–13 世纪",
+  "苏丹国与毗奢耶那伽": "约公元 13–16 世纪",
+  "莫卧儿及同时期地方政权": "约公元 16–19 世纪中叶",
+  "殖民扩张与英属印度": "约公元 18 世纪中叶至 1947 年",
+  "独立后与当代": "公元 1947 年至今",
+};
+const indiaPeriodOptions = Object.keys(indiaTimeline);
+
 const featuredPlaces = [
   ["中国", "china-tang-dunhuang-lady-wang"],
   ["日本", "japan-heian-genji-takekawa-layered-robes"],
@@ -15,6 +30,7 @@ const calendarStages = [
 
 // Broad chronology for orientation. Catalog dates are stored on the records.
 const historicalStageRanges = {
+  "印度": indiaTimeline,
   "日本": {
     "绳文": "约公元前 13000–900 年",
     "弥生": "约公元前 900 年至公元 300 年",
@@ -63,6 +79,12 @@ const historicalStageRanges = {
   },
 };
 const chronologySources = {
+  "印度": [
+    ["联合国教科文组织 · 多拉维拉遗址", "https://whc.unesco.org/en/list/1645/"],
+    ["印度英迪拉·甘地国立开放大学 · 吠陀文化", "https://egyankosh.ac.in/bitstream/123456789/115655/3/Unit-3.pdf"],
+    ["大都会艺术博物馆 · 南亚历史年表", "https://www.metmuseum.org/toah/chronology"],
+    ["维多利亚与阿尔伯特博物馆 · 印度纺织品", "https://www.vam.ac.uk/articles/indian-textiles"],
+  ],
   "日本": [
     ["日本博历史分期", "https://japanculturalexpo.ntj.jac.go.jp/en/article/feature/202509_index/"],
     ["日本国立印刷局年号资料", "https://www.npb.go.jp/en/products/gazette/books/kanpo_history.html"],
@@ -88,6 +110,7 @@ function japanArea(item) {
 function timelineStage(item, country) {
   if (country === "中国") return item.dynasty;
   if (country === "日本") return item.japanPeriod;
+  if (country === "印度") return item.indiaPeriod;
   return calendarStages.find(([, from, to]) => item.date >= from && item.date <= to)?.[0];
 }
 

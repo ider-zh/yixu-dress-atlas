@@ -1,0 +1,39 @@
+{
+  "id": "india-bihar-pala-durga-waistcloth",
+  "title": "比哈尔帕拉杜尔迦石像的腰带与围布",
+  "era": "工业革命前",
+  "date": 850,
+  "yearRange": [
+    850,
+    899
+  ],
+  "when": "公元 9 世纪后半（馆藏断代）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度东部",
+  "indiaPeriod": "区域王国与早期中世纪",
+  "indexPlace": "印度 · 比哈尔邦 · 可能为加雅一带",
+  "place": "比哈尔邦，可能为加雅一带（馆藏归属）",
+  "group": [
+    "女性"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "俑像与雕刻",
+    "围裹"
+  ],
+  "evidence": true,
+  "evidenceType": "帕拉石雕",
+  "short": "馆方在女神像腰际辨认出珠饰腰带及其系住的薄围布。石雕衣缘贴着腿部随姿态转折。",
+  "background": "这件帕拉时期石雕表现杜尔迦战胜水牛魔。腰际服饰与项圈、臂饰构成这一宗教形象的装饰。",
+  "caveat": "腰带与围布的关系有馆方说明。演示采用不透肤织物并只取腰下，衣边、踝饰、布色、布料与系法为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 2016.650",
+      "https://www.metmuseum.org/art/collection/search/719420"
+    ]
+  ],
+  "reference": "images/india-bihar-pala-durga-waistcloth-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆藏 2016.650。馆方标注公有领域，整件转 WebP。"
+}
