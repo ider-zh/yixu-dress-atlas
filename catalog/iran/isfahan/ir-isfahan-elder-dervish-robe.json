@@ -1,0 +1,43 @@
+{
+  "id": "ir-isfahan-elder-dervish-robe",
+  "title": "萨法维册页中的年长托钵修士长袍",
+  "date": 1637,
+  "yearRange": [
+    1625,
+    1650
+  ],
+  "when": "公元 17 世纪第二个四分之一（馆方断代）",
+  "era": "工业革命前",
+  "country": "伊朗",
+  "region": "南亚、西亚与高加索",
+  "iranPeriod": "萨法维王朝",
+  "iranRegion": "伊斯法罕省",
+  "indexPlace": "伊朗 · 伊斯法罕 · 萨法维册页",
+  "place": "今伊斯法罕（大都会绘画图录的地域归属）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "evidence": true,
+  "evidenceType": "册页人物绘画",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "册页双人中的右侧年长者身着垂长衣袍，头缠浅色围布，身体微弯。",
+  "background": "馆方称此人物穿托钵修士服。两个人物绘图装裱于书法下方，作品署名涉及礼萨·阿巴西，馆方讨论了归属。",
+  "caveat": "图中衣物的褶线清晰程度有限。配色、衣料和衣服背面结构为复原。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 《老人和青年》25.68.5",
+      "https://www.metmuseum.org/art/collection/search/447798"
+    ],
+    [
+      "大都会艺术博物馆 · 波斯绘画图录，第 83 页图录 32",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Persian_Drawings_in_The_Metropolitan_Museum_of_Art.pdf#page=83"
+    ]
+  ],
+  "reference": "images/ir-isfahan-elder-dervish-robe-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《老人和青年》25.68.5；复原对象为右侧的年长者。大都会艺术博物馆 Open Access 公有领域（CC0），已缩放并转为 WebP。"
+}

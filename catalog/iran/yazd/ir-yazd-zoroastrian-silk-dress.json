@@ -1,0 +1,44 @@
+{
+  "id": "ir-yazd-zoroastrian-silk-dress",
+  "title": "亚兹德祆教已婚女子的分片丝裙",
+  "date": 1950,
+  "yearRange": [
+    1940,
+    1960
+  ],
+  "when": "约公元 20 世纪中叶（区间为导航约数）",
+  "era": "近现代",
+  "country": "伊朗",
+  "region": "南亚、西亚与高加索",
+  "iranPeriod": "巴列维王朝",
+  "iranRegion": "亚兹德省",
+  "indexPlace": "伊朗 · 亚兹德",
+  "place": "今亚兹德（馆方标注服饰所属地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏丝裙和头巾",
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "深色连袖衣身下接红绿交替的大幅竖向裙片。另件馆藏头巾见绿色织地和彩条边。",
+  "background": "荷兰纺织研究中心将此类连裙及独立头巾编目为亚兹德已婚祆教女子穿着，另存同地区裤装及其他头饰。",
+  "caveat": "丝裙 TRC 1998.0274 按馆方展览定为 20 世纪中叶。图中头巾 TRC 1998.0356 的单件目录定为 1998 年，两件并置用于展示穿着方式。内穿长裤为搭配推定。",
+  "sources": [
+    [
+      "莱顿纺织研究中心 · 亚兹德婚后女装丝裙 TRC 1998.0274",
+      "https://trc-leiden.nl/collection/?trc=&zoek=TRC+1998.0274&cat=&subcat=&g=&s=24&f=0&id=578"
+    ],
+    [
+      "莱顿纺织研究中心 · 亚兹德绿地头巾 TRC 1998.0356",
+      "https://trc-leiden.nl/collection/?trc=&zoek=TRC+1998.0356&cat=&subcat=&g=&s=24&f=0&id=660"
+    ],
+    [
+      "莱顿纺织研究中心 · 《祆教社群》展览，1998.0274、1998.0356",
+      "https://trc-leiden.nl/trc-digital-exhibition/index.php/from-kaftan-to-kippa/item/61-10-the-zoroastrians"
+    ]
+  ],
+  "reference": null
+}

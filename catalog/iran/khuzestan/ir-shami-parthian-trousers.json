@@ -1,0 +1,46 @@
+{
+  "id": "ir-shami-parthian-trousers",
+  "title": "沙米帕提亚铜像的交叠短衣与阔腿装",
+  "date": 100,
+  "yearRange": [
+    1,
+    199
+  ],
+  "when": "约公元 1–2 世纪（研究倾向于 1 世纪）",
+  "era": "工业革命前",
+  "country": "伊朗",
+  "region": "南亚、西亚与高加索",
+  "iranPeriod": "希腊化与帕提亚时期",
+  "iranRegion": "胡齐斯坦省",
+  "indexPlace": "伊朗 · 伊泽北 · 沙米峡谷",
+  "place": "今胡齐斯坦省伊泽北侧沙米峡谷（出土地）",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "近真人尺寸的青铜人物雕像",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "长袖上衣胸前呈 V 形，腰带较宽。研究将腿部宽大折褶辨作罩在窄裤外的阔腿套裤。",
+  "background": "雕像约 1.94 米，藏伊朗国家博物馆。条纹头带、宽带和颈饰均用于表现人物身份，具体身份未知。",
+  "caveat": "复原突出套裤外层，简化了内层裤装和颈饰。复原人物的手臂、衣料、配色和后背裁片均为推定。",
+  "sources": [
+    [
+      "《伊朗百科全书》· 沙米铜像及照片，伊朗国家博物馆 2401",
+      "https://www.iranicaonline.org/articles/shami-statue/"
+    ],
+    [
+      "维基共享资源 · 实物照片及授权",
+      "https://commons.wikimedia.org/wiki/File:Shami_statue,_1.94_metre-high_bronze_statue_of_a_Parthian_noble,_from_the_sanctuary_at_Shami_in_Elymais,_Parthian_period,_dated_50_BC_-_150_AD,_National_Museum_of_Iran,_Tehran,_Iran_-_50890061311.jpg"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ]
+  ],
+  "reference": "images/ir-shami-parthian-trousers-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "伊朗国家博物馆沙米铜像。Carole Raddato 摄，CC BY-SA 2.0。原图缩放并转为 WebP。"
+}

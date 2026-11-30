@@ -1,0 +1,36 @@
+{
+  "id": "ir-susa-achaemenid-archer-robe",
+  "title": "苏萨釉砖弓手的方格长袍",
+  "date": -504,
+  "yearRange": [
+    -522,
+    -486
+  ],
+  "when": "公元前 522–486 年（大流士一世在位期）",
+  "era": "公元前证据",
+  "country": "伊朗",
+  "region": "南亚、西亚与高加索",
+  "iranPeriod": "阿契美尼德王朝",
+  "iranRegion": "胡齐斯坦省",
+  "indexPlace": "伊朗 · 苏萨 · 大流士宫",
+  "place": "今胡齐斯坦省苏萨大流士宫阿帕达纳建筑（出土地）",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "多彩模制釉砖浮雕",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "面向右侧的弓手穿齐踝长袍，表面有方格纹，头部束带，足穿浅色鞋。",
+  "background": "馆方登记该人物是苏萨大流士宫东门装饰的弓手图组之一。釉砖保留色块与衣褶的关系。",
+  "caveat": "釉色只用于复原配色示意，原服装的纤维、染色与背面的剪裁未知。",
+  "sources": [
+    [
+      "卢浮宫 · 弓手图带 SB 3312",
+      "https://collections.louvre.fr/ark:/53355/cl010177283"
+    ]
+  ],
+  "reference": null
+}

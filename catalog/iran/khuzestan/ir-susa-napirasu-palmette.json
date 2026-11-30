@@ -1,0 +1,46 @@
+{
+  "id": "ir-susa-napirasu-palmette",
+  "title": "苏萨纳皮尔－阿苏王后的垂穗长裙与肩扣",
+  "date": -1325,
+  "yearRange": [
+    -1345,
+    -1305
+  ],
+  "when": "约公元前 1345–1305 年（馆方断代）",
+  "era": "公元前证据",
+  "country": "伊朗",
+  "region": "南亚、西亚与高加索",
+  "iranPeriod": "埃兰与早期伊朗",
+  "iranRegion": "胡齐斯坦省",
+  "indexPlace": "伊朗 · 苏萨卫城",
+  "place": "今胡齐斯坦省苏萨卫城宁胡尔萨格神庙（出土地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "金属铸造人物雕像",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "短袖长裙下摆外展，饰有波浪状垂穗与中心带点的圆纹。肩上的披巾由扣针及棕榈叶形扣件固定。",
+  "background": "王后纳皮尔－阿苏的雕像双手交叠在腹前，服装正面有几何装饰带。卢浮宫登记了姓名以及王后与翁塔什－纳皮里沙的关系。",
+  "caveat": "雕像缺头，复原只呈现肩部以下。雕塑纹线可支持选取局部细节，布料、染色和放量均为推定。",
+  "sources": [
+    [
+      "卢浮宫 · 纳皮尔－阿苏像 SB 2731",
+      "https://collections.louvre.fr/ark:/53355/cl010176829"
+    ],
+    [
+      "维基共享资源 · 实物照片及授权",
+      "https://commons.wikimedia.org/wiki/File:Statue_de_Napir-Asu_-_Mus%C3%A9e_du_Louvre_-_Antiquit%C3%A9s_orientales_SB_2731.jpg"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/ir-susa-napirasu-palmette-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "纳皮尔－阿苏雕像 SB 2731，Shonagon 摄，CC0 1.0。原图缩放并转为 WebP。"
+}

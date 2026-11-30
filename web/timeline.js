@@ -128,6 +128,20 @@ const historicalStageRanges = {
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
   },
+  "伊朗": {
+    "埃兰与早期伊朗": "约公元前 3000–550 年",
+    "阿契美尼德王朝": "约公元前 550–330 年",
+    "希腊化与帕提亚时期": "约公元前 330 年至公元 224 年",
+    "萨珊王朝": "公元 224–651 年",
+    "早期伊斯兰诸政权": "约公元 651–1037 年",
+    "塞尔柱与同时期诸政权": "约公元 1037–1220 年代",
+    "蒙古征服、伊儿汗与后续诸王朝": "约公元 1220 年代至 1501 年",
+    "萨法维王朝": "公元 1501–1722 年（王朝余续至 1736 年）",
+    "阿夫沙尔与赞德时期": "约公元 1736–1794 年",
+    "卡扎尔王朝": "约公元 1794–1925 年",
+    "巴列维王朝": "公元 1925–1979 年",
+    "伊斯兰共和国时期": "公元 1979 年至今",
+  },
   "荷兰": {
     "史前时期": "约公元前 5300 年至公元前 1 世纪",
     "罗马边境时期": "约公元前 1 世纪至公元 5 世纪",
@@ -181,6 +195,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "伊朗": "按今伊朗地理索引。古代政权范围与今国界不同，地方政权和服饰传统可并存。分期用于导览，实际断代及地点性质见条目，零条目的时期仍会显示。",
   "荷兰": "本时间线按今荷兰欧洲本土地理索引。历史政权范围随时期变化，各地纳入勃艮第领地的时间不同。1945 年条目按战时或战后场景归组，零条目的时期仍会显示。",
   "土耳其": "按今土耳其境内地点索引。古代政权范围不同，拜占庭、塞尔柱诸侯国与奥斯曼时期部分重叠。卡片标明出土地、使用地或史料所标地区。零条目的时期仍在时间轴上显示。",
   "瑞典": "按今瑞典地理索引，出土地、穿用地或人物所属地区见条目。维京时代是铁器时代末段，在此单列。工业化为渐进过程，近代边界仅供导航。零条目的时期仍在时间线上显示。",
@@ -193,6 +208,13 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "伊朗": [
+    ["《伊朗百科全书》· 古代伊朗历史年表", "https://www.iranicaonline.org/articles/chronology-of-iranian-history-part-1/"],
+    ["大都会艺术博物馆 · 1000–1400 年的伊朗", "https://www.metmuseum.org/toah/ht/07/wai.html"],
+    ["大都会艺术博物馆 · 1400–1600 年的伊朗", "https://www.metmuseum.org/toah/ht/08/wai.html"],
+    ["大都会艺术博物馆 · 1600–1800 年的伊朗", "https://www.metmuseum.org/toah/ht/09/wai.html"],
+    ["《伊朗百科全书》· 萨法维和卡扎尔时期服饰", "https://www.iranicaonline.org/articles/clothing-x/"],
+  ],
   "荷兰": [
     ["荷兰文化遗产局 · 史前及历史考古分期", "https://repository.officiele-overheidspublicaties.nl/Datacollecties/2025/dc-2025-20402/1/bijlage/dc-2025-20402.pdf"],
     ["《荷兰历史纲要》· 分期与历史事件", "https://www.canonvannederland.nl/nl/media/attachment/2022/3/8/142040.pdf"],
@@ -263,7 +285,7 @@ function japanArea(item) {
 
 const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
-  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod",
+  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod",
 };
 
 function catalogPeriod(item) {

@@ -1,0 +1,45 @@
+{
+  "id": "ir-qajar-ahmad-shah-youth",
+  "title": "卡扎尔少年艾哈迈德的高帽、肩带与制服",
+  "date": 1910,
+  "yearRange": [
+    1909,
+    1911
+  ],
+  "when": "约公元 1910 年（以编目年龄与生平估算）",
+  "era": "近现代",
+  "country": "伊朗",
+  "region": "南亚、西亚与高加索",
+  "iranPeriod": "卡扎尔王朝",
+  "iranRegion": "地点未详",
+  "indexPlace": "伊朗 · 艾哈迈德·沙阿照片",
+  "place": "史密森尼档案定为伊朗，摄影工作室位置未获该记录确认",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidence": true,
+  "evidenceType": "肖像玻璃底片档案",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "少年戴深色高帽，穿带浅边和胸前卷饰的制服，浅色肩带斜过上身，裤脚收进长靴。",
+  "background": "史密森尼档案把照片中的艾哈迈德·沙阿年龄估为约十二岁。他于 1909 年即位。",
+  "caveat": "原档案的摄影师系列跨度较宽，约 1910 年为据年龄的估算。复原用灰阶，徽记、织物和准确染色未知。",
+  "sources": [
+    [
+      "史密森尼档案 · 艾哈迈德肖像 FSA A.4 2.12.GN.44.08",
+      "https://sova.si.edu/record/fsa.a.04/ref10410"
+    ],
+    [
+      "史密森尼博物馆 · 原底片图像所在页",
+      "https://archive.asia.si.edu/iran-in-photographs/gallery.asp?page=26&set=FSA_A.4_2.12.GN"
+    ],
+    [
+      "《伊朗百科全书》· 艾哈迈德·沙阿生平",
+      "https://www.iranicaonline.org/articles/ahmad-shah-qajar-1909-1925-the-seventh-and-last-ruler-of-the-qajar-dynasty/"
+    ]
+  ],
+  "reference": null
+}
