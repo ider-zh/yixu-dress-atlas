@@ -1,0 +1,42 @@
+{
+  "id": "tr-tarsus-striped-entari",
+  "title": "塔尔苏斯女子的条纹长外衣",
+  "date": 1873,
+  "yearRange": [
+    1873,
+    1873
+  ],
+  "when": "公元 1873 年（图册出版年）",
+  "era": "近现代",
+  "country": "土耳其",
+  "region": "南亚、西亚与高加索",
+  "turkeyPeriod": "奥斯曼晚期",
+  "turkeyRegion": "地中海沿岸",
+  "indexPlace": "土耳其 · 塔尔苏斯附近",
+  "place": "今地中海沿岸梅尔辛省塔尔苏斯周边（图册所标服装所属地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "维也纳世博会服饰图册摄影",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "纵条纹 entari 长衣、围腰披巾、高形帽和银耳饰。原册还描述同料宽裤与浅色袜。",
+  "background": "原图以一位塔尔苏斯附近的女子与阿达纳附近、哈金两地男子并排，记录东部地中海沿岸及托罗斯山区的穿着差异。",
+  "caveat": "图册是为展览制作的摄影摆拍。图册说明记载红黄条纹，复原沿用黑白影像。鞋尖轮廓和条纹间细纹无法从版面完整核验。",
+  "sources": [
+    [
+      "盖蒂研究所藏本 · 第三部图版 XXVI 与说明",
+      "https://archive.org/details/gri_33125008551505/page/n367/mode/1up"
+    ],
+    [
+      "土耳其大国民议会图书馆 · 1873 年图册档案",
+      "https://acikerisim.tbmm.gov.tr/items/9a8b19e6-c404-40b1-b172-79fd06d58200"
+    ]
+  ],
+  "reference": "images/tr-tarsus-striped-entari-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1873 年《Les costumes populaires de la Turquie》第三部图版 XXVI，以中央身穿条纹衣的女子为对象。Pascal Sébah 摄，盖蒂研究所藏本，公有领域。保留整张图版并缩放。"
+}

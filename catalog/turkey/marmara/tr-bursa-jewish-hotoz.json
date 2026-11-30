@@ -1,0 +1,42 @@
+{
+  "id": "tr-bursa-jewish-hotoz",
+  "title": "布尔萨犹太女子的室内头饰与花纹长袍",
+  "date": 1873,
+  "yearRange": [
+    1873,
+    1873
+  ],
+  "when": "公元 1873 年（图册出版年）",
+  "era": "近现代",
+  "country": "土耳其",
+  "region": "南亚、西亚与高加索",
+  "turkeyPeriod": "奥斯曼晚期",
+  "turkeyRegion": "马尔马拉",
+  "indexPlace": "土耳其 · 布尔萨",
+  "place": "今马尔马拉地区布尔萨（图册所标服装所属地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "维也纳世博会服饰图册摄影",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "室内服饰的高 hotoz 头饰与开襟花纹 entari 长袍相配，腰以披巾收束，外层为毛皮镶缘的无袖衣。",
+  "background": "这张图版并列布尔萨犹太男性以及女性室内、户外的穿着。以最左侧可见繁复头饰的室内装为依据。",
+  "caveat": "图册是为展览制作的摄影摆拍。黑白重绘保留明暗。头饰内部结构和花纹的精确组织难以从图面确认。",
+  "sources": [
+    [
+      "盖蒂研究所藏本 · 第三部图版 III 与说明",
+      "https://archive.org/details/gri_33125008551505/page/n206/mode/1up"
+    ],
+    [
+      "土耳其大国民议会图书馆 · 1873 年图册档案",
+      "https://acikerisim.tbmm.gov.tr/items/9a8b19e6-c404-40b1-b172-79fd06d58200"
+    ]
+  ],
+  "reference": "images/tr-bursa-jewish-hotoz-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1873 年《Les costumes populaires de la Turquie》第三部图版 III，以最左侧人物为对象。Pascal Sébah 摄，盖蒂研究所藏本，公有领域。保留整张图版并缩放。"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "tr-phrygia-bronze-fibula",
+  "title": "弗里吉亚半圆青铜衣针",
+  "date": -701,
+  "yearRange": [
+    -800,
+    -601
+  ],
+  "when": "约公元前 8–7 世纪（馆方定年）",
+  "era": "公元前证据",
+  "country": "土耳其",
+  "region": "南亚、西亚与高加索",
+  "turkeyPeriod": "铁器时代与弗里吉亚",
+  "turkeyRegion": "中安纳托利亚",
+  "indexPlace": "土耳其 · 弗里吉亚文化区",
+  "place": "安纳托利亚弗里吉亚文化区（馆方归属；确切出土地未详）",
+  "group": [
+    "穿者未详"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏青铜服饰扣件",
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "short": "扁平半圆弓形针体带空心凸饰，横针穿过衣料固定。",
+  "background": "大都会艺术博物馆将这一针型列为前 8 世纪后半具有代表性的弗里吉亚类型。戈尔迪翁 MM 墓也见大量用于固定衣物的青铜针。",
+  "caveat": "本件在馆方目录中无确切出土地，戈尔迪翁只用作技术与类型背景。佩戴位置、披衣剪裁和人物均为演示。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 青铜衣针 1970.231.1",
+      "https://www.metmuseum.org/art/collection/search/326034"
+    ],
+    [
+      "联合国教科文组织 · 戈尔迪翁 MM 墓提名资料",
+      "https://whc.unesco.org/document/186542"
+    ]
+  ],
+  "reference": "images/tr-phrygia-bronze-fibula-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "弗里吉亚衣针 1970.231.1，大都会艺术博物馆 Rogers Fund, 1970。馆方 Open Access 公有领域图，已转换为 WebP。"
+}

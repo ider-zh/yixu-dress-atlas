@@ -263,3 +263,28 @@ test("Sweden exposes its full chronology and combines region, period and age fil
   assert.equal(child.writtenUrl().searchParams.has("swedenRegion"), false);
   assert.equal(load("?view=time&country=瑞典&period=1001–1500 年#bocksten-wool-outfit").evaluate("state.period"), "中世纪");
 });
+
+test("Turkey exposes its regional chronology and preserves the Ottoman legacy link", () => {
+  const turkey = load("?view=time&country=土耳其");
+  const stages = turkey.node("#period-rail").children.slice(1);
+  assert.deepEqual(stages.map(button => button.dataset.period),
+    Array.from(turkey.evaluate('Object.keys(historicalStageRanges["土耳其"])')));
+  assert(turkey.evaluate("getItems().every(item => item.turkeyPeriod && item.turkeyRegion && item.evidence)"));
+  assert(turkey.node("#featured-places").children.some(button => button.dataset.country === "土耳其"));
+
+  const farmer = load("?view=time&country=土耳其&turkeyRegion=东安纳托利亚&period=奥斯曼晚期&who=年长者#tr-erzurum-farmer-kasak");
+  assert.equal(farmer.evaluate("getItems().map(item => item.id).join()"), "tr-erzurum-farmer-kasak");
+  assert(farmer.node("#detail").open);
+  assert.equal(farmer.node("#turkey-region-filter").hidden, false);
+  farmer.node("#turkey-region").onchange({target: {value: "中安纳托利亚"}});
+  assert.equal(farmer.writtenUrl().searchParams.get("turkeyRegion"), "中安纳托利亚");
+  assert.equal(farmer.writtenUrl().searchParams.has("period"), false);
+  assert(farmer.node("#period-rail").children.find(button => button.dataset.period === "奥斯曼晚期").disabled);
+  farmer.evaluate('setCountry("瑞典")');
+  assert.equal(farmer.node("#turkey-region-filter").hidden, true);
+  assert.equal(farmer.writtenUrl().searchParams.has("turkeyRegion"), false);
+
+  const old = load("?view=time&country=土耳其&period=1501–1799 年#pre-west-4");
+  assert.equal(old.evaluate("state.period"), "奥斯曼古典时期");
+  assert(old.node("#detail").open);
+});
