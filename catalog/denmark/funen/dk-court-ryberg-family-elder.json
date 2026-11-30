@@ -1,0 +1,47 @@
+{
+  "id": "dk-court-ryberg-family-elder",
+  "title": "菲英岛庄园肖像中年长商人的深色外套与及膝裤",
+  "yearRange": [
+    1797,
+    1797
+  ],
+  "date": 1797,
+  "when": "1797 年（肖像画断代）",
+  "country": "丹麦",
+  "region": "欧洲",
+  "denmarkPeriod": "绝对王权时期",
+  "denmarkRegion": "菲英岛",
+  "indexPlace": "丹麦 · 菲英岛 · 哈恩斯科夫",
+  "place": "菲英岛弗雷德里克斯加沃庄园（今 Hagenskov，画中家族庄园）",
+  "group": [
+    "男性",
+    "年长者",
+    "商人"
+  ],
+  "tags": [
+    "家庭肖像",
+    "及膝裤",
+    "长袜",
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "evidence": true,
+  "evidenceType": "传世油画",
+  "era": "工业革命前",
+  "short": "左边持杖坐着的尼尔斯·吕贝格头戴黑色折边帽，身穿褐色长外套，领间露出白布。及膝的深色裤子下接灰色长袜，低口黑鞋上扣着方形鞋扣。",
+  "background": "画家延斯·尤尔把吕贝格、儿子和儿媳安排在家族庄园内。吕贝格生于 1725 年，画像完成时约 72 岁；右侧站立、身穿黄色及膝裤的年轻人才是他的儿子。",
+  "caveat": "场景可定位到庄园，不能由此判定衣物在当地制作。复原仅取坐者，保留原画中的上衣、帽、长袜和鞋扣；衣料成分、坐姿下遮住的背部和扣件材质未详。",
+  "sources": [
+    [
+      "丹麦国家美术馆 · 延斯·尤尔，吕贝格家族，KMS6251",
+      "https://open.smk.dk/artwork/image/KMS6251"
+    ],
+    [
+      "丹麦百科 Lex · Niels Ryberg，生卒、职业及画中庄园",
+      "https://lex.dk/Niels_Ryberg"
+    ]
+  ],
+  "reference": "images/dk-court-ryberg-family-elder-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "延斯·尤尔，1797 年，丹麦国家美术馆 KMS6251。馆方 SMK Open 标记为公有领域。全画缩小转为 WebP，未裁切；对应左侧坐者。"
+}

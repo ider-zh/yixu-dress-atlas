@@ -1,0 +1,45 @@
+{
+  "id": "dk-court-nathanson-child-orange-dress",
+  "title": "纳坦松家族幼童的橙色短袖裙与绿鞋",
+  "yearRange": [
+    1818,
+    1818
+  ],
+  "date": 1818,
+  "when": "1818 年（肖像画断代）",
+  "country": "丹麦",
+  "region": "欧洲",
+  "denmarkPeriod": "绝对王权时期",
+  "denmarkRegion": "西兰岛",
+  "indexPlace": "丹麦 · 西兰岛 · 哥本哈根",
+  "place": "哥本哈根（纳坦松一家生活的城市，画家安排的家庭室内场景）",
+  "group": [
+    "儿童"
+  ],
+  "tags": [
+    "童装",
+    "家庭肖像",
+    "裙装",
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "evidence": true,
+  "evidenceType": "传世家庭肖像画",
+  "era": "近现代",
+  "short": "画面前景中央的幼童穿着橙色短袖裙。腰线紧靠胸下，裙摆有几道横向折纹，露出的白袜与绿色低口鞋十分醒目。",
+  "background": "埃克斯贝格把哥本哈根犹太商人纳坦松和家人画在同一间客厅里。站在穿紫色衣裙女子身前的幼童一手拿着细柄玩具，一手由大人牵着；画面两侧年长孩子穿着不同款式。",
+  "caveat": "画作摆设了父母从觐见王后归家的场景。幼童的性别和确切年龄未按裙装推断；复原取单人站姿，背扣、鞋面系法和裙摆层次只能近似呈现。",
+  "sources": [
+    [
+      "丹麦国家美术馆 · 埃克斯贝格，Familien Nathanson，KMS1241",
+      "https://open.smk.dk/artwork/image/KMS1241"
+    ],
+    [
+      "丹麦国家美术馆 SMK Connect · 家庭成员、场景和衣装解读",
+      "https://connect.smk.dk/vaerker/16-kms-1241"
+    ]
+  ],
+  "reference": "images/dk-court-nathanson-child-orange-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "埃克斯贝格，1818 年，丹麦国家美术馆 KMS1241。馆方 SMK Open 标记为公有领域。全画缩小转为 WebP，未裁切；对应前景穿橙色衣裙的幼童。"
+}

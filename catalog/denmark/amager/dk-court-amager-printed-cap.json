@@ -1,0 +1,41 @@
+{
+  "id": "dk-court-amager-printed-cap",
+  "title": "《阿迈厄岛姑娘》版画中的尖帽与系带前襟",
+  "yearRange": [
+    1804,
+    1804
+  ],
+  "date": 1804,
+  "when": "1804 年（版画断代）",
+  "country": "丹麦",
+  "region": "欧洲",
+  "denmarkPeriod": "绝对王权时期",
+  "denmarkRegion": "阿迈厄岛",
+  "indexPlace": "丹麦 · 阿迈厄岛",
+  "place": "阿迈厄岛（版画题名所指的人物地域，具体村庄及制版地未详）",
+  "group": [
+    "女性"
+  ],
+  "tags": [
+    "地方服饰",
+    "帽饰",
+    "版画",
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "evidence": true,
+  "evidenceType": "单色蚀刻版画",
+  "era": "近现代",
+  "short": "女子侧脸低头，尖顶帽的宽帽边绕有菱格纹。白色领片从颈后竖起，外衣敞开露出胸前成排的小扣和腰部交叉的系带。手里还拿着带叶的根菜。",
+  "background": "拉德据延斯·尤尔的画作刻制《En Amagerpige》。丹麦国家美术馆把这件编为 KKS16307f 的试印本定为 1804 年，另存同题的多个印本。",
+  "caveat": "1804 年是版画年代。题名给出人物的地域身份，未细分村落和职业。原版以明暗表现衣料，穿搭复原保留黑白色调；纤维、饰件材质和下装均不能从这张半身像确定。",
+  "sources": [
+    [
+      "丹麦国家美术馆 · 拉德据尤尔画作，En Amagerpige，试印本 KKS16307f",
+      "https://open.smk.dk/artwork/image/kks16307f"
+    ]
+  ],
+  "reference": "images/dk-court-amager-printed-cap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "拉德，1804 年，丹麦国家美术馆 KKS16307f。馆方 SMK Open 标记为公有领域。完整试印本缩小转为 WebP，保留原题签，未裁切。"
+}
