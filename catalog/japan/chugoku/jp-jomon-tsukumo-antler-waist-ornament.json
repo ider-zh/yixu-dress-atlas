@@ -1,0 +1,45 @@
+{
+  "id": "jp-jomon-tsukumo-antler-waist-ornament",
+  "title": "津云贝塚男性腰间的鹿角饰",
+  "japanPeriod": "绳文",
+  "japanRegion": "中国地方",
+  "yearRange": [
+    -2000,
+    -500
+  ],
+  "when": "约公元前 2000–前 500 年（遗址绳文后期至晚期的估算范围）",
+  "region": "东亚",
+  "indexPlace": "日本 · 冈山县笠冈",
+  "place": "日本冈山县笠冈市西大岛津云贝塚（出土地）",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "津云贝塚出土鹿角腰饰实物",
+  "short": "灰米色鹿角雕件约六厘米宽。一端收成细长尖部，另一端弯成钩形。笠冈市据随葬位置将它解释为腰饰。",
+  "background": "津云贝塚是濑户内沿岸的绳文墓地。笠冈市记载，发掘发现女性与腕上的贝轮同葬，也发现男性腰部附近的鹿角饰。笠冈市立乡土馆展示的这件饰物保留了鹿角被切削、磨制后的轮廓，能和墓中记录下来的佩戴位置相互参照。",
+  "caveat": "年代是遗址的考古分期范围。复原中的腰绳、左右位置、系挂方向与配套衣物均为推定，腰饰是否用于日常穿着也未详。 图示侧别为示意，发掘记录只确认在腰部。",
+  "sources": [
+    [
+      "笠冈市 · 津云贝塚出土原件照片与出土位置说明",
+      "https://www.city.kasaoka.okayama.jp/soshiki/39/2424.html"
+    ],
+    [
+      "笠冈市立乡土馆 · 原件另一视角、尺寸及遗址年代",
+      "https://www.city.kasaoka.okayama.jp/soshiki/39/49701.html"
+    ],
+    [
+      "广岛大学考古学研究室 · 津云及其他遗址随葬装身具研究",
+      "https://hiroshima.repo.nii.ac.jp/record/2033397/files/Koukogakukenkiyo_11_25.pdf"
+    ]
+  ],
+  "caption": null,
+  "date": -2000,
+  "era": "公元前证据",
+  "evidence": true,
+  "tags": [
+    "考古与馆藏证据",
+    "磨制鹿角腰饰"
+  ],
+  "country": "日本",
+  "reference": null
+}
