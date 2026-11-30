@@ -48,7 +48,7 @@ function getItems(){
  if (view === "region" && selection !== defaultChoice(view) && i.region !== selection) return false;
  if (view === "design" && selection !== defaultChoice(view) &&
      !(selection === "当代穿搭" ? i.date === null : i.tags.includes(selection))) return false;
- const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.tags,i.id].join(" ").toLowerCase();
+ const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.group,...i.tags,i.id].join(" ").toLowerCase();
  return (who==="全部人群"||i.group.includes(who))&&terms.every(term=>{
    const year=/^(公元前?)?([0-9]{1,4})(年)?$/.exec(term);
    if (!year || !i.yearRange || (!year[1] && !year[3] && year[2].length<3)) return searchable.includes(term);

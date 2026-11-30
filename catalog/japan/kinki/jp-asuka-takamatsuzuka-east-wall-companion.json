@@ -1,0 +1,47 @@
+{
+  "id": "jp-asuka-takamatsuzuka-east-wall-companion",
+  "title": "高松塚古坟东壁男子的青色上衣与悬袋",
+  "japanPeriod": "飞鸟",
+  "japanRegion": "近畿",
+  "yearRange": [
+    680,
+    720
+  ],
+  "when": "7 世纪末至 8 世纪初（古坟断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 奈良县明日香村",
+  "place": "日本奈良县高市郡明日香村，高松塚古坟东壁（壁画原址）",
+  "group": [
+    "男性",
+    "侍从"
+  ],
+  "evidenceType": "石室东壁男子群像",
+  "short": "东壁男子群像最南侧的人物戴深色帽，穿青绿色上衣，颈间带子垂下一只小袋。",
+  "background": "高松塚石室东西两壁分别绘有男女群像。关西大学博物馆在东壁识别出提袋、持深绿色华盖等不同物件。复原选取东壁最南侧戴帽并悬袋的人物，可与西壁女子的多色条纹长裙对照，观察同一座古坟的服装表现。",
+  "caveat": "古坟断代跨飞鸟末与奈良初。男子的姓名及身份未载，侍从是对图像角色的解释。颜料已经褪损，青绿色参照残存色，领口、腰系、下装和鞋履均含推定。",
+  "sources": [
+    [
+      "日本文化厅 · 高松塚古坟壁画现状，第 5 页东壁男子群像",
+      "https://www.bunka.go.jp/seisaku/bunkazai/takamatsu_kitora/pdf/94106601_01.pdf#page=5"
+    ],
+    [
+      "关西大学博物馆 · 壁画图像及东壁男子所持物说明",
+      "https://www.kansai-u.ac.jp/Museum/kohun.html"
+    ],
+    [
+      "国营飞鸟历史公园 · 高松塚古坟断代与石室构成",
+      "https://www.asuka-park.jp/area/takamatsuzuka/tumulus/"
+    ]
+  ],
+  "date": 680,
+  "era": "工业革命前",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "青色上衣与悬袋",
+    "考古与馆藏证据"
+  ],
+  "country": "日本",
+  "reference": null,
+  "caption": null
+}

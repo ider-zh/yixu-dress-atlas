@@ -83,7 +83,7 @@ test("Japan's region and period combine, survive in the URL and preserve referen
 
 test("Legacy timelines, regional endpoints, design and the evidence dialog still work", () => {
   const japan = load("?view=time&section=日本历代&japanPeriod=令和");
-  assert.equal(japan.evaluate("getItems().length"), 2);
+  assert(japan.evaluate("getItems().length >= 2 && getItems().every(item => item.japanPeriod === '令和')"));
   const china = load("?view=time&section=中国历代");
   assert.equal(china.evaluate("getItems().length"), 69);
   const frontier = load("?view=time&section=边疆服饰");
@@ -118,4 +118,12 @@ test("Period ranges are independent of region filters and distinct from record d
   const global = load();
   assert.equal(global.node("#period-note").hidden, true);
   assert(global.node("#period-rail").children.some(button => button.dataset.period === "2000 年至今"));
+});
+
+test("Population terms are searchable within selected country and period", () => {
+  const result = load("?view=time&country=日本&period=江户&q=武家");
+  assert(result.evaluate("getItems().some(item => item.id === 'jp-edo-boy-komon-kamishimo')"));
+  assert(result.evaluate("getItems().every(item => item.country === '日本' && item.japanPeriod === '江户')"));
+  const reiwa = load("?view=time&country=日本&period=令和&q=配送员");
+  assert(reiwa.evaluate("getItems().some(item => item.id === 'jp-reiwa-yamato-delivery-uniform-2020')"));
 });

@@ -1,0 +1,48 @@
+{
+  "id": "jp-edo-hokusai-fisherman-reed-waist-wrap",
+  "title": "北斋《渔夫》里的草束腰围与绑腿",
+  "japanPeriod": "江户",
+  "japanRegion": "地点未详",
+  "yearRange": [
+    1840,
+    1840
+  ],
+  "when": "约 1840 年（据落款推定，馆方著录 19 世纪）",
+  "region": "东亚",
+  "indexPlace": "日本",
+  "place": "日本（画中渔场未详）",
+  "group": [
+    "男性",
+    "渔民"
+  ],
+  "evidenceType": "葛饰北斋纸本设色挂轴《渔夫》，大都会艺术博物馆 29.100.507",
+  "short": "渔夫穿浅蓝灰短衣，腰间围着赤褐色草束状衣物，腰侧挂编织小篓。蓝布绑腿遮住小腿，脚掌露在外面。",
+  "background": "葛饰北斋把手持长柄渔网的老年渔夫画在水边。袖口顺着动作挽起，短腰围给腿部留出活动空间，渔篓系在腰侧。画款写有「八十一齢」。墨田北斋美术馆把北斋另一件同样署八十一岁的作品定在 1840 年，可据此推定本画约作于该年。",
+  "caveat": "大都会艺术博物馆只标 19 世纪，约 1840 年是据画款推年。原作未注明水域；腰围的纤维品种、上衣和绑腿的织料，以及服装背面结构皆需结合画面合理推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 葛饰北斋《Fisherman》，29.100.507",
+      "https://www.metmuseum.org/art/collection/search/45820"
+    ],
+    [
+      "大都会艺术博物馆 · 《渔夫》署款原照",
+      "https://images.metmuseum.org/CRDImages/as/original/29_100_507_03_sf.jpg"
+    ],
+    [
+      "墨田北斋美术馆 · 1840 年《唐土名所之绘》八十一岁署款对照",
+      "https://hokusai-museum.jp/modules/Collection/collections/view/1024"
+    ]
+  ],
+  "caption": "葛饰北斋《渔夫》服饰局部，19 世纪，大都会艺术博物馆 29.100.507。 公有领域，大都会艺术博物馆开放图像（局部）。",
+  "date": 1840,
+  "era": "近现代",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "短衣、草束腰围与绑腿",
+    "考古与馆藏证据"
+  ],
+  "country": "日本",
+  "reference": "images/jp-edo-hokusai-fisherman-reed-waist-wrap-reference.webp",
+  "referenceKind": "证据参考图"
+}

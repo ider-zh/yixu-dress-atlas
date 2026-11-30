@@ -1,0 +1,43 @@
+{
+  "id": "japan-muromachi-rakuchu-laundry-townswoman",
+  "japanPeriod": "室町",
+  "japanRegion": "近畿",
+  "title": "室町京都晒衣妇女的束腰短衣",
+  "yearRange": [
+    1525,
+    1525
+  ],
+  "when": "约1525年（室町后期，历博甲本断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 京都府京都市",
+  "place": "日本京都上京小川通东侧的町屋后院（屏风所绘地点）",
+  "group": [
+    "女性",
+    "家务劳动者"
+  ],
+  "evidenceType": "传世风俗画图像",
+  "short": "町屋后院的妇女抬手晾衣，灰蓝上衣袖口宽松，腰间束起，土黄下层垂至膝下，前侧有一道深色垂片。",
+  "background": "国立历史民俗博物馆藏《洛中洛外图屏风》历博甲本描绘了16世纪前半京都的街巷与四季。左隻第四扇，小川通东侧的町屋背后，一名妇女把小袖搭在晾衣线上。馆方还在同一扇辨出盆中洗衣的场景。屏风用这些细小的日常动作呈现城中居民的生活。",
+  "caveat": "所取人物来自人物图注「物干し」。画面比例很小，配色取现存画幅的近似色。下层的具体构造、深色垂片用途及鞋履都不易辨认。",
+  "sources": [
+    [
+      "日本国立历史民俗博物馆 · 《洛中洛外图屏风》历博甲本与1525年断代",
+      "https://www.rekihaku.ac.jp/education_research/gallery/webgallery/rakutyuu/theme/index.html"
+    ],
+    [
+      "日本国立历史民俗博物馆 · 左隻第四扇，晒衣局部与地点说明",
+      "https://www.rekihaku.ac.jp/education_research/gallery/webgallery/rakutyuu/theme/work36.html"
+    ]
+  ],
+  "caption": null,
+  "date": 1525,
+  "era": "工业革命前",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "束腰短衣",
+    "考古与馆藏证据"
+  ],
+  "country": "日本",
+  "reference": null
+}

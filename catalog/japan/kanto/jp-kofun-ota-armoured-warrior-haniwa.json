@@ -1,0 +1,42 @@
+{
+  "id": "jp-kofun-ota-armoured-warrior-haniwa",
+  "title": "太田饭塚町武人埴轮的挂甲与护颊冑",
+  "japanPeriod": "古坟",
+  "japanRegion": "关东",
+  "yearRange": [
+    501,
+    600
+  ],
+  "when": "公元 6 世纪（东京国立博物馆断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 群马县太田",
+  "place": "日本群马县太田市饭塚町（出土地）",
+  "group": [
+    "武人"
+  ],
+  "evidenceType": "东京国立博物馆藏武装男子埴轮，J-36697",
+  "short": "武人俑穿成排小铁片连缀的挂甲，肩、膝、臂和胫都有护具。冑的两边有护颊，后部有护颈。胸前以绳结收合。",
+  "background": "古坟时代晚期，关东的墓丘上可见不同人物形象的埴轮。太田市一带出土过数件制作精细、形制相近的武人埴轮。馆方据此推测当地活跃着制作埴轮的工匠群。这一尊的护具、衣袖和系绳细节保留得尤其清楚，提供了观察当时武人服饰的线索。",
+  "caveat": "原件为陶俑，金属原色、系带材质和内衣颜色为推定。馆方将它识别为武装男子，具体人物、军职和生平未知。",
+  "sources": [
+    [
+      "日本国立文化财机构 e国宝 · 埴轮 挂甲の武人，J-36697，图像及器物说明",
+      "https://emuseum.nich.go.jp/detail?content_base_id=100200"
+    ],
+    [
+      "日本国立文化财机构 ColBase · 同一藏品",
+      "https://colbase.nich.go.jp/collection_items/tnm/J-36697?locale=ja"
+    ]
+  ],
+  "caption": null,
+  "date": 501,
+  "era": "工业革命前",
+  "evidence": true,
+  "tags": [
+    "俑像与雕刻",
+    "铁片挂甲",
+    "考古与馆藏证据"
+  ],
+  "country": "日本",
+  "reference": null
+}

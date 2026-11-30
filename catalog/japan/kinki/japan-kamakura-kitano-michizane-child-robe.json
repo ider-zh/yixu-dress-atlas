@@ -1,0 +1,43 @@
+{
+  "id": "japan-kamakura-kitano-michizane-child-robe",
+  "japanPeriod": "镰仓",
+  "japanRegion": "近畿",
+  "title": "《北野天神缘起绘卷》中的幼年道真",
+  "yearRange": [
+    1267,
+    1299
+  ],
+  "when": "13世纪晚期（镰仓时代，绘卷断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 京都",
+  "place": "日本京都（平安京学者宅邸的传说场景，绘卷制作地点未详）",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "传世绘卷图像",
+  "short": "木廊上的孩子披着齐肩黑发，宽松浅褐衣袖顺着手臂垂落，衣身随坐姿铺在膝前。",
+  "background": "《北野天神缘起绘卷》记述菅原道真的生平传说及京都北野天满宫的由来。第一卷中，道真以五六岁孩子的形象出现在一名宫廷学者的宅邸，来到木廊前认父。画家把人物的坐姿和衣袖画在同一处木构空间里，留下镰仓时期表现儿童服饰的一例。",
+  "caveat": "绘卷成于13世纪晚期，故事发生在更早的平安时代。衣袍已经褪色，可据图辨认宽袖与坐姿下的轮廓，颜色、暗斑的原貌、衣料与完整剪裁仅能推测。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 《北野天神缘起绘卷》，25.224a–e",
+      "https://www.metmuseum.org/art/collection/search/45428"
+    ],
+    [
+      "大都会艺术博物馆 · 第一卷公有领域图像 DP244637",
+      "https://images.metmuseum.org/CRDImages/as/original/DP244637.jpg"
+    ]
+  ],
+  "caption": "《北野天神缘起绘卷》第一卷幼年道真局部，大都会艺术博物馆藏，25.224a–e。公有领域，已裁切。",
+  "date": 1267,
+  "era": "工业革命前",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "宽袖袍服",
+    "考古与馆藏证据"
+  ],
+  "country": "日本",
+  "reference": "images/japan-kamakura-kitano-michizane-child-robe-reference.webp",
+  "referenceKind": "证据参考图"
+}
