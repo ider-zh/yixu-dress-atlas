@@ -1,0 +1,46 @@
+{
+  "id": "jp-nara-shosoin-hayasode-workwear",
+  "title": "正仓院所存奈良时代麻布作业衣「早袖」",
+  "japanPeriod": "奈良",
+  "japanRegion": "近畿",
+  "yearRange": [
+    710,
+    794
+  ],
+  "when": "奈良时代，约 8 世纪（时代索引）",
+  "region": "东亚",
+  "indexPlace": "日本 · 奈良（收藏地）",
+  "place": "日本奈良县奈良市正仓院（收藏地），制作与实际穿用地点未详",
+  "group": [
+    "劳动者"
+  ],
+  "evidenceType": "正仓院传世麻布作业衣，第 3 号（第 123 号柜）",
+  "short": "粗麻布对折后在中央开领孔，两边在腋下缝合成袖。衣身约 34 厘米长，刚好覆盖肩背和上身。",
+  "background": "正仓院文书中记有「早袖」这种作业衣。宫内厅著录指出，短衣只用一块麻布折叠成形，从头套入即可。馆方推测，它可以保护内层衣物免于弄脏，也可能像束袖带一样帮助收住内层衣袖。早袖因而提供了奈良时代劳动衣着的实物线索。",
+  "caveat": "奈良时代是服式和正仓院文书的语境，原件没有具体纪年，确切工种、制作地点及穿用者性别未详。复原图以成年男性示范，外罩之下的衣物为推定。",
+  "sources": [
+    [
+      "日本宫内厅正仓院 · 早袖第 3 号，传世原件",
+      "https://shosoin.kunaicho.go.jp/treasures/?id=0000013101"
+    ],
+    [
+      "日本宫内厅正仓院 · 原件图像、麻布材质及作业衣说明",
+      "https://shosoin.kunaicho.go.jp/api/treasures/0000013101?language=ja-JP"
+    ],
+    [
+      "奈良国立博物馆 · 第 73 回正仓院展，麻布作业衣",
+      "https://www.narahaku.go.jp/wordpress/wp-content/uploads/2021/10/20211004_shosoin_list.pdf"
+    ]
+  ],
+  "caption": null,
+  "date": 710,
+  "era": "工业革命前",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "短身套头麻衣",
+    "考古与馆藏证据"
+  ],
+  "country": "日本",
+  "reference": null
+}

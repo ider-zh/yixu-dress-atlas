@@ -1,0 +1,44 @@
+{
+  "id": "jp-edo-yokohama-sadahide-townswoman-battledore",
+  "title": "1861 年横滨商馆版画里的町人女子和服",
+  "japanPeriod": "江户",
+  "japanRegion": "关东",
+  "yearRange": [
+    1861,
+    1861
+  ],
+  "when": "1861 年（江户末期，馆方断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 神奈川县横滨",
+  "place": "日本横滨（版画题名所载地点，今神奈川县横滨市）",
+  "group": [
+    "女性",
+    "町人"
+  ],
+  "evidenceType": "歌川贞秀三联木版画《横滨商馆真图》，大都会艺术博物馆 JP3245",
+  "short": "町人女子身穿藏蓝和服，领缘、袖口和提起的袍角露出珊瑚红内层，束红底金花腰带，手中拿着羽子板。",
+  "background": "横滨于 1859 年开港，日本商店和外国商馆随之建立。歌川贞秀在 1861 年的三联版画中画下一名日本町人女子与西洋女子玩打羽子板。日本女子一手提起袍角，露出红色内层。她的藏蓝长衣、纹样腰带及盘发，与同场西洋女子的裙装、披肩和帽饰同时出现在画中。",
+  "caveat": "版画能提供衣色、层次及配饰的线索，服装实际纤维、衣背和人物姓名未详。AI 图以画中持浅黄羽子板的藏蓝衣女子为对象。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 歌川贞秀《横滨商馆真图》，JP3245",
+      "https://www.metmuseum.org/art/collection/search/55257"
+    ],
+    [
+      "横滨市 · 横滨港开港史",
+      "https://www.city.yokohama.lg.jp/lang/overseas/port/about_us/outline/overview.html"
+    ]
+  ],
+  "caption": "歌川贞秀《横滨商馆真图》局部，1861 年，取画中持浅黄羽子板的藏蓝衣女子。大都会艺术博物馆 JP3245。 公有领域，大都会艺术博物馆开放图像（局部）。",
+  "date": 1861,
+  "era": "近现代",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "藏蓝花纹和服与红金带",
+    "考古与馆藏证据"
+  ],
+  "country": "日本",
+  "reference": "images/jp-edo-yokohama-sadahide-townswoman-battledore-reference.webp",
+  "referenceKind": "证据参考图"
+}

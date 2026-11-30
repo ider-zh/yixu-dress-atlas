@@ -1,0 +1,47 @@
+{
+  "id": "japan-momoyama-konparu-child-noh-nuihaku",
+  "japanPeriod": "安土桃山",
+  "japanRegion": "近畿",
+  "title": "奈良金春家传来的桃山能乐童役缝箔",
+  "yearRange": [
+    1573,
+    1600
+  ],
+  "when": "16世纪后期（安土桃山时代，馆方断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 奈良",
+  "place": "日本奈良（金春家传承地，成衣制作与特定演出地点未详）",
+  "group": [
+    "儿童",
+    "能乐演员"
+  ],
+  "evidenceType": "传世成衣实物",
+  "short": "白地小袖垂下长袖，在肩、上袖和下摆密绣桐、凤凰、芦苇、樱花与雪竹，衣身中央大面积留白。",
+  "background": "缝箔结合刺绣与金银箔装饰。桃山时代的能乐演员可把此类衣物穿作外衣，使肩裾纹样在舞台上清晰可见。这件出自奈良金春家传承的实物，在肩与下摆以带圆折的州滨形界定密绣区域。东京国立博物馆据其尺寸较小和垂袖式样，推测由能乐童役穿用。",
+  "caveat": "童役用途据馆方判断，具体角色、穿者和演出日期未详。现存照片中刺绣底色的金银装饰大多已经脱落，腰系、鞋履与上身着装方式属于示意。",
+  "sources": [
+    [
+      "日本国立文化财机构 · 东京国立博物馆 I-3245，高清图与著录",
+      "https://emuseum.nich.go.jp/detail?content_base_id=100555&content_part_id=0&content_pict_id=0&langId=ja"
+    ],
+    [
+      "东京国立博物馆 · 奈良金春家传来的能面、能装束",
+      "https://www.tnm.jp/modules/r_free_page/index.php?id=1842"
+    ],
+    [
+      "日本国立文化财机构 · ColBase 缝箔童役条目",
+      "https://colbase.nich.go.jp/collection_items/tnm/I-3245?locale=ja"
+    ]
+  ],
+  "caption": null,
+  "date": 1573,
+  "era": "工业革命前",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "肩裾缝箔",
+    "考古与馆藏证据"
+  ],
+  "country": "日本",
+  "reference": null
+}

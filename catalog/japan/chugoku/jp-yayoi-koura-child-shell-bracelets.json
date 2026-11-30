@@ -1,0 +1,45 @@
+{
+  "id": "jp-yayoi-koura-child-shell-bracelets",
+  "title": "古浦砂丘遗址弥生儿童的十四枚贝腕轮",
+  "japanPeriod": "弥生",
+  "japanRegion": "中国地方",
+  "yearRange": [
+    -800,
+    -350
+  ],
+  "when": "弥生前期（公元前约 800–350 年为检索估算）",
+  "region": "东亚",
+  "indexPlace": "日本 · 岛根县松江",
+  "place": "日本岛根县松江市鹿岛町古浦砂丘遗址（出土地）",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "考古出土贝腕轮、原位照片和实测图（2 号儿童）",
+  "short": "2 号儿童出土时，右腕有六枚贝环，左腕有八枚。贝环是将双壳贝穿孔并打磨成形，边缘宽窄略有起伏。",
+  "background": "古浦砂丘墓地位于日本海岸。当地史料馆记录，2 号儿童佩戴的十四枚腕轮以生活在泥质水域的双壳贝制成，贝类原料在古浦附近不见。同墓地还有儿童佩戴用其他海贝制作的腕轮。这些材料的来源为研究当时的海岸交换提供了线索。",
+  "caveat": "右六、左八来自发掘记录。儿童性别及贝环是否日常使用未详，前期绝对年代是依当地弥生年代框架作的检索估算。复原中的粗布短衣、发式和儿童具体年龄为示意。 复原图示意双腕叠戴，枚数以发掘记录为准。",
+  "sources": [
+    [
+      "松江市立鹿岛历史民俗资料馆 · 2 号儿童腕轮实测图及原位影像，第 46 期",
+      "https://www.city.matsue.lg.jp/material/files/group/32/siryoukanndayorino46.pdf"
+    ],
+    [
+      "日本国立历史民俗博物馆 · 山阴弥生前期墓地研究，表 4",
+      "https://rekihaku.repo.nii.ac.jp/record/282/files/kenkyuhokoku_185_04.pdf"
+    ],
+    [
+      "岛根县 · 古浦砂丘遗址与墓地年代",
+      "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shiseki/sanninshisekinwkaigi/shiseki-exploration/kourasakyu.html"
+    ]
+  ],
+  "caption": null,
+  "date": -800,
+  "era": "公元前证据",
+  "evidence": true,
+  "tags": [
+    "考古与馆藏证据",
+    "磨制双壳贝腕轮"
+  ],
+  "country": "日本",
+  "reference": null
+}
