@@ -4,7 +4,7 @@ const markers=[["欧洲",9,51],["北非",28,27],["东非",40,-5],["东亚",137,3
 const chinaChapter="中国历代";
 const japanChapter="日本历代";
 const frontierChapter="边疆服饰";
-const dynastyOptions=["先秦","商","西周","春秋","战国","秦","汉","西汉","东汉","魏晋","南北朝","隋","唐","吐蕃","五代十国","辽","北宋","西夏","大理","南宋","金","元","明","清","晚清至20世纪初","民国","20世纪中叶"];
+const dynastyOptions=["先秦","商","西周","春秋","战国","秦","汉","西汉","东汉","魏晋","南北朝","隋","唐","吐蕃","五代十国","辽","大理","北宋","西夏","金","南宋","元","明","清","晚清至20世纪初","民国","20世纪中叶"];
 const chinaRegionOptions=["东北","华北","西北","华东","华中","华南","西南","地点未详"];
 const japanPeriodOptions=["绳文","弥生","古坟","飞鸟","奈良","平安","镰仓","室町","安土桃山","江户","明治","大正","昭和","平成","令和","跨时期"];
 const views={
@@ -185,15 +185,21 @@ function timelineOptions(stages) {
     ["", stages.reduce((total, [, entries]) => total + entries.length, 0)],
     ...stages.map(([label, items]) => [label, items.length]),
   ];
-  const signature = JSON.stringify(buttons);
+  const signature = JSON.stringify([state.country, buttons]);
   if (rail.dataset.periods !== signature) {
     rail.dataset.periods = signature;
     rail.replaceChildren(...buttons.map(([period, count]) => {
       const button = make("button", "period-stop");
       button.type = "button";
       button.dataset.period = period;
-      button.append(make("span", "period-mark"), make("span", "period-name", period || "全部时期"),
-        make("small", "period-count", count + " 条"));
+      const mark = make("span", "period-mark");
+      mark.setAttribute("aria-hidden", "true");
+      const years = historicalStageRange(state.country, period);
+      const name = period || "全部时期";
+      button.append(mark, make("span", "period-name", name));
+      if (years) button.append(make("span", "period-years", years));
+      else if (period === "跨时期") button.append(make("span", "period-years", "按条目断代"));
+      button.append(make("small", "period-count", count + " 条"));
       button.onclick = () => {
         state.period = period;
         sync();
@@ -201,16 +207,63 @@ function timelineOptions(stages) {
       };
       return button;
     }));
-    rail.scrollLeft = 0;
+    rail.scrollTo({left: 0, behavior: "instant"});
   }
+  const selectionChanged = rail.dataset.activePeriod !== state.period;
+  rail.dataset.activePeriod = state.period;
   for (const button of rail.children) {
-    const current = button.dataset.period === state.period;
-    button.setAttribute("aria-pressed", String(current));
-    if (current && button.offsetLeft + button.offsetWidth > rail.scrollLeft + rail.clientWidth) {
-      rail.scrollLeft = button.offsetLeft - 12;
+    button.setAttribute("aria-pressed", String(button.dataset.period === state.period));
+  }
+  if (selectionChanged) revealActivePeriod(rail);
+  updatePeriodControls();
+  const note = $("#period-note");
+  const sources = chronologySources[state.country];
+  note.hidden = !sources;
+  if (sources && note.dataset.country !== state.country) {
+    note.dataset.country = state.country;
+    note.textContent = state.country === "日本"
+      ? "分期为概略范围，考古时期可因地区而异。"
+      : "分期为概略范围，部分朝代与历史时期并存。";
+    for (const [label, url] of sources) {
+      const link = make("a", "", label + " ↗");
+      link.href = url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      note.append(link);
     }
   }
 }
+
+function revealActivePeriod(rail) {
+  const button = rail.querySelector('[aria-pressed="true"]');
+  if (!button) return;
+  const start = button.offsetLeft;
+  const end = start + button.offsetWidth;
+  if (start < rail.scrollLeft) rail.scrollTo({left: start - 12, behavior: "instant"});
+  else if (end > rail.scrollLeft + rail.clientWidth) {
+    rail.scrollTo({left: end - rail.clientWidth + 12, behavior: "instant"});
+  }
+}
+
+function updatePeriodControls() {
+  const rail = $("#period-rail");
+  const remaining = rail.scrollWidth - rail.clientWidth;
+  $("#period-controls").hidden = remaining <= 2;
+  $("#period-back").disabled = rail.scrollLeft <= 1;
+  $("#period-forward").disabled = rail.scrollLeft >= remaining - 1;
+}
+
+const periodRail = $("#period-rail");
+periodRail.addEventListener("scroll", updatePeriodControls, {passive: true});
+if (typeof ResizeObserver !== "undefined") {
+  new ResizeObserver(() => {
+    revealActivePeriod(periodRail);
+    updatePeriodControls();
+  }).observe(periodRail);
+}
+$("#period-back").onclick = () => periodRail.scrollBy({left: -periodRail.clientWidth * .75});
+$("#period-forward").onclick = () => periodRail.scrollBy({left: periodRail.clientWidth * .75});
+
 
 const galleryGrid = "row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4";
 
@@ -228,7 +281,11 @@ function renderTimelineResults(results, items, stages) {
     const title = make("h3", "", stage);
     title.id = "timeline-era-" + timelineStageOrder().indexOf(stage);
     section.setAttribute("aria-labelledby", title.id);
-    head.append(title, make("span", "", timeRange(entries) + " · " + entries.length + " 条"));
+    const caption = make("div", "timeline-era-title");
+    caption.append(title);
+    const years = historicalStageRange(state.country, stage);
+    if (years) caption.append(make("span", "era-calendar-range", years));
+    head.append(caption, make("span", "era-records-range", "本组史料 " + timeRange(entries) + " · " + entries.length + " 条"));
     const cards = make("div", galleryGrid);
     cards.append(...entries.map(cardFor));
     section.append(head, cards);
