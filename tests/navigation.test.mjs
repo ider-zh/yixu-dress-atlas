@@ -73,7 +73,7 @@ test("Japan's region and period combine, survive in the URL and preserve referen
   assert.equal(writtenUrl().searchParams.get("japanRegion"), "四国");
   assert.equal(evaluate("getItems().map(i=>i.id).join()"), "jp-shikoku-tokushima-tafu-1942");
   assert.equal(node("#results").children.length, 1);
-  assert.equal(node("#results").children[0].children[0].children[0].textContent, "昭和");
+  assert.equal(node("#results").children[0].children[0].children[0].children[0].textContent, "昭和");
   const details = load("?view=time&country=日本&japanRegion=中国地方&period=古坟#jp-kofun-shimane-iwayaato-brimmed-cap");
   assert.equal(details.evaluate("getItems().length"), 1);
   assert.equal(details.node("#detail").open, true);
@@ -97,4 +97,24 @@ test("Legacy timelines, regional endpoints, design and the evidence dialog still
   const detail = load("#egypt-pair");
   assert(detail.node("#detail").open);
   assert(existsSync(new URL("assets/map.webp", dist)));
+});
+
+test("Period ranges are independent of region filters and distinct from record dates", () => {
+  const {node, evaluate} = load("?view=time&country=日本&japanRegion=四国&period=昭和");
+  const rail = node("#period-rail");
+  const showa = rail.children.find(button => button.dataset.period === "昭和");
+  assert.equal(showa.attributes["aria-pressed"], "true");
+  assert(showa.children.some(child => child.textContent === "公元 1926–1989 年"));
+  const head = node("#results").children[0].children[0];
+  assert.equal(head.children[0].children[1].textContent, "公元 1926–1989 年");
+  assert.equal(head.children[1].textContent, "本组史料 1942 年 · 1 条");
+  assert.equal(evaluate('historicalStageRange("日本", "跨时期")'), "");
+  assert(evaluate('japanPeriodOptions.filter(stage => stage !== "跨时期").every(stage => historicalStageRange("日本", stage))'));
+  const china = load("?view=time&country=中国&period=西汉");
+  assert(china.node("#period-rail").children.some(button =>
+    button.children.some(child => child.textContent === "公元前 206 年至公元 9 年")));
+  assert(china.evaluate('dynastyOptions.every(stage => historicalStageRange("中国", stage))'));
+  const global = load();
+  assert.equal(global.node("#period-note").hidden, true);
+  assert(global.node("#period-rail").children.some(button => button.dataset.period === "2000 年至今"));
 });

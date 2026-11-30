@@ -91,39 +91,81 @@
   padding: 5px 10px; color: var(--ink); font-size: 14px;
 }
 .timeline-options button[aria-pressed="true"] { color: var(--paper); background: var(--green); border-color: var(--green); }
+.period-panel {
+  margin: 20px 0 22px;
+  padding: 14px clamp(12px, 2vw, 24px) 12px;
+  background: #f1eee4;
+  border: 1px solid #ded9c9;
+  border-top: 2px solid #637160;
+}
+.period-panel-head {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; margin-bottom: 9px;
+}
+.period-panel-head h3 { font: 650 clamp(20px, 2vw, 26px)/1.25 var(--serif); }
+#period-controls .btn {
+  min-width: 38px; min-height: 36px;
+  --bs-btn-color: var(--ink);
+  --bs-btn-border-color: #9c9d8d;
+  --bs-btn-hover-bg: var(--green);
+  --bs-btn-hover-border-color: var(--green);
+  --bs-btn-active-bg: var(--green);
+  --bs-btn-active-border-color: var(--green);
+  --bs-btn-disabled-border-color: #9c9d8d;
+}
 .period-rail {
-  position: relative; display: flex; overflow-x: auto; gap: 0;
-  margin: 18px 0 20px; padding: 4px 4px 8px;
-  scrollbar-width: thin; scrollbar-color: #9a9e91 var(--paper);
+  display: flex; align-items: stretch; position: relative; overflow-x: auto;
+  padding: 4px 0 9px; scroll-behavior: smooth;
+  scrollbar-width: thin; scrollbar-color: #8b9587 #f1eee4;
 }
 .period-stop {
-  flex: 1 0 auto; display: grid; justify-items: start; position: relative;
-  padding: 6px 13px 8px; min-width: 84px; min-height: 81px;
-  background: transparent; color: var(--muted); text-align: left; border: 0;
+  display: grid; align-content: start; justify-items: start; position: relative;
+  grid-template-rows: 20px auto minmax(32px, auto) auto; gap: 4px;
+  flex: 1 0 132px; padding: 5px 12px 9px; min-height: 107px;
+  background: transparent; color: var(--ink); text-align: left; border: 0;
 }
-.period-stop::before { content: ""; position: absolute; inset: 11px 0 auto; border-top: 1px solid var(--rule); }
-.period-stop:first-child::before { left: 18px; }
-.period-stop:last-child::before { right: calc(100% - 18px); }
-.period-mark { width: 11px; height: 11px; position: relative; border: 1px solid var(--green); border-radius: 50%; background: var(--paper); }
-.period-name { font-size: 15px; font-weight: 650; white-space: nowrap; }
-.period-count { font-size: 11px; }
-.period-stop[aria-pressed="true"] { color: var(--ink); background: #e9eee3; }
-.period-stop[aria-pressed="true"] .period-mark { background: var(--green); }
-.period-stop:hover .period-name { text-decoration: underline; text-underline-offset: .2em; }
+.period-stop::before { content: ""; position: absolute; inset: 13px 0 auto; border-top: 1px solid #9ca695; }
+.period-stop:first-child::before { left: 17px; }
+.period-stop:last-child::before { right: calc(100% - 17px); }
+.period-mark {
+  width: 11px; height: 11px; margin-top: 3px; position: relative;
+  border: 1px solid #536958; border-radius: 50%; background: #f1eee4;
+}
+.period-name { grid-row: 2; font: 650 16px/1.22 var(--serif); }
+.period-years { grid-row: 3; color: #4a594d; font: 550 11px/1.35 var(--sans); font-variant-numeric: tabular-nums; }
+.period-count { grid-row: 4; color: #4a594d; font-size: 11px; white-space: nowrap; }
+.period-stop:not(:has(.period-years)) .period-count { grid-row: 3; }
+.period-stop:hover { background: #e7e9df; }
+.period-stop[aria-pressed="true"] {
+  background: #dfe8db; box-shadow: inset 0 -2px #546e59;
+}
+.period-stop[aria-pressed="true"] .period-mark {
+  background: var(--green); border-color: var(--green); box-shadow: 0 0 0 3px #dfe8db, 0 0 0 4px #6c846d;
+}
 .period-stop:focus-visible { outline-offset: -2px; }
+.period-note { margin: 8px 0 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.period-note a { display: inline-block; margin-inline-start: .8em; }
 .timeline-era + .timeline-era { margin-top: clamp(30px, 5vw, 60px); }
 .timeline-era-head {
-  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
-  gap: 4px 14px; border-bottom: 1px solid var(--rule); padding: 7px 0 9px; margin: 0 0 13px;
+  display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+  gap: 8px 16px; border-bottom: 1px solid var(--rule); padding: 7px 0 12px; margin: 0 0 15px;
 }
+.timeline-era-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
 .timeline-era-head h3 { font: 650 clamp(23px, 2.4vw, 34px)/1.2 var(--serif); }
-.timeline-era-head span { color: var(--muted); font-size: 13px; }
+.era-calendar-range {
+  color: var(--green); background: #e7ebe2; padding: 3px 7px;
+  font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums;
+}
+.era-records-range { color: var(--muted); font-size: 13px; }
+@media (prefers-reduced-motion: reduce) {
+  .period-rail { scroll-behavior: auto; }
+}
 @media (max-width: 640px) {
   .featured-places { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .place-card img { height: clamp(118px, 38vw, 185px); }
   .place-card-label { padding-inline: 10px; }
   .timeline-options { gap: 8px 12px; }
-  .period-stop { min-width: 74px; }
+  .period-stop { flex-basis: 116px; padding-inline: 10px; }
 }
 
 .museum-hero {
