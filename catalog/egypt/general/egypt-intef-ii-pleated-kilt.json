@@ -1,0 +1,39 @@
+{
+  "id": "egypt-intef-ii-pleated-kilt",
+  "title": "因特夫二世供奉浮雕中的细褶围裙",
+  "date": -2108,
+  "yearRange": [
+    -2108,
+    -2059
+  ],
+  "when": "第十一王朝前半，约公元前 2108–2059 年",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "第一中间期",
+  "indexPlace": "埃及 · 底比斯",
+  "place": "埃及底比斯 · 石碑可能来自塔里夫墓地",
+  "group": [
+    "男性",
+    "王室"
+  ],
+  "era": "古埃及",
+  "tags": [
+    "围裹",
+    "褶裥",
+    "宽领饰"
+  ],
+  "evidence": true,
+  "evidenceType": "石灰岩墓碑浮雕",
+  "short": "浮雕中的供奉者因特夫二世穿细密起褶的围裙，配宽领饰和卷发假发。",
+  "background": "当时仍有多个统治中心。石碑可能立于因特夫二世在底比斯的墓院，描绘他向拉神和哈托尔献上啤酒和牛奶。",
+  "caveat": "浮雕表现的是王室供奉。亚麻质地、浅色围裙、领饰配色和围裙背部的系法由复原推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 13.182.3",
+      "https://www.metmuseum.org/art/collection/search/544201"
+    ]
+  ],
+  "reference": "images/egypt-intef-ii-pleated-kilt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "因特夫二世墓碑 · 大都会艺术博物馆 13.182.3 · 公有领域"
+}

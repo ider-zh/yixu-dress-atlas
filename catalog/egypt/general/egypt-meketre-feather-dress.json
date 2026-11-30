@@ -1,0 +1,39 @@
+{
+  "id": "egypt-meketre-feather-dress",
+  "title": "梅凯特雷墓供物女像的羽纹长裙",
+  "date": -1981,
+  "yearRange": [
+    -1981,
+    -1975
+  ],
+  "when": "第十二王朝初，约公元前 1981–1975 年",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "中王国",
+  "indexPlace": "埃及 · 底比斯",
+  "place": "埃及底比斯南阿萨西夫 · 梅凯特雷墓 TT 280 出土",
+  "group": [
+    "女性",
+    "供物者"
+  ],
+  "era": "古埃及",
+  "tags": [
+    "长裙",
+    "羽纹",
+    "宽领饰"
+  ],
+  "evidence": true,
+  "evidenceType": "彩绘木质随葬像",
+  "short": "顶篮、右手提鸭的供物女像戴三分式假发，着彩绘羽纹长裙。裙身贴合，腿前可见一块垂直纹的深色下段。",
+  "background": "这尊女像和现藏开罗的同类像都为梅凯特雷的墓室制作。大都会把她解释为庄园持续供给的象征，并指出羽纹服饰也常与女神图像相关。",
+  "caveat": "供物者是随葬形象，身份与真实穿者不明。木像保留纹样和色区，图中织物、褶量和肩部连接方式为演示推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 20.3.7",
+      "https://www.metmuseum.org/art/collection/search/544210"
+    ]
+  ],
+  "reference": "images/egypt-meketre-feather-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "梅凯特雷墓供物女像 · 大都会艺术博物馆 20.3.7 · 公有领域"
+}

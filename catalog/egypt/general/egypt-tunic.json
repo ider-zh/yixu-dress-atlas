@@ -27,5 +27,14 @@
   ],
   "country": "埃及",
   "reference": "images/egypt-tunic-reference.webp",
-  "referenceKind": "结构示意"
+  "referenceKind": "结构示意",
+  "egyptPeriod": "新王国",
+  "yearRange": [
+    -1473,
+    -1458
+  ],
+  "indexPlace": "埃及 · 卢克索",
+  "evidence": true,
+  "evidenceType": "考古出土成衣",
+  "background": "这件童装用一幅亚麻布裁制，肩线无需另缝袖片。"
 }

@@ -1,0 +1,37 @@
+{
+  "id": "egypt-fatimid-embroidered-funeral-tunic",
+  "title": "法蒂玛时期的竖纹亚麻葬衣",
+  "date": 1001,
+  "yearRange": [
+    1001,
+    1100
+  ],
+  "when": "公元 11 世纪",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "法蒂玛时期",
+  "indexPlace": "埃及 · 地点未详",
+  "place": "埃及 · 馆方标注制作地，城市未载",
+  "group": [
+    "男性",
+    "丧葬"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "亚麻",
+    "罩衫",
+    "刺绣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "short": "浅棕亚麻直身短袖衣，前襟有两条竖向仿铭文刺绣，绣线包括蓝色、粉色及无染丝线。",
+  "background": "阿什莫林博物馆把 EA1998.210 编目为男性葬用罩衫。成衣让人看到仿文字的装饰如何沿领口两侧向下排列。",
+  "caveat": "馆方编目依据葬用背景。演示只呈现衣物轮廓，穿者、下摆落点和保存前的原色未详。",
+  "sources": [
+    [
+      "阿什莫林博物馆 · EA1998.210",
+      "https://jameelcentre.ashmolean.org/collection/921/per_page/100/offset/0/sort_by/date/category/textiles/object/19641"
+    ]
+  ],
+  "reference": null
+}

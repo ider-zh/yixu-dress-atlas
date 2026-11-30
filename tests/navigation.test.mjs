@@ -127,3 +127,25 @@ test("Population terms are searchable within selected country and period", () =>
   const reiwa = load("?view=time&country=日本&period=令和&q=配送员");
   assert(reiwa.evaluate("getItems().some(item => item.id === 'jp-reiwa-yamato-delivery-uniform-2020')"));
 });
+
+test("Egypt's chronology groups every record and supports year, population, and detail links", () => {
+  const egypt = load("?view=time&country=埃及");
+  const rail = egypt.node("#period-rail");
+  const periods = rail.children.slice(1).map(button => button.dataset.period);
+  assert.equal(periods[0], "前王朝晚期");
+  assert.equal(periods.at(-1), "共和国时期");
+  assert.equal(periods.join(), egypt.evaluate('Object.keys(historicalStageRanges["埃及"]).join()'));
+  assert.equal(egypt.node("#results").children.flatMap(section => section.children[1].children).length,
+    egypt.evaluate("getItems().length"));
+  assert(egypt.evaluate("getItems().every(item => item.evidence && item.sources.length && item.yearRange)"));
+  assert.equal(egypt.node("#period-note").hidden, false);
+
+  rail.children.find(button => button.dataset.period === "拜占庭至伊斯兰早期").onclick();
+  assert.equal(egypt.writtenUrl().searchParams.get("period"), "拜占庭至伊斯兰早期");
+  assert.equal(egypt.evaluate("getItems().map(item => item.id).join()"), "pre-africa-1");
+
+  const child = load("?view=time&country=埃及&period=新王国&who=儿童&q=公元前1460年#egypt-tunic");
+  assert.equal(child.evaluate("getItems().map(item => item.id).join()"), "egypt-tunic");
+  assert(child.node("#detail").open);
+  assert(child.node("#detail-body").children.some(item => item.textContent === "资料出处"));
+});

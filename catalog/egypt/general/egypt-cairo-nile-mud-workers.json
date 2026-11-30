@@ -1,0 +1,39 @@
+{
+  "id": "egypt-cairo-nile-mud-workers",
+  "title": "开罗尼罗河运泥女工的长衣与头巾",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1923
+  ],
+  "when": "约公元 1900–1923 年（档案断代）",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "穆罕默德·阿里王朝",
+  "indexPlace": "埃及 · 开罗",
+  "place": "埃及开罗尼罗河沿岸 · 照片拍摄地，具体河段未载",
+  "group": [
+    "女性",
+    "农业劳动者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "长衣",
+    "头巾",
+    "劳动服"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "short": "取照片左侧正在顶筐行走的女工。衣物为深调长衣，头部有垂布，抬手时衣袖沿手臂垂下。",
+  "background": "卡彭特收藏记录两名女子把尼罗河泥顶运至附近土地施肥。河岸现场使长衣、头部覆盖与搬运姿势能在同一画面中比照。",
+  "caveat": "黑白照片支持深浅与轮廓。具体配色、纤维、头巾系法、鞋履与容器材质均未能识别。",
+  "sources": [
+    [
+      "美国国会图书馆 · LC-USZ62-93247",
+      "https://www.loc.gov/pictures/item/93512776/"
+    ]
+  ],
+  "reference": "images/egypt-cairo-nile-mud-workers-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "开罗运泥女工 · 美国国会图书馆 LC-USZ62-93247 · 馆方记录无已知发布限制"
+}

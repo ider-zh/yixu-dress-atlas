@@ -1,0 +1,41 @@
+{
+  "id": "egypt-amenopetemhat-shendyt",
+  "title": "北方歌者总管的短褶围裙",
+  "date": -664,
+  "yearRange": [
+    -664,
+    -610
+  ],
+  "when": "第二十六王朝普萨美提克一世在位期间，公元前 664–610 年",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "后期王朝",
+  "indexPlace": "埃及 · 孟斐斯（传）",
+  "place": "埃及 · 据传来自孟斐斯普塔神庙",
+  "group": [
+    "男性",
+    "歌者总管"
+  ],
+  "era": "古埃及",
+  "tags": [
+    "围裹",
+    "褶裥",
+    "仪礼服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "跪姿石像及馆方研究",
+  "short": "持哈托尔标志的阿蒙奥佩泰姆哈特跪像穿着短褶围裙。馆方研究将这件围裙辨识为 shendyt。",
+  "background": "铭文所列职衔包括北方歌者总管。馆方认为跪像的人体处理复用了古王国及中王国的造型风格，相关研究也把短褶围裙放在这一复古背景中解读。",
+  "caveat": "雕像记录仪礼形象。裙料、白色和衣褶的软硬为复原推定。图中打底衫和短裤为现代演示所加。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 24.2.2",
+      "https://www.metmuseum.org/art/collection/search/548362"
+    ],
+    [
+      "大都会馆刊 · The Statue of Amenemope-em-hat",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/The_Statue_of_Amenemope_em_hat_The_Metropolitan_Museum_Journal_v_8_1973.pdf"
+    ]
+  ],
+  "reference": null
+}

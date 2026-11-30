@@ -29,12 +29,15 @@
   "evidence": true,
   "reference": "images/pre-africa-1-reference.webp",
   "caption": "馆方标注 Public Domain（开放获取）。",
-  "material": "古代晚期至中世纪早期",
+  "material": "亚麻、羊毛",
   "evidenceType": "服装实物",
   "yearRange": [
     401,
     900
   ],
   "country": "埃及",
-  "referenceKind": "证据参考图"
+  "referenceKind": "证据参考图",
+  "egyptPeriod": "拜占庭至伊斯兰早期",
+  "indexPlace": "埃及 · 城市未详",
+  "background": "大都会藏 89.18.317 号童装的断代横跨拜占庭统治与伊斯兰早期。左肩的系结让穿脱开口避开正中。"
 }

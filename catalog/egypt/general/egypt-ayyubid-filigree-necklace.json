@@ -1,0 +1,40 @@
+{
+  "id": "egypt-ayyubid-filigree-necklace",
+  "title": "阿尤布时期的金丝镂编项链",
+  "date": 1201,
+  "yearRange": [
+    1201,
+    1250
+  ],
+  "when": "约公元 13 世纪（馆方归入阿尤布时期）",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "阿尤布时期",
+  "indexPlace": "埃及 · 开罗（现藏）",
+  "place": "埃及 · 开罗为现藏地，原制作地和出土地未载",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "首饰",
+    "项链",
+    "金丝"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏首饰实物",
+  "short": "两道金链串接椭圆形金丝饰件，部分饰件下垂小花与珍珠。中央倒月形坠下悬红玉髓圆饰，两侧另有小坠。",
+  "background": "开罗伊斯兰艺术博物馆根据缠枝纹的风格及坠饰上的铭文，将 13749 号项链归入阿尤布时期。",
+  "caveat": "馆方推测佩戴者可能是王室女性，身份与原配衣装未证实。图中只示意项链的佩戴尺度，坠饰数量、排列和服装为复原近似。",
+  "sources": [
+    [
+      "开罗伊斯兰艺术博物馆 · 13749",
+      "https://islamicart.museumwnf.org/database_item.php?id=object%3BISL%3Beg%3BMus01%3B29%3Ben"
+    ],
+    [
+      "国际博物馆协会 · 阿尤布时期编目",
+      "https://icom.museum/en/object/gold-necklace-ayyubid-dynasty-ah-549-628-ad-1171-1250-24-cm/"
+    ]
+  ],
+  "reference": null
+}
