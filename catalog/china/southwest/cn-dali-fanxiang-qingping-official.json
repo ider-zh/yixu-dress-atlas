@@ -1,0 +1,42 @@
+{
+  "id": "cn-dali-fanxiang-qingping-official",
+  "title": "张胜温梵像卷清平官的敞袖章纹袍",
+  "date": 1173,
+  "yearRange": [
+    1173,
+    1176
+  ],
+  "when": "1173–1176年（沿用馆方对画卷的断代）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "大理",
+  "chinaRegion": "西南",
+  "indexPlace": "中国 · 云南大理国",
+  "place": "大理国画卷中的宫廷礼佛场景（文化归属；实际绘制地点未详）",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期历史绘画",
+  "short": "取《利贞皇帝礼佛图》段清平官一类人物，见盘领、重缘、敞袖，肩饰凤鸟，袍摆有黼与山章。高冠的轮廓也和皇帝的头囊有别。",
+  "background": "国立故宫博物院研究把卷首仪仗分作数组，并辨认出五位高等级的清平官。用同一画段的官属和皇帝对照，可以看到大理宫廷衣冠如何通过冠式和章纹区分等级。",
+  "caveat": "复原为同组服饰特征的示意，取皇帝身后官属群像为参照。图像所见材料、章纹密度、颜色深浅和鞋履不能逐项确认。",
+  "sources": [
+    [
+      "国立故宫博物院 · 张胜温梵像卷藏品页",
+      "https://digitalarchive.npm.gov.tw/Collection/Detail/14458?dep=P"
+    ],
+    [
+      "故宫文物月刊 · 利贞皇帝的冠服（第5、6开和清平官章纹）",
+      "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=3512"
+    ]
+  ],
+  "reference": null,
+  "caption": null,
+  "frontier": true
+}

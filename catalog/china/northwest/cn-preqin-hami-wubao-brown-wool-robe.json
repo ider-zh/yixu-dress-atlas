@@ -1,0 +1,42 @@
+{
+  "id": "cn-preqin-hami-wubao-brown-wool-robe",
+  "title": "哈密五堡墓地的褐色毛布套头袍",
+  "date": -1100,
+  "yearRange": [
+    -1100,
+    -1001
+  ],
+  "when": "约公元前11世纪（服饰资料对该毛布袍的概略断代）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "先秦",
+  "chinaRegion": "西北",
+  "indexPlace": "中国 · 新疆哈密",
+  "place": "新疆哈密五堡墓地（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "成衣与鞋履实物",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物",
+  "short": "褐色毛布长袍为交领套头式，领缘和袖口以黑色毛线装饰。",
+  "background": "五堡出土大量毛织品。该袍显示哈密绿洲一带的成衣可由毛布制成套头长袍，为新疆同一时期分裆裤和斗篷之外增加上身衣物的实物样本。",
+  "caveat": "约前11世纪是袍的文献估年，墓地整体使用时间更长。复原中的袖长、衣身与人体的比例、下装及鞋履为推定。",
+  "sources": [
+    [
+      "新疆地方文献 · 服饰研究（哈密五堡毛布袍与图1）",
+      "https://meta.librarydata.cn/metainfo?metaID=320920020210003838"
+    ],
+    [
+      "中国丝绸博物馆 · 五堡毛织物标本及年代",
+      "https://www.chinasilkmuseum.com/uploadfiles/2018/04/20180403151807586.pdf"
+    ]
+  ],
+  "reference": null,
+  "caption": null,
+  "frontier": true
+}
