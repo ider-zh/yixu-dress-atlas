@@ -1,0 +1,42 @@
+{
+  "id": "tr-konya-kubadabad-turban",
+  "title": "库巴达巴德宫瓷砖中持杯人物的缠头与长袍",
+  "date": 1228,
+  "yearRange": [
+    1220,
+    1237
+  ],
+  "when": "约公元 1220–1237 年（宫殿年代）",
+  "era": "工业革命前",
+  "country": "土耳其",
+  "region": "南亚、西亚与高加索",
+  "turkeyPeriod": "安纳托利亚塞尔柱与诸侯国",
+  "turkeyRegion": "中安纳托利亚",
+  "indexPlace": "土耳其 · 科尼亚 · 贝伊谢希尔",
+  "place": "今科尼亚省贝伊谢希尔库巴达巴德宫（图像所属遗址）",
+  "group": [
+    "宫廷人物"
+  ],
+  "evidence": true,
+  "evidenceType": "宫殿星形瓷砖图像",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "瓷砖右侧持杯者用条带缠裹头部，外衣可见长袖与装饰边。",
+  "background": "库巴达巴德宫的星形瓷砖记录宫廷人物姿态与衣装。此条选择持杯人物，便于对照头巾和领袖轮廓。",
+  "caveat": "人物姓名、完整衣长和袍服面料无法确认。图仅呈现残片所见上半身，服装配色参考釉色。",
+  "sources": [
+    [
+      "卡拉泰瓷砖博物馆 · 塞尔柱库巴达巴德宫星形瓷砖",
+      "https://islamicart.museumwnf.org/database_item.php?id=object%3BISL%3Btr%3BMus01_C%3B14%3Ben"
+    ],
+    [
+      "库巴达巴德宫持杯缠头人物原图，图 27",
+      "https://commons.wikimedia.org/wiki/File:Enturbaned_figure_holding_a_glass,_fig_27,_Kubadabad.jpg"
+    ]
+  ],
+  "reference": "images/tr-konya-kubadabad-turban-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "库巴达巴德宫持杯戴缠头人物图像。Wikimedia Commons 标记为公有领域，已缩放。"
+}

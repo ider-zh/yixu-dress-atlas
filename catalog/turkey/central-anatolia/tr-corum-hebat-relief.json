@@ -1,0 +1,47 @@
+{
+  "id": "tr-corum-hebat-relief",
+  "title": "亚兹勒卡亚浮雕中赫巴特的高冠与褶衣",
+  "date": -1225,
+  "yearRange": [
+    -1250,
+    -1200
+  ],
+  "when": "约公元前 13 世纪后半",
+  "era": "公元前证据",
+  "country": "土耳其",
+  "region": "南亚、西亚与高加索",
+  "turkeyPeriod": "青铜时代与赫梯",
+  "turkeyRegion": "中安纳托利亚",
+  "indexPlace": "土耳其 · 博阿兹卡莱 · 亚兹勒卡亚",
+  "place": "今乔鲁姆省博阿兹卡莱亚兹勒卡亚露天圣所 A 厅（原址）",
+  "group": [
+    "女性",
+    "神祇形象"
+  ],
+  "evidence": true,
+  "evidenceType": "原址石刻及摹图",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "主场景第 43 号赫巴特形象有竖纹高冠、束腰及垂直褶线长衣。",
+  "background": "亚兹勒卡亚是赫梯帝国露天圣所。此例取主神场景中立于豹形动物之上的女神。",
+  "caveat": "神祇的衣着属于宗教图像。石刻可供核对轮廓，服装的实际色彩、纤维和缝法均为推定。",
+  "sources": [
+    [
+      "土耳其文化和旅游部 · 亚兹勒卡亚圣所",
+      "https://www.ktb.gov.tr/EN-114128/yazilikaya.html"
+    ],
+    [
+      "Belleten · A 厅主场景摹图图版 VIIIa，第 44 页",
+      "https://belleten.gov.tr/eng/full-text-pdf/201/tur#page=44"
+    ],
+    [
+      "Klaus-Peter Simon · 浮雕现场照片",
+      "https://commons.wikimedia.org/wiki/File:Yazilikaya_A_Hauptszene41-46.jpg"
+    ]
+  ],
+  "reference": "images/tr-corum-hebat-relief-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "圣所 A 厅第 41–46 号浮雕。Klaus-Peter Simon 摄，CC BY 3.0，经缩放。"
+}

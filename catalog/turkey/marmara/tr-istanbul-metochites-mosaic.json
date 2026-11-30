@@ -1,0 +1,42 @@
+{
+  "id": "tr-istanbul-metochites-mosaic",
+  "title": "霍拉镶嵌画中的梅托希特斯礼帽与纹袍",
+  "date": 1318,
+  "yearRange": [
+    1315,
+    1321
+  ],
+  "when": "约公元 1315–1321 年",
+  "era": "工业革命前",
+  "country": "土耳其",
+  "region": "南亚、西亚与高加索",
+  "turkeyPeriod": "拜占庭时期",
+  "turkeyRegion": "马尔马拉",
+  "indexPlace": "土耳其 · 伊斯坦布尔 · 霍拉",
+  "place": "今伊斯坦布尔霍拉修道院教堂（镶嵌画原址，当时为君士坦丁堡）",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "建筑内原址镶嵌画",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "捐献者戴向上外张、带深浅条带的高帽，蓝底外袍密布金色卷饰纹。",
+  "background": "霍拉内前廊的捐献图中，官员狄奥多尔·梅托希特斯手持建筑模型。复原聚焦外袍与高帽。",
+  "caveat": "帽体可能是布料覆盖支撑结构。用料与制作工艺不能由镶嵌画确认，复原采用半身裁取。",
+  "sources": [
+    [
+      "奥地利科学院 · 拜占庭礼服研究，第 109 页图 7",
+      "https://austriaca.at/0xc1aa5572_0x00179359.pdf"
+    ],
+    [
+      "José Luiz · 霍拉捐献镶嵌画摄图与授权",
+      "https://commons.wikimedia.org/wiki/File:Theodore_Metochites_in_the_Dedication_Mosaic_at_Chora_Church.jpg"
+    ]
+  ],
+  "reference": "images/tr-istanbul-metochites-mosaic-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "霍拉镶嵌画中的捐献者。José Luiz 摄，CC BY-SA 3.0，已缩放。"
+}

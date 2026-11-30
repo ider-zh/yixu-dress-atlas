@@ -1,0 +1,36 @@
+{
+  "id": "tr-kutahya-roman-himation",
+  "title": "阿尔滕塔什墓碑男子的披布 himation",
+  "date": 215,
+  "yearRange": [
+    200,
+    230
+  ],
+  "when": "约公元 3 世纪初（论文暂定）",
+  "era": "工业革命前",
+  "country": "土耳其",
+  "region": "南亚、西亚与高加索",
+  "turkeyPeriod": "罗马安纳托利亚",
+  "turkeyRegion": "爱琴海内陆",
+  "indexPlace": "土耳其 · 屈塔希亚 · 阿尔滕塔什",
+  "place": "今屈塔希亚省阿尔滕塔什（论文所记来源），现藏乌沙克博物馆",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "大理石墓碑与实物图版",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "站立男子的身体被大幅披布环绕，可见胸前横向包裹与向下垂的衣褶。",
+  "background": "墓碑刻有两兄弟纪念叔父亚历山德罗斯的希腊语文字。此例以拱龛内站立者衣褶为依据。",
+  "caveat": "碑脚残断，准确年份未载。下摆长度、鞋、配色、内衣和石刻背面看不到的披法为演示。",
+  "sources": [
+    [
+      "Anatolian Research · 乌沙克博物馆墓碑研究，图录 7，编号 1.3.85",
+      "https://dergipark.org.tr/en/download/article-file/4339253#page=21"
+    ]
+  ],
+  "reference": null
+}

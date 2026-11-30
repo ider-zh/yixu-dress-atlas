@@ -1,0 +1,40 @@
+{
+  "id": "tr-xanthos-arbinas-persian-cap",
+  "title": "克桑托斯浮雕中的波斯式帽与长袍",
+  "date": -385,
+  "yearRange": [
+    -390,
+    -380
+  ],
+  "when": "约公元前 390–380 年",
+  "era": "公元前证据",
+  "country": "土耳其",
+  "region": "南亚、西亚与高加索",
+  "turkeyPeriod": "波斯与希腊化时期",
+  "turkeyRegion": "地中海沿岸",
+  "indexPlace": "土耳其 · 克桑托斯",
+  "place": "今安塔利亚省克桑托斯涅瑞伊得斯纪念碑（原址）",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏纪念碑大理石浮雕",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "画面中端坐于足凳之上的统治者戴波斯式帽，穿覆腿长衣。",
+  "background": "大英博物馆认为，王座上的人物很可能是阿尔比纳斯。克桑托斯纪念碑的雕刻形式和统治者的波斯式服饰来自不同传统。",
+  "caveat": "颜色、衣料和被身体遮挡的结构均为推定。人物身份采用馆方的可能归属。",
+  "sources": [
+    [
+      "大英博物馆 · 涅瑞伊得斯纪念碑浮雕 1848,1020.62（馆方数字展品）",
+      "https://artsandculture.google.com/asset/marble-frieze-slab-from-the-nereid-monument/-AGsUQQAe6LixA?hl=en"
+    ],
+    [
+      "大英博物馆展览图录 · Imitating the Persian king，第 26 页",
+      "https://www.britishmuseum.org/sites/default/files/2023-04/Luxury_and_power_large_print_guide.pdf"
+    ]
+  ],
+  "reference": null
+}
