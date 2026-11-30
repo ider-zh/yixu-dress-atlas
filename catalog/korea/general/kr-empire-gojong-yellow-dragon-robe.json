@@ -1,0 +1,42 @@
+{
+  "id": "kr-empire-gojong-yellow-dragon-robe",
+  "title": "大韩帝国高宗的黄龙袍",
+  "date": 1900,
+  "yearRange": [
+    1897,
+    1907
+  ],
+  "when": "1897–1907年（称帝至退位，御真约20世纪初）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "韩国 · 首尔",
+  "place": "大韩帝国宫廷穿用，今韩国首尔",
+  "group": [
+    "男性",
+    "君主"
+  ],
+  "koreaPeriod": "大韩帝国",
+  "era": "近现代",
+  "tags": [
+    "历史图画",
+    "宫廷服饰",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "传世御真",
+  "material": "袍服用料未详",
+  "short": "馆藏御真描绘高宗正面坐于御座，身着黄色衮龙袍，佩黑色翼善冠。黄袍内露出红色领缘，胸前可见圆形龙纹。",
+  "background": "1897年高宗宣布成立大韩帝国。国立中央博物馆将黄龙袍和翼善冠解释为皇帝处理朝务及接见臣僚、外使时的穿着。",
+  "caveat": "区间依据高宗皇帝在位时间，画像的确切绘制年份难定。图中织物、刺绣针法与尺寸按御真作视觉演绎。",
+  "sources": [
+    [
+      "韩国国立中央博物馆 · 大韩帝国展厅，高宗御真",
+      "https://www.museum.go.kr/ENG/contents/E0201040600.do?relicId=737&schM=view&showHallId=759"
+    ],
+    [
+      "韩国国立中央博物馆 · 高宗御真馆藏目录",
+      "https://www.museum.go.kr/ENG/contents/E0402000000.do?schM=view&relicId=1830"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": "kr-goryeo-an-hyang-official-robe",
+  "title": "高丽文臣安珦的红袍与黑帽",
+  "date": 1318,
+  "yearRange": [
+    1318,
+    1318
+  ],
+  "when": "1318年（原像纪年；参照朝鲜王朝摹本）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "朝鲜半岛 · 绘制地点未详",
+  "place": "朝鲜半岛，原像绘制地点未详；所引摹本现藏于韩国国立中央博物馆",
+  "group": [
+    "男性",
+    "文臣"
+  ],
+  "koreaPeriod": "高丽",
+  "era": "工业革命前",
+  "tags": [
+    "历史图画",
+    "袍服",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "传世肖像·后世摹本",
+  "material": "服饰用料未详",
+  "short": "韩国国立中央博物馆藏安珦像显示红色直领袍和黑布帽。画面为半身像，红色袍服在胸前交叠。",
+  "background": "安珦（1243–1306）为高丽文臣。韩国国家遗产厅将国宝安珦像系于1318年，国立中央博物馆另藏朝鲜王朝摹本德寿3968。",
+  "caveat": "年代标示的是原像纪年，服饰细节取自传世摹本。袍料、帽体结构及原像与摹本在色彩上的差异难以从图像确认。",
+  "sources": [
+    [
+      "韩国国家遗产厅 · 安珦肖像",
+      "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1113701110000&pageNo=1_1_2_0"
+    ],
+    [
+      "韩国国立中央博物馆 · 安珦像摹本，德寿3968",
+      "https://www.museum.go.kr/ENG/contents/E0402000000.do?relicId=1311&schM=view&searchId=search"
+    ]
+  ],
+  "reference": null
+}
