@@ -1,0 +1,39 @@
+{
+  "id": "fr-troyon-farm-boy-clogs",
+  "title": "特鲁瓦永素描里的乡村男孩与木屐",
+  "date": 1845,
+  "yearRange": [
+    1825,
+    1865
+  ],
+  "when": "公元 1825–1865 年（馆方断代）",
+  "era": "工业革命前",
+  "country": "法国",
+  "region": "欧洲",
+  "francePeriod": "复辟王朝至第二帝国",
+  "franceRegion": "地点未详",
+  "indexPlace": "法国 · 乡村绘画",
+  "place": "法国画家笔下的乡村人物，写生地点未详",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidence": true,
+  "evidenceType": "黑粉笔人物素描",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "乡村男孩戴软帽，穿敞口短上衣与宽松长裤，裤脚外翻，脚穿木屐。",
+  "background": "画家康斯坦·特鲁瓦永以黑粉笔画出人物全身，并用白色提亮。人物的年龄与住处没有留下记录。",
+  "caveat": "参照画中帽形、裤脚和鞋履。复原肤色、服装色、面料和扣法均为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 戴帽穿木屐的站立乡村男孩 1998.156",
+      "https://www.metmuseum.org/art/collection/search/336085"
+    ]
+  ],
+  "reference": "images/fr-troyon-farm-boy-clogs-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "戴帽穿木屐的站立乡村男孩 1998.156，大都会艺术博物馆 Open Access 公有领域（CC0），原图缩放并转为 WebP。"
+}

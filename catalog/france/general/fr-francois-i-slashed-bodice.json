@@ -1,0 +1,37 @@
+{
+  "id": "fr-francois-i-slashed-bodice",
+  "title": "弗朗索瓦一世小像里的羽饰帽与开缝黑衣",
+  "date": 1525,
+  "yearRange": [
+    1500,
+    1550
+  ],
+  "when": "公元 16 世纪上半叶（馆方断代）",
+  "era": "工业革命前",
+  "country": "法国",
+  "region": "欧洲",
+  "francePeriod": "法国文艺复兴与宗教战争",
+  "franceRegion": "地点未详",
+  "indexPlace": "法国 · 瓦卢瓦宫廷",
+  "place": "法国瓦卢瓦宫廷（肖像人物所属），绘制地点未详",
+  "group": [
+    "男性",
+    "宫廷形象"
+  ],
+  "evidence": true,
+  "evidenceType": "宫廷油画胸像",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "黑色便帽饰浅色羽毛，领口较宽。黑色上衣的横向开缝露出里面的白色织物。",
+  "background": "卢浮宫将小像归于让·克卢埃工作室，指出构图接近约 1525 年的一件头像素描。",
+  "caveat": "绘画只露出头肩和胸上段，复原限于此范围。面料纤维与开缝下的具体缝法为推定。",
+  "sources": [
+    [
+      "卢浮宫 · 弗朗索瓦一世小像 MI 832",
+      "https://collections.louvre.fr/en/ark:/53355/cl010062746"
+    ]
+  ],
+  "reference": null
+}

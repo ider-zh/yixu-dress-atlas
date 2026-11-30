@@ -1,0 +1,42 @@
+{
+  "id": "fr-le-neubourg-lady-girdle",
+  "title": "勒讷堡附近墓像上的贵族女袍与腰挂",
+  "date": 1250,
+  "yearRange": [
+    1225,
+    1275
+  ],
+  "when": "约公元 13 世纪中叶",
+  "era": "工业革命前",
+  "country": "法国",
+  "region": "欧洲",
+  "francePeriod": "卡佩王朝直系",
+  "franceRegion": "诺曼底",
+  "indexPlace": "法国 · 勒讷堡",
+  "place": "今厄尔省勒讷堡附近 Notre-Dame-du-Bosc 修院（墓像原所）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "贵族女性石灰岩墓像",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "长袍由腰带收束，腰间垂挂钱袋、针具盒和带鞘餐刀，领口可见扣件。头部可辨贴颌布条和小冠。",
+  "background": "馆方推定墓像可能为格洛斯特的玛格丽特。腰带上的随身用品反映了中世纪上层妇女腰挂的用法。",
+  "caveat": "站姿、布色、冠饰的具体材质及披布重量为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 贵族女性墓像 53.137",
+      "https://www.metmuseum.org/art/collection/search/471462"
+    ],
+    [
+      "《大都会艺术博物馆馆刊》· 诺曼底来源与各衣饰细节",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Medieval_Sculpture_at_The_Cloisters_The_Metropolitan_Museum_of_Art_Bulletin_v_46_no_3_Winter_1988_1989.pdf#page=60"
+    ]
+  ],
+  "reference": "images/fr-le-neubourg-lady-girdle-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "贵族女性墓像 53.137，大都会艺术博物馆 Open Access 公有领域（CC0），原图缩放并转为 WebP。"
+}

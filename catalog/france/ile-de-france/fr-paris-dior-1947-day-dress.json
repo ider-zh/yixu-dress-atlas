@@ -1,0 +1,36 @@
+{
+  "id": "fr-paris-dior-1947-day-dress",
+  "title": "1947 年巴黎迪奥的收腰羊毛日装",
+  "date": 1947,
+  "yearRange": [
+    1947,
+    1947
+  ],
+  "when": "公元 1947 年",
+  "era": "近现代",
+  "country": "法国",
+  "region": "欧洲",
+  "francePeriod": "战后与当代",
+  "franceRegion": "法兰西岛",
+  "indexPlace": "法国 · 巴黎",
+  "place": "今巴黎（迪奥时装屋所在地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏羊毛日装",
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "这件深色羊毛裙腰线紧收，方肩和支撑扩张的臀部形成对照，裙身密褶向下垂展。",
+  "background": "大都会艺术博物馆将此衣列为迪奥 1947 年首批系列的日装实例，内层马毛衬支撑臀线。",
+  "caveat": "复原聚焦馆藏日装的比例。发式、鞋履与马毛衬内部缝制为示意。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 迪奥第一批系列日装 2009.300.165",
+      "https://www.metmuseum.org/art/collection/search/156388"
+    ]
+  ],
+  "reference": null
+}

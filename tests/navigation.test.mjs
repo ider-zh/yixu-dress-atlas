@@ -348,3 +348,36 @@ test("Iran’s chronology supports regions, ages, and both existing detail links
     assert(legacy.evaluate(`getItems().some(item => item.id === "${id}")`));
   }
 });
+
+test("France combines its historical stages, regions, and age filters", () => {
+  const france = load("?view=time&country=法国");
+  const stages = france.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 12);
+  assert.deepEqual(stages.map(button => button.dataset.period),
+    Array.from(france.evaluate('Object.keys(historicalStageRanges["法国"])')));
+  assert(stages.every(button => !button.disabled));
+  assert(france.evaluate("getItems().every(item => item.francePeriod && item.franceRegion)"));
+  assert(france.node("#period-note").children.some(link => link.href.includes("musee-archeologienationale.fr")));
+
+  const child = load("?view=time&country=法国&who=儿童");
+  assert.deepEqual(Array.from(child.evaluate("getItems().map(item => item.id).sort()")), [
+    "fr-girl-floral-formal-dress",
+    "fr-troyon-farm-boy-clogs",
+  ]);
+
+  const older = load("?view=time&country=法国&franceRegion=大东部&period=第三共和国早期&who=年长者#fr-engwiller-older-woman-apron");
+  assert.equal(older.evaluate("getItems().map(item => item.id).join()"), "fr-engwiller-older-woman-apron");
+  assert(older.node("#detail").open);
+  assert.equal(older.node("#france-region-filter").hidden, false);
+  older.node("#france-region").onchange({target: {value: "诺曼底"}});
+  assert.equal(older.writtenUrl().searchParams.get("franceRegion"), "诺曼底");
+  assert.equal(older.writtenUrl().searchParams.has("period"), false);
+  assert(older.node("#period-rail").children.find(button => button.dataset.period === "第三共和国早期").disabled);
+  older.evaluate('setCountry("伊朗")');
+  assert.equal(older.node("#france-region-filter").hidden, true);
+  assert.equal(older.writtenUrl().searchParams.has("franceRegion"), false);
+
+  const legacy = load("?view=time&country=法国&period=1–1000 年#pre-europe-2");
+  assert(legacy.node("#detail").open);
+  assert(legacy.evaluate('getItems().some(item => item.id === "pre-europe-2")'));
+});

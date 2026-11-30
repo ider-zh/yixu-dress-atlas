@@ -1,0 +1,50 @@
+{
+  "id": "fr-vacheres-mail-and-cloak",
+  "title": "瓦谢尔武士像的环甲与披风",
+  "date": -15,
+  "yearRange": [
+    -27,
+    -1
+  ],
+  "when": "公元前 1 世纪后期（馆方归于奥古斯都时期）",
+  "era": "公元前证据",
+  "country": "法国",
+  "region": "欧洲",
+  "francePeriod": "罗马高卢",
+  "franceRegion": "普罗旺斯–阿尔卑斯–蓝色海岸",
+  "indexPlace": "法国 · 瓦谢尔",
+  "place": "今上普罗旺斯阿尔卑斯省瓦谢尔（出土地）",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "石灰岩人物像",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "武士颈戴颈环，长窄袖外有环甲，从肩至胸见厚重披风的弧形褶。",
+  "background": "卡尔韦研究院把该像认作奥古斯都时期穿礼仪装的士兵。颈环保存了当地服饰传统的线索。",
+  "caveat": "复原聚焦颈环、衣袖、披风和环甲。配色及未显露的固定结构为推定。",
+  "sources": [
+    [
+      "卡尔韦研究院 · 瓦谢尔武士 G 136c",
+      "https://www.institutcalvet.fr/fr/les-oeuvres/guerrier-de-vacheres"
+    ],
+    [
+      "《纳博讷高卢考古评论》· 瓦谢尔武士像研究",
+      "https://www.persee.fr/doc/ran_0557-7705_1996_num_29_1_1461"
+    ],
+    [
+      "证据参考图及作者",
+      "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_lapidaire_Avignon-Guerrier_de_Vach%C3%A8res.jpg"
+    ],
+    [
+      "证据参考图许可",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/fr-vacheres-mail-and-cloak-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "阿维尼翁石刻博物馆藏瓦谢尔武士像，Rvalette 摄，CC BY-SA 4.0。原图缩放并转为 WebP。"
+}

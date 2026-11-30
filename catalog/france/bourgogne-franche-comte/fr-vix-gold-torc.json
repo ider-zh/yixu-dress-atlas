@@ -1,0 +1,50 @@
+{
+  "id": "fr-vix-gold-torc",
+  "title": "维克斯墓葬的金质颈饰",
+  "date": -500,
+  "yearRange": [
+    -525,
+    -475
+  ],
+  "when": "约公元前 500 年（墓葬断代）",
+  "era": "公元前证据",
+  "country": "法国",
+  "region": "欧洲",
+  "francePeriod": "铁器时代与高卢诸部族",
+  "franceRegion": "勃艮第–弗朗什–孔泰",
+  "indexPlace": "法国 · 维克斯",
+  "place": "今科多尔省维克斯 Les Lochères（出土地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬出土金质颈饰",
+  "tags": [
+    "服饰配件实物",
+    "考古与馆藏证据"
+  ],
+  "short": "圆弧形金饰在前端留出开口，左右以弯曲金件过渡，末端饰圆鼓状构件及小型翼马。",
+  "background": "这件约重 480 克的颈饰出自维克斯一处女性车葬，现藏沙蒂永地区博物馆。",
+  "caveat": "复原只讨论颈饰的位置与形状。底衣和颈饰与身体的贴合方式为示意。",
+  "sources": [
+    [
+      "法国文化部 Joconde · 维克斯金质颈饰 01360000009",
+      "https://pop.culture.gouv.fr/notice/joconde/01360000009"
+    ],
+    [
+      "沙蒂永地区博物馆 · 维克斯墓葬与随葬品",
+      "https://musee-vix.fr/fr/visite-collection/tresor-de-vix"
+    ],
+    [
+      "参考图原件与作者",
+      "https://commons.wikimedia.org/wiki/File:Celts_-_gold_torque_(4120473015).jpg"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "reference": "images/fr-vix-gold-torc-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "维克斯金质颈饰，Xuan Che 摄，CC BY 2.0，原图缩放并转为 WebP。"
+}

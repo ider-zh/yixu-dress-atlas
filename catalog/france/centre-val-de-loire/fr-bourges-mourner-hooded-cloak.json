@@ -1,0 +1,38 @@
+{
+  "id": "fr-bourges-mourner-hooded-cloak",
+  "title": "布尔日公爵墓悼者的深兜帽披衣",
+  "date": 1453,
+  "yearRange": [
+    1453,
+    1453
+  ],
+  "when": "约公元 1453 年",
+  "era": "工业革命前",
+  "country": "法国",
+  "region": "欧洲",
+  "francePeriod": "瓦卢瓦与中世纪晚期",
+  "franceRegion": "中央–卢瓦尔河谷",
+  "indexPlace": "法国 · 布尔日",
+  "place": "今谢尔省布尔日，贝里公爵墓（雕塑原所）",
+  "group": [
+    "未限定"
+  ],
+  "evidence": true,
+  "evidenceType": "雪花石膏墓葬群雕",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "披衣垂到足旁，帽口向前突出。人物一手在胸腹位置收住披衣。",
+  "background": "贝里公爵让的墓围原有一组悼者像。馆方指出，厚重披衣和遮面的兜帽是这类勃艮第雕塑常见的造型。",
+  "caveat": "石像支持服装体量和姿态。画面中的深色羊毛、内层搭配与足下细节为推定。墓像身份与年龄未详。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 布尔日墓葬悼者 17.190.386",
+      "https://www.metmuseum.org/art/collection/search/464366"
+    ]
+  ],
+  "reference": "images/fr-bourges-mourner-hooded-cloak-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "布尔日墓葬悼者 17.190.386，大都会艺术博物馆 Open Access 公有领域（CC0），原图缩放并转为 WebP。"
+}

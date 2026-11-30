@@ -1,0 +1,36 @@
+{
+  "id": "fr-paris-lanvin-yellow-robe-de-style",
+  "title": "约 1923 年巴黎朗万的黄色晚礼裙",
+  "date": 1923,
+  "yearRange": [
+    1921,
+    1925
+  ],
+  "when": "约公元 1923 年",
+  "era": "近现代",
+  "country": "法国",
+  "region": "欧洲",
+  "francePeriod": "两次世界大战时期",
+  "franceRegion": "法兰西岛",
+  "indexPlace": "法国 · 巴黎",
+  "place": "今巴黎（朗万时装屋所在地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏丝质晚礼裙",
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "宽领短袖连衣裙束出腰线，裙部以半透明的分层薄料覆盖有刺绣装饰的内裙。",
+  "background": "馆方将这件作品归为朗万 1920 年代初的 robe de style，指出上衣与裙形借用了乡村着装的主题。",
+  "caveat": "复原以馆藏正面呈现轮廓，鞋、发式、部分刺绣的尺度和纱层透度为示意。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 朗万晚礼裙 2009.300.3225",
+      "https://www.metmuseum.org/art/collection/search/158139"
+    ]
+  ],
+  "reference": null
+}
