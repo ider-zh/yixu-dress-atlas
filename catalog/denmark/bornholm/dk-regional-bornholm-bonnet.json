@@ -1,0 +1,40 @@
+{
+  "id": "dk-regional-bornholm-bonnet",
+  "title": "博恩霍尔姆已婚女性的白头饰与格纹披巾",
+  "era": "近现代",
+  "denmarkPeriod": "立宪与工业化",
+  "denmarkRegion": "博恩霍尔姆岛",
+  "when": "1890 年版服饰图；所绘头饰流行于约 1840–1870 年",
+  "date": 1890,
+  "yearRange": [
+    1890,
+    1890
+  ],
+  "country": "丹麦",
+  "region": "欧洲",
+  "indexPlace": "丹麦 · 博恩霍尔姆岛",
+  "place": "博恩霍尔姆岛，图题所指的服饰地区；具体村镇未载。",
+  "group": [
+    "女性",
+    "已婚女性"
+  ],
+  "tags": [
+    "历史图画",
+    "头饰",
+    "裙装",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "印行服饰图版",
+  "short": "画中的女子靠在窗台旁，白色贴头帽的边缘绕过额头，宽白带结伸向脑后。红、黄、绿相间的格纹披巾盖住肩胸；浅色花卉围裙后方与下缘露出红绿相间的竖条纹长裙。",
+  "background": "《丹麦地志》刊出丹麦皇家图书馆保存的 F. C. 隆德服饰图，以此样式说明当地已婚女性的头饰：丝帽外覆头巾，前部可用花边或薄纱，浆硬的亚麻布带系成双结。",
+  "caveat": "按 1890 年印本归档。头饰的使用年代早于这一版的出版年。画中清晰可见额边与脑后的白带，帽底刺绣被遮挡；披巾、围裙的织法与精确剪裁未经实物核对。",
+  "sources": [
+    [
+      "Trap Danmark · 博恩霍尔姆传统服饰，丹麦皇家图书馆藏《Danske Nationaldragter》1890 年版图及头饰说明",
+      "https://trap.lex.dk/Traditioner_og_fort%C3%A6llinger_p%C3%A5_Bornholm"
+    ]
+  ],
+  "reference": null,
+  "caption": "可从下方出处查看原图。"
+}

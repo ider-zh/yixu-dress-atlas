@@ -1,0 +1,46 @@
+{
+  "id": "dk-regional-fano-strude",
+  "title": "法诺岛收获服的遮面巾 strude",
+  "era": "近现代",
+  "denmarkPeriod": "立宪与工业化",
+  "denmarkRegion": "法诺岛",
+  "when": "1899 年（画作纪年）",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "country": "丹麦",
+  "region": "欧洲",
+  "indexPlace": "丹麦 · 法诺岛",
+  "place": "法诺岛，作品题名所指的服饰地区；具体村庄未载。",
+  "group": [
+    "女性",
+    "劳动者"
+  ],
+  "tags": [
+    "历史图画",
+    "农事服饰",
+    "头巾",
+    "面罩",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "布面油画",
+  "short": "黑色包头布与遮面巾 strude 将头脸裹住，只在眼前留一道开口；头顶和颈间分别露出红色布饰。深蓝色长袖上衣有两列圆扣，腰间系浅色打褶围裙。画面右侧，女子扶着一把木耙。",
+  "background": "尤利乌斯·埃克斯纳在《穿收获服并戴遮面巾的法诺姑娘》中描绘了这套组合。瓦登海当地教育资料解释，岛上妇女下田时用 strude 遮挡飞沙和日晒。",
+  "caveat": "复原保留原作从头顶到腰际的取景、木耙和腰侧的篮子。遮面布背后的系法、衣料纤维与下身装束无从判断。",
+  "sources": [
+    [
+      "Julius Exner · Fanøpige med høstdragt og strude，1899 年原画图版与出处",
+      "https://commons.wikimedia.org/wiki/File:Julius_Exner_-_Fan%C3%B8pige_med_h%C3%B8stdragt_og_strude_-_1899.png"
+    ],
+    [
+      "Mit Vadehav · 瓦登海群岛的劳动分工与 strude 的用途",
+      "https://www.mitvadehav.dk/livet-paa-vadehavsoeerne"
+    ]
+  ],
+  "reference": "images/dk-regional-fano-strude-reference.webp",
+  "caption": "尤利乌斯·埃克斯纳，1899 年，《Fanøpige med høstdragt og strude》。Wikimedia Commons 标记为公有领域（PD-Art）；此处缩小并转为 WebP，保留完整构图。",
+  "referenceKind": "证据参考图"
+}
