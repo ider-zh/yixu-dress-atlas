@@ -1,0 +1,45 @@
+{
+  "id": "no-brevik-kaja-baptism-cap",
+  "title": "1812 年卡娅的丝锦洗礼帽",
+  "date": 1812,
+  "yearRange": [
+    1812,
+    1812
+  ],
+  "when": "公元 1812 年（洗礼使用记录）",
+  "era": "近现代",
+  "country": "挪威",
+  "region": "欧洲",
+  "norwayPeriod": "丹麦统治时期",
+  "norwayRegion": "泰勒马克郡",
+  "indexPlace": "挪威 · 希恩与布雷维克",
+  "place": "今泰勒马克郡希恩与布雷维克一带（家庭关联地点），帽的制作地点未详",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "evidenceType": "婴儿洗礼衣物实物",
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "short": "小帽用带鎏金线的丝锦，见浅金地、花枝和金属蕾丝。馆藏同套另有礼袍、襁褓等。",
+  "background": "泰勒马克博物馆记载富裕商人家庭的卡娅·埃里克森在 1812 年出生后不久受洗。馆方提出，帽及同套织物或取自 18 世纪旧衣。",
+  "caveat": "复原聚焦博物馆展示的一顶帽。婴儿面貌、衬布、帽在头上的展开形态与襁褓均为示意。年份为穿用记录。",
+  "sources": [
+    [
+      "泰勒马克博物馆 · 卡娅洗礼衣与当地洗礼传统",
+      "https://www.telemarkmuseum.no/kulturarv/kajas-dapsdrakt-og-dapstradisjoner/"
+    ],
+    [
+      "泰勒马克博物馆 · DigitaltMuseum 洗礼服图文",
+      "https://preprod.digitaltmuseum.no/021188580009/kajas-dapsdrakt-og-dapstradisjoner"
+    ],
+    [
+      "挪威教会展品清单 · TGM-SM.4555",
+      "https://www.kirken.no/globalassets/bispedommer/agder-og-telemark/bispedommerad/sakslister/offentlige%20dokumenter%20-%20agder%20og%20telemark%20bisped%C3%B8mmer%C3%A5d%2010.03.20.pdf#page=179"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "no-rotum-setesdal-older-womans-apron",
+  "title": "塞特斯达尔罗图姆老年妇女的褶裙与围裙",
+  "date": 1941,
+  "yearRange": [
+    1940,
+    1942
+  ],
+  "when": "约公元 1940–1942 年（照片断代）",
+  "era": "近现代",
+  "country": "挪威",
+  "region": "欧洲",
+  "norwayPeriod": "二战与德军占领",
+  "norwayRegion": "阿格德尔郡",
+  "indexPlace": "挪威 · 塞特斯达尔 · 罗图姆",
+  "place": "今阿格德尔郡塞特斯达尔罗图姆（照片题记）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidenceType": "战时乡村历史照片",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "short": "坐姿长者戴深色帽，浅色长袖衣配褶量较大的裙和前围裙，裙边有深浅分带。",
+  "background": "摄影师伊丽莎白·迈耶在塞特斯达尔拍摄这张室内肖像。普雷乌斯博物馆档案将人物描述为一位年长妇女。",
+  "caveat": "黑白照片只支持明暗、坐姿和外轮廓。帽、围裙的纤维、色彩与内层结构为推定。",
+  "sources": [
+    [
+      "普雷乌斯博物馆 · 伊丽莎白·迈耶照片 NMFF.002574-1",
+      "https://www.flickr.com/photos/preusmuseum/7195254214/"
+    ],
+    [
+      "参考图和权利声明",
+      "https://commons.wikimedia.org/wiki/File:Husmoren_p%C3%A5_Rotum,_hvor_samme_slekten_har_holdt_til_siden_det_8_de_%C3%A5rhundre_(7195254214).jpg"
+    ]
+  ],
+  "reference": "images/no-rotum-setesdal-older-womans-apron-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "伊丽莎白·迈耶摄，普雷乌斯博物馆 NMFF.002574-1，档案标注无已知版权限制。原图缩放并转为 WebP。"
+}

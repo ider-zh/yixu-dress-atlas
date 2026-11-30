@@ -1,0 +1,50 @@
+{
+  "id": "no-vikor-syneve-green-bodice",
+  "title": "维克尔肖像的红边绿马甲与深紫围片",
+  "date": 1873,
+  "yearRange": [
+    1873,
+    1873
+  ],
+  "when": "公元 1873 年（绘画断代）",
+  "era": "近现代",
+  "country": "挪威",
+  "region": "欧洲",
+  "norwayPeriod": "挪威与瑞典联合时期",
+  "norwayRegion": "韦斯特兰郡",
+  "indexPlace": "挪威 · 哈当厄尔 · 维克尔",
+  "place": "今韦斯特兰郡克瓦姆一带的旧称维克尔 Vikør（肖像人物所属）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "地方人物油画",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "short": "宽袖浅衫外穿红边深绿无袖上衣，胸前有花纹插片。深色长裙前覆暗紫布片。",
+  "background": "挪威国家博物馆登记画中女子为来自维克尔的西内韦·拉斯达特。",
+  "caveat": "复原按油画的层次和颜色。人物年龄、实际纤维及身后结构未知。",
+  "sources": [
+    [
+      "挪威国家博物馆 · NG.M.00302-071",
+      "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00302-071"
+    ],
+    [
+      "维克尔地名沿革",
+      "https://snl.no/Vik%C3%B8y"
+    ],
+    [
+      "参考图及授权",
+      "https://commons.wikimedia.org/wiki/File:Adolph_Tidemand_-_Portrait_of_Syneve_Larsdatter_from_Vik%C3%B8r_-_NG.M.00302-071_-_National_Museum_of_Art,_Architecture_and_Design.jpg"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/no-vikor-syneve-green-bodice-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "阿道夫·蒂德曼作品 NG.M.00302-071，挪威国家博物馆影像，CC BY 4.0。原图缩放并转为 WebP。"
+}

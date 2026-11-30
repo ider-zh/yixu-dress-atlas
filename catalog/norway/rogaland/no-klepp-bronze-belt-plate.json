@@ -1,0 +1,46 @@
+{
+  "id": "no-klepp-bronze-belt-plate",
+  "title": "克莱普墓葬的同心纹青铜腰盘",
+  "date": -1300,
+  "yearRange": [
+    -1500,
+    -1100
+  ],
+  "when": "约公元前 1500–1100 年（青铜时代第 2–3 期）",
+  "era": "公元前证据",
+  "country": "挪威",
+  "region": "欧洲",
+  "norwayPeriod": "青铜时代",
+  "norwayRegion": "罗加兰郡",
+  "indexPlace": "挪威 · 克莱普",
+  "place": "今罗加兰郡克莱普的克莱佩 Høybakken 墓丘（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "墓葬青铜服饰配件",
+  "tags": [
+    "服饰配件实物",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "short": "腰盘约 14 厘米宽，中央为锥状凸钮，外环排列凹点、凸粒、刻线和其他几何纹。",
+  "background": "卑尔根大学博物馆登记此件出自 1872 年发现的墓室。墓内同时有火化骨和一件胸针的残片。",
+  "caveat": "复原只演示腰盘的尺度和位置，皮带或织带、穿用者及固定方法均未保存。铜色为对腐蚀前外观的推定。",
+  "sources": [
+    [
+      "卑尔根大学博物馆 · 青铜腰盘 B2844",
+      "https://bronzes.w.uib.no/2022/06/22/belteplate-b2844-2/"
+    ],
+    [
+      "卑尔根大学博物馆 · 考古分期表",
+      "https://bronser.w.uib.no/what-is-the-bronze-age/"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/no-klepp-bronze-belt-plate-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "卑尔根大学博物馆 B2844，Svein Skare 摄，CC BY-SA 4.0。原图缩放并转为 WebP。"
+}
