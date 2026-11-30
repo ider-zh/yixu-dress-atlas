@@ -128,6 +128,18 @@ const historicalStageRanges = {
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
   },
+  "荷兰": {
+    "史前时期": "约公元前 5300 年至公元前 1 世纪",
+    "罗马边境时期": "约公元前 1 世纪至公元 5 世纪",
+    "中世纪早期": "约公元 5–10 世纪",
+    "中世纪城市与诸领地": "约公元 1000–1430 年",
+    "勃艮第与哈布斯堡时期": "约公元 1430–1588 年",
+    "联省共和国": "公元 1588–1795 年",
+    "巴达维亚与法兰西时期": "公元 1795–1813 年",
+    "王国与工业化": "公元 1813–1913 年",
+    "世界大战与战间期": "公元 1914–1945 年",
+    "战后与当代": "1945 年战后至今",
+  },
   "土耳其": {
     "新石器与铜石并用时代": "约公元前 10000–3000 年",
     "青铜时代与赫梯": "约公元前 3000–1200 年",
@@ -169,6 +181,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "荷兰": "本时间线按今荷兰欧洲本土地理索引。历史政权范围随时期变化，各地纳入勃艮第领地的时间不同。1945 年条目按战时或战后场景归组，零条目的时期仍会显示。",
   "土耳其": "按今土耳其境内地点索引。古代政权范围不同，拜占庭、塞尔柱诸侯国与奥斯曼时期部分重叠。卡片标明出土地、使用地或史料所标地区。零条目的时期仍在时间轴上显示。",
   "瑞典": "按今瑞典地理索引，出土地、穿用地或人物所属地区见条目。维京时代是铁器时代末段，在此单列。工业化为渐进过程，近代边界仅供导航。零条目的时期仍在时间线上显示。",
   "丹麦": "地区按今丹麦本土索引。出土地、图中地点、服饰所属地区或历史旧藏地见各条目。史前分期采用丹麦国家博物馆年表，中世纪起参照《丹麦史一百讲》分期。1945 年依战时或战后场景归组。",
@@ -180,6 +193,12 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "荷兰": [
+    ["荷兰文化遗产局 · 史前及历史考古分期", "https://repository.officiele-overheidspublicaties.nl/Datacollecties/2025/dc-2025-20402/1/bijlage/dc-2025-20402.pdf"],
+    ["《荷兰历史纲要》· 分期与历史事件", "https://www.canonvannederland.nl/nl/media/attachment/2022/3/8/142040.pdf"],
+    ["大都会艺术博物馆 · 勃艮第尼德兰", "https://www.metmuseum.org/en/essays/burgundian-netherlands-court-life-and-patronage"],
+    ["剑桥大学出版社 · 近代早期荷兰年表", "https://assets.cambridge.org/97811071/25810/frontmatter/9781107125810_frontmatter.pdf"],
+  ],
   "土耳其": [
     ["联合国教科文组织 · 恰塔霍裕克新石器遗址", "https://whc.unesco.org/en/list/1405/"],
     ["联合国教科文组织 · 戈尔迪翁提名档案及安纳托利亚分期", "https://whc.unesco.org/document/186542"],
@@ -244,7 +263,7 @@ function japanArea(item) {
 
 const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
-  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod",
+  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod",
 };
 
 function catalogPeriod(item) {

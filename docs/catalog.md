@@ -21,6 +21,7 @@
 | `indiaRegion` | 印度条目的地区分组，如「印度西部」「印度东北部」「德干高原」。具体地点及其性质见 `place`。 |
 | `egyptPeriod` | 埃及条目的分期，沿用国家时间线的时期名称。拜占庭至伊斯兰早期的跨期条目按馆方断代收录。 |
 | `denmarkPeriod`、`denmarkRegion` | 丹麦时间线分期和今地理分组。分期名称见 `web/timeline.js`；地区按与条目有关的地点填写（如日德兰半岛、西兰岛或单列的小岛），在 `place` 标明地点性质。 |
+| `netherlandsPeriod`、`netherlandsRegion` | 荷兰历史分期与今荷兰欧洲本土地区索引。跨境制作或使用的条目分别说明地名含义。 |
 | `turkeyPeriod`、`turkeyRegion` | 土耳其历史分期和今地理分组。古代政权跨今边界，条目标明使用、出土或图像所指地点。 |
 | `swedenPeriod`、`swedenRegion` | 瑞典历史分期和地区，名称来自国家时间线与条目涉及地点。地区按今地理索引，萨米服饰条目标明史料记录的具体社群或地点。 |
 | `mexicoPeriod` | 墨西哥条目的历史分期，如「古典期」「征服与新西班牙」。名称沿用 `web/timeline.js` 中的墨西哥分期。跨期史料保留 `yearRange` 的完整断代，按史料语境选一个分期。 |
