@@ -1,0 +1,42 @@
+{
+  "id": "mx-morelos-independence-coat",
+  "title": "莫雷洛斯的蓝色红领外套",
+  "era": "近现代",
+  "mexicoPeriod": "独立战争",
+  "date": 1812,
+  "yearRange": [
+    1812,
+    1815
+  ],
+  "when": "约 1812–1815 年（研究所述历史语境）",
+  "country": "墨西哥",
+  "region": "北美洲",
+  "indexPlace": "今墨西哥 · 墨西哥独立战争",
+  "place": "今墨西哥境内（莫雷洛斯在独立战争期间的活动区域，确切穿着地点不详）",
+  "group": [
+    "男性",
+    "独立军领袖"
+  ],
+  "tags": [
+    "馆藏成衣",
+    "制服",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣与同时期肖像",
+  "short": "何塞·玛丽亚·莫雷洛斯的蓝色外套有红色领、襟面和翻袖，肩部没有肩章。",
+  "background": "墨西哥国立自治大学的服饰研究对照独立战争时期的画像与两家墨西哥博物馆保存的服装，辨识莫雷洛斯的外套和几种等级绶带。",
+  "caveat": "复原集中展示外套。图中衬衣及下装是展示搭配，具体一次穿用场合、配件和细部缝制未详。不同画像与留存衣物记录了装饰程度不同的外套。",
+  "sources": [
+    [
+      "墨西哥国立自治大学历史研究 · 独立战争中的军服与军事形象，第 11 页起",
+      "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6788/8.pdf#page=11"
+    ],
+    [
+      "墨西哥国家历史博物馆 · 1812 年莫雷洛斯肖像（塞万提斯虚拟图书馆）",
+      "https://www.cervantesvirtual.com/portales/literatura_independencia_de_mexico/imagenes/imagen/imagenes_15_jose_maria_morelos_1812_literatura_independencia_mexico/"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "mx-candelaria-agave-sandals",
+  "title": "坎德拉里亚洞穴的龙舌兰纤维凉鞋",
+  "era": "工业革命前",
+  "mexicoPeriod": "后古典期",
+  "date": 1000,
+  "yearRange": [
+    1000,
+    1350
+  ],
+  "when": "约公元 1000–1350 年（洞葬背景）",
+  "country": "墨西哥",
+  "region": "北美洲",
+  "indexPlace": "墨西哥 · 科阿韦拉州",
+  "place": "科阿韦拉州坎德拉里亚洞穴（Cueva de la Candelaria，出土地）",
+  "group": [
+    "未限定"
+  ],
+  "tags": [
+    "出土衣物",
+    "鞋履",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土鞋履",
+  "short": "编织植物纤维构成凉鞋的鞋底和固定脚部的带子。墨西哥国家人类学与历史研究所记录了当地使用的细叶龙舌兰纤维。",
+  "background": "洞穴的干燥环境保存了北部狩猎采集人群使用的织物和绳索。洞葬年代与中部美洲后古典期大致同时。",
+  "caveat": "本条时间按洞葬背景登记。复原的带子走向是示意，穿用者的年龄、性别及具体环境未详。",
+  "sources": [
+    [
+      "墨西哥国家人类学与历史研究所 · 坎德拉里亚洞穴有机材料研究",
+      "https://www.inah.gob.mx/boletines/con-arqueologia-experimental-estudian-los-materiales-organicos-de-la-cueva-de-la-candelaria-coahuila"
+    ],
+    [
+      "墨西哥国家人类学博物馆 · La Cueva de la Candelaria",
+      "https://mna.inah.gob.mx/detalle_huella.php?pl=La_Cueva_de_la_Candelaria"
+    ],
+    [
+      "墨西哥国家人类学与历史研究所 · 洞穴凉鞋保护项目",
+      "https://conservacion.inah.gob.mx/public/proyecto_interior.php?id=MjU0"
+    ]
+  ],
+  "reference": null,
+  "caption": null,
+  "material": "细叶龙舌兰纤维（Agave lechuguilla）"
+}

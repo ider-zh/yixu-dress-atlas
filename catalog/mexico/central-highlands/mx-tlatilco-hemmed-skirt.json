@@ -1,0 +1,38 @@
+{
+  "id": "mx-tlatilco-hemmed-skirt",
+  "title": "特拉蒂尔科陶俑的折边短裙",
+  "era": "公元前证据",
+  "mexicoPeriod": "前古典期",
+  "date": -1200,
+  "yearRange": [
+    -1200,
+    -900
+  ],
+  "when": "公元前 12–10 世纪（馆方断代）",
+  "country": "墨西哥",
+  "region": "北美洲",
+  "indexPlace": "墨西哥 · 墨西哥谷地",
+  "place": "墨西哥谷地，特拉蒂尔科（Tlatilco，陶俑文化归属）",
+  "group": [
+    "女性"
+  ],
+  "tags": [
+    "俑像与雕刻",
+    "裙装",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期陶塑",
+  "short": "立姿女性陶俑腰下的短裙有清晰裙边，裙边延伸到身后。",
+  "background": "这件手捏陶俑是墨西哥谷地特拉蒂尔科女性陶俑传统中的一件。当地考古发掘也发现同类陶塑。",
+  "caveat": "裙布的颜色、纤维、接缝和系合处未保存。复原图的素色上衣与打底裤是展示内搭，卷裹方法按陶塑轮廓推定。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · Female Figure，1979.206.1010",
+      "https://www.metmuseum.org/art/collection/search/313207"
+    ]
+  ],
+  "reference": "images/mx-tlatilco-hemmed-skirt-reference.webp",
+  "caption": "特拉蒂尔科女性陶俑，1979.206.1010。馆藏主图由大都会艺术博物馆标记为 Public Domain，可按其 Open Access 政策使用。",
+  "referenceKind": "证据参考图"
+}

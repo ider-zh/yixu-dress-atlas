@@ -1,0 +1,46 @@
+{
+  "id": "mx-mexico-city-market-girl-1885",
+  "title": "墨西哥城街市女孩的条纹及踝裙",
+  "era": "近现代",
+  "mexicoPeriod": "波菲里奥时期",
+  "date": 1884,
+  "yearRange": [
+    1884,
+    1885
+  ],
+  "when": "1884 或 1885 年（档案断代）",
+  "country": "墨西哥",
+  "region": "北美洲",
+  "indexPlace": "墨西哥 · 墨西哥城",
+  "place": "墨西哥城历史中心街市（拍摄地）",
+  "group": [
+    "儿童"
+  ],
+  "tags": [
+    "历史照片",
+    "裙装",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "黑白档案照片",
+  "short": "画面左侧戴帽男子身旁的女孩手提篮子，身穿浅色短袖上衣和细竖纹及踝长裙。裙脚有数道横纹。",
+  "background": "威廉·亨利·杰克逊的照片记录了波菲里奥时期墨西哥城的露天街市。这里选取前景站立的女孩，保留她与同一画面成年人不同的衣着比例。",
+  "caveat": "复原图右侧是本条记录的女孩，左侧男子取自同一画面。照片能辨识明暗、条纹与长度，配色、纤维、鞋履细节及女孩在街市做什么未详。",
+  "sources": [
+    [
+      "美国国会图书馆 · A Mexican street market，档案号 93513687",
+      "https://www.loc.gov/item/93513687/"
+    ],
+    [
+      "美国国会图书馆 · 原玻璃底片记录，档案号 2016797077",
+      "https://www.loc.gov/item/2016797077/"
+    ],
+    [
+      "维基共享资源 · 公有领域街市照片",
+      "https://commons.wikimedia.org/wiki/File:Mexico_City_street_market_1885.jpg"
+    ]
+  ],
+  "reference": "images/mx-mexico-city-market-girl-1885-reference.webp",
+  "caption": "杰克逊的墨西哥城街市照片，维基共享资源标记为公有领域。图中目标为左侧戴宽檐帽的男子身旁、提小篮子的女孩。",
+  "referenceKind": "证据参考图"
+}

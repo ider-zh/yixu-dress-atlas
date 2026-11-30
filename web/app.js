@@ -50,7 +50,7 @@ function getItems(){
  if (view === "region" && selection !== defaultChoice(view) && i.region !== selection) return false;
  if (view === "design" && selection !== defaultChoice(view) &&
      !(selection === "当代穿搭" ? i.date === null : i.tags.includes(selection))) return false;
- const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",i.koreaPeriod,i.indiaPeriod,i.indiaRegion,i.egyptPeriod,i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.group,...i.tags,i.id].join(" ").toLowerCase();
+ const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",catalogPeriod(i),i.indiaRegion,i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.group,...i.tags,i.id].join(" ").toLowerCase();
  return (who==="全部人群"||i.group.includes(who))&&terms.every(term=>{
    const year=/^(公元前?)?([0-9]{1,4})(年)?$/.exec(term);
    if (!year || !i.yearRange || (!year[1] && !year[3] && year[2].length<3)) return searchable.includes(term);
@@ -88,7 +88,7 @@ function cardFor(item) {
   }, {once: true});
   thumb.append(image, label);
   const copy = make("div", "card-copy");
-  copy.append(make("small", "", [item.dynasty || item.japanPeriod || item.koreaPeriod || item.indiaPeriod || item.egyptPeriod, item.when, item.indexPlace || item.place].filter(Boolean).join(" · ")), make("h3", "", item.title), make("p", "", item.short));
+  copy.append(make("small", "", [catalogPeriod(item), item.when, item.indexPlace || item.place].filter(Boolean).join(" · ")), make("h3", "", item.title), make("p", "", item.short));
   button.append(thumb, copy);
   article.append(button);
   return article;
@@ -166,8 +166,7 @@ function timelineStageOrder() {
   if (inJapanChapter()) return japanPeriodOptions;
   if (inIndiaTimeline()) return indiaPeriodOptions;
   if (inChineseCatalog()) return dynastyOptions;
-  if (state.country === "韩国") return Object.keys(historicalStageRanges["韩国"]);
-  if (state.country === "埃及") return Object.keys(historicalStageRanges["埃及"]);
+  if (historicalStageRanges[state.country]) return Object.keys(historicalStageRanges[state.country]);
   return calendarStages.map(([period]) => period);
 }
 
@@ -364,7 +363,7 @@ function render() {
 function openDetail(id){
  const i=catalog.find(x=>x.id===id);if(!i)return;
  const wrap=$("#detail-body");wrap.replaceChildren();const h=make("h2","",i.title);h.id="dtitle";
- wrap.append(make("span","eyebrow",(i.dynasty || i.japanPeriod || i.koreaPeriod || i.indiaPeriod || i.egyptPeriod || i.era)+"　／　"+i.when),h);
+ wrap.append(make("span","eyebrow",(catalogPeriod(i) || i.era)+"　／　"+i.when),h);
  const generated = window.wornNotes?.[id] || {};
  const comparison = make("div", "image-comparison");
  const caption = i.evidence

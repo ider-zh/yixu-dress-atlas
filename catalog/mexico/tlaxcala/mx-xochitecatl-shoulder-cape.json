@@ -1,0 +1,41 @@
+{
+  "id": "mx-xochitecatl-shoulder-cape",
+  "title": "霍奇特卡特尔陶俑的尖角披肩与花形耳饰",
+  "era": "工业革命前",
+  "mexicoPeriod": "古典期",
+  "date": 650,
+  "yearRange": [
+    650,
+    900
+  ],
+  "when": "约公元 650–900 年（考古背景）",
+  "country": "墨西哥",
+  "region": "北美洲",
+  "indexPlace": "墨西哥 · 特拉斯卡拉州",
+  "place": "特拉斯卡拉州霍奇特卡特尔遗址（Xochitécatl，出土地）",
+  "group": [
+    "女性"
+  ],
+  "tags": [
+    "俑像与雕刻",
+    "披肩",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土陶俑",
+  "short": "女性陶俑组中可见裙、胸前下垂的 quechquémitl 披肩、项链、花形耳饰和头饰。",
+  "background": "霍奇特卡特尔的女性陶俑见于仪式性供奉。墨西哥国家人类学博物馆用出土陶俑说明当地女性形象中的服饰差异。",
+  "caveat": "复原组合以馆方列出的服饰和饰件为线索。布料颜色、织纹、内搭形式及具体穿着者身份仍有待考证。",
+  "sources": [
+    [
+      "墨西哥国家人类学博物馆 · Mujeres de barro de Xochitécatl, Tlaxcala",
+      "https://mna.inah.gob.mx/detalle_huella.php?pl=Mujeres_de_barro_Xochitecatl_Tlaxcala"
+    ],
+    [
+      "墨西哥国家人类学与历史研究所 · 霍奇特卡特尔的女性仪式",
+      "https://lugares.inah.gob.mx/es/node/5877"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}
