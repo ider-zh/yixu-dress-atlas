@@ -31,7 +31,7 @@ function load(query = "") {
     if (!nodes.has(key)) nodes.set(key, new Element());
     return nodes.get(key);
   };
-  node("#who").options = ["全部人群", "男性", "女性", "儿童", "未限定"].map(value => ({value}));
+  node("#who").options = ["全部人群", "男性", "女性", "儿童", "青少年", "年长者", "未限定"].map(value => ({value}));
   node("#feature-image").append(new Element());
   node("#detail").append(new Element());
   let url;
@@ -215,4 +215,27 @@ test("Mexico’s local chronology covers all of its catalog records and supports
   const search = load("?view=time&country=墨西哥&q=公元前1100");
   assert(search.evaluate('getItems().some(item => item.id === "bce-america-3")'));
   assert(search.evaluate('getItems().every(item => item.mexicoPeriod === "前古典期")'));
+});
+
+test("Denmark groups every record by local period and keeps regional and age links usable", () => {
+  const dk = load("?view=time&country=丹麦");
+  const periods = dk.node("#period-rail").children.slice(1).map(button => button.dataset.period);
+  assert.deepEqual(periods, Array.from(dk.evaluate('Object.keys(historicalStageRanges["丹麦"])')));
+  const records = dk.evaluate("getItems()");
+  assert(records.every(item => item.denmarkRegion && periods.includes(item.denmarkPeriod) &&
+    item.evidence && item.sources.length && item.yearRange));
+  assert.equal(dk.node("#results").children.flatMap(section => section.children[1].children).length, records.length);
+  assert(dk.node("#featured-places").children.some(button => button.dataset.country === "丹麦"));
+  assert(dk.node("#period-note").children.some(link => link.href.includes("natmus.dk")));
+  const elder = load("?view=time&country=丹麦&denmarkRegion=日德兰半岛&period=青铜时代&who=年长者#bce-west-3");
+  assert(elder.evaluate('getItems().some(item => item.id === "bce-west-3")'));
+  assert(elder.evaluate('getItems().every(item => item.denmarkRegion === "日德兰半岛" && item.group.includes("年长者"))'));
+  assert(elder.node("#detail").open);
+  assert.equal(elder.node("#denmark-region-filter").hidden, false);
+  elder.node("#denmark-region").onchange({target: {value: "西兰岛"}});
+  assert.equal(elder.writtenUrl().searchParams.get("denmarkRegion"), "西兰岛");
+  elder.evaluate('setCountry("日本")');
+  assert.equal(elder.node("#denmark-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("denmarkRegion"), false);
+  assert.equal(load("?view=time&country=丹麦&period=公元前#egtved").evaluate("state.period"), "青铜时代");
 });

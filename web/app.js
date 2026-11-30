@@ -517,6 +517,11 @@ if (state.view === "time") {
   const legacyPeriod = inChineseCatalog() ? params.get("dynasty") : inJapanChapter() ? params.get("japanPeriod") : "";
   const period = params.get("period") || legacyPeriod;
   if (availableStages().some(([stage]) => stage === period)) state.period = period;
+  else if (inDenmarkTimeline() && period === "公元前" &&
+    availableStages().some(([stage]) => stage === "青铜时代")) {
+    // Both Danish records reachable through the original BCE link are Bronze Age finds.
+    state.period = "青铜时代";
+  }
   else if (inIndiaTimeline() && period === "1501–1799 年" &&
     availableStages().some(([stage]) => stage === "莫卧儿及同时期地方政权")) {
     state.period = "莫卧儿及同时期地方政权";
