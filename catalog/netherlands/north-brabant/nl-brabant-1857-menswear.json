@@ -1,0 +1,38 @@
+{
+  "id": "nl-brabant-1857-menswear",
+  "title": "北布拉班特服饰图版中的男式短外衣",
+  "date": 1857,
+  "yearRange": [
+    1857,
+    1857
+  ],
+  "when": "公元 1857 年（版画出版年）",
+  "era": "近现代",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "王国与工业化",
+  "netherlandsRegion": "北布拉班特省",
+  "indexPlace": "荷兰 · 北布拉班特",
+  "place": "今北布拉班特省（版画所标服饰地区），图版没有标出个别城镇",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "手工上色的服饰石版画",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "上方小图两位男子中，右侧背向观众者戴低顶宽檐帽，穿深蓝绿色短外衣和棕红色贴腿裤。",
+  "background": "原页出自一套含 56 张荷兰地方服饰图版的书。这页以多个人物姿态并列展示北布拉班特省着装。",
+  "caveat": "男装人物在原图所占面积很小，扣合、精细织物和鞋袜大多无法辨别。复原以背面轮廓和着色层为据。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 北布拉班特服饰图版 KOG-ZG-1-22-70",
+      "https://www.rijksmuseum.nl/nl/collectie/object/Klederdracht-van-Noord-Brabant-1857--0f3d214e0341727ef2367814eb78d28a"
+    ]
+  ],
+  "reference": "images/nl-brabant-1857-menswear-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Jan Braet von Uberfeldt，1857 年北布拉班特图版 KOG-ZG-1-22-70；研究对象为上方双人中右侧男子。荷兰国立博物馆标为公有领域。已缩放并转换为 WebP。"
+}

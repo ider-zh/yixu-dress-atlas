@@ -1,0 +1,37 @@
+{
+  "id": "nl-wartime-child-jacket",
+  "title": "1944 年家庭照片中的童装短外套",
+  "date": 1944,
+  "yearRange": [
+    1944,
+    1944
+  ],
+  "when": "公元 1944 年（本人为档案照片所作注记）",
+  "era": "近现代",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "世界大战与战间期",
+  "netherlandsRegion": "地点未详",
+  "indexPlace": "荷兰 · 阿莉·范德马克家庭照片",
+  "place": "今荷兰，家庭往来涉及鹿特丹和弗里斯兰，照片所摄地点未详",
+  "group": [
+    "儿童",
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "本人公开发表的家庭照片",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "照片里的阿莉穿浅色短外套、深色裙、袜和木鞋，头戴深色发结。外套缺一枚纽扣。",
+  "background": "阿莉·范德马克在回顾其家庭战时经历时发表这张 1944 年照片。照片注释把短外套和缺纽扣与战时物资有限联系起来。",
+  "caveat": "单色影像支持轮廓和明暗。复原采用通用模特呈现衣物，配色、面料和木鞋形体的细节不能从照片准确还原。",
+  "sources": [
+    [
+      "Koninklijk Fries Genootschap · 《Fryslân》2013 年第 2 期，印刷第 21 页的家族照片",
+      "https://koninklijkfriesgenootschap.nl/wp-content/uploads/2020/12/Fryslan_maart_april_2013_2.pdf#page=11"
+    ]
+  ],
+  "reference": null
+}

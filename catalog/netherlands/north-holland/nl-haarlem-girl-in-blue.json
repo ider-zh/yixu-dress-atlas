@@ -1,0 +1,39 @@
+{
+  "id": "nl-haarlem-girl-in-blue",
+  "title": "1641 年《蓝衣女孩》的蕾丝领与袖口",
+  "date": 1641,
+  "yearRange": [
+    1641,
+    1641
+  ],
+  "when": "公元 1641 年（画作签署年）",
+  "era": "工业革命前",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "联省共和国",
+  "netherlandsRegion": "北荷兰省",
+  "indexPlace": "荷兰 · 哈勒姆 · 费尔斯普龙克肖像",
+  "place": "今北荷兰省哈勒姆（画家活动地）；馆方推测女孩可能居住于哈勒姆",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "evidence": true,
+  "evidenceType": "有年款的油画半身肖像",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "蓝色礼服配宽白蕾丝领、白色袖口和衣襟窄饰边。女孩双手持白羽扇。",
+  "background": "约翰内斯·费尔斯普龙克于 1641 年完成这幅肖像。馆方说明，当时一些儿童肖像会按成人服饰与姿势表现儿童。",
+  "caveat": "原画为半身，重绘保留这一取景。人物身份、织物纤维和看不见的裙身细节仍未确定。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 《蓝衣女孩》SK-A-3064",
+      "https://www.rijksmuseum.nl/en/collection/object/Portrait-of-a-Girl-Dressed-in-Blue--3cf51ea4e1336fd4cf075b3e29a1e519"
+    ]
+  ],
+  "reference": "images/nl-haarlem-girl-in-blue-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "约翰内斯·费尔斯普龙克《蓝衣女孩》，SK-A-3064。荷兰国立博物馆标为公有领域。已缩放并转换为 WebP。"
+}

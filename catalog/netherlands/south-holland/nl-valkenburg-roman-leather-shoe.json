@@ -1,0 +1,40 @@
+{
+  "id": "nl-valkenburg-roman-leather-shoe",
+  "title": "法尔肯堡罗马堡垒的系带皮鞋",
+  "date": 63,
+  "yearRange": [
+    47,
+    80
+  ],
+  "when": "公元 47–80 年（馆方断代）",
+  "era": "工业革命前",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "罗马边境时期",
+  "netherlandsRegion": "南荷兰省",
+  "indexPlace": "荷兰 · 卡特韦克 · 法尔肯堡",
+  "place": "今南荷兰省卡特韦克市法尔肯堡的罗马堡垒（出土地）",
+  "group": [
+    "穿者未详"
+  ],
+  "evidence": true,
+  "evidenceType": "出土皮鞋及馆方修复照片",
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "short": "窄皮条从鞋底上引，交错连接鞋面和踝部，前侧有纵向的系带区。",
+  "background": "荷兰国家古物博物馆在罗马皮革专题展中展示这件修复后的完整皮鞋。堡垒是罗马边境考古遗存。",
+  "caveat": "馆方照片展示修复后状态。复原依其皮条及鞋底布局示意，鞋内填充、缺失连接件与穿者身份无法据图确认。",
+  "sources": [
+    [
+      "荷兰国家古物博物馆 · 罗马皮革展的法尔肯堡鞋修复图",
+      "https://www.rmo.nl/nieuws-pers/persinformatie/romeins-leer/"
+    ],
+    [
+      "荷兰国家古物博物馆 · 罗马皮革展",
+      "https://www.rmo.nl/en/exhibitions/temporary-exhibitions/roman-leather/"
+    ]
+  ],
+  "reference": null
+}

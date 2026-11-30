@@ -1,0 +1,38 @@
+{
+  "id": "nl-court-gown-1808",
+  "title": "路易·拿破仑时期的白丝拖尾宫廷裙",
+  "date": 1810,
+  "yearRange": [
+    1808,
+    1812
+  ],
+  "when": "约公元 1808–1812 年（馆方断代）",
+  "era": "近现代",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "巴达维亚与法兰西时期",
+  "netherlandsRegion": "地点未详",
+  "indexPlace": "荷兰 · 荷兰宫廷",
+  "place": "为荷兰路易·拿破仑宫廷场合制作（用途关联）；织造地可能在法国，具体穿用地未详",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "传世有拖尾的宫廷成衣",
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "高腰、短泡袖与白丝拖尾相连。镀金、镀银铜扁线织入白丝纱，拖尾边缘纹样较密。",
+  "background": "馆方说明此礼服面向荷兰宫廷。白丝里层衬住外层，金属材料与巴黎宫廷所要求的金扁线不同。",
+  "caveat": "馆方给定区间跨越路易退位前后。图示发式、配套穿法和丝料上身状态为复原。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 拖尾宫廷礼服 BK-NM-12310-A",
+      "https://www.rijksmuseum.nl/en/collection/object/Galajapon-met-sleep--d1b7a18d60c13a5321aa8a5a4ec0fc06"
+    ]
+  ],
+  "reference": "images/nl-court-gown-1808-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "白丝拖尾宫廷裙实物，BK-NM-12310-A。荷兰国立博物馆标为公有领域。已缩放并转换为 WebP。"
+}

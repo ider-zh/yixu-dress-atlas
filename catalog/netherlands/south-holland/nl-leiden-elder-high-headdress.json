@@ -1,0 +1,39 @@
+{
+  "id": "nl-leiden-elder-high-headdress",
+  "title": "伦勃朗版画中的年长女子高布帽",
+  "date": 1630,
+  "yearRange": [
+    1629,
+    1631
+  ],
+  "when": "约公元 1630 年（区间为导航约数）",
+  "era": "工业革命前",
+  "country": "荷兰",
+  "region": "欧洲",
+  "netherlandsPeriod": "联省共和国",
+  "netherlandsRegion": "南荷兰省",
+  "indexPlace": "荷兰 · 莱顿 · 伦勃朗早期创作",
+  "place": "今南荷兰省莱顿（画家早期创作关联地）；具体制作地点及模特身份未详",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidence": true,
+  "evidenceType": "同时代蚀刻版画",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "层叠包缠的高布帽从脑后隆起，并包到下颏；肩颈处可见深色衣层。",
+  "background": "伦勃朗曾以不同穿着蚀刻这位年长女子。图录选头巾固定在下颏周围的胸像。",
+  "caveat": "版画只显示胸像。织物质地、原配色与盖在肩上的衣层细部不可考，复原采用灰阶。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 《戴高布帽的女子》RP-P-OB-757",
+      "https://www.rijksmuseum.nl/en/collection/object/Woman-with-a-High-Headdress--9a6b9c9b2698e51a8c3430e1357bc077"
+    ]
+  ],
+  "reference": "images/nl-leiden-elder-high-headdress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "伦勃朗蚀刻版画 RP-P-OB-757。荷兰国立博物馆标为公有领域。已缩放并转换为 WebP。"
+}
