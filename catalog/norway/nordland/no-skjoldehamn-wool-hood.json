@@ -1,0 +1,27 @@
+{
+  "id": "no-skjoldehamn-wool-hood",
+  "title": "安岛斯科尔德港沼泽墓的羊毛披肩兜帽",
+  "country": "挪威",
+  "region": "欧洲",
+  "indexPlace": "挪威 · 安岛斯科尔德港",
+  "place": "挪威北部诺尔兰郡安岛（Andøya）的斯科尔德港（Skjoldehamn），沼泽墓出土地。服饰原件由挪威北极大学博物馆收藏。",
+  "era": "工业革命前",
+  "date": 1075,
+  "yearRange": [1050, 1150],
+  "when": "最可能为 11 世纪后半叶，亦有 12 世纪上半叶的可能（据同墓样品）",
+  "group": ["成人", "未限定"],
+  "tags": ["中世纪", "羊毛", "兜帽", "沼泽墓", "考古与馆藏证据", "出土衣物"],
+  "evidence": true,
+  "evidenceType": "墓中保存的羊毛兜帽与成套衣物，附馆藏原件图版",
+  "short": "深褐色羊毛兜帽连着一圈护肩。帽身由布对折而成，前后插入布片以扩大下摆，面部开口两旁留有细系带。",
+  "background": "1936 年发现墓葬时，墓中人穿有内外上衣、长裤及足部衣物，外面包着羊毛毯。原件图版第 181 页右下角单列兜帽，可与同页的长衣区别。不同随葬材料的测年有差异，时间线采用研究者综合判断的最可能下葬时期。",
+  "caveat": "兜帽本身没有单独测年。不同研究对墓中人的性别及萨米、古诺尔斯文化联系有不同解释。AI 穿着图演示露出面部、在脑后束带的一种戴法，人物面貌、羊毛色调及下搭衣物仅供展示。",
+  "sources": [
+    ["挪威北极大学博物馆原件图版，Mari Karlstad 摄，《Fragmenter av Nord-Norges fortid》（2024），第 181 页", "https://www.orkana.no/wp-content/uploads/2025/02/fragmenter-av-nord-norges-fortid_oa.pdf#page=181"],
+    ["Asgeir Svestad（2021），斯科尔德港墓的测年、随葬服饰及文化背景，第 291–293 页", "https://doi.org/10.1080/00766097.2021.1997202"],
+    ["挪威北极大学开放全文，第 293 页为断代结论", "https://munin.uit.no/bitstream/handle/10037/24171/article.pdf?sequence=2#page=8"],
+    ["Museum Nord，斯科尔德港出土服装组合", "https://www.museumnord.no/en/stories/the-secret-of-the-threads-the-skjoldehamn-costume/"],
+    ["《Hood from the Skjoldehamn findings》，据 Løvlid 研究绘制的帽身、插片与缝线图", "https://www.pvv.ntnu.no/~raaness/prosjekt_fritid/?page_id=3295"]
+  ],
+  "reference": null
+}
