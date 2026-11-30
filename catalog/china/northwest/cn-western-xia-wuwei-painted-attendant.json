@@ -1,0 +1,38 @@
+{
+  "id": "cn-western-xia-wuwei-painted-attendant",
+  "title": "武威《五女侍图》捧奁女侍的窄袖长袍",
+  "date": 1038,
+  "yearRange": [
+    1038,
+    1227
+  ],
+  "when": "公元1038–1227年（馆方断为西夏，确年未详）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "西夏",
+  "chinaRegion": "西北",
+  "indexPlace": "中国 · 甘肃武威",
+  "place": "甘肃武威凉州区西郊林场西夏墓（出土地，今西郊公园一带）",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "图像史料",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期墓葬彩绘",
+  "short": "木板画中队首捧奁盒的女侍梳高髻，穿交领右衽窄袖及地长袍，双手抬至面前。队末披发女侍另着圆领衣。",
+  "background": "武威墓中同出有女侍与男侍题材的彩绘柏木板。女侍持盒、盘等用具的差别，把这些袍服放在墓葬所塑造的侍奉场景里。",
+  "caveat": "以馆方对前四人的领型描述为准。复原的具体红色、织物、衣内系法、鞋履与奁盒细节为推定。",
+  "sources": [
+    [
+      "武威市博物馆 · 五女侍图木板画及服饰释读",
+      "https://www.thepaper.cn/newsDetail_forward_10171411"
+    ]
+  ],
+  "reference": null,
+  "caption": null,
+  "frontier": true
+}

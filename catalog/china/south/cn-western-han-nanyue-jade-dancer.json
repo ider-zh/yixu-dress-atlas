@@ -1,0 +1,37 @@
+{
+  "id": "cn-western-han-nanyue-jade-dancer",
+  "title": "南越王墓圆雕玉舞人的侧髻与长袖衣",
+  "date": -203,
+  "yearRange": [
+    -203,
+    -111
+  ],
+  "when": "约公元前203–前111年（馆方采用的南越国范围）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "西汉",
+  "chinaRegion": "华南",
+  "indexPlace": "中国 · 广东广州",
+  "place": "广东广州象岗南越文王墓（出土地）",
+  "group": [
+    "女性"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期立体人物图像",
+  "short": "单件圆雕玉舞人把螺髻梳向头部右侧，穿右衽长袖衣，拧身并膝跪地，以手带袖作舞。",
+  "background": "岭南南越国王陵的这件小型玉雕，通过绕身的袖势表现乐舞动作。它与同墓组玉佩中的片雕舞人是不同的器物。",
+  "caveat": "玉雕保留衣襟和舞袖轮廓。衣色、面料、内层、袖长比例与人物容貌为复原推定。舞者的真实身份与演出地点未详。",
+  "sources": [
+    [
+      "南越王博物院 · 圆雕玉舞人",
+      "https://www.nywmuseum.org.cn/Collection/Details/?nid=53"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}

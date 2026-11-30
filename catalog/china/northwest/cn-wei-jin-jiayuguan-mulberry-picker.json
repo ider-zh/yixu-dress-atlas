@@ -1,0 +1,42 @@
+{
+  "id": "cn-wei-jin-jiayuguan-mulberry-picker",
+  "title": "嘉峪关新城五号墓采桑女的束腰衣与束脚裤",
+  "date": 220,
+  "yearRange": [
+    220,
+    420
+  ],
+  "when": "约公元3至4世纪（魏晋墓群断代）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "魏晋",
+  "chinaRegion": "西北",
+  "indexPlace": "中国 · 甘肃嘉峪关",
+  "place": "甘肃嘉峪关新城魏晋墓群五号墓前室北壁（原砖画位置）",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "图像史料",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期墓葬彩绘",
+  "short": "以前室北壁单人采桑砖画为据。画中女子梳高髻，穿交领束腰长衣，下露束脚裤，提筐并仰手采桑。",
+  "background": "嘉峪关新城墓群保留有耕种、庖厨、养蚕等题材的砖画。采桑图记录的是河西墓室艺术中的劳作场景，给以精贵袍服为主的同期实物提供了另一种穿着语境。",
+  "caveat": "五号墓另有多人采桑题材。复原对应北壁单人形象，衣料、配色深浅、鞋履和工具细节为推定。",
+  "sources": [
+    [
+      "甘肃省文物局 · 嘉峪关新城魏晋墓群与采桑题材",
+      "https://www.gswbj.gov.cn/a/2025/11/05/26591.html"
+    ],
+    [
+      "单人采桑图的位置与服装释读",
+      "https://gs.ifeng.com/c/8vEHSLDCiMy"
+    ]
+  ],
+  "reference": null,
+  "caption": null,
+  "frontier": true
+}

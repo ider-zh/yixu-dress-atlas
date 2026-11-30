@@ -1,0 +1,46 @@
+{
+  "id": "cn-han-sampula-pullover-wool-tunic",
+  "title": "洛浦山普拉墓地的圆领套头毛布长衣",
+  "date": -100,
+  "yearRange": [
+    -100,
+    220
+  ],
+  "when": "汉代（依资料断代，墓地年代跨度较大）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "汉",
+  "chinaRegion": "西北",
+  "indexPlace": "中国 · 新疆和田洛浦",
+  "place": "新疆和田地区洛浦县山普拉墓地（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "成衣与鞋履实物",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物",
+  "short": "圆领套头长衣把领窝开在对折的毛布衣身上，衣前无通身开襟。部分标本在领缘加有编织绦带。",
+  "background": "山普拉墓群保存了毛布长衣、毛罗上衣及不同质地的裤装。在已收录的动物纹毛布裙之外，这件长衣显示了另一种衣类和织物处理方式。",
+  "caveat": "汉为项目索引，相关墓葬的年代跨度较大，个体穿用者未详。复原选用素色袍面和窄色边示意，具体深浅、开衩和鞋裤为推定。",
+  "sources": [
+    [
+      "中国民族博物馆 · 山普拉套头长衣与毛织成衣",
+      "https://www.cnmuseum.com/cn/category/2509/0288-1.htm"
+    ],
+    [
+      "北京服装学院图书馆 · 《西域异服》书目，含新疆山普拉Ⅱ号墓套头衣复原研究",
+      "https://libopac.bift.edu.cn/bookInfo_01h0049233.html"
+    ],
+    [
+      "新疆地方文献 · 山普拉套头衣领窝与衣身结构（图11）",
+      "https://meta.librarydata.cn/metainfo?metaID=320920020210003838"
+    ]
+  ],
+  "reference": null,
+  "caption": null,
+  "frontier": true
+}

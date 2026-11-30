@@ -1,0 +1,41 @@
+{
+  "id": "cn-eastern-han-guangzhou-qin-player",
+  "title": "广州先烈路东汉琴俑的高冠与胸前交带",
+  "date": 150,
+  "yearRange": [
+    150,
+    220
+  ],
+  "when": "约公元2世纪后半至220年（东汉后期，约数）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "东汉",
+  "chinaRegion": "华南",
+  "indexPlace": "中国 · 广东广州",
+  "place": "广东广州先烈路（陶乐舞俑出土地）",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期立体人物图像",
+  "short": "选择三件乐俑中双手按琴的坐姿人物。它戴高冠，穿宽袖长袍，胸前两条束带斜向相交。",
+  "background": "乐俑群于1955年在广州出土。琴俑和击掌伴奏俑共同呈现墓葬中成组的乐舞场景，与成都击鼓说唱俑记录的表演角色和服装轮廓有所不同。",
+  "caveat": "按琴动作与交叉带有器物依据。复原中服装的色泽、束带的材料、下摆裁片及乐器构造作示意。",
+  "sources": [
+    [
+      "广东工业大学岭南衣裳博物馆 · 广州先烈路出土东汉陶乐舞俑",
+      "https://lingnancostume.gdut.edu.cn/jczs/jdtp/nygfsyps.htm"
+    ],
+    [
+      "汉代文物大展图录 · 广州博物馆藏陶乐舞俑",
+      "https://upload.wikimedia.org/wikipedia/commons/9/98/SSID-10514151_%E6%BC%A2%E4%BB%A3%E6%96%87%E7%89%A9%E5%A4%A7%E5%B1%95%E5%9C%96%E9%8C%84.pdf"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}

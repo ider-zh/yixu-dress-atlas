@@ -1,0 +1,41 @@
+{
+  "id": "india-nagaland-khiamniungan-shawl",
+  "title": "那加兰东部的三幅拼接男子披布",
+  "era": "近现代",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1940
+  ],
+  "when": "1900–1940 年（馆藏制作断代）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度东北部",
+  "indiaPeriod": "殖民扩张与英属印度",
+  "indexPlace": "印度 · 那加兰邦 · 诺克拉克传统",
+  "place": "那加兰邦（馆藏制作地）；馆方研究将白边纹样与东部诺克拉克一带联系",
+  "group": [
+    "男性"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "馆藏成衣",
+    "围裹"
+  ],
+  "evidence": true,
+  "evidenceType": "传世织物",
+  "short": "三幅窄布拼接，深蓝底排列红色小矩形，周围有贝壳环饰，边缘有白条纹。馆方记载从双肩垂披至小腿中段。",
+  "background": "那加学者凯迪楚把这件披布归于今 Khiamniungan 社群传统，同时指出贝壳装饰与邻近 Chang 社群的联系。它曾是一件体现地位的披布。",
+  "caveat": "馆藏未记名穿者。演示中的底衣、贝壳排列和接缝外观为补全，归属只针对这件织物。",
+  "sources": [
+    [
+      "澳大利亚动力博物馆 · 85/479",
+      "https://collection.powerhouse.com.au/object/48906"
+    ],
+    [
+      "印度英迪拉·甘地国家艺术中心 · 那加兰织物",
+      "https://ignca.gov.in/divisionss/janapada-sampada/northeastern-regional-centre/textiles-of-nagaland/"
+    ]
+  ],
+  "reference": null
+}

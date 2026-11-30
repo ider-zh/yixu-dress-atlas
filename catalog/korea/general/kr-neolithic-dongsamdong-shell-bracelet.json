@@ -1,0 +1,41 @@
+{
+  "id": "kr-neolithic-dongsamdong-shell-bracelet",
+  "title": "釜山东三洞的贝壳手镯",
+  "date": -3000,
+  "yearRange": [
+    -3500,
+    -2500
+  ],
+  "when": "约公元前3000年前后（遗址贝镯集中出土阶段）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "韩国 · 釜山",
+  "place": "今韩国釜山市影岛区东三洞贝丘，贝镯出土地",
+  "group": [
+    "未限定"
+  ],
+  "koreaPeriod": "新石器时代",
+  "era": "公元前证据",
+  "tags": [
+    "出土实物",
+    "首饰",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物·贝镯",
+  "material": "贝壳",
+  "short": "东三洞贝镯多以厚壳蛤制成，从贝壳中央开孔、扩大，再磨出可套在手腕上的环。",
+  "background": "东三洞出土了成品和加工中的贝镯。韩国国立中央博物馆同时列举釜山加德岛等墓地腕部出土的同类贝镯，作为当时男女均有佩戴的依据。",
+  "caveat": "条目用东三洞贝镯最集中的地层或居址年代作约略索引。复原图展示一件贝镯戴在腕部的方式，人物的衣着、发式和身份均属推定。",
+  "sources": [
+    [
+      "韩国国立中央博物馆 · 新石器时代的贝镯，东三洞新收22281等",
+      "https://www.museum.go.kr/MUSEUM/contents/M0501000000.do?relicRecommendId=962051&schM=view"
+    ],
+    [
+      "韩国国立中央博物馆 · 东三洞贝丘",
+      "https://www.museum.go.kr/ENG/contents/E0201030200.do?relicId=29864&schM=view&showHallId=760"
+    ]
+  ],
+  "reference": null
+}

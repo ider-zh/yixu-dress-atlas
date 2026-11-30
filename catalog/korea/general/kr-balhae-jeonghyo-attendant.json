@@ -1,0 +1,46 @@
+{
+  "id": "kr-balhae-jeonghyo-attendant",
+  "title": "渤海贞孝公主墓侍从的长袍与幞头",
+  "date": 793,
+  "yearRange": [
+    792,
+    793
+  ],
+  "when": "约792–793年（据墓志）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "中国吉林 · 和龙",
+  "place": "今中国吉林省延边朝鲜族自治州和龙市龙头山，贞孝公主墓墓室东壁（壁画所在地）",
+  "group": [
+    "男性",
+    "侍从"
+  ],
+  "koreaPeriod": "渤海",
+  "era": "工业革命前",
+  "tags": [
+    "历史图画",
+    "袍服",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬壁画及图录线描",
+  "material": "衣料未详",
+  "short": "取墓室东壁的持镜侍从，参考壁画图录所见及线描，展示束带、近足长袍与两翼交叠的幞头。",
+  "background": "墓志记载墓主为渤海文王第四女贞孝公主。东壁并列描绘护卫和侍从，所选人物属于侍从组。",
+  "caveat": "以深帽、褐袍和手持圆镜演示其轮廓，袍色、镜的精确造型、织物和鞋履均作了补全。墓葬地点按今地名标示。",
+  "sources": [
+    [
+      "韩国东北亚历史财团 · 贞孝公主墓壁画，第286–287页图14–15",
+      "https://www.nahf.or.kr/web/portal/file/pdfView/nn/38995_100_83_8187"
+    ],
+    [
+      "韩国国立民俗博物馆 · 韩服百科，渤海长袍",
+      "https://folkency.nfm.go.kr/api/file/download/dictionary/281"
+    ],
+    [
+      "束草市立博物馆 · 渤海历史馆贞孝公主墓展区",
+      "https://sokcho.go.kr/ct/museumeng/balhae/guide"
+    ]
+  ],
+  "reference": null
+}

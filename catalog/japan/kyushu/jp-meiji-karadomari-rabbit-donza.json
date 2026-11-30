@@ -1,0 +1,43 @@
+{
+  "id": "jp-meiji-karadomari-rabbit-donza",
+  "title": "福冈唐泊渔民的波兔纹刺子厚外衣",
+  "japanPeriod": "明治",
+  "japanRegion": "九州",
+  "yearRange": [
+    1868,
+    1926
+  ],
+  "when": "明治至大正时期（福冈市博物馆展品断代）",
+  "region": "东亚",
+  "indexPlace": "福冈县",
+  "place": "日本，福冈县福冈市西区、博多湾口唐泊（馆方所述地方穿用传统）",
+  "group": [
+    "男性",
+    "渔民",
+    "劳动服装"
+  ],
+  "evidenceType": "福冈市博物馆藏渔民刺子外衣，1997P02382",
+  "short": "深色厚棉布布面以浅线密缝，肩背排有几何纹，衣背下半用线描出跃兔和层层波浪。",
+  "background": "博多湾口唐泊的渔民以带刺子缝线的厚棉布外衣抵挡船上风寒和水花，当地称这种外衣为ドンザ。福冈市博物馆记载，年初首次登船也是当地需要穿正装的仪式，有些渔民会穿上这类外衣。馆方将这件衣上的波兔纹与附近兴德寺的海上救险传说联系起来，并将其视为一种可能的地方解释。",
+  "caveat": "唐泊对应馆方记录的地方穿用传统，制作年份、制作地和原穿着者未见著录。明治至大正是展品页的断代范围。复原依外衣背面纹样，下装与鞋履为示意。",
+  "sources": [
+    [
+      "福冈市博物馆 · 刺子渔衣，1997P02382",
+      "https://artsandculture.google.com/asset/fisherman-s-quilted-coats/0gF24OVpp4cP_w"
+    ],
+    [
+      "福冈市 · 北崎与唐泊渔港所在地",
+      "https://fukucomi.city.fukuoka.lg.jp/school/detail/103"
+    ]
+  ],
+  "caption": null,
+  "date": 1868,
+  "era": "近现代",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "country": "日本",
+  "reference": null
+}

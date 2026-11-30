@@ -1,0 +1,45 @@
+{
+  "id": "cn-ming-dingling-wanli-kesi-ceremonial-robe",
+  "title": "北京定陵万历皇帝的黄缂丝十二章衮服",
+  "date": 1617,
+  "yearRange": [
+    1617,
+    1617
+  ],
+  "when": "1617年（中国丝绸博物馆对定陵缂丝十二章纹衮服实物的断代）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "明",
+  "chinaRegion": "华北",
+  "indexPlace": "中国 · 北京昌平",
+  "place": "北京昌平明十三陵定陵，万历皇帝棺内（出土地）",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "成衣与鞋履实物",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物",
+  "short": "黄地缂丝袍上分布团龙、十二章及福寿如意题材。衣裳相连形成长袍轮廓，宽袖展开后可见章纹分布。",
+  "background": "定陵出土的这类衣物提供了可与明代礼制文献对读的宫廷服饰实物。团龙和章纹的具体布局，以及与福寿纹样的结合，属于这件晚明宫廷袍的特征。",
+  "caveat": "复原着重黄地、袍身和团龙的轮廓。团龙与章纹的精确数量、位置、织法细节，以及配用帽履和穿戴场合请以实物及研究为准。",
+  "sources": [
+    [
+      "故宫博物院 · 明定陵出土丝织品纹样初探",
+      "https://www.dpm.org.cn/embroiders/talk/251784.html"
+    ],
+    [
+      "中国丝绸博物馆 · 十二章纹及定陵实物断代",
+      "https://www.chinasilkmuseum.com/gskt/info_319.aspx?itemid=27831"
+    ],
+    [
+      "首都博物馆 · 黄缂丝十二章福寿如意纹衮服展览资料",
+      "https://www.museum.bj.cn/zlxx/content/2011-08/11/content_31600.htm"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}

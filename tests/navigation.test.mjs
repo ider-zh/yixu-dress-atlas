@@ -81,11 +81,33 @@ test("Japan's region and period combine, survive in the URL and preserve referen
   assert(details.node("#detail-body").children.some(element => element.textContent === "资料出处"));
 });
 
+test("Korea groups every record by historical period and supports direct links", () => {
+  const {evaluate, node, writtenUrl} = load("?view=time&country=韩国");
+  assert.equal(node("#heading").textContent, "韩国服饰时间线");
+  assert(node("#featured-places").children.some(button => button.dataset.country === "韩国"));
+  const rail = node("#period-rail");
+  assert.deepEqual(rail.children.slice(1).map(button => button.dataset.period),
+    Array.from(evaluate('Object.keys(historicalStageRanges["韩国"])')));
+  assert.equal(node("#results").children.flatMap(section => section.children[1].children).length,
+    evaluate("getItems().length"));
+  const balhae = rail.children.find(button => button.dataset.period === "渤海");
+  balhae.onclick();
+  assert.equal(writtenUrl().searchParams.get("period"), "渤海");
+  assert.equal(evaluate('getItems().map(item => item.id).join()'), "kr-balhae-jeonghyo-attendant");
+  assert(balhae.children.some(child => child.textContent === "公元 698–926 年"));
+  const detail = load("?view=time&country=韩国&period=三国时代#pre-east-1");
+  assert(detail.node("#detail").open);
+  assert(detail.evaluate('getItems().every(item => item.koreaPeriod === "三国时代")'));
+  assert(detail.node("#detail-body").children.some(element => element.textContent === "资料出处"));
+});
+
 test("Legacy timelines, regional endpoints, design and the evidence dialog still work", () => {
   const japan = load("?view=time&section=日本历代&japanPeriod=令和");
   assert(japan.evaluate("getItems().length >= 2 && getItems().every(item => item.japanPeriod === '令和')"));
   const china = load("?view=time&section=中国历代");
-  assert.equal(china.evaluate("getItems().length"), 69);
+  assert(china.evaluate('getItems().length > 0 && getItems().every(i => i.country === "中国")'));
+  assert.equal(china.evaluate("getItems().length"),
+    china.evaluate('historicalItems.filter(i => i.country === "中国").length'));
   const frontier = load("?view=time&section=边疆服饰");
   assert(frontier.evaluate("getItems().length > 0 && getItems().every(i=>i.frontier)"));
   const egypt = load("?view=time&section=古埃及");
@@ -126,6 +148,32 @@ test("Population terms are searchable within selected country and period", () =>
   assert(result.evaluate("getItems().every(item => item.country === '日本' && item.japanPeriod === '江户')"));
   const reiwa = load("?view=time&country=日本&period=令和&q=配送员");
   assert(reiwa.evaluate("getItems().some(item => item.id === 'jp-reiwa-yamato-delivery-uniform-2020')"));
+});
+
+test("India's historical stages and regional links expose every Indian record", () => {
+  const india = load("?view=time&country=印度");
+  assert.equal(india.node("#india-region-filter").hidden, false);
+  assert.equal(india.node("#japan-area-filter").hidden, true);
+  assert(india.evaluate('getItems().every(item => indiaPeriodOptions.includes(item.indiaPeriod) && indiaRegionsOrder.includes(item.indiaRegion))'));
+  assert.equal(india.node("#results").children.flatMap(section => section.children[1].children).length,
+    india.evaluate("getItems().length"));
+  assert.equal(india.node("#results").children.length, india.evaluate("new Set(getItems().map(item => item.indiaPeriod)).size"));
+  assert.equal(india.node("#period-note").hidden, false);
+
+  const northeast = load("?view=time&country=印度&indiaRegion=印度东北部&period=殖民扩张与英属印度#india-nagaland-khiamniungan-shawl");
+  assert.equal(northeast.evaluate("getItems().map(item => item.id).join()"), "india-nagaland-khiamniungan-shawl");
+  assert.equal(northeast.node("#detail").open, true);
+  assert(northeast.node("#detail-body").children.some(element => element.textContent === "资料出处"));
+  northeast.node("#india-region").onchange({target:{value:"印度西部"}});
+  assert.equal(northeast.writtenUrl().searchParams.get("indiaRegion"), "印度西部");
+  assert.equal(northeast.writtenUrl().searchParams.get("period"), "殖民扩张与英属印度");
+  northeast.evaluate('setCountry("日本")');
+  assert.equal(northeast.node("#india-region-filter").hidden, true);
+  assert.equal(northeast.writtenUrl().searchParams.has("indiaRegion"), false);
+
+  const legacy = load("?view=time&country=印度&period=1501–1799 年#shah-jahan-jama");
+  assert.equal(legacy.evaluate("state.period"), "莫卧儿及同时期地方政权");
+  assert.equal(legacy.node("#detail").open, true);
 });
 
 test("Egypt's chronology groups every record and supports year, population, and detail links", () => {

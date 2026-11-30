@@ -1,0 +1,42 @@
+{
+  "id": "india-mandu-sultan-turban",
+  "title": "曼杜《珍馐之书》里的苏丹头巾与长袖衣",
+  "era": "工业革命前",
+  "date": 1495,
+  "yearRange": [
+    1495,
+    1505
+  ],
+  "when": "约 1495–1505 年（手稿制作年代）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度中部",
+  "indiaPeriod": "苏丹国与毗奢耶那伽",
+  "indexPlace": "印度 · 中央邦 · 曼杜",
+  "place": "中央邦曼杜（马尔瓦苏丹国宫廷，手稿制作与叙事背景）",
+  "group": [
+    "男性"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "evidence": true,
+  "evidenceType": "纸本宫廷细密画",
+  "short": "取制作点心一页中左上坐着受奉食的苏丹吉亚斯丁。可见白头巾、橙红色外衣和从外袖下伸出的黄色长袖。",
+  "background": "马尔瓦宫廷的《珍馐之书》将烹调、礼仪与宫廷生活写入图文。研究者在手稿各页辨认出波斯与印度衣装元素并置。",
+  "caveat": "复原集中于上身。头巾缠法、织料和裁片由插图推定，颜色及隐蔽处的叠层为演示选择。",
+  "sources": [
+    [
+      "大英图书馆藏 · I.O. Islamic 149，83v（公开影印）",
+      "https://commons.wikimedia.org/wiki/File:Sweets_1.jpg"
+    ],
+    [
+      "《伊朗百科全书》· 波斯绘画对印度绘画的影响",
+      "https://www.iranicaonline.org/articles/india-xx-persian-influences-on-indian-painting/"
+    ]
+  ],
+  "reference": "images/india-mandu-sultan-turban-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大英图书馆藏 I.O. Islamic 149，83v。公有领域手稿的影印，整页转 WebP。"
+}

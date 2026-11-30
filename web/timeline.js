@@ -1,9 +1,25 @@
 "use strict";
 
 const japanAreasOrder = ["北海道", "东北", "关东", "中部", "近畿", "中国地方", "四国", "九州", "冲绳・琉球", "地点未详"];
+const indiaRegionsOrder = ["印度北部", "印度西部", "印度中部", "印度东部", "印度东北部", "印度南部", "德干高原", "地点未详"];
+const indiaTimeline = {
+  "印度河文明": "约公元前 3300–1300 年",
+  "吠陀时期": "约公元前 1500–600 年",
+  "早期国家与孔雀、巽伽时代": "约公元前 600 年至公元 1 世纪",
+  "贵霜与南部早期王国": "约公元前 1 世纪至公元 4 世纪",
+  "笈多及同时期诸王国": "约公元 4–7 世纪",
+  "区域王国与早期中世纪": "约公元 7–13 世纪",
+  "苏丹国与毗奢耶那伽": "约公元 13–16 世纪",
+  "莫卧儿及同时期地方政权": "约公元 16–19 世纪中叶",
+  "殖民扩张与英属印度": "约公元 18 世纪中叶至 1947 年",
+  "独立后与当代": "公元 1947 年至今",
+};
+const indiaPeriodOptions = Object.keys(indiaTimeline);
+
 const featuredPlaces = [
   ["中国", "china-tang-dunhuang-lady-wang"],
   ["日本", "japan-heian-genji-takekawa-layered-robes"],
+  ["韩国", "kr-joseon-yeongjo-dragon-robe"],
   ["埃及", "egypt-pair"],
   ["墨西哥", "tehuantepec-embroidered-ensemble"],
 ];
@@ -15,6 +31,7 @@ const calendarStages = [
 
 // Broad chronology for orientation. Catalog dates are stored on the records.
 const historicalStageRanges = {
+  "印度": indiaTimeline,
   "埃及": {
     "前王朝晚期": "约公元前 3500–3100 年",
     "早王朝": "约公元前 3100–2686 年",
@@ -83,13 +100,34 @@ const historicalStageRanges = {
     "民国": "公元 1912–1949 年",
     "20世纪中叶": "约公元 20 世纪中叶",
   },
+  "韩国": {
+    "新石器时代": "约公元前 8000–1500 年",
+    "青铜时代": "约公元前 1500–300 年",
+    "早期铁器时代": "约公元前 3–1 世纪",
+    "三国时代": "约公元前 1 世纪至公元 668 年",
+    "统一新罗": "公元 676–935 年",
+    "渤海": "公元 698–926 年",
+    "高丽": "公元 918–1392 年",
+    "朝鲜王朝": "公元 1392–1897 年",
+    "大韩帝国": "公元 1897–1910 年",
+    "日本殖民统治时期": "公元 1910–1945 年",
+    "大韩民国": "公元 1948 年至今",
+  },
 };
 const chronologyNotes = {
+  "印度": "各地政权与服饰传统并行发展，分期可重叠。吠陀时期暂缺有实物或图像支持的穿着条目。",
+  "韩国": "收录朝鲜半岛及周边相关政权的服饰史料。各时期可并存，图录地点注明实际出土地或图像所涉地点。",
   "中国": "分期为概略范围，部分朝代与历史时期并存。",
   "日本": "分期为概略范围，考古时期可因地区而异。",
   "埃及": "分期为概略范围，古代分期在不同年表中略有出入。时代标签依据馆藏定年或历史背景，跨期史料另有标注。",
 };
 const chronologySources = {
+  "印度": [
+    ["联合国教科文组织 · 多拉维拉遗址", "https://whc.unesco.org/en/list/1645/"],
+    ["印度英迪拉·甘地国立开放大学 · 吠陀文化", "https://egyankosh.ac.in/bitstream/123456789/115655/3/Unit-3.pdf"],
+    ["大都会艺术博物馆 · 南亚历史年表", "https://www.metmuseum.org/toah/chronology"],
+    ["维多利亚与阿尔伯特博物馆 · 印度纺织品", "https://www.vam.ac.uk/articles/indian-textiles"],
+  ],
   "埃及": [
     ["伦敦大学学院古埃及年表", "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/index.html"],
     ["芝加哥大学古埃及年表", "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oimp39.pdf"],
@@ -105,6 +143,12 @@ const chronologySources = {
   "中国": [
     ["大都会艺术博物馆中国年表", "https://www.metmuseum.org/toah/hd/chem/hd_chem.htm"],
     ["华盛顿大学出版社中国朝代年表", "https://uw.manifoldapp.org/read/d332dd96-5a42-480b-98c2-5693df4642ef/section/df464c0c-3cc7-4c96-81c5-9df3a1e9e015"],
+  ],
+  "韩国": [
+    ["韩国国立中央博物馆史前与古代展厅", "https://www.museum.go.kr/ENG/contents/E0201030200.do?showHallId=760&showroomCode=DM0003"],
+    ["韩国国立大邱博物馆早期铁器时代展厅", "https://daegu.museum.go.kr/eng/sub02_01_01_03.do"],
+    ["韩国国立民俗博物馆历史年表", "https://www.nfm.go.kr/k-box/ui/annyeong/history.do?lang=en"],
+    ["大都会艺术博物馆《新罗：韩国的黄金王国》年表", "https://resources.metmuseum.org/resources/metpublications/pdf/Silla_Koreas_Golden_Kingdom.pdf"],
   ],
 };
 
@@ -123,6 +167,8 @@ function japanArea(item) {
 function timelineStage(item, country) {
   if (country === "中国") return item.dynasty;
   if (country === "日本") return item.japanPeriod;
+  if (country === "韩国") return item.koreaPeriod;
+  if (country === "印度") return item.indiaPeriod;
   if (country === "埃及") return item.egyptPeriod;
   return calendarStages.find(([, from, to]) => item.date >= from && item.date <= to)?.[0];
 }

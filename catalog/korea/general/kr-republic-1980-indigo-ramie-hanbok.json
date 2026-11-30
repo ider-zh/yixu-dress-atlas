@@ -1,0 +1,41 @@
+{
+  "id": "kr-republic-1980-indigo-ramie-hanbok",
+  "title": "1980年韩国女式白短衣与靛蓝苎麻裙",
+  "date": 1980,
+  "yearRange": [
+    1980,
+    1980
+  ],
+  "when": "1980年（馆方断代）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "韩国 · 地点未详",
+  "place": "韩国制作（城市未详），现藏于英国维多利亚与阿尔伯特博物馆",
+  "group": [
+    "女性"
+  ],
+  "koreaPeriod": "大韩民国",
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣",
+    "裙装",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "传世成衣",
+  "material": "苎麻",
+  "short": "这套服饰以素白交领短衣搭配靛蓝苎麻长裙。短衣宽袖呈弧形，蓝裙在浅色裙头下聚褶。",
+  "background": "维多利亚与阿尔伯特博物馆将这套1980年的韩服描述为适合已婚女性穿用的传统样式，可见这一白衣蓝裙配法在20世纪仍有实物记录。",
+  "caveat": "穿者的姓名和确切使用场合未见馆方记录。发型、里衣层次和裙带垂落的位置为展示时的演绎。",
+  "sources": [
+    [
+      "维多利亚与阿尔伯特博物馆 · 女装韩服，FE.55:1–4-1991",
+      "https://collections.vam.ac.uk/item/O34811"
+    ],
+    [
+      "维多利亚与阿尔伯特博物馆 · 韩服专题及1980年套装图版",
+      "https://www.vam.ac.uk/articles/hanbok-traditional-korean-dress"
+    ]
+  ],
+  "reference": null
+}

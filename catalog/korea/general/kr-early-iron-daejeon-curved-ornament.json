@@ -1,0 +1,43 @@
+{
+  "id": "kr-early-iron-daejeon-curved-ornament",
+  "title": "大田西区出土的天河石曲玉",
+  "date": -200,
+  "yearRange": [
+    -300,
+    -1
+  ],
+  "when": "约公元前3–1世纪（按馆藏时期约定）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "韩国 · 大田",
+  "place": "今韩国大田广域市西区（出土地），馆方目录注明至区级",
+  "group": [
+    "未限定"
+  ],
+  "koreaPeriod": "早期铁器时代",
+  "era": "公元前证据",
+  "tags": [
+    "出土实物",
+    "首饰",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物·曲玉",
+  "material": "天河石",
+  "short": "馆藏新收1850以蓝绿色天河石制成。图版中的两块曲片各有一处穿孔，目录列长3.3厘米。",
+  "background": "国立中央博物馆将其编为早期铁器时代服饰配件。考古分期范围用作时间线索引。",
+  "caveat": "穿孔说明曲片可以系挂。图片中的胸前并列挂法、系绳、衣形和穿戴者身份属于演示性推定。",
+  "sources": [
+    [
+      "韩国国立中央博物馆 · 天河石曲玉，新收1850",
+      "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?relicId=4272&schM=view&searchId=search"
+    ],
+    [
+      "韩国国立大邱博物馆 · 古代文化展厅，早期铁器时代",
+      "https://daegu.museum.go.kr/eng/sub02_01_01_03.do"
+    ]
+  ],
+  "reference": "images/kr-early-iron-daejeon-curved-ornament-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "韩国国立中央博物馆馆藏照，新收1850。依韩国政府开放许可公共利用第1类（KOGL Type 1，署名）使用，缩放并转为 WebP，未裁切。"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "india-kashmir-export-embroidered-shawl",
+  "title": "克什米尔为外销市场制作的羊毛绣花披肩",
+  "era": "近现代",
+  "date": 1800,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "公元 19 世纪（馆藏断代）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度北部",
+  "indiaPeriod": "殖民扩张与英属印度",
+  "indexPlace": "印度 · 克什米尔",
+  "place": "克什米尔（制作归属），面向英国和欧洲市场",
+  "group": [
+    "未限定"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "馆藏成衣",
+    "围裹"
+  ],
+  "evidence": true,
+  "evidenceType": "传世织物",
+  "short": "羊毛披肩用刺绣铺展密集纹样，两端和长边围绕深色星形中心展开。",
+  "background": "大都会艺术博物馆指出，此件使用刺绣实现精细图案，属于 19 世纪面向英国和欧洲市场的印度织物。克什米尔披肩此前也曾见于莫卧儿宫廷男装。",
+  "caveat": "馆藏是织物实物，原穿者与披搭方法未知。演示的底衣、姿势与复原纹样均为当代展示选择。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 2019.566",
+      "https://www.metmuseum.org/art/collection/search/838357"
+    ]
+  ],
+  "reference": "images/india-kashmir-export-embroidered-shawl-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆藏 2019.566。馆方标注公有领域，整件转 WebP。"
+}

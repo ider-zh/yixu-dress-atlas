@@ -1,0 +1,41 @@
+{
+  "id": "kr-bronze-songgukri-tubular-jade",
+  "title": "扶余松菊里石棺墓的管状玉饰",
+  "date": -700,
+  "yearRange": [
+    -850,
+    -550
+  ],
+  "when": "约公元前850–550年（遗址阶段）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "韩国 · 扶余",
+  "place": "今韩国忠清南道扶余郡松菊里，石棺墓出土地",
+  "group": [
+    "未限定"
+  ],
+  "koreaPeriod": "青铜时代",
+  "era": "公元前证据",
+  "tags": [
+    "出土实物",
+    "首饰",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物·玉饰",
+  "material": "玉",
+  "short": "石棺中共出土十七件浅绿色管状玉饰。玉管的形态和数量提供了青铜时代随葬身体装饰的实物证据。",
+  "background": "松菊里是朝鲜半岛中西部的重要青铜时代聚落。所列年代为研究所述遗址考古阶段的约略范围，玉管来自该遗址的石棺墓。",
+  "caveat": "以颈部串饰呈现是穿着示意。串用次序、绳线、衣料、衣形以及佩戴者的身份均为复原中的推定。",
+  "sources": [
+    [
+      "韩国国立中央博物馆 · 管玉",
+      "https://www.museum.go.kr/ENG/contents/E0403000000.do?relicId=2044&schM=relic_represent_view"
+    ],
+    [
+      "《松菊里遗址再评价》· 遗址测年",
+      "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001228359"
+    ]
+  ],
+  "reference": null
+}
