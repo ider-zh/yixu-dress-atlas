@@ -1,0 +1,43 @@
+{
+  "id": "no-kautokeino-sami-boys-banded-gakti",
+  "title": "1956 年凯于图凯努萨米男童的条带上衣",
+  "date": 1956,
+  "yearRange": [
+    1956,
+    1956
+  ],
+  "when": "公元 1956 年（照片断代）",
+  "era": "近现代",
+  "country": "挪威",
+  "region": "欧洲",
+  "norwayPeriod": "战后与当代",
+  "norwayRegion": "芬马克郡",
+  "indexPlace": "挪威 · 凯于图凯努",
+  "place": "今芬马克郡凯于图凯努（Guovdageaidnu，照片场景）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidenceType": "萨米服饰档案照片",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "short": "男童穿下摆外展的深色上衣，肩背有多道并行浅色条带，整体在背侧最清楚。",
+  "background": "乌妮·菲尔斯特的照片拍到穿凯于图凯努服饰的男童探身看桥下。",
+  "caveat": "复原从背侧展示上衣。黑白照片只支持明暗判断，色彩、背后条带之外的开合和桥栏遮挡细部为推定。",
+  "sources": [
+    [
+      "挪威民俗博物馆 · 乌妮·菲尔斯特照片 NF.05535-013",
+      "https://commons.wikimedia.org/wiki/File:En_gutt_i_kautokeinodrakt_ser_ned_i_elven_fra_en_bro._To_hunder_g%C3%A5r_p%C3%A5_veien_i_bagrunnen_-_Norsk_folkemuseum_-_NF.05535-013.jpg"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/no-kautokeino-sami-boys-banded-gakti-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "乌妮·菲尔斯特摄／挪威民俗博物馆 NF.05535-013，CC BY-SA 4.0。原图缩放并转为 WebP。"
+}

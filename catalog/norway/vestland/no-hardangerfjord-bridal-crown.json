@@ -1,0 +1,42 @@
+{
+  "id": "no-hardangerfjord-bridal-crown",
+  "title": "哈当厄尔婚礼画中的新娘冠与红上衣",
+  "date": 1848,
+  "yearRange": [
+    1848,
+    1848
+  ],
+  "when": "公元 1848 年（绘画断代）",
+  "era": "近现代",
+  "country": "挪威",
+  "region": "欧洲",
+  "norwayPeriod": "挪威与瑞典联合时期",
+  "norwayRegion": "韦斯特兰郡",
+  "indexPlace": "挪威 · 哈当厄尔",
+  "place": "今韦斯特兰郡哈当厄尔（画题与服饰所指地区，画面为综合构图）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "婚礼题材油画",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "short": "船上右后方的新娘戴有突起的金色冠饰，红色衣身露出浅色衬衣，胸前可见浅色装饰。",
+  "background": "阿道夫·蒂德曼与汉斯·古德合作完成这幅哈当厄尔婚礼图。挪威国家博物馆把它放在 19 世纪民族浪漫主义语境下解读。",
+  "caveat": "复原聚焦船上后方戴冠的新娘。绘画经艺术构图，衣服扣合、饰片具体形态及织物均有推定。",
+  "sources": [
+    [
+      "挪威国家博物馆 · NG.M.00467",
+      "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00467"
+    ],
+    [
+      "公共领域参考图",
+      "https://commons.wikimedia.org/wiki/File:Brudeferden_by_Adolph_Tidemand_and_Hans_Gude.jpg"
+    ]
+  ],
+  "reference": "images/no-hardangerfjord-bridal-crown-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "两位画家的《哈当厄尔峡湾婚礼行列》，挪威国家博物馆藏 NG.M.00467，维基共享资源标为公有领域。原图缩放并转为 WebP。"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "no-tinglem-paired-oval-brooches",
+  "title": "廷勒姆的成对椭圆胸针与吊带裙",
+  "date": 975,
+  "yearRange": [
+    950,
+    1000
+  ],
+  "when": "约公元 950–1000 年",
+  "era": "工业革命前",
+  "country": "挪威",
+  "region": "欧洲",
+  "norwayPeriod": "维京时代",
+  "norwayRegion": "特伦德拉格郡",
+  "indexPlace": "挪威 · 廷勒姆",
+  "place": "今特伦德拉格郡廷勒姆（出土地，原北特伦德拉格）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "出土服饰扣件",
+  "tags": [
+    "服饰配件实物",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "short": "成对椭圆扣的外壳隆起，表面有成组细纹。博物馆展示这种胸针一左一右固定吊带裙。",
+  "background": "奥斯陆历史博物馆把该组胸针 C1724 a、b 编为 R655 型。展览将其与不同年代的同类扣件并列。",
+  "caveat": "配衣依据馆方对同类扣件的一般解释。此组扣件的对应织物、裙色和穿法细节未能确定。",
+  "sources": [
+    [
+      "奥斯陆历史博物馆 · VÍKINGR 展览，图录第 8 页 C1724 a、b",
+      "https://www.historiskmuseum.no/english/exhibitions/undermappe-utstillinger/handout-vikingr-web-engelsk.pdf#page=8"
+    ]
+  ],
+  "reference": null
+}

@@ -415,3 +415,39 @@ test("Indonesia exposes each historical stage, eight island groups, and age filt
   assert(legacy.node("#detail").open);
   assert(legacy.evaluate('getItems().some(item => item.id === "hist-cephas-java-batik")'));
 });
+
+test("Norway exposes nine historical stages and combines region and age selections", () => {
+  const norway = load("?view=time&country=挪威");
+  const stages = norway.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 9);
+  assert.deepEqual(stages.map(button => button.dataset.period),
+    Array.from(norway.evaluate('Object.keys(historicalStageRanges["挪威"])')));
+  assert(stages.every(button => !button.disabled));
+  assert(norway.evaluate("getItems().every(item => item.norwayPeriod && item.norwayRegion)"));
+  assert(norway.node("#period-note").children.some(link => link.href.includes("snl.no")));
+
+  const children = load("?view=time&country=挪威&who=儿童");
+  assert.deepEqual(Array.from(children.evaluate("getItems().map(item => item.id).sort()")), [
+    "no-brevik-kaja-baptism-cap",
+    "no-kautokeino-sami-boys-banded-gakti",
+    "no-sandnes-sami-child-winter-coat",
+  ]);
+
+  const elder = load("?view=time&country=挪威&norwayRegion=芬马克郡&period=挪威与瑞典联合时期&who=年长者#no-finnmark-wessel-older-woman-blouse");
+  assert.equal(elder.evaluate("getItems().map(item => item.id).join()"), "no-finnmark-wessel-older-woman-blouse");
+  assert(elder.node("#detail").open);
+  assert.equal(elder.node("#norway-region-filter").hidden, false);
+  elder.node("#norway-region").onchange({target: {value: "诺尔兰郡"}});
+  assert.equal(elder.writtenUrl().searchParams.get("norwayRegion"), "诺尔兰郡");
+  assert.equal(elder.writtenUrl().searchParams.has("period"), false);
+  assert(elder.node("#period-rail").children.find(button => button.dataset.period === "挪威与瑞典联合时期").disabled);
+  elder.evaluate('setCountry("印度尼西亚")');
+  assert.equal(elder.node("#norway-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("norwayRegion"), false);
+
+  for (const id of ["no-lendbreen-wool-tunic", "no-skjoldehamn-wool-hood"]) {
+    const legacy = load("?view=time&country=挪威&period=1–1000 年#" + id);
+    assert(legacy.node("#detail").open);
+    assert(legacy.evaluate(`getItems().some(item => item.id === "${id}")`));
+  }
+});

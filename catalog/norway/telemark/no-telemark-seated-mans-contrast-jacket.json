@@ -1,0 +1,42 @@
+{
+  "id": "no-telemark-seated-mans-contrast-jacket",
+  "title": "泰勒马克合影中男子的对比色短外衣和花袜",
+  "date": 1885,
+  "yearRange": [
+    1880,
+    1890
+  ],
+  "when": "约公元 1880–1890 年（照片断代）",
+  "era": "近现代",
+  "country": "挪威",
+  "region": "欧洲",
+  "norwayPeriod": "挪威与瑞典联合时期",
+  "norwayRegion": "泰勒马克郡",
+  "indexPlace": "挪威 · 泰勒马克",
+  "place": "泰勒马克（相册题记），具体拍摄地点未详",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "地方服饰摄影",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "short": "照片右侧坐姿男子穿浅色短外衣，领口、袋口和袖口较深。纽扣排列成两列，及膝裤下搭紧密几何纹长袜。",
+  "background": "摄影者阿克塞尔·林达尔在相片边缘标明泰勒马克。本条聚焦右侧坐姿男子，照片左侧另有女子。",
+  "caveat": "原照为单色。复原的服装具体颜色、纤维和人物实际年龄均未知。",
+  "sources": [
+    [
+      "挪威国家图书馆 · 阿克塞尔·林达尔 Bldsa AL0162",
+      "https://www.nb.no/items/URN:NBN:no-nb_digifoto_20130913_00001_bldsa_AL0162"
+    ],
+    [
+      "参考图与公版信息",
+      "https://commons.wikimedia.org/wiki/File:162._Thelemarken,_Gruppe_-_NB_bldsa_AL0162.jpg"
+    ]
+  ],
+  "reference": "images/no-telemark-seated-mans-contrast-jacket-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "阿克塞尔·林达尔摄，挪威国家图书馆 Bldsa AL0162，公有领域。原图缩放并转为 WebP。"
+}

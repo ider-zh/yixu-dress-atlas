@@ -1,0 +1,38 @@
+{
+  "id": "no-sandnes-sami-child-winter-coat",
+  "title": "1903 年桑内斯萨米儿童的长冬衣",
+  "date": 1903,
+  "yearRange": [
+    1903,
+    1903
+  ],
+  "when": "公元 1903 年（照片断代）",
+  "era": "近现代",
+  "country": "挪威",
+  "region": "欧洲",
+  "norwayPeriod": "挪威与瑞典联合时期",
+  "norwayRegion": "芬马克郡",
+  "indexPlace": "挪威 · 南瓦朗厄尔 · 桑内斯",
+  "place": "今芬马克郡南瓦朗厄尔市镇桑内斯（照片场景）",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "雪地群像照片",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "short": "左端儿童穿深色宽松长衣，领口有浅边，脚穿宽厚短靴，帽贴近头部。",
+  "background": "挪威民俗博物馆编目照片为 1903 年桑内斯雪地里的五位萨米儿童。",
+  "caveat": "服装复原以左端儿童为据。照片未标性别，衣料、靴皮种类和配色未详。",
+  "sources": [
+    [
+      "挪威民俗博物馆 · 五位萨米儿童 NF.06725-017",
+      "https://commons.wikimedia.org/wiki/File:Fem_samebarn_i_vintersn%C3%B8,_fra_Sandnes,_S%C3%B8r-Varanger,_Finnmark,_1903_-_Norsk_folkemuseum_-_NF.06725-017.jpg"
+    ]
+  ],
+  "reference": "images/no-sandnes-sami-child-winter-coat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "埃利西夫·韦塞尔摄，挪威民俗博物馆 NF.06725-017，公有领域。原图缩放并转为 WebP。"
+}
