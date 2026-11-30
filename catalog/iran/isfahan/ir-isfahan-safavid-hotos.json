@@ -1,0 +1,42 @@
+{
+  "id": "ir-isfahan-safavid-hotos",
+  "title": "伊斯法罕油画里的高帽 hotos 与绣纹短衣",
+  "date": 1650,
+  "yearRange": [
+    1640,
+    1660
+  ],
+  "when": "约公元 17 世纪中叶（区间为导航约数）",
+  "era": "工业革命前",
+  "country": "伊朗",
+  "region": "南亚、西亚与高加索",
+  "iranPeriod": "萨法维王朝",
+  "iranRegion": "伊斯法罕省",
+  "indexPlace": "伊朗 · 伊斯法罕",
+  "place": "今伊斯法罕市（馆方推定画作用于当地宫殿或园亭壁龛）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "宫苑原用的拱顶油画",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "女子戴红色高帽 hotos，身穿有金色纹饰的红色开襟上衣，腰配饰带，下部露出花纹织物。",
+  "background": "馆方说明，画中人物以土耳其式服饰出现；画作预定与其他穿着各异的人物画共同陈放。",
+  "caveat": "示意针对这幅跨文化形象。衣服内层、腰饰材料与不见于画面的开合结构均为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 《戴土耳其式头饰的女士》2019.299",
+      "https://www.metmuseum.org/art/collection/search/816272"
+    ],
+    [
+      "大都会艺术博物馆 · 萨法维伊朗服饰",
+      "https://www.metmuseum.org/essays/fashion-in-safavid-iran"
+    ]
+  ],
+  "reference": "images/ir-isfahan-safavid-hotos-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "伊斯法罕拱顶人物油画《戴土耳其式头饰的女士》，2019.299。大都会艺术博物馆 Open Access 公有领域（CC0），已缩放并转为 WebP。"
+}

@@ -314,3 +314,37 @@ test("The Netherlands combines its own chronology, provinces, and age filters", 
   assert.equal(lowCountries.evaluate("getItems().map(item => item.id).join()"), "pre-europe-4");
   assert(lowCountries.node("#detail").open);
 });
+
+test("Iran’s chronology supports regions, ages, and both existing detail links", () => {
+  const iran = load("?view=time&country=伊朗");
+  const stages = iran.node("#period-rail").children.slice(1);
+  assert.deepEqual(stages.map(button => button.dataset.period),
+    Array.from(iran.evaluate('Object.keys(historicalStageRanges["伊朗"])')));
+  assert(stages.every(button => !button.disabled));
+  assert(iran.evaluate("getItems().every(item => item.iranRegion && item.iranPeriod && item.evidence)"));
+  assert(iran.node("#period-note").children.some(link => link.href.includes("iranicaonline")));
+
+  const children = load("?view=time&country=伊朗&who=儿童");
+  assert.deepEqual(Array.from(children.evaluate("getItems().map(item => item.id).sort()")), [
+    "ir-northwest-shahsavan-embroidered-dress",
+    "ir-qajar-ahmad-shah-youth",
+  ]);
+
+  const elder = load("?view=time&country=伊朗&iranRegion=伊斯法罕省&period=萨法维王朝&who=年长者#ir-isfahan-elder-dervish-robe");
+  assert.equal(elder.evaluate("getItems().map(item => item.id).join()"), "ir-isfahan-elder-dervish-robe");
+  assert(elder.node("#detail").open);
+  assert.equal(elder.node("#iran-region-filter").hidden, false);
+  elder.node("#iran-region").onchange({target: {value: "胡齐斯坦省"}});
+  assert.equal(elder.writtenUrl().searchParams.get("iranRegion"), "胡齐斯坦省");
+  assert.equal(elder.writtenUrl().searchParams.has("period"), false);
+  assert(elder.node("#period-rail").children.find(button => button.dataset.period === "萨法维王朝").disabled);
+  elder.evaluate('setCountry("荷兰")');
+  assert.equal(elder.node("#iran-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("iranRegion"), false);
+
+  for (const id of ["pre-west-1", "pre-west-3"]) {
+    const legacy = load("?view=time&country=伊朗&period=1–1000 年#" + id);
+    assert(legacy.node("#detail").open);
+    assert(legacy.evaluate(`getItems().some(item => item.id === "${id}")`));
+  }
+});

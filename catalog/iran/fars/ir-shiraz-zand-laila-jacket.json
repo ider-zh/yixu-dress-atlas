@@ -1,0 +1,38 @@
+{
+  "id": "ir-shiraz-zand-laila-jacket",
+  "title": "设拉子赞德时期油画中莱拉的红衣与条纹披巾",
+  "date": 1750,
+  "yearRange": [
+    1740,
+    1760
+  ],
+  "when": "约公元 18 世纪中叶（导航区间）",
+  "era": "工业革命前",
+  "country": "伊朗",
+  "region": "南亚、西亚与高加索",
+  "iranPeriod": "阿夫沙尔与赞德时期",
+  "iranRegion": "法尔斯省",
+  "indexPlace": "伊朗 · 设拉子",
+  "place": "今法尔斯省设拉子（馆方归属画作制作地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "室内装饰油画",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "画面左侧的莱拉戴深浅条纹头巾，身穿红色长袖衣，下部形成宽松垂褶。",
+  "background": "馆方把莱拉的穿着归为赞德时期的样式。油画是为装饰室内而作的传统故事组画的一件。",
+  "caveat": "故事年代与画作不同。坐姿遮挡衣摆和扣合方式，结构、面料与配饰补全为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 《莱拉与马吉努》",
+      "https://www.metmuseum.org/art/collection/search/453283"
+    ]
+  ],
+  "reference": "images/ir-shiraz-zand-laila-jacket-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "设拉子归属油画《莱拉与马吉努》，服饰依据为画面左侧的莱拉。大都会艺术博物馆 Open Access 公有领域（CC0），已缩放并转为 WebP。"
+}

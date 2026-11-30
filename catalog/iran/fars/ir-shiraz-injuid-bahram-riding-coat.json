@@ -1,0 +1,38 @@
+{
+  "id": "ir-shiraz-injuid-bahram-riding-coat",
+  "title": "设拉子《列王纪》插图的骑乘长衣",
+  "date": 1352,
+  "yearRange": [
+    1352,
+    1352
+  ],
+  "when": "公元 1352 年（写本年款）",
+  "era": "工业革命前",
+  "country": "伊朗",
+  "region": "南亚、西亚与高加索",
+  "iranPeriod": "蒙古征服、伊儿汗与后续诸王朝",
+  "iranRegion": "法尔斯省",
+  "indexPlace": "伊朗 · 设拉子",
+  "place": "今法尔斯省设拉子（馆方归属制作地），故事地点与制作地分开",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "有年款写本内的细密画",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "插图中居中骑乘者巴赫拉姆·古尔身着长袖有层叠衣摆的服装。取其衣身与头饰演示。",
+  "background": "大都会艺术博物馆把这一页归入因朱王朝的《列王纪》写本。它记录的是 14 世纪画师表达故事人物的方式。",
+  "caveat": "故事设定早于写本。袍长、内层与站姿的衣褶不能直接从骑乘状态读出，按图示意。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 1352 年设拉子《列王纪》插图",
+      "https://www.metmuseum.org/art/collection/search/451411"
+    ]
+  ],
+  "reference": "images/ir-shiraz-injuid-bahram-riding-coat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1352 年《列王纪》写本页，目标为画面中央骑乘者巴赫拉姆。大都会艺术博物馆 Open Access 公有领域（CC0），已缩放并转为 WebP。"
+}
