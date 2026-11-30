@@ -1,0 +1,42 @@
+{
+  "id": "fr-arles-crossed-fichu",
+  "title": "阿尔勒女子的交叠披肩与围裙",
+  "date": 1885,
+  "yearRange": [
+    1863,
+    1899
+  ],
+  "when": "公元 19 世纪后期（馆方广断代，结合作者生年）",
+  "era": "近现代",
+  "country": "法国",
+  "region": "欧洲",
+  "francePeriod": "第三共和国早期",
+  "franceRegion": "普罗旺斯–阿尔卑斯–蓝色海岸",
+  "indexPlace": "法国 · 阿尔勒",
+  "place": "今罗讷河口省阿尔勒（塑像服饰所指地区）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "地方服饰人物陶塑",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "头发向上盘束，披肩在胸前交叠，搭配合身上衣、长裙和前围裙。",
+  "background": "卡纳瓦莱博物馆收藏费里古尔创作的一组阿尔勒女子陶塑。阿尔勒地方博物馆的教学资料对应说明了肩巾和紧身短上衣的穿法。",
+  "caveat": "陶塑提供姿态和服装轮廓，复原采用示意配色和布质。条目只讨论 S3366-4 这一件。馆方宽断代跨过 1870 年，按 19 世纪晚期在时间线归组。",
+  "sources": [
+    [
+      "卡纳瓦莱博物馆 · 阿尔勒女子 S3366-4",
+      "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/arlesienne-3"
+    ],
+    [
+      "阿尔勒博物馆 · 地方服饰教学资料",
+      "https://www.museonarlaten.fr/sites/default/files/media_document/FICHE_PEDAV_COSTV3_0.pdf"
+    ]
+  ],
+  "reference": "images/fr-arles-crossed-fichu-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "阿尔勒女子陶塑 S3366-4，卡纳瓦莱博物馆／Paris Musées，CC0，原图缩放并转为 WebP。"
+}
