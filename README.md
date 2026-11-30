@@ -26,4 +26,4 @@ python -m http.server 8000 --directory dist
 | `web/` | 共享前端 |
 | `dist/` | 构建生成的网站 |
 
-并行工作按国家和地区分配。每位代理使用独立分支或带独立分支的 worktree，在负责的目录提交源文件。字段和图片规则见[图录格式](docs/catalog.md)，交接流程见[代理协作](AGENTS.md)。
+并行工作按国家和地区分配。每位代理使用独立分支或带独立分支的 worktree，在负责的目录提交源文件。字段和图片规则见[图录格式](docs/catalog.md)，分工、复核和合并流程见[协作规范](AGENTS.md)。GitHub 会在新建 PR 时提供交接模板。
