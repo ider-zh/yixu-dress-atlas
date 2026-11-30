@@ -1,0 +1,51 @@
+{
+  "id": "qing-gengzhi-harrower-rain-cape",
+  "title": "康熙《耕织图》里水田劳作者的蓑衣与斗笠",
+  "yearRange": [
+    1696,
+    1699
+  ],
+  "when": "1696–1699年（康熙御序至官刻出版的年代）",
+  "region": "东亚与东南亚",
+  "indexPlace": "中国 · 清宫",
+  "place": "清宫御制刊刻体系（制作语境，图中水田所在地未著录）",
+  "group": [
+    "男性"
+  ],
+  "dynasty": "清",
+  "chinaRegion": "华北",
+  "evidenceType": "同期官刻风俗版画",
+  "short": "《耙耨》叶的农夫戴带檐斗笠，披蓑衣耙田。细线刻出从肩头向下重叠的蓑草轮廓。",
+  "background": "康熙命焦秉贞绘农桑工序、朱圭刻印，并为图册作序题诗。《耙耨》表现犁后把泥土耙松的工序，农夫穿蓑衣在水田中劳作。馆方也在这一叶著录了斗笠、蓑衣与草鞋，图旁御诗中的“绿蓑青笠雨霏霏”点出雨中的农事。",
+  "caveat": "1696年为整册御序纪年，1699年为馆方所述康熙官刻本出版年。馆藏版画是清宫编绘的农事图像，水田地名与纤维材质未见著录，版画也无法确定蓑草原色。",
+  "sources": [
+    [
+      "国立故宫博物院 · 御制耕织图耙耨，故画003625N000000002",
+      "https://digitalarchive.npm.gov.tw/Collection/Detail/12681?dep=P"
+    ],
+    [
+      "国立故宫博物院 · 御制耕织图册与1696年御序",
+      "https://digitalarchive.npm.gov.tw/Collection/Detail/12678?dep=P"
+    ],
+    [
+      "国立故宫博物院 · 陈枚本说明所载1699年官刻出版",
+      "https://digitalarchive.npm.gov.tw/Collection/Detail/9651?dep=P"
+    ],
+    [
+      "馆方中阶图像许可 CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1696,
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "蓑衣与斗笠",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/qing-gengzhi-harrower-rain-cape-reference.webp",
+  "caption": "御製耕織圖　冊　耙耨。國立故宮博物院，臺北，CC BY 4.0 @ www.npm.gov.tw。 站内参考图已缩放并转为 WebP。",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

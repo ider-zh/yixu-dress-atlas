@@ -1,0 +1,48 @@
+{
+  "id": "pre-greenland-ikigaat-d10581",
+  "title": "伊基加特教堂墓地的格陵兰粗呢长衣",
+  "yearRange": [
+    1413,
+    1449
+  ],
+  "when": "公元1413–1449年（衣料碳十四校正区间，1σ）",
+  "region": "格陵兰与北极",
+  "indexPlace": "格陵兰南部 · 伊基加特",
+  "place": "格陵兰南部伊基加特（Herjolfsnæs）教堂墓地，东部定居区遗址 Ø111",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "出土服装实物",
+  "short": "短袖、前领开口和多片拼接的宽摆保留清楚。衣料原为棕经白纬的格陵兰粗呢，胸前曾有一块白色补布。",
+  "background": "北欧移民约在10世纪末定居格陵兰，在岛上生活了近五百年。丹麦国家博物馆收藏的这件长衣（D10581，Nørlund 39）出自伊基加特教堂墓地。衣身的拼缝和胸前补布保留了裁制与修补的痕迹，衣料自身的测年也将它放在格陵兰北欧聚落的后期。",
+  "caveat": "今见红棕色与长时间埋藏有关。1413–1449年是论文表2给出的衣料校正碳十四1σ区间。复原图的内搭与鞋履属于穿着推测。",
+  "sources": [
+    [
+      "丹麦国家博物馆 · 服装 D10581",
+      "https://samlinger.natmus.dk/dmr/asset/217399"
+    ],
+    [
+      "Arneborg 等 · 《Radiocarbon》表2，衣料测年",
+      "https://pure.kb.dk/ws/files/7443814/Arneborg_et_al_1999_RadioCarbon.pdf"
+    ],
+    [
+      "丹麦国家博物馆 · 格陵兰北欧定居者",
+      "https://en.natmus.dk/historical-knowledge/denmark/middle-ages-1000-1536/"
+    ],
+    [
+      "实物照片许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1413,
+  "evidence": true,
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/pre-greenland-ikigaat-d10581-reference.webp",
+  "caption": "实物照片由 Peter Danstrøm 摄，丹麦国家博物馆藏图，CC BY-SA 4.0。 站内参考图已缩放并转为 WebP。",
+  "country": "格陵兰",
+  "referenceKind": "证据参考图"
+}

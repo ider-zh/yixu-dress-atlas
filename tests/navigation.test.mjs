@@ -1,0 +1,100 @@
+import assert from "node:assert/strict";
+import { readFileSync, existsSync } from "node:fs";
+import { test } from "node:test";
+import { createContext, runInContext } from "node:vm";
+
+const dist = new URL("../dist/", import.meta.url);
+const scripts = ["data", "generation", "evidence", "regional-comparisons", "timeline", "app"].map(name =>
+  [name, readFileSync(new URL(name + ".js", dist), "utf8")]);
+
+class Element {
+  children = [];
+  attributes = {};
+  dataset = {};
+  style = {};
+  classList = {add() {}};
+  get firstElementChild() { return this.children[0]; }
+  set innerHTML(_) { this.replaceChildren(new Element()); }
+  append(...children) { this.children.push(...children); }
+  replaceChildren(...children) { this.children = children; }
+  querySelector() { return this.firstElementChild; }
+  setAttribute(key, value) { this.attributes[key] = value; }
+  addEventListener() {}
+  scrollIntoView() {}
+  showModal() { this.open = true; }
+}
+
+function load(query = "") {
+  const nodes = new Map();
+  const node = key => {
+    if (!nodes.has(key)) nodes.set(key, new Element());
+    return nodes.get(key);
+  };
+  node("#who").options = ["全部人群", "男性", "女性", "儿童", "未限定"].map(value => ({value}));
+  node("#feature-image").append(new Element());
+  node("#detail").append(new Element());
+  let url;
+  const context = createContext({
+    URL, URLSearchParams, location: new URL("https://atlas.invalid/" + query),
+    history: {replaceState(_state, _unused, next) { url = new URL(next, context.location); }},
+    requestAnimationFrame(callback) { callback(); },
+    document: {querySelector: node, querySelectorAll: () => [], createElement: () => new Element()},
+  });
+  context.window = context;
+  for (const [name, body] of scripts) runInContext(body, context, {filename:name + ".js"});
+  return {node, evaluate: code => runInContext(code, context), writtenUrl: () => url};
+}
+
+test("All dated records are reachable in the timeline and retain their generated images", () => {
+  const {evaluate, node} = load();
+  assert.equal(evaluate("getItems().length"), evaluate("historicalItems.length"));
+  assert.equal(node("#results").children.flatMap(section => section.children[1].children).length,
+    evaluate("historicalItems.length"));
+  for (const item of evaluate("catalog")) {
+    assert(existsSync(new URL("assets/worn/" + item.id + ".webp", dist)), item.id);
+    if (item.reference || item.img) assert(existsSync(new URL(item.reference || "assets/" + item.img, dist)), item.id);
+  }
+  const countries = evaluate("placeNames");
+  assert(countries.length >= 40);
+  for (const country of countries) {
+    evaluate("setCountry(" + JSON.stringify(country) + ")");
+    const items = evaluate("getItems()");
+    assert(items.length > 0);
+    assert(items.every(item => item.country === country));
+  }
+});
+
+test("Japan's region and period combine, survive in the URL and preserve reference details", () => {
+  const {evaluate, node, writtenUrl} = load("?view=time&country=日本&period=昭和");
+  assert.equal(node("#japan-area-filter").hidden, false);
+  assert.equal(node("#china-region-filter").hidden, true);
+  node("#japan-area").onchange({target:{value:"四国"}});
+  assert.equal(writtenUrl().searchParams.get("period"), "昭和");
+  assert.equal(writtenUrl().searchParams.get("japanRegion"), "四国");
+  assert.equal(evaluate("getItems().map(i=>i.id).join()"), "jp-shikoku-tokushima-tafu-1942");
+  assert.equal(node("#results").children.length, 1);
+  assert.equal(node("#results").children[0].children[0].children[0].textContent, "昭和");
+  const details = load("?view=time&country=日本&japanRegion=中国地方&period=古坟#jp-kofun-shimane-iwayaato-brimmed-cap");
+  assert.equal(details.evaluate("getItems().length"), 1);
+  assert.equal(details.node("#detail").open, true);
+  assert(details.node("#detail-body").children.some(element => element.textContent === "资料出处"));
+});
+
+test("Legacy timelines, regional endpoints, design and the evidence dialog still work", () => {
+  const japan = load("?view=time&section=日本历代&japanPeriod=令和");
+  assert.equal(japan.evaluate("getItems().length"), 2);
+  const china = load("?view=time&section=中国历代");
+  assert.equal(china.evaluate("getItems().length"), 69);
+  const frontier = load("?view=time&section=边疆服饰");
+  assert(frontier.evaluate("getItems().length > 0 && getItems().every(i=>i.frontier)"));
+  const egypt = load("?view=time&section=古埃及");
+  assert(egypt.evaluate("getItems().length > 0 && getItems().every(i=>i.era==='古埃及')"));
+  const region = load("?view=region&section=欧洲");
+  assert(region.evaluate("getItems().every(i=>i.region==='欧洲')"));
+  assert.equal(region.node("#timeline-tools").hidden, true);
+  const design = load("?view=design&section=当代穿搭");
+  assert.equal(design.evaluate("getItems().length"), 3);
+  const detail = load("#egypt-pair");
+  assert(detail.node("#detail").open);
+  assert(existsSync(new URL("assets/map.webp", dist)));
+});

@@ -1,0 +1,41 @@
+{
+  "id": "pre-pacific-3",
+  "era": "工业革命前",
+  "when": "约 1590 年，绘图年代",
+  "date": 1590,
+  "title": "《博克瑟手抄本》中的马里亚纳群岛人物帽饰",
+  "region": "大洋洲",
+  "place": "马里亚纳群岛为图像所指地区；抄本编绘于菲律宾地区",
+  "group": [
+    "男性"
+  ],
+  "short": "人物画清楚画出男子头部的大型锥形帽、帽面重复纹带和耳侧垂饰。可放大原页看这三个部位，和关岛大学《Micronesica》42卷图36所载约1600年的编帽图像对读。",
+  "body": "16 世纪末 · Boxer Codex，Ladrones 人物图，数字馆藏 VAB8326",
+  "caveat": "图像反映殖民时期手稿编绘者的观看与描画。具体岛屿、服饰材质和人物姓名均无确证；画中纹带不是已检验的编织工艺。",
+  "tags": [
+    "同期手稿人物画",
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "sources": [
+    [
+      "印第安纳大学 Lilly Library，Boxer Codex；数字图版见 Wikimedia Commons",
+      "https://commons.wikimedia.org/wiki/File:Ladrones_-_Hunter_from_Marianas_-Boxer_Codex_(1590).jpg"
+    ],
+    [
+      "证据参考原图",
+      "https://upload.wikimedia.org/wikipedia/commons/5/58/Ladrones_-_Hunter_from_Marianas_-Boxer_Codex_%281590%29.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-pacific-3-reference.webp",
+  "caption": "本图文件标为 Public Domain（PDM 1.0）。",
+  "material": "16 世纪末",
+  "evidenceType": "同期手稿人物画",
+  "yearRange": [
+    1590,
+    1590
+  ],
+  "country": "马里亚纳群岛",
+  "referenceKind": "证据参考图"
+}

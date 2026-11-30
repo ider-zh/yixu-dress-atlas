@@ -1,0 +1,54 @@
+{
+  "id": "jp-kofun-shimane-iwayaato-brimmed-cap",
+  "title": "岩屋后古坟男子埴轮的窄沿圆顶帽",
+  "japanPeriod": "古坟",
+  "japanRegion": "中国地方",
+  "yearRange": [
+    550,
+    600
+  ],
+  "when": "约公元 6 世纪后半（馆方定为 6 世纪，索引结合古坟分期）",
+  "region": "东亚",
+  "indexPlace": "日本 · 岛根县松江",
+  "place": "日本岛根县松江市大草町岩屋后古坟（出土地）",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "东京国立博物馆藏出土男子埴轮头部，J-14077",
+  "short": "男子陶俑头上的帽冠呈半圆形，额上有一圈窄窄的外凸帽沿。两侧发束贴耳垂下，馆方将它们识别为美豆良发式。",
+  "background": "松江市岩屋后古坟的西北部在明治时期发现数件人物埴轮。东京国立博物馆将这件戴帽的男子头部断在 6 世纪，岛根县则把古坟的营建时期放在 6 世纪后半至 7 世纪初。古代出云历史博物馆在展览解说中，借同墓人物的帽形、发束和发髻比较男子与女子的头部造型。",
+  "caveat": "6 世纪后半为藏品断代与墓葬分期相交的近似窗口。陶俑保存的是头部，帽料、颜色、实际佩戴者与身体衣装未详。复原的帽面采用温和棕色织物，衣领为示意。",
+  "sources": [
+    [
+      "东京国立博物馆 · 埴輪 帽子を被る男子，J-14077",
+      "https://colbase.nich.go.jp/collection_items/tnm/J-14077?locale=ja"
+    ],
+    [
+      "日本文化厅 · 同件出土地与断代",
+      "https://online.bunka.go.jp/heritages/detail/469434"
+    ],
+    [
+      "日本国立文化财机构 · 岩屋后古坟出土原件及图像",
+      "https://cpcp.nich.go.jp/modules/rblog/index.php/1/2022/08/10/blog107/?lang=ja"
+    ],
+    [
+      "岛根县立古代出云历史博物馆 · 帽沿与美豆良发式解读",
+      "https://www.izm.gr.jp/izumoru/readmore.php?gid=68&tno=1"
+    ],
+    [
+      "岛根县 · 岩屋后古坟营建时期",
+      "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shiseki/sanninshisekinwkaigi/shiseki-exploration/iwayaato-kofun.html"
+    ]
+  ],
+  "caption": null,
+  "date": 550,
+  "era": "工业革命前",
+  "evidence": true,
+  "tags": [
+    "俑像与雕刻",
+    "窄沿圆顶帽",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "country": "日本"
+}

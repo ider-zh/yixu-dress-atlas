@@ -1,0 +1,31 @@
+{
+  "id": "egtved",
+  "title": "绳裙与螺旋纹腰饰",
+  "era": "区域史前",
+  "when": "公元前 1370 年",
+  "date": -1370,
+  "region": "欧洲",
+  "place": "丹麦埃格特韦德 · 入葬地",
+  "group": [
+    "女性"
+  ],
+  "tags": [
+    "裙装",
+    "结构",
+    "腰饰",
+    "出土衣物"
+  ],
+  "caption": "短上衣、绳裙与腰饰的穿着位置示意",
+  "short": "丹麦青铜时代的一座橡木棺中，留下了一套少女入葬时的穿着。",
+  "body": "丹麦国家博物馆记录，埃格特韦德少女去世时约 16–18 岁。她穿着短上衣和齐膝绳裙，腹前放有一件带螺旋纹的青铜腰饰。透过单独保留下来的绳股，可以理解裙身怎样垂落。",
+  "caveat": "年龄来自牙齿分析。此例记录入葬时的穿着，日常穿用频率未知。",
+  "sources": [
+    [
+      "丹麦国家博物馆 · The Egtved Girl",
+      "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-egtved-girl/"
+    ]
+  ],
+  "country": "丹麦",
+  "reference": "images/egtved-reference.webp",
+  "referenceKind": "结构示意"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "pre-america-4",
+  "era": "工业革命前",
+  "when": "1600–1700年",
+  "date": 1600,
+  "title": "安第斯殖民时期的微型罩衣",
+  "region": "美洲",
+  "place": "中安第斯，馆方列有两个可能的现代国家",
+  "group": [
+    "未限定"
+  ],
+  "short": "罩衣两侧敞开，肩部织有棋盘纹，下方排列图案腰带及两行花纹。高36.8厘米，织物包括棉、骆驼科动物毛、丝与金属。",
+  "body": "殖民时期 · 安第斯 · 2007.470",
+  "caveat": "馆方据尺寸推测它用来为供奉的人像着装。不能直接将比例放大成成人成衣，两国归属也仍有待确定。",
+  "tags": [
+    "微型衣物实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "纽约大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/320054"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/320054/681179/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-america-4-reference.webp",
+  "caption": "藏品页将主图标为 Public Domain；馆方 Open Access 开放使用（https://www.metmuseum.org/about-the-met/policies-and-documents/open-access）。",
+  "material": "殖民时期 · 安第斯",
+  "evidenceType": "微型衣物实物",
+  "yearRange": [
+    1600,
+    1700
+  ],
+  "country": "安第斯地区",
+  "referenceKind": "证据参考图"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "jp-echigo-niigata-ramie-summer-kimono",
+  "title": "越后苎麻绉布夏季和服",
+  "japanPeriod": "跨时期",
+  "japanRegion": "中部",
+  "yearRange": [
+    1900,
+    1933
+  ],
+  "when": "20 世纪初（馆方断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 新潟县（越后工艺，推定）",
+  "place": "今日本新潟县、旧越后地区（馆方提出的织物工艺归属，制作和穿用地点未确认）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "苎麻绉布夏和服，大都会艺术博物馆 1979.178",
+  "short": "轻薄苎麻绉布以预先染色的经纬线织出细小深蓝几何纹。馆方指出，这件衣服原有更长的垂袖。",
+  "background": "越后（今新潟）很早就以苎麻织物知名，馆方记录苎麻曾用于江户时期上层社会的夏服。这件二十世纪初的夏衣可能使用了以强捻纬线形成皱纹的越后缩。衣料同时用经絣与纬絣排列纹样，局部图上能看见细小的折线。",
+  "caveat": "越后缩为馆方推定。复原按馆藏现状展示较短的袖形，腰带和鞋履为推定。整数区间使用馆方开放数据，跨越多个年号。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 夏季和服 1979.178、全形与织纹细节",
+      "https://www.metmuseum.org/art/collection/search/45416"
+    ],
+    [
+      "大都会艺术博物馆 · 藏品年代开放数据",
+      "https://collectionapi.metmuseum.org/public/collection/v1/objects/45416"
+    ]
+  ],
+  "caption": "20 世纪初苎麻夏季和服，大都会艺术博物馆 1979.178，公有领域。",
+  "date": 1900,
+  "era": "近现代",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "苎麻夏衣",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/jp-echigo-niigata-ramie-summer-kimono-reference.webp",
+  "country": "日本",
+  "referenceKind": "证据参考图"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "pre-europe-1",
+  "era": "工业革命前",
+  "when": "公元1世纪",
+  "date": 1,
+  "title": "公民托加怎样披在束腰短衣外",
+  "region": "欧洲",
+  "place": "罗马文化圈；雕像具体制作地未载",
+  "group": [
+    "未限定"
+  ],
+  "short": "雕像的内层是 tunica，外层披一幅边缘呈曲线的托加。馆方将人物脚边的卷轴盒解释为参与公共事务的标志。",
+  "body": "罗马帝国时期 · 04.15",
+  "caveat": "雕像能说明叠穿与衣褶的表现。羊毛来自馆方对托加的说明，石雕无法保存这件衣物的纤维或原色。",
+  "tags": [
+    "石雕图像",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "纽约大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/247105"
+    ],
+    [
+      "证据参考原图",
+      "https://images.metmuseum.org/CRDImages/gr/web-large/DP-1354-001.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-europe-1-reference.webp",
+  "caption": "公有领域 · The Met Open Access (CC0)",
+  "material": "罗马帝国时期",
+  "evidenceType": "石雕图像",
+  "yearRange": [
+    1,
+    100
+  ],
+  "country": "罗马文化圈",
+  "referenceKind": "证据参考图"
+}

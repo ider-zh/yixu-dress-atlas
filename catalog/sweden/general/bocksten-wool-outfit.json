@@ -1,0 +1,48 @@
+{
+  "id": "bocksten-wool-outfit",
+  "title": "博克斯滕沼泽出土的羊毛长衣与兜帽",
+  "era": "工业革命前",
+  "date": 1350,
+  "yearRange": [
+    1350,
+    1370
+  ],
+  "when": "约 1350–1370 年（服装断代）",
+  "region": "欧洲",
+  "indexPlace": "瑞典 · 博克斯滕",
+  "place": "瑞典哈兰省瓦尔贝里附近的博克斯滕泥炭沼泽（出土地）",
+  "group": [
+    "男性"
+  ],
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "沼泽保存的成套衣物",
+  "short": "齐膝粗呢长衣用皮带束腰，搭配尖尾兜帽、右侧开口披风、两条分开的贴腿长袜和薄底皮鞋。",
+  "background": "1936 年，一具中世纪遗骸连同衣物在瑞典西部的泥炭沼泽被发现。馆方指出，长衣和披风用缩绒后厚实的粗呢制成。兜帽可同时护住头颈，披风侧面的开口给手臂留出活动空间。",
+  "caveat": "泥炭中的腐殖酸改变了衣物色泽，现存红褐色不能直接当作穿着时的原色。衣物组合也不足以确定穿着者的职业。",
+  "sources": [
+    [
+      "哈兰文化历史博物馆 · 博克斯滕男子衣着",
+      "https://www.museumhalland.se/en/the-bocksten-man/the-bocksten-mans-outfit/"
+    ],
+    [
+      "原图与许可（CC BY-SA 4.0）",
+      "https://commons.wikimedia.org/wiki/File:Bockstensmannen_-_Tunic.jpg"
+    ],
+    [
+      "哈兰文化历史博物馆 · 展览及保存说明",
+      "https://museumhalland.se/en/the-bocksten-man/preventing-the-bocksten-man-ghost/"
+    ],
+    [
+      "CC BY-SA 4.0 许可条款",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/bocksten-wool-outfit-reference.webp",
+  "caption": "出土长衣照片：Toxophilus，Wikimedia Commons，CC BY-SA 4.0；已缩放。",
+  "country": "瑞典",
+  "referenceKind": "证据参考图"
+}

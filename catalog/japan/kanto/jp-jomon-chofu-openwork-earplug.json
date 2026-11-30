@@ -1,0 +1,45 @@
+{
+  "id": "jp-jomon-chofu-openwork-earplug",
+  "title": "下布田遗址的镂空花瓣纹陶耳饰",
+  "yearRange": [
+    -1000,
+    -400
+  ],
+  "when": "公元前 1000–前 400 年（绳文晚期，东京国立博物馆展签）",
+  "region": "东亚",
+  "indexPlace": "日本 · 东京都调布",
+  "place": "日本东京都调布市布田六丁目下布田遗址（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "japanPeriod": "绳文",
+  "evidenceType": "考古出土陶耳饰实物",
+  "short": "圆形陶耳饰直径约 9.8 厘米，重 75 克。凸起的花瓣状卷纹围绕中央镂空，边缘嵌入拉伸后的耳垂孔。",
+  "background": "下布田遗址位于多摩川中游河阶边缘。调布市将这件器物列为日本现知最大的陶耳饰之一。市方指出，群马县桐生市千网谷户遗址出土的陶耳饰在尺寸、纹样和质感上十分相似，两地之间可能曾流通这样的饰物。",
+  "caveat": "出土的是单件耳饰，左右耳的组合、佩饰者身份和穿衣形制均未详。复原展示一侧耳垂佩戴，衣料和发式为推定，制作地的跨遗址判断也为推测。",
+  "sources": [
+    [
+      "东京国立博物馆 · 绳文展原件照片与断代",
+      "https://www.tnm.jp/modules/r_free_page/index.php?id=1906&lang=ja"
+    ],
+    [
+      "调布市 · 下布田遗址，原件尺寸与穿戴方式",
+      "https://www.city.chofu.lg.jp/100200/p073022.html"
+    ],
+    [
+      "日本文化厅 · 重要文化财土制耳饰登记",
+      "https://kunishitei.bunka.go.jp/heritage/detail/201/9987"
+    ]
+  ],
+  "era": "公元前证据",
+  "date": -1000,
+  "evidence": true,
+  "tags": [
+    "考古与馆藏证据",
+    "镂空陶耳饰"
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "日本",
+  "japanRegion": "关东"
+}

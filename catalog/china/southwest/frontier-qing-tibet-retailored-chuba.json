@@ -1,0 +1,40 @@
+{
+  "id": "frontier-qing-tibet-retailored-chuba",
+  "title": "西藏贵族长袍上的龙纹接缝",
+  "yearRange": [
+    1700,
+    1799
+  ],
+  "when": "18 世纪（馆方断代）",
+  "region": "东亚",
+  "indexPlace": "西藏 · 藏式衣袍",
+  "place": "西藏（馆方标注的文化地域，确切改制作坊未详）",
+  "group": [
+    "未限定"
+  ],
+  "dynasty": "清",
+  "chinaRegion": "西南",
+  "evidenceType": "馆藏藏式改制长袍",
+  "short": "长袍下摆展开，织有多色山水纹。浅色袍面可见龙与云纹，上身接缝两边的龙身并未完全接续。馆方记录用料包括丝、绕金线及缠裹的孔雀羽丝。",
+  "background": "18 至 19 世纪，成匹丝织物和宫廷衣袍会被送往西藏，其中一些被改成世俗贵族穿用的袍服。大都会艺术博物馆据这件袍上半身纹样的错位，推测它可能由较大的旧袍裁改，也可能由不同旧袍拼接而成。",
+  "caveat": "纹样错位支持改制或拼接的判断，现有记录未确定是哪一种做法，也未指明原袍的来历、改制地点或具体穿着者。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Robe for Tibetan aristocrat (chuba)，62.206",
+      "https://www.metmuseum.org/art/collection/search/70360"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1700,
+  "evidence": true,
+  "frontier": true,
+  "tags": [
+    "馆藏成衣",
+    "图案",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/frontier-qing-tibet-retailored-chuba-reference.webp",
+  "caption": "大都会艺术博物馆藏 62.206，馆方标注为公有领域。 站内参考图已缩放并转为 WebP。",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

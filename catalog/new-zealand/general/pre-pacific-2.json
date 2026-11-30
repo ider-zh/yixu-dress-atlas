@@ -1,0 +1,36 @@
+{
+  "id": "pre-pacific-2",
+  "era": "工业革命前",
+  "when": "15 世纪初，遗址测年；起止数字仅供分期筛选",
+  "date": 1400,
+  "title": "凯托雷特沙嘴的毛利编织服饰残片",
+  "region": "大洋洲",
+  "place": "南岛坎特伯雷，Kaitōrete Spit 西端，M37/6 遗址出土地",
+  "group": [
+    "未限定"
+  ],
+  "short": "烧毁棚舍内保存了炭化的细密编织物。研究团队辨认出 whatu aho pātahi 单对绞编，观察到主体连着短饰条。Jacomb 等 2004 年论文的图2为保护处理前的残片。",
+  "body": "15 世纪初 · 遗址 M37/6；论文图2",
+  "caveat": "残片可能属于披风、肩披或腰部衣物，现有证据不足以确定完整裁形、穿着者及颜色。",
+  "tags": [
+    "考古纺织残片及发表照片",
+    "考古与馆藏证据",
+    "出土衣物"
+  ],
+  "sources": [
+    [
+      "Jacomb 等，《Journal of the Polynesian Society》113(3)，2004，图2",
+      "https://www.researchgate.net/figure/Photograph-of-the-carbonised-textile-fragment-before-preservation_fig2_233927525"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "期刊作者提供的图版；未核得自由再发布授权。",
+  "material": "15 世纪初",
+  "evidenceType": "考古纺织残片及发表照片",
+  "yearRange": [
+    1400,
+    1433
+  ],
+  "country": "新西兰"
+}

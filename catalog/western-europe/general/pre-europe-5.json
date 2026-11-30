@@ -1,0 +1,40 @@
+{
+  "id": "pre-europe-5",
+  "era": "工业革命前",
+  "when": "约1580年",
+  "date": 1555,
+  "title": "前腰凸起的男式短上衣",
+  "region": "欧洲",
+  "place": "西欧 · 馆方未细分国家",
+  "group": [
+    "男性"
+  ],
+  "short": "凸出的前腰形成当时男装所称的豌豆荚形轮廓。衣服胸、背和袖部都有填垫形成的凸条，馆方认为它可能还起保护作用。",
+  "body": "文艺复兴晚期 · 29.158.175",
+  "caveat": "馆方将击剑练习列为可能用途，未指定制作城市；约1580年为页面断代，排序跨度采用馆方开放数据。",
+  "tags": [
+    "男装实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "纽约大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/23241"
+    ],
+    [
+      "证据参考原图",
+      "https://images.metmuseum.org/CRDImages/aa/web-large/DP-12882-030.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-europe-5-reference.webp",
+  "caption": "公有领域 · The Met Open Access (CC0)",
+  "material": "文艺复兴晚期",
+  "evidenceType": "男装实物",
+  "yearRange": [
+    1555,
+    1605
+  ],
+  "country": "西欧",
+  "referenceKind": "证据参考图"
+}

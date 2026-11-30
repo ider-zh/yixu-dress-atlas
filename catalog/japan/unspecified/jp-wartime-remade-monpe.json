@@ -1,0 +1,46 @@
+{
+  "id": "jp-wartime-remade-monpe",
+  "title": "昭和战时和服改制花纹收踝裤",
+  "yearRange": [
+    1942,
+    1945
+  ],
+  "when": "约 1942 年起至二战结束前（昭和战时）",
+  "region": "东亚",
+  "indexPlace": "日本",
+  "place": "日本（馆方未著录具体制作地或穿用地）",
+  "group": [
+    "女性",
+    "日常服装"
+  ],
+  "japanPeriod": "昭和",
+  "evidenceType": "昭和馆藏和服改制もんぺ，K09-01070",
+  "short": "深棕灰细格交襟上衣保留宽大的和袖，红底金黄菊纹长裤在腰前系结、裤脚收踝。",
+  "background": "1942 年日本公布面向女性的妇人标准服，收踝的もんぺ也被用于防空着装。衣料紧缺时，不少家庭拆改原有和服来缝制便于活动的裤装。昭和馆这套实物的上衣保留和式衣袖，红底花纹仍清晰可见于改制后的两条裤管。",
+  "caveat": "馆方著录为约 1942 年以后、战时，未明确单件制作年份、穿用者、具体地点或面料成分。复原所示发式与鞋履为补配。",
+  "sources": [
+    [
+      "昭和馆数字档案 · もんぺ，K09-01070",
+      "https://search.showakan.go.jp/search/actualmaterial/detail.php?id=10020387"
+    ],
+    [
+      "昭和馆 · 战时女性着装研究",
+      "https://www.showakan.go.jp/main/wp-content/uploads/2023/01/01_nishina.pdf"
+    ],
+    [
+      "昭和馆数字档案 · もんぺ姿の女性",
+      "https://search.showakan.go.jp/search/photo/detail.php?id=90120567"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1942,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "日本",
+  "japanRegion": "地点未详"
+}

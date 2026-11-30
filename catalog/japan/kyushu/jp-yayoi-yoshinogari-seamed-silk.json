@@ -1,0 +1,50 @@
+{
+  "id": "jp-yayoi-yoshinogari-seamed-silk",
+  "title": "吉野里瓮棺中的透目绢与缀袖线索",
+  "yearRange": [
+    -200,
+    100
+  ],
+  "when": "约公元前 2 世纪至公元 1 世纪（园方所列遗址弥生中期，缝合残片属其后段）",
+  "region": "东亚",
+  "indexPlace": "日本 · 佐贺吉野里",
+  "place": "日本佐贺县神埼市及神埼郡吉野里町吉野里遗址（瓮棺与织物出土地）",
+  "group": [
+    "女性"
+  ],
+  "japanPeriod": "弥生",
+  "evidenceType": "考古出土丝织残片及缝合痕",
+  "short": "瓮棺里的少量丝织残片保存缝合线索，其中有两片织物拼接的痕迹。另一些透目绢可见细密而留有空隙的织法。",
+  "background": "佐贺县吉野里遗址的瓮棺墓保留了少量丝织和麻织纤维。发掘报告记录，弥生中期后段的 SJ1768 瓮棺内有中年女性遗骸和带缝线的绢片。吉野里历史公园据纺织研究提出，部分上位人群可能穿缀袖丝衣。遗址的部分绢样还检测出日本茜和贝紫染料，反映了当地服装用料的变化。",
+  "caveat": "参考图为同遗址透目绢显微照片。现有报告支持缝合，袖与衣身的具体拼法、交叠领口和整套服装只是可能的穿法。红色参考同遗址染料研究，缝合残片及照片未确证为同一件衣物。索引采用园方所列遗址弥生中期年代，约对应当地瓮棺的主要使用时段。",
+  "sources": [
+    [
+      "吉野里历史公园 · 瓮棺透目绢原件显微照与服装研究",
+      "https://www.yoshinogari.jp/ym/episode04/dress02.html"
+    ],
+    [
+      "吉野里历史公园 · 染色、缝片与服式复原依据",
+      "https://www.yoshinogari.jp/introduction/restore/nakanomura/"
+    ],
+    [
+      "佐贺县发掘调查报告 · 吉野里遗址，SJ1768",
+      "https://sitereports.nabunken.go.jp/files/attach/37/37373/71578_2_%E5%90%89%E9%87%8E%E3%83%B6%E9%87%8C%E9%81%BA%E8%B7%A1.pdf"
+    ],
+    [
+      "吉野里历史公园解说手册 · 瓮棺使用年代",
+      "https://www.yoshinogari.jp/.assets/Yoshinogari-ruins_guidebook.pdf"
+    ]
+  ],
+  "era": "公元前证据",
+  "date": -200,
+  "evidence": true,
+  "tags": [
+    "出土衣物",
+    "缀袖与透目绢",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "日本",
+  "japanRegion": "九州"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "japan-muromachi-tsukinami-rice-planter",
+  "title": "室町《月次风俗图屏风》里插秧者的草笠与短衣",
+  "yearRange": [
+    1501,
+    1573
+  ],
+  "when": "16世纪（东京国立博物馆断为室町时代）",
+  "region": "东亚",
+  "indexPlace": "日本",
+  "place": "日本的稻作场景（屏风图像，田地的具体地点未详）",
+  "group": [
+    "未限定"
+  ],
+  "japanPeriod": "室町",
+  "evidenceType": "同期风俗屏风",
+  "short": "田地中，戴浅色草笠的插秧者俯身作业，深色短衣收在膝上，下露小腿。近旁人物则穿浅色与红色短衣。",
+  "background": "东京国立博物馆藏《月次风俗图屏风》把不同月份的活动装裱成八扇。馆方修理报告将第三、四扇辨为田植场景。画家反复绘出弯腰、下蹲与伸臂的动作，让草笠、短衣和裸露的小腿如何配合水田劳动变得可见。",
+  "caveat": "馆方断代为室町时代16世纪，起止年为索引范围。画面人物较小，具体地名、个人身份、衣物纤维及收束方式未能确认。",
+  "sources": [
+    [
+      "日本国立文化财机构 · 月次风俗图屏风 A-11090",
+      "https://emuseum.nich.go.jp/detail?content_base_id=100312&langId=ja"
+    ],
+    [
+      "东京国立博物馆 · 月次风俗图屏风馆藏图",
+      "https://www.tnm.jp/modules/r_collection/index.php?colid=A11090&controller=dtl"
+    ],
+    [
+      "东京国立博物馆 · 令和三年度文化财修理报告（第三、四扇田植）",
+      "https://www.tnm.jp/common/fckeditor/editor/filemanager/connectors/php/transfer.php?file=%2FPublications%2Fuid000276_E4BBA4E5928C33E5B9B4E5BAA6E38080E69DB1E4BAACE59BBDE7AB8BE58D9AE789A9E9A4A8E69687E58C96E8B2A1E4BFAEE79086E5A0B1E5918AE69BB8E3808032332E706466"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1501,
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "田间外衣",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "日本",
+  "japanRegion": "地点未详"
+}

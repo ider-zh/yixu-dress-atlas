@@ -1,0 +1,458 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "塔尔罕墓地的褶袖亚麻衣",
+        "date": "公元前3482–3102年（衣料直接放射性碳测年，校正后95%概率区间）",
+        "place": "埃及，开罗以南约50公里的塔尔罕墓地，2050号马斯塔巴墓",
+        "role": "出土地；墓室曾被扰动",
+        "who": "衣物有穿用痕迹，具体穿着者未识别；年龄、性别仅有基于尺寸的假设。",
+        "evidence": "成衣残件 UC28614B1。研究者对衣物本身取样测年。V形领、袖子及上身的褶裥保存下来，肘部与腋下有穿用折痕。",
+        "show": "上半身展示V形领、横向细褶和亚麻质地；可与成衣现存部分对照。",
+        "limit": "下摆已失，整衣长度及葬中原始位置未知。不能由墓葬地点认定穿者身份或制作地。",
+        "url": "https://www.antiquity.ac.uk/projgall/stevenson349",
+        "source": "Stevenson 与 Dee，Antiquity（2016），图1、2；UCL 皮特里博物馆藏",
+        "secondary_url": "https://www.ucl.ac.uk/news/2016/feb/ucl-petrie-museums-tarkhan-dress-worlds-oldest-woven-garment",
+        "id": "africa-1",
+        "region": "非洲",
+        "evidenceType": "成衣与鞋履实物",
+        "precision": "墓地代表点，2050号墓未单独定位",
+        "geoSource": "https://en.wikipedia.org/wiki/Tarkhan_(Egypt)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.225,
+          29.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "克尔玛K 332墓的皮裙、珠带与项链",
+        "date": "公元前1700–1550年（古典克尔玛时期，展览目录断代）",
+        "place": "今苏丹，克尔玛墓地K 332墓",
+        "role": "入葬与出土地",
+        "who": "墓中一名死者；所引展签未指明这位穿者的性别或年龄。",
+        "evidence": "墓中遗体身上发现的珠饰组合。馆方记录了系珠带的皮裙、蓝釉石英珠项链、装饰逾千颗釉陶珠的衣物和红玉髓圆珠项链。后者的馆藏号为20.1727，纽约大学展览目录第24项注明墓号。",
+        "show": "以腰部与颈部局部解释材质及饰件位置，或把皮裙、腰带与圆珠项链分开展示。",
+        "limit": "出土位置支持此人的入葬穿戴；日常穿用频率、衣物完整裁片、具体串珠图案及社会身份待考。",
+        "url": "https://www.slam.org/accessibility/nubia-treasures-of-ancient-africa/",
+        "source": "圣路易斯艺术博物馆《Nubia: Treasures of Ancient Africa》，Ball-bead Necklace，20.1727；纽约大学古代世界研究所展览目录第24项",
+        "secondary_url": "https://isaw.nyu.edu/exhibitions/nubia/checklist.html",
+        "id": "africa-2",
+        "region": "非洲",
+        "evidenceType": "原位穿戴记录",
+        "precision": "克尔玛遗址群代表点，K 332号墓未单独定位",
+        "geoSource": "https://whc.unesco.org/en/tentativelists/6594"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.41,
+          19.601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "布隆博斯洞穴的穿孔海螺珠",
+        "date": "距今约7.56万年（M1层光释光测年，误差约3400年）",
+        "place": "南非，南部开普沿岸布隆博斯洞穴",
+        "role": "饰物出土层位",
+        "who": "未知。穿缀与磨损证据来自螺壳，未与特定穿戴者对应。",
+        "evidence": "2004年研究在M1层报告39枚穿孔螺壳，孔缘和壳口存在可与串绳或珠间摩擦相符的磨面。后续研究结合实验磨损和珠群位置讨论可能的穿串方式。",
+        "show": "以毫米比例尺放大展示壳体、孔缘及磨面；如演示穿串，将串法标为实验解释。",
+        "limit": "年代测自含珠地层。这组证据可用于个人装饰史，未确定串珠佩戴部位、绳材或身体其余衣着。",
+        "url": "https://in-africa.org/wp-content/uploads/2012/12/Henshilwood-et-al-2004-Science-Blombos-beads.pdf",
+        "source": "Henshilwood等，Science 304（2004）404页，图1；Vanhaeren等，Journal of Human Evolution 64（2013）500–517页",
+        "secondary_url": "https://www.sciencedirect.com/science/article/pii/S004724841300033X",
+        "id": "africa-3",
+        "region": "非洲",
+        "evidenceType": "饰物与加工痕迹",
+        "precision": "洞穴所在区域，论文位置精确到角分",
+        "geoSource": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157408"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.217,
+          -34.417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "福特岩洞的树皮编鞋",
+        "date": "约公元前7540年（馆藏1-31699，约9490 cal BP，基点为1950年）",
+        "place": "今美国俄勒冈州北大盆地，Fort Rock Cave",
+        "role": "洞穴出土地；藏品直接测年",
+        "who": "洞中多双鞋显示鞋底磨耗或沾泥，同一批有成人和儿童尺码。这只鞋的主人未知。",
+        "evidence": "蒿属灌木树皮编鞋实物；馆藏标明实验室样本 Beta-221343。",
+        "show": "先画实物编鞋，再以同型结构图说明纵向粗经、前端回折成鞋面和脚踝系绳。",
+        "limit": "鞋型和尺寸不足以给这件实物指定具体性别、确切年龄、衣着或族名。",
+        "url": "https://mnch.uoregon.edu/collections-galleries/great-basin-sandals",
+        "source": "俄勒冈大学自然与文化史博物馆《Great Basin Sandals》，馆号1-31699；结构参见同馆 https://mnch.uoregon.edu/collections-galleries/great-basin-sandals/sandals-drawings",
+        "id": "america-1",
+        "region": "北美洲",
+        "evidenceType": "成衣与鞋履实物",
+        "precision": "福特岩镇区域定位；州立公园保留洞穴位置（https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=170）",
+        "geoSource": "https://en.wikipedia.org/wiki/Fort_Rock,_Oregon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.05,
+          43.36
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "钦乔罗的短围裙",
+        "date": "公元前5000–2000年（馆方藏品断代）",
+        "place": "安第斯太平洋岸，今秘鲁南部至智利北部",
+        "role": "钦乔罗文化分布区域；缺少该件精确出土地点",
+        "who": "馆方记录部分钦乔罗遗体佩有香蒲类植物短围裙；此件佩用者未具名，年龄、性别未知。",
+        "evidence": "短围裙实物 MCHAP 2737，馆藏图录记为纺织品；同一馆方文化综述提供葬仪比较。",
+        "show": "平铺馆藏短围裙，标注高29.7厘米、宽28厘米；配图可比较文化综述中的植物材料围裙。",
+        "limit": "物件条目未标植物种属；不能将所有围裙的材料推定到这件，也不能从墓葬用途复原日常穿法。",
+        "url": "https://museo.precolombino.cl/aprende/pueblos-culturas/culturas-precolombinas/chile/chinchorro/",
+        "source": "智利前哥伦布艺术博物馆《Chinchorro》，Arte 段及 Faldellín 编号 MCHAP 2737",
+        "id": "america-2",
+        "region": "南美洲",
+        "evidenceType": "成衣与鞋履实物"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "特拉帕科亚球手的护具",
+        "date": "公元前1200–1000年",
+        "place": "墨西哥谷地，特拉帕科亚（Tlapacoya）",
+        "role": "馆方地理及文化归属；同类型陶俑见于当地遗址",
+        "who": "陶俑塑成男性球手，角色与护具来自馆方的图像解读；个体身份及年龄未知。",
+        "evidence": "陶塑球手像，宽带头盔、护颏、宽护领、护腕护踝和身后打结的兜布可见。",
+        "show": "按陶俑各部位绘制护具，给特写配上“陶塑表现”说明。",
+        "limit": "护具原件与材质未由此物保存；该页面也没有该件具体发掘层位，不能添加精确出土点。",
+        "url": "https://www.metmuseum.org/art/collection/search/317772",
+        "source": "纽约大都会艺术博物馆《Ballplayer》，Brandon Agosto 馆藏研究，2024年",
+        "id": "america-3",
+        "region": "北美洲",
+        "evidenceType": "同期人物图像"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "特拉蒂尔科陶俑上的项圈与头饰",
+        "date": "公元前1200–400年",
+        "place": "墨西哥中部，特拉蒂尔科（Tlatilco）",
+        "role": "馆方文化与地域归属；墓葬背景适用于同类型陶俑",
+        "who": "馆方辨识为女性立像。描绘的人物年龄、身份及其与墓主的关系未知。",
+        "evidence": "彩绘陶俑，克利夫兰艺术博物馆1962.250。",
+        "show": "以陶塑局部对照较厚的项圈、头部带状编纹和束发造型。",
+        "limit": "陶塑颜料和刻纹不足以推出头饰或项圈原料；不能把同类出自墓葬直接写作本件出自某座墓。",
+        "url": "https://www.clevelandart.org/art/1962.250",
+        "source": "克利夫兰艺术博物馆《Standing Female Figurine》，馆号1962.250",
+        "id": "america-4",
+        "region": "北美洲",
+        "evidenceType": "同期人物图像"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "马王堆一号墓的两件素纱单衣",
+        "date": "公元前2世纪，西汉早期",
+        "place": "中国湖南长沙，马王堆一号墓",
+        "role": "出土地；贵族墓葬",
+        "who": "墓主人辛追；具体穿用者未由出土位置证实",
+        "evidence": "同墓出土直裾、曲裾两件素纱单衣。直裾衣长128厘米、重49克，曲裾衣长160厘米、重48克。两衣的纱质衣身相同，领袖缘所用材料有别。",
+        "show": "按同一比例并列衣长与两种衣襟，在局部图中标出衣身和衣缘。",
+        "limit": "这些尺寸来自两件随葬实物。单凭随葬关系，不能确定生前穿用者、在身上的内外层次或平民普及程度。",
+        "url": "https://whhlyt.hunan.gov.cn/whhlyt/english/News/Updates/202406/t20240614_33327960.html",
+        "source": "湖南省文化和旅游厅，转述湖南博物院马王堆汉墓藏品研究展示中心主任喻燕姣的测量记录（2024）",
+        "id": "asia-1",
+        "region": "亚洲",
+        "evidenceType": "成衣与鞋履实物",
+        "precision": "马王堆遗址区，Getty地名志角分精度",
+        "geoSource": "https://www.getty.edu/vow/TGNFullDisplay?english=Y&subjectid=7030400"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113,
+          28.217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "摩亨佐-达罗铜人像的叠戴臂环",
+        "date": "约公元前2500年",
+        "place": "今巴基斯坦信德省，摩亨佐-达罗",
+        "role": "出土地；现藏印度新德里",
+        "who": "雕像表现的女性人物；真实人物身份未知",
+        "evidence": "新德里国家博物馆 Hr.5271/195 号青铜小像的左臂排列多道环饰，颈间另有短项链。目录分别记录出土地和馆藏地。",
+        "show": "用局部线图标出臂环分布与项链位置，画明这是雕塑上的装饰。",
+        "limit": "臂环的具体材料无法从青铜像的材质推定；馆名“舞女”也不足以确定当时佩戴者的职业与社会阶层。",
+        "url": "https://museumsofindia.gov.in/repository/record/nat_del-Hr-5271-195-4856",
+        "source": "印度文化部全国博物馆门户，新德里国家博物馆 Hr.5271/195 号馆藏记录",
+        "id": "asia-2",
+        "region": "亚洲",
+        "evidenceType": "同期人物图像",
+        "precision": "联合国教科文组织遗产地代表点",
+        "geoSource": "https://whc.unesco.org/en/list/0138/maps/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.139,
+          27.329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "哈拉帕墓内原位记录的贝镯",
+        "date": "成熟哈拉帕阶段，约公元前2600–1900年（文化阶段范围）",
+        "place": "今巴基斯坦旁遮普省，哈拉帕墓地",
+        "role": "出土地；入葬时饰物位置",
+        "who": "发掘报告记录的女性（200a）及男性（147a）墓主",
+        "evidence": "200a号墓的女性左臂有两只贝镯，147a号墓的男性左腕有一只贝镯。女性骨盆右侧另有五颗红玉髓珠，位置与腕部贝镯分开记录。",
+        "show": "并列两张位置图，画明左臂与左腕，区分镯与散珠。",
+        "limit": "可以确定器物与骨骼的相对位置；墓例不足以断言日常佩戴习惯，也无法把散珠自动复原成完整腰带。",
+        "url": "https://www.harappa.com/sites/default/files/pdf/Kenoyer1989_Excavation%20at%20Harappa-1988.pdf",
+        "source": "哈拉帕考古发掘项目，1988年发掘报告，图29、33及200a、147a号墓描述",
+        "id": "asia-3",
+        "region": "亚洲",
+        "evidenceType": "原位穿戴记录",
+        "secondary_url": "https://www.harappa.com/beas/chronology",
+        "precision": "古城遗址代表点，未定位墓室",
+        "geoSource": "https://en.wikipedia.org/wiki/Harappa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.864,
+          30.629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "上高津贝塚的骨制发簪",
+        "date": "约公元前2000–400年（馆方编目范围），绳文时代",
+        "place": "今日本茨城县土浦市，上高津贝塚",
+        "role": "出土地；贝塚遗址",
+        "who": "佩戴者年龄、性别均未列明",
+        "evidence": "东京国立博物馆将 J-22568 编为骨制发簪，并列明上高津贝塚出土。发簪给绳文时期的身体装饰增添了一项有明确材质与地点的记录。",
+        "show": "在发饰专题内展示材质与馆号，地图落点取土浦发现地。",
+        "limit": "馆方给出宽年代区间，目录未交代穿戴位置的原位证据或具体发型。",
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6315&lang=en",
+        "source": "东京国立博物馆《绳文时代的祈祷用具与装身具》，J-22568 展品目录",
+        "id": "asia-4",
+        "region": "亚洲",
+        "evidenceType": "饰物与加工痕迹",
+        "precision": "贝塚遗址范围代表点",
+        "geoSource": "https://en.wikipedia.org/wiki/Kamitakatsu_Shell_Mound"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.166,
+          36.077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "曼杜曼杜溪岩棚的穿孔芋螺珠",
+        "date": "晚更新世，同层材料给出超过 32,000 BP 的测年；保留报告单位，未换算为精确公元前年份",
+        "place": "澳大利亚西澳州，开普岭半岛，Mandu Mandu Creek 岩棚",
+        "role": "考古出土地；坐标如需公开，可按半岛标示",
+        "who": "佩戴者未定",
+        "evidence": "岩棚出土22枚小型芋螺珠。人工穿孔等痕迹支持穿绳使用；年代来自同一地层中另一种海贝的测年。",
+        "show": "可绘珠体、穿孔与绳线通过孔洞的原理，标明串联方式属示意。",
+        "limit": "出土记录没有确定佩戴者或身体位置，无法判断是项链、头饰、缀衣或其他组合，也无法复原整套衣装。",
+        "url": "https://www.agriculture.gov.au/sites/default/files/documents/ningaloo.pdf",
+        "source": "澳大利亚国家遗产数据库 Ningaloo Coast，按 Mandu Mandu Creek 检索；原始发表为 Kate Morse（1993），Antiquity 67，877–883，doi:10.1017/S0003598X00063894。",
+        "id": "pacific-1",
+        "region": "大洋洲",
+        "evidenceType": "饰物与加工痕迹"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "特乌马 59 号墓少年的双踝贝环",
+        "date": "约公元前 10–8 世纪（墓地使用阶段；并非 59 号墓单独测得的确年）",
+        "place": "瓦努阿图，埃法特岛南岸，特乌马（Teouma）拉皮塔墓地，59 号墓",
+        "role": "墓地、佩戴位置原位记录",
+        "who": "青少年，早期发掘简报估计约12岁；性别未作确定",
+        "evidence": "发掘记录显示两脚踝各有一圈芋螺壳制的宽环。专项研究辨认出分段壳片、边缘钻孔和系绳磨痕，图3记录双踝位置，图12记录59号墓贝环穿系痕迹。",
+        "show": "可绘双踝局部与分段宽环结构图，分别标出出土位置、壳片、钻孔和穿线方式。",
+        "limit": "佩戴位置只确定于入葬情境。系绳材质、服装款式、日常使用和社会身份均未据此确定。本组大洋洲记录覆盖贴身饰物，尚缺可据以展示整身衣装的实物。",
+        "url": "https://doi.org/10.1080/15564894.2019.1570989",
+        "source": "Langley 等（2020），Journal of Island and Coastal Archaeology 15(3)，图3、12；发掘简报 Bioarchaeology in Southeast Asia and the Pacific 6（2010），图2。墓地年代见 Petchey 等（2014），doi:10.1016/j.jas.2014.07.002。",
+        "id": "pacific-2",
+        "region": "大洋洲",
+        "evidenceType": "原位穿戴记录",
+        "secondary_url": "https://researchonline.jcu.edu.au/27062/1/Bioarchaeology_in_Southeast_Asia_and_the_Pacific_Newsletter_2010_Issue_6.pdf",
+        "precision": "墓地遗址代表点，不能定位59号墓",
+        "geoSource": "https://lapita.ihp.sinica.edu.tw/info.php?id=8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.383,
+          -17.809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "阿雷尼一号洞穴的单片皮右鞋",
+        "date": "公元前3627–3377年（3份鞋皮样品合并校正，95.4%区间）",
+        "place": "亚美尼亚瓦约茨佐尔省，阿雷尼一号洞穴",
+        "role": "出土地，洞穴内3号坑底；论文给出遗址坐标北纬39°43′53.4″、东经45°12′13.4″",
+        "who": "鞋楦形态和磨损指向右脚；穿者性别和年龄未知",
+        "evidence": "完整鞋履实物，直接碳十四测年。24.5厘米长的单片皮革包住脚，鞋面与后跟用皮条穿孔缝合。",
+        "show": "展示足部、后跟、鞋面收拢与穿孔走向。可用论文图1a作参考并按署名许可标注原作者。",
+        "limit": "鞋内散草可能为存放时定形，保暖用途未获证实。其余衣着未知。",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0010984",
+        "source": "Pinhasi 等，PLOS ONE 5(6): e10984（2010），摘要、结果、图1和表2",
+        "id": "west-1",
+        "region": "亚洲",
+        "evidenceType": "成衣与鞋履实物",
+        "precision": "洞穴遗址，论文测点取近似值",
+        "geoSource": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0010984"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.204,
+          39.732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "埃什嫩纳祈祷者像上的长流苏裙",
+        "date": "约公元前2900–2600年（苏美尔早王朝第一至第二期，雕像断代）",
+        "place": "伊拉克泰勒阿斯马尔，古埃什嫩纳方形神庙",
+        "role": "雕像的祭献、陈设与出土地点",
+        "who": "男性祈祷者形象，馆方对图像题材的识别",
+        "evidence": "大都会艺术博物馆藏石膏类雪花石膏雕像40.156；教育图录第5项说明人物上身裸露，裙摆有单排长流苏。",
+        "show": "展示人物合手站立时，腰部以下的裙形和单排长流苏在图像中的位置。",
+        "limit": "这是神庙祈祷者的图像。裙装的原色、纤维、背部系法和普通人的日常使用情况未知。",
+        "url": "https://www.metmuseum.org/art/collection/search/323735",
+        "source": "大都会艺术博物馆馆藏40.156；同馆 Art of the Ancient Near East，第5项 Standing Male Figure（https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/art-of-the-ancient-near-east.pdf）",
+        "id": "west-2",
+        "region": "亚洲",
+        "evidenceType": "同期人物图像",
+        "precision": "泰勒阿斯马尔遗址代表点",
+        "geoSource": "https://isac-idb.uchicago.edu/id/c2f57b47-15aa-4a6c-9925-f7d53de2cb38"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.729,
+          33.485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "博鲁姆埃斯霍伊男性的羊毛披风与裹脚布",
+        "date": "公元前1351年（橡木棺的树轮年份）",
+        "place": "丹麦奥胡斯附近，博鲁姆埃斯霍伊墓冢（Borum Eshøj）",
+        "role": "男性墓葬与服装共同出土地点",
+        "who": "约50–60岁男性，馆方墓主人鉴定",
+        "evidence": "橡木棺中的衣着实物。馆方记录有圆顶帽、肾形披风、短裙式下装、两块裹脚布及腰带，纺织物为羊毛；木针附在披风领口。",
+        "show": "可展示出土部件组成的入葬穿着和披风平面形状，并将裹脚布与棺中另外覆盖身体的羊毛毯区分。",
+        "limit": "树轮年份对应棺木。服装制作年份、具体色泽及墓主人日常穿着频率未知。",
+        "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-family-from-borum-eshoej/the-old-man-from-borum-eshoej/",
+        "source": "丹麦国家博物馆，The old man from Borum Eshøj（衣着、年龄、树轮断代）",
+        "id": "west-3",
+        "region": "欧洲",
+        "evidenceType": "原位穿戴记录",
+        "precision": "墓冢代表点，丹麦遗迹编号48831",
+        "geoSource": "https://commons.wikimedia.org/wiki/Category:Borum_Esh%C3%B8j"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.992,
+          56.201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "洋海M157号墓的分裆毛织裤",
+        "date": "公元前1261–1041年（裤料羊毛的校正碳十四年代，95.4%）",
+        "place": "中国新疆吐鲁番，洋海墓地M157号墓",
+        "region": "亚洲",
+        "role": "出土地；墓地范围中心",
+        "who": "M157号墓中约40岁的男性死者",
+        "evidence": "两条裤腿各用一块接近矩形的织片，从腰部一直延至脚踝，中间接入一块阶梯状十字形裆片。研究者据织边和接缝判断，三片在织机上成形，再缝合成裤。",
+        "show": "用三片平铺示意解释裆片怎样连接两条裤腿；将墓中马具作为另一条证据，单独呈现。",
+        "limit": "羊毛纤维直接测年。裤与骑乘的联系来自结构和随葬马具的综合推断；墓地时间与地点不能证明裤装首次出现于此。",
+        "url": "https://doi.org/10.1016/j.quaint.2014.04.056",
+        "source": "U. Beck、M. Wagner 等，Quaternary International 348（2014），第224–235页，§2.2–2.3及结构分析。",
+        "precision": "墓地范围中点，非单墓坐标；原文东西、南北各跨度1角分",
+        "geoSource": "https://agris.fao.org/search/es/records/65dfd86c63b8185d9caf749f",
+        "secondary_url": "https://www.spranglady.com/uploads/7/7/0/8/77084287/16_2014_kramell_et_al._qi_348_214-223-2.pdf",
+        "id": "extra-1",
+        "evidenceType": "成衣与鞋履实物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.658333,
+          42.808333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "帕拉卡斯WK12-382葬包的第7号刺绣披衣",
+        "date": "公元前344–61年（与第7号披衣关联的绿色绣线样本校正年代）",
+        "place": "秘鲁帕拉卡斯半岛，Wari Kayan 墓地，WK12-382号葬包",
+        "region": "南美洲",
+        "role": "出土地；墓地与葬包编号均有记录",
+        "who": "该披衣在墓葬包裹中使用；生前穿用者未知",
+        "evidence": "研究者鉴别出披衣的红橙色底布及含绿、红、黄、紫褐色线的流苏。表4、表5把绿色绣线样本3P207对应到第7号披衣；该样本校正年代完整位于公元前。",
+        "show": "并列披衣、流苏和采样点三个观察尺度。时间线标注绿色绣线的测年范围，另附葬包编号便于追索。",
+        "limit": "测的是与该披衣对应的松散纱线。纤维生长、披衣制成、入葬是不同事件；生前穿法无直接记录。原纬线样本过小且疑受污染，研究者另取样复测。",
+        "url": "https://www.mdpi.com/2571-9408/8/10/398",
+        "source": "J. Williams 等，Heritage 8（2025），398，§2.1、表4–6及放射性碳年代分析。",
+        "precision": "已核到墓地名称及葬包编号，未核到该墓地的权威经纬度。",
+        "id": "extra-2",
+        "evidenceType": "成衣与鞋履实物"
+      },
+      "geometry": null
+    }
+  ]
+}

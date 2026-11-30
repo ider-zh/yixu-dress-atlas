@@ -1,0 +1,42 @@
+{
+  "id": "japan-momoyama-odawara-dobuku",
+  "title": "桃山桐纹与并列箭羽纹的辻花染胴服",
+  "yearRange": [
+    1573,
+    1600
+  ],
+  "when": "16世纪后半（桃山断代，传承与1590年有关）",
+  "region": "东亚",
+  "indexPlace": "日本 · 神奈川小田原",
+  "place": "神奈川小田原（传说中的赠衣地点，织染地点未详）",
+  "group": [
+    "男性"
+  ],
+  "japanPeriod": "安土桃山",
+  "evidenceType": "馆藏传世织染外衣",
+  "short": "胴服上部为紫地白桐纹，中部在白色地上散布紫绿桐纹，深色下摆并列一排浅色箭羽。",
+  "background": "胴服是后来羽织的前身，也见于战国末期的武家装束。京都国立博物馆藏这一件曾由南部家传承，家族传统将它与1590年小田原的赠衣联系起来。衣身以辻花染的绞扎技法分出肩、中段与下摆三块，穿在身上时图案的分区仍清楚。",
+  "caveat": "馆方定为桃山时期16世纪。1590年为传承叙事中的事件年代，非衣物制造年。复原着重展示保存服装的背部纹样，内层搭配属于演示。",
+  "sources": [
+    [
+      "京都国立博物馆 · 桐矢襖文样胴服 IK430",
+      "https://www.kyohaku.go.jp/eng/collection/meihin/senshoku/item02/"
+    ],
+    [
+      "日本国立文化财机构 · 白桐与箭篱纹辻花染胴服",
+      "https://emuseum.nich.go.jp/detail?content_base_id=101138&content_part_id=0&content_pict_id=0&langId=zh&webView="
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1573,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "胴服与辻花染",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "日本",
+  "japanRegion": "关东"
+}

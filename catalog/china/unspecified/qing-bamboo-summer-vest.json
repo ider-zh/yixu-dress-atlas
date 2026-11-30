@@ -1,0 +1,43 @@
+{
+  "id": "qing-bamboo-summer-vest",
+  "title": "清代用细竹管串成的网眼消夏背心",
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪（馆方断代）",
+  "region": "东亚",
+  "indexPlace": "中国 · 制作地未详",
+  "place": "中国（馆方归属，具体产地未载）；馆方指出同类衣物见于湿热的中国南方",
+  "group": [
+    "未限定"
+  ],
+  "dynasty": "清",
+  "chinaRegion": "地点未详",
+  "evidenceType": "馆藏竹管网衣",
+  "short": "约 3490 段细竹管由棉线穿连，组成菱形和六角形网眼。无袖宽身，边缘用平纹棉布收口。",
+  "background": "这种消夏背心穿在外衣里面，网眼有利于空气流通，也能减少外衣贴身沾汗。馆方提到，16 世纪江南文献已记载官员穿用来自江苏的竹衣，现存这件则编为 19 世纪。",
+  "caveat": "江南文献说明同类竹衣的生产和使用背景，这件馆藏的确切产地、穿用者和配套外衣未详。复原让网眼可见，内搭与手持外衣属于示意。",
+  "sources": [
+    [
+      "克利夫兰艺术博物馆 · Sleeveless garment，1915.410",
+      "https://www.clevelandart.org/art/1915.410"
+    ],
+    [
+      "克利夫兰艺术博物馆 · 开放图像与藏品记录",
+      "https://openaccess-api.clevelandart.org/api/artworks/1915.410"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1800,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "结构",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/qing-bamboo-summer-vest-reference.webp",
+  "caption": "克利夫兰艺术博物馆藏 1915.410。馆方开放图像（CC0）。 站内参考图已缩放并转为 WebP。",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

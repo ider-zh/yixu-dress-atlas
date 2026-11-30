@@ -1,0 +1,42 @@
+{
+  "id": "jp-meiji-tsugaru-east-kogin-overgarment",
+  "title": "明治时期青森津轻苎麻刺绣外衣",
+  "japanPeriod": "明治",
+  "japanRegion": "东北",
+  "yearRange": [
+    1868,
+    1899
+  ],
+  "when": "19 世纪末（明治时期，馆方断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 青森县津轻半岛",
+  "place": "日本青森县津轻半岛（馆方著录的制作地）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "斯宾塞艺术博物馆藏苎麻刺绣外衣实物，1993.0009",
+  "short": "靛蓝苎麻短衣以白棉线密绣肩背和前胸。连续的菱格套住蓝色雪花状小纹，袖子和下半身保留深靛色。",
+  "background": "津轻刺绣沿织物纱线计数落针。斯宾塞艺术博物馆指出，本件连续大菱格与岩木川以东一带的针法风格相符，菱格内的雪花状小纹体现制作者的选择。绣片可以拆下，缝到新的外衣上继续使用。青森县立乡土馆还介绍了当地农户以刺绣加固麻布、改善保暖的做法。",
+  "caveat": "馆方将制作地著录到津轻半岛，岩木川以东是对纹样风格的判断。制作者、原穿着者和使用场合未详。内搭和鞋履为复原示意。",
+  "sources": [
+    [
+      "斯宾塞艺术博物馆 · kogin overgarment，1993.0009",
+      "https://spencerart.ku.edu/art/collections-online/object/18138"
+    ],
+    [
+      "青森县立乡土馆 · 津轻刺绣衣及地方工艺背景",
+      "https://www.kyodokan.com/masterworks_detail/2/130"
+    ]
+  ],
+  "caption": null,
+  "date": 1868,
+  "era": "近现代",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "津轻数纱刺绣（こぎん刺し）",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "country": "日本"
+}

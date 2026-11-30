@@ -1,0 +1,46 @@
+{
+  "id": "japan-kamakura-ippen-blue-travel-clothes",
+  "title": "《一遍圣绘》行旅群像中的蓝短衣与束腰",
+  "yearRange": [
+    1299,
+    1299
+  ],
+  "when": "1299年（正安元年，全卷奥书纪年）",
+  "region": "东亚",
+  "indexPlace": "日本 · 近江至京都",
+  "place": "日本近江至京都一带（卷七所叙行旅区段，局部场面具体地点未详）",
+  "group": [
+    "男性"
+  ],
+  "japanPeriod": "镰仓",
+  "evidenceType": "同期人物绘卷",
+  "short": "舆旁的男子俯身迈步，蓝色交叠短衣在胸口露出浅色内缘，腰间收束，下着近膝短裤，脚部未见鞋履。",
+  "background": "1299年完成的《一遍圣绘》以山水、街巷和寺院为背景，记录时宗开祖一遍的巡游和传播。卷七描绘他经过尾张、美浓、近江，进入京都。画面左侧的出行人群呈现出便于迈步的短衣、束腰与短裤，与卷中僧侣及乘舆者的形象形成对照。",
+  "caveat": "1299年为画卷完成纪年。所选人物来自博物馆藏卷七的局部图，个人身份、具体场面地点和布料未见明确著录。",
+  "sources": [
+    [
+      "东京国立博物馆 · 一遍圣绘卷七，A-10944（所用局部图）",
+      "https://www.tnm.jp/modules/r_collection/index.php?colid=A10944&controller=dtl"
+    ],
+    [
+      "东京国立博物馆 · 卷七所叙行程",
+      "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8406"
+    ],
+    [
+      "日本文化厅 · 文化财指定与1299年纪年",
+      "https://kunishitei.bunka.go.jp/bsys/maindetails/201/32"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1299,
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "短衣",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "日本",
+  "japanRegion": "近畿"
+}

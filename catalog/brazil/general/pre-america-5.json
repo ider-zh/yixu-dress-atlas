@@ -1,0 +1,41 @@
+{
+  "id": "pre-america-5",
+  "era": "工业革命前",
+  "when": "1641年",
+  "date": 1641,
+  "title": "埃克豪特画中的图皮女性的裙装与束发",
+  "region": "美洲",
+  "place": "荷属巴西；馆方未为画中人物指定城镇",
+  "group": [
+    "女性"
+  ],
+  "short": "一位抱着孩子的女性身着裙装，额前发短，背后两条长辫用带子缠束。丹麦国家博物馆将裙料辨为欧洲织物。",
+  "body": "殖民时期 · 荷属巴西 · N.38.a4（图档 FOR-20212）",
+  "caveat": "这幅画属于为殖民当局描绘当地人群与物产的组画。服饰细节支持解读画中人物，不能推广为全体图皮女性的衣着。",
+  "tags": [
+    "同期油画",
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "sources": [
+    [
+      "丹麦国家博物馆",
+      "https://samlinger.natmus.dk/for/asset/20212"
+    ],
+    [
+      "证据参考原图",
+      "https://samlinger.natmus.dk/for/asset/20212.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-america-5-reference.webp",
+  "caption": "馆方标注 CC BY-SA 4.0。署名 Albert Eckhout（原画），John Lee（摄影），National Museum of Denmark；许可 https://creativecommons.org/licenses/by-sa/4.0/ 。 本图经等比缩放与 WebP 转码，沿用 CC BY-SA 4.0。",
+  "material": "殖民时期 · 荷属巴西",
+  "evidenceType": "同期油画",
+  "yearRange": [
+    1641,
+    1641
+  ],
+  "country": "巴西",
+  "referenceKind": "证据参考图"
+}

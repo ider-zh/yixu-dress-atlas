@@ -1,0 +1,46 @@
+{
+  "id": "cn-qin-kneeling-archer-robe",
+  "title": "秦陵二号坑跪射俑的战袍、扎甲与鞋履",
+  "yearRange": [
+    -221,
+    -206
+  ],
+  "when": "约公元前221–前206年（秦代断代）",
+  "region": "东亚",
+  "indexPlace": "中国陕西 · 西安临潼",
+  "place": "中国陕西西安临潼秦始皇陵兵马俑二号坑东端（出土地）",
+  "group": [
+    "男性"
+  ],
+  "dynasty": "秦",
+  "evidenceType": "同期立体人物图像",
+  "short": "跪射武士外披由小甲片组成的甲衣，内着战袍，头髻偏向右上方。跪姿使翻起的鞋底及其细密刻画可见。",
+  "background": "这类武士俑来自秦始皇陵兵马俑二号坑东端的弩兵阵。陶工将战袍、甲片、发髻和鞋底刻在同一件人像上。跪姿露出通常被脚遮住的鞋底，为观察秦代军士鞋履提供了少见的角度。",
+  "caveat": "依据同类陶俑复原衣着层次。甲片和鞋履的材质、配色、服装背面以及穿者个体身份无法由这张照片确定。",
+  "sources": [
+    [
+      "秦始皇帝陵博物院 · 秦跪射俑",
+      "https://www.bmy.com.cn/impor_collections/438.html"
+    ],
+    [
+      "Difference engine · 二号坑跪射俑照片，CC BY-SA 4.0",
+      "https://commons.wikimedia.org/wiki/File:Kneeling_archer_of_the_Terracotta_Army.jpg"
+    ],
+    [
+      "实物照片许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "era": "公元前证据",
+  "date": -221,
+  "evidence": true,
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/cn-qin-kneeling-archer-robe-reference.webp",
+  "caption": "秦兵马俑二号坑出土跪射俑，Difference engine 摄，CC BY-SA 4.0。 站内参考图已缩放并转为 WebP。",
+  "chinaRegion": "西北",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

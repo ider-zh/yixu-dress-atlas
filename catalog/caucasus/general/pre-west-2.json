@@ -1,0 +1,41 @@
+{
+  "id": "pre-west-2",
+  "era": "工业革命前",
+  "when": "约7–9世纪",
+  "date": 600,
+  "title": "阿兰人的亚麻骑装长袍与后开衩",
+  "region": "南亚、西亚与高加索",
+  "place": "高加索，阿兰文化地域",
+  "group": [
+    "未限定"
+  ],
+  "short": "平纹亚麻袍身内外边缘缀大纹丝带，袍内残存皮毛。后摆两道开衩适合骑乘。",
+  "body": "阿兰文化 · 1996.78.1",
+  "caveat": "原袍仅部分保存。丝边可辨连珠圆纹、动物和花形，馆藏图的完整轮廓包含整理展示。",
+  "tags": [
+    "服装残存实物 ",
+    "考古与馆藏证据",
+    "出土衣物"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/327518"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/327518/711717/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-west-2-reference.webp",
+  "caption": "馆方藏品页主图标注 Public Domain（开放获取）",
+  "material": "阿兰文化",
+  "evidenceType": "服装残存实物 · 整理展示",
+  "yearRange": [
+    600,
+    899
+  ],
+  "country": "高加索",
+  "referenceKind": "证据参考图"
+}

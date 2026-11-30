@@ -1,0 +1,34 @@
+{
+  "id": "kanga",
+  "title": "Kanga 围裹布的边框与中央纹样",
+  "era": "近现代",
+  "when": "1876–1886 年 · 学者研究区间",
+  "date": 1876,
+  "region": "东非",
+  "place": "斯瓦希里海岸 · 设计交流区域",
+  "group": [
+    "女性"
+  ],
+  "tags": [
+    "围裹",
+    "图案",
+    "结构"
+  ],
+  "caption": "边框、中央纹样与文字区域的构图示意",
+  "short": "一块长方形围布，留下了印度洋沿岸设计交流的线索。",
+  "body": "服饰史研究者 MacKenzie Moon Ryan 将这十年视为典型 kanga 构图形成的重要时期，讨论东非女性印布的图形、印尼蜡染纹样、欧洲印花方巾式边框及文字如何汇入设计。2002 年一件在坦桑尼亚制作的实物还用地图、丝带和文字传达青年防艾主题。",
+  "caveat": "这里采用学者提出的断代。2002 年实例的制作国与早期设计交流的海岸区域分别记录。",
+  "sources": [
+    [
+      "MacKenzie Moon Ryan · Textile History",
+      "https://doi.org/10.1080/00404969.2017.1294815"
+    ],
+    [
+      "大英博物馆 · 2002 年馆藏作品",
+      "https://artsandculture.google.com/asset/printed-cloth-kanga/WAFgpiwU0pl32w?hl=en"
+    ]
+  ],
+  "country": "斯瓦希里海岸",
+  "reference": "images/kanga-reference.webp",
+  "referenceKind": "结构示意"
+}

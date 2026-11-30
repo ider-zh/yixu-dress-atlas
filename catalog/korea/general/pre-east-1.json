@@ -1,0 +1,40 @@
+{
+  "id": "pre-east-1",
+  "era": "工业革命前",
+  "when": "5世纪后半叶",
+  "date": 451,
+  "title": "新罗皇南大冢北坟的金腰带与垂饰",
+  "region": "东亚与东南亚",
+  "place": "庆州，皇南大冢北坟（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "short": "120厘米长的腰带组合将连续的方形金牌排成横带，从带下悬出长短不一的金饰。观者可沿着横向的带身追踪每个垂饰如何连接。",
+  "body": "新罗 · 韩国国宝第192号",
+  "caveat": "该件来自高等级墓葬。馆方解释为王权象征，墓主确切姓名仍有不同意见。",
+  "tags": [
+    "出土实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "韩国国立中央博物馆专题、国立庆州博物馆藏；展览图录《Silla: Korea’s Golden Kingdom》图版13断代",
+      "https://www.museum.go.kr/ENG/contents/E0401000000.do?relicRecommendId=519714&schM=view"
+    ],
+    [
+      "证据参考原图",
+      "https://upload.wikimedia.org/wikipedia/commons/4/43/Gold_Waist_Belt_from_the_North_Mound_of_Hwangnamdaechong_Tomb.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-east-1-reference.webp",
+  "caption": "照片：韩国国立中央博物馆（National Museum of Korea），2013年；经 Wikimedia Commons 取得，依韩国政府开放许可 KOGL Type 1（署名）使用。已缩放并转为 WebP。许可与原图：https://commons.wikimedia.org/wiki/File:Gold_Waist_Belt_from_the_North_Mound_of_Hwangnamdaechong_Tomb.jpg",
+  "material": "新罗",
+  "evidenceType": "出土实物·腰带",
+  "yearRange": [
+    451,
+    500
+  ],
+  "country": "韩国",
+  "referenceKind": "证据参考图"
+}

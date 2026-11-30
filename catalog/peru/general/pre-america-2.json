@@ -1,0 +1,40 @@
+{
+  "id": "pre-america-2",
+  "era": "工业革命前",
+  "when": "约8世纪中叶至9世纪中叶",
+  "date": 750,
+  "title": "瓦里扎染罩衫",
+  "region": "美洲",
+  "place": "今秘鲁，瓦里文化区；馆方未定制作城镇",
+  "group": [
+    "未限定"
+  ],
+  "short": "用骆驼科动物毛纤维织成罩衫。制作时把局部布料扎紧后入染，被遮住的部分保持浅色，展开后显出空心菱形或环形纹。",
+  "body": "前哥伦布时期 · 瓦里 · 1980.564.2",
+  "caveat": "年代是馆方约数；瓦里遗址的首都位置不能代替这件衣物的制作地，穿着者身份亦未记录。",
+  "tags": [
+    "服装实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "纽约大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/314354"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/314354/680111/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-america-2-reference.webp",
+  "caption": "藏品页将主图标为 Public Domain；馆方 Open Access 开放使用（https://www.metmuseum.org/about-the-met/policies-and-documents/open-access）。",
+  "material": "前哥伦布时期 · 瓦里",
+  "evidenceType": "服装实物",
+  "yearRange": [
+    750,
+    850
+  ],
+  "country": "秘鲁",
+  "referenceKind": "证据参考图"
+}

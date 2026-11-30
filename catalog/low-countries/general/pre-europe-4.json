@@ -1,0 +1,41 @@
+{
+  "id": "pre-europe-4",
+  "era": "工业革命前",
+  "when": "1565年",
+  "date": 1565,
+  "title": "《收割者》里的田间穿着",
+  "region": "欧洲",
+  "place": "安特卫普 · 作品委托关系；画中农田地点未定",
+  "group": [
+    "未限定"
+  ],
+  "short": "老彼得·勃鲁盖尔画下割麦者和在树下用餐的人。画面左侧的劳动者穿浅色上衣、深色下装；树下人物另有宽檐帽与围裙，可在同一场景内比较。",
+  "body": "北方文艺复兴 · 19.164",
+  "caveat": "这幅油画属于安特卫普商人委托的季节组画。颜色与组合来自画面，服装纤维及每个人的真实身份无法据此确定。",
+  "tags": [
+    "同时代绘画",
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "sources": [
+    [
+      "纽约大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/435809"
+    ],
+    [
+      "证据参考原图",
+      "https://images.metmuseum.org/CRDImages/ep/web-large/DP119115.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-europe-4-reference.webp",
+  "caption": "公有领域 · The Met Open Access (CC0)",
+  "material": "北方文艺复兴",
+  "evidenceType": "同时代绘画",
+  "yearRange": [
+    1565,
+    1565
+  ],
+  "country": "低地地区",
+  "referenceKind": "证据参考图"
+}

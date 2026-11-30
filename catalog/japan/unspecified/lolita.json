@@ -1,0 +1,32 @@
+{
+  "id": "lolita",
+  "japanPeriod": "平成",
+  "title": "洛丽塔时尚的褶边与轮廓",
+  "era": "近现代",
+  "when": "1990 年代 · 日本街头风格",
+  "date": 1990,
+  "region": "东亚",
+  "place": "日本 · 有记载的流行地区",
+  "group": [
+    "未限定"
+  ],
+  "tags": [
+    "风格",
+    "裙装",
+    "结构"
+  ],
+  "caption": "衣绪原创设计示意 · 褶边、头饰与裙装",
+  "short": "从裙装的褶边看到完整造型，再理解风格与穿着社群的关系。",
+  "body": "V&A 在日本街头风格的语境中介绍洛丽塔时尚，列举甜系、朋克、哥特等分支，以及褶边、头饰等常见元素。其馆藏示例还包括一件 2011 年设计的日本服饰。",
+  "caveat": "图为说明搭配结构的原创设计。页面列出的特征在不同分支和穿着者之间会有变化。",
+  "sources": [
+    [
+      "V&A · Lolita fashion: Japanese street style",
+      "https://www.vam.ac.uk/articles/lolita-fashion-japanese-street-style"
+    ]
+  ],
+  "country": "日本",
+  "japanRegion": "地点未详",
+  "reference": "images/lolita-reference.webp",
+  "referenceKind": "结构示意"
+}

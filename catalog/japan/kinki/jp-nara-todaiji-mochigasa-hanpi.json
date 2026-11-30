@@ -1,0 +1,42 @@
+{
+  "id": "jp-nara-todaiji-mochigasa-hanpi",
+  "title": "东大寺大佛开眼会的持笠舞半臂",
+  "yearRange": [
+    752,
+    752
+  ],
+  "when": "公元 752 年（东大寺大佛开眼会穿用记录）",
+  "region": "东亚",
+  "indexPlace": "日本 · 奈良东大寺",
+  "place": "日本奈良县奈良市东大寺（穿用场合所在地）；正仓院（收藏地）",
+  "group": [
+    "未限定"
+  ],
+  "japanPeriod": "奈良",
+  "evidenceType": "正仓院传世舞乐服实物",
+  "short": "短袖胴衣外用绯红平绢，内衬白绢。腰下接淡蓝色花纹褶襕，同料束带可系在腰侧。",
+  "background": "奈良东大寺于 752 年为大佛举行开眼会，舞乐是典礼的一部分。正仓院保存的这件半臂用于唐散乐的持笠角色。它以绯红平绢配淡缥色花纹襕，襕用夹缬染色，即夹住织物的局部以形成花纹。典礼记录为这件衣物提供了难得的明确穿用年份。",
+  "caveat": "752 年指典礼穿用时间，衣服何时织制、原穿用者性别及姓名未详。现存色泽与新制时可能有别。图中内搭、裤装和鞋履为复原推定。",
+  "sources": [
+    [
+      "日本宫内厅正仓院 · 南仓 121，持笠半臂第八号其一",
+      "https://shosoin.kunaicho.go.jp/treasures?id=0000014898"
+    ],
+    [
+      "日本宫内厅正仓院 · 原件著录与舞乐穿用说明",
+      "https://shosoin.kunaicho.go.jp/api/treasures/0000014898?language=ja-JP"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 752,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "绯红短袖半臂",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "日本",
+  "japanRegion": "近畿"
+}

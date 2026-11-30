@@ -1,0 +1,36 @@
+{
+  "id": "pre-pacific-4",
+  "era": "工业革命前",
+  "when": "1643 年 1 月，远航观察图绘制",
+  "date": 1643,
+  "title": "汤加塔布岛的腰围与颈饰",
+  "region": "大洋洲",
+  "place": "汤加塔布岛（Tongatapu），航海日志所描绘地点",
+  "group": [
+    "未限定"
+  ],
+  "short": "Isaac Gilsemans 在 Tasman 航海日志中用 N 标识当地人的服装与坐立姿态。两位站立人物的腰部围物垂至大腿，两个坐姿人物展示穿着后的下摆；画中可辨不同形态的颈饰。",
+  "body": "17 世纪 · 1.11.01.01, inv. nr. 121, p. 94–95，图中 N 区",
+  "caveat": "地图标记的是观察地。原画可支持衣物位置和外形；纤维、编织方法与日常使用频率不能仅从笔触确认。",
+  "tags": [
+    "同期航海日志图绘",
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "sources": [
+    [
+      "荷兰国家档案馆；Atlas of Mutual Heritage 编目",
+      "https://www.atlasofmutualheritage.nl/page/10735/drawing-of-the-dutch-visit-to-tongatapu"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "藏品页提供大图并要求向荷兰国家档案馆核对复用条件。",
+  "material": "17 世纪",
+  "evidenceType": "同期航海日志图绘",
+  "yearRange": [
+    1643,
+    1643
+  ],
+  "country": "汤加"
+}

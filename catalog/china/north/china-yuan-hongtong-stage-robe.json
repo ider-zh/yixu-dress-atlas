@@ -1,0 +1,47 @@
+{
+  "id": "china-yuan-hongtong-stage-robe",
+  "title": "洪洞水神庙元杂剧壁画里的花边戏袍",
+  "yearRange": [
+    1324,
+    1324
+  ],
+  "when": "1324年（元泰定元年，壁画题记）",
+  "region": "东亚与东南亚",
+  "indexPlace": "中国 · 山西洪洞",
+  "place": "山西洪洞广胜寺水神庙明应王殿南壁东侧（原壁画所在地）",
+  "group": [
+    "未限定"
+  ],
+  "dynasty": "元",
+  "chinaRegion": "华北",
+  "evidenceType": "同期纪年寺观壁画",
+  "short": "前排右侧角色着宽袖浅色戏袍，袖口、前缘与下摆饰深底花边，束带垂在袍前，下配靴。",
+  "background": "明应王殿南壁画有成队艺人在帷幕后登台，横额写着“大行散乐忠都秀在此作场”。壁画将表演服、道具与舞台画在一起。把前排花边戏袍与后排较素净的人物衣着并看，可以辨认舞台上借服饰突出角色的方式。",
+  "caveat": "复原选取前排偏右有胡须的角色。人物角色名和演员本人身份未能确定，壁画也不能直接说明原有织物、装饰工艺及色泽。",
+  "sources": [
+    [
+      "上海博物馆 · 洪洞广胜寺水神庙壁画年款与场景",
+      "https://www.shanghaimuseum.net/mu/asset2/20180316100826831/xzsx.html"
+    ],
+    [
+      "中央美术学院 · 古代民间神祠壁画中的人神互动",
+      "https://cafa.com.cn/cn/figures/article/details/815802"
+    ],
+    [
+      "维基共享资源 · 元杂剧壁画公有领域图像",
+      "https://commons.wikimedia.org/wiki/File:Theatre_actors,_Yuan_Dynasty.jpg"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1324,
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "图像史料",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/china-yuan-hongtong-stage-robe-reference.webp",
+  "caption": "山西洪洞广胜寺水神庙元杂剧壁画局部。图源维基共享资源，公有领域。 站内参考图已缩放并转为 WebP。",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

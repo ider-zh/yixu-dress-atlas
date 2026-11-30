@@ -1,0 +1,41 @@
+{
+  "id": "pre-africa-5",
+  "era": "工业革命前",
+  "when": "目录约1700–1730年；馆方指出原画可能不晚于1713年",
+  "date": 1700,
+  "title": "开普科伊科伊女性的肩披与绑腿",
+  "region": "非洲",
+  "place": "开普地区（画中描绘地，具体地点未知）",
+  "group": [
+    "女性"
+  ],
+  "short": "这张风暴场景图可对读肩部羊皮披衣 kaross、腰围、尖帽和干生皮绑腿。资料将图像与稍后写在图上的荷兰语笔记分开记录。",
+  "body": "近代早期·开普地区 · INIL 6255；WDL 11263",
+  "caveat": "绘者身份不详，作品出自欧洲来访者的观察。馆方认为图上文字在1730年以后添加；图像断代与题记年代须分别理解。",
+  "tags": [
+    "同期现场绘画",
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "sources": [
+    [
+      "南非国家图书馆；美国国会图书馆世界数字图书馆项目",
+      "https://www.loc.gov/item/2021670542/"
+    ],
+    [
+      "证据参考原图",
+      "https://upload.wikimedia.org/wikipedia/commons/f/ff/Khoikhoi_in_a_Storm_WDL11263.png"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-africa-5-reference.webp",
+  "caption": "Wikimedia Commons 忠实二维复制品页面列为 Public Domain Mark；原件藏南非国家图书馆。",
+  "material": "近代早期·开普地区",
+  "evidenceType": "同期现场绘画",
+  "yearRange": [
+    1700,
+    1730
+  ],
+  "country": "南非",
+  "referenceKind": "证据参考图"
+}

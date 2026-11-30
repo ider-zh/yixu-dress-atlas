@@ -1,0 +1,40 @@
+{
+  "id": "pre-west-4",
+  "era": "工业革命前",
+  "when": "16世纪中叶",
+  "date": 1530,
+  "title": "奥斯曼礼服的孔雀羽纹袍背",
+  "region": "南亚、西亚与高加索",
+  "place": "归属土耳其，可能为伊斯坦布尔",
+  "group": [
+    "未限定"
+  ],
+  "short": "礼仪长袍背片以丝和金属包缠线织成；大型孔雀羽纹构图占据后背。馆方将此类衣服与苏丹或高级官员联系。",
+  "body": "奥斯曼帝国 · 52.20.15",
+  "caveat": "实物为背片；具体穿用者、衣襟和袖型尚不能从这一件还原。起止年份用于索引。",
+  "tags": [
+    "服装残片实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/451095"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/451095/903030/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-west-4-reference.webp",
+  "caption": "馆方藏品页主图标注 Public Domain（开放获取）",
+  "material": "奥斯曼帝国",
+  "evidenceType": "服装残片实物",
+  "yearRange": [
+    1530,
+    1570
+  ],
+  "country": "土耳其",
+  "referenceKind": "证据参考图"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "qing-yunnan-wenshan-silver-jacket",
+  "title": "云南文山的壮族镶银圆摆女服",
+  "yearRange": [
+    1644,
+    1911
+  ],
+  "when": "清代（馆方分期，具体年代未详）",
+  "region": "东亚",
+  "indexPlace": "云南 · 文山",
+  "place": "云南文山（馆方著录的服饰地域）",
+  "group": [
+    "女性"
+  ],
+  "dynasty": "清",
+  "chinaRegion": "西南",
+  "evidenceType": "馆藏上衣与百褶裙实物",
+  "short": "深青色丝绸对襟衣配黑色百褶长裙。收口的袖端分别接蓝绸和绣花边，襟边及圆弧形下摆缀有银片、银泡。",
+  "background": "中央民族大学民族博物馆把这套女服著录为清代云南文山壮族服饰。轻薄绸面与金属饰片形成质地对比，银饰集中于对襟和圆摆，使上衣的结构在深色百褶裙上清晰可见。",
+  "caveat": "现有馆方资料只给出清代分期和文山地域，未说明具体年代、村落、穿着者身份或场合。",
+  "sources": [
+    [
+      "中央民族大学民族博物馆 · 南方民族传统服饰，镶银圆摆女服",
+      "https://bwg.muc.edu.cn/info/1021/1146.htm"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1644,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据",
+    "民族服饰"
+  ],
+  "reference": null,
+  "caption": null,
+  "frontier": true,
+  "country": "中国"
+}

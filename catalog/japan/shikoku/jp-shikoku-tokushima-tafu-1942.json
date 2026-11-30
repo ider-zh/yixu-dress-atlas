@@ -1,0 +1,42 @@
+{
+  "id": "jp-shikoku-tokushima-tafu-1942",
+  "title": "德岛木头 1942 年的太布山工上衣",
+  "japanPeriod": "昭和",
+  "japanRegion": "四国",
+  "yearRange": [
+    1942,
+    1942
+  ],
+  "when": "1942 年（东京文化财研究所著录）",
+  "region": "东亚",
+  "indexPlace": "日本 · 德岛县那贺町木头",
+  "place": "日本四国德岛县那贺町木头地区（太布制作传承及山间劳动穿用语境）",
+  "group": [
+    "劳动者"
+  ],
+  "evidenceType": "德岛县立博物馆藏太布山工上衣实物",
+  "short": "灰米色粗布裁成开襟上衣，蓝灰宽布条从后领沿左右前襟一直包到下摆。袖口保留磨损痕迹。",
+  "background": "德岛县那贺町木头的太布以植物韧皮纤维织成。当地做法常把楮树内皮洗净晾干，再撕成细条并接成长线，织成坚韧而粗厚的布。东京文化财研究所将这件衣服记为 1942 年制。据馆方所载传述，战时难以买到成匹棉布，人们拿原有的太布重新裁成山间作业上衣。",
+  "caveat": "1942 年见于研究所原件图注。使用旧料及山工用途来自传述，具体穿用者未知。照片展示传世状态，复原保留用料、剪裁及包边，裤装与鞋履为搭配示意。",
+  "sources": [
+    [
+      "东京文化财研究所 · 德岛木头太布传统与 1942 年上衣原件，照片 5、6",
+      "https://www.tobunken.go.jp/ich/research/mingu/alacarte/tafu/"
+    ],
+    [
+      "德岛县立博物馆 · 那贺町木头的太布传承和服装用途",
+      "https://museum.bunmori.tokushima.jp/museum_documents/museumnews/mnews129/129_2-3_cc.html"
+    ]
+  ],
+  "caption": null,
+  "date": 1942,
+  "era": "近现代",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "太布开襟上衣",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "country": "日本"
+}

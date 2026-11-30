@@ -1,0 +1,48 @@
+{
+  "id": "china-dali-zhang-shengwen-king",
+  "title": "张胜温梵像卷中大理国王的高冠与团纹礼袍",
+  "yearRange": [
+    1173,
+    1176
+  ],
+  "when": "1173–1176年（国立故宫博物院采用的画卷断代）",
+  "region": "东亚与东南亚",
+  "indexPlace": "中国 · 云南大理",
+  "place": "云南大理国宫廷（画中礼佛的文化语境，作画具体地点未详）",
+  "group": [
+    "男性"
+  ],
+  "dynasty": "大理",
+  "chinaRegion": "西南",
+  "evidenceType": "传世大理国绘画",
+  "short": "卷首国王头戴高冠，身着满布团纹的赭金长袍，宽袖垂下，衣上还露出狭长的红色饰带。",
+  "background": "画师张胜温在大理国利贞皇帝段智兴在位时活动。卷首绘国王礼佛与随从，随后进入众多佛教人物的画面。左侧高冠、贴金与密集团纹让国王在礼佛队列中易于辨认，也提供了观察大理国宫廷如何以衣冠表现身份的材料。",
+  "caveat": "1173–1176年为馆方在相关藏品说明中采用的断代。此处依据礼佛图绘出的外观作复原，具体礼制名称、实物织法和原冠内部构造未明。",
+  "sources": [
+    [
+      "国立故宫博物院 · 宋时大理国描工张胜温画梵像卷",
+      "https://digitalarchive.npm.gov.tw/Collection/Detail/14458?dep=P"
+    ],
+    [
+      "国立故宫博物院 · 相关大理造像说明与《梵像卷》断代",
+      "https://digitalarchive.npm.gov.tw/Collection/Detail/111?dep=U"
+    ],
+    [
+      "馆方中阶图像许可 CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1173,
+  "evidence": true,
+  "frontier": true,
+  "tags": [
+    "历史图画",
+    "图像史料",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/china-dali-zhang-shengwen-king-reference.webp",
+  "caption": "宋時大理國描工張勝溫畫梵像　卷。國立故宮博物院，臺北，CC BY 4.0 @ www.npm.gov.tw。站内图像经缩放转码。 站内参考图已缩放并转为 WebP。",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

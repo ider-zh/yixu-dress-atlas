@@ -1,0 +1,40 @@
+{
+  "id": "pre-west-5",
+  "era": "工业革命前",
+  "when": "17世纪",
+  "date": 1600,
+  "title": "德干地区的罂粟花纹男子 Jama 长袍",
+  "region": "南亚、西亚与高加索",
+  "place": "德干，可能为布尔汉普尔或海得拉巴",
+  "group": [
+    "男性"
+  ],
+  "short": "棉地绘花并贴金箔，腰下裙摆展开；馆方用沙贾汗画像中的同类侧系长袍作穿法对照。",
+  "body": "莫卧儿时代的德干 · 29.135",
+  "caveat": "馆方列有两个可能制作地。画像用作同类物比较，本件穿用者未定。",
+  "tags": [
+    "服装实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/448247"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/448247/894439/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-west-5-reference.webp",
+  "caption": "馆方藏品页主图标注 Public Domain（开放获取）",
+  "material": "莫卧儿时代的德干",
+  "evidenceType": "服装实物",
+  "yearRange": [
+    1600,
+    1699
+  ],
+  "country": "印度",
+  "referenceKind": "证据参考图"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "qing-guangdong-palm-fibre-rain-cape",
+  "title": "广东乡村用棕榈叶鞘缝成的蓑衣",
+  "yearRange": [
+    1855,
+    1865
+  ],
+  "when": "约 1860 年（馆方估年）",
+  "region": "东亚",
+  "indexPlace": "中国 · 广东",
+  "place": "广东乡村（馆方依据形制归属）；澳大利亚维多利亚州斯米顿（馆方记录的使用地）",
+  "group": [
+    "男性",
+    "女性"
+  ],
+  "dynasty": "清",
+  "chinaRegion": "华南",
+  "evidenceType": "馆藏棕纤维雨具实物",
+  "short": "厚实的棕榈叶鞘叠缝成宽披肩，硬领用绳系合。下层只在后背与披肩相连，前面以棕绳固定，两臂仍能从披肩下活动。",
+  "background": "维多利亚博物馆把这种棕蓑衣归到广东乡村，记录了农民、渔民和挑夫男女均可穿用。缝制时把棕榈叶鞘层层叠起，用横向棕绳固定，宽而硬挺的披肩向外伸出，把雨水引离身体。馆方推测这件蓑衣随淘金潮时期的华人迁徙来到澳大利亚，随后保存在维多利亚州斯米顿的一个家庭中。",
+  "caveat": "约 1860 年为馆方正式估年。1855–1865 年是时间索引使用的近似窗口。广东为服式归属，确切制作村落、穿用人和迁移路线未见档案。",
+  "sources": [
+    [
+      "维多利亚博物馆 · 蓑衣原件 SH 900661 与原图授权",
+      "https://collections.museumsvictoria.com.au/items/261004"
+    ],
+    [
+      "维多利亚博物馆 · 蓑衣、斗笠与竹篮的来源研究",
+      "https://collections.museumsvictoria.com.au/articles/13682"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1855,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "披肩式蓑衣",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/qing-guangdong-palm-fibre-rain-cape-reference.webp",
+  "caption": "清代广东棕蓑衣，维多利亚博物馆 SH 900661。摄影 Taryn Ellis，维多利亚博物馆，CC BY 4.0。 站内参考图已缩放并转为 WebP。",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

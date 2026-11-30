@@ -1,0 +1,31 @@
+{
+  "id": "egypt-tunic",
+  "title": "一块亚麻布做成的童装",
+  "era": "古埃及",
+  "when": "约公元前 1473–1458 年",
+  "date": -1473,
+  "region": "北非",
+  "place": "埃及卢克索 · 出土地",
+  "group": [
+    "儿童"
+  ],
+  "tags": [
+    "亚麻",
+    "结构",
+    "罩衫",
+    "出土衣物"
+  ],
+  "caption": "童装裁制示意 · 依据 E18285 的馆藏说明",
+  "short": "对折、开领、侧缝。肩头垂下的布自然形成短袖。",
+  "body": "芝加哥大学收藏的 E18285 号亚麻罩衫出土于卢克索。制作者把布对折，部分缝合两侧，留下手臂开口，并剪出钥匙孔形领口。穿上时，肩部垂下的布形成短袖。",
+  "caveat": "馆方据尺寸识别为童装，未确定穿用者性别。示意图仅解释结构。",
+  "sources": [
+    [
+      "芝加哥大学馆藏图册 · 印刷页 94，E18285",
+      "https://isac-idb-static.uchicago.edu/multimedia/326167/MISC_100museumhighlights.pdf#page=94"
+    ]
+  ],
+  "country": "埃及",
+  "reference": "images/egypt-tunic-reference.webp",
+  "referenceKind": "结构示意"
+}

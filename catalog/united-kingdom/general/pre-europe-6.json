@@ -1,0 +1,40 @@
+{
+  "id": "pre-europe-6",
+  "era": "工业革命前",
+  "when": "1735–1740年",
+  "date": 1735,
+  "title": "宽松T形的男式居家袍",
+  "region": "欧洲",
+  "place": "英国 · 馆藏文化归属",
+  "group": [
+    "男性"
+  ],
+  "short": "这件丝质 banyan 以宽松的T形裁剪构成，和馆方所述同期窄背、紧袖、贴身的男式正式服装形成可见对照。",
+  "body": "18世纪前中期 · 1981.208.2",
+  "caveat": "此件说明居家非正式穿着的一种选择；馆藏没有列出具体制作城市或穿用者。",
+  "tags": [
+    "男装实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "纽约大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/83942"
+    ],
+    [
+      "证据参考原图",
+      "https://images.metmuseum.org/CRDImages/ci/web-large/1981.208.2.JPG"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-europe-6-reference.webp",
+  "caption": "公有领域 · The Met Open Access (CC0)",
+  "material": "18世纪前中期",
+  "evidenceType": "男装实物",
+  "yearRange": [
+    1735,
+    1740
+  ],
+  "country": "英国",
+  "referenceKind": "证据参考图"
+}

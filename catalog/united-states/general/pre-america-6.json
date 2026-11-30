@@ -1,0 +1,41 @@
+{
+  "id": "pre-america-6",
+  "era": "工业革命前",
+  "when": "1753–1754年",
+  "date": 1753,
+  "title": "波士顿男童约翰·格林利夫肖像中的帽饰",
+  "region": "美洲",
+  "place": "英属北美马萨诸塞，人物家庭居于波士顿",
+  "group": [
+    "儿童"
+  ],
+  "short": "约翰·辛格尔顿·科普利为波士顿格林利夫家的孩子作像。馆方将男孩的帽饰和姿势追溯到一幅英国贵族童年肖像的翻刻印本，可以并看肖像服装怎样借用版画式样。",
+  "body": "殖民时期 · 英属北美 · 2002.611",
+  "caveat": "这是有原型可追溯的肖像造型；不能用帽子证明波士顿儿童的日常服饰或当地服装生产方式。",
+  "tags": [
+    "同期油画",
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "sources": [
+    [
+      "纽约大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/16959"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/16959/39781/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-america-6-reference.webp",
+  "caption": "藏品页将主图标为 Public Domain；馆方 Open Access 开放使用（https://www.metmuseum.org/about-the-met/policies-and-documents/open-access）。",
+  "material": "殖民时期 · 英属北美",
+  "evidenceType": "同期油画",
+  "yearRange": [
+    1753,
+    1754
+  ],
+  "country": "美国",
+  "referenceKind": "证据参考图"
+}

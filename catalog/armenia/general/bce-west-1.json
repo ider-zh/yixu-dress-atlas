@@ -1,0 +1,40 @@
+{
+  "id": "bce-west-1",
+  "era": "公元前证据",
+  "when": "公元前3627–3377年（3份鞋皮样品合并校正，95.4%区间）",
+  "date": -3627,
+  "title": "阿雷尼一号洞穴的单片皮右鞋",
+  "region": "亚洲",
+  "place": "亚美尼亚瓦约茨佐尔省，阿雷尼一号洞穴",
+  "group": [
+    "未限定"
+  ],
+  "short": "完整鞋履实物，直接碳十四测年。24.5厘米长的单片皮革包住脚，鞋面与后跟用皮条穿孔缝合。",
+  "body": "鞋楦形态和磨损指向右脚；穿者性别和年龄未知",
+  "caveat": "鞋内散草可能为存放时定形，保暖用途未获证实。其余衣着未知。",
+  "tags": [
+    "成衣与鞋履实物",
+    "考古与馆藏证据",
+    "出土衣物"
+  ],
+  "sources": [
+    [
+      "Pinhasi 等，PLOS ONE 5(6): e10984（2010），摘要、结果、图1和表2",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0010984"
+    ],
+    [
+      "地点定位资料",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0010984"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "出土地，洞穴内3号坑底；论文给出遗址坐标北纬39°43′53.4″、东经45°12′13.4″",
+    "洞穴遗址，论文测点取近似值"
+  ],
+  "evidenceType": "成衣与鞋履实物",
+  "country": "亚美尼亚"
+}

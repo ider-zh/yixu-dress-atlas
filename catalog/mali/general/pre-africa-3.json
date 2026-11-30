@@ -1,0 +1,41 @@
+{
+  "id": "pre-africa-3",
+  "era": "工业革命前",
+  "when": "12世纪",
+  "date": 1101,
+  "title": "特莱姆女性纤维腰裙的前片",
+  "region": "非洲",
+  "place": "班迪亚加拉断崖洞穴（出土区域）",
+  "group": [
+    "女性"
+  ],
+  "short": "残件由三层相连的纤维构成，结合辫编与绞编。馆方将它归入女性低腰系绳的前裙，研究者推测绳材取自猴面包树内皮。",
+  "body": "西非中世纪 · 1998.478.4",
+  "caveat": "确切穿者、纤维树种及系结方式尚无直接证据；可展示腰部局部和编织，但不能据此生成整套史实服装。",
+  "tags": [
+    "服装残件",
+    "考古与馆藏证据",
+    "出土衣物"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/317901"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/317901/654789/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-africa-3-reference.webp",
+  "caption": "馆方标注 Public Domain（开放获取）。",
+  "material": "西非中世纪",
+  "evidenceType": "服装残件",
+  "yearRange": [
+    1101,
+    1200
+  ],
+  "country": "马里",
+  "referenceKind": "证据参考图"
+}

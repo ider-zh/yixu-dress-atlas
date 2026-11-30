@@ -1,0 +1,35 @@
+{
+  "id": "pre-pacific-1",
+  "era": "工业革命前",
+  "when": "公元 900–1700 年，作者采用的拉提时期范围",
+  "date": 900,
+  "title": "杜梦出土的拉提时期贝饰",
+  "region": "大洋洲",
+  "place": "杜梦（Tumon），出土地",
+  "group": [
+    "未限定"
+  ],
+  "short": "关岛大学考古学者 Mike T. Carson 在图37列出杜梦出土的贝饰。可用实物近照观察贝片外形与孔洞，并对照文中对这一时期小珠、坠饰的分类。",
+  "body": "拉提时期 · 图37，印刷页63",
+  "caveat": "没有单件确年或佩戴者身份。身体位置、绳线和全套衣装均未由这幅图版确定。",
+  "tags": [
+    "考古实物图版",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "关岛大学《Micronesica》42，2012",
+      "https://micronesica.org/sites/default/files/1_carson1-79sm.pdf#page=63"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "论文可读，图版再利用许可未核得。",
+  "material": "拉提时期",
+  "evidenceType": "考古实物图版",
+  "yearRange": [
+    900,
+    1700
+  ],
+  "country": "马里亚纳群岛"
+}

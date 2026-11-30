@@ -1,0 +1,42 @@
+{
+  "id": "pre-east-4",
+  "era": "工业革命前",
+  "when": "15世纪",
+  "date": 1401,
+  "title": "明代武官服上的缂丝狮补",
+  "region": "东亚与东南亚",
+  "place": "中国，制作城市未载",
+  "group": [
+    "未限定"
+  ],
+  "short": "一头回首的狮子占满方补中央，云纹沿头部和背脊向外铺开，脚下的岩石与水纹形成下边界。缂丝与金属线织出图像。馆方将狮纹对应于最高武官品级。",
+  "body": "明 · 1988.154.2",
+  "caveat": "馆藏保留的是方补，可据此讲解官服标识；完整袍服的颜色、剪裁及原主身份仍需其他材料。",
+  "tags": [
+    "服装局部实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/42116"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/42116/154207/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-east-4-reference.webp",
+  "caption": "馆方藏品页将本件照片标为 Public Domain，可按 The Met Open Access 复用。",
+  "material": "明",
+  "evidenceType": "服装局部实物·官服补子",
+  "yearRange": [
+    1401,
+    1500
+  ],
+  "dynasty": "明",
+  "chinaRegion": "地点未详",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

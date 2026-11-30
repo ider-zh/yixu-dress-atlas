@@ -1,0 +1,39 @@
+{
+  "id": "bce-west-2",
+  "era": "公元前证据",
+  "when": "约公元前2900–2600年（苏美尔早王朝第一至第二期，雕像断代）",
+  "date": -2900,
+  "title": "埃什嫩纳祈祷者像上的长流苏裙",
+  "region": "亚洲",
+  "place": "伊拉克泰勒阿斯马尔，古埃什嫩纳方形神庙",
+  "group": [
+    "未限定"
+  ],
+  "short": "大都会艺术博物馆藏石膏类雪花石膏雕像40.156；教育图录第5项说明人物上身裸露，裙摆有单排长流苏。",
+  "body": "男性祈祷者形象，馆方对图像题材的识别",
+  "caveat": "这是神庙祈祷者的图像。裙装的原色、纤维、背部系法和普通人的日常使用情况未知。",
+  "tags": [
+    "同期人物图像",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆馆藏40.156；同馆 Art of the Ancient Near East，第5项 Standing Male Figure（https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/art-of-the-ancient-near-east.pdf）",
+      "https://www.metmuseum.org/art/collection/search/323735"
+    ],
+    [
+      "地点定位资料",
+      "https://isac-idb.uchicago.edu/id/c2f57b47-15aa-4a6c-9925-f7d53de2cb38"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "雕像的祭献、陈设与出土地点",
+    "泰勒阿斯马尔遗址代表点"
+  ],
+  "evidenceType": "同期人物图像",
+  "country": "伊拉克"
+}

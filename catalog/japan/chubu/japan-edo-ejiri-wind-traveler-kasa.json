@@ -1,0 +1,47 @@
+{
+  "id": "japan-edo-ejiri-wind-traveler-kasa",
+  "japanPeriod": "江户",
+  "japanRegion": "中部",
+  "title": "《骏州江尻》里的东海道旅人",
+  "yearRange": [
+    1830,
+    1832
+  ],
+  "when": "约1830–1832年（江户后期，版画年代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 静冈县静冈市清水区",
+  "place": "日本静冈县静冈市清水区江尻宿一带（版画所绘东海道路段）",
+  "group": [
+    "旅人"
+  ],
+  "evidenceType": "传世木版画图像",
+  "short": "旅人抬手护住浅褐圆笠。上穿靛蓝交叠短衣，浅色裤腿收在膝边，下配深色护胫与系带草鞋。",
+  "background": "江尻是东海道宿场，位于今静冈市清水区一带。葛饰北斋在《富岳三十六景》的这幅版画中画出骤风卷走笠帽和纸张的瞬间。近景从左数第二位旅人抬手稳住圆笠、迎风迈步，腰间浅色束带和膝下深色护胫随动作清晰可见。",
+  "caveat": "以大都会艺术博物馆藏印本的衣色与轮廓为依据。画中圆笠遮脸，人物性别及身分未能确认。衣物纤维与深色肩部织物的结构也无从确知。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 葛饰北斋《骏州江尻》，JP2953",
+      "https://www.metmuseum.org/art/collection/search/55735"
+    ],
+    [
+      "日本文化遗产在线 · 《骏州江尻》地点与画面说明",
+      "https://online.bunka.go.jp/heritages/detail/175037"
+    ],
+    [
+      "大都会艺术博物馆 · 公有领域全幅图像",
+      "https://images.metmuseum.org/CRDImages/as/original/DP141046.jpg"
+    ]
+  ],
+  "caption": "葛饰北斋《富岳三十六景·骏州江尻》前景扶笠旅人局部，大都会艺术博物馆 JP2953。公有领域。",
+  "date": 1830,
+  "era": "近现代",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "圆笠与护胫",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/japan-edo-ejiri-wind-traveler-kasa-reference.webp",
+  "country": "日本",
+  "referenceKind": "证据参考图"
+}

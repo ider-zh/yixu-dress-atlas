@@ -1,0 +1,38 @@
+{
+  "id": "japan-ainu-elm-bark-attus",
+  "title": "北海道南部阿伊努榆皮纤维袍（attusi）",
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪（馆方断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 北海道南部",
+  "place": "北海道南部（西雅图艺术博物馆著录）",
+  "group": [
+    "阿伊努族"
+  ],
+  "japanPeriod": "跨时期",
+  "evidenceType": "西雅图艺术博物馆藏阿伊努袍服实物，89.140",
+  "short": "细蓝直纹贯穿赭黄榆皮布，深色棉布在背部排成折线图案，袖口和下摆有细线刺绣。",
+  "background": "北海道南部的这件阿伊努袍服以榆树皮纤维织成，用棉布贴花和棉线刺绣装饰。西雅图艺术博物馆记载，阿伊努社群有由母亲向女儿传授服饰纹样技艺的传统，也记录了这类抽象纹样具有保护穿着者的含义。",
+  "caveat": "馆方将藏品断为 19 世纪，具体制作年份与穿用人未详。馆藏照片展示背部；AI 复原采用偏背面视角，鞋履为示意。",
+  "sources": [
+    [
+      "西雅图艺术博物馆 · Ainu robe (attusi)，89.140",
+      "https://art.seattleartmuseum.org/en/objects/10022/ainu-robe-attusi"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1800,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "榆皮纤维袍",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "日本",
+  "japanRegion": "北海道"
+}

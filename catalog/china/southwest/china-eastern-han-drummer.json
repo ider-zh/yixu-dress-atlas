@@ -1,0 +1,41 @@
+{
+  "id": "china-eastern-han-drummer",
+  "title": "成都击鼓说唱俑的花饰巾帻与裤装",
+  "yearRange": [
+    25,
+    220
+  ],
+  "when": "公元 25–220 年（馆方断代）",
+  "region": "东亚",
+  "indexPlace": "中国四川 · 成都",
+  "place": "今四川成都天回山（出土地，1957 年出土）",
+  "group": [
+    "男性"
+  ],
+  "dynasty": "东汉",
+  "evidenceType": "东汉墓葬出土陶俑",
+  "short": "表演者头戴巾帻，额前有花饰，着裤赤足，左臂抱扁鼓。陶俑以夸张的坐姿和抬腿动作表现说唱。",
+  "background": "汉代墓葬中的乐舞百戏图常刻画诙谐的俳优。四川成都及周边也出土了多件类似陶俑，让人可以比较不同表演者的束发、头巾和便于活动的裤装。",
+  "caveat": "年代是馆方的朝代断代。俑像有艺术夸张，衣料、颜色和裤子的缝制方法未详，复原重点为巾帻与着裤方式。",
+  "sources": [
+    [
+      "中国国家博物馆 · 击鼓说唱俑",
+      "https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247253.shtml"
+    ],
+    [
+      "成都博物馆 · 汉代成都的说唱艺人",
+      "https://cdmuseum.com/xinwen/202206/2774.html"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 25,
+  "evidence": true,
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "chinaRegion": "西南",
+  "country": "中国"
+}

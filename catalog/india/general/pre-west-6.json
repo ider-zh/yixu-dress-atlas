@@ -1,0 +1,41 @@
+{
+  "id": "pre-west-6",
+  "era": "工业革命前",
+  "when": "约1730年",
+  "date": 1730,
+  "title": "萨瓦尔宫廷女子的红面纱与条纹上衣",
+  "region": "南亚、西亚与高加索",
+  "place": "拉贾斯坦，拉其普特萨瓦尔王国",
+  "group": [
+    "女性"
+  ],
+  "short": "侧面女子在宫廷窗前手持花朵；可见绿色条纹上衣、轻薄红面纱与金色首饰。",
+  "body": "拉其普特宫廷 · 2018.182",
+  "caveat": "窗栏及织物遮住下身，无法从此画判断裙装、鞋履和衣料成分。",
+  "tags": [
+    "同期绘画 ",
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "sources": [
+    [
+      "克利夫兰艺术博物馆",
+      "https://www.clevelandart.org/art/2018.182"
+    ],
+    [
+      "证据参考原图",
+      "https://piction.clevelandart.org/cma/ump.di?e=C1B7E92994F65C2A8BB5BB8F69906B697C09280FD9556A7167F4D4155BF08F99&s=24247294&se=399313166&v=1&f=2018.182_w.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-west-6-reference.webp",
+  "caption": "馆方藏品页明示可复制、修改、分发（Open Access）",
+  "material": "拉其普特宫廷",
+  "evidenceType": "同期绘画 · 纸本设色与描金",
+  "yearRange": [
+    1730,
+    1730
+  ],
+  "country": "印度",
+  "referenceKind": "证据参考图"
+}

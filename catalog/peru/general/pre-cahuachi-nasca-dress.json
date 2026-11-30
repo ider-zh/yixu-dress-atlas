@@ -1,0 +1,39 @@
+{
+  "id": "pre-cahuachi-nasca-dress",
+  "title": "卡瓦奇祭祀坑的纳斯卡羽饰筒形裙",
+  "yearRange": [
+    1,
+    300
+  ],
+  "when": "约公元初至300年（早期纳斯卡文化阶段）",
+  "region": "南美洲",
+  "indexPlace": "秘鲁 · 纳斯卡河谷",
+  "place": "秘鲁南部海岸纳斯卡河谷卡瓦奇（Cahuachi）祭祀中心，大金字塔以北沉积坑",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "出土服装实物",
+  "short": "这类筒形裙通常由两片或更多横向布幅合拢，顶部横向留出头和手臂的开口。图38的蓝色裙料上保留了逐枚系缚羽毛所用的棉线。",
+  "background": "1998年，Giuseppe Orefici 团队在卡瓦奇祭祀中心的坑内发掘出两大包折叠衣物，以及纱线、针具和其他供品。整批有四十件裙装与八件披巾，是研究早期纳斯卡女性全尺寸服装的重要材料。研究者发现，工匠先用棉线系住单枚羽毛，再把线端穿过底布，在反面打结。",
+  "caveat": "年代是图录采用的文化分期。藏品以折叠状态入坑，无法确定由谁或何时穿过。图38仅展示织物局部，复原图的完整裙形和头臂开口参考同坑服装的结构说明。",
+  "sources": [
+    [
+      "Mary Frame · 《The Feathered Dresses of Cahuachi》，图35–39",
+      "https://cdn.sanity.io/files/cctd4ker/production/31c8a06702fb75f8691def6166415395be8eea9b.pdf#page=71"
+    ],
+    [
+      "大都会艺术博物馆 · 纳斯卡羽饰展览资料",
+      "https://www.metmuseum.org/exhibitions/listings/2008/radiance-from-the-rain-forest"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1,
+  "evidence": true,
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "秘鲁"
+}

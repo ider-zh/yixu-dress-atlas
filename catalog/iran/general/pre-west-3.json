@@ -1,0 +1,40 @@
+{
+  "id": "pre-west-3",
+  "era": "工业革命前",
+  "when": "8–10世纪",
+  "date": 700,
+  "title": "内沙布尔出土的鎏金腰带配件",
+  "region": "南亚、西亚与高加索",
+  "place": "内沙布尔，Tepe Madrasa 遗址（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "short": "铸银后鎏金的腰带配件，高约2.5厘米、宽约4.5厘米，可据实物读出金属件的大小和轮廓。",
+  "body": "早期伊斯兰时期 · 40.170.144",
+  "caveat": "腰带主体、在腰间的准确排列、佩戴者身份和其他穿着未知。",
+  "tags": [
+    "服饰配件实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/456895"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/456895/2031831/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-west-3-reference.webp",
+  "caption": "馆方藏品页主图标注 Public Domain（开放获取）",
+  "material": "早期伊斯兰时期",
+  "evidenceType": "服饰配件实物",
+  "yearRange": [
+    700,
+    999
+  ],
+  "country": "伊朗",
+  "referenceKind": "证据参考图"
+}

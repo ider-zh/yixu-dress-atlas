@@ -1,0 +1,46 @@
+{
+  "id": "qing-northern-taiwan-hakka-cuff-jacket",
+  "title": "台湾北部的白棉大襟挽袖客家女衫",
+  "yearRange": [
+    1875,
+    1912
+  ],
+  "when": "1875–1912 年（馆方估年，跨清末与日治初期）",
+  "region": "东亚",
+  "indexPlace": "台湾北部 · 苗栗（推测）",
+  "place": "台湾北部（服式归属），苗栗为馆方推测的制作地",
+  "group": [
+    "女性"
+  ],
+  "dynasty": "晚清至20世纪初",
+  "chinaRegion": "华东",
+  "evidenceType": "客家妇女棉布外衣实物",
+  "short": "白色单层棉布衣身宽松，小立领接曲线形大襟。领缘与反折袖口均用黑、藏青及深褐色条带镶边，上襟的金属扣头与侧身布袢并用。",
+  "background": "馆方将小立领前端的转折和挽袖处理列为台湾北部客家女衫的特点。反折后的袖口可遮住外露缝份，醒目的襟头用金属扣，腋下与侧边以器用简洁的布袢扣合。",
+  "caveat": "馆方估年从清末延伸至 1912 年，无法确定它是否制于 1895 年之前。苗栗为推测产地，图中的裤装为搭配示意。",
+  "sources": [
+    [
+      "台湾历史博物馆 · 白棉质大襟挽袖客家女衫，2003.007.0238",
+      "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.007.0238"
+    ],
+    [
+      "开放博物馆 · 同一藏品的日期与地域录入",
+      "https://openmuseum.tw/muse/digi_object/bd6ac332b08698c4177ca3085212f866"
+    ],
+    [
+      "台湾历史博物馆 · 传统汉人女装的特色与变迁",
+      "https://women.nmth.gov.tw/?p=1908"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1875,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/qing-northern-taiwan-hakka-cuff-jacket-reference.webp",
+  "caption": "白棉质大襟挽袖客家女衫，台湾历史博物馆 2003.007.0238，正面馆藏照片，CC0。 站内参考图已缩放并转为 WebP。",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

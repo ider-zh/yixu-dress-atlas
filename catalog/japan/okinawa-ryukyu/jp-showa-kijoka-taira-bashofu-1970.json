@@ -1,0 +1,46 @@
+{
+  "id": "jp-showa-kijoka-taira-bashofu-1970",
+  "title": "1970 年喜如嘉芭蕉布格纹和服",
+  "japanPeriod": "昭和",
+  "japanRegion": "冲绳・琉球",
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年（国立工艺馆断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 冲绳县大宜味村喜如嘉",
+  "place": "日本冲绳县国头郡大宜味村喜如嘉（平良敏子的织造活动地区）；日本国立工艺馆藏",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "平良敏子芭蕉布成衣，国立工艺馆 Tx0145",
+  "short": "浅金褐色衣身和宽袖布满细密重复的阶梯状格纹，衣料以丝芭蕉的茎纤维织成。",
+  "background": "平良敏子在战后于冲绳北部大宜味村喜如嘉恢复芭蕉布织造。芭蕉布原料需经剥皮、煮软、刮纤维、接线等工序再织成。这件名为「クヮイヤークヮサー番匠」的 1970 年和服保留了地方织造传统的成衣实例。",
+  "caveat": "馆方照片为平置成衣。复原取背侧视角展示纹样，颜色参照馆图，腰带、内搭和鞋履为推定。地方标签取工艺与作者活动地。",
+  "sources": [
+    [
+      "日本国立工艺馆藏品数据 · Tx0145 芭蕉布和服",
+      "https://artplatform.go.jp/ja/collections/W85492"
+    ],
+    [
+      "国立工艺馆 · 芭蕉布展作品目录",
+      "https://www.momat.go.jp/craft-museum/wp-content/uploads/sites/2/2025/07/exhibitions_562_bashofu_list_JE.pdf"
+    ],
+    [
+      "大宜味村 · 喜如嘉芭蕉布的历史",
+      "https://www.vill.ogimi.okinawa.jp/sitekanri/gaiyo/profile/bashofu_village/704.html"
+    ]
+  ],
+  "caption": null,
+  "date": 1970,
+  "era": "近现代",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "芭蕉布",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "country": "日本"
+}

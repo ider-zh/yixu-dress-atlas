@@ -1,0 +1,31 @@
+{
+  "id": "shoe",
+  "title": "盐矿里的系带童鞋",
+  "era": "区域史前",
+  "when": "约两千多年前 · 当地铁器时代",
+  "date": -150,
+  "region": "欧洲",
+  "place": "奥地利迪恩贝格 · 出土地",
+  "group": [
+    "儿童"
+  ],
+  "tags": [
+    "鞋履",
+    "皮革",
+    "结构",
+    "出土衣物"
+  ],
+  "caption": "软皮鞋系带结构示意",
+  "short": "童鞋上残留的系带，让一件小型皮制品的穿法仍然可辨。",
+  "body": "德国矿业博物馆在奥地利哈莱因附近的盐矿中发现一只两千多年前的儿童皮鞋。盐矿环境保存了皮革和部分系带。",
+  "caveat": "这里只能展示一只鞋。穿用者性别及其余衣着未知，年代按发掘报告的精度展示。",
+  "sources": [
+    [
+      "德国矿业博物馆 · 2023 年发掘通报",
+      "https://www.bergbaumuseum.de/news-detailseite/montanarchaeologische-grabungen-foerdern-ueber-2000-jahre-alten-kinderschuh-zutage-1"
+    ]
+  ],
+  "country": "奥地利",
+  "reference": "images/shoe-reference.webp",
+  "referenceKind": "结构示意"
+}

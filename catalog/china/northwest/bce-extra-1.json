@@ -1,0 +1,47 @@
+{
+  "id": "bce-extra-1",
+  "era": "公元前证据",
+  "when": "公元前1261–1041年（裤料羊毛的校正碳十四年代，95.4%）",
+  "date": -1261,
+  "title": "洋海M157号墓的分裆毛织裤",
+  "region": "亚洲",
+  "place": "中国新疆吐鲁番，洋海墓地M157号墓",
+  "group": [
+    "未限定"
+  ],
+  "short": "两条裤腿各用一块接近矩形的织片，从腰部一直延至脚踝，中间接入一块阶梯状十字形裆片。研究者据织边和接缝判断，三片在织机上成形，再缝合成裤。",
+  "body": "M157号墓中约40岁的男性死者",
+  "caveat": "羊毛纤维直接测年。裤与骑乘的联系来自结构和随葬马具的综合推断；墓地时间与地点不能证明裤装首次出现于此。",
+  "tags": [
+    "成衣与鞋履实物",
+    "考古与馆藏证据",
+    "出土衣物"
+  ],
+  "sources": [
+    [
+      "U. Beck、M. Wagner 等，Quaternary International 348（2014），第224–235页，§2.2–2.3及结构分析。",
+      "https://doi.org/10.1016/j.quaint.2014.04.056"
+    ],
+    [
+      "补充资料",
+      "https://www.spranglady.com/uploads/7/7/0/8/77084287/16_2014_kramell_et_al._qi_348_214-223-2.pdf"
+    ],
+    [
+      "地点定位资料",
+      "https://agris.fao.org/search/es/records/65dfd86c63b8185d9caf749f"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "出土地；墓地范围中心",
+    "墓地范围中点，非单墓坐标；原文东西、南北各跨度1角分"
+  ],
+  "evidenceType": "成衣与鞋履实物",
+  "dynasty": "先秦",
+  "chinaRegion": "西北",
+  "frontier": true,
+  "country": "中国"
+}

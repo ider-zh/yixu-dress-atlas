@@ -1,0 +1,42 @@
+{
+  "id": "bce-asia-1",
+  "era": "公元前证据",
+  "when": "公元前2世纪，西汉早期",
+  "date": -200,
+  "title": "马王堆一号墓的两件素纱单衣",
+  "region": "亚洲",
+  "place": "中国湖南长沙，马王堆一号墓",
+  "group": [
+    "未限定"
+  ],
+  "short": "同墓出土直裾、曲裾两件素纱单衣。直裾衣长128厘米、重49克，曲裾衣长160厘米、重48克。两衣的纱质衣身相同，领袖缘所用材料有别。",
+  "body": "墓主人辛追；具体穿用者未由出土位置证实",
+  "caveat": "这些尺寸来自两件随葬实物。单凭随葬关系，不能确定生前穿用者、在身上的内外层次或平民普及程度。",
+  "tags": [
+    "成衣与鞋履实物",
+    "考古与馆藏证据",
+    "出土衣物"
+  ],
+  "sources": [
+    [
+      "湖南省文化和旅游厅，转述湖南博物院马王堆汉墓藏品研究展示中心主任喻燕姣的测量记录（2024）",
+      "https://whhlyt.hunan.gov.cn/whhlyt/english/News/Updates/202406/t20240614_33327960.html"
+    ],
+    [
+      "地点定位资料",
+      "https://www.getty.edu/vow/TGNFullDisplay?english=Y&subjectid=7030400"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "出土地；贵族墓葬",
+    "马王堆遗址区，Getty地名志角分精度"
+  ],
+  "evidenceType": "成衣与鞋履实物",
+  "dynasty": "西汉",
+  "chinaRegion": "华中",
+  "country": "中国"
+}

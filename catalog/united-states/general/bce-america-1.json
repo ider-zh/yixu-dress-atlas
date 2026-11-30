@@ -1,0 +1,40 @@
+{
+  "id": "bce-america-1",
+  "era": "公元前证据",
+  "when": "约公元前7540年（馆藏1-31699，约9490 cal BP，基点为1950年）",
+  "date": -7540,
+  "title": "福特岩洞的树皮编鞋",
+  "region": "北美洲",
+  "place": "今美国俄勒冈州北大盆地，Fort Rock Cave",
+  "group": [
+    "未限定"
+  ],
+  "short": "蒿属灌木树皮编鞋实物；馆藏标明实验室样本 Beta-221343。",
+  "body": "洞中多双鞋显示鞋底磨耗或沾泥，同一批有成人和儿童尺码。这只鞋的主人未知。",
+  "caveat": "鞋型和尺寸不足以给这件实物指定具体性别、确切年龄、衣着或族名。",
+  "tags": [
+    "成衣与鞋履实物",
+    "考古与馆藏证据",
+    "出土衣物"
+  ],
+  "sources": [
+    [
+      "俄勒冈大学自然与文化史博物馆《Great Basin Sandals》，馆号1-31699；结构参见同馆 https://mnch.uoregon.edu/collections-galleries/great-basin-sandals/sandals-drawings",
+      "https://mnch.uoregon.edu/collections-galleries/great-basin-sandals"
+    ],
+    [
+      "地点定位资料",
+      "https://en.wikipedia.org/wiki/Fort_Rock,_Oregon"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "洞穴出土地；藏品直接测年",
+    "福特岩镇区域定位；州立公园保留洞穴位置（https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=170）"
+  ],
+  "evidenceType": "成衣与鞋履实物",
+  "country": "美国"
+}

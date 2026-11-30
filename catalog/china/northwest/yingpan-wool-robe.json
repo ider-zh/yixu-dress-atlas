@@ -1,0 +1,51 @@
+{
+  "id": "yingpan-wool-robe",
+  "title": "新疆营盘 15 号墓的红地人兽树纹罽袍",
+  "era": "工业革命前",
+  "date": 245,
+  "yearRange": [
+    245,
+    385
+  ],
+  "when": "公元 245–385 年（墓主人校正测年）",
+  "region": "亚洲",
+  "indexPlace": "中国新疆 · 尉犁营盘",
+  "place": "中国新疆维吾尔自治区巴音郭楞蒙古自治州尉犁县，营盘墓地 15 号墓（出土地）",
+  "group": [
+    "男性"
+  ],
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "墓中出土羊毛成衣",
+  "short": "修身交领袍长约 117 厘米，领口和袖口窄，髋侧加片、袍摆开衩。红地织出黄纹，人物和动物分列石榴树两侧，左襟另有花树纹拼片。",
+  "background": "营盘墓地位于塔里木盆地沿线的交通网络中。墓主人下葬时穿着这件有丝质里衬的毛织长袍。修复记录显示，袍面人兽纹带有希腊化艺术特征，为研究当地的纺织技术与跨区域图案交流提供了实物。",
+  "caveat": "公元 245–385 年来自墓主人髌骨胶原的校正碳十四结果（2σ），衣袍没有用这一数据直接测年。织造地点与穿者生前使用情境仍有不确定性。",
+  "sources": [
+    [
+      "中国丝绸博物馆 · 95BYYM15 衣袍保护修复",
+      "https://www.chinasilkmuseum.com/gskt/info_319.aspx?itemid=28228"
+    ],
+    [
+      "墓主人校正测年（Scientific Reports，BETA-416250）",
+      "https://www.nature.com/articles/s41598-021-04383-5"
+    ],
+    [
+      "原图与许可（CC BY-SA 4.0）",
+      "https://commons.wikimedia.org/wiki/File:红地对人兽树纹罽袍.jpg"
+    ],
+    [
+      "CC BY-SA 4.0 许可条款",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/yingpan-wool-robe-reference.webp",
+  "caption": "红地人兽树纹罽袍照片：HaziiDozen，Wikimedia Commons，CC BY-SA 4.0；已缩放。",
+  "dynasty": "魏晋",
+  "chinaRegion": "西北",
+  "frontier": true,
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

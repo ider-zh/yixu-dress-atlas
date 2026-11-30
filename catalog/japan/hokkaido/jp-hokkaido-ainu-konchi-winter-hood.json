@@ -1,0 +1,42 @@
+{
+  "id": "jp-hokkaido-ainu-konchi-winter-hood",
+  "title": "北海道阿伊努人的刺绣树皮布防寒头巾",
+  "japanPeriod": "跨时期",
+  "japanRegion": "北海道",
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪（馆方断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 北海道",
+  "place": "日本北海道（馆方著录的服饰地域，具体制作和使用地点未详）",
+  "group": [
+    "阿伊努族"
+  ],
+  "evidenceType": "东京国立博物馆藏防寒头巾实物，K-25649",
+  "short": "麦棕色树皮布裁成方顶头巾，后颈布片向下延展成尖角。面缘和底边缀深蓝布，帽侧以细线绣出连续的尖角和回旋纹。",
+  "background": "北海道阿伊努人用树皮布、夹棉布或絮棉做防寒头巾，馆方以 konchi 著录这一类头巾。这件用树皮纤维织成的 attusi 布裁制，短绳可在面缘系合，后颈布片遮住脖颈。细线刺绣沿两侧的边缘展开，显示和袍服装饰相通的做法。",
+  "caveat": "馆方著录为 19 世纪北海道阿伊努服饰，确切制作地点和原使用人未详。头巾下的上衣、发式以及颏绳具体系法为复原示意。",
+  "sources": [
+    [
+      "东京国立博物馆 · コンチ（頭巾），K-25649",
+      "https://colbase.nich.go.jp/collection_items/tnm/K-25649?locale=ja"
+    ],
+    [
+      "日本文化厅 · 同件头巾多视角照片、尺寸与材质",
+      "https://online.bunka.go.jp/heritages/detail/480361"
+    ]
+  ],
+  "caption": null,
+  "date": 1800,
+  "era": "近现代",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "树皮布与刺绣",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "country": "日本"
+}

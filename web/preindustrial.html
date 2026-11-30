@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>衣绪 · 全球服装设计百科</title>
+<script>
+  const ids = ["pre-east-1", "pre-east-2", "pre-east-3", "pre-east-4", "pre-east-5", "pre-east-6", "pre-west-1", "pre-west-2", "pre-west-3", "pre-west-4", "pre-west-5", "pre-west-6", "pre-africa-1", "pre-africa-2", "pre-africa-3", "pre-africa-4", "pre-africa-5", "pre-africa-6", "pre-america-1", "pre-america-2", "pre-america-3", "pre-america-4", "pre-america-5", "pre-america-6", "pre-europe-1", "pre-europe-2", "pre-europe-3", "pre-europe-4", "pre-europe-5", "pre-europe-6", "pre-pacific-1", "pre-pacific-2", "pre-pacific-3", "pre-pacific-4"];
+  const url = new URL("./", location.href);
+  url.searchParams.set("view", "time");
+  url.searchParams.set("section", "工业革命前");
+  const fragment = location.hash.slice(1);
+  const number = /^research-(\d+)$/.exec(fragment);
+  const entry = number ? ids[Number(number[1]) - 1] : "pre-" + fragment;
+  if (ids.includes(entry)) url.hash = entry;
+  location.replace(url);
+</script>
+<a href="./?view=time&amp;section=工业革命前">在衣绪时间线查看工业革命前条目</a>
+</html>

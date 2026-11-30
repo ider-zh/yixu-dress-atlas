@@ -1,0 +1,41 @@
+{
+  "id": "bce-asia-4",
+  "era": "公元前证据",
+  "when": "约公元前2000–400年（馆方编目范围），绳文时代",
+  "date": -2000,
+  "title": "上高津贝塚的骨制发簪",
+  "region": "亚洲",
+  "place": "今日本茨城县土浦市，上高津贝塚",
+  "group": [
+    "未限定"
+  ],
+  "short": "东京国立博物馆将 J-22568 编为骨制发簪，并列明上高津贝塚出土。发簪给绳文时期的身体装饰增添了一项有明确材质与地点的记录。",
+  "body": "佩戴者年龄、性别均未列明",
+  "caveat": "馆方给出宽年代区间，目录未交代穿戴位置的原位证据或具体发型。",
+  "tags": [
+    "饰物与加工痕迹",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "东京国立博物馆《绳文时代的祈祷用具与装身具》，J-22568 展品目录",
+      "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6315&lang=en"
+    ],
+    [
+      "地点定位资料",
+      "https://en.wikipedia.org/wiki/Kamitakatsu_Shell_Mound"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "出土地；贝塚遗址",
+    "贝塚遗址范围代表点"
+  ],
+  "evidenceType": "饰物与加工痕迹",
+  "japanPeriod": "绳文",
+  "country": "日本",
+  "japanRegion": "关东"
+}

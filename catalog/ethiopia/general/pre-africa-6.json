@@ -1,0 +1,40 @@
+{
+  "id": "pre-africa-6",
+  "era": "工业革命前",
+  "when": "18世纪初（年份为检索用近似区间）",
+  "date": 1701,
+  "title": "埃塞俄比亚高地以绳系颈的双联圣像吊坠",
+  "region": "非洲",
+  "place": "埃塞俄比亚中、北部高地（馆方地域归属）",
+  "group": [
+    "未限定"
+  ],
+  "short": "木制折页双面可开合，留有系绳。馆方解释当地贵族把同类私人圣像悬于颈间；可并列展示打开时的绘画和合拢佩戴时的厚度。",
+  "body": "贡德尔艺术传统 · 1997.81.1",
+  "caveat": "馆方列阿姆哈拉或提格里尼亚社群，具体佩戴者、穿用地点与其余服装不详；贡德尔系艺术风格的来源。",
+  "tags": [
+    "穿戴饰物实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/317829"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/317829/2173340/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-africa-6-reference.webp",
+  "caption": "馆方标注 Public Domain（开放获取）。",
+  "material": "贡德尔艺术传统",
+  "evidenceType": "穿戴饰物实物",
+  "yearRange": [
+    1701,
+    1733
+  ],
+  "country": "埃塞俄比亚",
+  "referenceKind": "证据参考图"
+}

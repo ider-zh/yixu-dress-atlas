@@ -1,0 +1,44 @@
+{
+  "id": "japan-edo-hokusai-honjo-timber-worker",
+  "title": "北斋《本所立川》中的木材场工人",
+  "yearRange": [
+    1830,
+    1832
+  ],
+  "when": "约1830–1832年（江户后期，版画年代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 东京",
+  "place": "日本江户本所立川（今东京墨田区一带，图绘运河边的木材场）",
+  "group": [
+    "男性",
+    "木材工人"
+  ],
+  "japanPeriod": "江户",
+  "evidenceType": "传世木版画图像",
+  "short": "木材堆旁的工人抬臂伸掌，穿靛蓝半袖短衣，腰间系赭色束带，下着收窄的深蓝腿衣，脚穿浅色系带鞋履。",
+  "background": "本所是江户木材场集中的地区。葛饰北斋在《富岳三十六景》这幅版画中从运河边的木料堆望向远处富士山，岸边有人架木锯板，木料堆上下也有人相互接应。所选的左下人物跨步抬臂，短衣袖口、腰束和收窄的裤腿都随动作显露。",
+  "caveat": "蓝色、腰带与鞋履据大都会艺术博物馆藏印本观察。版画中的色彩受印次和保存条件影响，腿部衣物的具体裁法以及纤维、染料均无法从图像确定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 葛饰北斋《本所立川》，JP2982",
+      "https://www.metmuseum.org/art/collection/search/56386"
+    ],
+    [
+      "大都会艺术博物馆 · 公有领域全幅图像",
+      "https://images.metmuseum.org/CRDImages/as/original/DP141077.jpg"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1830,
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "靛蓝短衣",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/japan-edo-hokusai-honjo-timber-worker-reference.webp",
+  "caption": "葛饰北斋《富岳三十六景·本所立川》左下人物局部，大都会艺术博物馆藏，JP2982。公有领域图像。 站内参考图已缩放并转为 WebP。",
+  "country": "日本",
+  "japanRegion": "关东",
+  "referenceKind": "证据参考图"
+}

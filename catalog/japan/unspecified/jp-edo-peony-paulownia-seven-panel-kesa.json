@@ -1,0 +1,39 @@
+{
+  "id": "jp-edo-peony-paulownia-seven-panel-kesa",
+  "title": "桐牡丹唐草纹七条袈裟",
+  "yearRange": [
+    1767,
+    1833
+  ],
+  "when": "18 世纪末至 19 世纪初（馆方断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 制作地未详",
+  "place": "日本（具体制作地及寺院未详）；大都会艺术博物馆藏",
+  "group": [
+    "男性"
+  ],
+  "japanPeriod": "江户",
+  "evidenceType": "七条袈裟实物，大都会艺术博物馆 19.93.31",
+  "short": "金色补纬在缎面织出桐与牡丹唐草纹。长方形袈裟以拼接形成七个纵向条带，传统穿法从胸前斜过左肩。",
+  "background": "袈裟的拼布形式承续了佛教僧衣以碎布缝合的传统，日本的袈裟也出现以金襕丝织物拼成的例子。馆方指出，师徒间在仪式上授予袈裟可以象征佛法的传承。",
+  "caveat": "原件以平铺状态保存，所属寺院和原穿用者未见著录。图中采用馆方说明的披穿方向，褶裥、内袍和鞋履为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 七条袈裟 19.93.31，原件与穿法",
+      "https://www.metmuseum.org/art/collection/search/68334"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1767,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "佛教袈裟",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/jp-edo-peony-paulownia-seven-panel-kesa-reference.webp",
+  "caption": "大都会艺术博物馆藏 19.93.31，公有领域。 站内参考图已缩放并转为 WebP。",
+  "country": "日本",
+  "japanRegion": "地点未详",
+  "referenceKind": "证据参考图"
+}

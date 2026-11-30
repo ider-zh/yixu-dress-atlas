@@ -1,0 +1,40 @@
+{
+  "id": "bce-west-3",
+  "era": "公元前证据",
+  "when": "公元前1351年（橡木棺的树轮年份）",
+  "date": -1351,
+  "title": "博鲁姆埃斯霍伊男性的羊毛披风与裹脚布",
+  "region": "欧洲",
+  "place": "丹麦奥胡斯附近，博鲁姆埃斯霍伊墓冢（Borum Eshøj）",
+  "group": [
+    "男性"
+  ],
+  "short": "橡木棺中的衣着实物。馆方记录有圆顶帽、肾形披风、短裙式下装、两块裹脚布及腰带，纺织物为羊毛；木针附在披风领口。",
+  "body": "约50–60岁男性，馆方墓主人鉴定",
+  "caveat": "树轮年份对应棺木。服装制作年份、具体色泽及墓主人日常穿着频率未知。",
+  "tags": [
+    "原位穿戴记录",
+    "考古与馆藏证据",
+    "出土衣物"
+  ],
+  "sources": [
+    [
+      "丹麦国家博物馆，The old man from Borum Eshøj（衣着、年龄、树轮断代）",
+      "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-family-from-borum-eshoej/the-old-man-from-borum-eshoej/"
+    ],
+    [
+      "地点定位资料",
+      "https://commons.wikimedia.org/wiki/Category:Borum_Esh%C3%B8j"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "男性墓葬与服装共同出土地点",
+    "墓冢代表点，丹麦遗迹编号48831"
+  ],
+  "evidenceType": "原位穿戴记录",
+  "country": "丹麦"
+}

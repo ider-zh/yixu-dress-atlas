@@ -1,0 +1,46 @@
+{
+  "id": "liao-daiqintala-goose-brocade",
+  "title": "代钦塔拉辽墓的雁衔绶带锦袍",
+  "yearRange": [
+    916,
+    999
+  ],
+  "when": "辽代早期，约 10 世纪（墓葬与织物研究断代）",
+  "region": "东亚",
+  "indexPlace": "中国内蒙古 · 兴安盟代钦塔拉",
+  "place": "内蒙古兴安盟科尔沁右翼中旗代钦塔拉辽墓 M3（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "dynasty": "辽",
+  "evidenceType": "辽墓出土锦袍，馆方复制品提供形制参考",
+  "short": "窄袖交领袍从腰部以下展开，两雁相向展翅，喙间同衔绶带，构成遍布袍面的重复纹样。",
+  "background": "代钦塔拉辽墓清理出多包保存较完整的丝织服饰。中国丝绸博物馆认为，这件锦袍保存了唐代晚期赐服的面料与装饰传统，为观察唐末至辽初的纹样传承提供了实物。",
+  "caveat": "复原配色参考中国丝绸博物馆依原件制作的复制品。墓葬所见可说明服饰组合的年代与语境，不能落实原袍产地、具体穿着者或生前使用场合。",
+  "sources": [
+    [
+      "中国丝绸博物馆 · 代钦塔拉辽墓纺织品保护研究",
+      "https://www.chinasilkmuseum.com/kyjd/info_30.aspx?itemid=5498"
+    ],
+    [
+      "中国丝绸博物馆 · 锦袍复制品说明及图像",
+      "https://www.chinasilkmuseum.com/zz/info_17.aspx?itemid=28043"
+    ],
+    [
+      "《丝绸》 · 雁衔绶带织锦研究",
+      "https://files.sciengine.com/pdfs/1001-7003/2167CB81D82141BFA843A77C0F522372.pdf"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 916,
+  "evidence": true,
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "chinaRegion": "华北",
+  "frontier": true,
+  "country": "中国"
+}

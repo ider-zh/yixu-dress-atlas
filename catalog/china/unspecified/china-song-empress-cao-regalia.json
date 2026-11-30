@@ -1,0 +1,42 @@
+{
+  "id": "china-song-empress-cao-regalia",
+  "title": "宋仁宗皇后坐像中的花钗冠与褘衣",
+  "yearRange": [
+    1001,
+    1100
+  ],
+  "when": "11世纪（所绘人物与北宋礼服语境，作画年未详）",
+  "region": "东亚与东南亚",
+  "indexPlace": "中国 · 北宋宫廷",
+  "place": "北宋宫廷（所绘礼服的文化语境，具体作画地未详）",
+  "group": [
+    "女性"
+  ],
+  "dynasty": "北宋",
+  "evidenceType": "传世宫廷肖像",
+  "short": "中央人物戴大型花钗冠，着深蓝色褘衣，红白纹饰沿领口、前襟与衣摆延伸，腰部横系红色带。",
+  "background": "台北故宫推测，画中人物是宋仁宗后慈圣光献曹皇后。花钗冠和褘衣是画家用来呈现皇后身份的礼服，两侧侍女的衣冠则提供了比较，用来观察宫廷肖像如何用纹饰、冠形与衣着区分位置和身份。",
+  "caveat": "画无作者款印，画成年份未见明确著录。11世纪用于索引肖像人物与衣着语境，不能作为现存画轴的确切作画年代。",
+  "sources": [
+    [
+      "国立故宫博物院 · 宋仁宗后坐像 中画000304N000000000",
+      "https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=1866"
+    ],
+    [
+      "馆方中阶图像许可 CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1001,
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/china-song-empress-cao-regalia-reference.webp",
+  "caption": "宋仁宗后坐像　軸。國立故宮博物院，臺北，CC BY 4.0 @ www.npm.gov.tw。站内图像经缩放转码。 站内参考图已缩放并转为 WebP。",
+  "chinaRegion": "地点未详",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "pre-america-1",
+  "era": "工业革命前",
+  "when": "6–9世纪",
+  "date": 501,
+  "title": "玛雅宫廷女性陶像上的披衣与长裙",
+  "region": "美洲",
+  "place": "今墨西哥境内的玛雅文化区，馆方未给出确切地点",
+  "group": [
+    "女性"
+  ],
+  "short": "女子盘腿坐，长裙遮住双腿，肩上垂落一层宽松衣物；腕间有管珠手饰。上衣与身体分开塑形，制作者的指纹仍留在衣上。",
+  "body": "前哥伦布时期 · 玛雅古典期 · 1979.206.374",
+  "caveat": "上衣可能是 huipil，也可能是披肩式 quechquémitl。陶像反映宫廷人物造型，纤维成分和具体穿法仍未知。",
+  "tags": [
+    "同期陶塑",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "纽约大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/312596"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/312596/672266/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-america-1-reference.webp",
+  "caption": "藏品页将主图标为 Public Domain；馆方 Open Access 开放使用（https://www.metmuseum.org/about-the-met/policies-and-documents/open-access）。",
+  "material": "前哥伦布时期 · 玛雅古典期",
+  "evidenceType": "同期陶塑",
+  "yearRange": [
+    501,
+    900
+  ],
+  "country": "墨西哥",
+  "referenceKind": "证据参考图"
+}

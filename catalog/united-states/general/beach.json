@@ -1,0 +1,38 @@
+{
+  "id": "beach",
+  "title": "海浴服怎样适应水中活动？",
+  "era": "近现代",
+  "when": "1890–1895 年 · 图示实物",
+  "date": 1890,
+  "region": "北美",
+  "place": "美国 · 文化地域",
+  "group": [
+    "未限定"
+  ],
+  "tags": [
+    "海滨",
+    "结构",
+    "羊毛"
+  ],
+  "caption": "海浴服 · 大都会艺术博物馆 1975.227.6 · 公有领域",
+  "short": "从羊毛与棉制成的海浴服，观察款式、重量和穿着用途的关系。",
+  "body": "图中是美国 1890–1895 年的海浴服。可再对照两份独立记录：一件更早的 1870 年代厚羊毛海浴服浸水后很重，适合短暂划水；1913 年波特兰一位赛艇者提出的罗纹短裤需求，则促使当地厂商开发更轻的针织版本，后来用于泳装。",
+  "caveat": "三项记录适合比较用途。可追踪的产品开发关系限于波特兰厂商的案例。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 图中 1890–1895 年实物",
+      "https://www.metmuseum.org/art/collection/search/86434"
+    ],
+    [
+      "大都会艺术博物馆 · 1870 年代海浴服",
+      "https://www.metmuseum.org/art/collection/search/86436"
+    ],
+    [
+      "俄勒冈百科 · Jantzen",
+      "https://www.oregonencyclopedia.org/articles/jantzen/"
+    ]
+  ],
+  "country": "美国",
+  "reference": "images/beach-reference.webp",
+  "referenceKind": "证据参考图"
+}

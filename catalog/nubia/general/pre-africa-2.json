@@ -1,0 +1,41 @@
+{
+  "id": "pre-africa-2",
+  "era": "工业革命前",
+  "when": "约1005–1036年",
+  "date": 1005,
+  "title": "法拉斯主教马里亚诺斯的礼仪法衣",
+  "region": "非洲",
+  "place": "中世纪努比亚，法拉斯大教堂南侧礼拜堂东墙（绘制与发现地）",
+  "group": [
+    "男性"
+  ],
+  "short": "主教居于圣母子和基督之间，身着繁饰礼仪服。同期题铭识别了人物姓名与职务；可展示主教法衣的层叠、纹样和宗教场合。",
+  "body": "中世纪努比亚 · 234036 + 234753 + 234754",
+  "caveat": "断代依据主教任期。壁画保留的是礼仪肖像，衣料实物、真实色差和日常衣着均未获证实。",
+  "tags": [
+    "同期壁画",
+    "考古与馆藏证据",
+    "历史图画"
+  ],
+  "sources": [
+    [
+      "华沙国家博物馆（馆方数字展签）",
+      "https://artsandculture.google.com/asset/bishop-marianos-with-virgin-mary-with-child-and-christ-unknown/agF4WmKfYV6dVA?hl=en"
+    ],
+    [
+      "证据参考原图",
+      "https://upload.wikimedia.org/wikipedia/commons/0/04/Faras_Bishop_Marianos.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-africa-2-reference.webp",
+  "caption": "照片：Vert，Wikimedia Commons，Public Domain Mark 1.0。馆藏说明由华沙国家博物馆提供。",
+  "material": "中世纪努比亚",
+  "evidenceType": "同期壁画",
+  "yearRange": [
+    1005,
+    1036
+  ],
+  "country": "努比亚",
+  "referenceKind": "证据参考图"
+}

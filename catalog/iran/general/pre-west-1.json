@@ -1,0 +1,40 @@
+{
+  "id": "pre-west-1",
+  "era": "工业革命前",
+  "when": "约5世纪中叶至6世纪中叶",
+  "date": 450,
+  "title": "萨珊王室图像中的王冠、胸带与飘带",
+  "region": "南亚、西亚与高加索",
+  "place": "伊朗；入藏时传出自加兹温，缺少考古确认",
+  "group": [
+    "未限定"
+  ],
+  "short": "国王头戴冠与头带，胸前可见饰珠胸带和飘带；器物用银、鎏金及乌银镶嵌表现衣饰。",
+  "body": "萨珊时期 · 34.33",
+  "caveat": "人物可能为卑路斯或喀瓦德一世；金属色泽不能当作衣料染色依据。",
+  "tags": [
+    "同期图像 ",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/322973"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/322973/2485152/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-west-1-reference.webp",
+  "caption": "馆方藏品页主图标注 Public Domain（开放获取）",
+  "material": "萨珊时期",
+  "evidenceType": "同期图像 · 银盘浅浮雕",
+  "yearRange": [
+    450,
+    550
+  ],
+  "country": "伊朗",
+  "referenceKind": "证据参考图"
+}

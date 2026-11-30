@@ -1,0 +1,46 @@
+{
+  "id": "jp-heisei-kurume-kasuri-hydrangea",
+  "title": "福冈久留米絣和服《紫阳花》",
+  "japanPeriod": "平成",
+  "japanRegion": "九州",
+  "yearRange": [
+    2001,
+    2001
+  ],
+  "when": "2001 年（平成 13 年）",
+  "region": "东亚",
+  "indexPlace": "日本 · 福冈县久留米市",
+  "place": "日本福冈县浮羽郡原田主丸町（今久留米市，馆方著录的制作地）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "九州国立博物馆藏松枝哲哉制棉和服实物，I282",
+  "short": "深靛棉衣上，浅蓝水线纵向蜿蜒，浅色绣球花、叶与圆点穿插其中。纹样来自预先染好的棉纱。",
+  "background": "久留米絣先把纱线按图案扎结防染，再织成布。松枝哲哉用这种工艺把曲折的水线、小圆点和细密的花叶织进这件棉和服。九州国立博物馆记载，这件作品入选 2001 年日本传统工艺展，馆方特别指出曲线与微小圆点的织造难度。",
+  "caveat": "AI 图依据馆藏衣物的背部照片展示穿着效果。腰带和鞋履为复原示意。作品和原照见馆藏和展览资料。",
+  "sources": [
+    [
+      "九州国立博物馆 · 久留米絣着物「紫陽花」，I282",
+      "https://collection.kyuhaku.jp/advanced/42047.html"
+    ],
+    [
+      "福冈县立美术馆 ·「久留米絣と松枝家」官方展览图版和说明",
+      "https://fukuoka-kenbi.jp/uploads/2024/09/87ea2374318708deb0db44b76d74876f.pdf#page=6"
+    ],
+    [
+      "久留米市 · 久留米絣工艺",
+      "https://www.city.kurume.fukuoka.jp/1090sangyou/2020shoukougyou/3050tokusan/2017-0223-2013-74.html"
+    ]
+  ],
+  "caption": null,
+  "date": 2001,
+  "era": "近现代",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "久留米絣 · 先染棉织",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "country": "日本"
+}

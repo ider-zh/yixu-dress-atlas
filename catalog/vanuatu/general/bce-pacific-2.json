@@ -1,0 +1,43 @@
+{
+  "id": "bce-pacific-2",
+  "era": "公元前证据",
+  "when": "约公元前 10–8 世纪（墓地使用阶段；并非 59 号墓单独测得的确年）",
+  "date": -1000,
+  "title": "特乌马 59 号墓少年的双踝贝环",
+  "region": "大洋洲",
+  "place": "瓦努阿图，埃法特岛南岸，特乌马（Teouma）拉皮塔墓地，59 号墓",
+  "group": [
+    "未限定"
+  ],
+  "short": "发掘记录显示两脚踝各有一圈芋螺壳制的宽环。专项研究辨认出分段壳片、边缘钻孔和系绳磨痕，图3记录双踝位置，图12记录59号墓贝环穿系痕迹。",
+  "body": "青少年，早期发掘简报估计约12岁；性别未作确定",
+  "caveat": "佩戴位置只确定于入葬情境。系绳材质、服装款式、日常使用和社会身份均未据此确定。本组大洋洲记录覆盖贴身饰物，尚缺可据以展示整身衣装的实物。",
+  "tags": [
+    "原位穿戴记录",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "Langley 等（2020），Journal of Island and Coastal Archaeology 15(3)，图3、12；发掘简报 Bioarchaeology in Southeast Asia and the Pacific 6（2010），图2。墓地年代见 Petchey 等（2014），doi:10.1016/j.jas.2014.07.002。",
+      "https://doi.org/10.1080/15564894.2019.1570989"
+    ],
+    [
+      "补充资料",
+      "https://researchonline.jcu.edu.au/27062/1/Bioarchaeology_in_Southeast_Asia_and_the_Pacific_Newsletter_2010_Issue_6.pdf"
+    ],
+    [
+      "地点定位资料",
+      "https://lapita.ihp.sinica.edu.tw/info.php?id=8"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "墓地、佩戴位置原位记录",
+    "墓地遗址代表点，不能定位59号墓"
+  ],
+  "evidenceType": "原位穿戴记录",
+  "country": "瓦努阿图"
+}

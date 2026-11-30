@@ -1,0 +1,40 @@
+{
+  "id": "pre-america-3",
+  "era": "工业革命前",
+  "when": "13–15世纪",
+  "date": 1201,
+  "title": "泰诺人的 zemí 人形坠饰项链",
+  "region": "美洲",
+  "place": "伊斯帕尼奥拉岛，今多米尼加共和国",
+  "group": [
+    "未限定"
+  ],
+  "short": "项链中心悬一件约4.4厘米高的蹲姿人形石坠。馆方将此类 zemí 坠饰与首领及治疗者的佩戴实践相联系。",
+  "body": "加勒比海 · 泰诺传统 · 1983.544.2",
+  "caveat": "馆藏断代跨及1492年，不能给这件坠饰指定欧洲人抵达以前的制作年份；实际佩戴者不详。",
+  "tags": [
+    "佩饰实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "纽约大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/314313"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/314313/655071/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-america-3-reference.webp",
+  "caption": "藏品页将主图标为 Public Domain；馆方 Open Access 开放使用（https://www.metmuseum.org/about-the-met/policies-and-documents/open-access）。",
+  "material": "加勒比海 · 泰诺传统",
+  "evidenceType": "佩饰实物",
+  "yearRange": [
+    1201,
+    1500
+  ],
+  "country": "多米尼加",
+  "referenceKind": "证据参考图"
+}

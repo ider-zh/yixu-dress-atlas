@@ -1,0 +1,42 @@
+{
+  "id": "jp-asuka-takamatsuzuka-green-jacket",
+  "title": "高松塚古坟西壁女子的绿上衣与条纹长裙",
+  "yearRange": [
+    680,
+    720
+  ],
+  "when": "7 世纪末至 8 世纪初（古坟断代）",
+  "region": "东亚",
+  "indexPlace": "日本奈良县 · 明日香村",
+  "place": "日本奈良县高市郡明日香村，高松塚古坟西壁（壁画原址）",
+  "group": [
+    "女性"
+  ],
+  "japanPeriod": "飞鸟",
+  "evidenceType": "石室西壁女子群像",
+  "short": "选取西壁群像右侧女子。绿色上衣过腰，腰系红带，下接红、绿与褐色相间的纵条长裙。图中几名女子各有配色。",
+  "background": "高松塚古坟的东、西壁各绘男女群像。鲜明的上衣、腰带和裙色让西壁群像成为观察飞鸟末至奈良初期服饰的重要图像；人物形象也可放在当时日本列岛与东亚大陆往来的背景下解读。",
+  "caveat": "年代来自古坟断代，跨越飞鸟末至奈良初。壁面褪色、缺损，无法还原织物材质、完整裁片或人物身份。复原以可见的上衣、束带和条裙为主。",
+  "sources": [
+    [
+      "国营飞鸟历史公园 · 高松塚古坟与西壁女子群像",
+      "https://www.asuka-park.jp/area/takamatsuzuka/tumulus/"
+    ],
+    [
+      "日本文化厅 · 高松塚古坟断代及壁画记录",
+      "https://www.bunka.go.jp/seisaku/bunkashingikai/kondankaito/takamatsu_kitora/rekkachosa/01/pdf/shiryo_06.pdf"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 680,
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "裙装",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "日本",
+  "japanRegion": "近畿"
+}

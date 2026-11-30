@@ -1,0 +1,43 @@
+{
+  "id": "bce-africa-3",
+  "era": "公元前证据",
+  "when": "距今约7.56万年（M1层光释光测年，误差约3400年）",
+  "date": -75600,
+  "title": "布隆博斯洞穴的穿孔海螺珠",
+  "region": "非洲",
+  "place": "南非，南部开普沿岸布隆博斯洞穴",
+  "group": [
+    "未限定"
+  ],
+  "short": "2004年研究在M1层报告39枚穿孔螺壳，孔缘和壳口存在可与串绳或珠间摩擦相符的磨面。后续研究结合实验磨损和珠群位置讨论可能的穿串方式。",
+  "body": "未知。穿缀与磨损证据来自螺壳，未与特定穿戴者对应。",
+  "caveat": "年代测自含珠地层。这组证据可用于个人装饰史，未确定串珠佩戴部位、绳材或身体其余衣着。",
+  "tags": [
+    "饰物与加工痕迹",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "Henshilwood等，Science 304（2004）404页，图1；Vanhaeren等，Journal of Human Evolution 64（2013）500–517页",
+      "https://in-africa.org/wp-content/uploads/2012/12/Henshilwood-et-al-2004-Science-Blombos-beads.pdf"
+    ],
+    [
+      "补充资料",
+      "https://www.sciencedirect.com/science/article/pii/S004724841300033X"
+    ],
+    [
+      "地点定位资料",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157408"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "饰物出土层位",
+    "洞穴所在区域，论文位置精确到角分"
+  ],
+  "evidenceType": "饰物与加工痕迹",
+  "country": "南非"
+}

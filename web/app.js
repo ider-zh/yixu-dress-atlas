@@ -1,0 +1,439 @@
+"use strict";
+const $=s=>document.querySelector(s);
+const markers=[["欧洲",9,51],["北非",28,27],["东非",40,-5],["东亚",137,37],["北美",-99,40],["美洲",-76,8],["北美洲",-110,57],["南美洲",-67,-21],["非洲",22,4],["东亚与东南亚",110,8],["南亚、西亚与高加索",63,24],["亚洲",95,49],["大洋洲",155,-23],["西非",-8,12],["格陵兰与北极",-44,71]];
+const chinaChapter="中国历代";
+const japanChapter="日本历代";
+const frontierChapter="边疆服饰";
+const dynastyOptions=["先秦","商","西周","春秋","战国","秦","汉","西汉","东汉","魏晋","南北朝","隋","唐","吐蕃","五代十国","辽","北宋","西夏","大理","南宋","金","元","明","清","晚清至20世纪初","民国","20世纪中叶"];
+const chinaRegionOptions=["东北","华北","西北","华东","华中","华南","西南","地点未详"];
+const japanPeriodOptions=["绳文","弥生","古坟","飞鸟","奈良","平安","镰仓","室町","安土桃山","江户","明治","大正","昭和","平成","令和","跨时期"];
+const views={
+ time:{title:"服饰时间线",label:"国家与地区",hint:"从国家或地区进入，再沿时间线查找有史料的穿着。",choices:["全部时期",chinaChapter,frontierChapter,japanChapter,"区域史前","古埃及","近现代","公元前证据","工业革命前"]},
+ region:{title:"地区地图",label:"地域与交流",hint:"选择区域，查看服装的制作、穿用、设计或出土记录。地图标记代表区域入口。",choices:["全部地区",...markers.map(([region])=>region)]},
+ design:{title:"设计索引",label:"设计与穿着",hint:"从一件衣服的用途、轮廓或结构开始。没有特定年代和地区的穿搭也可在这里找到。",choices:["全部设计","当代穿搭","海滨","通勤","户外","围裹","裙装","皮革","图案","结构","考古与馆藏证据","历史图画","历史照片","出土衣物","馆藏成衣","俑像与雕刻","民族服饰"]}};
+const notes={[japanChapter]:"按时期浏览日本列岛的穿着。年代和地点以出土、制作或图像记录为依据。",[chinaChapter]:"朝代和地区可组合筛选。地区按今天的地理位置归类，地点的性质见条目详情。",[frontierChapter]:"从出土衣物、历史图像和馆藏成衣浏览各地的穿着。地区按今天的地理位置索引。","区域史前":"本章包含阿尔卑斯铜石并用时代、丹麦青铜时代和奥地利铁器时代的个案。各地年代独立。","古埃及":"本章从新王国时期开始。男性与女性可对照同一件雕像，儿童服饰则有实际保存下来的亚麻衣物。","近现代":"这一章并列不同地区有年代可考的作品、设计交流与穿着风格。","当代穿搭":"衣绪原创搭配示例。按场景与结构浏览，适合与后续接入的衣橱期数并列。"};
+const detail=$("#detail");
+const state = {
+  view: "time", selection: "全部时期", country: "", period: "",
+  chinaRegion: "", japanArea: "", who: "全部人群", q: "",
+};
+const inJapanChapter = () => state.view === "time" && state.country === "日本";
+const inChineseCatalog = () => state.view === "time" && state.country === "中国";
+const inFrontierChapter = () => inChineseCatalog() && state.selection === frontierChapter;
+const defaultChoice = view => views[view].choices[0];
+const historicalItems = catalog.filter(item => item.date !== null);
+const placeCounts = new Map();
+for (const item of historicalItems) {
+  const place = timelinePlace(item);
+  placeCounts.set(place, (placeCounts.get(place) || 0) + 1);
+}
+const placeNames = [...placeCounts.keys()].sort((a, b) => a.localeCompare(b, "zh-CN"));
+
+function matchesTimelinePlace(item) {
+  if (state.country && timelinePlace(item) !== state.country) return false;
+  if (inFrontierChapter() && !item.frontier) return false;
+  if (inChineseCatalog() && state.chinaRegion && item.chinaRegion !== state.chinaRegion) return false;
+  if (inJapanChapter() && state.japanArea && japanArea(item) !== state.japanArea) return false;
+  return state.selection === defaultChoice("time") ||
+    [chinaChapter, japanChapter, frontierChapter].includes(state.selection) ||
+    item.era === state.selection;
+}
+
+function getItems(){
+ const {view, selection, country, period, who, q} = state;
+ const terms=q.trim().toLowerCase().replace(/(公元前?)\s+(?=\d)/g,"$1").split(/\s+/).filter(Boolean);
+ return catalog.filter(i=>{
+ if(view!=="design"&&i.date===null)return false;
+ if (view === "time" && (!matchesTimelinePlace(i) || (period && timelineStage(i, country) !== period))) return false;
+ if (view === "region" && selection !== defaultChoice(view) && i.region !== selection) return false;
+ if (view === "design" && selection !== defaultChoice(view) &&
+     !(selection === "当代穿搭" ? i.date === null : i.tags.includes(selection))) return false;
+ const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.tags,i.id].join(" ").toLowerCase();
+ return (who==="全部人群"||i.group.includes(who))&&terms.every(term=>{
+   const year=/^(公元前?)?([0-9]{1,4})(年)?$/.exec(term);
+   if (!year || !i.yearRange || (!year[1] && !year[3] && year[2].length<3)) return searchable.includes(term);
+   const value=Number(year[2])*(year[1]==="公元前"?-1:1);
+   return value>=i.yearRange[0]&&value<=i.yearRange[1];
+ });
+ }).sort((a,b)=>view==="design"?Number(a.date!==null)-Number(b.date!==null):a.date-b.date);
+}
+function make(tag,cls,txt){const el=document.createElement(tag); if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el;}
+function wornPath(item) {
+  return "assets/worn/" + item.id + ".webp";
+}
+function demonstrationLabel(item) {
+  return item.evidence ? "AI 真人穿着复原" : "AI 穿着演示";
+}
+function demonstrationAlt(item) {
+  if (item.id === "shoe") return "儿童皮鞋的脚部近照，展示鞋面和系带的位置";
+  if (item.id === "egypt-pair") return "古埃及双人穿着示意，同图比较男子的流苏围裹与女子的系结";
+  return item.title + " · " + demonstrationLabel(item);
+}
+function cardFor(item) {
+  const article = make("article", "col gallery-card");
+  const button = make("button", "card-open");
+  button.type = "button";
+  button.onclick = () => openDetail(item.id);
+  const thumb = make("div", "thumb");
+  const image = make("img");
+  image.src = wornPath(item);
+  image.alt = "";
+  image.loading = "lazy";
+  const label = make("span", "image-label", demonstrationLabel(item));
+  image.addEventListener("error", () => {
+    label.textContent = "穿着图暂未载入";
+    image.remove();
+  }, {once: true});
+  thumb.append(image, label);
+  const copy = make("div", "card-copy");
+  copy.append(make("small", "", [item.dynasty || item.japanPeriod, item.when, item.indexPlace || item.place].filter(Boolean).join(" · ")), make("h3", "", item.title), make("p", "", item.short));
+  button.append(thumb, copy);
+  article.append(button);
+  return article;
+}
+function detailFigure(title, path, alt, caption) {
+  const figure = make("figure", "compare-figure");
+  const heading = make("h3", "figure-label", title);
+  const link = make("a", "image-original");
+  link.href = path;
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.setAttribute("aria-label", "打开原图：" + title + "，" + alt);
+  const image = make("img");
+  image.src = path;
+  image.alt = alt;
+  link.append(image, make("span", "expand-image", "查看原图 ↗"));
+  image.addEventListener("error", () => {
+    link.replaceWith(make("p", "image-unavailable", "此图暂未载入"));
+  }, {once: true});
+  figure.append(heading, link, make("figcaption", "", caption));
+  return figure;
+}
+function setChoice(choice) {
+  state.selection = choice;
+  sync();
+  render();
+}
+
+function setCountry(country) {
+  if (country === state.country && state.selection === defaultChoice("time")) return;
+  Object.assign(state, {country, selection: defaultChoice("time"), period: "", chinaRegion: "", japanArea: ""});
+  sync();
+  render();
+}
+
+function pickView(view) {
+  Object.assign(state, {
+    view, selection: defaultChoice(view), country: "", period: "",
+    chinaRegion: "", japanArea: "", who: "全部人群", q: "",
+  });
+  sync();
+  render();
+  $("#explore").scrollIntoView({block:"start"});
+}
+
+function sync() {
+  const url = new URL(location.href);
+  url.search = "";
+  url.searchParams.set("view", state.view);
+  if (state.selection !== defaultChoice(state.view) && ![chinaChapter, japanChapter].includes(state.selection)) {
+    url.searchParams.set("section", state.selection);
+  }
+  if (state.view === "time" && state.country) url.searchParams.set("country", state.country);
+  if (state.view === "time" && state.period) url.searchParams.set("period", state.period);
+  if (inChineseCatalog() && state.chinaRegion) url.searchParams.set("chinaRegion", state.chinaRegion);
+  if (inJapanChapter() && state.japanArea) url.searchParams.set("japanRegion", state.japanArea);
+  if (state.who !== "全部人群") url.searchParams.set("who", state.who);
+  if (state.q) url.searchParams.set("q", state.q);
+  history.replaceState(null, "", url);
+}
+
+function availableStages() {
+  const order = timelineStageOrder();
+  const groups = new Map();
+  for (const item of historicalItems.filter(matchesTimelinePlace)) {
+    const period = timelineStage(item, state.country);
+    if (!groups.has(period)) groups.set(period, []);
+    groups.get(period).push(item);
+  }
+  return order.filter(period => groups.has(period)).map(period => [period, groups.get(period)]);
+}
+
+function timelineStageOrder() {
+  if (inJapanChapter()) return japanPeriodOptions;
+  if (inChineseCatalog()) return dynastyOptions;
+  return calendarStages.map(([period]) => period);
+}
+
+function timelineOptions(stages) {
+  $("#country").value = state.country;
+  $("#china-region-filter").hidden = !inChineseCatalog();
+  $("#china-region").value = state.chinaRegion;
+  $("#japan-area-filter").hidden = !inJapanChapter();
+  $("#japan-area").value = state.japanArea;
+  const frontier = $("#frontier-toggle");
+  frontier.hidden = !inChineseCatalog();
+  frontier.setAttribute("aria-pressed", String(inFrontierChapter()));
+  const previousScope = $("#legacy-scope");
+  previousScope.hidden = [defaultChoice("time"), chinaChapter, japanChapter, frontierChapter].includes(state.selection);
+  previousScope.textContent = previousScope.hidden ? "" : state.selection + " ×";
+  document.querySelectorAll(".place-card").forEach(card =>
+    card.setAttribute("aria-pressed", String(card.dataset.country === state.country)));
+
+  const rail = $("#period-rail");
+  const buttons = [
+    ["", stages.reduce((total, [, entries]) => total + entries.length, 0)],
+    ...stages.map(([label, items]) => [label, items.length]),
+  ];
+  const signature = JSON.stringify(buttons);
+  if (rail.dataset.periods !== signature) {
+    rail.dataset.periods = signature;
+    rail.replaceChildren(...buttons.map(([period, count]) => {
+      const button = make("button", "period-stop");
+      button.type = "button";
+      button.dataset.period = period;
+      button.append(make("span", "period-mark"), make("span", "period-name", period || "全部时期"),
+        make("small", "period-count", count + " 条"));
+      button.onclick = () => {
+        state.period = period;
+        sync();
+        render();
+      };
+      return button;
+    }));
+    rail.scrollLeft = 0;
+  }
+  for (const button of rail.children) {
+    const current = button.dataset.period === state.period;
+    button.setAttribute("aria-pressed", String(current));
+    if (current && button.offsetLeft + button.offsetWidth > rail.scrollLeft + rail.clientWidth) {
+      rail.scrollLeft = button.offsetLeft - 12;
+    }
+  }
+}
+
+const galleryGrid = "row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4";
+
+function renderTimelineResults(results, items, stages) {
+  const sections = new Map();
+  for (const item of items) {
+    const stage = timelineStage(item, state.country);
+    if (!sections.has(stage)) sections.set(stage, []);
+    sections.get(stage).push(item);
+  }
+  results.replaceChildren(...stages.filter(([stage]) => sections.has(stage)).map(([stage]) => {
+    const entries = sections.get(stage);
+    const section = make("section", "timeline-era");
+    const head = make("div", "timeline-era-head");
+    const title = make("h3", "", stage);
+    title.id = "timeline-era-" + timelineStageOrder().indexOf(stage);
+    section.setAttribute("aria-labelledby", title.id);
+    head.append(title, make("span", "", timeRange(entries) + " · " + entries.length + " 条"));
+    const cards = make("div", galleryGrid);
+    cards.append(...entries.map(cardFor));
+    section.append(head, cards);
+    return section;
+  }));
+}
+
+function render() {
+  const v = views[state.view];
+  const isTimeline = state.view === "time";
+  $("#heading").textContent = isTimeline && state.country ? state.country + "服饰时间线" : v.title;
+  $("#eyebrow").textContent = v.label;
+  $("#intro").textContent = inJapanChapter()
+    ? "从绳文到令和，按日本各地的实物、图像与档案浏览穿着。"
+    : v.hint;
+  $("#context").textContent = inJapanChapter()
+    ? "地区用今地名索引。具体是出土地、制作地或穿用地，可在条目详情查看。"
+    : notes[state.selection] || "";
+  $("#timeline-tools").hidden = !isTimeline;
+  const chapters = $("#chapters");
+  chapters.hidden = isTimeline;
+  if (!isTimeline) chapters.replaceChildren(...v.choices.map(choice => {
+    const button = make("button", "", choice);
+    button.setAttribute("aria-pressed", String(choice === state.selection));
+    button.onclick = () => setChoice(choice);
+    return button;
+  }));
+  $("#who").value = state.who;
+  $("#query").value = state.q;
+  document.querySelectorAll("[data-view]").forEach(button =>
+    button.setAttribute("aria-pressed", String(button.dataset.view === state.view)));
+  const map = $("#map");
+  map.hidden = state.view !== "region";
+  if (!map.hidden) {
+    map.innerHTML = '<div class="map-surface"><img src="assets/map.webp" alt="世界陆地轮廓"></div><small>区域入口 · 底图来自 Natural Earth</small>';
+    for (const [region, longitude, latitude] of markers) {
+      const button = make("button", "map-marker", region);
+      button.style.left = ((longitude + 180) / 360 * 100) + "%";
+      button.style.top = ((85 - latitude) / 145 * 100) + "%";
+      button.setAttribute("aria-pressed", String(region === state.selection));
+      button.onclick = () => setChoice(region);
+      map.firstElementChild.append(button);
+    }
+  }
+  const stages = isTimeline ? availableStages() : [];
+  if (isTimeline) timelineOptions(stages);
+  const items = getItems();
+  $("#count").textContent = items.length + " 个条目";
+  const results = $("#results");
+  results.className = isTimeline ? "timeline-results" : galleryGrid;
+  if (isTimeline) renderTimelineResults(results, items, stages);
+  else results.replaceChildren(...items.map(cardFor));
+  if (!items.length) {
+    const empty = make("div", "no-results");
+    const reset = make("button", "reset", "清除筛选");
+    reset.onclick = () => {
+      Object.assign(state, {selection: defaultChoice(state.view), period: "", japanArea: "", chinaRegion: "", q: "", who: "全部人群"});
+      sync();
+      render();
+    };
+    empty.append(make("p", "", "这个组合尚未收录条目。"), reset);
+    results.append(empty);
+  }
+}
+
+function openDetail(id){
+ const i=catalog.find(x=>x.id===id);if(!i)return;
+ const wrap=$("#detail-body");wrap.replaceChildren();const h=make("h2","",i.title);h.id="dtitle";
+ wrap.append(make("span","eyebrow",(i.dynasty || i.japanPeriod || i.era)+"　／　"+i.when),h);
+ const generated = window.wornNotes?.[id] || {};
+ const comparison = make("div", "image-comparison");
+ const caption = i.evidence
+   ? "AI 生成的真人穿着复原。画面中超出文献与馆藏记录的细节属于演绎。"
+   : "AI 生成的穿着情境。具体断代与结构依据见参考图和资料说明。";
+ comparison.append(detailFigure(demonstrationLabel(i), wornPath(i), demonstrationAlt(i),
+   [i.when, i.indexPlace || i.place, caption].filter(Boolean).join(" · ")));
+ const reference = i.evidence ? i.reference : "assets/" + i.img;
+ if (reference) {
+   const referenceType = i.referenceKind || "证据参考图";
+   comparison.append(detailFigure(referenceType, reference, i.title, i.caption));
+ } else {
+   comparison.classList.add("single-image");
+ }
+ wrap.append(comparison, make("small","place",[i.place, i.evidenceType, i.group.join(" / ")].filter(Boolean).join("　·　")));
+ if (i.background) wrap.append(make("h3", "", "历史背景"), make("p", "", i.background));
+ if (i.evidence) wrap.append(make("p", "", i.short));
+ if (i.body) wrap.append(make("p", "", i.body));
+ if (i.geography?.length) wrap.append(make("p", "place", i.geography.join("　·　")));
+ if (generated.brief || generated.prompt) {
+   const info = make("section", "generation-info");
+   if (generated.brief) info.append(make("h3", "", "生成依据"), make("p", "", generated.brief));
+   if (generated.prompt) {
+     const disclosure = make("details", "generation-prompt");
+     disclosure.append(make("summary", "", "查看生成提示词"), make("p", "", generated.prompt));
+     info.append(disclosure);
+   }
+   wrap.append(info);
+ }
+ wrap.append(make("h3", "", "资料说明"), make("p", "", i.caveat));
+ if(i.sources.length){wrap.append(make("h3","","资料出处"));const list=make("ul","source");for(const [title,url] of i.sources){const l=make("li"),a=make("a","",title+" ↗");a.href=url;a.target="_blank";a.rel="noopener noreferrer";l.append(a);list.append(l);}wrap.append(list);}
+ addRegionalComparison(wrap, id);
+ const related=catalog.filter(x=>x.id!==id&&((i.japanPeriod ? x.japanPeriod===i.japanPeriod : x.era===i.era||x.tags.includes(i.tags[0])))).slice(0,3);if(related.length){wrap.append(make("h3","","关联阅读"));const div=make("div","era-buttons");for(const x of related){const b=make("button","",x.title);b.onclick=()=>openDetail(x.id);div.append(b);}wrap.append(div);}
+ history.replaceState(null,"","#"+id);if(!detail.open)detail.showModal();detail.scrollTop=0;
+}
+function addRegionalComparison(wrap, id) {
+ const comparison = regionalComparisons.find(group=>group.ids.includes(id));
+ if (!comparison) return;
+ const links=make("div","era-buttons");
+ for (const otherId of comparison.ids) {
+   if (otherId===id) continue;
+   const item=catalog.find(entry=>entry.id===otherId);
+   const button=make("button","",item.title);
+   button.type="button";
+   button.onclick=()=>openDetail(otherId);
+   links.append(button);
+ }
+ wrap.append(make("h3","",comparison.heading || "区域对照"),make("p","",comparison.text),links);
+}
+detail.querySelector(".close").onclick=()=>detail.close();
+detail.addEventListener("click",e=>{if(e.target===detail){const r=detail.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)detail.close();}});
+detail.addEventListener("close",()=>{const u=new URL(location.href);u.hash="";history.replaceState(null,"",u);});
+document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>pickView(b.dataset.view));
+function addOptions(select, values) {
+  select.append(...values.map(value => {
+    const option = make("option", "", value);
+    option.value = value;
+    return option;
+  }));
+}
+const chinaRegions = chinaRegionOptions.filter(region => historicalItems.some(item => item.chinaRegion === region));
+const japanAreas = japanAreasOrder.filter(region =>
+  historicalItems.some(item => item.japanPeriod && japanArea(item) === region));
+addOptions($("#country"), placeNames);
+addOptions($("#china-region"), chinaRegions);
+addOptions($("#japan-area"), japanAreas);
+$("#featured-places").append(...featuredPlaces.map(([place, imageId]) => {
+  const button = make("button", "place-card");
+  button.type = "button";
+  button.dataset.country = place;
+  const image = make("img");
+  image.src = wornPath({id: imageId});
+  image.alt = "";
+  image.loading = "lazy";
+  const label = make("span", "place-card-label");
+  label.append(make("strong", "", place), make("small", "", placeCounts.get(place) + " 条"));
+  button.append(image, label);
+  button.onclick = () => setCountry(place);
+  return button;
+}));
+$("#country").onchange = event => setCountry(event.target.value);
+$("#china-region").onchange = event => {
+  state.chinaRegion = event.target.value;
+  updateLocationFilter();
+};
+$("#japan-area").onchange = event => {
+  state.japanArea = event.target.value;
+  updateLocationFilter();
+};
+function updateLocationFilter() {
+  if (state.period && !availableStages().some(([stage]) => stage === state.period)) state.period = "";
+  sync();
+  render();
+}
+$("#frontier-toggle").onclick = () => {
+  Object.assign(state, {selection: inFrontierChapter() ? defaultChoice("time") : frontierChapter, period: ""});
+  sync();
+  render();
+};
+$("#legacy-scope").onclick = () => setChoice(defaultChoice("time"));
+$("#browse-timeline").onclick = () => pickView("time");
+$("#who").onchange=e=>{state.who=e.target.value;sync();render();};
+$("#query").oninput=e=>{state.q=e.target.value;sync();render();};
+$("#feature").onclick=()=>openDetail("egypt-pair");
+const featureLink = $("#feature-image");
+const featureItem = catalog.find(item => item.id === "egypt-pair");
+if (featureItem) {
+  const featureImg = featureLink.querySelector("img");
+  $("#feature-caption").textContent = demonstrationLabel(featureItem) + " · 古埃及双人坐像所见的穿法";
+  function showFeatureReference() {
+    const reference = "assets/" + featureItem.img;
+    if (featureImg.getAttribute("src") === reference) return;
+    featureImg.src = reference;
+    featureImg.alt = featureItem.caption;
+    featureLink.href = reference;
+    featureLink.setAttribute("aria-label", "打开双人坐像馆藏参考原图");
+    $("#feature-caption").textContent = featureItem.caption;
+  }
+  featureImg.addEventListener("error", showFeatureReference, {once: true});
+  if (featureImg.complete && !featureImg.naturalWidth) showFeatureReference();
+}
+const params = new URLSearchParams(location.search);
+if (Object.hasOwn(views, params.get("view"))) state.view = params.get("view");
+const section = params.get("section");
+state.selection = views[state.view].choices.includes(section) ? section : defaultChoice(state.view);
+if (state.view === "time") {
+  const legacyCountries = {[chinaChapter]: "中国", [frontierChapter]: "中国", [japanChapter]: "日本"};
+  state.country = placeNames.includes(params.get("country")) ? params.get("country") : (Object.hasOwn(legacyCountries, section) ? legacyCountries[section] : "");
+  if (inChineseCatalog() && chinaRegions.includes(params.get("chinaRegion"))) state.chinaRegion = params.get("chinaRegion");
+  if (inJapanChapter() && japanAreas.includes(params.get("japanRegion"))) state.japanArea = params.get("japanRegion");
+  const legacyPeriod = inChineseCatalog() ? params.get("dynasty") : inJapanChapter() ? params.get("japanPeriod") : "";
+  const period = params.get("period") || legacyPeriod;
+  if (availableStages().some(([stage]) => stage === period)) state.period = period;
+}
+if ([...$("#who").options].some(option => option.value === params.get("who"))) state.who = params.get("who");
+state.q = params.get("q") || "";
+render();
+if (location.hash) openDetail(location.hash.slice(1));
+else if (params.has("view")) requestAnimationFrame(() => $("#explore").scrollIntoView());

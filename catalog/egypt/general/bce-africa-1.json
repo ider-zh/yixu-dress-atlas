@@ -1,0 +1,44 @@
+{
+  "id": "bce-africa-1",
+  "era": "公元前证据",
+  "when": "公元前3482–3102年（衣料直接放射性碳测年，校正后95%概率区间）",
+  "date": -3482,
+  "title": "塔尔罕墓地的褶袖亚麻衣",
+  "region": "非洲",
+  "place": "埃及，开罗以南约50公里的塔尔罕墓地，2050号马斯塔巴墓",
+  "group": [
+    "未限定"
+  ],
+  "short": "成衣残件 UC28614B1。研究者对衣物本身取样测年。V形领、袖子及上身的褶裥保存下来，肘部与腋下有穿用折痕。",
+  "body": "衣物有穿用痕迹，具体穿着者未识别；年龄、性别仅有基于尺寸的假设。",
+  "caveat": "下摆已失，整衣长度及葬中原始位置未知。不能由墓葬地点认定穿者身份或制作地。",
+  "tags": [
+    "成衣与鞋履实物",
+    "考古与馆藏证据",
+    "出土衣物"
+  ],
+  "sources": [
+    [
+      "Stevenson 与 Dee，Antiquity（2016），图1、2；UCL 皮特里博物馆藏",
+      "https://www.antiquity.ac.uk/projgall/stevenson349"
+    ],
+    [
+      "补充资料",
+      "https://www.ucl.ac.uk/news/2016/feb/ucl-petrie-museums-tarkhan-dress-worlds-oldest-woven-garment"
+    ],
+    [
+      "地点定位资料",
+      "https://en.wikipedia.org/wiki/Tarkhan_(Egypt)"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "出土地；墓室曾被扰动",
+    "墓地代表点，2050号墓未单独定位"
+  ],
+  "evidenceType": "成衣与鞋履实物",
+  "country": "埃及"
+}

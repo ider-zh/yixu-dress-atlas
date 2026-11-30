@@ -1,0 +1,40 @@
+{
+  "id": "hist-cephas-java-batik",
+  "title": "爪哇棚拍肖像中的蜡染纱笼与节庆服",
+  "yearRange": [
+    1867,
+    1910
+  ],
+  "when": "约1867–1910年（照片断代）",
+  "region": "东亚与东南亚",
+  "indexPlace": "印度尼西亚 · 爪哇",
+  "place": "今印度尼西亚爪哇岛（馆方推测拍摄地）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "同期蛋白照片",
+  "short": "女子腰系带有圆扣的腰带，双手展开深浅错落的蜡染纱笼，可看到织物如何覆在带有规则纹样的衣身外。",
+  "background": "爪哇摄影师卡西安·塞法斯曾受委托拍摄日惹王宫的仪式与表演。荷兰国立博物馆把这件棚拍服饰解读为节庆装束，认为人物可能是舞者。双手特意拉开纱笼，让观察者能读出蜡染图案与穿着结构的关系。",
+  "caveat": "照片为摆拍。人物身份和摄影棚所在地未确认，黑白影像也无法确定服装原色。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 爪哇舞者棚拍肖像 RP-F-2001-17-73",
+      "https://id.rijksmuseum.nl/200492732"
+    ],
+    [
+      "荷兰国立博物馆 · 塞法斯拍摄的日惹王宫皮影戏乐队",
+      "https://www.rijksmuseum.nl/en/collection/object/A-Gamelan-Orchestra-for-a-Shadow-Puppet-Performance--682d6521b5db29400f8b30f4f6fc961a"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1867,
+  "evidence": true,
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/hist-cephas-java-batik-reference.webp",
+  "caption": "卡西安·塞法斯摄，荷兰国立博物馆藏 RP-F-2001-17-73。馆方图片标注为公有领域。 站内参考图已缩放并转为 WebP。",
+  "country": "印度尼西亚",
+  "referenceKind": "证据参考图"
+}

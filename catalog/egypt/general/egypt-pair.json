@@ -1,0 +1,31 @@
+{
+  "id": "egypt-pair",
+  "title": "双人坐像中的两种穿法",
+  "era": "古埃及",
+  "when": "约公元前 1328–1250 年",
+  "date": -1328,
+  "region": "北非",
+  "place": "埃及 · 文化地域",
+  "group": [
+    "男性",
+    "女性"
+  ],
+  "tags": [
+    "围裹",
+    "结构",
+    "罩衫"
+  ],
+  "caption": "双人坐像 · 大都会艺术博物馆 07.228.94 · 公有领域",
+  "short": "同一件雕像上，男子的流苏下装与女子的裹布打结清晰可辨。",
+  "body": "男子在长罩衫外叠穿带流苏的围裹式下装；女子将长布绕身，在胸下打结。并排坐姿让人能在同一尺度比较两人的叠穿、系结和布料垂落位置。",
+  "caveat": "这是一件新王国时期双人坐像的表现。馆方将地点标为埃及，具体城市未载。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Seated Pair Statuette",
+      "https://www.metmuseum.org/art/collection/search/549377"
+    ]
+  ],
+  "country": "埃及",
+  "reference": "images/egypt-pair-reference.webp",
+  "referenceKind": "证据参考图"
+}

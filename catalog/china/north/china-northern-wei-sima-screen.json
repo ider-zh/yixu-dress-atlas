@@ -1,0 +1,46 @@
+{
+  "id": "china-northern-wei-sima-screen",
+  "title": "司马金龙墓漆屏风上的长裙与垂带",
+  "yearRange": [
+    484,
+    484
+  ],
+  "when": "公元484年（北魏太和八年，墓葬纪年）",
+  "region": "东亚与东南亚",
+  "indexPlace": "中国 · 山西大同",
+  "place": "山西大同司马金龙墓（出土地）",
+  "group": [
+    "女性"
+  ],
+  "dynasty": "南北朝",
+  "evidenceType": "出土漆画",
+  "short": "《列女传》故事中的女性衣袖宽阔，曳地长裙叠出多重色边，腰侧细长裙带随身势扬起。",
+  "background": "司马金龙是由南方渡江北上的东晋宗室成员，后来娶北魏公主。墓中漆屏风以朱漆为地、以墨线描人，讲述《列女传》等典籍中的故事。良渚博物院认为，图中拖地裙摆与飘扬裙带体现了南方衣着风格进入北魏贵族图像的过程。",
+  "caveat": "484年是墓葬纪年。画中的古代人物由画家按造型程式表现，具体裁片、材质及穿用场合无法从漆画确定。",
+  "sources": [
+    [
+      "良渚博物院 · 司马金龙墓漆画屏风",
+      "https://www.lzmuseum.cn/LiangBoXinWen/20244432047.html"
+    ],
+    [
+      "山西博物院副院长解读 · 纪年和出土语境",
+      "https://sx.cri.cn/2022-05-21/187c3800-1f9a-2faa-b25f-c8618e7e9186.html"
+    ],
+    [
+      "维基共享资源 · 漆画原图与公有领域说明",
+      "https://commons.wikimedia.org/wiki/File:Lacquer_painting_over_wood,_Northern_Wei.jpg"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 484,
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/china-northern-wei-sima-screen-reference.webp",
+  "caption": "山西博物院藏北魏人物故事漆屏风。维基共享资源收录的公有领域平面影像。 站内参考图已缩放并转为 WebP。",
+  "chinaRegion": "华北",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

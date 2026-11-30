@@ -1,0 +1,50 @@
+{
+  "id": "china-sui-wuhan-longguan",
+  "title": "武汉隋墓陶俑的笼冠与袴褶服",
+  "yearRange": [
+    581,
+    618
+  ],
+  "when": "公元581–618年（隋代，墓葬断代）",
+  "region": "东亚与东南亚",
+  "indexPlace": "中国 · 湖北武汉",
+  "place": "湖北武汉周家大湾241号隋墓（出土地）",
+  "group": [
+    "男性"
+  ],
+  "dynasty": "隋",
+  "evidenceType": "出土墓俑",
+  "short": "陶俑头戴高笼冠，身着交领束腰袴褶服，胸前抬手，袖口套叠，长袖布幅下垂。",
+  "background": "中国国家博物馆将这件隋墓陶俑的衣冠与北朝部分官吏、侍从的服装相联系。馆方梳理了笼冠从汉代武弁大冠演变为罩在包发之帻上的硬壳形冠饰的过程。隋墓中的俑展示了旧衣冠样式在新王朝中的延续。",
+  "caveat": "俑的造型能说明冠形与衣着轮廓。原颜色、衣料、精确品秩和人物身份未能确定。",
+  "sources": [
+    [
+      "中国国家博物馆 · 笼冠陶俑",
+      "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211111_252109.shtml"
+    ],
+    [
+      "中国国家博物馆 · 古代中国，隋唐五代展陈",
+      "https://www.chnmuseum.cn/portals/0/web/zt/gudai/detail6.html"
+    ],
+    [
+      "Windmemories · 笼冠陶俑原照（CC BY-SA 4.0）",
+      "https://commons.wikimedia.org/wiki/File:20251026_Pottery_Figure_with_Longguan_High_Hat.jpg"
+    ],
+    [
+      "原照许可 CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 581,
+  "evidence": true,
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/china-sui-wuhan-longguan-reference.webp",
+  "caption": "笼冠陶俑，中国国家博物馆藏。Windmemories 摄，CC BY-SA 4.0，站内图像经缩放转码。 站内参考图已缩放并转为 WebP。",
+  "chinaRegion": "华中",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

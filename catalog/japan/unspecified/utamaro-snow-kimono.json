@@ -1,0 +1,38 @@
+{
+  "id": "utamaro-snow-kimono",
+  "title": "喜多川歌麿笔下雪夜艺伎的层叠和服",
+  "era": "近现代",
+  "date": 1797,
+  "yearRange": [
+    1797,
+    1797
+  ],
+  "when": "约 1797 年（版画制作）",
+  "region": "东亚与东南亚",
+  "indexPlace": "日本 · 江户时代",
+  "place": "日本，江户时代（制作文化；画中街道未详）",
+  "group": [
+    "女性"
+  ],
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "浮世绘木版画",
+  "short": "雪夜持伞的艺伎穿红褐长和服，领口露出浅色叠层，下摆露出红底浅花纹衣层，搭配灰褐宽腰带。",
+  "background": "喜多川歌麿把艺伎和携三味线盒的随从画入雪夜出行场景。版画为观察江户时代演艺人员在室外如何层叠衣物和携带纸伞提供了线索。",
+  "caveat": "色彩与轮廓受木版画表现方式影响。图像无法判定衣物纤维或层数全貌。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · JP1665",
+      "https://www.metmuseum.org/art/collection/search/55862"
+    ]
+  ],
+  "reference": "images/utamaro-snow-kimono-reference.webp",
+  "caption": "喜多川歌麿木版画，大都会艺术博物馆藏，公有领域。",
+  "japanPeriod": "江户",
+  "country": "日本",
+  "japanRegion": "地点未详",
+  "referenceKind": "证据参考图"
+}

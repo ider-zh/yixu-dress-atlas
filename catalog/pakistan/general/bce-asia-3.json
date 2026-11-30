@@ -1,0 +1,43 @@
+{
+  "id": "bce-asia-3",
+  "era": "公元前证据",
+  "when": "成熟哈拉帕阶段，约公元前2600–1900年（文化阶段范围）",
+  "date": -2600,
+  "title": "哈拉帕墓内原位记录的贝镯",
+  "region": "亚洲",
+  "place": "今巴基斯坦旁遮普省，哈拉帕墓地",
+  "group": [
+    "未限定"
+  ],
+  "short": "200a号墓的女性左臂有两只贝镯，147a号墓的男性左腕有一只贝镯。女性骨盆右侧另有五颗红玉髓珠，位置与腕部贝镯分开记录。",
+  "body": "发掘报告记录的女性（200a）及男性（147a）墓主",
+  "caveat": "可以确定器物与骨骼的相对位置；墓例不足以断言日常佩戴习惯，也无法把散珠自动复原成完整腰带。",
+  "tags": [
+    "原位穿戴记录",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "哈拉帕考古发掘项目，1988年发掘报告，图29、33及200a、147a号墓描述",
+      "https://www.harappa.com/sites/default/files/pdf/Kenoyer1989_Excavation%20at%20Harappa-1988.pdf"
+    ],
+    [
+      "补充资料",
+      "https://www.harappa.com/beas/chronology"
+    ],
+    [
+      "地点定位资料",
+      "https://en.wikipedia.org/wiki/Harappa"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "出土地；入葬时饰物位置",
+    "古城遗址代表点，未定位墓室"
+  ],
+  "evidenceType": "原位穿戴记录",
+  "country": "巴基斯坦"
+}

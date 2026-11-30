@@ -1,0 +1,52 @@
+{
+  "id": "qing-hezhe-fishskin-jacket",
+  "title": "黑龙江流域赫哲族的鱼皮短衣",
+  "yearRange": [
+    1875,
+    1900
+  ],
+  "when": "1875–1900 年（馆方断代）",
+  "region": "东亚",
+  "indexPlace": "中国东北 · 黑龙江流域",
+  "place": "中国东北黑龙江流域（赫哲族活动地域，藏品具体制作地未详）",
+  "group": [
+    "未限定"
+  ],
+  "dynasty": "清",
+  "chinaRegion": "东北",
+  "evidenceType": "馆藏鱼皮成衣 RISD Museum 2016.95",
+  "short": "浅褐色鱼皮顺长拼接，部分接缝呈尖角。短衣正中开襟，以小袢扣合，袖部平直。靠近衣边和下摆的浅黄卷纹与鱼皮深浅相衬。",
+  "background": "黑龙江、松花江和乌苏里江流域的一些赫哲社区将捕获的鱼加工为衣料。剥皮、晾干、刮鳞和捶熟之后，可将多张鱼皮裁剪拼缝为衣物。这件短衣保留的深浅皮面和拼接线，让材料利用方式可见。",
+  "caveat": "黑龙江流域用来指示族群活动地域。馆方将藏品归于中国，现有资料不足以缩小到具体村落，亦未确定这件衣物的鱼种、穿着者或使用场合。",
+  "sources": [
+    [
+      "罗德岛设计学院博物馆 · Hezhe Fish Skin Jacket，2016.95",
+      "https://risdmuseum.org/art-design/collection/hezhe-fish-skin-jacket-201695"
+    ],
+    [
+      "罗德岛设计学院博物馆 · 1875–1900 年断代",
+      "https://risdmuseum.org/sites/default/files/inline-files/Decolonial_Anti-racist%20work.pdf"
+    ],
+    [
+      "中国非物质文化遗产网 · 赫哲族鱼皮制作技艺",
+      "https://www.ihchina.cn/Article/Index/detail?id=14425"
+    ],
+    [
+      "馆方照片 · Wikimedia Commons，CC0",
+      "https://commons.wikimedia.org/wiki/File:1875-1900_Hezhe_(Nanai)_fishskin_jacket_01.jpg"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1875,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据",
+    "民族服饰"
+  ],
+  "reference": "images/qing-hezhe-fishskin-jacket-reference.webp",
+  "caption": "赫哲族鱼皮短衣，罗德岛设计学院博物馆藏（2016.95）。馆方照片，CC0。 站内参考图已缩放并转为 WebP。",
+  "frontier": true,
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

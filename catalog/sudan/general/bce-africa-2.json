@@ -1,0 +1,44 @@
+{
+  "id": "bce-africa-2",
+  "era": "公元前证据",
+  "when": "公元前1700–1550年（古典克尔玛时期，展览目录断代）",
+  "date": -1700,
+  "title": "克尔玛K 332墓的皮裙、珠带与项链",
+  "region": "非洲",
+  "place": "今苏丹，克尔玛墓地K 332墓",
+  "group": [
+    "未限定"
+  ],
+  "short": "墓中遗体身上发现的珠饰组合。馆方记录了系珠带的皮裙、蓝釉石英珠项链、装饰逾千颗釉陶珠的衣物和红玉髓圆珠项链。后者的馆藏号为20.1727，纽约大学展览目录第24项注明墓号。",
+  "body": "墓中一名死者；所引展签未指明这位穿者的性别或年龄。",
+  "caveat": "出土位置支持此人的入葬穿戴；日常穿用频率、衣物完整裁片、具体串珠图案及社会身份待考。",
+  "tags": [
+    "原位穿戴记录",
+    "考古与馆藏证据",
+    "出土衣物"
+  ],
+  "sources": [
+    [
+      "圣路易斯艺术博物馆《Nubia: Treasures of Ancient Africa》，Ball-bead Necklace，20.1727；纽约大学古代世界研究所展览目录第24项",
+      "https://www.slam.org/accessibility/nubia-treasures-of-ancient-africa/"
+    ],
+    [
+      "补充资料",
+      "https://isaw.nyu.edu/exhibitions/nubia/checklist.html"
+    ],
+    [
+      "地点定位资料",
+      "https://whc.unesco.org/en/tentativelists/6594"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "入葬与出土地",
+    "克尔玛遗址群代表点，K 332号墓未单独定位"
+  ],
+  "evidenceType": "原位穿戴记录",
+  "country": "苏丹"
+}

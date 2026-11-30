@@ -1,0 +1,39 @@
+{
+  "id": "chimu-feather-tunic",
+  "title": "秘鲁纳斯卡谷出土的奇穆羽饰罩衣",
+  "era": "工业革命前",
+  "date": 1201,
+  "yearRange": [
+    1201,
+    1500
+  ],
+  "when": "13–15 世纪（图录断代）",
+  "region": "南美洲",
+  "indexPlace": "秘鲁 · 纳斯卡谷",
+  "place": "秘鲁纳斯卡谷的墓葬（图录记录的出土地；奇穆为文化归属）",
+  "group": [
+    "未限定"
+  ],
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬出土棉底羽饰罩衣",
+  "short": "近方形的棉织底布从肩部折下，中央开领，两侧以系带固定。罩衣两面覆盖彩羽，正面深色地上有红橙色大人物与两侧黄羽小人物，下摆有黄羽横带。",
+  "background": "安第斯沿岸的工匠将羽毛成排附在织物上，用色块组织人物图案。图录指出罩衣的织造有秘鲁北岸特征，早年采集记录却把它定位在南岸纳斯卡谷的墓葬。",
+  "caveat": "图录年代为估计范围。埋藏记录不能说明穿者年龄、身份、具体仪式或这件罩衣的制作地点，图中的内层衣物为示意。",
+  "sources": [
+    [
+      "史密森尼国家自然历史博物馆 · A38710",
+      "https://www.si.edu/object/feathered-cotton-poncho%3Anmnhanthropology_8132983"
+    ],
+    [
+      "大都会艺术博物馆《Peruvian Featherworks》，图版 1",
+      "https://cdn.sanity.io/files/cctd4ker/production/31c8a06702fb75f8691def6166415395be8eea9b.pdf#page=117"
+    ]
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "秘鲁"
+}

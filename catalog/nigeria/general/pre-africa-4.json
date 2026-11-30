@@ -1,0 +1,40 @@
+{
+  "id": "pre-africa-4",
+  "era": "工业革命前",
+  "when": "约1540–1570年",
+  "date": 1540,
+  "title": "贝宁王庭浮雕里的珠冠与叠层项圈",
+  "region": "非洲",
+  "place": "埃多人贝宁王国宫廷，今尼日利亚贝宁城（作品的宫廷语境）",
+  "group": [
+    "未限定"
+  ],
+  "short": "骑马的奥巴位于画面中心，佩戴珊瑚珠冠与多层珠链高领，侍从位于其侧。大都会馆藏图与教育资料可对照观察头、颈、胸的礼仪服饰和人物等级。",
+  "body": "贝宁王国时期 · 1978.412.309",
+  "caveat": "金属浮雕记录王庭典礼的图像表达，人物尺度含等级寓意。服饰的原色和普通人的日常穿着须另取证。",
+  "tags": [
+    "同期黄铜浮雕",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/310752"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/310752/683015/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-africa-4-reference.webp",
+  "caption": "馆方标注 Public Domain（开放获取）。",
+  "material": "贝宁王国时期",
+  "evidenceType": "同期黄铜浮雕",
+  "yearRange": [
+    1540,
+    1570
+  ],
+  "country": "尼日利亚",
+  "referenceKind": "证据参考图"
+}

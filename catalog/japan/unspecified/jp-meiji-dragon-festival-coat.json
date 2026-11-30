@@ -1,0 +1,38 @@
+{
+  "id": "jp-meiji-dragon-festival-coat",
+  "title": "明治时期龙虎纹祭礼外衣",
+  "yearRange": [
+    1868,
+    1912
+  ],
+  "when": "1868–1912 年（明治时期）",
+  "region": "东亚",
+  "indexPlace": "日本",
+  "place": "日本（馆方将同类外衣可能的使用地指向本州山阴地区）",
+  "group": [
+    "祭礼服装"
+  ],
+  "japanPeriod": "明治",
+  "evidenceType": "大都会艺术博物馆藏防染绘彩棉布外衣，1986.337",
+  "short": "大幅黑龙与青蓝卷云占据背部上半，棕金色虎、竹叶与海浪排布在下摆。",
+  "background": "这件棉布外衣以防染与手绘形成大幅纹样。馆方指出，云海之龙与竹间之虎都沿用了传入日本的中国图像传统，衣襟所绘的松、竹、梅也有「岁寒三友」的寓意。类似外衣或曾用于日本海沿岸山阴地区的祭礼或地方戏剧表演。",
+  "caveat": "馆方未确定这件外衣的具体制作地点或穿用者。复原以馆藏背面为依据，人物、下装和鞋履为补配。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 龙虎纹祭礼外衣，1986.337",
+      "https://www.metmuseum.org/art/collection/search/65155"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1868,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/jp-meiji-dragon-festival-coat-reference.webp",
+  "caption": "明治时期祭礼外衣背面，大都会艺术博物馆藏，1986.337。 站内参考图已缩放并转为 WebP。",
+  "country": "日本",
+  "japanRegion": "地点未详",
+  "referenceKind": "证据参考图"
+}

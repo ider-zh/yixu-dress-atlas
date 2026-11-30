@@ -1,0 +1,43 @@
+{
+  "id": "japan-heian-genji-takekawa-layered-robes",
+  "title": "《源氏物语绘卷·竹河二》中的贵族女子层叠衣袍",
+  "yearRange": [
+    1101,
+    1185
+  ],
+  "when": "12世纪（平安时代，绘卷断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 京都",
+  "place": "日本平安京（今京都，故事的宫廷文化背景；绘卷作画地点未详）",
+  "group": [
+    "女性",
+    "贵族"
+  ],
+  "japanPeriod": "平安",
+  "evidenceType": "传世绘卷图像",
+  "short": "画面右上的女子披垂长发，黄褐色宽袖上有成列圆形纹样，前缘和袖口露出橙、浅黄与深绿的多重衣缘。",
+  "background": "《竹河二》是《源氏物语绘卷》第四十四帖的图画之一。时值春日，玉鬘家的两位女儿在宅中对弈，以庭院的樱花树为赌注。女房坐在廊边助兴并唱和。所取局部呈现一位临廊而坐的贵族女子，宽袖和层叠衣缘顺着坐姿铺在木板上。",
+  "caveat": "年代依据现存绘卷，地点按小说场景的文化背景索引。局部可辨衣缘叠压与纹样，具体衣袍件数、纤维、原始配色与画中人物姓名仍待考。",
+  "sources": [
+    [
+      "德川美术馆 · 国宝《源氏物语绘卷》第四十四帖《竹河二》",
+      "https://www.tokugawa-art-museum.jp/collections/%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AA%9E%E7%B5%B5%E5%B7%BB%E3%80%80%E7%AB%B9%E6%B2%B3%E4%BA%8C/"
+    ],
+    [
+      "德川美术馆供图 · Google Arts & Culture 全幅及场景说明",
+      "https://artsandculture.google.com/asset/illustrated-tale-of-genji-pictorial-section-of-chapter-takekawa-%E2%85%A1-unknown/xwE2zXIBtH6Crg?hl=ja"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1101,
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "重袿",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "日本",
+  "japanRegion": "近畿"
+}

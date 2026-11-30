@@ -1,0 +1,39 @@
+{
+  "id": "japan-ryukyu-bingata-yellow-robe",
+  "title": "琉球黄地红型花鸟纹袍",
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪（馆方断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 冲绳琉球群岛",
+  "place": "琉球群岛（馆方归为今日本冲绳）",
+  "group": [
+    "琉球"
+  ],
+  "japanPeriod": "跨时期",
+  "evidenceType": "大都会艺术博物馆藏红型染袍实物，1983.417a, b",
+  "short": "芥黄色丝绉地上，枝叶和花纹自肩部垂落，飞鸟和弯曲芦草分布在袍摆上方。",
+  "background": "红型（びんがた）是琉球发展出的染织工艺。大都会艺术博物馆说明，这件丝绉袍用型纸施防染糊，再以笔刷把颜色填入纹样。采用这种工艺时，通常在染底色前用糊覆盖上过色的部分，最后洗去防染糊。图案中的花、鸟与草以不同色彩呈现在同一件袍服上。",
+  "caveat": "现存记录把藏品断在 19 世纪，制作年份、岛屿、原穿着者与正式场合均未详，无法确定制作时琉球王国是否仍在。AI 图的内搭和鞋履为示意。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Robe，1983.417a, b，藏品实物及红型工艺",
+      "https://www.metmuseum.org/art/collection/search/51083"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1800,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "红型染丝绉袍",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/japan-ryukyu-bingata-yellow-robe-reference.webp",
+  "caption": "19 世纪琉球黄地红型花鸟纹袍，大都会艺术博物馆 1983.417a, b。 站内参考图已缩放并转为 WebP。",
+  "country": "日本",
+  "japanRegion": "冲绳・琉球",
+  "referenceKind": "证据参考图"
+}

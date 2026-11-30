@@ -1,0 +1,42 @@
+{
+  "id": "qing-kashgar-shaw-gift-robe",
+  "title": "喀什赠予罗伯特·肖的绣花红绸男袍",
+  "yearRange": [
+    1801,
+    1869
+  ],
+  "when": "1801–1869 年（馆方断代），1869 年有受赠记录",
+  "region": "东亚",
+  "indexPlace": "新疆 · 喀什",
+  "place": "新疆喀什（馆方标注的制作地与 1869 年受赠地）",
+  "group": [
+    "男性"
+  ],
+  "dynasty": "清",
+  "chinaRegion": "西北",
+  "evidenceType": "馆藏丝绸绣袍与同期旅行记录",
+  "short": "红绸男袍近直开襟，宽袖向袖口收窄。丝线、金属线勾出成组的大团花，蓝灰窄缘沿领襟和下摆收边，翻开衣角露出扎染丝里。",
+  "background": "1868–1869 年，英国旅行者罗伯特·肖自英属印度到叶尔羌和喀什。馆方把这件袍与他 1869 年 4 月 6 日收到的临别礼物联系起来，赠礼者是当时据有喀什的阿古柏。衣袍和旅行文字共同记录了当地以服装作为正式馈赠的一次交往。",
+  "caveat": "年代区间为馆方断代，1869 年是受赠记录的年份，具体制作年及工匠未详。卷起袍角展示里料来自馆方陈列方式，实际穿用时怎样露出里料无法确定。",
+  "sources": [
+    [
+      "牛津大学阿什莫林博物馆 · 男袍，EAX.3975",
+      "https://jameelcentre.ashmolean.org/object/EAX.3975"
+    ],
+    [
+      "阿什莫林博物馆 · 多角度照片与旅行记摘录",
+      "https://jameelcentre.ashmolean.org/collection/3/per_page/50/offset/0/sort_by/date/object/10879"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1801,
+  "evidence": true,
+  "frontier": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "country": "中国"
+}

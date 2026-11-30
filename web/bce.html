@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>衣绪 · 全球服装设计百科</title>
+<script>
+  const ids = ["bce-africa-1", "bce-africa-2", "bce-africa-3", "bce-america-1", "bce-america-2", "bce-america-3", "bce-america-4", "bce-asia-1", "bce-asia-2", "bce-asia-3", "bce-asia-4", "bce-pacific-1", "bce-pacific-2", "bce-west-1", "bce-west-2", "bce-west-3", "bce-extra-1", "bce-extra-2"];
+  const url = new URL("./", location.href);
+  url.searchParams.set("view", "time");
+  url.searchParams.set("section", "公元前证据");
+  const fragment = location.hash.slice(1);
+  const number = /^research-(\d+)$/.exec(fragment);
+  const entry = number ? ids[Number(number[1]) - 1] : "bce-" + fragment;
+  if (ids.includes(entry)) url.hash = entry;
+  location.replace(url);
+</script>
+<a href="./?view=time&amp;section=公元前证据">在衣绪时间线查看公元前证据条目</a>
+</html>

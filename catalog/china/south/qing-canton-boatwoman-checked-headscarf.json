@@ -1,0 +1,51 @@
+{
+  "id": "qing-canton-boatwoman-checked-headscarf",
+  "title": "广州船家妇女肖像中的格纹头巾与斜襟上衣",
+  "yearRange": [
+    1869,
+    1869
+  ],
+  "when": "1869年（档案著录的拍摄年）",
+  "region": "东亚与东南亚",
+  "indexPlace": "中国 · 广东广州",
+  "place": "广东广州（照片著录拍摄地）",
+  "group": [
+    "女性"
+  ],
+  "dynasty": "清",
+  "chinaRegion": "华南",
+  "evidenceType": "同期玻璃湿版摄影",
+  "short": "头巾的细格纹顺头顶转折，花形与折线纹集中在织边。头巾覆住头发，围过领口。上衣宽松，斜襟由细布扣收合。",
+  "background": "19世纪广州有许多在船上生活和谋生的居民。摄影师约翰·汤姆森1869年为一位船家妇女拍摄这张肖像，保留了她系头巾与穿素衣的样貌。威康档案记载，同一位妇女还曾以另一条头巾入镜，可用来观察单个穿着者如何更换日常配饰。",
+  "caveat": "这是有布景的坐姿肖像。照片只显示上半身，未记录头巾与上衣的原色、材质，也没有拍到劳动动作。",
+  "sources": [
+    [
+      "Wellcome Collection · 广州船家妇女，档案19616i，底片686a",
+      "https://wellcomecollection.org/works/sm3gn2kb"
+    ],
+    [
+      "Wellcome Collection · 广州两位船家妇女与水上生活",
+      "https://wellcomecollection.org/works/jjyd82ey"
+    ],
+    [
+      "Wikimedia Commons · 威康影像 L0056473 与授权",
+      "https://commons.wikimedia.org/wiki/File:A_Chinese_boatwoman_by_John_Thomson_Wellcome_L0056473.jpg"
+    ],
+    [
+      "数字图像许可 CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1869,
+  "evidence": true,
+  "tags": [
+    "历史照片",
+    "头巾",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/qing-canton-boatwoman-checked-headscarf-reference.webp",
+  "caption": "约翰·汤姆森摄，Wellcome Collection 19616i，数字图像 L0056473。Wellcome Collection，CC BY 4.0。 站内参考图已缩放并转为 WebP。",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

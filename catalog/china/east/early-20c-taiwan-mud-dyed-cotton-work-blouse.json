@@ -1,0 +1,47 @@
+{
+  "id": "early-20c-taiwan-mud-dyed-cotton-work-blouse",
+  "title": "台湾早期农家可能用泥染的棉布大襟衫",
+  "yearRange": [
+    1895,
+    1926
+  ],
+  "when": "1895–1926 年（馆方断代）",
+  "region": "东亚",
+  "indexPlace": "台湾",
+  "place": "台湾汉人服饰脉络（馆方研究背景），制造地未详",
+  "group": [
+    "未限定"
+  ],
+  "dynasty": "晚清至20世纪初",
+  "chinaRegion": "华东",
+  "evidenceType": "馆藏棉布大襟衫实物",
+  "short": "七分袖、短立领，右开大襟。下颌、衣襟和侧身共缀八对同色直布扣。素棉布现呈温和的浅米黄色。",
+  "background": "台湾历史博物馆指出，这件衫的窄滚边和布扣都用本色棉布制作，衣身合体，长度过臀。馆方援引阳明山旧俗的口述资料和六堆客家传统服饰研究，指出早期台湾乡间有人用黄泥给白粗布染色，再做成做工用的衣服。馆方据此推测，这件素棉衫属于当地泥染劳动服。",
+  "caveat": "泥染与劳动用途是馆方根据形制和文献提出的判断，未见纤维检测或原穿着者记录。染后原色、制作地点和穿着者性别未详。图中裤装为搭配示意。",
+  "sources": [
+    [
+      "台湾历史博物馆 · 白棉质立领大襟衫 2003.008.0450",
+      "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.008.0450"
+    ],
+    [
+      "文化部典藏网 · 同件正面原图及 CC BY 授权",
+      "https://collections.culture.tw/Object?RNO=MjAwMy4wMDguMDQ1MA%3D%3D&SYSUID=11"
+    ],
+    [
+      "开放博物馆 · 同件编目与文献出处",
+      "https://openmuseum.tw/muse/digi_object/dd2ef0b74671072c04d173ea7778556a"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1895,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "大襟棉衫",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/early-20c-taiwan-mud-dyed-cotton-work-blouse-reference.webp",
+  "caption": "白棉质立领大襟衫，台湾历史博物馆 2003.008.0450，CC BY。馆藏正面照片已缩放。 站内参考图已缩放并转为 WebP。",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

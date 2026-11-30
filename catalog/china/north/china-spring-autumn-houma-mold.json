@@ -1,0 +1,45 @@
+{
+  "id": "china-spring-autumn-houma-mold",
+  "title": "侯马立人陶范上的月牙形冠与双结腰带",
+  "yearRange": [
+    -650,
+    -550
+  ],
+  "when": "春秋中期（馆方断代）",
+  "region": "东亚",
+  "indexPlace": "中国山西 · 侯马",
+  "place": "今山西侯马铸铜遗址（出土地，1961 年发掘）",
+  "group": [
+    "未限定"
+  ],
+  "dynasty": "春秋",
+  "evidenceType": "铸铜遗址出土立人陶范",
+  "short": "工匠在陶范中刻画了戴月牙形冠、穿及脚面长衣的人。腰带在身前打成成对的结，下垂双穗。",
+  "background": "春秋中期以后的侯马铸铜作坊大量采用陶范铸造。范面留下的人形和衣纹为观察当时晋地的衣着提供了线索，也保留了月牙形冠、衣襟纹条与腰前系结的相对位置。",
+  "caveat": "陶范是铸造工具，现存原范有残缺。图像依据范面和发表线图，衣料和色彩属于演示推测，人物身份和实际穿着场合未详。",
+  "sources": [
+    [
+      "深圳博物馆 · 立人陶范馆方断代",
+      "https://www.shenzhenmuseum.com/webCollection/collectionDetail?exId=ce6f48356bce4520b21428b28e2eebb7&resId=55a52e864ef146849a6ddf7ba0b51ed6"
+    ],
+    [
+      "中国国家博物馆 · 古代中国陈列中的侯马立人陶范",
+      "https://www.chnmuseum.cn/portals/0/web/zt/gudai/detail3.html"
+    ],
+    [
+      "山西考古博物馆 · 标本ⅡT13F34:4、5及线图",
+      "https://www.sohu.com/a/990465683_121106991"
+    ]
+  ],
+  "era": "公元前证据",
+  "date": -650,
+  "evidence": true,
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "reference": null,
+  "caption": null,
+  "chinaRegion": "华北",
+  "country": "中国"
+}

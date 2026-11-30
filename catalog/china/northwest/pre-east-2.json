@@ -1,0 +1,43 @@
+{
+  "id": "pre-east-2",
+  "era": "工业革命前",
+  "when": "7世纪，唐代",
+  "date": 618,
+  "title": "唐代骑马女子的高冠宽檐帽",
+  "region": "东亚与东南亚",
+  "place": "新疆阿斯塔那（馆方推测来源）",
+  "group": [
+    "女性"
+  ],
+  "short": "侧面图能看见突出帽冠和向两侧伸出的宽帽檐。骑者坐在鞍上，长袖上衣从肩到腕收贴手臂；把目光移向腿部，可以看到绿色衣料沿马侧下垂。",
+  "body": "唐 · 51.93a, b",
+  "caveat": "人物是彩绘泥俑，形象不能给出衣料材质。馆方将阿斯塔那列作可能的来源地。",
+  "tags": [
+    "同时期随葬泥俑",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/42124"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/42124/159477/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-east-2-reference.webp",
+  "caption": "馆方藏品页将本件照片标为 Public Domain，可按 The Met Open Access 复用。",
+  "material": "唐",
+  "evidenceType": "同时期随葬泥俑",
+  "yearRange": [
+    618,
+    700
+  ],
+  "dynasty": "唐",
+  "chinaRegion": "西北",
+  "frontier": true,
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

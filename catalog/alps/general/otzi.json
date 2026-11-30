@@ -1,0 +1,35 @@
+{
+  "id": "otzi",
+  "title": "冰人的皮衣与独立裤腿",
+  "era": "区域史前",
+  "when": "约公元前 3300 年",
+  "date": -3300,
+  "region": "欧洲",
+  "place": "阿尔卑斯山 · 发现地",
+  "group": [
+    "男性"
+  ],
+  "tags": [
+    "皮革",
+    "结构",
+    "保暖",
+    "出土衣物"
+  ],
+  "caption": "依据馆方描述绘制的部件示意",
+  "short": "两条裤腿分别系在腰间，皮衣由深浅相间的兽皮条拼缝而成。",
+  "body": "南蒂罗尔考古博物馆记录了 Ötzi 随身的衣物，包括羊皮拼制的外衣、两条独立的山羊皮裤腿和填入干草的鞋。观察腰与腿之间的连接，比把它想象成一条现代长裤更接近实物。",
+  "caveat": "这些部件属于一位在山口发现的男性个体。草编物的具体用途仍有争议。",
+  "sources": [
+    [
+      "南蒂罗尔考古博物馆 · Clothing",
+      "https://www.iceman.it/en/oetzi/clothing"
+    ],
+    [
+      "博物馆 · 年代与人物",
+      "https://www.iceman.it/en/news/the-south-tyrol-museum-of-archaeology-in-bolzano-is-25-years-old-_439"
+    ]
+  ],
+  "country": "阿尔卑斯山",
+  "reference": "images/otzi-reference.webp",
+  "referenceKind": "结构示意"
+}

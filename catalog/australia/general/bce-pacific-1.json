@@ -1,0 +1,34 @@
+{
+  "id": "bce-pacific-1",
+  "era": "公元前证据",
+  "when": "晚更新世，同层材料给出超过 32,000 BP 的测年；保留报告单位，未换算为精确公元前年份",
+  "date": -32000,
+  "title": "曼杜曼杜溪岩棚的穿孔芋螺珠",
+  "region": "大洋洲",
+  "place": "澳大利亚西澳州，开普岭半岛，Mandu Mandu Creek 岩棚",
+  "group": [
+    "未限定"
+  ],
+  "short": "岩棚出土22枚小型芋螺珠。人工穿孔等痕迹支持穿绳使用；年代来自同一地层中另一种海贝的测年。",
+  "body": "佩戴者未定",
+  "caveat": "出土记录没有确定佩戴者或身体位置，无法判断是项链、头饰、缀衣或其他组合，也无法复原整套衣装。",
+  "tags": [
+    "饰物与加工痕迹",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "澳大利亚国家遗产数据库 Ningaloo Coast，按 Mandu Mandu Creek 检索；原始发表为 Kate Morse（1993），Antiquity 67，877–883，doi:10.1017/S0003598X00063894。",
+      "https://www.agriculture.gov.au/sites/default/files/documents/ningaloo.pdf"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "caption": "原始资料与图版见下方出处。",
+  "material": "",
+  "geography": [
+    "考古出土地；坐标如需公开，可按半岛标示"
+  ],
+  "evidenceType": "饰物与加工痕迹",
+  "country": "澳大利亚"
+}

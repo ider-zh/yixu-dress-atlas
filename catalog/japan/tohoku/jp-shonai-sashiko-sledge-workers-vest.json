@@ -1,0 +1,43 @@
+{
+  "id": "jp-shonai-sashiko-sledge-workers-vest",
+  "title": "山形庄内平原拉橇用刺子无袖工作衣",
+  "yearRange": [
+    1867,
+    1933
+  ],
+  "when": "19 世纪末至 20 世纪初（馆方断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 山形县庄内平原",
+  "place": "日本本州北部山形县庄内平原（馆方说明这种工作衣的使用地）",
+  "group": [
+    "农人"
+  ],
+  "japanPeriod": "跨时期",
+  "evidenceType": "大都会艺术博物馆藏无袖工作衣实物，1978.66",
+  "short": "无袖衣用多块布料拼接，两处密绣的柿花纹加固拉橇带压到的肩胸位置。",
+  "background": "山形县庄内平原的农人会拉橇把肥料运进田里。大都会艺术博物馆介绍，当地农妇用刺子针法加固橇带容易摩擦的部位。本件加固片上反复出现的几何纹称为柿花纹，取形于柿花的花萼与花瓣。肩部和领口拼用了带丝条纹的布片，馆方推测这些布片可能来自较正式的衣服。",
+  "caveat": "藏品页以世纪之交的宽泛年代断代，1867–1933 年是馆方开放数据提供的检索区间。现有馆照为黑白照片，复原色彩和内搭、鞋履为示意。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Sleeveless Work Jacket for Sledge Pulling (Sorihiki Sodenashi)，1978.66",
+      "https://www.metmuseum.org/art/collection/search/59664"
+    ],
+    [
+      "大都会艺术博物馆 · 1978.66 开放数据和年代字段",
+      "https://collectionapi.metmuseum.org/public/collection/v1/objects/59664"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1867,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "柿花纹刺子背心",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/jp-shonai-sashiko-sledge-workers-vest-reference.webp",
+  "caption": "19 世纪末至 20 世纪初的庄内拉橇无袖工作衣正面，大都会艺术博物馆 1978.66。 公有领域，大都会艺术博物馆开放图像。 站内参考图已缩放并转为 WebP。",
+  "country": "日本",
+  "japanRegion": "东北",
+  "referenceKind": "证据参考图"
+}

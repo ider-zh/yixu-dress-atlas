@@ -1,0 +1,42 @@
+{
+  "id": "pre-east-6",
+  "era": "工业革命前",
+  "when": "18世纪，康熙年间（两项断代交集约1701–1722）",
+  "date": 1701,
+  "title": "康熙时期的丝织龙袍",
+  "region": "东亚与东南亚",
+  "place": "中国，具体制作地未载",
+  "group": [
+    "未限定"
+  ],
+  "short": "平展照中，领边沿胸部斜向腋下；龙纹沿上身与腰部分布。下摆的彩色斜线形成密集的宽边，与上方翻卷的波纹连作一体。馆方记录材料为丝与金属线。",
+  "body": "清康熙 · 1975.411.3",
+  "caveat": "日期为馆方所列世纪与年号的交集。对象页未指认某一位皇帝亲穿，也未给出具体作坊。",
+  "tags": [
+    "服装实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/70589"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/70589/1650690/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-east-6-reference.webp",
+  "caption": "馆方藏品页将本件照片标为 Public Domain，可按 The Met Open Access 复用。",
+  "material": "清康熙",
+  "evidenceType": "服装实物",
+  "yearRange": [
+    1701,
+    1722
+  ],
+  "dynasty": "清",
+  "chinaRegion": "地点未详",
+  "country": "中国",
+  "referenceKind": "证据参考图"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "pre-africa-1",
+  "era": "工业革命前",
+  "when": "5–9世纪",
+  "date": 401,
+  "title": "埃及左肩系结的儿童罩衫",
+  "region": "非洲",
+  "place": "埃及（馆方记为制作地；城市未载）",
+  "group": [
+    "儿童"
+  ],
+  "short": "馆藏童装以平纹织物成形，在穿者左肩系合；馆方列有亚麻与羊毛，可从正面图和细节图研究开口与肩部固定。",
+  "body": "古代晚期至中世纪早期 · 89.18.317",
+  "caveat": "断代跨五个世纪，未知具体儿童的年龄、性别、穿着场合和出土地。",
+  "tags": [
+    "服装实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/443530"
+    ],
+    [
+      "证据参考原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/443530/852058/main-image"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-africa-1-reference.webp",
+  "caption": "馆方标注 Public Domain（开放获取）。",
+  "material": "古代晚期至中世纪早期",
+  "evidenceType": "服装实物",
+  "yearRange": [
+    401,
+    900
+  ],
+  "country": "埃及",
+  "referenceKind": "证据参考图"
+}

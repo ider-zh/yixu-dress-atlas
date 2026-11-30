@@ -1,0 +1,47 @@
+{
+  "id": "japan-heian-ban-dainagon-blue-robe",
+  "title": "平安《伴大纳言绘卷》里的蓝袍与高乌帽",
+  "yearRange": [
+    1151,
+    1185
+  ],
+  "when": "12世纪后半（画卷断代，平安末期）",
+  "region": "东亚",
+  "indexPlace": "日本 · 京都",
+  "place": "平安京（今京都，画卷所叙故事地点）",
+  "group": [
+    "男性"
+  ],
+  "japanPeriod": "平安",
+  "evidenceType": "传世绘卷图像",
+  "short": "应天门故事的群像中，一人戴高黑帽，穿大袖蓝袍，袍上有赭色纹样，袍摆下露出浅色衣层和深色鞋履。",
+  "background": "《伴大纳言绘卷》讲述866年平安京应天门失火及其后的宫廷纷争。出光美术馆将现存画卷断为平安时代12世纪。画家在围观与奔走的人群中并置不同帽形、衣色和袍长，让人物动作与穿着在同一画面中可辨。",
+  "caveat": "866年是所叙事件的年代。复原所据的作画年代为12世纪后半，不能据此确定9世纪当晚的装束。蓝袍人物的姓名、品秩和织物构造没有得到确认。",
+  "sources": [
+    [
+      "出光美术馆 · 国宝伴大纳言绘卷",
+      "https://idemitsu-museum.or.jp/collection/painting/yamatoe/01.php"
+    ],
+    [
+      "东京文化财研究所 · 画卷断代与研究",
+      "https://www.tobunken.go.jp/joho/japanese/project/panel/bandainagon.html"
+    ],
+    [
+      "维基共享资源 · 画卷上卷群像公有领域图像",
+      "https://commons.wikimedia.org/wiki/File:Ban_dainagon_ekotobaL.jpg"
+    ]
+  ],
+  "era": "工业革命前",
+  "date": 1151,
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "乌帽子",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/japan-heian-ban-dainagon-blue-robe-reference.webp",
+  "caption": "出光美术馆藏《伴大纳言绘卷》上卷，人群局部。公有领域图像，源自维基共享资源。 站内参考图已缩放并转为 WebP。",
+  "country": "日本",
+  "japanRegion": "近畿",
+  "referenceKind": "证据参考图"
+}

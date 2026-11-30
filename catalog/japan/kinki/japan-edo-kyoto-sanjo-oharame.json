@@ -1,0 +1,48 @@
+{
+  "id": "japan-edo-kyoto-sanjo-oharame",
+  "japanPeriod": "江户",
+  "japanRegion": "近畿",
+  "title": "广重《三条大桥》里的大原女",
+  "yearRange": [
+    1847,
+    1852
+  ],
+  "when": "约1847–1852年（江户后期，版画年代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 京都府京都市",
+  "place": "日本京都三条大桥（版画所绘地点）。大原女来自京都北郊大原一带",
+  "group": [
+    "女性",
+    "行商"
+  ],
+  "evidenceType": "传世木版画图像",
+  "short": "头顶柴束的行商以蓝头巾护住头发，在下颌下打结。深灰蓝短衣以暗色腰带束起，露出橘红下层和交叉系带草鞋。",
+  "background": "歌川广重把京都鸭川上的三条大桥画成东海道之旅的终点，也是不同人群相遇的街景。大都会艺术博物馆指出，其中有从附近大原进城售货的女性，称作大原女。选取的穿者是左侧两位头顶货物中靠后的一位，头上横放一捆柴，抬手握着细绳。",
+  "caveat": "所列配色与搭配依据大都会艺术博物馆藏印本中的这一位人物。其服装织物和裁片结构未能确认。大原女在不同时期也有不同的服饰搭配。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 歌川广重《三条大桥》，JP805",
+      "https://www.metmuseum.org/art/collection/search/37249"
+    ],
+    [
+      "日本国土交通省 · 京都大原女行商历史",
+      "https://www.mlit.go.jp/tagengo-db/R1-01648.html"
+    ],
+    [
+      "大都会艺术博物馆 · 公有领域全幅图像",
+      "https://images.metmuseum.org/CRDImages/as/original/DP123206.jpg"
+    ]
+  ],
+  "caption": "歌川广重《东海道五十三次·京 三条大桥》负柴大原女局部，大都会艺术博物馆 JP805。公有领域。",
+  "date": 1847,
+  "era": "近现代",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "蓝头巾与短衣",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/japan-edo-kyoto-sanjo-oharame-reference.webp",
+  "country": "日本",
+  "referenceKind": "证据参考图"
+}

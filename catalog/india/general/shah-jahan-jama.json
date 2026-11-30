@@ -1,0 +1,36 @@
+{
+  "id": "shah-jahan-jama",
+  "title": "沙贾汗肖像中的花纹长袍与珠饰",
+  "era": "工业革命前",
+  "date": 1627,
+  "yearRange": [
+    1627,
+    1628
+  ],
+  "when": "1627–1628 年（肖像纪年）",
+  "region": "南亚、西亚与高加索",
+  "indexPlace": "印度 · 莫卧儿宫廷",
+  "place": "印度，莫卧儿宫廷（画作归属；画中露台位置未详）",
+  "group": [
+    "男性"
+  ],
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "宫廷肖像",
+  "short": "收腰的浅粉花纹长袍在腰下展开，条纹腰巾垂在袍前，浅绿贴腿裤与深色珠饰头巾相配。",
+  "background": "宫廷画家奇塔尔曼在沙贾汗即位前后绘制这张肖像。珠宝、花纹织物和头巾共同构成正式帝王形象，延续了阿克巴与贾汉吉尔时期的宫廷肖像传统。",
+  "caveat": "画作呈现正式宫廷形象。衣料纤维、里衬和被遮住的裁片无法从画中辨明。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 55.121.10.24",
+      "https://www.metmuseum.org/art/collection/search/451270"
+    ]
+  ],
+  "reference": "images/shah-jahan-jama-reference.webp",
+  "caption": "奇塔尔曼绘沙贾汗肖像，大都会艺术博物馆藏，公有领域。",
+  "country": "印度",
+  "referenceKind": "证据参考图"
+}

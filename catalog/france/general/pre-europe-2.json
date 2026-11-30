@@ -1,0 +1,40 @@
+{
+  "id": "pre-europe-2",
+  "era": "工业革命前",
+  "when": "公元6世纪",
+  "date": 501,
+  "title": "扣住披衣的法兰克马形胸针",
+  "region": "欧洲",
+  "place": "今法国北部 · 制作地",
+  "group": [
+    "女性"
+  ],
+  "short": "鎏金银制的小马形胸针长约3.1厘米，带有石榴石和铁制弹簧。馆方记载当时法兰克女性常在束带上衣外加披衣，以成对的小胸针固定。",
+  "body": "中世纪早期 · 17.192.186",
+  "caveat": "现存条目仅展示一枚。成对佩戴是馆方对这类服饰的说明，未确定此物的原配或穿用者。",
+  "tags": [
+    "服饰配件实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "纽约大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/465248"
+    ],
+    [
+      "证据参考原图",
+      "https://images.metmuseum.org/CRDImages/md/web-large/DP30146.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-europe-2-reference.webp",
+  "caption": "公有领域 · The Met Open Access (CC0)",
+  "material": "中世纪早期",
+  "evidenceType": "服饰配件实物",
+  "yearRange": [
+    501,
+    600
+  ],
+  "country": "法国",
+  "referenceKind": "证据参考图"
+}

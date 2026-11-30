@@ -1,0 +1,39 @@
+{
+  "id": "jp-meiji-sashiko-firefighters-hanten",
+  "title": "明治时期的刺子消防半纏",
+  "yearRange": [
+    1894,
+    1895
+  ],
+  "when": "1894–1895 年（明治时期，馆方断代）",
+  "region": "东亚",
+  "indexPlace": "日本",
+  "place": "日本（馆方记录的制作地，城市和消防队未详）",
+  "group": [
+    "消防员"
+  ],
+  "japanPeriod": "明治",
+  "evidenceType": "圣路易斯艺术博物馆藏刺子消防半纏实物，245:2014",
+  "short": "多层棉布用刺子针法缝在一起。节庆时可以把半纏翻过来穿，露出内层以防染工艺制作的海战图案。",
+  "background": "明治时期的日本消防员使用多层棉布制成的半纏。圣路易斯艺术博物馆记载，消防员出动前会把衣服浸湿，灭火时将素面朝外，节庆时将画面朝外。这件半纏的内层描绘了甲午战争中的海战，蓝色船体、浓烟和海浪横跨背部与双袖。",
+  "caveat": "馆方仅记录制作国为日本。AI 图采用节庆时的翻穿方式，展示实物照片所见的背部图案。裤装、鞋履和模特身份为复原示意。",
+  "sources": [
+    [
+      "圣路易斯艺术博物馆 · Fireman’s Quilted Coat，245:2014",
+      "https://www.slam.org/collection/objects/57638/"
+    ]
+  ],
+  "era": "近现代",
+  "date": 1894,
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "刺子夹缝棉半纏",
+    "考古与馆藏证据"
+  ],
+  "reference": "images/jp-meiji-sashiko-firefighters-hanten-reference.webp",
+  "caption": "明治时期刺子消防半纏的内层背部，1894–1895 年，圣路易斯艺术博物馆 245:2014。 公有领域，圣路易斯艺术博物馆。 站内参考图已缩放并转为 WebP。",
+  "country": "日本",
+  "japanRegion": "地点未详",
+  "referenceKind": "证据参考图"
+}

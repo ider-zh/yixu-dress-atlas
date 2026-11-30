@@ -1,0 +1,40 @@
+{
+  "id": "pre-europe-3",
+  "era": "工业革命前",
+  "when": "约1330–1350年",
+  "date": 1330,
+  "title": "英格兰祭披正反两面的刺绣",
+  "region": "欧洲",
+  "place": "英格兰 · 刺绣传统",
+  "group": [
+    "未限定"
+  ],
+  "short": "祭披采用天鹅绒、银线、鎏金银线、彩色丝线和珍珠。正面绣有包括彼得、保罗在内的圣人，背面铺陈圣母加冕等场景。馆藏多角度照片可对照正反构图。",
+  "body": "中世纪晚期 · 27.162.1",
+  "caveat": "记录呈现一件礼仪服装；其用料和图像只适合说明相应的教会环境。",
+  "tags": [
+    "宗教服饰实物",
+    "考古与馆藏证据"
+  ],
+  "sources": [
+    [
+      "纽约大都会艺术博物馆",
+      "https://www.metmuseum.org/art/collection/search/466660"
+    ],
+    [
+      "证据参考原图",
+      "https://images.metmuseum.org/CRDImages/md/web-large/DP345188.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/pre-europe-3-reference.webp",
+  "caption": "公有领域 · The Met Open Access (CC0)",
+  "material": "中世纪晚期",
+  "evidenceType": "宗教服饰实物",
+  "yearRange": [
+    1330,
+    1350
+  ],
+  "country": "英国",
+  "referenceKind": "证据参考图"
+}
