@@ -1,0 +1,43 @@
+{
+  "id": "se-stockholm-kristina-bodice",
+  "title": "克里斯蒂娜幼年玫红丝绸衣身",
+  "date": 1628,
+  "yearRange": [
+    1628,
+    1628
+  ],
+  "when": "公元 1628 年（馆方断代）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "大国时代",
+  "swedenRegion": "斯德哥尔摩",
+  "era": "工业革命前",
+  "indexPlace": "瑞典 · 斯德哥尔摩 · 三王冠宫",
+  "place": "斯德哥尔摩三王冠宫（与原穿用及宫廷旧藏相关）",
+  "group": [
+    "儿童",
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "传世丝绸衣身",
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "玫红丝绸衣身，肩片、拼缝和边缘有窄银编带。",
+  "background": "瑞典王家军械博物馆认为，克里斯蒂娜约两岁时很可能穿过这件衣身。宫廷侍女离职时获准将它带走，后由其后人传存。",
+  "caveat": "玫红色为馆方对原色的判断。裙摆、鞋履和穿着组合均为复原补全，身份按馆方的可能归属标注。",
+  "sources": [
+    [
+      "瑞典王家军械博物馆 · 克里斯蒂娜童年衣身 9378_LRK",
+      "https://livrustkammaren.se/en/swedish-monarchs/queen-christina-of-sweden/"
+    ],
+    [
+      "参考图许可 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/se-stockholm-kristina-bodice-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "幼年丝绸衣身实物，9378_LRK。Göran Schmidt／瑞典王家军械博物馆，CC BY 4.0。已缩放。"
+}

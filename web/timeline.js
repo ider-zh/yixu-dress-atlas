@@ -23,6 +23,7 @@ const featuredPlaces = [
   ["埃及", "egypt-pair"],
   ["墨西哥", "tehuantepec-embroidered-ensemble"],
   ["丹麦", "egtved"],
+  ["瑞典", "bocksten-wool-outfit"],
 ];
 const calendarStages = [
   ["公元前", -Infinity, -1], ["1–1000 年", 1, 1000], ["1001–1500 年", 1001, 1500],
@@ -126,6 +127,19 @@ const historicalStageRanges = {
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
   },
+  "瑞典": {
+    "石器时代": "约公元前 12000–1700 年",
+    "青铜时代": "约公元前 1700–500 年",
+    "铁器时代前段": "约公元前 500 年至公元 800 年",
+    "维京时代": "约公元 800–1100 年",
+    "中世纪": "约公元 1100–1523 年",
+    "瓦萨王朝": "公元 1523–1611 年",
+    "大国时代": "公元 1611–1718 年",
+    "自由时代与古斯塔夫时代": "公元 1719–1809 年",
+    "立宪与工业化": "公元 1809–1913 年",
+    "两次世界大战时期": "公元 1914–1945 年",
+    "战后与当代": "1945 年战后至今",
+  },
   "墨西哥": {
     "史前狩猎采集": "公元前 2500 年以前",
     "前古典期": "约公元前 2500 年至公元 200 年",
@@ -142,6 +156,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "瑞典": "按今瑞典地理索引，出土地、穿用地或人物所属地区见条目。维京时代是铁器时代末段，在此单列。工业化为渐进过程，近代边界仅供导航。零条目的时期仍在时间线上显示。",
   "丹麦": "地区按今丹麦本土索引。出土地、图中地点、服饰所属地区或历史旧藏地见各条目。史前分期采用丹麦国家博物馆年表，中世纪起参照《丹麦史一百讲》分期。1945 年依战时或战后场景归组。",
   "印度": "各地政权与服饰传统并行发展，分期可重叠。吠陀时期暂缺有实物或图像支持的穿着条目。",
   "韩国": "收录朝鲜半岛及周边相关政权的服饰史料。各时期可并存，图录地点注明实际出土地或图像所涉地点。",
@@ -151,6 +166,10 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "瑞典": [
+    ["瑞典历史博物馆 · 石器、青铜与铁器时代", "https://historiska.se/en/explore-history/history-hub/the-oldest-metals/"],
+    ["瑞典议会 · 1523 年以来的历史年表", "https://www.riksdagen.se/sv/aktuellt/fran-kungamakt-till-folkstyre/besluten-som-forandrade-sverige/"],
+  ],
   "丹麦": [
     ["丹麦国家博物馆 · 史前年代与实物", "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/"],
     ["奥胡斯大学出版社《丹麦史一百讲》年表 · Lex", "https://lex.dk/Tidslinje_for_100_Danmarkshistorier"],
@@ -206,7 +225,7 @@ function japanArea(item) {
 
 const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
-  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod",
+  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod",
 };
 
 function catalogPeriod(item) {

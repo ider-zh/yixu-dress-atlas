@@ -1,0 +1,41 @@
+{
+  "id": "se-mora-zorn-grandmother-1883",
+  "title": "佐恩《外祖母》中的白帽",
+  "date": 1883,
+  "yearRange": [
+    1883,
+    1883
+  ],
+  "when": "公元 1883 年（水彩原作断代）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "立宪与工业化",
+  "swedenRegion": "达拉纳",
+  "era": "近现代",
+  "indexPlace": "瑞典 · 莫拉 · 佐恩画中人物",
+  "place": "达拉纳省莫拉（画家与家族关联地、作品现藏地），具体作画地点未详",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidence": true,
+  "evidenceType": "水彩半身肖像与相关版画图版本",
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "白色褶帽贴近头部，帽沿带蓝色饰边，两侧有细白帽带。画中年长者戴低置的圆框眼镜，身着深色上衣。",
+  "background": "安德斯·佐恩在 1883 年画下这幅水彩，次年的版画以此为底本。原画藏莫拉佐恩博物馆。",
+  "caveat": "复原沿用半身视角。上衣的隐藏结构、具体织物和没入阴影的色调为演示。",
+  "sources": [
+    [
+      "史密森学会艺术清册 · 佐恩《外祖母》，馆藏 Z 90",
+      "https://collections.si.edu/search/record/edanmdm:siris_ari_450086"
+    ],
+    [
+      "佐恩版画编目 · 1883 年水彩及 1884 年版画图像",
+      "https://018.anders-zorn.com/"
+    ]
+  ],
+  "reference": null
+}

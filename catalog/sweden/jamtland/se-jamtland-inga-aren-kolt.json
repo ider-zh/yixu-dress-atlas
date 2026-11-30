@@ -1,0 +1,46 @@
+{
+  "id": "se-jamtland-inga-aren-kolt",
+  "title": "弗罗斯特维肯的英加·奥伦与萨米 kolt",
+  "date": 1895,
+  "yearRange": [
+    1890,
+    1900
+  ],
+  "when": "约公元 1890–1900 年（肖像断代）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "立宪与工业化",
+  "swedenRegion": "耶姆特兰",
+  "era": "近现代",
+  "indexPlace": "瑞典 · 弗罗斯特维肯",
+  "place": "今耶姆特兰弗罗斯特维肯（照片编目所记人物所属地），照相馆地点未详",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "手工着色的全身照相馆肖像",
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "着色照片中，英加戴红色尖帽，穿深蓝 kolt，胸前饰片有红绿等色条，几何织带束腰，衣摆饰红带与深色带。",
+  "background": "海伦妮·索菲·埃德隆德拍摄了英加·奥伦的全身独照，也为她与玛丽亚·林达尔拍过双人像。双人像中英加在左。萨米服饰的版型和装饰随地区而异。",
+  "caveat": "原照片经过手工着色，颜色来自照片的历史着色层，后背结构和具体织物为推定。",
+  "sources": [
+    [
+      "北欧博物馆馆藏照片 · 英加·奥伦独照（DigitaltMuseum 镜像）",
+      "https://picryl.com/media/inga-aren-frostviken-lappland-handkolorerat-ateljeportratt-i-helfigur-103982"
+    ],
+    [
+      "北欧博物馆馆藏照片 · 英加·奥伦在左的双人像（DigitaltMuseum 镜像）",
+      "https://picryl.com/media/ateljeportratt-tva-unga-samekvinnor-kladda-i-kolt-kvinnan-tv-inga-arhen-2bce76"
+    ],
+    [
+      "Siida 萨米博物馆 · 各地区服饰资料",
+      "https://www.samimuseum.fi/heritage/english/vaatetus.html"
+    ]
+  ],
+  "reference": "images/se-jamtland-inga-aren-kolt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "海伦妮·索菲·埃德隆德摄，北欧博物馆馆藏，经 DigitaltMuseum 公开镜像提供。镜像标注无已知出版限制。手工着色原图已转换为 WebP。"
+}

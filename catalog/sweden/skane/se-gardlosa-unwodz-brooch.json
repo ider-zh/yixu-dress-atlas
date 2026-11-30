@@ -1,0 +1,42 @@
+{
+  "id": "se-gardlosa-unwodz-brooch",
+  "title": "戈德勒萨女子的披肩与银胸针",
+  "date": 300,
+  "yearRange": [
+    275,
+    325
+  ],
+  "when": "约公元 300 年（区间为索引约数）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "铁器时代前段",
+  "swedenRegion": "斯科讷",
+  "era": "工业革命前",
+  "indexPlace": "瑞典 · 斯梅德斯托普 · 戈德勒萨",
+  "place": "今斯科讷省斯梅德斯托普教区戈德勒萨（出土地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬出土胸针与珠饰",
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "short": "银弓形胸针下悬琥珀和玻璃串珠，另一枚胸针可能用于固定披肩。",
+  "background": "瑞典历史博物馆将墓主人判断为二十岁出头的女性。银胸针背面留有古弗萨克卢恩铭文，类似配饰见于南斯堪的纳维亚的高地位女性墓葬。",
+  "caveat": "铭文所命名的人有不同解释。披肩的形状、搭法、衣身剪裁与颜色均为推定，串珠和胸针位置按馆方解释示意。",
+  "sources": [
+    [
+      "瑞典历史博物馆 · 铭文银胸针 267741_HST",
+      "https://historiska.se/en/explore-history/history-hub/the-first-runes/"
+    ],
+    [
+      "参考图许可 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/se-gardlosa-unwodz-brooch-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "戈德勒萨银胸针实物，267741_HST。Helena Bonnevier／瑞典历史博物馆，CC BY 4.0。已缩放。"
+}

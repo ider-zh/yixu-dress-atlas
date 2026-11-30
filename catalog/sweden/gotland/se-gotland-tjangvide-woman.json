@@ -1,0 +1,40 @@
+{
+  "id": "se-gotland-tjangvide-woman",
+  "title": "谢恩维德图像石上的长褶裙女子",
+  "date": 900,
+  "yearRange": [
+    800,
+    1100
+  ],
+  "when": "约公元 800–1100 年（瑞典历史博物馆馆藏断代）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "维京时代",
+  "swedenRegion": "哥特兰",
+  "era": "工业革命前",
+  "indexPlace": "瑞典 · 阿尔斯科格 · 谢恩维德",
+  "place": "今哥特兰阿尔斯科格教区谢恩维德（图像石出土地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "石刻人物图像",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "图像石上层，骑马人物前方的女子身着长衣，裙身可见纵向条纹或褶线。",
+  "background": "哥特兰图像石为人物姿态与服装轮廓留下了图像证据。这条以骑马人前方侧立、持角状物的人物为依据。",
+  "caveat": "纵线可解释为褶线或纹样。无法由石刻确定服装颜色、面料、精确剪裁或女子身份，所示配色和衣料为演示。",
+  "sources": [
+    [
+      "瑞典历史博物馆 · 谢恩维德图像石 108203_HST",
+      "https://samlingar.shm.se/object/774BE65D-8F50-4298-A858-9BBF335F94AB"
+    ],
+    [
+      "瑞典皇家农业与林业科学院 · 哥特兰图像石服饰对照图，第 408 页",
+      "https://www.ksla.se/wp-content/uploads/2012/06/22.-Mat-och-textil-sid-390-414.pdf"
+    ]
+  ],
+  "reference": null
+}

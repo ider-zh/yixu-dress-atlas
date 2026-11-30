@@ -1,0 +1,46 @@
+{
+  "id": "se-sodermanland-ekudden-tutulus",
+  "title": "埃库登窖藏的锥形青铜腰饰",
+  "date": -1250,
+  "yearRange": [
+    -1400,
+    -1100
+  ],
+  "when": "约公元前 1400–1100 年（窖藏断代）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "青铜时代",
+  "swedenRegion": "南曼兰",
+  "era": "公元前证据",
+  "indexPlace": "瑞典 · 蒂灵厄 · 埃库登",
+  "place": "今南曼兰蒂灵厄教区埃库登湿地（窖藏出土地）",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "窖藏出土青铜腰饰及串绳裙铜管",
+  "tags": [
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "short": "带平顶钮的锥形青铜饰高 4.9 厘米，背杆可将它固定在腰带上。",
+  "background": "同批发现还包括臂饰和串绳裙的许多小铜管。馆方将这组湿地窖藏定于约公元前 1400–1100 年，单件编目范围更宽。",
+  "caveat": "女性腰饰是类型学解释，窖藏没有已知穿者。软质腰带、串绳的实际长度、位置、内裙和上衣均为演示。",
+  "sources": [
+    [
+      "瑞典历史博物馆 · 埃库登腰饰 148936_HST",
+      "https://samlingar.shm.se/object/8C9387E8-DBB9-423B-A530-BBA84848BBF5"
+    ],
+    [
+      "瑞典历史博物馆 · 北欧青铜时代饰件与窖藏背景",
+      "https://historiska.se/en/explore-history/history-hub/nordic-bronze-age-jewellery/"
+    ],
+    [
+      "参考图许可 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/se-sodermanland-ekudden-tutulus-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "埃库登青铜锥形腰饰实物，148936_HST。Jenny Nyberg／瑞典历史博物馆，CC BY 4.0。已缩放。"
+}

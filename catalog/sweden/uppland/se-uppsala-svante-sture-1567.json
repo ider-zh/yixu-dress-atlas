@@ -1,0 +1,40 @@
+{
+  "id": "se-uppsala-svante-sture-1567",
+  "title": "斯万特·斯图雷的丝绒短上衣与条片裤",
+  "date": 1567,
+  "yearRange": [
+    1567,
+    1567
+  ],
+  "when": "公元 1567 年（有据穿用年）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "瓦萨王朝",
+  "swedenRegion": "乌普兰",
+  "era": "工业革命前",
+  "indexPlace": "瑞典 · 乌普萨拉城堡",
+  "place": "今乌普兰乌普萨拉城堡（有据穿用地），现藏乌普萨拉大教堂",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "传世成套贵族服装及实物制版图",
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "合体丝绒短上衣配体量较大的条片裤，裤身的丝料从外层条片间鼓出。",
+  "background": "乌普萨拉大教堂保存了斯万特·斯图雷和两位儿子在 1567 年穿用的三套服装。服装史家 Janet Arnold 分别为它们记录了实物与裁片。",
+  "caveat": "此图聚焦父亲斯万特的上衣和裤装。深色相、鞋袜和肩袖细部为演示，依据见原物照片与底版。",
+  "sources": [
+    [
+      "乌普萨拉大教堂 · 斯图雷家族服装与收藏",
+      "https://www.svenskakyrkan.se/uppsaladomkyrka/svante-nils-och-erik-sture"
+    ],
+    [
+      "Janet Arnold《Patterns of Fashion》· 斯万特套装及实物照片索引",
+      "https://external.dandelon.com/download/attachments/dandelon/ids/DE0040A7F9DDF778965C1C1257B90003B5468.pdf"
+    ]
+  ],
+  "reference": null
+}

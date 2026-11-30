@@ -1,0 +1,46 @@
+{
+  "id": "se-uppsala-karl-x-coronation",
+  "title": "卡尔十世·古斯塔夫的白缎加冕服",
+  "date": 1654,
+  "yearRange": [
+    1654,
+    1654
+  ],
+  "when": "公元 1654 年 6 月 6 日（加冕典礼）",
+  "country": "瑞典",
+  "region": "欧洲",
+  "swedenPeriod": "大国时代",
+  "swedenRegion": "乌普兰",
+  "era": "工业革命前",
+  "indexPlace": "瑞典 · 乌普萨拉大教堂",
+  "place": "乌普萨拉大教堂（有据穿用地），实物藏瑞典王家军械博物馆",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "传世加冕上衣及旧入藏记录",
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "白丝缎上衣带银线纽扣，配同料宽直及膝裤和前开披衣。",
+  "background": "瑞典王家军械博物馆将此衣登记为卡尔十世·古斯塔夫在乌普萨拉参加加冕典礼时所穿。旧清单记载白色方格缎的组合。",
+  "caveat": "衣身、披衣和裤装参考原件组照。黑帽、白羽饰、白鞋及手套按馆方推测示意。",
+  "sources": [
+    [
+      "瑞典王家军械博物馆 · 加冕上衣 25597_LRK",
+      "https://samlingar.shm.se/object/50E48664-46F4-47E9-AF6C-BD28DB7D8D2B?n=14&references=C23BAFE3-2367-42A1-9012-048C0FF03939&type=object"
+    ],
+    [
+      "瑞典王家军械博物馆 · 加冕服组照",
+      "https://samlingar.shm.se/media/F2E20ADE-3BE1-4ACE-A40B-72FA117F88B7"
+    ],
+    [
+      "参考图许可 · CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ]
+  ],
+  "reference": "images/se-uppsala-karl-x-coronation-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "卡尔十世·古斯塔夫白缎加冕服组照。瑞典国家历史博物馆机构／王家军械博物馆。按原图内嵌的 CC BY-SA 3.0 许可标注。已缩放。"
+}
