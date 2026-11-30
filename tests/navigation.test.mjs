@@ -21,6 +21,7 @@ class Element {
   setAttribute(key, value) { this.attributes[key] = value; }
   addEventListener() {}
   scrollIntoView() {}
+  scrollTo({left}) { this.scrollLeft = left; }
   showModal() { this.open = true; }
 }
 

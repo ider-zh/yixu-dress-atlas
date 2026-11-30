@@ -207,19 +207,14 @@ function timelineOptions(stages) {
       };
       return button;
     }));
-    rail.scrollLeft = 0;
+    rail.scrollTo({left: 0, behavior: "instant"});
   }
   const selectionChanged = rail.dataset.activePeriod !== state.period;
   rail.dataset.activePeriod = state.period;
   for (const button of rail.children) {
-    const current = button.dataset.period === state.period;
-    button.setAttribute("aria-pressed", String(current));
-    if (!current || !selectionChanged) continue;
-    const start = button.offsetLeft;
-    const end = start + button.offsetWidth;
-    if (start < rail.scrollLeft) rail.scrollLeft = start - 12;
-    if (end > rail.scrollLeft + rail.clientWidth) rail.scrollLeft = end - rail.clientWidth + 12;
+    button.setAttribute("aria-pressed", String(button.dataset.period === state.period));
   }
+  if (selectionChanged) revealActivePeriod(rail);
   updatePeriodControls();
   const note = $("#period-note");
   const sources = chronologySources[state.country];
@@ -239,6 +234,17 @@ function timelineOptions(stages) {
   }
 }
 
+function revealActivePeriod(rail) {
+  const button = rail.querySelector('[aria-pressed="true"]');
+  if (!button) return;
+  const start = button.offsetLeft;
+  const end = start + button.offsetWidth;
+  if (start < rail.scrollLeft) rail.scrollTo({left: start - 12, behavior: "instant"});
+  else if (end > rail.scrollLeft + rail.clientWidth) {
+    rail.scrollTo({left: end - rail.clientWidth + 12, behavior: "instant"});
+  }
+}
+
 function updatePeriodControls() {
   const rail = $("#period-rail");
   const remaining = rail.scrollWidth - rail.clientWidth;
@@ -250,7 +256,10 @@ function updatePeriodControls() {
 const periodRail = $("#period-rail");
 periodRail.addEventListener("scroll", updatePeriodControls, {passive: true});
 if (typeof ResizeObserver !== "undefined") {
-  new ResizeObserver(updatePeriodControls).observe(periodRail);
+  new ResizeObserver(() => {
+    revealActivePeriod(periodRail);
+    updatePeriodControls();
+  }).observe(periodRail);
 }
 $("#period-back").onclick = () => periodRail.scrollBy({left: -periodRail.clientWidth * .75});
 $("#period-forward").onclick = () => periodRail.scrollBy({left: periodRail.clientWidth * .75});
