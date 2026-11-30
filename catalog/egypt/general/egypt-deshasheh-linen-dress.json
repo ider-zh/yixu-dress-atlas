@@ -1,0 +1,41 @@
+{
+  "id": "egypt-deshasheh-linen-dress",
+  "title": "代沙舍墓地的褶袖亚麻裙",
+  "date": -2400,
+  "yearRange": [
+    -2400,
+    -2400
+  ],
+  "when": "第五王朝，约公元前 2400 年",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "古王国",
+  "indexPlace": "埃及 · 代沙舍",
+  "place": "埃及代沙舍墓地 · 出土地，馆方推定为 148b 号墓",
+  "group": [
+    "女性",
+    "身份未详"
+  ],
+  "era": "古埃及",
+  "tags": [
+    "亚麻",
+    "褶裥",
+    "出土衣物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土成衣",
+  "short": "皮特里博物馆藏 UC31182 保留 V 领、褶袖和细长的亚麻裙身。左袖完整，右袖下段残缺。",
+  "background": "同址出土的两件衣物展示了分别制作上身、袖部和裙身的做法。馆方将 UC31182 的窄幅、超长裙身与衣上的痕迹作为其随葬用途的依据。",
+  "caveat": "女性标签沿用馆方对同类服式的解释，具体穿者未识别。真人图将裙身调整为可穿长度和宽度，袖长、褶量和衣色为推定。",
+  "sources": [
+    [
+      "伦敦大学学院皮特里博物馆 · UC31182",
+      "https://collections.ucl.ac.uk/Details/collect/45902"
+    ],
+    [
+      "伦敦大学学院 Digital Egypt · 代沙舍服饰和年代",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/textil/dress.html"
+    ]
+  ],
+  "reference": null
+}

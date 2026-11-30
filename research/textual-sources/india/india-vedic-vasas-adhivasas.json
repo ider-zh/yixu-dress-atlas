@@ -1,0 +1,40 @@
+{
+  "id": "india-vedic-vasas-adhivasas",
+  "title": "吠陀文献所见的下衣与外衣",
+  "era": "公元前证据",
+  "date": -1000,
+  "yearRange": [
+    -1500,
+    -600
+  ],
+  "when": "约公元前 1500–600 年（吠陀文献的宽断代）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度北部",
+  "indiaPeriod": "吠陀时期",
+  "indexPlace": "印度 · 北部 · 吠陀文献涉及地区",
+  "place": "印度次大陆西北部至恒河平原（文本文化范围，涉及今印度及邻区）",
+  "group": [
+    "未限定"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "围裹"
+  ],
+  "evidence": true,
+  "evidenceType": "文献记载",
+  "short": "吠陀文献研究将 vāsas 释为下衣，将 adhivāsa 释为外衣或上衣，提供了衣层关系的线索。",
+  "background": "吠陀文本在不同阶段形成，经口传保存。早期与后期文献所见地理范围逐渐向恒河平原扩展，衣物词汇也有变化。",
+  "caveat": "词义随文本和语境而变。复原仅演示上下两层，未染色织物、围裹方法、衣长和模特身份均为示意。",
+  "sources": [
+    [
+      "印度英迪拉·甘地国立开放大学 · 吠陀文化",
+      "https://egyankosh.ac.in/bitstream/123456789/115655/3/Unit-3.pdf"
+    ],
+    [
+      "印度英迪拉·甘地国家艺术中心 · 吠陀时代社会经济研究",
+      "https://ignca.gov.in/Asi_data/73904.pdf"
+    ]
+  ],
+  "reference": null
+}

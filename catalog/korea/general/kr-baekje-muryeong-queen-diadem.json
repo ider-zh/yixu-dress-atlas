@@ -1,0 +1,46 @@
+{
+  "id": "kr-baekje-muryeong-queen-diadem",
+  "title": "百济武宁王妃的莲座金冠饰",
+  "date": 529,
+  "yearRange": [
+    529,
+    529
+  ],
+  "when": "529年（墓志所载入葬年）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "韩国 · 公州",
+  "place": "今韩国忠清南道公州市，武宁王陵王妃棺头端（出土地）",
+  "group": [
+    "女性",
+    "王室"
+  ],
+  "koreaPeriod": "三国时代",
+  "era": "工业革命前",
+  "tags": [
+    "出土实物",
+    "冠饰",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物·冠饰",
+  "material": "金",
+  "short": "王妃的两片金冠饰高约22.6厘米。对称的镂空忍冬与火焰纹围绕中央花瓶，瓶下为七瓣莲座，表面平整而无垂坠金片。",
+  "background": "公州武宁王陵经墓志确认身份。王妃的冠饰同武宁王的冠饰分别置于头端，为比对两种王室头饰提供了同一墓葬的依据。",
+  "caveat": "冠饰的固定方式和具体戴法仍属推定。图中黑色底冠与灰色衣袍用于演示，花纹比例以实物为准。",
+  "sources": [
+    [
+      "韩国国立中央博物馆 · 武宁王陵金冠饰",
+      "https://www.museum.go.kr/ENG/contents/E0401000000.do?relicRecommendId=519709&schM=view"
+    ],
+    [
+      "《公州地区熊津时期百济墓葬金属器》",
+      "https://doi.org/10.23158/jkaa.2014.v8_04_f025o"
+    ],
+    [
+      "《武宁王陵与百济史研究》· 王与王妃入葬年",
+      "https://doi.org/10.23158/jkaa.2022.v16_01"
+    ]
+  ],
+  "reference": null
+}

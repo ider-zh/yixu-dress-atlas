@@ -10,7 +10,7 @@
   "when": "1627–1628 年（肖像纪年）",
   "region": "南亚、西亚与高加索",
   "indexPlace": "印度 · 莫卧儿宫廷",
-  "place": "印度，莫卧儿宫廷（画作归属；画中露台位置未详）",
+  "place": "莫卧儿宫廷（按北印度宫廷传统索引，画中露台位置未详）",
   "group": [
     "男性"
   ],
@@ -32,5 +32,7 @@
   "reference": "images/shah-jahan-jama-reference.webp",
   "caption": "奇塔尔曼绘沙贾汗肖像，大都会艺术博物馆藏，公有领域。",
   "country": "印度",
-  "referenceKind": "证据参考图"
+  "referenceKind": "证据参考图",
+  "indiaRegion": "印度北部",
+  "indiaPeriod": "莫卧儿及同时期地方政权"
 }

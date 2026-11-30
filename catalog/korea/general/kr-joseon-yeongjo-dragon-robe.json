@@ -1,0 +1,42 @@
+{
+  "id": "kr-joseon-yeongjo-dragon-robe",
+  "title": "朝鲜英祖的红色衮龙袍与翼善冠",
+  "date": 1744,
+  "yearRange": [
+    1744,
+    1744
+  ],
+  "when": "1744年（原御真；据20世纪初摹本）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "朝鲜半岛 · 王廷",
+  "place": "朝鲜王朝王廷所用服饰；现存摹本藏于韩国国立古宫博物馆",
+  "group": [
+    "男性",
+    "君主"
+  ],
+  "koreaPeriod": "朝鲜王朝",
+  "era": "工业革命前",
+  "tags": [
+    "历史图画",
+    "宫廷服饰",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "传世御真·后世摹本",
+  "material": "袍服用料未详",
+  "short": "英祖戴黑色翼善冠，穿饰龙纹的红色衮龙袍，双手交叠、身体略转。翼善冠与衮龙袍构成国王的常服组合。",
+  "background": "国立古宫博物馆记载，画家蔡龙臣和赵锡晋于1900年昌德宫火灾后以1744年原像为本摹绘英祖御真。",
+  "caveat": "图录以1744年原像所绘服饰为断代。龙纹线条、织物质地、带具细节及模特面貌均有演绎。",
+  "sources": [
+    [
+      "韩国国立古宫博物馆 · 英祖御真",
+      "https://www.gogung.go.kr/gogungEn/pgm/psgudMng/appointView.do?gubunCd=PSGUD_007&menuNo=1000015&psgudSn=359874"
+    ],
+    [
+      "韩国国立文化遗产研究院 · 英祖御真",
+      "https://portal.nrich.go.kr/en/portraitNdUsrView.do?menuIdx=&portrait_idx=30"
+    ]
+  ],
+  "reference": null
+}

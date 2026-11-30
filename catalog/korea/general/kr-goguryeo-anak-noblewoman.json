@@ -1,0 +1,42 @@
+{
+  "id": "kr-goguryeo-anak-noblewoman",
+  "title": "高句丽安岳三号墓贵妇的宽袖衣",
+  "date": 357,
+  "yearRange": [
+    357,
+    357
+  ],
+  "when": "357年（墓志纪年）",
+  "country": "韩国",
+  "region": "东亚",
+  "indexPlace": "朝鲜 · 安岳",
+  "place": "今朝鲜黄海南道安岳郡，安岳三号墓西侧室南壁（壁画所在地）",
+  "group": [
+    "女性",
+    "贵族"
+  ],
+  "koreaPeriod": "三国时代",
+  "era": "工业革命前",
+  "tags": [
+    "历史图画",
+    "宽袖",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬壁画",
+  "material": "衣料未详",
+  "short": "取南壁中央坐在台座上的贵妇。图中可见两侧伸展的髻形、深红色交叠领缘，以及与浅色内层形成对比的宽袖衣。",
+  "background": "贵妇位于三名侍女之间，侧身朝向相邻墙面上的男性墓主像。墓志纪年对应公元357年。",
+  "caveat": "贵妇通常被解释为墓主夫人。墓主究竟是冬寿还是高句丽王仍有争议；壁画的残损与褪色影响衣层和配色的判读，复原图对织物与下摆作了补全。",
+  "sources": [
+    [
+      "韩国东北亚历史财团 · 安岳三号墓西侧室南壁",
+      "https://contents.nahf.or.kr/english/item/level.do?levelId=kk.e_0003_0040_0030"
+    ],
+    [
+      "联合国教科文组织 · 高句丽古墓群申遗文档",
+      "https://whc.unesco.org/uploads/nominations/1091.pdf"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "egypt-kharga-plain-linen-tunic",
+  "title": "哈里杰绿洲的无染亚麻罩衫",
+  "date": 301,
+  "yearRange": [
+    301,
+    700
+  ],
+  "when": "公元 4–7 世纪（馆方断代）",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "拜占庭时期",
+  "indexPlace": "埃及 · 哈里杰绿洲",
+  "place": "埃及哈里杰绿洲 · 馆方标注制作地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "亚麻",
+    "罩衫",
+    "平纹"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "short": "无染亚麻平纹罩衫，展平时可见横伸袖部与较宽的直身，织入同质条带。",
+  "background": "馆方以此件解释罗马式织造成衣的工艺，织物预先织成十字形，再折叠缝合。此类朴素罩衫可以作为另一件饰纹罩衫的内层。",
+  "caveat": "馆方记为拜占庭埃及制作，4–7 世纪的断代跨越政权转折。原穿者、袖长和下摆在具体人体上的落点未详。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 33.10.48",
+      "https://www.metmuseum.org/art/collection/search/475116"
+    ]
+  ],
+  "reference": "images/egypt-kharga-plain-linen-tunic-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "哈里杰绿洲亚麻罩衫 · 大都会艺术博物馆 33.10.48 · 公有领域"
+}

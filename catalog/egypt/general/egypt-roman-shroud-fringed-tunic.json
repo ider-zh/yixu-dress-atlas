@@ -1,0 +1,39 @@
+{
+  "id": "egypt-roman-shroud-fringed-tunic",
+  "title": "罗马时期裹尸布画上的流苏罩衫",
+  "date": 170,
+  "yearRange": [
+    170,
+    200
+  ],
+  "when": "公元 170–200 年",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "罗马时期",
+  "indexPlace": "埃及 · 地点未详",
+  "place": "埃及 · 据传出自法尤姆，馆方也列安提诺波利斯为可能来源",
+  "group": [
+    "女性"
+  ],
+  "era": "古埃及",
+  "tags": [
+    "罩衫",
+    "披肩",
+    "流苏",
+    "鞋袜"
+  ],
+  "evidence": true,
+  "evidenceType": "彩绘亚麻裹尸布",
+  "short": "中央女子穿肩部有窄条带的罩衫，披布搭过双臂，下缘有细流苏。红袜、黑凉鞋与多件首饰都可辨认。",
+  "background": "这幅人物像以颜料绘在亚麻裹尸布上。中央人物以当时的衣着出现，两侧仍保留埃及神祇形象。",
+  "caveat": "馆方指出深褶可能属于披布或袖子，左腕窄袖也可能属于内衫。下缘流苏归属未定。图中领口内外层为其中一种演示。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 09.181.8",
+      "https://www.metmuseum.org/art/collection/search/547334"
+    ]
+  ],
+  "reference": "images/egypt-roman-shroud-fringed-tunic-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "女子裹尸布画 · 大都会艺术博物馆 09.181.8 · 公有领域"
+}

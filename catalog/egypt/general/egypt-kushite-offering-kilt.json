@@ -1,0 +1,39 @@
+{
+  "id": "egypt-kushite-offering-kilt",
+  "title": "库施统治时期供奉者的长围裙与宽领饰",
+  "date": -721,
+  "yearRange": [
+    -721,
+    -664
+  ],
+  "when": "第二十五王朝，约公元前 721–664 年",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "第三中间期",
+  "indexPlace": "埃及 · 地点未详",
+  "place": "埃及 · 馆方记录来源国，具体地点未载",
+  "group": [
+    "男性",
+    "供奉者"
+  ],
+  "era": "古埃及",
+  "tags": [
+    "围裹",
+    "宽领饰",
+    "凉鞋"
+  ],
+  "evidence": true,
+  "evidenceType": "未完成的彩绘木碑",
+  "short": "取面对鹰首神祇、手持香炉的男性。木碑画出长围裙、节庆宽领饰、臂饰、腕饰和简单凉鞋。",
+  "background": "库施王朝统治下，拉—哈拉赫提仍是供奉对象之一。木碑的铭文预留空格，馆方推测此类木碑可先制作，再补写购买者姓名。",
+  "caveat": "剃发可能提示祭司身份，姓名无从确定。复原的亚麻与饰品材质为推定，素色上衣用于现代展示。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · O.C.81",
+      "https://www.metmuseum.org/art/collection/search/553249"
+    ]
+  ],
+  "reference": "images/egypt-kushite-offering-kilt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "供奉拉—哈拉赫提的未完成木碑 · 大都会艺术博物馆 O.C.81 · 公有领域"
+}

@@ -18,7 +18,7 @@
   "caption": "双人坐像 · 大都会艺术博物馆 07.228.94 · 公有领域",
   "short": "同一件雕像上，男子的流苏下装与女子的裹布打结清晰可辨。",
   "body": "男子在长罩衫外叠穿带流苏的围裹式下装；女子将长布绕身，在胸下打结。并排坐姿让人能在同一尺度比较两人的叠穿、系结和布料垂落位置。",
-  "caveat": "这是一件新王国时期双人坐像的表现。馆方将地点标为埃及，具体城市未载。",
+  "caveat": "石雕提供褶线、流苏与系结位置。衣料厚薄和色泽、人物外貌及场景为复原推定。馆方仅记来源为埃及。",
   "sources": [
     [
       "大都会艺术博物馆 · Seated Pair Statuette",
@@ -27,5 +27,14 @@
   ],
   "country": "埃及",
   "reference": "images/egypt-pair-reference.webp",
-  "referenceKind": "证据参考图"
+  "referenceKind": "证据参考图",
+  "egyptPeriod": "新王国",
+  "yearRange": [
+    -1328,
+    -1250
+  ],
+  "indexPlace": "埃及 · 城市未详",
+  "evidenceType": "双人坐像",
+  "evidence": true,
+  "background": "新王国双人坐像将两种围裹和叠穿方式置于同一件作品中。"
 }

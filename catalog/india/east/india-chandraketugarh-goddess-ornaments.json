@@ -1,0 +1,39 @@
+{
+  "id": "india-chandraketugarh-goddess-ornaments",
+  "title": "旃陀罗计都伽尔陶牌女神的头饰与项饰",
+  "era": "公元前证据",
+  "date": -100,
+  "yearRange": [
+    -100,
+    -1
+  ],
+  "when": "公元前 1 世纪（馆藏断代）",
+  "country": "印度",
+  "region": "南亚、西亚与高加索",
+  "indiaRegion": "印度东部",
+  "indiaPeriod": "早期国家与孔雀、巽伽时代",
+  "indexPlace": "印度 · 西孟加拉邦 · 旃陀罗计都伽尔",
+  "place": "西孟加拉邦旃陀罗计都伽尔（馆藏归属）",
+  "group": [
+    "女性"
+  ],
+  "tags": [
+    "考古与馆藏证据",
+    "俑像与雕刻",
+    "首饰"
+  ],
+  "evidence": true,
+  "evidenceType": "模制陶牌",
+  "short": "陶牌中央女神佩戴繁复的头饰、耳饰和层叠项饰。复原取其头肩部。",
+  "background": "大都会艺术博物馆将陶牌编为巽伽时期，作品题名暂将中央形象释为赐予财富的女神。",
+  "caveat": "人物属于宗教图像。饰物材料、颜色与日常使用范围无从确定，复原图的底衣与佩戴者外貌为演示补全。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 1990.281",
+      "https://www.metmuseum.org/art/collection/search/38518"
+    ]
+  ],
+  "reference": "images/india-chandraketugarh-goddess-ornaments-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆藏 1990.281。馆方标注公有领域，整件转 WebP。"
+}

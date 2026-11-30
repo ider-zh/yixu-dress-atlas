@@ -1,9 +1,25 @@
 "use strict";
 
 const japanAreasOrder = ["北海道", "东北", "关东", "中部", "近畿", "中国地方", "四国", "九州", "冲绳・琉球", "地点未详"];
+const indiaRegionsOrder = ["印度北部", "印度西部", "印度中部", "印度东部", "印度东北部", "印度南部", "德干高原", "地点未详"];
+const indiaTimeline = {
+  "印度河文明": "约公元前 3300–1300 年",
+  "吠陀时期": "约公元前 1500–600 年",
+  "早期国家与孔雀、巽伽时代": "约公元前 600 年至公元 1 世纪",
+  "贵霜与南部早期王国": "约公元前 1 世纪至公元 4 世纪",
+  "笈多及同时期诸王国": "约公元 4–7 世纪",
+  "区域王国与早期中世纪": "约公元 7–13 世纪",
+  "苏丹国与毗奢耶那伽": "约公元 13–16 世纪",
+  "莫卧儿及同时期地方政权": "约公元 16–19 世纪中叶",
+  "殖民扩张与英属印度": "约公元 18 世纪中叶至 1947 年",
+  "独立后与当代": "公元 1947 年至今",
+};
+const indiaPeriodOptions = Object.keys(indiaTimeline);
+
 const featuredPlaces = [
   ["中国", "china-tang-dunhuang-lady-wang"],
   ["日本", "japan-heian-genji-takekawa-layered-robes"],
+  ["韩国", "kr-joseon-yeongjo-dragon-robe"],
   ["埃及", "egypt-pair"],
   ["墨西哥", "tehuantepec-embroidered-ensemble"],
 ];
@@ -15,6 +31,29 @@ const calendarStages = [
 
 // Broad chronology for orientation. Catalog dates are stored on the records.
 const historicalStageRanges = {
+  "印度": indiaTimeline,
+  "埃及": {
+    "前王朝晚期": "约公元前 3500–3100 年",
+    "早王朝": "约公元前 3100–2686 年",
+    "古王国": "约公元前 2686–2181 年",
+    "第一中间期": "约公元前 2181–2025 年",
+    "中王国": "约公元前 2025–1700 年",
+    "第二中间期": "约公元前 1700–1550 年",
+    "新王国": "约公元前 1550–1069 年",
+    "第三中间期": "约公元前 1069–664 年",
+    "后期王朝": "约公元前 664–332 年",
+    "马其顿与托勒密时期": "公元前 332–30 年",
+    "罗马时期": "公元前 30 年至约公元 330 年",
+    "拜占庭时期": "约公元 330–641 年",
+    "拜占庭至伊斯兰早期": "跨期史料，约公元 4–9 世纪",
+    "伊斯兰早期": "约公元 641–969 年",
+    "法蒂玛时期": "公元 969–1171 年",
+    "阿尤布时期": "公元 1171–1250 年",
+    "马穆鲁克时期": "公元 1250–1517 年",
+    "奥斯曼时期": "公元 1517–1805 年",
+    "穆罕默德·阿里王朝": "公元 1805–1953 年",
+    "共和国时期": "公元 1953 年至今",
+  },
   "日本": {
     "绳文": "约公元前 13000–900 年",
     "弥生": "约公元前 900 年至公元 300 年",
@@ -61,6 +100,19 @@ const historicalStageRanges = {
     "民国": "公元 1912–1949 年",
     "20世纪中叶": "约公元 20 世纪中叶",
   },
+  "韩国": {
+    "新石器时代": "约公元前 8000–1500 年",
+    "青铜时代": "约公元前 1500–300 年",
+    "早期铁器时代": "约公元前 3–1 世纪",
+    "三国时代": "约公元前 1 世纪至公元 668 年",
+    "统一新罗": "公元 676–935 年",
+    "渤海": "公元 698–926 年",
+    "高丽": "公元 918–1392 年",
+    "朝鲜王朝": "公元 1392–1897 年",
+    "大韩帝国": "公元 1897–1910 年",
+    "日本殖民统治时期": "公元 1910–1945 年",
+    "大韩民国": "公元 1948 年至今",
+  },
   "墨西哥": {
     "史前狩猎采集": "公元前 2500 年以前",
     "前古典期": "约公元前 2500 年至公元 200 年",
@@ -77,11 +129,28 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
-  "日本": "分期为概略范围，考古时期可因地区而异。",
+  "印度": "各地政权与服饰传统并行发展，分期可重叠。吠陀时期暂缺有实物或图像支持的穿着条目。",
+  "韩国": "收录朝鲜半岛及周边相关政权的服饰史料。各时期可并存，图录地点注明实际出土地或图像所涉地点。",
   "中国": "分期为概略范围，部分朝代与历史时期并存。",
+  "日本": "分期为概略范围，考古时期可因地区而异。",
+  "埃及": "分期为概略范围，古代分期在不同年表中略有出入。时代标签依据馆藏定年或历史背景，跨期史料另有标注。",
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "印度": [
+    ["联合国教科文组织 · 多拉维拉遗址", "https://whc.unesco.org/en/list/1645/"],
+    ["印度英迪拉·甘地国立开放大学 · 吠陀文化", "https://egyankosh.ac.in/bitstream/123456789/115655/3/Unit-3.pdf"],
+    ["大都会艺术博物馆 · 南亚历史年表", "https://www.metmuseum.org/toah/chronology"],
+    ["维多利亚与阿尔伯特博物馆 · 印度纺织品", "https://www.vam.ac.uk/articles/indian-textiles"],
+  ],
+  "埃及": [
+    ["伦敦大学学院古埃及年表", "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/index.html"],
+    ["芝加哥大学古埃及年表", "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oimp39.pdf"],
+    ["大都会艺术博物馆埃及年表", "https://www.metmuseum.org/toah/ht/06/afe.html"],
+    ["中世纪埃及年表", "https://www.metmuseum.org/toah/ht/07/afe.html"],
+    ["奥斯曼时期埃及年表", "https://www.metmuseum.org/toah/ht/09/afe.html"],
+    ["埃及旅游与文物部近代分期", "https://egymonuments.gov.eg/en/historical-periods/muhammad-ali-dynasty-khedival-period/"],
+  ],
   "日本": [
     ["日本博历史分期", "https://japanculturalexpo.ntj.jac.go.jp/en/article/feature/202509_index/"],
     ["日本国立印刷局年号资料", "https://www.npb.go.jp/en/products/gazette/books/kanpo_history.html"],
@@ -89,6 +158,12 @@ const chronologySources = {
   "中国": [
     ["大都会艺术博物馆中国年表", "https://www.metmuseum.org/toah/hd/chem/hd_chem.htm"],
     ["华盛顿大学出版社中国朝代年表", "https://uw.manifoldapp.org/read/d332dd96-5a42-480b-98c2-5693df4642ef/section/df464c0c-3cc7-4c96-81c5-9df3a1e9e015"],
+  ],
+  "韩国": [
+    ["韩国国立中央博物馆史前与古代展厅", "https://www.museum.go.kr/ENG/contents/E0201030200.do?showHallId=760&showroomCode=DM0003"],
+    ["韩国国立大邱博物馆早期铁器时代展厅", "https://daegu.museum.go.kr/eng/sub02_01_01_03.do"],
+    ["韩国国立民俗博物馆历史年表", "https://www.nfm.go.kr/k-box/ui/annyeong/history.do?lang=en"],
+    ["大都会艺术博物馆《新罗：韩国的黄金王国》年表", "https://resources.metmuseum.org/resources/metpublications/pdf/Silla_Koreas_Golden_Kingdom.pdf"],
   ],
   "墨西哥": [
     ["墨西哥国家人类学与历史研究所考古分期", "https://proyectos2020.inah.gob.mx/Proyectos/data/avancesAdjuntos/11611_Realizado.pdf"],
@@ -111,10 +186,17 @@ function japanArea(item) {
   return item.japanRegion || "地点未详";
 }
 
+const periodFields = {
+  "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
+  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod",
+};
+
+function catalogPeriod(item) {
+  return item[periodFields[timelinePlace(item)]];
+}
+
 function timelineStage(item, country) {
-  if (country === "中国") return item.dynasty;
-  if (country === "日本") return item.japanPeriod;
-  if (country === "墨西哥") return item.mexicoPeriod;
+  if (periodFields[country]) return item[periodFields[country]];
   return calendarStages.find(([, from, to]) => item.date >= from && item.date <= to)?.[0];
 }
 

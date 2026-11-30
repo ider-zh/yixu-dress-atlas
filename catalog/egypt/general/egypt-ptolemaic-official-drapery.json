@@ -1,0 +1,40 @@
+{
+  "id": "egypt-ptolemaic-official-drapery",
+  "title": "托勒密官员像的三层褶衣",
+  "date": -150,
+  "yearRange": [
+    -150,
+    -30
+  ],
+  "when": "约公元前 2 世纪中叶至公元前 1 世纪（馆方断代，索引止于王朝末）",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "马其顿与托勒密时期",
+  "indexPlace": "埃及 · 地点未详",
+  "place": "埃及 · 馆方记录来源国，具体地点未载",
+  "group": [
+    "男性",
+    "官员"
+  ],
+  "era": "古埃及",
+  "tags": [
+    "罩衫",
+    "围裹",
+    "披肩",
+    "流苏"
+  ],
+  "evidence": true,
+  "evidenceType": "闪长岩立像",
+  "short": "有袖罩衫贴身，外裹带流苏的长裙。最外层披巾盖住左臂，从右臂下穿过，布端收在左拳。",
+  "background": "这类阔步立像自公元前二世纪中叶起见于埃及雕像，常与神庙入口有关。馆方指出人物的短卷发呈现希腊式特征，同时保留埃及裹衣。",
+  "caveat": "馆方根据头带推测像主可能担任祭司职务。石像支持分层、垂褶和流苏位置，布料重量、亚麻和颜色为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 65.119",
+      "https://www.metmuseum.org/art/collection/search/545872"
+    ]
+  ],
+  "reference": "images/egypt-ptolemaic-official-drapery-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "褶衣官员像 · 大都会艺术博物馆 65.119 · 公有领域"
+}

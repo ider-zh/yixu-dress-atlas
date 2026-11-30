@@ -1,0 +1,56 @@
+{
+  "id": "japan-heian-shigisan-kitchen-attendant-kosode",
+  "japanPeriod": "平安",
+  "japanRegion": "近畿",
+  "title": "《信贵山缘起绘卷》中的炊事侍女",
+  "yearRange": [
+    1151,
+    1185
+  ],
+  "when": "12世纪后半（平安后期，绘卷断代）",
+  "region": "东亚",
+  "indexPlace": "日本 · 京都府大山崎町",
+  "place": "日本山城国山崎一带（今京都府大山崎町，后世对传说场景的定位）",
+  "group": [
+    "女性",
+    "家务劳动者"
+  ],
+  "evidenceType": "传世绘卷图像",
+  "short": "画面左上，炊事女子用绳结束起长发，穿素淡小袖，腰侧露出一小片暗赭有纹的围裳。",
+  "background": "《信贵山缘起绘卷》第一卷讲述僧人命莲使长者的米仓随钵飞走，随后让米俵飞回的故事。米俵落下时，画面左上有一位侍女俯身料理炊具。研究者倉田實将她的服饰辨为小袖与围裳「褶」。她束起的长发和宽松衣袖，也保留了绘卷对日常炊事的观察。",
+  "caveat": "年代取自绘卷断代。山崎是后世文献对长者宅邸的定位，具体宅址及绘制地未详。调理台挡住下半身，围裳长度、布质和鞋履均难以确认。 台面遮住大半身形，图中主要展示小袖上半身。",
+  "sources": [
+    [
+      "东京文化财研究所、奈良国立博物馆 · 国宝《信贵山缘起绘卷》调查报告",
+      "https://www.tobunken.go.jp/joho/japanese/publication/book/shigisan.html"
+    ],
+    [
+      "平群町 · 文化财著录与12世纪后半断代",
+      "https://www.town.heguri.nara.jp/soshiki/14/1058.html"
+    ],
+    [
+      "大山崎町 · 山崎长者的传说与绘卷",
+      "https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/machinoshokai/history/922.html"
+    ],
+    [
+      "倉田實 · 长者宅邸、炊事侍女及服饰逐图解析",
+      "https://dictionary.sanseido-publ.co.jp/column/emaki60"
+    ],
+    [
+      "维基共享资源 · 原绘卷局部公有领域图像",
+      "https://commons.wikimedia.org/wiki/File:Shigisan_Engi_Emaki_-_Women_excitement.jpg"
+    ]
+  ],
+  "caption": "朝护孙子寺藏国宝《信贵山缘起绘卷》第一卷末段，炊事侍女局部。公有领域图像，源自维基共享资源。",
+  "date": 1151,
+  "era": "工业革命前",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "小袖与褶",
+    "考古与馆藏证据"
+  ],
+  "country": "日本",
+  "reference": "images/japan-heian-shigisan-kitchen-attendant-kosode-reference.webp",
+  "referenceKind": "证据参考图"
+}

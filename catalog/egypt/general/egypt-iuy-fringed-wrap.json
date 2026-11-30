@@ -1,0 +1,38 @@
+{
+  "id": "egypt-iuy-fringed-wrap",
+  "title": "底比斯官员木像的高腰流苏围裹",
+  "date": -1700,
+  "yearRange": [
+    -1700,
+    -1700
+  ],
+  "when": "约公元前 1700 年（馆藏断代）",
+  "country": "埃及",
+  "region": "北非",
+  "egyptPeriod": "第二中间期",
+  "indexPlace": "埃及 · 底比斯",
+  "place": "埃及底比斯代尔巴哈里 · 伊乌伊墓（MMA 61）附近地表发现",
+  "group": [
+    "男性",
+    "官员"
+  ],
+  "era": "古埃及",
+  "tags": [
+    "围裹",
+    "流苏"
+  ],
+  "evidence": true,
+  "evidenceType": "出土木雕像",
+  "short": "木像的长围裹从胸部覆盖到踝部，背面上缘刻有短流苏。",
+  "background": "木像在一座墓附近发现，墓中棺片写有市长兼维齐尔伊乌伊的名字。同出的小石像亦表现类似的长围裹。",
+  "caveat": "木像本身未留姓名。以馆方定名与断代索引。复原的织物和配色为推定，肩部素色上衣用于现代展示。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 23.3.37",
+      "https://www.metmuseum.org/art/collection/search/544182"
+    ]
+  ],
+  "reference": "images/egypt-iuy-fringed-wrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "官员木像正面与背面 · 大都会艺术博物馆 23.3.37 · 公有领域 · 两张馆藏图并排"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "cn-warring-states-pingshan-lamp-figure",
+  "title": "平山中山王墓银首人俑铜灯的卷云纹深衣",
+  "date": -400,
+  "yearRange": [
+    -400,
+    -301
+  ],
+  "when": "约公元前4世纪（战国中山成公墓）",
+  "country": "中国",
+  "region": "东亚",
+  "dynasty": "战国",
+  "chinaRegion": "华北",
+  "indexPlace": "中国 · 河北平山",
+  "place": "河北平山战国中山国成公墓（出土地）",
+  "group": [
+    "男性"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "evidence": true,
+  "evidenceType": "同期立体人物图像",
+  "short": "铜灯主体男子作束发蓄须状，穿广袖交领右衽长衣，曲裾重叠，后摆呈分岔燕尾状，衣面有红黑卷云纹。",
+  "background": "中山王墓的铜灯以人物支撑灯具。衣襟和曲裾在立体铸像上清楚可见，为观察太行山东麓战国人物装束提供了与楚墓出土衣物不同的证据。",
+  "caveat": "红黑纹样来自器物的着色，真实衣料及配色深浅未详。复原简化云纹并补足腰带、鞋履和遮挡的后摆。",
+  "sources": [
+    [
+      "国家民族事务委员会 · 银首人俑铜灯照片与服饰释读",
+      "https://www.neac.gov.cn/seac/c103391/202212/1159815.shtml"
+    ]
+  ],
+  "reference": null,
+  "caption": null
+}
