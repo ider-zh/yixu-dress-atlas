@@ -1,0 +1,42 @@
+{
+  "id": "ethiopia-endybis-headcloth",
+  "title": "阿克苏姆钱币上的恩迪比斯头巾",
+  "date": 300,
+  "yearRange": [
+    295,
+    310
+  ],
+  "when": "约公元 295–310 年（阿什莫林博物馆）",
+  "country": "埃塞俄比亚",
+  "region": "非洲",
+  "indexPlace": "埃塞俄比亚 · 阿克苏姆",
+  "place": "今提格雷地区阿克苏姆（馆方认定的钱币铸造地）。",
+  "group": [
+    "男性",
+    "成人",
+    "王室"
+  ],
+  "ethiopiaPeriod": "早期国家与阿克苏姆",
+  "ethiopiaRegion": "提格雷北部高地",
+  "era": "工业革命前",
+  "tags": [
+    "钱币肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "钱币肖像",
+  "material": "头巾与肩部披布的材质未详",
+  "short": "币上朝右的君主半身像带有贴头头巾和肩部披布。头巾末端在后颈附近收束。",
+  "background": "恩迪比斯是早期发行阿克苏姆钱币的统治者之一。币面两侧的麦穗和弧形铭文构成肖像外框。",
+  "caveat": "币面可辨头部轮廓和肩部披布。复原图的织物手感、颜色与脸部细节属推定，下装不在复原范围内。",
+  "sources": [
+    [
+      "牛津大学阿什莫林博物馆 · HCR54102",
+      "https://hcr.ashmus.ox.ac.uk/coin/hcr54102"
+    ],
+    [
+      "Smarthistory · 阿克苏姆钱币与头巾细节",
+      "https://smarthistory.org/aksumite-coins"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ethiopia-zagwe-painted-striped-tunic",
+  "title": "耶姆雷哈纳·克雷斯托斯教堂西门的一件直身长衣",
+  "date": 1240,
+  "yearRange": [
+    1201,
+    1300
+  ],
+  "when": "13 世纪（按天花板绘画的比较断代）",
+  "country": "埃塞俄比亚",
+  "region": "非洲",
+  "indexPlace": "埃塞俄比亚 · 拉斯塔",
+  "place": "阿姆哈拉州拉斯塔地区、拉利贝拉以北的耶姆雷哈纳·克雷斯托斯教堂（原作所在地）。",
+  "group": [
+    "男性",
+    "成人",
+    "宗教图像"
+  ],
+  "ethiopiaPeriod": "后阿克苏姆与扎格维",
+  "ethiopiaRegion": "阿姆哈拉高地与沃洛",
+  "era": "工业革命前",
+  "tags": [
+    "教堂彩绘"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂彩绘",
+  "material": "图绘布料，纤维未详",
+  "short": "西门天花板圆形画格中，持十字架的男性人物穿直身、无腰带的长衣。复原聚焦画格中服装的轮廓与条纹表现。",
+  "background": "教堂传统上归于扎格维王公建造。艺术史研究以西门绘画的风格及埃及等地可比较的图像，提出 13 世纪绘制的判断。",
+  "caveat": "画格是宗教装饰艺术。衣长、袖口、纤维和复原图的配色存在推定。绘画断代为 13 世纪，按教堂的扎格维历史背景归组。",
+  "sources": [
+    [
+      "Michael Gervers · 西门天花板研究，图 4",
+      "https://api.pageplace.de/preview/DT0400.9783447196512_A29917944/preview-9783447196512_A29917944.pdf#page=55"
+    ],
+    [
+      "Michael Gervers · 13 世纪的比较断代",
+      "https://api.pageplace.de/preview/DT0400.9783447196512_A29917944/preview-9783447196512_A29917944.pdf#page=62"
+    ],
+    [
+      "Simonsen 等 · 教堂建筑与壁画材料研究",
+      "https://floban.folk.ntnu.no/Cult%20Heritage/Yemrehana%20Krestos%20paper-p%201.pdf"
+    ]
+  ],
+  "reference": null
+}

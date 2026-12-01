@@ -8,7 +8,7 @@ const thailandRegionsOrder = ["北部", "东北部", "中部", "东部", "西部
 const georgiaRegionsOrder = ["第比利斯与卡尔特利", "卡赫季", "中西部与黑海沿岸", "大高加索山地", "南部与梅斯赫季", "地点未详"];
 const bulgariaRegionsOrder = ["索菲亚与西部", "多瑙河平原与巴尔干山脉", "色雷斯平原与中南部", "罗多彼山与西南山地", "黑海沿岸与多布罗加", "地点未详"];
 const mongoliaRegionsOrder = ["乌兰巴托与中部", "北部与库苏古尔", "东部草原", "南部戈壁", "西部与阿尔泰", "杭爱山与中西部", "地点未详"];
-const ethiopiaRegionsOrder = ["提格雷北部高地", "阿姆哈拉北部与西北高地", "亚的斯亚贝巴与中部高地", "哈勒尔与东部高地", "奥罗米亚南部与博拉纳", "南部裂谷、锡达马与奥莫河流域", "西部与西南部", "阿法尔与东部低地", "地点未详"];
+const ethiopiaRegionsOrder = ["提格雷北部高地", "阿姆哈拉高地与沃洛", "亚的斯亚贝巴与中部高地", "哈勒尔与东部高地", "奥罗米亚南部与博拉纳", "南部裂谷、锡达马与奥莫河流域", "西部与西南部", "阿法尔与东部低地", "地点未详"];
 const nepalRegionsOrder = ["加德满都谷地", "东部山地与喜马拉雅", "中部山地与喜马拉雅", "西部与远西部山地", "特莱东部与中部平原", "特莱西部平原", "地点未详"];
 const chileRegionsOrder = ["大北部与阿塔卡马沙漠", "小北部与半干旱谷地", "中部与中央谷地", "南部与湖区", "巴塔哥尼亚与火地岛", "拉帕努伊", "胡安费尔南德斯群岛", "地点未详"];
 const armeniaRegionsOrder = ["埃里温与阿拉拉特平原", "希拉克与西北部", "洛里与塔武什北部山地", "塞凡湖与东部", "瓦约茨佐尔与休尼克南部", "阿拉加措特与科泰克中部", "地点未详"];
@@ -603,6 +603,7 @@ const chronologySources = {
     ["联合国教科文组织 · 阿克苏姆", "https://whc.unesco.org/en/list/15/"],
     ["联合国教科文组织 · 拉利贝拉岩石教堂", "https://whc.unesco.org/en/list/18/"],
     ["美国国会图书馆 · 《埃塞俄比亚国情研究》历史章", "https://tile.loc.gov/storage-services/master/frd/frdcstdy/et/ethiopiacountrys00ofca_0/ethiopiacountrys00ofca_0.pdf#page=29"],
+    ["世界知识产权组织 · 埃塞俄比亚联邦宪法及生效日期", "https://www.wipo.int/wipolex/en/legislation/details/7438"],
   ],
   "尼泊尔": [
     ["牛津大学出版社 · Axel Michaels《尼泊尔史》历史年表", "https://academic.oup.com/book/56088/chapter-abstract/442702617"],

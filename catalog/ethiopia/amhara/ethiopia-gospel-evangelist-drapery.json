@@ -1,0 +1,44 @@
+{
+  "id": "ethiopia-gospel-evangelist-drapery",
+  "title": "埃塞俄比亚《四福音书》中马可的朱红披衣",
+  "date": 1400,
+  "yearRange": [
+    1375,
+    1425
+  ],
+  "when": "14 世纪末至 15 世纪初（大都会艺术博物馆）",
+  "country": "埃塞俄比亚",
+  "region": "非洲",
+  "indexPlace": "埃塞俄比亚 · 塔纳湖地区",
+  "place": "塔纳湖地区为大都会艺术博物馆的地域归属，画师属埃塞俄比亚北部高地。馆方并提出可能由达布拉海格·埃斯蒂法诺斯修院制作。",
+  "group": [
+    "男性",
+    "成人",
+    "宗教图像"
+  ],
+  "ethiopiaPeriod": "早期所罗门王朝与地方诸国",
+  "ethiopiaRegion": "阿姆哈拉高地与沃洛",
+  "era": "工业革命前",
+  "tags": [
+    "羊皮纸手稿插图"
+  ],
+  "evidence": true,
+  "evidenceType": "羊皮纸手稿插图",
+  "material": "图绘布料，纤维未详",
+  "short": "马可坐像外披大幅朱红衣料，边缘有深绿带和浅色细线。袖肩以深绿、朱红色块和浅线相分，腿部另见带菱形纹的黄橙色衣料。",
+  "background": "手稿以吉兹语书写，配以当地画师转化的基督教图像。画册用红、黄、绿、蓝和线描塑造袍服与人物。",
+  "caveat": "图像是宗教人物的美术表现；真人复原用于观察服装形态，织纹、具体衣片、色块边界和系扣未获实物证实。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Book of the Gospels，1998.66",
+      "https://www.metmuseum.org/art/collection/search/317618"
+    ],
+    [
+      "大都会艺术博物馆 · 马可坐像原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/317618/662921/main-image"
+    ]
+  ],
+  "reference": "images/ethiopia-gospel-evangelist-drapery-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆藏《四福音书》，1998.66，马可像一页。馆方标注 Public Domain，缩小转为 WebP。"
+}
