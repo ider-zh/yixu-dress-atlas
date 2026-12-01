@@ -1584,3 +1584,52 @@ test("Mongolia combines six regions and age groups and preserves its existing ro
   assert.equal(elder.node("#mongolia-region-filter").hidden, true);
   assert.equal(elder.writtenUrl().searchParams.has("mongoliaRegion"), false);
 });
+
+test("Uzbekistan lists its seven stages before catalog records are available", () => {
+  const atlas = load("?view=time&country=乌兹别克斯坦", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "乌兹别克斯坦") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "乌兹别克斯坦服饰时间线");
+  assert.equal(atlas.node("#uzbekistan-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前、古代绿洲与贵霜", "粟特绿洲与突厥诸政权", "伊斯兰王朝与蒙古诸政权",
+    "帖木儿王朝与河中诸汗国", "帝俄扩张、地方汗国与政权转型", "苏维埃时期", "独立与当代",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("Uzbekistan combines period, region and age filters with a direct link to a record", () => {
+  const atlas = load("?view=time&country=乌兹别克斯坦");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.uzbekistanPeriod)).size, 7);
+  assert(atlas.evaluate(`getItems().every(item => uzbekistanRegionsOrder.includes(item.uzbekistanRegion)
+    && historicalStageRange("乌兹别克斯坦", item.uzbekistanPeriod) && item.region === "亚洲")`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/uz-samarkand-c1910-elder-winter-coat.webp");
+  for (const region of [
+    "塔什干与东北部", "费尔干纳盆地", "撒马尔罕与中部", "布哈拉与泽拉夫尚河下游",
+    "花剌子模、卡拉卡尔帕克与咸海", "南部与苏尔汉河流域",
+  ]) {
+    atlas.node("#uzbekistan-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.uzbekistanRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("uzbekistanRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const elder = load("?view=time&country=乌兹别克斯坦&uzbekistanRegion=撒马尔罕与中部&period=帝俄扩张、地方汗国与政权转型&who=年长者#uz-samarkand-c1910-elder-winter-coat");
+  assert.equal(elder.node("#detail").open, true);
+  assert.equal(elder.node("#uzbekistan-region").value, "撒马尔罕与中部");
+  assert.equal(elder.node("#period-jump").value, "帝俄扩张、地方汗国与政权转型");
+  assert(elder.evaluate(`getItems().some(item => item.id === "uz-samarkand-c1910-elder-winter-coat")
+    && getItems().every(item => item.group.includes("年长者"))`));
+  elder.evaluate('setCountry("蒙古国")');
+  assert.equal(elder.node("#uzbekistan-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("uzbekistanRegion"), false);
+});
