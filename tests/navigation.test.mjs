@@ -1222,3 +1222,19 @@ test("Switzerland has all eight periods and seven regions, with age and detail l
   assert.equal(student.node("#swiss-region-filter").hidden, true);
   assert.equal(student.writtenUrl().searchParams.has("swissRegion"), false);
 });
+
+test("Croatia shows its seven historical periods when the catalog has no records", () => {
+  const atlas = load("?view=time&country=克罗地亚", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "克罗地亚") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "克罗地亚服饰时间线");
+  assert.equal(atlas.node("#croatia-region-filter").hidden, true);
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(periods.map(stop => stop.dataset.period), [
+    "史前与古典时代", "中世纪王国与诸领地", "哈布斯堡、威尼斯与拉古萨",
+    "帝国重组与近代民族运动", "王国、两次大战之间及战时", "社会主义南斯拉夫时期", "独立与当代",
+  ]);
+  assert(periods.every(stop => stop.disabled));
+});
