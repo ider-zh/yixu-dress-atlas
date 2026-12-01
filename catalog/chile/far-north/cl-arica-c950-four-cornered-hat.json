@@ -1,0 +1,39 @@
+{
+  "id": "cl-arica-c950-four-cornered-hat",
+  "title": "阿里卡的彩织四角帽",
+  "date": 950,
+  "yearRange": [
+    800,
+    1100
+  ],
+  "when": "约公元 800–1100 年（馆方断代）",
+  "era": "工业革命前",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "安第斯区域文化与印加扩张",
+  "chileRegion": "大北部与阿塔卡马沙漠",
+  "indexPlace": "智利 · 阿里卡",
+  "place": "馆方将四角帽编目为智利北部的阿里卡／蒂瓦纳科文化关联，具体墓址未载。",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古帽服实物 · MChAP 0179",
+  "material": "骆驼科动物毛纱结织，结织从冠顶中心向外展开。",
+  "tags": [
+    "四角帽",
+    "结织",
+    "蒂瓦纳科",
+    "阿里卡"
+  ],
+  "short": "帽身近方形，四角各伸出一束柔软尖顶。深蓝绿底上可见赭红、土黄与浅色折线、阶梯纹和小方格。",
+  "background": "智利前哥伦布艺术博物馆在阿里卡二色与多色帽的对比中，把多色帽与社会地位较高的穿者联系起来，并把若干阶梯纹解释为成对的猛禽侧首。",
+  "caveat": "以馆藏 0179 为帽形和花纹依据。复原图上的素色衣肩、穿者的年龄与个体身份仅用于展示，馆藏没有记载其对应成套衣物。",
+  "sources": [
+    [
+      "智利前哥伦布艺术博物馆 · 阿里卡的蒂瓦纳科帽，0179 号图及技术说明",
+      "https://museo.precolombino.cl/aprende/educacion/lenguaje-de-los-objetos/gorros/"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cl-el-plomo-c1480-child-uncu-and-moccasins",
+  "title": "埃尔普洛莫山印加儿童的深色 uncu 与花边皮鞋",
+  "date": 1480,
+  "yearRange": [
+    1450,
+    1510
+  ],
+  "when": "约公元 1480 年（采用主要放射性碳概率区间概括）",
+  "era": "工业革命前",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "安第斯区域文化与印加扩张",
+  "chileRegion": "中部与中央谷地",
+  "indexPlace": "智利 · 圣地亚哥都会区埃尔普洛莫山",
+  "place": "原衣与同组物件出土于圣地亚哥以东的埃尔普洛莫山近峰顶处。墓葬是出土地，儿童所属社群和成衣制作地仍不确定。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidenceType": "考古服饰实物 · 智利国家自然历史博物馆",
+  "material": "深色织物、浅色皮毛饰条和红色纱穗；皮革便鞋鞋沿有红、浅色几何织带，披布两侧有紫红色边。",
+  "tags": [
+    "印加",
+    "儿童服饰",
+    "uncu",
+    "披布",
+    "皮鞋"
+  ],
+  "short": "深色直身 uncu 下缘饰浅色横条和细红穗，背后可配紫红镶边的长方披布。保存报告还拍摄了窄编绳额带及带红白织边的便鞋。",
+  "background": "博物馆记录为约 8 岁的印加儿童，服装属于安第斯高地礼仪语境。保存论文分别记录头带、披布、短衣和鞋的形状与保护措施。",
+  "caveat": "只展示匿名儿童穿搭和衣物，姿态、披布系法、鞋底及内搭以原件可见部分为限作推定。时间取现代研究列明的主要人体样本概率带约 1450–1510 年（非完整校正区间）；装饰纤维与人体样本的结果并不相同。",
+  "sources": [
+    [
+      "智利国家自然历史博物馆 · Acevedo，衣与鞋实物图 1a–4b，刊物页 236–237",
+      "https://publicaciones.mnhn.gob.cl/668/articles-70600_archivo_01.pdf#page=3"
+    ],
+    [
+      "Silva-Pinto 等 · Science Advances，埃尔普洛莫与埃斯梅拉达检测，表 2",
+      "https://www.science.org/doi/10.1126/sciadv.adz9055"
+    ],
+    [
+      "智利国家自然历史博物馆 · 出土者与来历辨析",
+      "https://www.mnhn.gob.cl/colecciones/nino-del-cerro-el-plomo-una-valiosa-pieza-antropologica/procedencia-del-nino-del-cerro"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cl-rapa-nui-1914-angata-plain-dress",
+  "title": "1914 年拉帕努伊长者玛丽亚·安加塔的宽袖长衣",
+  "date": 1914,
+  "yearRange": [
+    1914,
+    1914
+  ],
+  "when": "1914 年拍摄，1919 年出版",
+  "era": "近现代",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "领土变迁与共和国转型",
+  "chileRegion": "拉帕努伊",
+  "indexPlace": "智利 · 拉帕努伊",
+  "place": "凯瑟琳·劳特利奇在拉帕努伊拍摄。画面是一处草地，档案所见无法确定衣物的产地。",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidenceType": "历史照片 · 劳特利奇拉帕努伊考察",
+  "material": "单色照片呈素面衣料和珠串，纤维、颜色和珠粒材质未详。",
+  "tags": [
+    "宽袖长衣",
+    "念珠",
+    "拉帕努伊",
+    "档案照片"
+  ],
+  "short": "安加塔坐在草地上，穿圆领宽松长衣。衣袖在腕部收拢，膝上垂落大片衣褶，颈间与手中有多股珠串。",
+  "background": "1914 年玛丽亚·安加塔在拉帕努伊领导抗议牧羊公司的活动。劳特利奇的照片后来刊入 1919 年出版的考察记。澳大利亚博物馆进一步整理了人物在拉帕努伊社群中的地位和历史。",
+  "caveat": "照片只记录了坐姿，衣摆与腿脚交叠。复原沿用单色与坐姿，衣袖收口、衣摆边缘、足部及珠串细节为近似，未推定原布成分或具体衣式名称。",
+  "sources": [
+    [
+      "澳大利亚博物馆 · 玛丽亚·安加塔及 1914 年考察照片",
+      "https://australian.museum/learn/cultures/pasifika-collections/rapa-nui-collections/bust-of-nua-maria-angata/"
+    ],
+    [
+      "智利前哥伦布艺术博物馆 · 拉帕努伊展览图录及安加塔照片",
+      "https://museo.precolombino.cl/documents/366/Rapa-Nui-el-ombligo-del-mundo.pdf#page=111"
+    ],
+    [
+      "Wikimedia Commons · 1919 年出版影像，公有领域",
+      "https://commons.wikimedia.org/wiki/File:Angata,_The_Prophetess,_The_Mystery_of_Easter_Island,_published_1919.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/cl-rapa-nui-1914-angata-plain-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "凯瑟琳·劳特利奇考察照片，1914 年摄，1919 年刊于《The Mystery of Easter Island》。Wikimedia Commons 公有领域数字副本，完整画面转为 WebP。"
+}

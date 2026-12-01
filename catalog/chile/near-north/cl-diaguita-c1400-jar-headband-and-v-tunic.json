@@ -1,0 +1,43 @@
+{
+  "id": "cl-diaguita-c1400-jar-headband-and-v-tunic",
+  "title": "迪亚吉塔鸭形彩陶所绘菱纹额带与 V 形衣领",
+  "date": 1400,
+  "yearRange": [
+    1300,
+    1500
+  ],
+  "when": "约公元 1300–1500 年（迪亚吉塔二期）",
+  "era": "工业革命前",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "安第斯区域文化与印加扩张",
+  "chileRegion": "小北部与半干旱谷地",
+  "indexPlace": "智利 · 小北部（馆藏文化分区）",
+  "place": "馆藏归于智利小北部的迪亚吉塔文化；藏品 1640 的公开记录未注明具体遗址。",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "彩陶服饰图像 · MChAP 1640",
+  "material": "证据为带赭红、黑和浅色彩绘的陶器。所绘衣服没有实物可比，织料和染色方式未详。",
+  "tags": [
+    "迪亚吉塔",
+    "额带",
+    "V 领",
+    "彩陶"
+  ],
+  "short": "陶壶人面额前有串接菱形的黑色细带，下方浅色前身以深色斜纹勾出 V 形，V 尖下方横置小棋格。陶壶侧面另有红、黑、浅色阶梯钩纹。",
+  "background": "智利前哥伦布艺术博物馆提出，鸭形壶人像额前可能代表束带，V 线可能反映安第斯短衣的领口，其下的横纹或为裂口加固。小北部的气候使当地衣物难以留存。",
+  "caveat": "复原只取同器的正、侧面图像，把陶绘纹样转译为织物。实际配色、袖型、领边结构以及侧纹是否属于衣物均不能确认。",
+  "sources": [
+    [
+      "智利前哥伦布艺术博物馆 · 鸭形壶 1640 藏品及断代",
+      "https://chileprecolombino.cl/en/coleccion/jarro-pato/"
+    ],
+    [
+      "智利前哥伦布艺术博物馆 · 迪亚吉塔服饰解读",
+      "https://www.chileantesdechile.cl/imprimir/?id_print=243"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}

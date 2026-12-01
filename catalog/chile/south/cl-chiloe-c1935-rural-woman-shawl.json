@@ -1,0 +1,46 @@
+{
+  "id": "cl-chiloe-c1935-rural-woman-shawl",
+  "title": "约 1935 年奇洛埃船旁女子的深色披巾",
+  "date": 1935,
+  "yearRange": [
+    1930,
+    1940
+  ],
+  "when": "约 1935 年（档案题名）",
+  "era": "近现代",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "大众社会与工业化",
+  "chileRegion": "南部与湖区",
+  "indexPlace": "智利 · 奇洛埃群岛",
+  "place": "智利国家历史博物馆原照记录于奇洛埃。具体港湾与织物产地未载。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "evidenceType": "黑白档案照片 · 智利国家历史博物馆 FB-006421",
+  "material": "照片能辨披巾面积与下衣纹理，纤维、原色及编织方法均未详。",
+  "tags": [
+    "披巾",
+    "长衣",
+    "乡村日常",
+    "岛屿生活"
+  ],
+  "short": "取前景中坐在戴帽男子左侧的女子。大幅深色衣料从肩部包向胸前，垂在膝上的下衣可见零散的细小纹样。",
+  "background": "国家历史博物馆所藏照片记录奇洛埃当地人在船旁停留的情景。原照同时保留了帆船、船具、船旁人物与两种不同的外层穿着。",
+  "caveat": "原照单色并在底缘截断人物。复原保留这种单色表现，披巾收拢方式、纹样及下衣长度按可见范围近似。图档网页题名和出版资料均标为约 1935 年；旧缩略图的替代文字另写约 1950 年。",
+  "sources": [
+    [
+      "智利国家图书馆 Memoria Chilena · FB-006421 及年代、地点与权限",
+      "https://www.memoriachilena.gob.cl/602/w3-article-68547.html"
+    ],
+    [
+      "智利国家图书馆 Memoria Chilena · 奇洛埃 1960–1990 与历史影像",
+      "https://www.memoriachilena.gob.cl/602/w3-article-92789.html"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/cl-chiloe-c1935-rural-woman-shawl-reference.webp",
+  "caption": "智利国家历史博物馆 FB-006421，Memoria Chilena 提供数字副本，标注为智利共同文化遗产，可自由复制。完整画面转为 WebP。",
+  "referenceKind": "证据参考图"
+}

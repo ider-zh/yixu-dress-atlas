@@ -1,0 +1,45 @@
+{
+  "id": "cl-juan-fernandez-1914-boy-striped-suit",
+  "title": "1914 年胡安费尔南德斯群岛男童的细条纹套装",
+  "date": 1914,
+  "yearRange": [
+    1914,
+    1914
+  ],
+  "when": "1914 年（美国自然历史博物馆档案）",
+  "era": "近现代",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "领土变迁与共和国转型",
+  "chileRegion": "胡安费尔南德斯群岛",
+  "indexPlace": "智利 · 胡安费尔南德斯群岛",
+  "place": "档案标明照片取自胡安费尔南德斯群岛，馆方认为可能位于当时名为 Más a Tierra 的鲁滨孙克鲁索岛。衣物制作地不详。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidenceType": "玻璃底片 · AMNH 102060",
+  "material": "玻璃底片的单色记录可见纵向细条与浅色袖口，实际色彩、纤维未详。",
+  "tags": [
+    "男童",
+    "条纹",
+    "短裤",
+    "圆帽",
+    "家庭合照"
+  ],
+  "short": "合照中扶在木栏杆中央的男童戴低圆帽，穿有细纵条、浅色按钮与尖翻领的上衣。可见同色调条纹及膝裤和暗色袜，胸前有小浅色饰物。",
+  "background": "美国自然历史博物馆保存罗洛·霍华德·贝克在群岛拍摄的家庭肖像。同照两侧的儿童穿浅色连衣裙，呈现同场合中的童装差异。",
+  "caveat": "复原取 102060 号合照居中男童。栏杆遮挡了上衣下段、裤脚和一部分鞋履，复原的开合、裤长和鞋为近似补足，以单色呈现。穿者姓名及具体年龄未载。",
+  "sources": [
+    [
+      "美国自然历史博物馆 · 贝克档案 102060 栏杆家庭合照",
+      "https://digitalcollections.amnh.org/archive/Family-Group-On-Juan-Fernandez-Islands-2URM1T9LCO5H.html"
+    ],
+    [
+      "智利国会图书馆 · 1966 年第 130 号令及岛名变更",
+      "https://www.bcn.cl/leychile/Navegar?idNorma=1028992&r=2"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}
