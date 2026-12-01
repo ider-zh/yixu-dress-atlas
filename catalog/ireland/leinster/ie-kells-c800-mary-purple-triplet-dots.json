@@ -1,0 +1,55 @@
+{
+  "id": "ie-kells-c800-mary-purple-triplet-dots",
+  "title": "约 800 年《凯尔斯之书》圣母的三点纹紫袍",
+  "date": 800,
+  "yearRange": [
+    775,
+    825
+  ],
+  "when": "约公元 800 年（馆方断代）",
+  "era": "工业革命前",
+  "country": "爱尔兰",
+  "region": "欧洲",
+  "irelandPeriod": "早期基督教与维京时代",
+  "irelandRegion": "伦斯特",
+  "indexPlace": "爱尔兰 · 米斯郡凯尔斯（历史收藏关联）",
+  "place": "按手稿与凯尔斯教堂的历史关联索引，今藏都柏林圣三一学院。抄绘地点有争议，可能涉及今苏格兰爱奥那岛与凯尔斯两地。",
+  "group": [
+    "女性",
+    "宗教画人物"
+  ],
+  "evidence": true,
+  "evidenceType": "羊皮纸彩绘手稿 · TCD MS 58, f. 7v",
+  "material": "图绘为着色羊皮纸，袍服织物未能从图像辨明",
+  "tags": [
+    "凯尔斯之书",
+    "紫袍",
+    "三点纹",
+    "岛屿手稿",
+    "圣母"
+  ],
+  "short": "取第 7v 叶正中抱婴的圣母。紫袍上绘有白色三点一组的装饰，衣料从头部与肩胸延至膝前。",
+  "background": "圣三一学院将紫色解释为王权色彩，并指出白色三点纹可与早期东方绘画的华服图案比较，在这一场景也可能寓意三位一体。手稿图绘为宗教人物，为理解画师表现服饰的方式提供证据。",
+  "caveat": "此图采用程式化造型，不能据此还原凯尔斯日常衣服。复原只展示成人服装，未重绘婴孩，袍服搭接、面料和坐姿细节作推定。",
+  "sources": [
+    [
+      "都柏林圣三一学院 · 第 7v 叶图像与紫袍说明",
+      "https://www.visittrinity.ie/book-of-kells-pages-on-display/folios-7v-8r-gospel-of-matthew/"
+    ],
+    [
+      "都柏林圣三一学院 · 手稿断代",
+      "https://www.tcd.ie/about/content/bookofkells_index.php"
+    ],
+    [
+      "科克大学电子文本库 · 凯尔斯教堂历史记载",
+      "https://celt.ucc.ie/published/G102003.html"
+    ],
+    [
+      "维基共享资源 · 第 7v 叶公有领域复制图",
+      "https://commons.wikimedia.org/wiki/File:KellsFol007vMadonnaChild_V2.jpg"
+    ]
+  ],
+  "reference": "images/ie-kells-c800-mary-purple-triplet-dots-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "都柏林圣三一学院 TCD MS 58，第 7v 叶，原作公有领域。使用维基共享资源所载忠实复制图，按比例缩小转为 WebP。"
+}

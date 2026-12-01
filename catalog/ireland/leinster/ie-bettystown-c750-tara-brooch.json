@@ -1,0 +1,53 @@
+{
+  "id": "ie-bettystown-c750-tara-brooch",
+  "title": "8 世纪贝蒂斯敦出土的塔拉披衣胸针",
+  "date": 750,
+  "yearRange": [
+    700,
+    799
+  ],
+  "when": "公元 8 世纪（馆方断代）",
+  "era": "工业革命前",
+  "country": "爱尔兰",
+  "region": "欧洲",
+  "irelandPeriod": "早期基督教与维京时代",
+  "irelandRegion": "伦斯特",
+  "indexPlace": "今爱尔兰 · 米斯郡贝蒂斯敦",
+  "place": "1850 年发现于今米斯郡贝蒂斯敦（Bettystown）海岸附近，现藏爱尔兰国家博物馆。名称来自后来的古董交易。",
+  "group": [
+    "未限定"
+  ],
+  "evidence": true,
+  "evidenceType": "早期中世纪金工实物 · 爱尔兰国家博物馆塔拉胸针",
+  "material": "铸造鎏金银、金丝细工、玻璃、珐琅、琥珀",
+  "tags": [
+    "披衣",
+    "胸针",
+    "环状胸针",
+    "贝蒂斯敦"
+  ],
+  "short": "一枚长针斜过宽环，近合拢的两端加宽，正面以金丝细工、凸钉和动物纹饰分隔区域，侧有细银链。",
+  "background": "爱尔兰国家博物馆把胸针解释为贵重披衣扣饰。其名称「塔拉胸针」沿用古董销售时期的叫法，实物发现地为贝蒂斯敦。",
+  "caveat": "原披衣未保存，复原借素色织物演示扣合位置。胸针的准确朝向、扣合方式与穿者身份仍有不确定性。",
+  "sources": [
+    [
+      "爱尔兰国家博物馆 · 塔拉胸针馆藏实物及金工",
+      "https://cms.museum.ie/ga-IE/Collections-Research/Collection/The-Treasury/Artefact/The-Tara-Brooch/4e7de8cc-9cf5-4352-a20a-34caf1bf4d95"
+    ],
+    [
+      "爱尔兰国家博物馆 · 教学图集第 38 页",
+      "https://www.museum.ie/getmedia/fa5e3e4e-13ba-42d9-8f81-b16c757ef700/NMI-LC-Art-History-Presentation.pdf#page=38"
+    ],
+    [
+      "维基共享资源 · Ceoil 原照",
+      "https://commons.wikimedia.org/wiki/File:The_Tara_Brooch_NMI.jpg"
+    ],
+    [
+      "CC BY-SA 4.0 国际许可",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ie-bettystown-c750-tara-brooch-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "展柜实物照片由 Ceoil 拍摄，按原比例缩小转为 WebP，沿用 CC BY-SA 4.0。"
+}

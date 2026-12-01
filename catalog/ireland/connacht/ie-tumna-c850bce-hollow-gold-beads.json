@@ -1,0 +1,43 @@
+{
+  "id": "ie-tumna-c850bce-hollow-gold-beads",
+  "title": "青铜时代晚期图姆纳的球形金珠项饰",
+  "date": -850,
+  "yearRange": [
+    -1000,
+    -700
+  ],
+  "when": "公元前约 1000–700 年（馆方青铜时代晚期金工分期）",
+  "era": "工业革命前",
+  "country": "爱尔兰",
+  "region": "欧洲",
+  "irelandPeriod": "史前与铁器时代",
+  "irelandRegion": "康诺特",
+  "indexPlace": "今爱尔兰 · 罗斯康芒郡图姆纳",
+  "place": "1843 年发现于罗斯康芒郡图姆纳（Tumna）教堂附近的农地，现多数由爱尔兰国家博物馆收藏。",
+  "group": [
+    "未限定"
+  ],
+  "evidence": true,
+  "evidenceType": "青铜时代晚期金工实物 · 图姆纳金珠",
+  "material": "空心金珠，两半球接合",
+  "tags": [
+    "金饰",
+    "空心金珠",
+    "项饰",
+    "康诺特"
+  ],
+  "short": "成组金珠呈中空球形，大小依次变化，珠体侧面开孔，部分接合缝和锤打痕迹可辨。",
+  "background": "传称发现时有十一枚。爱尔兰国家博物馆依据侧孔与递变的尺寸，将它们解释为曾串作项饰。该组发现后来散入不同馆藏。",
+  "caveat": "项链串绳没有保存，复原以居中较大、向两侧渐小的排列作示意，珠数与间距以现有尺寸关系近似呈现。衣物、穿戴高度与穿者身份未详。",
+  "sources": [
+    [
+      "爱尔兰国家博物馆 · 青铜时代晚期金工及图姆纳金珠",
+      "https://source.museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Collections-List-%281%29/Bronze-Age/Late-Bronze-Age-Gold"
+    ],
+    [
+      "Osama Shukir Muhammed Amin · 博物馆展柜实物照片及发现资料",
+      "https://www.worldhistory.org/image/4282/tumna-gold-beads/"
+    ]
+  ],
+  "reference": null
+}

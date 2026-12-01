@@ -1,0 +1,53 @@
+{
+  "id": "ie-clones-c750bce-gold-dress-fastener",
+  "title": "前 800–700 年克洛尼斯附近的双端金质衣扣",
+  "date": -750,
+  "yearRange": [
+    -800,
+    -700
+  ],
+  "when": "公元前约 800–700 年（馆方断代）",
+  "era": "工业革命前",
+  "country": "爱尔兰",
+  "region": "欧洲",
+  "irelandPeriod": "史前与铁器时代",
+  "irelandRegion": "阿尔斯特南部",
+  "indexPlace": "今爱尔兰 · 莫纳亨郡克洛尼斯附近",
+  "place": "馆方将出土地记作莫纳亨郡克洛尼斯（Clones）附近，现藏爱尔兰国家博物馆。",
+  "group": [
+    "未限定"
+  ],
+  "evidence": true,
+  "evidenceType": "青铜时代晚期金工实物 · 爱尔兰国家博物馆",
+  "material": "金",
+  "tags": [
+    "金饰",
+    "衣扣",
+    "青铜时代晚期",
+    "莫纳亨郡"
+  ],
+  "short": "取国家博物馆展出的较大件。粗弯柄将两枚鼓起的圆盘相连，盘面近边缘可见密集的细小凹纹。",
+  "background": "爱尔兰国家博物馆把这类晚期青铜时代金件归入衣扣，亦以袖扣介绍同类实物。展品的两面可分别观察鼓起的盘面和内侧连接结构。",
+  "caveat": "这件金扣的原始衣物没有保存。把弧柄及端盘置于袖部集褶、搭配朴素毛织物，是对可能用法的示意。穿者身份与性别未详。",
+  "sources": [
+    [
+      "爱尔兰国家博物馆 · 教学资料第 25 页，Clones 金衣扣正背照片与断代",
+      "https://www.museum.ie/getmedia/fa5e3e4e-13ba-42d9-8f81-b16c757ef700/NMI-LC-Art-History-Presentation.pdf#page=25"
+    ],
+    [
+      "爱尔兰国家博物馆 · 青铜时代晚期金器",
+      "https://source.museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Collections-List-%281%29/Bronze-Age/Late-Bronze-Age-Gold"
+    ],
+    [
+      "维基共享资源 · NearEMPTiness 原照",
+      "https://commons.wikimedia.org/wiki/File:Gold_Dress_Fastener_of_Clones_in_Co_Monaghan_(800-700_BC)_in_National_Museum_Dublin.jpg"
+    ],
+    [
+      "CC BY-SA 4.0 国际许可",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ie-clones-c750bce-gold-dress-fastener-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "展柜照片摄于爱尔兰国家博物馆，由 NearEMPTiness 拍摄。取右上方较大衣扣局部，转换为 WebP，沿用 CC BY-SA 4.0。"
+}
