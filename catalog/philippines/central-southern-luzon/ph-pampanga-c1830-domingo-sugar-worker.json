@@ -1,0 +1,51 @@
+{
+  "id": "ph-pampanga-c1830-domingo-sugar-worker",
+  "title": "约 1830 年邦板牙制糖工的蓝衣、头巾与宽裤",
+  "date": 1830,
+  "yearRange": [
+    1827,
+    1832
+  ],
+  "when": "约 1827–1832 年（水彩图册断代）",
+  "era": "近现代",
+  "country": "菲律宾",
+  "region": "东亚与东南亚",
+  "philippinesPeriod": "西班牙殖民后期",
+  "philippinesRegion": "吕宋中南部",
+  "indexPlace": "菲律宾 · 邦板牙省（人物来源）",
+  "place": "图页题记称人物来自邦板牙（Pampanga），未标出画中工作地点。",
+  "group": [
+    "男性",
+    "劳动者"
+  ],
+  "evidence": true,
+  "evidenceType": "风俗水彩 · 纽伯里图书馆 Edward E. Ayer 收藏，CARLI 71003",
+  "material": "画面表现蓝色衣裤、浅色头巾及红蓝肩布，织物纤维未详。",
+  "tags": [
+    "邦板牙",
+    "制糖",
+    "工作服",
+    "头巾",
+    "风俗画"
+  ],
+  "short": "男子赤足，白头巾绕额系结。蓝色开领上衣卷袖，单边肩头搭一条红蓝格布，下穿深蓝宽裤，裤脚有一道很细的红线。",
+  "background": "图页属于达米安·多明戈受委托绘制的菲律宾服饰图册。原题中的 azucarero 指制糖者。画中的木桶是职业标识。",
+  "caveat": "颜色按水彩复原。肩布用途、袖口具体卷法、裤腰和后片结构未详，图中省略烟斗。",
+  "sources": [
+    [
+      "纽伯里图书馆／CARLI · 《马尼拉服饰图册》第 39 页，71003",
+      "https://collections.carli.illinois.edu/digital/collection/nby_eeayer/id/71003"
+    ],
+    [
+      "纽伯里图书馆 · 图册整体断代与开放权利",
+      "https://collections.newberry.org/archive/-2KXJ8ZNHZ6TE.html"
+    ],
+    [
+      "Mapping Philippine Material Culture · 第 39 页题名与细部",
+      "https://www.philippinestudies.uk/mapping/items/show/4049"
+    ]
+  ],
+  "reference": "images/ph-pampanga-c1830-domingo-sugar-worker-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "达米安·多明戈风俗水彩，纽伯里图书馆 Edward E. Ayer 收藏，CARLI 71003。图册馆方权利状态为美国无版权；保留整页，缩放转为 WebP。"
+}
