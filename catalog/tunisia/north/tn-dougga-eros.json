@@ -1,0 +1,41 @@
+{
+  "id": "tn-dougga-eros",
+  "title": "杜加战车御手埃罗斯的绿色紧袖衣与护胸",
+  "country": "突尼斯",
+  "region": "北非",
+  "tunisiaRegion": "北部与西北",
+  "tunisiaPeriod": "罗马阿非利加",
+  "date": 350,
+  "yearRange": [
+    301,
+    400
+  ],
+  "when": "公元 4 世纪（马赛克断代）",
+  "indexPlace": "突尼斯 · 杜加",
+  "place": "今贝贾省杜加（古 Thugga），马赛克出土地。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "罗马马赛克",
+  "tags": [
+    "罗马马赛克"
+  ],
+  "material": "彩色镶嵌画；画中护胸与衣料材质未详",
+  "short": "获胜御手头戴贴头护帽，穿带多道缘饰的绿调紧袖上衣，胸腹外另裹交错系带护件。",
+  "background": "Mustapha Khanoussi 与 Fatma Naït-Yghil 在图 7 讨论古城杜加出土的埃罗斯马赛克，按衣色辨认他属于竞技绿队。",
+  "caveat": "复原取马赛克上身，未重建马匹和竞技道具。护胸纤维、条带层次与色值由图像近似。",
+  "sources": [
+    [
+      "Khanoussi、Naït-Yghil · 图 7、印页 8–9",
+      "https://ojs.unica.it/index.php/caster/article/download/3832/3420/#page=9"
+    ],
+    [
+      "突尼斯国家遗产研究所 · 杜加遗址",
+      "https://www.inp2020.tn/en/2020/04/08/_dougga/"
+    ]
+  ],
+  "reference": null
+}

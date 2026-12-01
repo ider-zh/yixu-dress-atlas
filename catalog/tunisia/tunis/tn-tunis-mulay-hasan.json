@@ -1,0 +1,40 @@
+{
+  "id": "tn-tunis-mulay-hasan",
+  "title": "穆莱·哈桑在突尼斯宴席上的缠头与宽袖叠衣",
+  "country": "突尼斯",
+  "region": "北非",
+  "tunisiaRegion": "大突尼斯与东北海岸",
+  "tunisiaPeriod": "哈夫斯王朝与地中海争夺",
+  "date": 1535,
+  "yearRange": [
+    1534,
+    1536
+  ],
+  "when": "约 1535 年（版画断代）",
+  "indexPlace": "突尼斯 · 突尼斯城",
+  "place": "大都会艺术博物馆将画中宴席题为在突尼斯城。",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "tags": [
+    "历史版画"
+  ],
+  "material": "单色铜版画；织物纤维和色泽未详",
+  "short": "长桌远侧中央的穆莱·哈桑戴有层层缠裹的大头巾，宽袖在腕前层叠，肩上另覆深色披衣。",
+  "background": "版画由扬·科内利斯·费尔梅延创作，画中描绘哈夫斯统治者与随从围桌的场面。大都会艺术博物馆藏 1994.121。",
+  "caveat": "复原只取中央人物，沿用版画的明暗关系。画面经欧洲艺术家构图，服饰材质、原色和内外层接合方式未知。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · King Mulay Hasan and His Retinue at a Repast in Tunis，1994.121",
+      "https://www.metmuseum.org/art/collection/search/336287"
+    ]
+  ],
+  "reference": "images/tn-tunis-mulay-hasan-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 1994.121，Open Access 公有领域版画，整幅图转为 WebP。"
+}

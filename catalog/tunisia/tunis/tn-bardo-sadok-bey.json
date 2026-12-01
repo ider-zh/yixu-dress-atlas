@@ -1,0 +1,38 @@
+{
+  "id": "tn-bardo-sadok-bey",
+  "title": "巴尔多宫萨多克贝伊的礼服、绶带与勋章",
+  "country": "突尼斯",
+  "region": "北非",
+  "tunisiaRegion": "大突尼斯与东北海岸",
+  "tunisiaPeriod": "奥斯曼治下与贝伊政权",
+  "date": 1861,
+  "yearRange": [
+    1861,
+    1861
+  ],
+  "when": "1861 年（油画年代）",
+  "indexPlace": "突尼斯 · 巴尔多宫",
+  "place": "画中场景为今大突尼斯一带的巴尔多宫大厅。",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史油画",
+  "tags": [
+    "历史油画"
+  ],
+  "material": "油画所示黑红织物与金色绣边，料质未详",
+  "short": "萨多克贝伊穿黑色上衣，配金肩章、金腰带和镶金边的红裤。胸前有勋饰，斜跨双红边绿绶带。",
+  "background": "B. de Moynier 的油画描绘贝伊颁布 1861 年宪法的宫廷场景。突尼斯马努巴大学近代史研究所参与整理了画作记录。",
+  "caveat": "以正式肖像所见衣着为准。复原移去佩剑和宫廷道具，勋章位置、数量和刺绣纹路为近似。",
+  "sources": [
+    [
+      "马努巴大学近代史研究所／Museum With No Frontiers · Mohamed Sadok Pacha Bey，1861",
+      "https://sharinghistory.museumwnf.org/database_item.php?id=object%3BAWE%3Btn%3B27%3Ben&sh=52"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": "tn-carthage-dermech-tunic",
+  "title": "迦太基德尔梅什陶像残片的长衣与侧披布",
+  "country": "突尼斯",
+  "region": "北非",
+  "tunisiaRegion": "大突尼斯与东北海岸",
+  "tunisiaPeriod": "腓尼基聚落与迦太基",
+  "date": -300,
+  "yearRange": [
+    -400,
+    -201
+  ],
+  "when": "约公元前 4–3 世纪（图录断代）",
+  "indexPlace": "突尼斯 · 迦太基德尔梅什",
+  "place": "今迦太基德尔梅什 Terrain du Cinéma，陶像残片于 1969 年出土。",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "考古陶塑",
+  "tags": [
+    "考古陶塑"
+  ],
+  "material": "陶土，原衣料与色泽未详",
+  "short": "立像仅存下半身。残片上的纵褶延伸到足边，一侧有被抬起的披布，足部与底座相连。",
+  "background": "突尼斯国家遗产研究所刊物收录迦太基博物馆藏 69.1.1。图版编号 22 将这一残片与同地其他布匿女性陶塑并列。",
+  "caveat": "复原聚焦衣身下部；披布如何在肩部固定、手掌形态与织物原色无法由残片确定。",
+  "sources": [
+    [
+      "突尼斯国家遗产研究所 · Zohra Chérif，藏品说明 69.1.1",
+      "https://www.inp2020.tn/periodiques/reppal/reppal13.pdf#page=73"
+    ],
+    [
+      "突尼斯国家遗产研究所 · 图版 22",
+      "https://www.inp2020.tn/periodiques/reppal/reppal13.pdf#page=85"
+    ]
+  ],
+  "reference": null
+}
