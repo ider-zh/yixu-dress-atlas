@@ -1311,3 +1311,47 @@ test("Ireland supports its four regions, periods, age groups and direct details"
   assert.equal(teen.node("#ireland-region-filter").hidden, true);
   assert.equal(teen.writtenUrl().searchParams.has("irelandRegion"), false);
 });
+
+test("Iceland lists all seven periods even with no records", () => {
+  const atlas = load("?view=time&country=冰岛", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "冰岛") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "冰岛服饰时间线");
+  assert.equal(atlas.node("#iceland-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "定居与自由邦", "挪威王权与中世纪晚期", "宗教改革与丹麦统治", "民族复兴与自治诉求",
+    "宪政与自治", "主权王国", "共和国与当代",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("Iceland combines region, period, age and direct detail links", () => {
+  const atlas = load("?view=time&country=冰岛");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.icelandPeriod)).size, 7);
+  assert(atlas.evaluate(`getItems().every(item => icelandRegionsOrder.includes(item.icelandRegion)
+    && historicalStageRange("冰岛", item.icelandPeriod))`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/is-hegranes-1860-sigurlaug-skautbuningur.webp");
+  for (const region of ["首都区与西南部", "西部", "西峡湾", "北部", "东部", "南部"]) {
+    atlas.node("#iceland-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.icelandRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("icelandRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const teen = load("?view=time&country=冰岛&icelandRegion=首都区与西南部&period=主权王国&who=青少年#is-laxness-c1919-rounded-collar-and-bow");
+  assert.equal(teen.node("#detail").open, true);
+  assert.equal(teen.node("#iceland-region").value, "首都区与西南部");
+  assert.equal(teen.node("#period-jump").value, "主权王国");
+  teen.evaluate('setCountry("爱尔兰")');
+  assert.equal(teen.node("#iceland-region-filter").hidden, true);
+  assert.equal(teen.writtenUrl().searchParams.has("icelandRegion"), false);
+});

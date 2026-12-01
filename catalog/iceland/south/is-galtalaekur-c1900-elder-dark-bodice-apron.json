@@ -1,0 +1,47 @@
+{
+  "id": "is-galtalaekur-c1900-elder-dark-bodice-apron",
+  "title": "约 1900 年加尔塔莱屈尔农庄的长袖上衣与围裙",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1900
+  ],
+  "when": "约 1900 年（康奈尔大学图书馆断代）",
+  "era": "近现代",
+  "country": "冰岛",
+  "region": "欧洲",
+  "icelandPeriod": "宪政与自治",
+  "icelandRegion": "南部",
+  "indexPlace": "冰岛 · 南部加尔塔莱屈尔农庄",
+  "place": "在赫克拉火山附近的加尔塔莱屈尔农庄（Galtalækur）拍摄。",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片 · 康奈尔大学图书馆 1923.2.52",
+  "material": "照片可见织物轮廓及深浅，纤维及原色未详。",
+  "tags": [
+    "上衣",
+    "围裙",
+    "长裙",
+    "农庄",
+    "南部"
+  ],
+  "short": "复原取合照中左中部、低头且发色浅的年长女子。她穿深色长袖上衣，下身可见从腰部垂下的浅色围裙状布片，其旁和下方露出深色裙装。",
+  "background": "弗雷德里克·豪厄尔拍摄了农庄一家站在草皮屋前的场景。原照片说明提到一位在 1845 年已住在这里的年长女子，未逐一标注每位人物的位置和姓名。",
+  "caveat": "按画面选取年长人物。原片模糊且衣裙局部被他人遮挡，围裙纹样、全长、后片与鞋仅作示意，配色沿用单色影像。",
+  "sources": [
+    [
+      "康奈尔大学图书馆 · 农庄合照 1923.2.52",
+      "https://dcp-production-container.library.cornell.edu/catalog/ss%3A269281"
+    ],
+    [
+      "康奈尔大学图书馆／维基共享资源 · 合照数字文件与公有领域声明",
+      "https://commons.wikimedia.org/wiki/File:Group_at_Galtal%C3%A6kur._(4558271281).jpg"
+    ]
+  ],
+  "reference": "images/is-galtalaekur-c1900-elder-dark-bodice-apron-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Courtesy of the Division of Rare and Manuscript Collections, Cornell University Library. 1923.2.52。馆方标注公有领域；保留合照画幅，缩小并转为 WebP。"
+}

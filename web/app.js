@@ -75,6 +75,7 @@ const coverIds = new Map([
   ["瑞士", "ch-schwyz-c1905-jungferntracht"],
   ["克罗地亚", "hr-konavle-19c-festive-hondelj"],
   ["爱尔兰", "ie-galway-c1904-mrs-heany-plaid-shawl"],
+  ["冰岛", "is-hegranes-1860-sigurlaug-skautbuningur"],
 ]);
 const countryCovers = new Map();
 for (const item of historicalItems) {
