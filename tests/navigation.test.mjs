@@ -1633,3 +1633,55 @@ test("Uzbekistan combines period, region and age filters with a direct link to a
   assert.equal(elder.node("#uzbekistan-region-filter").hidden, true);
   assert.equal(elder.writtenUrl().searchParams.has("uzbekistanRegion"), false);
 });
+
+test("Armenia lists historical stages independently from its clothing records", () => {
+  const atlas = load("?view=time&country=亚美尼亚", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "亚美尼亚") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "亚美尼亚服饰时间线");
+  assert.equal(atlas.node("#armenia-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前与青铜时代", "乌拉尔图与古典诸王国", "基督教化与中世纪诸王国", "近世诸帝国",
+    "俄罗斯帝国时期", "第一共和国与苏维埃时期", "独立与当代",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("Armenia links its six regions, periods and ages and keeps the Areni shoe detail URL", () => {
+  const atlas = load("?view=time&country=亚美尼亚");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.armeniaPeriod)).size, 7);
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert(atlas.evaluate(`getItems().every(item => armeniaRegionsOrder.includes(item.armeniaRegion)
+    && historicalStageRange("亚美尼亚", item.armeniaPeriod))`));
+  for (const region of [
+    "埃里温与阿拉拉特平原", "希拉克与西北部", "洛里与塔武什北部山地", "塞凡湖与东部",
+    "瓦约茨佐尔与休尼克南部", "阿拉加措特与科泰克中部",
+  ]) {
+    atlas.node("#armenia-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.armeniaRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("armeniaRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const prehistoric = load("?view=time&country=亚美尼亚&armeniaRegion=瓦约茨佐尔与休尼克南部&period=史前与青铜时代#bce-west-1");
+  assert.equal(prehistoric.node("#detail").open, true);
+  assert.equal(prehistoric.node("#period-jump").value, "史前与青铜时代");
+  assert(prehistoric.evaluate('getItems().some(item => item.id === "bce-west-1")'));
+  assert.equal(load("#bce-west-1").node("#detail").open, true);
+
+  const elder = load("?view=time&country=亚美尼亚&armeniaRegion=塞凡湖与东部&period=独立与当代&who=年长者#am-sevanavank-2014-older-musician");
+  assert.equal(elder.node("#detail").open, true);
+  assert.equal(elder.node("#armenia-region").value, "塞凡湖与东部");
+  assert(elder.evaluate(`getItems().some(item => item.id === "am-sevanavank-2014-older-musician")
+    && getItems().every(item => item.group.includes("年长者"))`));
+  elder.evaluate('setCountry("乌兹别克斯坦")');
+  assert.equal(elder.node("#armenia-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("armeniaRegion"), false);
+});
