@@ -1,0 +1,36 @@
+{
+  "id": "es-burgos-huelgas-small-coif",
+  "title": "布尔戈斯拉斯韦尔加斯出土的织纹贴头帽",
+  "date": 1217,
+  "yearRange": [
+    1200,
+    1225
+  ],
+  "when": "公元约 1217 年（馆方断代）",
+  "era": "工业革命前",
+  "country": "西班牙",
+  "region": "欧洲",
+  "spainPeriod": "安达卢斯与中世纪诸王国",
+  "spainRegion": "卡斯蒂利亚－莱昂",
+  "indexPlace": "西班牙 · 布尔戈斯 · 拉斯韦尔加斯修道院",
+  "place": "卡斯蒂利亚－莱昂布尔戈斯拉斯韦尔加斯修道院恩里克一世墓（出土地）",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "墓葬丝织帽",
+  "evidence": true,
+  "tags": [
+    "贴头帽",
+    "考古与馆藏证据"
+  ],
+  "short": "织物帽片呈圆拱，浅褐地排布数道横带，反复出现深色双耳釜纹样。",
+  "background": "西班牙国家遗产机构记录，帽子出自恩里克一世墓，纹样与拉拉家族有关。学界曾将它归于不同的王室成员。",
+  "caveat": "衣帽仍有不同身份归属，因此使用墓葬地和器物本身定名。图示的束系、帽边正反侧和当时颜色为推定。",
+  "sources": [
+    [
+      "西班牙国家遗产机构 · 拉斯韦尔加斯藏品展，Cofia 00651903",
+      "https://www.patrimonionacional.es/microsites/huelgas2014/obras_principales.htm"
+    ]
+  ],
+  "reference": null
+}

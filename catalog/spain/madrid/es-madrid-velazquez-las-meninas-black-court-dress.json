@@ -1,0 +1,42 @@
+{
+  "id": "es-madrid-velazquez-las-meninas-black-court-dress",
+  "title": "《宫娥》中委拉斯开兹的深色宫廷上装",
+  "date": 1656,
+  "yearRange": [
+    1656,
+    1656
+  ],
+  "when": "公元 1656 年（作品断代）",
+  "era": "工业革命前",
+  "country": "西班牙",
+  "region": "欧洲",
+  "spainPeriod": "早期近世与哈布斯堡时期",
+  "spainRegion": "马德里",
+  "indexPlace": "西班牙 · 马德里 · 宫廷",
+  "place": "马德里王宫场景（绘画记录）",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "历史宫廷油画",
+  "evidence": true,
+  "tags": [
+    "宫廷男装",
+    "考古与馆藏证据"
+  ],
+  "short": "画面左侧画师穿深色衣服，颈部露出短浅领，肩到手肘之间有细褶与柔光。",
+  "background": "普拉多博物馆把画左人物识别为作者迭戈·委拉斯开兹。《宫娥》所见为 17 世纪西班牙宫廷场景。",
+  "caveat": "图集中展示可见的上装，并省略画中胸前识别徽号。深色色差、衣料层数和下装完整形制未详。",
+  "sources": [
+    [
+      "普拉多博物馆 · 《宫娥》人物及作品说明",
+      "https://www.museodelprado.es/coleccion/obra-de-arte/las-meninas/9fdc7800-9ade-48b0-ab8b-edee94ea877f"
+    ],
+    [
+      "维基共享资源 · 《宫娥》画作局部",
+      "https://commons.wikimedia.org/wiki/File:Detalle_de_Las_Meninas.jpg"
+    ]
+  ],
+  "reference": "images/es-madrid-velazquez-las-meninas-black-court-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "委拉斯开兹《宫娥》局部，维基共享资源标为公有领域。原图缩放并转为 WebP。"
+}

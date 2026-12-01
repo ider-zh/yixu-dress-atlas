@@ -601,3 +601,29 @@ test("Greece combines ten historical stages with regions and populations", () =>
     "gr-rhodes-augustan-boy-himation",
   ]);
 });
+
+test("Spain links nine stages to regions, ages and case details", () => {
+  const atlas = load("?view=time&country=西班牙");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stages.map(button => button.dataset.period),
+    Array.from(atlas.evaluate('Object.keys(historicalStageRanges["西班牙"])')));
+  assert.equal(stages.length, 9);
+  assert(stages.every(button => !button.disabled));
+  assert(atlas.node("#period-note").children.some(link => link.href.includes("lamoncloa.gob.es")));
+  assert.equal(atlas.evaluate("new Set(getItems().map(item => item.spainRegion)).size"), 13);
+
+  const child = load("?view=time&country=西班牙&spainRegion=加利西亚&period=二十世纪以来&who=儿童#es-pontevedra-boy-coroza-rain-cape");
+  assert.equal(child.evaluate("getItems().map(item => item.id).join()"), "es-pontevedra-boy-coroza-rain-cape");
+  assert(child.node("#detail").open);
+  assert.equal(child.node("#spain-region-filter").hidden, false);
+  child.node("#spain-region").onchange({target: {value: "穆尔西亚"}});
+  assert.equal(child.writtenUrl().searchParams.get("spainRegion"), "穆尔西亚");
+  assert.equal(child.writtenUrl().searchParams.has("period"), false);
+  assert(child.node("#period-rail").children.find(button => button.dataset.period === "二十世纪以来").disabled);
+  child.evaluate('setCountry("希腊")');
+  assert.equal(child.node("#spain-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("spainRegion"), false);
+
+  const elders = load("?view=time&country=西班牙&who=年长者");
+  assert.equal(elders.evaluate("getItems().map(item => item.id).join()"), "es-anso-1911-older-woman-green-wrap");
+});

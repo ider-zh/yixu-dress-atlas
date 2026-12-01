@@ -1,0 +1,46 @@
+{
+  "id": "es-elche-iberian-dama-headwear",
+  "title": "埃尔切女士像的盘形头饰和垂坠项饰",
+  "date": -400,
+  "yearRange": [
+    -425,
+    -375
+  ],
+  "when": "约公元前 5 世纪末至前 4 世纪初（馆方断代）",
+  "era": "公元前证据",
+  "country": "西班牙",
+  "region": "欧洲",
+  "spainPeriod": "铁器时代与罗马征服前",
+  "spainRegion": "瓦伦西亚",
+  "indexPlace": "西班牙 · 瓦伦西亚 · 埃尔切",
+  "place": "瓦伦西亚自治区阿利坎特省埃尔切拉阿尔库迪亚遗址（出土地）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "伊比利亚石雕胸像",
+  "evidence": true,
+  "tags": [
+    "头饰与项饰",
+    "考古与馆藏证据"
+  ],
+  "short": "额上有带饰，两鬓各见一件圆盘状装饰，耳侧另有垂件。上身胸前的饰件沿多层弧线排列。",
+  "background": "西班牙国家考古博物馆记载石像于 1897 年在拉阿尔库迪亚发现。馆方辨出头冠、披巾及成组首饰。",
+  "caveat": "石像支持部件形状与位置。复原中的金属色、实际固定方式、完整上装及所表现人物的身份未详。",
+  "sources": [
+    [
+      "西班牙国家考古博物馆 · 埃尔切女士像",
+      "https://www.man.es/man/exposiciones/recorridos-tematicos/imprescindibles/dama-elche.html"
+    ],
+    [
+      "José Carlos Díez · 胸像照片",
+      "https://commons.wikimedia.org/wiki/File:Dama_de_Elche.JPG"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "reference": "images/es-elche-iberian-dama-headwear-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "José Carlos Díez 摄，CC BY 2.0。原图缩放并转为 WebP。"
+}

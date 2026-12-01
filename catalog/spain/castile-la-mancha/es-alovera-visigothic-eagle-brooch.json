@@ -1,0 +1,50 @@
+{
+  "id": "es-alovera-visigothic-eagle-brooch",
+  "title": "阿洛韦拉西哥特式鹰形镶嵌扣针",
+  "date": 518,
+  "yearRange": [
+    501,
+    533
+  ],
+  "when": "公元 6 世纪前 1/3（馆藏断代）",
+  "era": "工业革命前",
+  "country": "西班牙",
+  "region": "欧洲",
+  "spainPeriod": "西哥特及早期中世纪",
+  "spainRegion": "卡斯蒂利亚－拉曼恰",
+  "indexPlace": "西班牙 · 瓜达拉哈拉 · 阿洛韦拉",
+  "place": "卡斯蒂利亚－拉曼恰瓜达拉哈拉省阿洛韦拉（馆藏来源）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古镶嵌铜饰",
+  "evidence": true,
+  "tags": [
+    "服饰扣针",
+    "考古与馆藏证据"
+  ],
+  "short": "扣针以展开双翅的鹰为轮廓，金色金属细条把红色镶片分作多个区间，下方形成扇尾。",
+  "background": "西班牙国家考古博物馆把阿洛韦拉的一组器物编为西哥特鹰形扣针，记载青铜基底和局部保留的镀金。",
+  "caveat": "图展示同组的一件，衣料、佩戴部位以及是否成对穿用有待确证。",
+  "sources": [
+    [
+      "西班牙国家考古博物馆 · 阿洛韦拉鹰形扣针",
+      "https://artsandculture.google.com/asset/f%C3%ADbula-aquiliforme-de-alovera/bQH8t5BlP5qGNg?hl=es"
+    ],
+    [
+      "国家考古博物馆馆藏表 · 断代与来源",
+      "https://colegio-estudio.es/wp-content/uploads/2017/02/Fibula-Alovera.pdf#page=1"
+    ],
+    [
+      "国家考古博物馆 · 扣针照片",
+      "https://commons.wikimedia.org/wiki/File:F%C3%ADbulas_aquiliformes_de_Alovera_(M.A.N._1975-49-130-53589)_01c.jpg"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "reference": "images/es-alovera-visigothic-eagle-brooch-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "西班牙国家考古博物馆馆藏照片，CC BY 2.0。原图缩放并转为 WebP。"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "es-catalonia-payes-1880-cord-tied-breeches",
+  "title": "约 1880 年加泰罗尼亚男装的短衣与系绳短裤",
+  "date": 1880,
+  "yearRange": [
+    1875,
+    1885
+  ],
+  "when": "约公元 1880 年（馆方断代）",
+  "era": "近现代",
+  "country": "西班牙",
+  "region": "欧洲",
+  "spainPeriod": "十九世纪王朝与社会变迁",
+  "spainRegion": "加泰罗尼亚",
+  "indexPlace": "西班牙 · 加泰罗尼亚",
+  "place": "加泰罗尼亚（馆方地方服饰归属），具体作坊和穿着地点未详",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "馆藏三件套",
+  "evidence": true,
+  "tags": [
+    "地方男装",
+    "考古与馆藏证据"
+  ],
+  "short": "褐色天鹅绒短衣有高领与绣饰，套装配半长裤和深红腰巾。裤门襟呈倒 U 形，裤脚以细绳收拢。",
+  "background": "西班牙服饰博物馆将其编为 payés 男装，记载短外衣、短裤和马甲，也说明腰巾及红帽的系法。",
+  "caveat": "复原突出前襟、腰巾和裤脚结构。记录中的配件色泽取现存实物，具体穿者、行动时的褶皱与未入镜配件未详。",
+  "sources": [
+    [
+      "西班牙服饰博物馆 · 加泰罗尼亚 payés 男装 MT000917-19 等",
+      "https://www.cultura.gob.es/mtraje/visita/visita-virtual/sala-indumentaria-tradicional/evoluciones/traje-payes.html"
+    ]
+  ],
+  "reference": null
+}
