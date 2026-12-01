@@ -1377,7 +1377,8 @@ test("The Philippines combines its regional, historical and age filters with dir
   const records = atlas.evaluate("getItems()");
   assert.equal(new Set(records.map(item => item.philippinesPeriod)).size, 7);
   assert(atlas.evaluate(`getItems().every(item => philippinesRegionsOrder.includes(item.philippinesRegion)
-    && historicalStageRange("菲律宾", item.philippinesPeriod))`));
+    && historicalStageRange("菲律宾", item.philippinesPeriod)
+    && item.region === "东亚与东南亚")`));
   assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
   assert.equal(atlas.node("#period-rail").children[0].children[0].src,
     "assets/worn/ph-1956-edith-nakpil-rabat-salvacion-lim-terno.webp");
