@@ -46,6 +46,22 @@ for (const item of historicalItems) {
 const placeNames = [...placeCounts.keys()].sort((a, b) => a.localeCompare(b, "zh-CN"));
 const timelinePlaceNames = [...new Set([...placeNames, "葡萄牙"])].sort((a, b) => a.localeCompare(b, "zh-CN"));
 
+const coverIds = new Map([
+  ...featuredPlaces,
+  ["西班牙", "es-madrid-velazquez-las-meninas-black-court-dress"],
+  ["葡萄牙", "pt-geraz-do-lima-green-lavradeira"],
+]);
+const countryCovers = new Map();
+for (const item of historicalItems) {
+  const country = timelinePlace(item);
+  const current = countryCovers.get(country);
+  if (!current || item.id === coverIds.get(country) ||
+      (!current.evidence && item.evidence && current.id !== coverIds.get(country))) {
+    countryCovers.set(country, item);
+  }
+}
+const worldCover = catalog.find(item => item.id === "egypt-pair");
+
 function matchesTimelinePlace(item) {
   if (state.country && timelinePlace(item) !== state.country) return false;
   if (inFrontierChapter() && !item.frontier) return false;
@@ -141,6 +157,13 @@ function cardFor(item) {
   article.append(button, full);
   return article;
 }
+function earliestLook(items) {
+  return items.reduce((first, item) => {
+    const start = item.yearRange?.[0] ?? item.date;
+    return !first || start < (first.yearRange?.[0] ?? first.date) ? item : first;
+  }, undefined);
+}
+
 function detailFigure(title, path, alt, caption) {
   const figure = make("figure", "compare-figure");
   const heading = make("h3", "figure-label", title);
@@ -179,7 +202,7 @@ function pickView(view) {
   });
   sync();
   render();
-  $("#explore").scrollIntoView({block:"start"});
+  $(view === "time" ? "#page-top" : "#explore").scrollIntoView({block:"start"});
 }
 
 function sync() {
@@ -287,23 +310,35 @@ function timelineOptions(stages) {
       ? timelineStageOrder().map(period => [period, stages.find(([stage]) => stage === period)?.[1].length ?? 0])
       : stages.map(([label, items]) => [label, items.length])),
   ];
-  const signature = JSON.stringify([state.country, buttons]);
+  const samples = new Map(stages.map(([period, entries]) => [period, earliestLook(entries)]));
+  samples.set("", countryCovers.get(state.country) || worldCover);
+  $("#film-period-count").textContent = stages.length + " 个有记录的时期";
+  const signature = JSON.stringify([state.country, buttons, [...samples].map(([period, item]) => [period, item?.id])]);
   const buttonsChanged = rail.dataset.periods !== signature;
   if (buttonsChanged) {
     rail.dataset.periods = signature;
     rail.replaceChildren(...buttons.map(([period, count]) => {
-      const button = make("button", "period-stop");
+      const button = make("button", "period-stop cinema-chapter");
       button.type = "button";
       button.dataset.period = period;
       button.disabled = Boolean(period && count === 0);
-      const mark = make("span", "period-mark");
-      mark.setAttribute("aria-hidden", "true");
+      const sample = samples.get(period);
+      if (sample) {
+        const image = make("img", "cinema-chapter-image");
+        image.src = wornPath(sample);
+        image.alt = "";
+        image.loading = "lazy";
+        image.decoding = "async";
+        button.append(image);
+      }
+      const shade = make("span", "cinema-film-shade");
+      shade.setAttribute("aria-hidden", "true");
       const years = historicalStageRange(state.country, period);
       const name = period || "全部时期";
-      button.append(mark, make("span", "period-name", name));
-      if (years) button.append(make("span", "period-years", years));
-      else if (period === "跨时期") button.append(make("span", "period-years", "按条目断代"));
-      button.append(make("small", "period-count", count + " 条"));
+      button.append(shade, make("strong", "period-name", name));
+      if (years) button.append(make("small", "period-years", years));
+      else if (period === "跨时期") button.append(make("small", "period-years", "按条目断代"));
+      if (!years && period !== "跨时期") button.append(make("small", "period-count", count + " 条服饰记录"));
       button.onclick = () => selectPeriod(period);
       return button;
     }));
@@ -369,9 +404,7 @@ function updatePeriodControls() {
   $("#period-back").disabled = index <= 0;
   $("#period-forward").disabled = index >= stops.length - 1;
   const label = stops[index]?.dataset.period;
-  $("#period-position").textContent = label
-    ? label + " · " + index + " / " + (stops.length - 1)
-    : stops.length > 1 ? (stops.length - 1) + " 个可浏览时期" : "";
+  $("#period-position").textContent = label ? label + " · " + index + " / " + (stops.length - 1) : "";
 }
 
 const periodRail = $("#period-rail");
@@ -442,6 +475,9 @@ function render() {
       ? "地区以今地名索引。德干高原单列，出土地、制作地及图绘地点见条目详情。"
       : notes[state.selection] || "";
   $("#timeline-tools").hidden = !isTimeline;
+  $("#cinema-hero").hidden = !isTimeline;
+  $("#view-heading").hidden = isTimeline;
+  $("#cinema-collection-title").textContent = isTimeline && state.period ? state.period : "服饰图录";
   const chapters = $("#chapters");
   chapters.hidden = isTimeline;
   if (!isTimeline) chapters.replaceChildren(...v.choices.map(choice => {
@@ -470,9 +506,9 @@ function render() {
   const stages = isTimeline ? availableStages() : [];
   if (isTimeline) timelineOptions(stages);
   const items = getItems();
-  $("#count").textContent = items.length + " 个条目";
+  $("#count").textContent = items.length + " 条服饰记录";
   const results = $("#results");
-  results.className = isTimeline ? "timeline-results" : galleryGrid;
+  results.className = isTimeline ? "timeline-results cinema-record-grid" : galleryGrid;
   if (isTimeline) renderTimelineResults(results, items, stages);
   else results.replaceChildren(...items.map(cardFor));
   if (!items.length) {
@@ -486,7 +522,7 @@ function render() {
     empty.append(make("p", "", "这个组合尚未收录条目。"), reset);
     results.append(empty);
   }
-  window.cinemaExperience?.update(state);
+  window.cinemaExperience?.update(state, items, stages);
 }
 
 function openDetail(id){
@@ -704,27 +740,13 @@ $("#frontier-toggle").onclick = () => {
   render();
 };
 $("#legacy-scope").onclick = () => setChoice(defaultChoice("time"));
-$("#browse-timeline").onclick = () => pickView("time");
+$("#browse-timeline").onclick = () => {
+  const chronology = $("#cinema-chronology");
+  chronology.focus({preventScroll: true});
+  chronology.scrollIntoView({behavior: motionAllowed() ? "smooth" : "instant", block: "start"});
+};
 $("#who").onchange=e=>{state.who=e.target.value;sync();render();};
 $("#query").oninput=e=>{state.q=e.target.value;sync();render();};
-$("#feature").onclick=()=>openDetail("egypt-pair");
-const featureLink = $("#feature-image");
-const featureItem = catalog.find(item => item.id === "egypt-pair");
-if (featureItem) {
-  const featureImg = featureLink.querySelector("img");
-  $("#feature-caption").textContent = demonstrationLabel(featureItem) + " · 古埃及双人坐像所见的穿法";
-  function showFeatureReference() {
-    const reference = "assets/" + featureItem.img;
-    if (featureImg.getAttribute("src") === reference) return;
-    featureImg.src = reference;
-    featureImg.alt = featureItem.caption;
-    featureLink.href = reference;
-    featureLink.setAttribute("aria-label", "打开双人坐像馆藏参考原图");
-    $("#feature-caption").textContent = featureItem.caption;
-  }
-  featureImg.addEventListener("error", showFeatureReference, {once: true});
-  if (featureImg.complete && !featureImg.naturalWidth) showFeatureReference();
-}
 const params = new URLSearchParams(location.search);
 if (Object.hasOwn(views, params.get("view"))) state.view = params.get("view");
 const section = params.get("section");
@@ -775,4 +797,4 @@ if ([...$("#who").options].some(option => option.value === params.get("who"))) s
 state.q = params.get("q") || "";
 render();
 if (location.hash) openDetail(location.hash.slice(1));
-else if (params.has("view")) requestAnimationFrame(() => $("#explore").scrollIntoView());
+else if (params.has("view") && state.view !== "time") requestAnimationFrame(() => $("#explore").scrollIntoView());

@@ -1,17 +1,43 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17110e"><title>衣绪 · 世界服饰图谱</title><link rel="stylesheet" href="vendor/bootstrap.min.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="cinema.css"><script defer src="data.js"></script><script defer src="generation.js"></script><script defer src="evidence.js"></script><script defer src="regional-comparisons.js"></script><script defer src="timeline.js"></script><script defer src="app.js"></script><script defer src="cinema.js"></script></head><body>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100d0b"><title>衣绪 · 世界服饰图谱</title><link rel="stylesheet" href="vendor/bootstrap.min.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="cinema.css"><script defer src="data.js"></script><script defer src="generation.js"></script><script defer src="evidence.js"></script><script defer src="regional-comparisons.js"></script><script defer src="timeline.js"></script><script defer src="app.js"></script><script defer src="cinema.js"></script></head><body class="cinema">
 <header class="site-head" id="page-top"><a class="brand" href="./"><b>衣绪</b><small>世界服饰图谱</small></a><nav class="nav" aria-label="浏览入口"><button class="nav-link" data-view="time">国家时间线</button><button class="nav-link" data-view="region">地区地图</button><button class="nav-link" data-view="design">设计索引</button></nav></header>
-<main><section class="hero museum-hero cinema-hero"><div class="hero-copy"><span class="eyebrow">衣绪研究室 · 馆藏选读</span><h1>从衣褶里，<br>读一段历史。</h1><p>一座古埃及双人坐像，留下了两种穿衣方法。对照真人感穿着示意与馆藏原作，看流苏如何垂落，长布又在哪里打结。</p><div class="hero-actions"><button class="btn btn-light cta" id="browse-timeline">浏览国家时间线</button><button class="feature-link" id="feature">对照两种穿法</button></div></div><figure class="hero-art"><a id="feature-image" href="assets/worn/egypt-pair.webp" target="_blank" rel="noopener" aria-label="打开古埃及双人穿着演示原图"><img src="assets/worn/egypt-pair.webp" fetchpriority="high" alt="同一画面中演示古埃及坐像所见的两种穿法"></a><figcaption id="feature-caption">AI 穿着演示 · 古埃及双人坐像所见的穿法</figcaption></figure></section>
-<section class="explore" id="explore"><div class="section-title"><div><span class="eyebrow" id="eyebrow">国家与地区</span><h2 id="heading">服饰时间线</h2></div><p id="intro"></p></div><div id="timeline-tools" hidden>
-  <section id="country-scene" class="country-scene" aria-label="国家与地区" hidden>
-    <div id="country-scene-art" class="country-scene-art"></div>
-    <div class="country-scene-copy">
-      <p id="country-scene-count" class="cinema-label">国家与地区</p>
-      <p id="country-scene-name" class="country-scene-name">世界服饰</p>
-      <button type="button" id="country-open" aria-haspopup="dialog" aria-controls="country-chooser">切换国家与地区</button>
+<main>
+<section class="cinema-hero" id="cinema-hero" aria-labelledby="cinema-title">
+  <div class="cinema-image" id="cinema-image"></div>
+  <div class="cinema-shell cinema-hero-inner">
+    <div class="cinema-hero-copy">
+      <div class="cinema-country">
+        <button type="button" id="country-open" aria-haspopup="dialog" aria-controls="country-chooser">
+          <span>切换国家／地区</span><strong id="cinema-country-name">全部</strong>
+        </button>
+      </div>
+      <p class="cinema-hero-kicker">国家服饰时间线</p>
+      <h1 id="cinema-title">世界服饰</h1>
+      <p class="cinema-subtitle"><span id="cinema-title-meta">世界服饰图谱</span><span id="cinema-title-count"></span></p>
+      <div class="cinema-hero-actions">
+        <button type="button" class="cinema-cta" id="browse-timeline">浏览年代</button>
+        <button type="button" class="cinema-index" id="feature" hidden>查看画面中的服饰</button>
+      </div>
     </div>
-    <p id="country-scene-credit" class="country-scene-credit"></p>
-  </section>
-  <div id="featured-places" class="featured-places" aria-label="常用国家"></div>
+    <p class="cinema-frame-caption" id="cinema-caption" hidden><small id="cinema-frame-meta"></small><strong id="cinema-frame-name"></strong></p>
+  </div>
+</section>
+<section class="explore cinema-shell cinema-body" id="explore">
+  <div class="section-title" id="view-heading"><div><span class="eyebrow" id="eyebrow">国家与地区</span><h2 id="heading">服饰时间线</h2></div><p id="intro"></p></div>
+  <div id="timeline-tools" hidden>
+    <section class="cinema-chronology" id="cinema-chronology" tabindex="-1" aria-labelledby="period-title">
+      <header class="cinema-body-header"><h2 id="period-title">按年代浏览</h2><p id="film-period-count"></p></header>
+      <div id="period-rail" class="period-rail cinema-film" role="group" aria-label="按时期筛选" tabindex="0"></div>
+      <div class="period-navigation">
+        <label class="period-jump-label" for="period-jump">跳到时期</label>
+        <select class="form-select period-jump" id="period-jump" aria-controls="period-rail"><option value="">全部时期</option></select>
+        <div id="period-controls" class="btn-group" role="group" aria-label="切换相邻时期">
+          <button type="button" class="btn btn-sm btn-outline-secondary" id="period-back" aria-controls="period-rail">上一时期</button>
+          <button type="button" class="btn btn-sm btn-outline-secondary" id="period-forward" aria-controls="period-rail">下一时期</button>
+        </div>
+        <p class="period-position" id="period-position" aria-live="polite"></p>
+      </div>
+      <p class="period-note" id="period-note" hidden></p>
+    </section>
   <div class="timeline-options">
     <label id="country-fallback" for="country">国家／地区 <select class="form-select" id="country"><option value="">全部国家与地区</option></select></label>
     <label for="japan-area" id="japan-area-filter" hidden>日本地区 <select class="form-select" id="japan-area"><option value="">全部地区</option></select></label>
@@ -35,28 +61,21 @@
     <button type="button" id="frontier-toggle" hidden>边疆服饰</button>
     <button type="button" id="legacy-scope" hidden></button>
   </div>
-  <section class="period-panel" aria-labelledby="period-title">
-    <div class="period-panel-head">
-      <h3 id="period-title">历史时期</h3>
-      <div class="period-navigation">
-        <label class="period-jump-label" for="period-jump">跳到时期</label>
-        <select class="form-select period-jump" id="period-jump" aria-controls="period-rail"><option value="">全部时期</option></select>
-        <div id="period-controls" class="btn-group" role="group" aria-label="切换相邻时期">
-        <button type="button" class="btn btn-sm btn-outline-secondary" id="period-back" aria-label="上一时期" aria-controls="period-rail">上一时期</button>
-        <button type="button" class="btn btn-sm btn-outline-secondary" id="period-forward" aria-label="下一时期" aria-controls="period-rail">下一时期</button>
-        </div>
-      </div>
-    </div>
-    <div id="period-rail" class="period-rail" role="group" aria-label="按时期筛选" tabindex="0"></div>
-    <p class="period-position" id="period-position" aria-live="polite"></p>
-    <p class="period-note" id="period-note" hidden></p>
-  </section>
-</div><div class="era-buttons" id="chapters" aria-label="章节或主题"></div><div id="map" hidden></div><div class="filters" id="filters"><label for="who">穿着人群 <select class="form-select" id="who"><option>全部人群</option><option>男性</option><option>女性</option><option>儿童</option><option>青少年</option><option>年长者</option><option>未限定</option></select></label><label for="query">查找条目 <input class="form-control" id="query" type="search" placeholder="名称、材质、地点、年代或人群" autocomplete="off"></label><output id="count" aria-live="polite"></output></div><p id="context"></p><div id="results"></div></section></main>
+  </div>
+  <div class="era-buttons" id="chapters" aria-label="章节或主题"></div><div id="map" hidden></div>
+  <header class="cinema-record-header"><h2 id="cinema-collection-title">服饰图录</h2><output id="count" aria-live="polite"></output></header>
+  <div class="filters" id="filters">
+    <label for="who">穿着人群 <select class="form-select" id="who"><option>全部人群</option><option>男性</option><option>女性</option><option>儿童</option><option>青少年</option><option>年长者</option><option>未限定</option></select></label>
+    <label for="query">查找条目 <input class="form-control" id="query" type="search" placeholder="名称、材质、地点、年代或人群" autocomplete="off"></label>
+  </div>
+  <p id="context"></p><div id="results"></div>
+</section></main>
 <button type="button" id="back-to-top" class="back-to-top" hidden><span aria-hidden="true">↑</span> 回到顶部</button>
 <dialog id="country-chooser" class="country-chooser" aria-labelledby="country-chooser-title">
   <div class="country-chooser-head"><h2 id="country-chooser-title">选择国家与地区</h2><button type="button" id="country-close" aria-label="关闭国家选择">关闭</button></div>
   <div class="country-chooser-grid">
     <div class="country-index">
+      <div id="featured-places" class="featured-places" aria-label="常用国家"></div>
       <label for="country-search">查找国家或地区</label>
       <input class="form-control" type="search" id="country-search" placeholder="例如 中国、葡萄牙" autocomplete="off">
       <p id="country-search-count" class="visually-hidden" aria-live="polite"></p>
