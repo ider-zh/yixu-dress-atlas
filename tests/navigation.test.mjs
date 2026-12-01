@@ -1828,3 +1828,28 @@ test("Ethiopia links its chronology, eight surveyed regions and legacy jewelry r
   assert.equal(load("?view=time&country=埃塞俄比亚&period=贡德尔时期与诸侯时代#pre-africa-6")
     .node("#detail").open, true);
 });
+
+test("Morocco retains its complete chronology and combines region, period and population filters", () => {
+  const atlas = load("?view=time&country=摩洛哥");
+  assert.equal(atlas.node("#heading").textContent, "摩洛哥服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 8);
+  assert.deepEqual(stages.filter(stop => stop.disabled).map(stop => stop.dataset.period), ["穆拉比特与穆瓦希德时期"]);
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.moroccoRegion)).size, 8);
+  for (const group of ["女性", "男性", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const filters = new URLSearchParams({
+    view: "time", country: "摩洛哥", moroccoRegion: "费斯、梅克内斯与中阿特拉斯",
+    period: "独立后与当代", who: "年长者",
+  });
+  const link = load(`?${filters}#mo-tounfite-2010-elder`);
+  assert.equal(link.node("#detail").open, true);
+  assert.equal(link.node("#morocco-region").value, filters.get("moroccoRegion"));
+  assert.deepEqual(Array.from(link.evaluate("getItems()"), item => item.id), ["mo-tounfite-2010-elder"]);
+
+  link.evaluate('setCountry("埃塞俄比亚")');
+  assert.equal(link.node("#morocco-region-filter").hidden, true);
+  assert.equal(link.writtenUrl().searchParams.has("moroccoRegion"), false);
+});

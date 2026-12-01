@@ -1,0 +1,45 @@
+{
+  "id": "mo-rabat-bennis-qeftan",
+  "title": "娜伊玛·本尼斯的蓝丝黄绳饰卡夫坦",
+  "date": 1970,
+  "yearRange": [
+    1965,
+    1975
+  ],
+  "when": "约 1970 年（展览断代）",
+  "country": "摩洛哥",
+  "region": "非洲",
+  "indexPlace": "摩洛哥 · 拉巴特",
+  "place": "拉巴特（维多利亚国家美术馆展览清单的地域标注，也是设计师早期经营地点）。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "moroccoPeriod": "独立后与当代",
+  "moroccoRegion": "拉巴特、萨累与大西洋沿岸",
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "material": "蓝丝面料、黄色丝绳饰边、蓝丝衬里",
+  "short": "宽松蓝色丝袍以黄色编绳装饰。正面领襟向下延伸成圆底长条，肩胸另有弧形绳纹，袖口和下摆也以细绳饰边。",
+  "background": "娜伊玛·本尼斯 1966 年在拉巴特开设时装店。V&A 收藏的这件卡夫坦保留传统绳饰工艺，并体现她经营时期的都市女装。",
+  "caveat": "日期为展览给出的约数。图像依据馆藏衣件演示着身后的衣料垂坠，穿者及鞋履为示意。",
+  "sources": [
+    [
+      "维多利亚与阿尔伯特博物馆 · Caftan，ME.15-2015",
+      "https://collections.vam.ac.uk/item/O1304682/caftan-naima-bennis/"
+    ],
+    [
+      "维多利亚与阿尔伯特博物馆 · 馆藏物件影像与材料记录",
+      "https://api.vam.ac.uk/v2/object/O1304682"
+    ],
+    [
+      "维多利亚国家美术馆 · Africa Fashion 展览清单，第 12 页",
+      "https://www.ngv.vic.gov.au/wp-content/uploads/2024/03/NGV-PCOL-AFRICA-FASHION-CHECKLIST-2.pdf#page=12"
+    ]
+  ],
+  "reference": null
+}

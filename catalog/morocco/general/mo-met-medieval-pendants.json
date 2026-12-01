@@ -1,0 +1,38 @@
+{
+  "id": "mo-met-medieval-pendants",
+  "title": "推定来自摩洛哥的锥形银垂饰",
+  "date": 1450,
+  "yearRange": [
+    1301,
+    1500
+  ],
+  "when": "可能为 14–15 世纪（大都会艺术博物馆）",
+  "country": "摩洛哥",
+  "region": "非洲",
+  "indexPlace": "摩洛哥 · 具体地点未详",
+  "place": "馆方推定为摩洛哥，具体城市和原穿用地未详。",
+  "group": [
+    "未限定"
+  ],
+  "moroccoPeriod": "马林与瓦塔斯时期",
+  "moroccoRegion": "地点未详",
+  "era": "工业革命前",
+  "tags": [
+    "馆藏饰物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏饰物",
+  "material": "银",
+  "short": "成对银垂饰各高约 5 厘米，上部窄而下部外扩，表面有成列小凸点，末端构成镂空笼形。",
+  "background": "馆方用 Pendants 登记这组首饰，暂将其年代与地区归于 14 至 15 世纪的摩洛哥。",
+  "caveat": "年代和归属均属推定。原来的悬挂部位、配套物和佩戴人群未证实，图中以细线悬垂只示意其立体形态。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Pendants，08.202.26a,b",
+      "https://www.metmuseum.org/art/collection/search/445356"
+    ]
+  ],
+  "reference": "images/mo-met-medieval-pendants-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆藏 08.202.26a,b，馆方标注 Public Domain。完整图转为 WebP。"
+}
