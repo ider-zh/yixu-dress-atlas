@@ -1,0 +1,48 @@
+{
+  "id": "mo-volubilis-juba-diadem",
+  "title": "瓦卢比利斯尤巴二世铜像上的束发王带",
+  "date": 10,
+  "yearRange": [
+    1,
+    100
+  ],
+  "when": "公元 1 世纪（馆方断代）",
+  "country": "摩洛哥",
+  "region": "非洲",
+  "indexPlace": "摩洛哥 · 瓦卢比利斯",
+  "place": "瓦卢比利斯为铜像出土地，今费斯—梅克内斯大区。铜像原产地未确定。",
+  "group": [
+    "男性",
+    "成人",
+    "王室"
+  ],
+  "moroccoPeriod": "古代北非诸国与罗马时期",
+  "moroccoRegion": "费斯、梅克内斯与中阿特拉斯",
+  "era": "工业革命前",
+  "tags": [
+    "考古出土雕像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土雕像",
+  "material": "铜像所示王带，原用品材质未知",
+  "short": "青年化王像以窄带束住浓密卷发。研究者指出铜像上仍可辨认王带，其中一小段缺损。",
+  "background": "尤巴二世统治的古代毛里塔尼亚王国横跨今日北非多地。铜像出自瓦卢比利斯的维纳斯马赛克之家一带，现存于拉巴特。",
+  "caveat": "以藏馆公元 1 世纪的宽断代索引，铸造时间另有学术意见。复原聚焦头部，带子配色、材质及少量肩部衣料作示意。",
+  "sources": [
+    [
+      "摩洛哥国家博物馆基金会 · 瓦卢比利斯铜像，馆方图录第 20 页",
+      "https://www.fnm.ma/uploads/press-archives/2016-Ouverture%20du%20mus%C3%A9e%20de%20l%27histoire%20et%20des%20civilisations.pdf#page=20"
+    ],
+    [
+      "Andrew Kenrick · University of East Anglia，Volubilis 铜像与王带",
+      "https://ueaeprints.uea.ac.uk/id/eprint/92541/1/Andrew_Kenrick_thesis_May_2023.pdf#page=298"
+    ],
+    [
+      "Aemazy · 瓦卢比利斯铜像照片，CC0",
+      "https://commons.wikimedia.org/wiki/File:Bust_of_Juba_II.jpg"
+    ]
+  ],
+  "reference": "images/mo-volubilis-juba-diadem-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Aemazy 摄于拉巴特（2026 年），Wikimedia Commons，CC0 1.0。完整画幅缩小并转为 WebP。"
+}

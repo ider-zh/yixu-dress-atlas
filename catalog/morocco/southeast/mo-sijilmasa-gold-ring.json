@@ -1,0 +1,44 @@
+{
+  "id": "mo-sijilmasa-gold-ring",
+  "title": "锡吉勒马萨精英宅址出土的波纹金戒",
+  "date": 950,
+  "yearRange": [
+    801,
+    1000
+  ],
+  "when": "9–10 世纪（展览断代）",
+  "country": "摩洛哥",
+  "region": "非洲",
+  "indexPlace": "摩洛哥 · 塔菲拉勒特绿洲 · 锡吉勒马萨",
+  "place": "今塔菲拉勒特绿洲锡吉勒马萨遗址（出土地），近里萨尼。制作地无独立记录。",
+  "group": [
+    "未限定"
+  ],
+  "moroccoPeriod": "伊德里斯王朝与区域诸政权",
+  "moroccoRegion": "德拉河谷与东南绿洲",
+  "era": "工业革命前",
+  "tags": [
+    "考古出土实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物",
+  "material": "金",
+  "short": "直径约 1.9 厘米。扁金片组成连续回环，焊接在上下两道扭绳纹环带之间。",
+  "background": "戒指出自一处精英宅址。展览将其置于当地米德拉尔统治者推动城市发展、锡吉勒马萨参与跨撒哈拉贸易的背景下。",
+  "caveat": "该时期当地另有米德拉尔政权，国家时间线用于同步检索。复原手部只示意戒指的相对尺度，佩戴者及所戴手指未知。",
+  "sources": [
+    [
+      "Northwestern University · Caravans of Gold，NP2006-1",
+      "https://caravans.library.northwestern.edu/works/5/"
+    ],
+    [
+      "法摩考古项目 · 锡吉勒马萨遗址",
+      "https://archeologie.culture.gouv.fr/fr/sijilmasa"
+    ],
+    [
+      "Northwestern University Block Museum · 金戒实物近照",
+      "https://www.blockmuseum.northwestern.edu/images/exhibitions-images/2019/22-caravansofgold-ring.jpg"
+    ]
+  ],
+  "reference": null
+}

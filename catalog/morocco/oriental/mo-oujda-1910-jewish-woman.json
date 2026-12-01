@@ -1,0 +1,43 @@
+{
+  "id": "mo-oujda-1910-jewish-woman",
+  "title": "乌季达犹太女性的结巾与镂织披肩",
+  "date": 1910,
+  "yearRange": [
+    1910,
+    1910
+  ],
+  "when": "1910 年明信片",
+  "country": "摩洛哥",
+  "region": "非洲",
+  "indexPlace": "摩洛哥 · 乌季达",
+  "place": "东部乌季达（明信片图注所指地点）。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "moroccoPeriod": "阿拉维王朝早期",
+  "moroccoRegion": "乌季达与东部",
+  "era": "近现代",
+  "tags": [
+    "档案明信片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案明信片",
+  "material": "照片所见衣料和金属首饰，具体材质未详",
+  "short": "女性以宽深色布带贴着前额，再在头顶打结。颈间叠绕数层织物，浅色镂织披肩落至上臂，双腕佩细环。",
+  "background": "原卡属于以摩洛哥东部为题的法文系列。通过明确地点和穿者的照片，可以观察乌季达一例搭配。",
+  "caveat": "复原依照这张黑白明信片，布料原色、是否同一成套服饰和人的具体年龄没有确证。",
+  "sources": [
+    [
+      "法国犹太艺术与历史博物馆 · La France au Maroc Oriental",
+      "https://www.mahj.org/fr/decouvrir-collections-betsalel/la-france-au-maroc-oriental-10237"
+    ],
+    [
+      "Wikimedia Commons · Femme juive oujda，明信片数字图版",
+      "https://commons.wikimedia.org/wiki/File:Femme_juive_oujda.jpg"
+    ]
+  ],
+  "reference": "images/mo-oujda-1910-jewish-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《La France au Maroc Oriental》乌季达明信片，Commons 标注公有领域。完整画幅转为 WebP。"
+}

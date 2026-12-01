@@ -1,0 +1,39 @@
+{
+  "id": "mo-delacroix-1832-man",
+  "title": "德拉克洛瓦画页左侧人物的红帽与浅色披衣",
+  "date": 1832,
+  "yearRange": [
+    1832,
+    1832
+  ],
+  "when": "1832 年",
+  "country": "摩洛哥",
+  "region": "非洲",
+  "indexPlace": "摩洛哥 · 具体地点未详",
+  "place": "摩洛哥（馆方所称服饰归属）。这张画页的具体人物地点未见记录。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "moroccoPeriod": "阿拉维王朝早期",
+  "moroccoRegion": "地点未详",
+  "era": "近现代",
+  "tags": [
+    "旅行写生"
+  ],
+  "evidence": true,
+  "evidenceType": "旅行写生",
+  "material": "画中织物，纤维未详",
+  "short": "以画页中段左侧的站姿人物为据。他戴尖顶红帽，浅色织物从肩头松垂，内外衣的边缘在肘部和腿部可见。",
+  "background": "德拉克洛瓦 1832 年在北非和西班牙旅行。这一页在同一纸面上保留了他观察男性衣服与头饰的数个角度。",
+  "caveat": "草图未完全着色。鞋履和浅色衣层的长度、接缝与布料厚薄按简化复原处理。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Seven Studies of Moroccan Men's Costume，2013.1135.18",
+      "https://www.metmuseum.org/art/collection/search/342879"
+    ]
+  ],
+  "reference": "images/mo-delacroix-1832-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "德拉克洛瓦，1832 年，大都会艺术博物馆 2013.1135.18（Public Domain）。完整画页转为 WebP，复原取中段左侧站姿人物。"
+}

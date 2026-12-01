@@ -1,0 +1,48 @@
+{
+  "id": "mo-saad-1600-envoy",
+  "title": "萨阿德使节的白头巾和深色披衣",
+  "date": 1600,
+  "yearRange": [
+    1600,
+    1600
+  ],
+  "when": "1600 年",
+  "country": "摩洛哥",
+  "region": "非洲",
+  "indexPlace": "摩洛哥 · 萨阿德使团",
+  "place": "摩洛哥萨阿德使团（人物所属）；画像完成于英国伦敦，服装的制作城市未详。",
+  "group": [
+    "男性",
+    "成人",
+    "外交使节"
+  ],
+  "moroccoPeriod": "萨阿德时期",
+  "moroccoRegion": "地点未详",
+  "era": "工业革命前",
+  "tags": [
+    "历史油画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史油画",
+  "material": "画中织物，纤维未详",
+  "short": "身着浅色上衣的使节以层叠白布裹头，外加深色披衣。浅色衣襟和深色外层在画面中形成清晰的分层。",
+  "background": "伯明翰大学收藏的画作记录了阿赫马德·曼苏尔派往伊丽莎白一世宫廷的使节阿卜杜勒·瓦希德。画上题记注明其 42 岁。",
+  "caveat": "依据肖像能确认的轮廓呈现上半身。画中未显出的系扎、内层和织物手感为推定。",
+  "sources": [
+    [
+      "伯明翰大学 · Moroccan Ambassador to Queen Elizabeth I，BIRRC-A0427",
+      "https://mimsy.bham.ac.uk/detail.php?kv=101212&t=objects&type=related"
+    ],
+    [
+      "大都会艺术博物馆 · 使节肖像导览",
+      "https://www.metmuseum.org/fr/audio-guide/588"
+    ],
+    [
+      "Wikimedia Commons · 1600 年画像公有领域扫描",
+      "https://commons.wikimedia.org/wiki/File:MoorishAmbassador_to_Elizabeth_I.jpg"
+    ]
+  ],
+  "reference": "images/mo-saad-1600-envoy-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "伯明翰大学藏 BIRRC-A0427，1600 年，Wikimedia Commons 标注公有领域。完整画幅缩小转为 WebP。"
+}
