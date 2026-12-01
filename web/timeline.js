@@ -5,6 +5,7 @@ const polandRegionsOrder = ["北部", "西部", "中部", "南部", "东部", "�
 const colombiaRegionsOrder = ["安第斯地区", "加勒比地区", "太平洋地区", "奥里诺科地区", "亚马孙地区", "岛屿地区", "地点未详"];
 const vietnamRegionsOrder = ["北部", "中部沿海", "西原", "南部", "地点未详"];
 const thailandRegionsOrder = ["北部", "东北部", "中部", "东部", "西部", "南部", "地点未详"];
+const ukraineRegionsOrder = ["基辅与第聂伯河中游", "西部与喀尔巴阡", "北部与波利西亚", "东部与斯洛博达", "南部与黑海沿岸", "克里米亚", "地点未详"];
 const philippinesRegionsOrder = ["吕宋北部与科迪勒拉", "吕宋中南部", "大马尼拉", "维萨亚斯", "棉兰老与苏禄", "民马罗巴", "地点未详"];
 const icelandRegionsOrder = ["首都区与西南部", "西部", "西峡湾", "北部", "东部", "南部", "地点未详"];
 const irelandRegionsOrder = ["伦斯特", "芒斯特", "康诺特", "阿尔斯特南部", "地点未详"];
@@ -145,6 +146,15 @@ const historicalStageRanges = {
     "立宪与工业化": "公元 1849–1913 年",
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
+  },
+  "乌克兰": {
+    "史前与古典时代": "史前至约公元 800 年",
+    "罗斯诸公国": "约公元 800–1339 年",
+    "立陶宛、波兰与克里米亚汗国": "公元 1340–1647 年",
+    "哥萨克国家与诸政权": "公元 1648–1794 年",
+    "帝国统治与民族复兴": "公元 1795–1916 年",
+    "革命、战间与苏维埃时期": "公元 1917–1990 年",
+    "独立与当代": "公元 1991 年至今",
   },
   "菲律宾": {
     "殖民前诸社群与海上贸易": "公元 1565 年以前",
@@ -461,6 +471,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "乌克兰": "以现今国际公认的乌克兰领土为检索范围。地理组供图录检索，历史疆域、社群和服饰传统可跨区。约 800 年为基辅罗斯形成前后的导览界标。14 世纪中叶起，立陶宛和波兰逐渐控制部分罗斯地区，15 世纪建立克里米亚汗国。1648 年哥萨克起义促成盖特曼政权，1795 年第三次瓜分波兰标志不同帝国进一步重划边界。1917 年革命及其后的政权更替各地进程不同，西部若干地区在战间期曾属波兰、罗马尼亚或捷克斯洛伐克。1991 年乌克兰宣布独立。条目注明制作、出土、穿用或图像关联地点及实际断代。",
   "菲律宾": "现行地理分区用来查找史料。吕宋分为北部与科迪勒拉、中南部及大马尼拉，另列维萨亚斯、棉兰老与苏禄、民马罗巴。各社群及其贸易和服装传统可跨地区，受殖民统治的时间各不相同。1565 年西班牙在宿务建立殖民据点，约 1800 年为殖民后期的导览界标。1896 年革命爆发，1898 年宣布独立并发生殖民权力更替，1935 年成立自治邦。1942 年日军占领马尼拉，1945 年战争结束，1946 年美国承认菲律宾独立，第三共和国成立，1986 年政权更替后重建民主制度。具体断代、出处和地点性质见条目。",
   "冰岛": "以今日冰岛为地理索引。图录把统计区的首都区与西南部合列，把西北部与东北部合列为北部。约 870 年为大规模定居的导览界标，930 年议会建立。1262 年起各地陆续归附挪威王权，14 世纪后期转入与丹麦共有君主的王国体系。1550 年是路德宗改革的分期界标。1800 年旧议会停办，新议会于 1845 年在雷克雅未克开会，1874 年获宪法，1904 年实行地方自治。1918 年成为与丹麦共主的主权王国，1944 年建立共和国。各条目的断代、制作、出土或穿用地点见详情。",
   "爱尔兰": "以今天爱尔兰共和国境内为索引，分伦斯特、芒斯特、康诺特和阿尔斯特南部，最后一组仅含今共和国的多尼戈尔、卡文和莫纳亨三郡。历史政权与服装传统跨越今边界。约 400 年为进入早期中世纪的导览界标，维京活动始于该阶段后段。1169 年是盎格鲁-诺曼诸军开始登陆的界标。1534 年托马斯·菲茨杰拉德的反叛标示都铎王权在岛上扩大控制的转折，1541 年通过王位法。1801 年联合生效，1922 年建立自由邦，1973 年加入欧洲经济共同体。物件断代与地点的具体依据见条目。",
@@ -498,6 +509,12 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "乌克兰": [
+    ["加拿大乌克兰研究所 · 乌克兰历史总览", "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CHI%5CHistoryofUkraine.htm"],
+    ["加拿大乌克兰研究所 · 古代、罗斯诸公国、立陶宛与哥萨克分期", "https://www.encyclopediaofukraine.com/History.asp"],
+    ["国际博物馆协会乌克兰国家委员会 · 历史与地域背景", "https://icom.in.ua/sites/default/files/materials/decguide/PART%201%201920x1080_ICOM_engl4.pdf#page=15"],
+    ["基辅莫希拉学院 · 乌克兰历史年表", "https://spa.ukma.edu.ua/wp-content/uploads/2021/07/ukr_eur_Layout-1.pdf#page=6"],
+  ],
   "菲律宾": [
     ["菲律宾高等教育委员会 · 殖民时期课程史纲", "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/42/61659"],
     ["菲律宾国家文化艺术委员会 · 革命与菲美战争", "https://ncca.gov.ph/about-ncca-3/subcommissions/subcommission-on-cultural-heritagesch/historical-research/the-philippine-american-war-1899-1902/"],
@@ -754,6 +771,7 @@ const periodFields = {
   "爱尔兰": "irelandPeriod",
   "冰岛": "icelandPeriod",
   "菲律宾": "philippinesPeriod",
+  "乌克兰": "ukrainePeriod",
   "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod", "比利时": "belgiumPeriod", "捷克": "czechPeriod",
 };
 
