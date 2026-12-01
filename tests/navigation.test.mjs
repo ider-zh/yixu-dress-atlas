@@ -1745,3 +1745,57 @@ test("Chile indexes one MChAP 2737 record and preserves its legacy BCE detail li
   assert(atlas.evaluate('getItems().some(item => item.id === "bce-america-2")'));
   assert.equal(load("?view=time&section=公元前证据#bce-america-2").node("#detail").open, true);
 });
+
+test("Nepal lists its seven historical stages before records are added", () => {
+  const atlas = load("?view=time&country=尼泊尔", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "尼泊尔") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "尼泊尔服饰时间线");
+  assert.equal(atlas.node("#nepal-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "古代诸政权与李查维时期", "马拉王朝与地方诸国", "沙阿王朝扩张与早期统治", "拉纳家族执政时期",
+    "王政恢复与潘查亚特时期", "多党制王国与政治转型", "联邦共和国与当代",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("Nepal links historical stages, region and age filters to catalog details", () => {
+  const atlas = load("?view=time&country=尼泊尔");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.nepalPeriod)).size, 7);
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert(atlas.evaluate(`getItems().every(item => nepalRegionsOrder.includes(item.nepalRegion)
+    && item.region === "南亚、西亚与高加索" && historicalStageRange("尼泊尔", item.nepalPeriod))`));
+  for (const region of [
+    "加德满都谷地", "东部山地与喜马拉雅", "中部山地与喜马拉雅", "西部与远西部山地",
+    "特莱东部与中部平原", "特莱西部平原",
+  ]) {
+    atlas.node("#nepal-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.nepalRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("nepalRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const elder = records.find(item => item.group.includes("年长者"));
+  const filters = new URLSearchParams({
+    view: "time", country: "尼泊尔", nepalRegion: elder.nepalRegion, period: elder.nepalPeriod, who: "年长者",
+  });
+  const link = load(`?${filters}#${elder.id}`);
+  assert.equal(link.node("#detail").open, true);
+  assert.equal(link.node("#nepal-region").value, elder.nepalRegion);
+  assert.equal(link.node("#period-jump").value, elder.nepalPeriod);
+  const filtered = link.evaluate("getItems()");
+  assert(filtered.some(item => item.id === elder.id));
+  assert(filtered.every(item => item.nepalRegion === elder.nepalRegion
+    && item.nepalPeriod === elder.nepalPeriod && item.group.includes("年长者")));
+  link.evaluate('setCountry("智利")');
+  assert.equal(link.node("#nepal-region-filter").hidden, true);
+  assert.equal(link.writtenUrl().searchParams.has("nepalRegion"), false);
+});
