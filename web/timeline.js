@@ -5,7 +5,7 @@ const polandRegionsOrder = ["北部", "西部", "中部", "南部", "东部", "�
 const colombiaRegionsOrder = ["安第斯地区", "加勒比地区", "太平洋地区", "奥里诺科地区", "亚马孙地区", "岛屿地区", "地点未详"];
 const vietnamRegionsOrder = ["北部", "中部沿海", "西原", "南部", "地点未详"];
 const thailandRegionsOrder = ["北部", "东北部", "中部", "东部", "西部", "南部", "地点未详"];
-const romaniaRegionsOrder = ["特兰西瓦尼亚及北西部", "摩尔达维亚与布科维纳", "蒙特尼亚", "奥尔特尼亚", "多布罗加", "巴纳特", "地点未详"];
+const romaniaRegionsOrder = ["特兰西瓦尼亚及西北部", "摩尔达维亚与布科维纳", "蒙特尼亚", "奥尔特尼亚", "多布罗加", "巴纳特", "地点未详"];
 const hungaryRegionsOrder = ["布达佩斯及中部", "多瑙河西部", "北部", "大平原", "地点未详"];
 const austriaRegionsOrder = [
   "维也纳", "下奥地利州", "上奥地利州", "萨尔茨堡州", "蒂罗尔州",
@@ -445,9 +445,9 @@ const chronologySources = {
   "罗马尼亚": [
     ["联合国教科文组织 · 罗马帝国边界与达契亚防线", "https://whc.unesco.org/en/list/1718/"],
     ["《古代与中世纪史研究》 · 罗马撤离达契亚的阶段和断代", "https://preo.ube.fr/hima/index.php?id=2390&lang=en"],
-    ["欧洲议会研究资料 · 罗马尼亚早期史及中世纪公国", "https://www.europarl.europa.eu/enlargement_new/applicants/pdf/romania_profile_en.pdf#page=3"],
+    ["剑桥大学出版社 · 14 世纪瓦拉几亚与摩尔达维亚公国的形成", "https://www.cambridge.org/core/books/abs/cumans-and-tatars/emergence-of-two-romanian-principalities-in-cumania-1330-1364/519C32D5762BE191FE71AFFE7594FC04"],
     ["罗马尼亚国家通讯社 · 1600 年三个公国短暂联合", "https://agerpres.ro/documentare/2025/05/06/fragment-de-istorie-425-de-ani-de-la-prima-unire-a-celor-trei-tari-romane-mai-1600--1446109"],
-    ["罗马尼亚提交联合国的国家报告 · 1859 年联合、战后及 1989 年转型", "https://digitallibrary.un.org/record/245585"],
+    ["罗马尼亚提交联合国的国家报告 · 1859 年联合、战后及 1989 年转型", "https://digitallibrary.un.org/record/245585/files/HRI_CORE_1_Add.13_Rev.1-EN.pdf#page=5"],
     ["美国国会图书馆 · 罗马尼亚国别研究，1948 年宪法", "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ro/romaniacountryst00bach_0/romaniacountryst00bach_0.pdf#page=238"],
     ["罗马尼亚农民博物馆 · 主要服饰区域与博物馆藏品", "https://www.mntr.ro/en/port"],
   ],

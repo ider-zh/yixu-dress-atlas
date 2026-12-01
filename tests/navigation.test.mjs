@@ -1150,3 +1150,31 @@ test("Romania shows eight historical stages even with no catalog records", () =>
   ]);
   assert(stops.every(stop => stop.disabled));
 });
+
+test("Romania's catalog covers the chronology and combines its regional and age filters", () => {
+  const atlas = load("?view=time&country=罗马尼亚");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.romaniaPeriod)).size, 8);
+  assert(atlas.evaluate(`getItems().every(item => romaniaRegionsOrder.includes(item.romaniaRegion)
+    && historicalStageRange("罗马尼亚", item.romaniaPeriod))`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/ro-horezu-c1700-marica-gold-caftan.webp");
+  for (const region of ["特兰西瓦尼亚及西北部", "摩尔达维亚与布科维纳", "蒙特尼亚", "奥尔特尼亚", "多布罗加", "巴纳特"]) {
+    atlas.node("#romania-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.romaniaRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("romaniaRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const child = load("?view=time&country=罗马尼亚&romaniaRegion=蒙特尼亚&period=社会主义时期&who=儿童#ro-bucharest-1975-pioneer-scarf");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#romania-region").value, "蒙特尼亚");
+  assert.equal(child.node("#period-jump").value, "社会主义时期");
+  child.evaluate('setCountry("泰国")');
+  assert.equal(child.node("#romania-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("romaniaRegion"), false);
+});
