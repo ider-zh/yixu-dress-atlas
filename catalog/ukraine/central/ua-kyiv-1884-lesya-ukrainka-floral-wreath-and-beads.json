@@ -30,7 +30,7 @@
     "照相馆"
   ],
   "short": "照片显示 13 岁的莱霞·乌克兰卡梳后辫，戴花冠和多层短珠链。浅色袖衣之外，胸前有散布小花的深色衣片。一幅带格纹的窄织物搭于肩侧。",
-  "background": "摄影研究载，1884 年奥莱娜·普奇尔卡带女儿赴维索茨基的照相馆拍摄，缘于其首篇诗作发表。该肖像记录了这一次纪念性穿着。",
+  "background": "摄影研究载，1884 年奥莱娜·普奇尔卡带女儿赴维索茨基的照相馆拍摄，缘于其首篇诗作发表。该肖像记录了这一次纪念性穿着。 服饰研究指出，科萨奇家族照相时曾搭配经过整理的民间服饰。",
   "caveat": "复原只呈现原照片的胸像范围，配色沿用单色影像。珠材、花种、具体纤维和肩侧织物的用途未确认。",
   "sources": [
     [
@@ -40,6 +40,10 @@
     [
       "维基共享资源 · 1884 年维索茨基拍摄的同一肖像及公有领域说明",
       "https://commons.wikimedia.org/wiki/File:Леся_Українка_1884.jpg"
+    ],
+    [
+      "民族学者奥克萨娜·科斯米娜 · 莱霞·乌克兰卡的衣着与家族影像",
+      "https://localhistory.org.ua/texts/statti/branka-shcho-ide-v-triumfalnomu-khodi-garderob-lesi-ukrayinki/"
     ]
   ],
   "reference": "images/ua-kyiv-1884-lesya-ukrainka-floral-wreath-and-beads-reference.webp",
