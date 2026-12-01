@@ -1,0 +1,52 @@
+{
+  "id": "hr-korusce-1944-baba-joka-kerchief-and-skirt",
+  "title": "1944 年科鲁什采村约卡婆婆的头巾与褶裙",
+  "date": 1944,
+  "yearRange": [
+    1944,
+    1944
+  ],
+  "when": "1944 年 5 月（档案照片）",
+  "era": "近现代",
+  "country": "克罗地亚",
+  "region": "欧洲",
+  "croatiaPeriod": "王国、两次大战之间及战时",
+  "croatiaRegion": "达尔马提亚",
+  "indexPlace": "克罗地亚 · 达尔马提亚科鲁什采村",
+  "place": "拍摄地在斯普利特附近的科鲁什采村（Korušce，原照片说明作 Korošči）。",
+  "group": [
+    "女性",
+    "年长者",
+    "农民"
+  ],
+  "evidence": true,
+  "evidenceType": "黑白档案照片 · Znaci 5246",
+  "material": "照片可见柔软头巾、长袖上衣与褶裙。面料纤维及原色未详。",
+  "tags": [
+    "头巾",
+    "褶裙",
+    "乡村",
+    "达尔马提亚",
+    "档案照片"
+  ],
+  "short": "取照片中近景左侧背向镜头发言的年长者。头巾覆盖发部并垂向后颈，深色长袖上衣下接有纵向褶纹的裙装。",
+  "background": "原照片说明将发言者记作约卡婆婆（Baba Joka），维基共享资源的图注称她是年长农妇。照片拍于 1944 年 5 月当地妇女反法西斯阵线集会，未载她的出生年份。",
+  "caveat": "复原沿用原照的背面视角和可见范围。正面结构、裙长、鞋袜和精确配色均未见于原照。",
+  "sources": [
+    [
+      "Znaci 历史照片档案 · 约卡婆婆在科鲁什采村发言，编号 5246",
+      "https://znaci.org/fotografija.php?br=5246"
+    ],
+    [
+      "维基共享资源 · 档案照片及公有领域说明",
+      "https://commons.wikimedia.org/wiki/File:AF%C5%BD_rally_near_Split.jpg"
+    ],
+    [
+      "Mate Matas · 达尔马提亚腹地地名研究",
+      "https://hrcak.srce.hr/file/58008"
+    ]
+  ],
+  "reference": "images/hr-korusce-1944-baba-joka-kerchief-and-skirt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Znaci 5246，摄影者未详。维基共享资源列为公有领域。保留集会照片完整画幅，按原比例缩小并转为 WebP。"
+}

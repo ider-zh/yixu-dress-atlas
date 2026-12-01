@@ -71,6 +71,7 @@ const coverIds = new Map([
   ["泰国", "th-ayutthaya-1686-kosa-pan-lomphok"],
   ["罗马尼亚", "ro-horezu-c1700-marica-gold-caftan"],
   ["瑞士", "ch-schwyz-c1905-jungferntracht"],
+  ["克罗地亚", "hr-konavle-19c-festive-hondelj"],
 ]);
 const countryCovers = new Map();
 for (const item of historicalItems) {

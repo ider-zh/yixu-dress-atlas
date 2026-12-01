@@ -51,6 +51,9 @@
   position: absolute;
   inset: 0;
 }
+.cinema-image > img[src$="/hr-konavle-19c-festive-hondelj.webp"] {
+  object-position: center top;
+}
 .cinema-hero::before {
   content: "";
   position: absolute;

@@ -1238,3 +1238,32 @@ test("Croatia shows its seven historical periods when the catalog has no records
   ]);
   assert(periods.every(stop => stop.disabled));
 });
+
+test("Croatia combines its periods, regions and age groups with direct links", () => {
+  const atlas = load("?view=time&country=克罗地亚");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.croatiaPeriod)).size, 7);
+  assert(atlas.evaluate(`getItems().every(item => croatiaRegionsOrder.includes(item.croatiaRegion)
+    && historicalStageRange("克罗地亚", item.croatiaPeriod))`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/hr-konavle-19c-festive-hondelj.webp");
+  for (const region of ["亚得里亚海北部", "达尔马提亚", "中部与西北部", "斯拉沃尼亚与巴拉尼亚", "利卡与山区"]) {
+    atlas.node("#croatia-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.croatiaRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("croatiaRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const teen = load("?view=time&country=克罗地亚&croatiaRegion=中部与西北部&period=帝国重组与近代民族运动&who=青少年#hr-zagreb-1912-schoolgirl-geometric-yoke");
+  assert.equal(teen.node("#detail").open, true);
+  assert.equal(teen.node("#croatia-region").value, "中部与西北部");
+  assert.equal(teen.node("#period-jump").value, "帝国重组与近代民族运动");
+  assert(teen.evaluate(`getItems().every(item => item.group.includes("青少年"))`));
+  teen.evaluate('setCountry("瑞士")');
+  assert.equal(teen.node("#croatia-region-filter").hidden, true);
+  assert.equal(teen.writtenUrl().searchParams.has("croatiaRegion"), false);
+});
