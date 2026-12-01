@@ -1,0 +1,43 @@
+{
+  "id": "sn-cayor-griot-wife",
+  "title": "卡约尔明信片中女子的细条披衣与双坠颈饰",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "卡约尔、巴奥勒与西北内陆",
+  "senegalPeriod": "法属西非时期",
+  "date": 1910,
+  "yearRange": [
+    1900,
+    1925
+  ],
+  "when": "20 世纪初，1925 年前（明信片存档）",
+  "indexPlace": "塞内加尔 · 卡约尔",
+  "place": "纸卡图题标作卡约尔（Cayor），具体拍摄地点未详。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "单色照片所见细条织物与饰物，原材未详",
+  "tags": [
+    "历史明信片"
+  ],
+  "short": "侧像中女子的头发编成贴头细股，发后有数处浅色小饰。披衣沿垂褶形成斜条，颈前利落地垂着两枚深浅有别的饰件。",
+  "background": "François-Edmond Fortier 的明信片把人物登记为当地口传艺人（griot）的妻子；个人姓名未见。",
+  "caveat": "档案图卡只涵盖上身。复原省去原卡手写字，少量饰物和衣褶按单色图近似。",
+  "sources": [
+    [
+      "François-Edmond Fortier · Cayor，Femme de griot",
+      "https://commons.wikimedia.org/wiki/File:Fortier_Cayor_-_Femme_de_griot.jpg"
+    ],
+    [
+      "Edmond Fortier 数字专题 · 人物系列",
+      "https://edmondfortier.org.br/fr/les-personnes/"
+    ]
+  ],
+  "reference": "images/sn-cayor-griot-wife-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "François-Edmond Fortier 明信片数字图，维基共享资源标注公有领域，整幅转为 WebP。"
+}

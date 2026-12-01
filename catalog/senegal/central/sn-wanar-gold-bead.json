@@ -1,0 +1,44 @@
+{
+  "id": "sn-wanar-gold-bead",
+  "title": "瓦纳尔 XIV 号遗迹的多切面双锥小金珠",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "锡讷－萨卢姆与中部",
+  "senegalPeriod": "早期聚落与巨石文化",
+  "date": 900,
+  "yearRange": [
+    501,
+    1300
+  ],
+  "when": "约公元 6–13 世纪（该组相关沉积的范围）",
+  "indexPlace": "塞内加尔 · 瓦纳尔",
+  "place": "塞内加尔中部瓦纳尔巨石遗址，2013 年出土于 XIV 号遗迹。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "考古饰件图版",
+  "material": "金，疑似失蜡铸造，带圆柱状穿孔",
+  "tags": [
+    "考古饰件图版"
+  ],
+  "short": "3 号金珠长约 7.44 毫米，两端略收成双锥，锥面有交错平切面，中孔贯通。",
+  "background": "达喀尔谢赫·安塔·迪奥普大学的研究以显微图记录这批金饰的表面，图 4C 显示金珠两侧切面。该组饰件的沉积年代跨越两个导览时期。",
+  "caveat": "索引年份为相关沉积范围内的代表点，单珠未经直接测年、原系法未详。复原只示意一颗金珠在细绳上的比例。",
+  "sources": [
+    [
+      "达喀尔谢赫·安塔·迪奥普大学 · 瓦纳尔金珠的工艺研究，图 4",
+      "https://fastef.ucad.sn/liens/LIEN34/liens34_article16.pdf#page=9"
+    ],
+    [
+      "法国国家科学研究中心 · XIV 号遗迹",
+      "https://sepsen.cnrs.fr/monument-xiv/"
+    ],
+    [
+      "联合国教科文组织 · 塞内冈比亚石圈",
+      "https://whc.unesco.org/en/list/1226/"
+    ]
+  ],
+  "reference": null
+}

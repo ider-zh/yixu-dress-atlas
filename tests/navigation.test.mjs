@@ -1947,3 +1947,26 @@ test("Sri Lanka shows seven periods and combines region, age and detail filters"
   assert.equal(child.node("#sri-lanka-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("sriLankaRegion"), false);
 });
+
+test("Senegal combines six periods with regional, age and detail filters", () => {
+  const atlas = load("?view=time&country=塞内加尔");
+  assert.equal(atlas.node("#heading").textContent, "塞内加尔服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 6);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.senegalRegion)).size, 7);
+  for (const population of ["男性", "女性", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(population)), population);
+  }
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "塞内加尔", senegalRegion: "达喀尔、佛得角半岛与戈雷岛",
+    period: "法属西非时期", who: "儿童",
+  }) + "#sn-dakar-fortier-boys");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#senegal-region").value, "达喀尔、佛得角半岛与戈雷岛");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["sn-dakar-fortier-boys"]);
+  child.evaluate('setCountry("斯里兰卡")');
+  assert.equal(child.node("#senegal-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("senegalRegion"), false);
+});

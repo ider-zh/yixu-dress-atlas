@@ -1,0 +1,47 @@
+{
+  "id": "sn-fogny-1890-man",
+  "title": "福尼档案中乔拉男子的单肩披布与褶叠围布",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "卡萨芒斯",
+  "senegalPeriod": "法国势力扩张与区域抵抗",
+  "date": 1890,
+  "yearRange": [
+    1890,
+    1890
+  ],
+  "when": "1890 年（档案拍摄断代）",
+  "indexPlace": "塞内加尔 · 福尼",
+  "place": "今塞内加尔南部卡萨芒斯的福尼（Fogny），人物取自档案照片右侧。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "单色照片所见织物，原材和色泽未详",
+  "tags": [
+    "历史档案照片"
+  ],
+  "short": "男子佩窄头带，深调织物搭过一侧肩头；腰围叠成数层，较浅的一幅布垂至膝上，踝部可见细带。",
+  "background": "法国国家图书馆保存 Georges Warenhorst 的卡萨芒斯影像，现存档案为 Molteni 制作的玻璃复制片。同批照片另有福尼乔拉女子的头肩像。",
+  "caveat": "深浅仅据单色图。复原显示围裹外形，腰间的固定方式和织物纤维未详。",
+  "sources": [
+    [
+      "法国国家图书馆 Gallica · 福尼乔拉男子",
+      "https://gallica.bnf.fr/ark:/12148/btv1b53231290h"
+    ],
+    [
+      "法国国家图书馆 · 福尼地区档案地名",
+      "https://catalogue.bnf.fr/ark:/12148/cb45665790c"
+    ],
+    [
+      "维基共享资源 · 公有领域档案图",
+      "https://commons.wikimedia.org/?curid=154755711"
+    ]
+  ],
+  "reference": "images/sn-fogny-1890-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Georges Warenhorst 1890 年原摄，Molteni 制玻璃复制片，档案图 26。维基共享资源标注公有领域，保留档案图框并转为 WebP。"
+}

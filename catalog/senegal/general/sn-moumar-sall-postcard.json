@@ -1,0 +1,41 @@
+{
+  "id": "sn-moumar-sall-postcard",
+  "title": "题为穆马尔·萨勒的长者所穿三件套与浅领带",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "地点未详",
+  "senegalPeriod": "法属西非时期",
+  "date": 1910,
+  "yearRange": [
+    1900,
+    1920
+  ],
+  "when": "20 世纪初（照片确切年份不详）",
+  "indexPlace": "塞内加尔 · 具体地点未详",
+  "place": "史密森尼档案将明信片归入塞内加尔系列，未载拍摄地点。",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "单色照片所见深色西式织物，实际材质与色泽未详",
+  "tags": [
+    "历史明信片"
+  ],
+  "short": "照片中的长者穿深色外套、马甲和长裤，配对比鲜明的浅领、领带和袖口，手持圆顶帽和手杖。",
+  "background": "史密森尼档案 EEPA SG-20-26 保留明信片题注，题为译员 Moumar Sall。报道另对纸卡上的姓名和卒年提出异议。",
+  "caveat": "1907 为卡面所述卒年，该年未确认为拍摄日期。索引代表早期明信片年代；个人身份按原题标注，服装原色未知。",
+  "sources": [
+    [
+      "史密森尼 Eliot Elisofon 摄影档案 · EEPA SG-20-26",
+      "https://sirismm.si.edu/EADpdfs/EEPA.1985-014.pdf#page=3005"
+    ],
+    [
+      "Leral · Samba Fal 及相关明信片姓名、年代考证",
+      "https://www.leral.net/Samba-Fal-ancien-interprete-rediffusion_a176993.html"
+    ]
+  ],
+  "reference": null
+}

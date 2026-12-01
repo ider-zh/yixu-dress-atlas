@@ -1,0 +1,40 @@
+{
+  "id": "sn-diouboye-bone-pendant",
+  "title": "法莱梅河流域久博耶遗址的刻纹骨坠",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "东部与东南高地",
+  "senegalPeriod": "塔克鲁尔与区域诸王国",
+  "date": 1200,
+  "yearRange": [
+    1000,
+    1400
+  ],
+  "when": "约公元 1000–1400 年（聚落断代）",
+  "indexPlace": "塞内加尔 · 久博耶",
+  "place": "今塞内加尔东部法莱梅河流域的久博耶遗址，骨饰出土地。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "出土骨饰图版",
+  "material": "骨，刻划与钻孔；原佩系材料未详",
+  "tags": [
+    "出土骨饰图版"
+  ],
+  "short": "图 6C 的细长骨饰，一端有明显圆孔，器身有弧形刻凹，另一端可见尺寸较小的深色凹点。",
+  "background": "考古学家 Cameron D. Gokee 的初步发掘报告刊出骨坠照片，后续博士论文把聚落主要占用期定在约公元 1000–1400 年。",
+  "caveat": "骨坠未经单件测年。复原用素绳示意穿过圆孔，佩戴部位、朝向、绳材及衣物均出于展示需要。",
+  "sources": [
+    [
+      "Cameron D. Gokee · Nyame Akuma 第 74 期，图 6C",
+      "https://static1.squarespace.com/static/5bd0e66f8d97400eb0099556/t/5bde004af950b7feaf456111/1541275723204/Nyame%2BAkuma%2BIssue%2B074-gokee.pdf#page=7"
+    ],
+    [
+      "密歇根大学 · Gokee 后续研究，聚落断代",
+      "https://deepblue.lib.umich.edu/bitstream/2027.42/93857/1/cdgokee_1.pdf#page=32"
+    ]
+  ],
+  "reference": null
+}

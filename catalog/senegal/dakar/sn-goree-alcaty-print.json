@@ -1,0 +1,37 @@
+{
+  "id": "sn-goree-alcaty-print",
+  "title": "戈雷岛周边版画中官员的蓝格宽袖外衣",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "达喀尔、佛得角半岛与戈雷岛",
+  "senegalPeriod": "大西洋贸易与沿海据点",
+  "date": 1797,
+  "yearRange": [
+    1795,
+    1799
+  ],
+  "when": "约 1797 年（版画断代）",
+  "indexPlace": "塞内加尔 · 戈雷岛周边",
+  "place": "版画图题将右侧官员归为戈雷岛周边，未载具体村镇。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史手工着色版画",
+  "material": "版画中的蓝灰格纹织物，实物材质未详",
+  "tags": [
+    "历史手工着色版画"
+  ],
+  "short": "右侧男子戴深色折叠头布，穿宽袖开领长外衣，大面积交叉条带在衣身和袖部形成宽格。",
+  "background": "图题称当地官员为 Alcatÿ。Katherine Calvin 将这张版画与同套戈雷岛图像并读，说明欧洲出版者如何描绘当地人物及贸易。",
+  "caveat": "只取右侧人物的衣饰，省去手持物和其他人物。版画上色与裁剪简化不能确认实物用布和色泽。",
+  "sources": [
+    [
+      "Katherine Calvin · Journal18，图 2，戈雷岛周边官员版画",
+      "https://www.journal18.org/issue13/overseeing-senegal-french-prints-of-the-late-eighteenth-century-slave-trade/"
+    ]
+  ],
+  "reference": null
+}

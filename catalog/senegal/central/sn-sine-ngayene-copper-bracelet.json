@@ -1,0 +1,44 @@
+{
+  "id": "sn-sine-ngayene-copper-bracelet",
+  "title": "锡讷恩加延第 27 号墓葬的开口铜合金臂环",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "锡讷－萨卢姆与中部",
+  "senegalPeriod": "早期聚落与巨石文化",
+  "date": 750,
+  "yearRange": [
+    700,
+    800
+  ],
+  "when": "约公元 700–800 年（随葬层断代）",
+  "indexPlace": "塞内加尔 · 锡讷恩加延",
+  "place": "塞内加尔中部锡讷恩加延（Sine Ngayène），第 27 号双石圈遗迹。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "出土铜合金饰件图版",
+  "material": "铜合金，细窄扁平环带",
+  "tags": [
+    "出土铜合金饰件图版"
+  ],
+  "short": "细窄环带弯成不规则椭圆，一端向内弯，另一端顺环线收尖，两端之间保留开口。",
+  "background": "Holl 等人的发掘报告将第 27 号双石圈第一阶段定在约公元 700–800 年。报告记载一枚环绕臂骨的铜合金臂环，图版记录平面与侧面。",
+  "caveat": "年代取自埋藏阶段。复原示意臂环上身的比例，臂上具体位置、佩戴者年龄、原本表面光泽和带体弯度未详。",
+  "sources": [
+    [
+      "Holl 等 · 第 27 号双石圈发掘报告",
+      "https://www.researchgate.net/publication/274762068_Switching_mortuary_codes_and_ritual_programs_the_Double-Monolith-Circle_from_Sine-Ngayene_Senegal"
+    ],
+    [
+      "发掘报告 · 第一阶段金属器图版",
+      "https://www.researchgate.net/figure/Metal-artifacts-from-Cycle-I-bent-and-straight-iron-spearheads-and-an-alloyed-copper_fig5_274762068"
+    ],
+    [
+      "联合国教科文组织 · 塞内冈比亚石圈",
+      "https://whc.unesco.org/en/list/1226/"
+    ]
+  ],
+  "reference": null
+}

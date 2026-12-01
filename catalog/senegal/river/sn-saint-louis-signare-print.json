@@ -1,0 +1,41 @@
+{
+  "id": "sn-saint-louis-signare-print",
+  "title": "圣路易版画中西尼亚尔女性的高头布与粉色长披衣",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "圣路易与塞内加尔河谷",
+  "senegalPeriod": "大西洋贸易与沿海据点",
+  "date": 1797,
+  "yearRange": [
+    1795,
+    1799
+  ],
+  "when": "约 1797 年（版画断代）",
+  "indexPlace": "塞内加尔 · 圣路易岛",
+  "place": "版画图题将场景置于塞内加尔河口的圣路易岛。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史手工着色版画",
+  "material": "印刷和手工着色所见织物，实物材质未详",
+  "tags": [
+    "历史手工着色版画"
+  ],
+  "short": "画面右侧的西尼亚尔女子束高立的浅色头布，浅色衣袖露在外层。粉色长布披垂身前，从两侧收拢。",
+  "background": "Jacques Grasset de Saint-Sauveur 与 L.F. Labrousse 的版画描绘了有社会地位的西尼亚尔女子、被奴役的随从和孩子。洛杉矶郡立艺术博物馆藏 M.83.190.287。",
+  "caveat": "作品有欧洲出版物的构图和着色。复原只取右侧女子，衣料颜色、头布层数及暗处固定方式未被实物证实。",
+  "sources": [
+    [
+      "Katherine Calvin · Journal18，图 3 及西尼亚尔身份解读",
+      "https://www.journal18.org/issue13/overseeing-senegal-french-prints-of-the-late-eighteenth-century-slave-trade/"
+    ],
+    [
+      "洛杉矶郡立艺术博物馆 M.83.190.287 · 馆藏版画",
+      "https://collections.lacma.org/object/123962"
+    ]
+  ],
+  "reference": null
+}

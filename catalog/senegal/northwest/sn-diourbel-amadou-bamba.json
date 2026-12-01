@@ -1,0 +1,47 @@
+{
+  "id": "sn-diourbel-amadou-bamba",
+  "title": "久尔贝勒艾哈迈杜·班巴的素白长衣与蒙面头布",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "卡约尔、巴奥勒与西北内陆",
+  "senegalPeriod": "法属西非时期",
+  "date": 1913,
+  "yearRange": [
+    1913,
+    1913
+  ],
+  "when": "约 1913 年（照片断代）",
+  "indexPlace": "塞内加尔 · 久尔贝勒",
+  "place": "今塞内加尔久尔贝勒（Diourbel）。",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "素白织物与凉鞋，照片无法判定纤维",
+  "tags": [
+    "历史档案照片"
+  ],
+  "short": "宽大的白衣从肩垂近地面，袖口层叠。浅白头布环绕头颈并遮过部分面容，袍边下露出一只着凉鞋的脚。",
+  "background": "照片约摄于 1913 年，艾哈迈杜·班巴约六十岁。Paul Marty 1917 年的《Études sur l’Islam au Sénégal》刊载该影像。",
+  "caveat": "现有单色照片记录正面轮廓。复原的用布厚度、内着层数和鞋面细节为近似。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 萨赫勒历史影像，久尔贝勒班巴像",
+      "https://www.metmuseum.org/zh/perspectives/visualizing-a-sahelian-past"
+    ],
+    [
+      "Art History · 照片刊行史",
+      "https://academic.oup.com/arthistory/article/45/4/774/7275151"
+    ],
+    [
+      "维基共享资源 · 艾哈迈杜·班巴照片",
+      "https://commons.wikimedia.org/wiki/File:AhmaduBamba.jpg"
+    ]
+  ],
+  "reference": "images/sn-diourbel-amadou-bamba-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "约 1913 年历史照片，大都会艺术博物馆标注为公有领域，整幅转为 WebP。"
+}
