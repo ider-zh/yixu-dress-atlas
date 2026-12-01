@@ -128,6 +128,17 @@ const historicalStageRanges = {
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
   },
+  "西班牙": {
+    "史前青铜时代": "约公元前 2200–800 年，地区断代不同",
+    "铁器时代与罗马征服前": "约公元前 800–218 年",
+    "罗马时期": "约公元前 218 年至公元 5 世纪",
+    "西哥特及早期中世纪": "约公元 5 世纪至 711 年",
+    "安达卢斯与中世纪诸王国": "公元 711–1492 年",
+    "早期近世与哈布斯堡时期": "公元 1492–1700 年",
+    "波旁王朝早期": "公元 1700–1808 年",
+    "十九世纪王朝与社会变迁": "公元 1808–1900 年",
+    "二十世纪以来": "公元 1900 年至今",
+  },
   "希腊": {
     "爱琴早期青铜时代": "约公元前 3200–2000 年",
     "米诺斯与迈锡尼时代": "约公元前 2000–1100 年",
@@ -284,6 +295,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "西班牙": "按现今西班牙地理索引。罗马征服和中世纪政权更替在各地历时不同。安达卢斯与中世纪诸王国并存。加那利群岛等地区保留本地史料的时间与身份。",
   "希腊": "按现代希腊地理索引。基克拉泽斯、克里特与大陆青铜时代分期各异。罗马势力进入希腊的时间与希腊化艺术传统交叠。中世纪和近世的政权更替、19 至 20 世纪各地区并入希腊的时间各不相同。",
   "新西兰": "按今天的新西兰地理索引，奥特亚罗瓦与雷科胡的社群史各有自己的年代。1769 年为与欧洲持续接触的导航起点，早于此年的个别航海接触和跨期藏品见条目。约 1500 年为考古分期约数；1840、1907 与 1975 年为制度界标。",
   "芬兰": "按今天的芬兰地理索引。参考芬兰文化遗产局的考古分期，东部早期金属时代与铁器时代、部分地区的铁器时代与中世纪交叠。萨米服饰按史料记录的社群和地点索引。",
@@ -305,6 +317,10 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "西班牙": [
+    ["西班牙政府 · 《今日西班牙》历史及年表", "https://www.lamoncloa.gob.es/Documents/spain_today_1172013.pdf#page=57"],
+    ["西班牙国家考古博物馆 · 埃尔阿尔加尔社会", "https://www.man.es/man/dam/jcr%3Aaffcb8f7-c71e-43e9-bc2d-a4b0617faef2/12-sociedad-de-el-argar.pdf#page=5"],
+  ],
   "希腊": [
     ["阿尔戈利斯文物局 · 历史年代轴", "https://www.argolisculture.gr/media/1570/pili.pdf#page=1"],
     ["希腊国家考古博物馆 · 基克拉泽斯收藏", "https://www.namuseum.gr/en/collection/syllogi-kykladikon-archaiotiton/"],
@@ -423,7 +439,7 @@ function japanArea(item) {
 
 const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
-  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod",
+  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod",
 };
 
 function catalogPeriod(item) {
