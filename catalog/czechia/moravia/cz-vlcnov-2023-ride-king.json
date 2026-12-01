@@ -1,0 +1,27 @@
+{
+  "id": "cz-vlcnov-2023-ride-king",
+  "title": "弗尔奇诺夫骑王节中少年国王的女式盛装",
+  "date": 2023,
+  "yearRange": [2023, 2023],
+  "when": "公元 2023 年 5 月 28 日",
+  "era": "近现代",
+  "country": "捷克",
+  "region": "欧洲",
+  "czechPeriod": "捷克共和国",
+  "czechRegion": "摩拉维亚",
+  "indexPlace": "捷克 · 弗尔奇诺夫",
+  "place": "今摩拉维亚东南部弗尔奇诺夫（Vlčnov，骑王节举行及拍摄地）",
+  "group": ["男性", "青少年"],
+  "evidence": true,
+  "evidenceType": "当代节庆照片与非遗档案",
+  "tags": ["传统服饰", "节庆礼服", "考古与馆藏证据"],
+  "short": "队伍正中的少年身穿挺括的白色女式盛装，花冠两侧垂下红色绣带，嘴中衔一支纸玫瑰，骑着饰有彩纸花和流苏的白马。",
+  "background": "2023 年的弗尔奇诺夫骑王节由十余岁的菲利普·绍巴尼扮演国王。这个角色穿当地女式盛装，纸玫瑰象征保持沉默。捷克东南部的骑王节于 2011 年列入联合国教科文组织人类非物质文化遗产代表作名录。",
+  "caveat": "以捷克通讯社照片中央的少年国王为服装依据。人群标签按穿着者标为男性、青少年。马饰和织物上的花纹在复原图中略有简化。",
+  "sources": [
+    ["捷克通讯社 · 2023 年 5 月 28 日弗尔奇诺夫骑王节照片与报道", "https://www.ceskenoviny.cz/zpravy/2371315"],
+    ["捷克广播电台 · 2023 年弗尔奇诺夫骑王节专题", "https://english.radio.cz/unesco-listed-moravian-tradition-ride-kings-vlcnov-8784417"],
+    ["联合国教科文组织 · 捷克东南部的骑王节，非遗项目 00564", "https://ich.unesco.org/en/RL/ride-of-the-kings-in-the-south-east-of-the-czech-republic-00564"]
+  ],
+  "reference": null
+}

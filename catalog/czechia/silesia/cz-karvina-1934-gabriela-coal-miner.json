@@ -1,0 +1,46 @@
+{
+  "id": "cz-karvina-1934-gabriela-coal-miner",
+  "title": "1934 年卡尔维纳加布里埃拉煤矿的井下工作服",
+  "date": 1934,
+  "yearRange": [
+    1934,
+    1934
+  ],
+  "when": "1934 年（原照手写题记）",
+  "country": "捷克",
+  "region": "欧洲",
+  "indexPlace": "捷克 · 卡尔维纳",
+  "place": "照片记录卡尔维纳（Karviná）加布里埃拉（Gabriela）煤矿的工人。",
+  "group": [
+    "男性",
+    "矿工"
+  ],
+  "czechPeriod": "捷克斯洛伐克与二战",
+  "czechRegion": "捷克西里西亚",
+  "era": "近现代",
+  "tags": [
+    "劳动服",
+    "采煤",
+    "便帽"
+  ],
+  "evidence": true,
+  "evidenceType": "地方档案照片",
+  "short": "合影前排的矿工戴有帽檐的软帽，穿深色工作衣裤，图中还可见手提矿灯。复原取前排戴便帽者的素面衣裤组合。",
+  "background": "卡尔维纳区国家档案馆收录的工人合影拍于井下巷道，矿工坐站在轨道旁。这身衣服记录日常劳动。当地另有配羽饰高帽的节庆矿工制服，通常在公共庆典中穿用。",
+  "caveat": "黑白合影只保留衣物的明暗，布料、色彩和鞋底结构未详。复原采用单色调，补全了在合影中受姿势或其他人物遮挡的细节。",
+  "sources": [
+    [
+      "卡尔维纳区国家档案馆 · 加布里埃拉煤矿及工人合影",
+      "https://www.archives.cz/web/SK/mapovy_portal/dul_gabriela/"
+    ],
+    [
+      "卡尔维纳区国家档案馆 · 1934 年煤矿工人合影原图",
+      "https://www.archives.cz/web/SK/mapovy_portal/dul_gabriela/files/image-600.jpg"
+    ],
+    [
+      "卡尔维纳区国家档案馆 · 当地节庆矿工制服的来源",
+      "https://www.archives.cz/web/resources/soka_karvina/clanky/Kravcikova_Kde_se_vzal_hornicky_kroj.pdf#page=1"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cz-prague-premyslid-infant-shirt-and-breeches",
+  "title": "布拉格城堡出土的中世纪婴儿衫裤",
+  "date": 1285,
+  "yearRange": [
+    1267,
+    1299
+  ],
+  "when": "公元 13 世纪最后三分之一（考古研究断代）",
+  "era": "工业革命前",
+  "country": "捷克",
+  "region": "欧洲",
+  "czechPeriod": "波希米亚公国与王国",
+  "czechRegion": "波希米亚",
+  "indexPlace": "捷克 · 波希米亚 · 布拉格",
+  "place": "衣料残片在今布拉格城堡内、以布热季斯拉夫二世（Břetislav II）命名的墓穴中被发现。",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "考古出土衣物残片 · 布拉格城堡墓葬纺织品",
+  "evidence": true,
+  "tags": [
+    "婴儿服",
+    "上衣",
+    "裤装",
+    "礼仪服饰",
+    "考古与馆藏证据"
+  ],
+  "material": "精细织物，表面带绉感；另有带金属线绣饰的兜帽",
+  "short": "纺织品残片显示婴儿穿着分开的衫与裤，剪裁与同一时期成人的基本衣物有相似之处。同组兜帽绣有金属线十字，研究者据此推测这套服装可能用于洗礼，其后也用于安葬。",
+  "background": "这座墓在迁葬后收纳了至少五人的遗骸，其中有一名新生儿和一名幼儿。学者以衣服的尺寸和制作技术辨认其用途，并提出面料可能由外地输入。",
+  "caveat": "婴儿的姓名和性别未定，织物的产地也未确认。图中示范衫裤组合，未展示同组绣花兜帽，浅色、衣缝位置、穿着松量与人物形象为推定。",
+  "sources": [
+    [
+      "捷克科学院 · 布拉格城堡的考古纺织品研究，婴儿洗礼服一节",
+      "https://www.avcr.cz/en/media/press-releases/Threads-of-history-what-can-archaeological-textiles-reveal/"
+    ],
+    [
+      "捷克科学院布拉格考古研究所 · 布拉格城堡纺织品研究成果，第 2 页",
+      "https://www.arup.cas.cz/wp-content/uploads/2023/07/ARU_textilie-Prazsky-hrad_190723.pdf#page=2"
+    ]
+  ],
+  "reference": null,
+  "caption": "原始资料和图版见下列出处。"
+}

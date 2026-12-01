@@ -1,0 +1,48 @@
+{
+  "id": "cz-kutna-hora-illumination-miner-perkytle",
+  "title": "《库特纳霍拉彩饰页》中的银矿工短衣",
+  "date": 1495,
+  "yearRange": [
+    1490,
+    1499
+  ],
+  "when": "约公元 1490 年代（馆方断代为 1500 年以前）",
+  "era": "工业革命前",
+  "country": "捷克",
+  "region": "欧洲",
+  "czechPeriod": "胡斯运动与晚期中世纪",
+  "czechRegion": "波希米亚",
+  "indexPlace": "捷克 · 波希米亚 · 库特纳霍拉",
+  "place": "彩饰页制作于布拉格画师马托乌什（Matouš）周边的作坊，画面叙述发生在库特纳霍拉（Kutná Hora），原件现由中波希米亚地区美术馆 GASK 收藏。",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "羊皮纸手抄本彩饰页 · 中波希米亚地区美术馆 GASK",
+  "evidence": true,
+  "tags": [
+    "劳动服",
+    "连帽短衣",
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "material": "画中为浅色织物；捷克银矿博物馆采用白色帆布复原矿工短衣",
+  "short": "彩饰页右侧矿区中，站在木绞车最右端的矿工穿浅色连帽短外衣，下着深色贴腿长袜。复原示范这类矿工短衣（perkytle）与长袜的搭配。",
+  "background": "彩饰页很可能曾是一部合唱礼仪书的扉页。画家以从井下采掘到冶银、铸币的多段场景，把库特纳霍拉矿业带入宗教手抄本。",
+  "caveat": "复原以画面右侧暗色岩层里木绞车最右端的浅衣矿工为据，改为直立站姿。帽袖的拼接、腰带、长袜的具体色调和鞋式经推定，画稿本身无法鉴定纤维。",
+  "sources": [
+    [
+      "中波希米亚地区美术馆 GASK · 《库特纳霍拉彩饰页》馆藏记录",
+      "https://sbirky.gask.cz/podsbirka-iluminace/"
+    ],
+    [
+      "中波希米亚地区美术馆 GASK · 彩饰页复制本展览与图版",
+      "https://gask.cz/vystava/kutnohorska-iluminace/"
+    ],
+    [
+      "捷克银矿博物馆 · 中世纪银矿和矿工传统短衣",
+      "https://www.cms-kh.cz/eng/medieval-silver-mine"
+    ]
+  ],
+  "reference": null,
+  "caption": "原始资料和图版见下列出处。"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "cz-bohemia-1643-hollar-peasant-fur-trimmed-cloak",
+  "title": "1643 年霍拉尔版画中波希米亚农妇的尖帽与镶毛披衣",
+  "date": 1643,
+  "yearRange": [1643, 1643],
+  "when": "公元 1643 年（版画署年）",
+  "era": "工业革命前",
+  "country": "捷克",
+  "region": "欧洲",
+  "czechPeriod": "哈布斯堡王朝",
+  "czechRegion": "波希米亚",
+  "indexPlace": "今捷克 · 波希米亚",
+  "place": "作品题称波希米亚，具体村镇和穿用地点未详；画家出生于布拉格。",
+  "group": ["女性"],
+  "evidence": true,
+  "evidenceType": "历史服饰版画，瓦茨拉夫·霍拉尔《波希米亚农妇》，美国国家美术馆 1943.3.4962",
+  "material": "披衣前缘画有毛皮状饰条；原图无颜色，纤维和皮毛种类未详",
+  "tags": ["历史图画", "帽", "披衣", "围裙", "乡村服饰"],
+  "short": "农妇戴向上收窄的高帽，浅色围布沿脸侧绕到颈前。长披衣两道前缘画有较宽的毛皮状饰边，下方露出带宽纹样下缘的围裙和褶裙。",
+  "background": "霍拉尔用全身蚀刻画描绘服饰类型，作品题署 Rustica Bohemica，意为波希米亚农妇。这张版画记录的是印刷图像中的类型和组合，未标明具体人物。",
+  "caveat": "可核对的是版画中服装轮廓、各层的相对明暗与位置。复原的颜色、材质、围裙纹样细部、披衣内层和画中未清楚显示的服装结构均为推定。",
+  "sources": [
+    ["美国国家美术馆 · Rustica Bohemica，1943.3.4962，馆藏原图与公有领域声明", "https://www.nga.gov/artworks/7884-rustica-bohemica"],
+    ["纽约大都会艺术博物馆 · 同版第一状态 20.81.3.101，服装细节说明", "https://www.metmuseum.org/art/collection/search/361120"]
+  ],
+  "reference": "images/cz-bohemia-1643-hollar-peasant-fur-trimmed-cloak-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "瓦茨拉夫·霍拉尔，《波希米亚农妇》，1643，美国国家美术馆 1943.3.4962。馆方标注公有领域，整图等比转为 WebP，未裁切。"
+}

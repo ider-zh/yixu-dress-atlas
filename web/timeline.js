@@ -1,5 +1,6 @@
 "use strict";
 
+const czechRegionsOrder = ["波希米亚", "摩拉维亚", "捷克西里西亚", "地点未详"];
 const belgiumRegionsOrder = ["弗拉芒地区", "瓦隆地区", "布鲁塞尔首都地区", "地点未详"];
 const portugalRegionsOrder = ["北部", "中部", "里斯本地区", "阿连特茹", "阿尔加维", "马德拉群岛", "亚速尔群岛", "地点未详"];
 const japanAreasOrder = ["北海道", "东北", "关东", "中部", "近畿", "中国地方", "四国", "九州", "冲绳・琉球", "地点未详"];
@@ -129,6 +130,17 @@ const historicalStageRanges = {
     "立宪与工业化": "公元 1849–1913 年",
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
+  },
+  "捷克": {
+    "史前时代": "约公元前 5 世纪中叶以前（含晚期哈尔施塔特文化）",
+    "凯尔特与罗马时代": "约公元前 5 世纪中叶至公元 5 世纪",
+    "斯拉夫定居与大摩拉维亚": "约公元 5 世纪末至 10 世纪初",
+    "波希米亚公国与王国": "约公元 9 世纪末至 1415 年",
+    "胡斯运动与晚期中世纪": "公元 1415–1526 年",
+    "哈布斯堡王朝": "公元 1526–1918 年",
+    "捷克斯洛伐克与二战": "公元 1918–1945 年",
+    "战后捷克斯洛伐克": "公元 1945–1992 年",
+    "捷克共和国": "公元 1993 年至今",
   },
   "比利时": {
     "史前与罗马征服前": "约公元前 1 世纪中叶以前",
@@ -318,6 +330,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "捷克": "按今日捷克境内的历史地理位置归入波希米亚、摩拉维亚和捷克西里西亚。晚期哈尔施塔特与早期拉泰讷的分界因地而异。早期分期用于导览，罗马时代可包括境外输入品与当地考古史料，未必出自罗马行省。大摩拉维亚与早期波希米亚诸政权曾并存；1415 年以扬·胡斯遇难为导览界标。1918–1945 年组包含捷克斯洛伐克建国、战间期和二战占领期间的捷克境内史料。各条目的来源地点与实际史料年代见详情。",
   "比利时": "以今天的弗拉芒、瓦隆和布鲁塞尔首都地区定位条目。比利时于 1830 年宣布独立；早期名称指当时在今境内活动的诸政权。晚期罗马与早期法兰克、中世纪诸领地与勃艮第的时段按地区交叠。1713–1830 年这一阶段也收入列日主教公国、法国统治和尼德兰联合王国时期的相关史料。精确史料断代和地点性质见条目。",
   "葡萄牙": "按今日葡萄牙本土、马德拉和亚速尔群岛索引。古代与中世纪的政权、文化及地理范围随地随时而异。15 世纪宫廷题材可与早期海洋扩张并行；海洋扩张段含伊比利亚联盟时期，立宪王国仍属布拉干萨王朝，共和国段含第一共和国、独裁统治与民主时期。条目年代以史料为准。",
   "西班牙": "按现今西班牙地理索引。罗马征服和中世纪政权更替在各地历时不同。安达卢斯与中世纪诸王国并存。加那利群岛等地区保留本地史料的时间与身份。",
@@ -342,6 +355,15 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "捷克": [
+    ["捷克国家博物馆 · 石器时代至早期中世纪考古馆藏", "https://www.nm.cz/sbirky/archeologicka-sbirka"],
+    ["捷克国家博物馆 · 凯尔特与拉泰讷考古", "https://www.nm.cz/historicke-muzeum/oddeleni-praveku-a-antickeho-staroveku/keltove"],
+    ["捷克驻北京大使馆 · 大摩拉维亚、波希米亚王国及近现代通史", "https://mzv.gov.cz/beijing/en/about_czechia/history/index.html"],
+    ["布拉格城堡 · 早期史、波希米亚诸王朝及哈布斯堡时期", "https://www.hrad.cz/en/prague-castle-for-visitors/other/history-of-prague-castle-10340"],
+    ["捷克政府 · 自 1918 年起的捷克斯洛伐克政史分期", "https://vlada.gov.cz/cz/za-premierem-a-vladou/o-historii-uradu-vlady-ceske-republiky-od-roku-1918-do-roku-1989-17374/"],
+    ["捷克政府 · 捷克共和国宪法第 113 条", "https://vlada.gov.cz/scripts/detail.php?id=8073"],
+    ["捷克驻伦敦大使馆 · 今日捷克涵盖的历史地区", "https://mzv.gov.cz/london/en/about_the_czech_republic/basic_information_on_the_czech_republic/index.html"],
+  ],
   "比利时": [
     ["通厄伦高卢罗马博物馆 · 从史前到高卢罗马", "https://galloromeinsmuseum.be/en/see-and-do/from-neanderthal-to-gallo-roman/"],
     ["瓦隆大区历史图集 · 罗马征服", "https://connaitrelawallonie.wallonie.be/histoire-et-symboles/histoire/atlas-historique/conquete-romaine-du-nord-de-la-gaule-58-54-av-j-c"],
@@ -481,7 +503,7 @@ function japanArea(item) {
 
 const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
-  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod", "比利时": "belgiumPeriod",
+  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod", "比利时": "belgiumPeriod", "捷克": "czechPeriod",
 };
 
 function catalogPeriod(item) {

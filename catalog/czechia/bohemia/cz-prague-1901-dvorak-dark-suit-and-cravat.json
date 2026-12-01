@@ -1,0 +1,27 @@
+{
+  "id": "cz-prague-1901-dvorak-dark-suit-and-cravat",
+  "title": "1901 年布拉格德沃夏克的深色西装与宽花纹领巾",
+  "date": 1901,
+  "yearRange": [1901, 1901],
+  "when": "公元 1901 年（原照背面题记）",
+  "era": "近现代",
+  "country": "捷克",
+  "region": "欧洲",
+  "czechPeriod": "哈布斯堡王朝",
+  "czechRegion": "波希米亚",
+  "indexPlace": "今捷克 · 布拉格",
+  "place": "布拉格沃迪奇科娃街 47 号，扬·内波穆克·朗汉斯照相馆的拍摄地点。",
+  "group": ["男性", "年长者"],
+  "evidence": true,
+  "evidenceType": "历史照片原件，捷克国家博物馆捷克音乐博物馆 Sp 4/2023",
+  "material": "原照可见深色衣料与白衬衣；西装和领巾纤维未详",
+  "tags": ["历史照片", "西装", "马甲", "领巾", "城市服饰"],
+  "short": "约 60 岁的作曲家安东宁·德沃夏克身穿深色翻驳领西装与深色马甲，白衬衫的两个领尖夹住宽幅花纹领巾。",
+  "background": "捷克音乐博物馆保存了扬·内波穆克·朗汉斯拍摄的这张半侧身肖像原件。德沃夏克生于 1841 年，照片题记为 1901 年，为 20 世纪初布拉格摄影棚肖像中的年长男性着装留下一例。",
+  "caveat": "原件为头肩肖像，可确认可见服装的层次和相对明暗。复原图中的具体色泽、织物纤维、花纹细部和照片未显示的下缘剪裁为推定。",
+  "sources": [
+    ["捷克国家博物馆捷克音乐博物馆 · 德沃夏克原照，Sp 4/2023", "https://antonindvorak.nm.cz/en/photographs/detail/antonin-dvorak/171"],
+    ["捷克国家博物馆 · 德沃夏克生平时间线", "https://antonindvorak.nm.cz/en/info/timeline"]
+  ],
+  "reference": null
+}

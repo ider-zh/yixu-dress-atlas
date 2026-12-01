@@ -1,0 +1,47 @@
+{
+  "id": "cz-habruvka-byci-skala-glass-beads",
+  "title": "比奇斯卡拉洞穴的哈尔施塔特玻璃珠",
+  "date": -510,
+  "yearRange": [
+    -575,
+    -450
+  ],
+  "when": "约公元前 575–450 年（晚期哈尔施塔特文化）",
+  "era": "工业革命前",
+  "country": "捷克",
+  "region": "欧洲",
+  "czechPeriod": "史前时代",
+  "czechRegion": "摩拉维亚",
+  "indexPlace": "捷克 · 摩拉维亚 · 哈布鲁夫卡",
+  "place": "玻璃珠出自今哈布鲁夫卡（Habrůvka）附近、摩拉维亚喀斯特地区的比奇斯卡拉（Býčí skála）洞穴。",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古出土饰件 · 哈布鲁夫卡比奇斯卡拉洞穴",
+  "evidence": true,
+  "tags": [
+    "颈部饰件",
+    "玻璃珠",
+    "考古与馆藏证据"
+  ],
+  "material": "玻璃；同一遗址另出土费昂斯珠和琥珀珠",
+  "short": "洞穴出土近 4,500 颗玻璃与费昂斯珠。复原选取其中有同类考古依据的小型玻璃珠，示范它们串成颈饰时的尺度。",
+  "background": "洞穴保存有哈尔施塔特晚期墓葬和丰富随葬品。研究将这些珠饰与中欧精英的服饰、南北贸易以及长距离流通的玻璃工艺联系起来。",
+  "caveat": "复原中的珠色组合和串法、灰褐披衣、内衣及穿着者形象都是推定。洞穴发现来自不同堆积和墓葬，无法将这组珠子和画面中的穿着者一一对应。",
+  "sources": [
+    [
+      "捷克技术署研究库 · 比奇斯卡拉洞穴玻璃与费昂斯珠研究",
+      "https://starfos.tacr.cz/vysledky-vyzkumu/RIV%2F00216208%3A11210%2F25%3A10498479"
+    ],
+    [
+      "斯洛伐克科学院考古研究所 · Čižmář 等，摩拉维亚玻璃珠与比奇斯卡拉比较",
+      "https://archeol.sav.sk/files/SlA_2021_Supplementum_2.pdf#page=34"
+    ],
+    [
+      "IANSA · Honš 等，比奇斯卡拉墓葬考古调查",
+      "https://iansa.eu/papers/IANSA-2026-01-hons-doi.pdf#page=3"
+    ]
+  ],
+  "reference": null,
+  "caption": "原始资料和图版见下列出处。"
+}
