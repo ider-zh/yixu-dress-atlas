@@ -1,0 +1,43 @@
+{
+  "id": "hu-karos-conquest-period-mounted-belt",
+  "title": "卡罗什征服时期墓葬中的金属缀片腰带与皮腰囊",
+  "date": 940,
+  "yearRange": [
+    895,
+    960
+  ],
+  "when": "约公元 895–960 年（卡罗什墓地的使用期）",
+  "hungaryPeriod": "民族迁徙与征服时期",
+  "hungaryRegion": "北部",
+  "indexPlace": "匈牙利 · 博尔绍德-奥包乌伊-曾普伦州 · 卡罗什",
+  "place": "卡罗什—埃佩尔耶什塞格（Karos-Eperjesszög）第三墓地第 11 号墓，考古出土地。",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "随葬腰带零件、腰囊配件与位置记录 · Herman Ottó 博物馆年鉴 2021，图 15",
+  "material": "腰带和腰囊的金属饰件；皮革部分据穿着研究复原",
+  "tags": [
+    "腰带",
+    "腰囊",
+    "骑乘衣着",
+    "考古与馆藏证据"
+  ],
+  "short": "一排彼此留有间距的小块金属片缀在腰带上。研究者依墓内位置将便携腰囊复原在穿着者右侧，以细带系挂。",
+  "background": "第 III/11 号墓葬入葬者为约 38–45 岁的男性。随葬品多达 321 件，有些叠放或受扰动。研究团队重新核对考古图和墓内照片，借助实验考古辨认饰片、腰带和腰囊的相对连接方式。",
+  "caveat": "图以发表的穿戴复原图和考古记录为依据，保留腰带与腰囊的基本相对位置。外衣、帽、靴的形制与材质为研究者依据类比提出的方案，图中配色及饰片细部作了简化。",
+  "sources": [
+    [
+      "Türk 等 · 卡罗什征服时期墓地服饰史与考古材料新研究，48–49 页",
+      "https://arpad.abtk.hu/images/munkatarsak/a_karosi_honfoglalas_kori_temetok_visele-1.pdf#page=11"
+    ],
+    [
+      "Herman Ottó 博物馆年鉴 · 第 III/11 号墓腰带与腰囊的穿戴复原，图 15",
+      "https://arpad.abtk.hu/images/munkatarsak/a_karosi_honfoglalas_kori_temetok_visele-1.pdf#page=33"
+    ]
+  ],
+  "country": "匈牙利",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "reference": null
+}

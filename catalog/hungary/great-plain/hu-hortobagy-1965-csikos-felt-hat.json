@@ -1,0 +1,49 @@
+{
+  "id": "hu-hortobagy-1965-csikos-felt-hat",
+  "title": "1965 年霍尔托巴吉牧马人的宽檐毡帽与卷袖衫",
+  "date": 1965,
+  "yearRange": [
+    1965,
+    1965
+  ],
+  "when": "1965 年（档案照片断代）",
+  "country": "匈牙利",
+  "region": "欧洲",
+  "hungaryPeriod": "战后至今",
+  "hungaryRegion": "大平原",
+  "indexPlace": "匈牙利 · 大平原 · 霍尔托巴吉",
+  "place": "彩照拍于豪伊杜-比豪尔州霍尔托巴吉（Hortobágy）。",
+  "group": [
+    "男性",
+    "牧民"
+  ],
+  "era": "近现代",
+  "tags": [
+    "牧民服饰",
+    "毡帽",
+    "衬衫",
+    "劳动服"
+  ],
+  "evidence": true,
+  "evidenceType": "档案彩色照片 · Fortepan 129741",
+  "short": "男子戴偏向脑后的深色大檐帽，帽绳沿脸侧下垂。浅色开领扣衫卷袖至肘，肩头垂着粗编皮带状物。",
+  "background": "约热夫·胡尼奥迪（Hunyady József）捐赠的彩照在档案中标为牧马人（csikós）。霍尔托巴吉国家公园的服饰资料说明，帽、衬衣与宽松裤是当地牧民着装的组成部分。这张照片保存一位穿着者的上身搭配。",
+  "caveat": "档案彩照只及腰间，复原也保留上半身视角。布料纤维、帽绳结构及肩头编带细部为推定。",
+  "sources": [
+    [
+      "Fortepan · 档案影像 129741，捐赠者 Hunyady József",
+      "https://fortepan.hu/hu/photos/?id=129741"
+    ],
+    [
+      "霍尔托巴吉国家公园 · 传统放牧与牧者服饰",
+      "https://www.hnp.hu/en/szervezeti-egyseg/CONSERVATION/oldal/grazing-animal-husbandry-on-the-puszta-ii"
+    ],
+    [
+      "Fortepan · 署名与 CC BY-SA 3.0 授权",
+      "https://fortepan.hu/en/about-us/"
+    ]
+  ],
+  "reference": "images/hu-hortobagy-1965-csikos-felt-hat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "FORTEPAN / Hunyady József，档案号 129741，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。按原图比例转为 WebP，未裁切。"
+}

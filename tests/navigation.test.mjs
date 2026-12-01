@@ -914,3 +914,22 @@ test("Hungary's nine-stop chronology supports empty periods and combines region,
   assert(actual.evaluate(`getItems().every(item => hungaryRegionsOrder.includes(item.hungaryRegion) &&
     historicalStageRange("匈牙利", item.hungaryPeriod))`));
 });
+
+test("Hungary's catalog covers nine periods, four regions and multiple generations", () => {
+  const atlas = load("?view=time&country=匈牙利");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.hungaryPeriod)).size, 9);
+  for (const region of ["布达佩斯及中部", "多瑙河西部", "北部", "大平原"]) {
+    atlas.node("#hungary-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0);
+    assert(filtered.every(item => item.hungaryRegion === region));
+  }
+  for (const group of ["女性", "男性", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/hu-esterhazy-mid-1600s-coral-velvet-ensemble.webp");
+  const spinner = load("?view=time&country=匈牙利&hungaryRegion=北部&period=战后至今&who=年长者#hu-gagy-bator-1951-elder-spinner-apron");
+  assert.equal(spinner.node("#detail").open, true);
+});

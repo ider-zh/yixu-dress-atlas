@@ -1,0 +1,27 @@
+{
+  "id": "hu-esterhazy-mid-1600s-coral-velvet-ensemble",
+  "title": "17 世纪中叶埃斯特哈齐家藏珊瑚珠绣裙与系带胸衣",
+  "date": 1650,
+  "yearRange": [1640, 1660],
+  "when": "17 世纪中叶（馆方断代）",
+  "era": "工业革命前",
+  "country": "匈牙利",
+  "region": "欧洲",
+  "hungaryPeriod": "奥斯曼与哈布斯堡时期",
+  "hungaryRegion": "地点未详",
+  "indexPlace": "匈牙利 · 地点未详",
+  "place": "馆方记载使用意大利天鹅绒，在匈牙利裁缝和刺绣，具体制作地与最初穿用地未详。",
+  "group": ["女性"],
+  "evidence": true,
+  "evidenceType": "传世成衣 · 匈牙利应用艺术博物馆 52.2855.1–2",
+  "material": "天鹅绒，镀金银线刺绣，珊瑚珠",
+  "tags": ["贵族服饰", "长裙", "胸衣", "刺绣", "珊瑚珠"],
+  "short": "腰口抽褶的宽裙以大花簇与直茎郁金香相间，裙边有一列小郁金香。无袖胸衣的前后下缘呈尖 V 形，正面束带穿过缀珊瑚珠的花形扣眼。",
+  "background": "这套礼服体现匈牙利裁缝和刺绣工艺与进口天鹅绒的结合。家族传承曾将它分别归于奥尔绍娅·埃斯特哈齐和埃娃·特克伊，馆方未确定哪一位是最早穿着者。",
+  "caveat": "现存天鹅绒已经褪成灰绿色。复原参照馆方图版及匈牙利语展签呈现蓝色，具体色调、花饰细部和搭配衬衣为推定；衬衣按馆方展示的复原款式演示。",
+  "sources": [
+    ["匈牙利应用艺术博物馆 · 裙与胸衣，52.2855.1–2", "https://collections.imm.hu/gyujtemeny/szoknya-es-vallfuzo-valo-szinuleg-esterhazy-orsolya-ruhatarabol/1476"],
+    ["匈牙利应用艺术博物馆 · 埃斯特哈齐展览展签，第 21 项", "https://www.imm.hu/files/inlineattachments/Kiallitas/Esterhazy_targyfelirat.pdf#page=4"]
+  ],
+  "reference": null
+}

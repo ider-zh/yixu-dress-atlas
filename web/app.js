@@ -57,6 +57,7 @@ const coverIds = new Map([
   ["比利时", "be-bruges-1439-margareta-van-eyck-red-overgown"],
   ["捷克", "cz-bohemia-1643-hollar-peasant-fur-trimmed-cloak"],
   ["奥地利", "at-vienna-1770-maria-theresa-mourning"],
+  ["匈牙利", "hu-esterhazy-mid-1600s-coral-velvet-ensemble"],
 ]);
 const countryCovers = new Map();
 for (const item of historicalItems) {

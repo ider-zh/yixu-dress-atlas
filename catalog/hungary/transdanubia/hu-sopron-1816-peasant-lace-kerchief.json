@@ -1,0 +1,49 @@
+{
+  "id": "hu-sopron-1816-peasant-lace-kerchief",
+  "title": "19 世纪初肖普朗近郊农妇的花边头巾与深灰围裙",
+  "date": 1816,
+  "yearRange": [
+    1816,
+    1820
+  ],
+  "when": "约 1816–1820 年（图册版本年代）",
+  "era": "近现代",
+  "country": "匈牙利",
+  "region": "欧洲",
+  "hungaryPeriod": "哈布斯堡君主国",
+  "hungaryRegion": "多瑙河西部",
+  "indexPlace": "匈牙利 · 肖普朗近郊",
+  "place": "图题为肖普朗（德语 Ödenburg）周边，未标出具体村落。图册在维也纳出版。",
+  "group": [
+    "女性",
+    "农民"
+  ],
+  "evidenceType": "历史手工着色版画 · 比凯希·海因布赫尔服饰图册第 9 图",
+  "tags": [
+    "头巾",
+    "围裙",
+    "农妇",
+    "历史图画"
+  ],
+  "short": "第 9 图左侧妇女以浅色花边巾包头，并把边角绕过颈前。白衫的短袖在肘边收褶，红色胸前衣层在短胸衣内可见。深灰围裙覆盖带砖红下缘的裙子，下配黑靴。",
+  "background": "这张双人物服饰图以匈牙利文和德文题明「肖普朗近郊的农妇」。两位人物的头巾和围裙用法相近，裙缘配色有明显区别。",
+  "caveat": "复原图对应左侧人物。彩色区域来自手工着色版画，褶量、织物纤维及图中未见的衣背结构为推定。",
+  "sources": [
+    [
+      "布达佩斯民族志博物馆数字图书馆 · 比凯希·海因布赫尔服饰图册，馆录 1816（1820？）",
+      "https://www.neprajz.hu/en/gyujtemenyek/collection/digital-library.html"
+    ],
+    [
+      "布达佩斯民族志博物馆 · 数字图册，附件 0009，第 9 图",
+      "https://neprajz.hu/Digit_kepkonyvtar/B785_RB1391_Bikkessy.pdf"
+    ],
+    [
+      "Wikimedia Commons · 同图的公有领域版本",
+      "https://commons.wikimedia.org/wiki/File:Bikkessy_Heinbucher_Sopron_k%C3%B6rny%C3%A9ki_asszonyok.jpg"
+    ]
+  ],
+  "reference": "images/hu-sopron-1816-peasant-lace-kerchief-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "约瑟夫·比凯希·海因布赫尔，《肖普朗近郊的农妇》，服饰图册第 9 图。维基共享资源标记为公有领域（PDM 1.0）。采用其原有取景，等比缩小后转为 WebP。",
+  "evidence": true
+}

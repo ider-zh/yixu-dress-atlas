@@ -1,0 +1,48 @@
+{
+  "id": "hu-budapest-1959-checked-summer-dress",
+  "title": "1959 年布达佩斯成衣设计公司的蓝格夏裙",
+  "date": 1959,
+  "yearRange": [
+    1959,
+    1959
+  ],
+  "when": "1959 年（档案电影画格断代）",
+  "country": "匈牙利",
+  "region": "欧洲",
+  "hungaryPeriod": "战后至今",
+  "hungaryRegion": "布达佩斯及中部",
+  "indexPlace": "匈牙利 · 布达佩斯 · 第八区",
+  "place": "电影片段拍摄地为布达佩斯第八区约瑟夫环路（József körút）29 号。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "城市服饰",
+    "服装设计",
+    "连衣裙",
+    "格纹"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色电影画格 · Fortepan 174838",
+  "short": "画面左侧、紧挨衣架的女子着蓝色格纹连衣裙，宽肩带，胸前有横褶，腰线收紧，裙摆在膝下展开。短珠串与深蓝尖头浅口鞋配在一起。",
+  "background": "档案注明这些试穿的衣服来自成衣工业设计公司（Ruhaipari Tervező Vállalat）的夏季系列。画格出自《我的城市》（Az én városom），由拉斯洛·默尼奇（Mönich László）执导、阿尔帕德·萨博（Szabó Árpád）摄影。",
+  "caveat": "彩色画格可核对蓝色格纹和整体搭配。复原中的纤维、背面闭合结构、布面光泽和色泽细微变化为推定；画面为电影中的试衣场景。",
+  "sources": [
+    [
+      "Fortepan · 档案影像 174838，捐赠者 Szabó Gábor",
+      "https://fortepan.hu/hu/photos/?id=174838"
+    ],
+    [
+      "Fortepan · 成衣工业设计公司设计师，同一影片画格 174829",
+      "https://fortepan.hu/hu/photos/?id=174829"
+    ],
+    [
+      "Fortepan · 署名与 CC BY-SA 3.0 授权",
+      "https://fortepan.hu/en/about-us/"
+    ]
+  ],
+  "reference": "images/hu-budapest-1959-checked-summer-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "FORTEPAN / Szabó Gábor，档案号 174838，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。按原图比例转为 WebP，未裁切。"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "hu-labatlan-1960-striped-summer-dress",
+  "title": "1960 年拉巴特兰工业区照片中的细条纹夏裙",
+  "date": 1960,
+  "yearRange": [
+    1960,
+    1960
+  ],
+  "when": "1960 年（档案照片断代）",
+  "country": "匈牙利",
+  "region": "欧洲",
+  "hungaryPeriod": "战后至今",
+  "hungaryRegion": "多瑙河西部",
+  "indexPlace": "匈牙利 · 多瑙河西部 · 拉巴特兰",
+  "place": "档案记录拍摄地为科马罗姆-埃斯泰尔戈姆州拉巴特兰（Lábatlan）的钢筋混凝土构件厂。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "日常服饰",
+    "夏装",
+    "连衣裙",
+    "条纹"
+  ],
+  "evidence": true,
+  "evidenceType": "档案黑白照片 · Fortepan 217855",
+  "short": "女子在厂区一堵墙边站立，着浅色细竖条纹无袖裙，领口收窄，胸前有短纽扣门襟，下裙在腰线聚褶。",
+  "background": "拉斯洛·阿尔马希（Almássy László）捐赠给福特潘的照片把夏裙穿着者与工业设施同框。档案能够确认拍摄地点，未注明人物身份及与工厂的关系。",
+  "caveat": "原照是黑白、下摆出画。复原所用的浅灰棕颜色、面料、过膝下摆及背面剪裁均为推定。",
+  "sources": [
+    [
+      "Fortepan · 档案影像 217855，捐赠者 Almássy László",
+      "https://fortepan.hu/hu/photos/?id=217855"
+    ],
+    [
+      "Fortepan · 署名与 CC BY-SA 3.0 授权",
+      "https://fortepan.hu/en/about-us/"
+    ]
+  ],
+  "reference": "images/hu-labatlan-1960-striped-summer-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "FORTEPAN / Almássy László，档案号 217855，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。按原图比例转为 WebP，未裁切。"
+}
