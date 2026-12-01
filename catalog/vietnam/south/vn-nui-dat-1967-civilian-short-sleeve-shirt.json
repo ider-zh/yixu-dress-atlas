@@ -1,0 +1,28 @@
+{
+  "id": "vn-nui-dat-1967-civilian-short-sleeve-shirt",
+  "title": "1967 年努伊达特附近迁村档案里的男式短袖衬衫",
+  "date": 1967,
+  "yearRange": [1967, 1967],
+  "when": "1967 年 9 月（档案照片）",
+  "era": "近现代",
+  "country": "越南",
+  "region": "东亚与东南亚",
+  "vietnamPeriod": "独立、战争与分治",
+  "vietnamRegion": "南部",
+  "indexPlace": "越南 · 努伊达特附近",
+  "place": "档案记载为越南南部努伊达特（Núi Đất）基地北面村落重新安置期间的场景，照片的具体拍摄点未详。",
+  "group": ["男性"],
+  "evidence": true,
+  "evidenceType": "黑白照片 · 澳大利亚战争纪念馆 CAM/67/0828/VN",
+  "material": "照片可见浅色衬衫与深色裤料，织物纤维与颜色未定",
+  "tags": ["平民衣着", "短袖衬衫", "长裤", "黑白照片"],
+  "short": "画面中间偏左的男子穿浅色短袖翻领衬衫，敞开领口，前中有扣，衬衫下摆露于深色长裤之外。",
+  "background": "拜伦·坎贝尔在迁村期间拍下这名越南男子。档案说明他正在和翻译讨论迁居时能带走哪些物品。这张照片保留了战时平民的日常衣着。",
+  "caveat": "复原采用原照可见的翻领、开襟、袖长和衣裤深浅关系。面料、实际颜色、被遮挡的裤型和口袋细节为推定。画面下方未展示完整鞋履。",
+  "sources": [
+    ["澳大利亚战争纪念馆 · 坎贝尔照片，CAM/67/0828/VN", "https://www.awm.gov.au/collection/C313891"]
+  ],
+  "reference": "images/vn-nui-dat-1967-civilian-short-sleeve-shirt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "拜伦·查尔斯·坎贝尔摄，澳大利亚战争纪念馆 CAM/67/0828/VN，馆方标注版权期满（公有领域）。保留原图及档案标识，转为 WebP。复原参考中间偏左的浅衣男子。"
+}
