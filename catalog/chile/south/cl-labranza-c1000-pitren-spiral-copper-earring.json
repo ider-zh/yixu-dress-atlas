@@ -1,0 +1,43 @@
+{
+  "id": "cl-labranza-c1000-pitren-spiral-copper-earring",
+  "title": "拉夫兰萨皮特伦墓地的平螺旋铜耳饰",
+  "date": 1000,
+  "yearRange": [
+    825,
+    1210
+  ],
+  "when": "约公元 1000 年（墓地使用年代约 825–1210 年）",
+  "era": "工业革命前",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "安第斯区域文化与印加扩张",
+  "chileRegion": "南部与湖区",
+  "indexPlace": "智利 · 阿劳卡尼亚大区拉夫兰萨",
+  "place": "耳饰出土于今特木科一带拉夫兰萨的卡乌廷河谷 Villa JMC-1 墓地，属于皮特伦考古文化遗存。",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古佩饰实物 · Villa JMC-1，I 型铜耳饰",
+  "material": "发掘报告将 I 型归为锤制、拉细的天然铜丝，这一型以单根丝形成耳钩和下端平螺旋。实物绿斑与出土后观察到的铜蚀有关。",
+  "tags": [
+    "皮特伦",
+    "耳饰",
+    "铜工",
+    "阿劳卡尼亚"
+  ],
+  "short": "馆藏照片所示耳饰保留弧形钩段，下端卷为紧实的平螺旋。复原参考报告中同型件所见的圆钩轮廓。",
+  "background": "拉夫兰萨墓地抢救发掘发现九件铜耳饰。研究者按耳钩和下端造型分为平螺旋、铃形和素圆环三型。墓地另有少量交织的动物纤维，其中可能包括羊驼毛，并未保存本件耳饰对应的完整衣服。",
+  "caveat": "根据地区博物馆原照与发掘报告图 10 左侧的 I 型比较件，示意耳饰可能的佩戴方向与未腐蚀时的铜色。展示只聚焦单耳，下方织物仅为衬托。墓地年代依据同遗址其他可测样品，并非铜饰单件测年，原佩戴者性别和年龄不详。皮特伦属于智利南部地方考古序列。",
+  "sources": [
+    [
+      "阿劳卡尼亚地区博物馆 · 拉夫兰萨皮特伦铜耳饰组，第三张器物照片",
+      "https://www.museoregionalaraucania.gob.cl/galeria/aros-de-cobre-registro-unico-de-adornos-personales-en-pitren"
+    ],
+    [
+      "Mera 与 Munita · Villa JMC-1 考古报告，图 10 与表 7",
+      "https://www.boletin.scha.cl/index.php/boletin/article/download/660/623/2430#page=15"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}
