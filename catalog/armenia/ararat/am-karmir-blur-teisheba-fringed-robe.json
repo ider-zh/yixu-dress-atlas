@@ -1,0 +1,49 @@
+{
+  "id": "am-karmir-blur-teisheba-fringed-robe",
+  "title": "卡尔米尔布卢尔铜像上的格花流苏袍与有角头饰",
+  "date": -700,
+  "yearRange": [
+    -800,
+    -601
+  ],
+  "when": "约公元前 8–7 世纪（馆藏断代）",
+  "era": "工业革命前",
+  "country": "亚美尼亚",
+  "region": "南亚、西亚与高加索",
+  "armeniaPeriod": "乌拉尔图与古典诸王国",
+  "armeniaRegion": "埃里温与阿拉拉特平原",
+  "indexPlace": "亚美尼亚 · 埃里温卡尔米尔布卢尔",
+  "place": "铜像出土于今埃里温卡尔米尔布卢尔乌拉尔图城址泰舍巴伊尼。此地为出土地，衣料或铸造地未载。",
+  "group": [
+    "男性",
+    "神祇形象"
+  ],
+  "evidenceType": "考古铜雕 · 亚美尼亚历史博物馆 1740-1",
+  "material": "原件为青铜雕像。格中花心、袍缘流苏和头饰凸纹属于雕塑所呈现的表面特征。",
+  "tags": [
+    "乌拉尔图",
+    "流苏袍",
+    "披肩带",
+    "腰带",
+    "有角头饰"
+  ],
+  "short": "神祇像穿束腰长袍，馆方辨认格内花纹、垂穗和一条过肩流苏带。高冠具角饰，圆鼓形冠顶饰还有曲折纹及顶环。",
+  "background": "馆方将铜像认作乌拉尔图雷风神泰舍巴，说明角饰与牛的象征相关。大都会艺术博物馆展览提出，铜像或曾作军队旗标的一部分，顶环可能曾系彩带。",
+  "caveat": "这是神祇形象，服饰与头饰细节可能具有仪式含义。复原保留铜像所示头冠与顶环，长袍用近单色处理，织造、色彩、帽冠构造、鞋和被手遮挡的部分为推定。展示省略手中两件象征物。",
+  "sources": [
+    [
+      "亚美尼亚历史博物馆 · 泰舍巴铜像 1740-1 及服装说明",
+      "https://historymuseum.am/en/collections_type/statuette-of-god-teisheba/"
+    ],
+    [
+      "雅典卫城博物馆 · 铜像 1740/1 及尺寸",
+      "https://www.theacropolismuseum.gr/en/ancient-armenia/statuette-god-teisheba"
+    ],
+    [
+      "大都会艺术博物馆《Assyria to Iberia》· 展件 28 与顶环功能解释",
+      "https://libmma.contentdm.oclc.org/digital/api/collection/p16028coll12/id/18356/download#page=18"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}

@@ -1,0 +1,51 @@
+{
+  "id": "am-spitakavor-c1321-medallion-belt-and-robe",
+  "title": "斯皮塔卡沃尔供养人浮雕的圆饰腰带与叠袖长袍",
+  "date": 1321,
+  "yearRange": [
+    1318,
+    1322
+  ],
+  "when": "约 1321 年（按斯皮塔卡沃尔教堂的兴建与完工时间）",
+  "era": "工业革命前",
+  "country": "亚美尼亚",
+  "region": "南亚、西亚与高加索",
+  "armeniaPeriod": "基督教化与中世纪诸王国",
+  "armeniaRegion": "瓦约茨佐尔与休尼克南部",
+  "indexPlace": "亚美尼亚 · 瓦约茨佐尔州韦尔纳申附近",
+  "place": "浮雕原属今瓦约茨佐尔州斯皮塔卡沃尔白圣母教堂，现藏俄罗斯国立埃尔米塔日博物馆。袍服的具体制作地点未载。",
+  "group": [
+    "男性",
+    "贵族"
+  ],
+  "evidenceType": "建筑浮雕 · 俄罗斯国立埃尔米塔日博物馆 АР-619",
+  "material": "石刻可辨带上圆饰、袖下横线、襟缘斜线与袍摆衣褶；原装织物及腰带材料未见。",
+  "tags": [
+    "贵族",
+    "圆饰腰带",
+    "叠袖",
+    "长袍",
+    "供养人"
+  ],
+  "short": "浮雕右侧男子头戴圆箍帽饰，肩臂处有叠袖轮廓。袍上可见斜向襟线，腰间排列一列圆形带饰；下袍垂至近脚踝。",
+  "background": "该教堂由普罗希扬家族的埃阿奇始建，由儿子阿米尔·哈桑完成。研究者多把双人像整体识读为父子；袍服造型可与该修道院骑猎浮雕和同一时期其他贵族的雕像比对。",
+  "caveat": "以原件右侧的单个人物为复原对象。石面磨损处与正面以下的衣褶经简化，帽顶结构、衣袍层次和颜色、腰带圆饰安装及鞋履为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆《Armenia!》展览图录 · 斯皮塔卡沃尔浮雕及父子造像，第 35 号展品和图 35a",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Armenia_Art_Religion_and_Trade_in_the_Middle_Ages.pdf#page=109"
+    ],
+    [
+      "季格兰·格里戈良 · 瓦约茨佐尔贵族图像与供养人，图 9",
+      "https://arar.sci.am/Content/361231/41.pdf#page=19"
+    ],
+    [
+      "Wikimedia Commons · Netelo 拍摄的埃尔米塔日藏浮雕 АР-619（CC BY-SA 4.0）",
+      "https://commons.wikimedia.org/wiki/File:Hermitage_hall_063_-_04.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/am-spitakavor-c1321-medallion-belt-and-robe-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Netelo 摄，埃尔米塔日博物馆 АР-619，Wikimedia Commons，CC BY-SA 4.0。完整图像缩放并转成 WebP，转码文件沿用同一许可；复原取右侧人物。"
+}
