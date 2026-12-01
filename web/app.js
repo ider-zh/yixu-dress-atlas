@@ -69,6 +69,7 @@ const coverIds = new Map([
   ["越南", "vn-hue-c1920-guimet-long-bao"],
   ["泰国", "th-ayutthaya-1686-kosa-pan-lomphok"],
   ["罗马尼亚", "ro-horezu-c1700-marica-gold-caftan"],
+  ["瑞士", "ch-schwyz-c1905-jungferntracht"],
 ]);
 const countryCovers = new Map();
 for (const item of historicalItems) {
