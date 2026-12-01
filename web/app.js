@@ -97,7 +97,7 @@ const coverIds = new Map([
   ["亚美尼亚", "am-gyumri-1897-chained-forehead-ornament"],
   ["智利", "cl-valdivia-c1870-mapuche-woman-wrapped-mantle"],
   ["摩洛哥", "mo-maasuda-keswa-el-kbira"],
-  ["加纳", "ghana-terunesh-blue-kabba"],
+  ["加纳", "gh-asante-1817-adinkra"],
   ["埃塞俄比亚", "ethiopia-terunesh-blue-kabba"],
   ["尼泊尔", "np-rara-1975-coin-necklace-and-waist-wrap"],
 ]);

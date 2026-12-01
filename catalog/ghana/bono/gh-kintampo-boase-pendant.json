@@ -1,0 +1,44 @@
+{
+  "id": "gh-kintampo-boase-pendant",
+  "title": "博阿塞遗址 B6B 晚期的穿孔石坠",
+  "date": -1510,
+  "yearRange": [
+    -1609,
+    -1428
+  ],
+  "when": "约公元前 1609–1428 年（相关地层测年）",
+  "country": "加纳",
+  "region": "非洲",
+  "indexPlace": "加纳 · 博阿塞岩棚",
+  "place": "博阿塞岩棚 B6B 晚期堆积（出土地），属今加纳中部的金坦波文化遗址群。",
+  "group": [
+    "未限定"
+  ],
+  "ghanaPeriod": "史前聚落与早期工艺",
+  "ghanaRegion": "博诺与中西部内陆",
+  "era": "工业革命前",
+  "tags": [
+    "考古实物图版"
+  ],
+  "evidence": true,
+  "evidenceType": "考古实物图版",
+  "material": "石材；颜色和系绳材料未确定",
+  "short": "发掘图版记录一件细长、圆端的石坠，一端靠近顶部有孔。正面与侧面的绘图显示坠体较薄并略收尖。",
+  "background": "金坦波遗址出土了石珠、石环与吊饰，记录早期聚落加工佩饰的实例。所引年代来自同晚期单元的相关样本。",
+  "caveat": "测年用于指示出土地层，石坠本身未经直接测年。复原的色泽、细绳、佩戴位置和背景衣物用于示意。",
+  "sources": [
+    [
+      "Derek J. Watson · 金坦波工艺，图 2、表 2，B6B LP",
+      "https://doi.org/10.1080/0067270X.2010.491361"
+    ],
+    [
+      "Derek J. Watson · 图 2 器物线图",
+      "https://www.academia.edu/figures/13421123/figure-2-elements-of-kintampo-tradition-material-culture"
+    ],
+    [
+      "加纳大学考古博物馆 · Kintampo Culture Complex",
+      "https://ugarchmuseum.com/kintampo-cc/"
+    ]
+  ],
+  "reference": null
+}

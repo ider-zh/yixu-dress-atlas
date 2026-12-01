@@ -1853,3 +1853,27 @@ test("Morocco retains its complete chronology and combines region, period and po
   assert.equal(link.node("#morocco-region-filter").hidden, true);
   assert.equal(link.writtenUrl().searchParams.has("moroccoRegion"), false);
 });
+
+test("Ghana connects seven periods and seven regional groups to population and detail filters", () => {
+  const atlas = load("?view=time&country=加纳");
+  assert.equal(atlas.node("#heading").textContent, "加纳服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stop => !stop.disabled));
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.ghanaRegion)).size, 8);
+  for (const group of ["女性", "男性", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const filters = new URLSearchParams({
+    view: "time", country: "加纳", ghanaRegion: "沃尔特地区",
+    period: "阿散蒂兴起与沿海诸邦", who: "儿童",
+  });
+  const child = load(`?${filters}#gh-ewe-child-1860s`);
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#ghana-region").value, filters.get("ghanaRegion"));
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["gh-ewe-child-1860s"]);
+  child.evaluate('setCountry("摩洛哥")');
+  assert.equal(child.node("#ghana-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("ghanaRegion"), false);
+});
