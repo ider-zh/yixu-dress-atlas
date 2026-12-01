@@ -24,6 +24,7 @@
 | `francePeriod`、`franceRegion` | 法国历史分期与今欧洲本土的地理索引。条目应区分制作、出土、使用和绘画场景，馆方仅注明法国时用「地点未详」。 |
 | `indonesiaPeriod`、`indonesiaRegion` | 印度尼西亚历史分期与今岛屿或群岛索引。具体制作、发现、使用、人物或影像地点见 `place`。 |
 | `iranPeriod`、`iranRegion` | 伊朗历史分期与今地理索引。古代政权跨今边界，图录标明出土、制作、穿用或档案所指地点。 |
+| `finlandPeriod`、`finlandRegion` | 芬兰历史分期与今地区索引。交叠时期保留史料本身的断代，萨米个案区分社群、制作与拍摄地点。 |
 | `cambodiaPeriod`、`cambodiaRegion` | 柬埔寨历史分期与今地区索引。古代艺术条目区分出土地、风格归属和现藏地，历史照片注明场景或人物来源。 |
 | `peruPeriod`、`peruRegion` | 秘鲁历史分期与今地理索引。明确区分文化归属、制作地、出土地和图像场景，无法落实的地点用「地点未详」。 |
 | `norwayPeriod`、`norwayRegion` | 挪威历史分期与今郡级地理索引。萨米服饰按史料明确的社群及地点收录，区分出土、制作及拍摄地点。 |
