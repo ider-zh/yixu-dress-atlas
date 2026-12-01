@@ -1,0 +1,37 @@
+{
+  "id": "gt-livingston-qeqchi-huipil",
+  "country": "危地马拉",
+  "region": "美洲",
+  "guatemalaRegion": "东部与加勒比海岸",
+  "guatemalaPeriod": "自由改革与近代国家",
+  "title": "利文斯顿科罗索溪的克克奇棉质绣花筒衣",
+  "date": 1928,
+  "yearRange": [
+    1928,
+    1928
+  ],
+  "when": "1928 年采集",
+  "era": "近现代",
+  "indexPlace": "危地马拉 · 利文斯顿",
+  "place": "伊萨瓦尔省利文斯顿市镇科通的科罗索溪（采集地点）。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "tags": [
+    "馆藏实物"
+  ],
+  "material": "棉纱与刺绣线，织造并刺绣",
+  "short": "宽幅乳白衣身大部分留白，方领和宽短袖边集中分布深色卷曲纹样，其间点缀小块彩色绣纹。",
+  "background": "史密森尼美国印第安人国家博物馆 16/1243，编目为克克奇玛雅女性的筒衣（huipil）。",
+  "caveat": "1928 年是采集年份。复原采用浅色内衣与深色围裙作搭配示意，原穿着者和搭配细节未载。",
+  "sources": [
+    [
+      "史密森尼美国印第安人国家博物馆 · 16/1243",
+      "https://americanindian.si.edu/collections-search/object/NMAI_172920"
+    ]
+  ],
+  "reference": null
+}

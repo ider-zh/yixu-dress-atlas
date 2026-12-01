@@ -1,0 +1,37 @@
+{
+  "id": "gt-coban-qeqchi-huipil",
+  "country": "危地马拉",
+  "region": "美洲",
+  "guatemalaRegion": "韦拉帕斯与北部山地",
+  "guatemalaPeriod": "自由改革与近代国家",
+  "title": "科万克克奇筒衣的白色凸点与方领绣边",
+  "date": 1928,
+  "yearRange": [
+    1928,
+    1928
+  ],
+  "when": "1928 年采集",
+  "era": "近现代",
+  "indexPlace": "危地马拉 · 科万",
+  "place": "馆方归属地为上韦拉帕斯省科万；馆方记载采集者可能在危地马拉城入手。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "tags": [
+    "馆藏实物"
+  ],
+  "material": "棉纱、刺绣线，织造并刺绣",
+  "short": "方领及两端袖口装饰有窄条彩色几何纹和深色曲线，白色衣面可见均匀散布的同色点纹。",
+  "background": "史密森尼藏 16/512 归为克克奇玛雅筒衣。与同年采集的科罗索溪筒衣并看，领缘与衣身装饰的位置和密度可见差异。",
+  "caveat": "1928 年是采集年份，织造时间和原有下装未详。内衣和裙装用于展示衣长及穿着轮廓。",
+  "sources": [
+    [
+      "史密森尼美国印第安人国家博物馆 · 科万筒衣 16/512",
+      "https://americanindian.si.edu/collections-search/object/NMAI_172050"
+    ]
+  ],
+  "reference": null
+}

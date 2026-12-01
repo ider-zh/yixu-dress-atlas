@@ -1,0 +1,37 @@
+{
+  "id": "gt-todos-santos-pants",
+  "country": "危地马拉",
+  "region": "美洲",
+  "guatemalaRegion": "西部高地",
+  "guatemalaPeriod": "革命、国内武装冲突与和平进程",
+  "title": "托多斯桑托斯库丘马坦马姆男性的红底竖纹长裤",
+  "date": 1975,
+  "yearRange": [
+    1970,
+    1979
+  ],
+  "when": "1970–1979 年（馆藏断代）",
+  "era": "近现代",
+  "indexPlace": "危地马拉 · 托多斯桑托斯库丘马坦",
+  "place": "韦韦特南戈省托多斯桑托斯库丘马坦，为博物馆所列地点。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "tags": [
+    "馆藏实物"
+  ],
+  "material": "染色棉布，织造并手缝",
+  "short": "长裤为红底，裤腿有白、灰绿与暖黄色细竖条。开口翻折处可看到若干条纹沿布边转向。",
+  "background": "伊利诺伊大学斯珀洛克博物馆藏 2011.05.0340，将其登记为马姆玛雅男性长裤。",
+  "caveat": "裤腰开口在平铺图上可见，着身如何系扣未有说明。复原的帽、上装、鞋履及上下装配色用于突出红条纹长裤。",
+  "sources": [
+    [
+      "斯珀洛克博物馆 · Man’s Pants，2011.05.0340",
+      "https://www.spurlock.illinois.edu/collections/search-collection/details.php?a=2011.05.0340"
+    ]
+  ],
+  "reference": null
+}

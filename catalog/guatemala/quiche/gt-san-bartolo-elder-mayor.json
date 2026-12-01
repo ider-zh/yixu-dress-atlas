@@ -1,0 +1,42 @@
+{
+  "id": "gt-san-bartolo-elder-mayor",
+  "country": "危地马拉",
+  "region": "美洲",
+  "guatemalaRegion": "基切与西北部高地",
+  "guatemalaPeriod": "独立、联邦与早期共和国",
+  "title": "圣巴托洛基切长者市长的宽檐帽、头巾与深披衣",
+  "date": 1870,
+  "yearRange": [
+    1860,
+    1880
+  ],
+  "when": "约 1860–1880 年（整组相册档案断代）",
+  "era": "近现代",
+  "indexPlace": "危地马拉 · 圣巴托洛（旧档称呼）",
+  "place": "档案题作基切的圣巴托洛，可能是今圣巴托洛梅－霍科特南戈；身份地与实际拍摄地有别。",
+  "group": [
+    "男性",
+    "年长者",
+    "礼仪"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "tags": [
+    "历史档案照片"
+  ],
+  "material": "单色档案中的织物，纤维和原色未详",
+  "short": "长者端坐，宽浅帽檐下露出细纹头巾，深色流苏披衣罩在浅色宽袖上衣外，双手附近可见权杖。",
+  "background": "史密森尼国家人类学档案馆收录于埃米利奥·埃尔布鲁赫尔的危地马拉相册，原题记称人物为市长。1872 年行政区划文献在基切列有圣巴托洛－霍科特南戈。",
+  "caveat": "档案只给相册年代范围，跨越两个时间段。索引采用范围中点；复原为单色档案的近似着色，布料和帽材不能从照片确定。",
+  "sources": [
+    [
+      "史密森尼国家人类学档案馆 · San Bartolo 长者市长，NAA 04390700",
+      "https://www.si.edu/object/archives/components/sova-naa-photolot-175-ref27"
+    ],
+    [
+      "危地马拉圣卡洛斯大学 · 1872 年行政区划引文，PDF 第 29 页",
+      "https://biblioteca.usac.edu.gt/EPS/07/07_9627.pdf#page=29"
+    ]
+  ],
+  "reference": null
+}

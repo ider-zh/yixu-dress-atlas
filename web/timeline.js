@@ -649,7 +649,7 @@ const chronologySources = {
     ["大都会艺术博物馆 · 玛雅地区早期年代", "https://www.metmuseum.org/toah/ht/04/caa.html"],
     ["联合国教科文组织 · 蒂卡尔国家公园与古典低地", "https://whc.unesco.org/en/list/64/"],
     ["危地马拉政府提交联合国 · 历史分期", "https://digitallibrary.un.org/record/626082/files/CEDAW_C_GUA_1-2-ES.pdf#page=8"],
-    ["联合国 Peacemaker · 1996 年最终和平协议", "https://www.un.org/en/yearbook/un-and-guatemala-peace-process"],
+    ["联合国 Peacemaker · 1996 年最终和平协议", "https://peacemaker.un.org/sites/default/files/document/files/2024/05/gt961229agreementonfirmandlastingpeace.pdf#page=6"],
   ],
   "埃塞俄比亚": [
     ["联合国教科文组织 · 阿克苏姆", "https://whc.unesco.org/en/list/15/"],

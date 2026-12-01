@@ -1,0 +1,38 @@
+{
+  "id": "gt-chichi-cofradia",
+  "country": "危地马拉",
+  "region": "美洲",
+  "guatemalaRegion": "基切与西北部高地",
+  "guatemalaPeriod": "革命、国内武装冲突与和平进程",
+  "title": "奇奇卡斯特南戈男性宗教兄弟会的绣花短外套",
+  "date": 1970,
+  "yearRange": [
+    1960,
+    1980
+  ],
+  "when": "约 1960–1980 年（馆方断代）",
+  "era": "近现代",
+  "indexPlace": "危地马拉 · 奇奇卡斯特南戈",
+  "place": "基切省圣托马斯奇奇卡斯特南戈（馆方所列地点，亦是采集者购得该物的市镇）。",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "tags": [
+    "馆藏实物"
+  ],
+  "material": "毛织物、棉布、棉纱与刺绣线",
+  "short": "黑底短外套带低立领和红色滚边，左右胸各绣花枝和红色旋纹，袖口及下摆见蓝色紧密线纹，衣边垂有彩穗。",
+  "background": "史密森尼美国印第安人国家博物馆 27/407 将这件衣服登记为基切玛雅男性兄弟会外套。采集者约于 1980 年在当地集市购入。",
+  "caveat": "藏品没有随附穿着者的全身组合。复原以素色内搭和长裤呈现外套，具体场合、搭配和装饰背面以馆藏为准。",
+  "sources": [
+    [
+      "史密森尼美国印第安人国家博物馆 · 兄弟会外套 27/407",
+      "https://americanindian.si.edu/collections-search/object/ark:/65665/ws6be4c8078df2d436d93b5c0cdcff88e9f"
+    ]
+  ],
+  "reference": null
+}

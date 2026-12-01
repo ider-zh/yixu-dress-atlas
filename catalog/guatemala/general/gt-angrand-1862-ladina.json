@@ -1,0 +1,42 @@
+{
+  "id": "gt-angrand-1862-ladina",
+  "country": "危地马拉",
+  "region": "美洲",
+  "guatemalaRegion": "地点未详",
+  "guatemalaPeriod": "独立、联邦与早期共和国",
+  "title": "昂格朗笔下拉迪诺女佣的浅色披巾与褶裙",
+  "date": 1862,
+  "yearRange": [
+    1862,
+    1862
+  ],
+  "when": "1862 年（水彩署年）",
+  "era": "近现代",
+  "indexPlace": "危地马拉 · 画中城镇未详",
+  "place": "画题提到广场，所据图版未注明城镇。",
+  "group": [
+    "女性",
+    "成人",
+    "日常"
+  ],
+  "evidence": true,
+  "evidenceType": "历史水彩",
+  "tags": [
+    "历史水彩"
+  ],
+  "material": "纸本水彩所示披巾和长裙，纤维未详",
+  "short": "中间背对观者的女子用手扶住顶在头上的火盆，宽披巾斜落在肩背，浅色长裙从腰下呈多道褶，画中双脚赤裸。",
+  "background": "图题称她为拉迪诺女佣。画上另两人也戴或披浅色织物，携带物品与裙褶各有不同。",
+  "caveat": "复原取图版 LXVI 正中人物，沿用浅淡画调。裙腰、披巾固定方式及火盆材质为推定。",
+  "sources": [
+    [
+      "《La Hora》· 昂格朗图版 LXVI、第 42 叶",
+      "https://lahora.gt/secciones-para-ti/cultura/wpcomvip/2018/01/02/vida-e-indumentaria-la-guatemala-del-siglo-xix-2/"
+    ],
+    [
+      "法国国家图书馆藏图 · 原文附图",
+      "https://lahora.gt/wp-content/uploads/sites/5/2018/01/CUL19_1B.jpg"
+    ]
+  ],
+  "reference": null
+}
