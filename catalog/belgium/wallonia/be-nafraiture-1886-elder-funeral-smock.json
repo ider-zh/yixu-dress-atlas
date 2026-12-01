@@ -1,0 +1,45 @@
+{
+  "id": "be-nafraiture-1886-elder-funeral-smock",
+  "title": "1886 年纳弗雷蒂尔丧宴画中的长者罩衫",
+  "date": 1886,
+  "yearRange": [
+    1886,
+    1886
+  ],
+  "when": "公元 1886 年（画家署年）",
+  "belgiumPeriod": "比利时王国早期",
+  "indexPlace": "比利时 · 瓦隆 · 纳弗雷蒂尔",
+  "place": "纳弗雷蒂尔，今那慕尔省弗雷斯叙瑟穆瓦（馆方图绘地点索引）；现藏根特",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "evidenceType": "历史油画，根特美术馆 1886-D",
+  "material": "画面所见略有光泽的深蓝黑色布料；纤维未详",
+  "tags": [
+    "历史图画",
+    "民族服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "画面最左前景、合掌的长者穿深蓝黑色宽松长袖罩衫，肩袖处出现多道反光褶，衣领靠近颈部。画中他的身躯以侧姿呈现。",
+  "background": "莱昂·弗雷德里克的《丧宴》绘画将乡民安排在长桌两边。根特美术馆将场景与阿登纳弗雷蒂尔关联，并指出左前方合掌者的姿态取法十五世纪祭坛画。服饰观察仅采用这位长者在画中的可见部分。",
+  "caveat": "绘画具有宗教构图与写实手法，不能据此断定所有当地长者的丧服。罩衫的下摆长度、裤鞋、隐藏衣片及布料成分均为复原推定。",
+  "sources": [
+    [
+      "根特美术馆 · Léon Frédéric，《Le Repas de funérailles》，1886，1886-D",
+      "https://www.mskgent.be/fr/collection/1886-d"
+    ],
+    [
+      "根特美术馆 · 1886-D 数字图像目录与权利声明",
+      "https://imagehub.mskgent.be/iiif/3/256/manifest.json"
+    ]
+  ],
+  "reference": "images/be-nafraiture-1886-elder-funeral-smock-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "莱昂·弗雷德里克《丧宴》，根特美术馆 1886-D。馆方图像标为公有领域（Public Domain Mark 1.0）；此处为整图转 WebP。观察对象为最左前景合掌长者。",
+  "country": "比利时",
+  "region": "欧洲",
+  "belgiumRegion": "瓦隆地区",
+  "evidence": true,
+  "era": "近现代"
+}

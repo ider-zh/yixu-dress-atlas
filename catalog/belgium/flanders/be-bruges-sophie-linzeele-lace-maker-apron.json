@@ -1,0 +1,28 @@
+{
+  "id": "be-bruges-sophie-linzeele-lace-maker-apron",
+  "title": "布鲁日年长蕾丝工索菲·林泽勒的帽、领巾与浅围裙",
+  "date": 1905,
+  "yearRange": [1900, 1910],
+  "when": "约公元 1900–1910 年（同组明信片的编年）",
+  "era": "近现代",
+  "country": "比利时",
+  "region": "欧洲",
+  "belgiumPeriod": "比利时王国早期",
+  "belgiumRegion": "弗拉芒地区",
+  "indexPlace": "比利时 · 弗拉芒地区 · 布鲁日",
+  "place": "布鲁日贝居安会院（明信片所示地点）",
+  "group": ["女性", "年长者"],
+  "evidence": true,
+  "evidenceType": "同一具名穿着者的历史明信片，以鲁汶大学 KADOC 刊载的室外坐姿为准；布鲁日市档案 FO_A5130 为另一张肖像",
+  "material": "帽缘可见蕾丝状结构；其余织物的纤维未定",
+  "tags": ["历史照片", "围裹", "头饰", "劳动服饰", "城市服饰"],
+  "short": "坐姿索菲戴浅色蕾丝帽，颈口覆浅色领巾。深色花纹上衣与覆到近脚踝的浅围裙相衬，蕾丝线枕搁在膝上。",
+  "background": "索菲·林泽勒（1822–1915）住在布鲁日贝居安会院，以编结蕾丝维生。20 世纪初旅游明信片多次为她拍照，多数明信片约出自 1900 至 1910 年。她在这段时间约八十岁。她是住在院内的平民，并非贝居安团体成员。",
+  "caveat": "复原根据室外坐姿明信片可见的形状和明暗关系。旧图为单色，复原色调、花纹细部、鞋履和被围裙遮住的裙装层次为推定；画面呈现服装结构，未按照片复刻本人容貌。",
+  "sources": [
+    ["鲁汶大学宗教文化社会文献与研究中心 · Kristien Suenens，《Een vergeten beroemdheid》，2024年第1期，第5页室外坐姿明信片", "https://kadoc.kuleuven.be/koorts/nummers/downloads/koorts-2024-01.pdf#page=6"],
+    ["鲁汶大学 KADOC · 传记与明信片断代", "https://kadoc.kuleuven.be/koorts/artikels/2024/24_01_02"],
+    ["布鲁日市档案馆 · 同一穿着者的另一张明信片 FO_A5130", "https://erfgoedbrugge.be/p/FO_A5130"]
+  ],
+  "reference": null
+}
