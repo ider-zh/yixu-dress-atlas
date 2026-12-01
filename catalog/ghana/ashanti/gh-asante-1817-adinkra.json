@@ -1,0 +1,40 @@
+{
+  "id": "gh-asante-1817-adinkra",
+  "title": "库马西 1817 年采集的阿丁克拉印花披布",
+  "date": 1817,
+  "yearRange": [
+    1817,
+    1817
+  ],
+  "when": "1817 年采集",
+  "country": "加纳",
+  "region": "非洲",
+  "indexPlace": "加纳 · 库马西",
+  "place": "库马西为采集地；原作登记为阿散蒂／达贡巴，具体制作地点未知。",
+  "group": [
+    "未限定"
+  ],
+  "ghanaPeriod": "阿散蒂兴起与沿海诸邦",
+  "ghanaRegion": "阿散蒂与森林内陆",
+  "era": "近现代",
+  "tags": [
+    "馆藏织物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏织物",
+  "material": "棉布、印墨",
+  "short": "浅棕底的大幅棉布分出格区，内填不同的密排印花。格间有并行界线，窄织幅拼接为整张披布。",
+  "background": "大英博物馆 Af1818,1114.23 由博迪奇使团在库马西带回。相关研究指出织物与多个社群的工艺联系。",
+  "caveat": "1817 年是采集的可确认年份。复原用单肩披布示意大幅织物在人体上的尺度，首位穿者和具体披法未载。",
+  "sources": [
+    [
+      "British Art Studies · 阿丁克拉全图，图 4，Af1818,1114.23",
+      "https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/#aanagnost-fig04"
+    ],
+    [
+      "密歇根大学 · Allison Martino，阿丁克拉历史研究",
+      "https://deepblue.lib.umich.edu/bitstream/2027.42/144188/1/allimart_1.pdf"
+    ]
+  ],
+  "reference": null
+}

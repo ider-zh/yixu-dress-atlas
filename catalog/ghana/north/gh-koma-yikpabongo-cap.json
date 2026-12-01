@@ -1,0 +1,40 @@
+{
+  "id": "gh-koma-yikpabongo-cap",
+  "title": "伊克帕邦戈陶首上的贴头凸纹帽",
+  "date": 600,
+  "yearRange": [
+    535,
+    652
+  ],
+  "when": "约公元 535–652 年（展览所载关联测年）",
+  "country": "加纳",
+  "region": "非洲",
+  "indexPlace": "加纳 · 伊克帕邦戈",
+  "place": "加纳北部科马地区伊克帕邦戈，陶首出土地。",
+  "group": [
+    "未限定"
+  ],
+  "ghanaPeriod": "史前聚落与早期工艺",
+  "ghanaRegion": "北部草原",
+  "era": "工业革命前",
+  "tags": [
+    "考古出土雕塑"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土雕塑",
+  "material": "陶像所示帽形，原面料未知",
+  "short": "陶首顶部有贴头圆帽形，表面有密集凸点，顶端露出短钮，帽沿横过额部。",
+  "background": "曼彻斯特博物馆的科马陶塑展图录分件登记这件出土陶首，编号 YK08-A9/B9-L7。",
+  "caveat": "帽子的打结表面取自陶像，馆方也提出可能为兽皮。颜色、纤维、人物身份和其余衣着均为示意。",
+  "sources": [
+    [
+      "曼彻斯特博物馆 · Fragmentary Ancestors，图录印页 29，YK08-A9/B9-L7",
+      "https://www.researchgate.net/profile/Malik-Saako-Mahmoud-2/publication/371012805_Fragmentary_Ancestors_Figurines_from_Koma_Land_Ghana/links/646f34c56a0082273faded89/Fragmentary-Ancestors-Figurines-from-Koma-Land-Ghana.pdf#page=31"
+    ],
+    [
+      "加纳大学 · 科马考古遗址研究",
+      "https://ugspace.ug.edu.gh/items/c592f7c2-448f-4cae-92af-16e24867e66d"
+    ]
+  ],
+  "reference": null
+}

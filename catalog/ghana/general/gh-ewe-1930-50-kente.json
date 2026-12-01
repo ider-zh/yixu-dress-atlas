@@ -1,0 +1,38 @@
+{
+  "id": "gh-ewe-1930-50-kente",
+  "title": "埃维织匠的动物与器物纹肯特披布",
+  "date": 1940,
+  "yearRange": [
+    1930,
+    1950
+  ],
+  "when": "约 1930–1950 年",
+  "country": "加纳",
+  "region": "非洲",
+  "indexPlace": "加纳 · 具体地点未详",
+  "place": "大都会艺术博物馆归属为加纳埃维工艺，未列制作城镇。",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "ghanaPeriod": "黄金海岸殖民时期",
+  "ghanaRegion": "地点未详",
+  "era": "近现代",
+  "tags": [
+    "馆藏织物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏织物",
+  "material": "棉、丝、染料",
+  "short": "大布由 24 条窄幅织物并缝，色块和细纹重复穿插。馆方辨认出鱼、象、凳子和相机等图案。",
+  "background": "馆藏 2010.555 保留埃维织匠的一件宽幅男性披布。馆方介绍该类衣物在节庆与仪式中常披绕于身上。",
+  "caveat": "复原用一种单肩披绕方式展示窄幅拼接与色块密度。小图案与折叠顺序不能逐一复刻。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Man’s kente，2010.555",
+      "https://www.metmuseum.org/art/collection/search/320677"
+    ]
+  ],
+  "reference": null
+}

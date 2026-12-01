@@ -1,0 +1,43 @@
+{
+  "id": "gh-elmina-1602-fort-woman",
+  "title": "埃尔米纳堡女性的头巾与长披衣",
+  "date": 1602,
+  "yearRange": [
+    1602,
+    1617
+  ],
+  "when": "1602 年初版所记（据 1617 年版数字扫描）",
+  "country": "加纳",
+  "region": "非洲",
+  "indexPlace": "加纳 · 埃尔米纳",
+  "place": "今加纳中部海岸埃尔米纳堡（画中 A 人物的居住地）。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "ghanaPeriod": "大西洋贸易与区域诸王国",
+  "ghanaRegion": "中部海岸",
+  "era": "工业革命前",
+  "tags": [
+    "旅行版画"
+  ],
+  "evidence": true,
+  "evidenceType": "旅行版画",
+  "material": "画中织物，纤维和颜色未详",
+  "short": "图中左侧的 A 人物以浅色布包头，肩肘遮以宽松披层，长衣下摆另见一层布。",
+  "background": "版画出自彼得·德·马雷斯在 1602 年出版的黄金海岸记述。版上 A 指当时住在埃尔米纳堡的葡裔女性。",
+  "caveat": "插图由欧洲出版物整理呈现。只取 A 的轮廓，衣片接缝、鞋质和色泽无法凭线刻确认。",
+  "sources": [
+    [
+      "埃默里大学 Pitts Theology Library · How the Women Comport Themselves and How They Dress",
+      "https://dia.pitts.emory.edu/image_details.cfm?ID=125997"
+    ],
+    [
+      "Regula Iselin · 德·马雷斯铜版作为史料的评估",
+      "https://www.africabib.org/rec.php?RID=152017593"
+    ]
+  ],
+  "reference": "images/gh-elmina-1602-fort-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "埃默里大学 Pitts Theology Library 公有领域数字图，1617 年版。裁取画页左侧 A 人物并转为 WebP。"
+}

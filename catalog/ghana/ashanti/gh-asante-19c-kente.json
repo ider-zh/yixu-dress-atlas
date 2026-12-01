@@ -1,0 +1,40 @@
+{
+  "id": "gh-asante-19c-kente",
+  "title": "库马西阿散蒂男子的绿褐窄幅肯特披布",
+  "date": 1850,
+  "yearRange": [
+    1801,
+    1900
+  ],
+  "when": "19 世纪（大都会艺术博物馆）",
+  "country": "加纳",
+  "region": "非洲",
+  "indexPlace": "加纳 · 库马西",
+  "place": "加纳库马西（大都会艺术博物馆的地域归属）。",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "ghanaPeriod": "阿散蒂兴起与沿海诸邦",
+  "ghanaRegion": "阿散蒂与森林内陆",
+  "era": "近现代",
+  "tags": [
+    "馆藏织物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏织物",
+  "material": "棉、丝",
+  "short": "以窄幅织片缝成大布，其正面多见绿褐小条纹块，外缘叠有红色和多色细条纹。馆方以单肩披绕展示此件。",
+  "background": "大都会艺术博物馆藏 1972.56.1。馆方说明肯特披布以窄幅布条拼成，布面颜色和布局因织造方案而异。",
+  "caveat": "馆方断代跨越时间线两个阶段，按区间中间年索引。复原按该馆陈列示意单肩披法，素色内搭与鞋履为示意。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Man’s kente，1972.56.1",
+      "https://www.metmuseum.org/art/collection/search/85576"
+    ]
+  ],
+  "reference": "images/gh-asante-19c-kente-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆藏 1972.56.1，馆方标注 Public Domain。展示单肩披法的人台照片完整缩小转为 WebP。"
+}
