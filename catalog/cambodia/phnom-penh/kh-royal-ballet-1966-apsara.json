@@ -1,0 +1,36 @@
+{
+  "id": "kh-royal-ballet-1966-apsara",
+  "title": "1966 年王家芭蕾阿普莎拉舞服",
+  "date": 1966,
+  "yearRange": [
+    1966,
+    1966
+  ],
+  "when": "公元 1966 年（影像档案）",
+  "era": "近现代",
+  "country": "柬埔寨",
+  "region": "东亚与东南亚",
+  "cambodiaPeriod": "独立初期",
+  "cambodiaRegion": "金边",
+  "indexPlace": "柬埔寨 · 金边 · 王家芭蕾传统",
+  "place": "金边（王家舞团传统归属）；相关镜头拍摄地未详",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "舞蹈历史影像",
+  "evidence": true,
+  "tags": [
+    "宫廷演出服",
+    "考古与馆藏证据"
+  ],
+  "short": "王家舞者配戴高耸的金色舞冠、耳坠、臂饰与腰饰，浅色下装前有垂片及褶裥。",
+  "background": "吴哥数据库保存诺罗敦·帕花黛维公主的 1966 年阿普莎拉舞影像，并介绍女王科萨马克对该舞蹈形象的整理。",
+  "caveat": "复原参考档案页配图，演示舞台层次。底衣结构、金色饰件材质和动作均有简化。",
+  "sources": [
+    [
+      "吴哥数据库 · 1966 年帕花黛维公主阿普莎拉舞",
+      "https://angkordatabase.asia/films/princess-buppha-devis-apsara-dance-in-1966"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "kh-bayon-market-short-wrap",
+  "title": "巴戎寺市集浮雕中的短围布",
+  "date": 1200,
+  "yearRange": [
+    1181,
+    1220
+  ],
+  "when": "约公元 12 世纪末至 13 世纪初",
+  "era": "工业革命前",
+  "country": "柬埔寨",
+  "region": "东亚与东南亚",
+  "cambodiaPeriod": "吴哥盛期至晚期",
+  "cambodiaRegion": "暹粒省",
+  "indexPlace": "柬埔寨 · 暹粒 · 巴戎寺",
+  "place": "今暹粒省吴哥通王城巴戎寺外回廊南侧",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "寺院叙事浮雕",
+  "evidence": true,
+  "tags": [
+    "生活服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "市集浮雕靠左的一对站立者中，靠画面右侧的一位髋间可见短布幅以及由腰部下垂的刻纹。",
+  "background": "巴戎寺外侧叙事浮雕表现买卖、炊食等生活场面，市集图景为观察日常短围布提供线索。",
+  "caveat": "浮雕有磨损和浅刻，图示限于腰腿可辨轮廓。布色、纹理、固定方式和人物的具体身份未详。",
+  "sources": [
+    [
+      "Smarthistory · 巴戎寺和浮雕",
+      "https://smarthistory.org/bayon-temple-angkor-thom/"
+    ],
+    [
+      "Markalexander100 · 巴戎寺市集浮雕照片",
+      "https://commons.wikimedia.org/wiki/File:Bayonmarket01.JPG"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ]
+  ],
+  "reference": "images/kh-bayon-market-short-wrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "巴戎寺市集浮雕，Markalexander100 摄，CC BY-SA 3.0。原图缩放并转为 WebP。"
+}

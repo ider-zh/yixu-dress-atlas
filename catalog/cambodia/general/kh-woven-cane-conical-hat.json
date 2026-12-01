@@ -1,0 +1,38 @@
+{
+  "id": "kh-woven-cane-conical-hat",
+  "title": "18 世纪尖顶藤编帽",
+  "date": 1750,
+  "yearRange": [
+    1701,
+    1800
+  ],
+  "when": "公元 18 世纪（馆方断代）",
+  "era": "工业革命前",
+  "country": "柬埔寨",
+  "region": "东亚与东南亚",
+  "cambodiaPeriod": "后吴哥诸都与王国",
+  "cambodiaRegion": "地点未详",
+  "indexPlace": "柬埔寨 · 柬埔寨馆藏实物",
+  "place": "馆方归为柬埔寨，具体编织及使用地点未详",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "馆藏编织帽",
+  "evidence": true,
+  "tags": [
+    "头部配件",
+    "考古与馆藏证据"
+  ],
+  "short": "帽顶呈高尖锥形，锥身分布红褐色与较浅的横带，宽帽檐向四周展开。",
+  "background": "大都会艺术博物馆将这件由编条与颜料制成的实物编为柬埔寨军帽。",
+  "caveat": "穿着图用头肩局部示出帽檐与头部的尺度。佩戴者、固定带及原来搭配的衣服未详。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 军帽 36.25.2977",
+      "https://www.metmuseum.org/art/collection/search/24579"
+    ]
+  ],
+  "reference": "images/kh-woven-cane-conical-hat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "军帽 36.25.2977，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+}

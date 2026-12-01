@@ -1,0 +1,40 @@
+{
+  "id": "kh-prey-veng-visnu-wrap",
+  "title": "波罗勉毗湿奴像的交裆围布",
+  "date": 580,
+  "yearRange": [
+    501,
+    625
+  ],
+  "when": "公元 6 世纪（馆方）；另见 6 至 7 世纪初的风格比较",
+  "era": "工业革命前",
+  "country": "柬埔寨",
+  "region": "东亚与东南亚",
+  "cambodiaPeriod": "扶南与湄公河下游早期政权",
+  "cambodiaRegion": "波罗勉省",
+  "indexPlace": "柬埔寨 · 波罗勉 · 图尔代布翁",
+  "place": "今波罗勉省佩雷昂县图尔代布翁（发现地点）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "砂岩神像",
+  "evidence": true,
+  "tags": [
+    "缠腰衣",
+    "考古与馆藏证据"
+  ],
+  "short": "窄布边沿髋部横过，腰腹中间聚起折叠布端，布幅在膝上收拢。",
+  "background": "柬埔寨国家博物馆将布料描述为矩形围布，腹前打结，余幅从两腿间绕过，在后腰收住。",
+  "caveat": "采用馆方 6 世纪断代将条目纳入最早阶段；风格研究也把它与 7 世纪初的样式比较。图以研究附图的雕塑为准，服装面料、色泽和打结细节为推定。",
+  "sources": [
+    [
+      "柬埔寨国家博物馆 · 毗湿奴 B.343 / Ka.1597",
+      "https://nmc.gov.kh/index.php/post-formats/stone/95-visnu"
+    ],
+    [
+      "AMS 高棉文明 · 图尔代布翁毗湿奴研究附图",
+      "https://asset.ams.com.kh/khmercivilization/media/Vishnu-Tuol-Dai-Buon.pdf#page=5"
+    ]
+  ],
+  "reference": null
+}

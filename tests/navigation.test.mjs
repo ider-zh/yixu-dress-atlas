@@ -484,3 +484,33 @@ test("Peru combines nine historical stages with region and age filters", () => {
     assert(legacy.evaluate(`getItems().some(item => item.id === "${id}")`));
   }
 });
+
+test("Cambodia historical stages combine with provincial and age filters", () => {
+  const atlas = load("?view=time&country=柬埔寨");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stages.map(button => button.dataset.period),
+    Array.from(atlas.evaluate('Object.keys(historicalStageRanges["柬埔寨"])')));
+  assert.equal(stages.length, 9);
+  assert(stages.every(button => !button.disabled));
+  assert.equal(atlas.evaluate("new Set(getItems().map(item => item.cambodiaRegion)).size"), 7);
+  assert(atlas.node("#period-note").children.some(link => link.href.includes("ncdd.gov.kh")));
+
+  const child = load("?view=time&country=柬埔寨&cambodiaRegion=磅湛省&period=独立初期&who=儿童#kh-kampong-cham-1959-school-age-portrait");
+  assert.equal(child.evaluate("getItems().map(item => item.id).join()"), "kh-kampong-cham-1959-school-age-portrait");
+  assert(child.node("#detail").open);
+  assert.equal(child.node("#cambodia-region-filter").hidden, false);
+  child.node("#cambodia-region").onchange({target: {value: "波罗勉省"}});
+  assert.equal(child.writtenUrl().searchParams.get("cambodiaRegion"), "波罗勉省");
+  assert.equal(child.writtenUrl().searchParams.has("period"), false);
+  assert(child.node("#period-rail").children.find(button => button.dataset.period === "独立初期").disabled);
+  child.evaluate('setCountry("秘鲁")');
+  assert.equal(child.node("#cambodia-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("cambodiaRegion"), false);
+
+  const elder = load("?view=time&country=柬埔寨&who=年长者");
+  assert(elder.evaluate('getItems().some(item => item.id === "kh-dieulefils-older-woman-wrap")'));
+
+  const legacy = load("?view=time&country=柬埔寨#pre-east-3");
+  assert(legacy.node("#detail").open);
+  assert(legacy.evaluate('getItems().some(item => item.id === "pre-east-3")'));
+});
