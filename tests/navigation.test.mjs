@@ -1708,6 +1708,8 @@ test("Chile combines seven regions, historical stages and ages and links to isla
   const atlas = load("?view=time&country=智利");
   const records = atlas.evaluate("getItems()");
   assert.equal(new Set(records.map(item => item.chilePeriod)).size, 8);
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/cl-valdivia-c1870-mapuche-woman-wrapped-mantle.webp");
   assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
   assert(atlas.evaluate(`getItems().every(item => chileRegionsOrder.includes(item.chileRegion)
     && item.region === "南美洲" && historicalStageRange("智利", item.chilePeriod))`));

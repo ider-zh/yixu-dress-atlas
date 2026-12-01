@@ -1,0 +1,43 @@
+{
+  "id": "cl-caserones-c400-miniature-tunic",
+  "title": "卡塞罗内斯墓葬微缩组中的素色短衣",
+  "date": 400,
+  "yearRange": [
+    100,
+    700
+  ],
+  "when": "约公元 100–700 年（跨两期的馆藏断代）",
+  "era": "工业革命前",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "史前与早期定居",
+  "chileRegion": "大北部与阿塔卡马沙漠",
+  "indexPlace": "智利 · 塔拉帕卡峡谷",
+  "place": "智利前哥伦布艺术博物馆将该组归于智利北部塔拉帕卡峡谷的卡塞罗内斯时期。",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "微缩考古织物 · 卡塞罗内斯随葬品组",
+  "material": "馆藏组包括骆驼科纤维织物与植物编织品，展签未逐件列出纤维。",
+  "tags": [
+    "微缩服饰",
+    "短衣",
+    "卡塞罗内斯",
+    "披件"
+  ],
+  "short": "馆藏组照片中央的赭色小织物呈规则长方形，顶部可见浅凹口，边缘有突出的编织收边。同组还出土帽、毯和篮的微缩件。",
+  "background": "塔拉帕卡峡谷的早期村落有将衣物和日用品制成微缩随葬件的做法。馆方把该组断为公元 100–700 年，以较早的形成期村落语境归档，测年范围仍保留到 700 年。",
+  "caveat": "以中央织物推读素色短衣，照片与馆方公开组目未逐件配对编号。真人比例、领口与袖口尺寸、衣长和穿者年龄均属展示推定。",
+  "sources": [
+    [
+      "智利前哥伦布艺术博物馆 · 卡塞罗内斯微缩随葬组及图录照片",
+      "https://museo.precolombino.cl/static/archivados/expotemp-40-siglos-cosas-que-cuentan/td-ofrendas-funerarias-miniatura-tunica-mantas-gorros-y-cesteria/index.html"
+    ],
+    [
+      "智利前哥伦布艺术博物馆 · 《欲望的技术》展览说明与组目",
+      "https://museo.precolombino.cl/static/archivados/expotemp-40-siglos-cosas-que-cuentan/40-siglos-cosas-que-cuentan/tecnologias-del-deseo.html"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}

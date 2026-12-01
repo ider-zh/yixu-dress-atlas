@@ -1,0 +1,44 @@
+{
+  "id": "cl-coyo-oriente-c900-red-headband-and-inner-tunic",
+  "title": "科约东墓地一位成年男子的红绒头带与内袍",
+  "date": 900,
+  "yearRange": [
+    780,
+    1035
+  ],
+  "when": "约公元 780–1035 年（报告列 Beta-96483）",
+  "era": "工业革命前",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "安第斯区域文化与印加扩张",
+  "chileRegion": "大北部与阿塔卡马沙漠",
+  "indexPlace": "智利 · 圣佩德罗-德阿塔卡马，科约东墓地",
+  "place": "纺织物由勒帕热于 1975 年在科约东墓地发掘，现存圣佩德罗-德阿塔卡马考古博物馆藏品系统。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "evidenceType": "考古服饰实物 · 科约东 5382，图 3、7",
+  "material": "内袍由一幅织物折制，平纹织造，可见不同密度与补缀；红头带外层为绒面，基底为编结植物纤维。",
+  "tags": [
+    "阿塔卡马",
+    "成年服饰",
+    "红绒头带",
+    "内袍"
+  ],
+  "short": "红绒头带呈矮环形，深色内缘可见。内袍宽约 86 厘米、高约 91 厘米，留中央领口，两侧以简针缝合，表面质地不匀。",
+  "background": "研究人员记录了随葬包中的三重衣片。内袍是其中唯一明确从领口套过头部的一层；另有蒂瓦纳科风格外层织物。论文估计穿者去世时约 40–45 岁。",
+  "caveat": "复原聚焦实际覆头的红绒环与穿在身上的内袍。只展示这两件，未补绘随葬包外层。残损的袍缘、色泽与穿在直立人体上的垂坠为推定。",
+  "sources": [
+    [
+      "Rojas 与 Hoces de la Guardia · 科约东墓地 5382 号纺织物研究，图 3、7",
+      "https://chungara.cl/Vols/2000/Vol32-2/Coexistencia_y_diversidad_tecnica_textural_y_formal_en_los_textiles.pdf#page=2"
+    ],
+    [
+      "SciELO · 同一研究文本及图版链接",
+      "https://www.scielo.cl/scielo.php?pid=S0717-73562000000200013&script=sci_arttext"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}

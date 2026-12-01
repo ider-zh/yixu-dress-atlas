@@ -1,0 +1,48 @@
+{
+  "id": "cl-cerro-esmeralda-c1440-ivory-red-acsu",
+  "title": "埃斯梅拉达山的乳白与深红印加裹衣 acsu",
+  "date": 1440,
+  "yearRange": [
+    1399,
+    1475
+  ],
+  "when": "约公元 1399–1475 年（研究所引礼仪遗址断代）",
+  "era": "工业革命前",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "安第斯区域文化与印加扩张",
+  "chileRegion": "大北部与阿塔卡马沙漠",
+  "indexPlace": "智利 · 伊基克埃斯梅拉达山",
+  "place": "埃斯梅拉达山遗址位于伊基克海岸山地，裹衣现藏伊基克地区博物馆，编号 MRI 0027。材料与服装的产地未定。",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "考古服饰实物 · MRI 0027",
+  "material": "两幅独立织片缝合，素面用经面组织，饰纹区域以补充经组织形成。织物整体约 182×135 厘米。",
+  "tags": [
+    "印加",
+    "女装",
+    "经面织物",
+    "acsu",
+    "裹衣"
+  ],
+  "short": "乳白色织地上有两段深红色饰区，夹杂多道窄色带。研究者按两片接缝、色带布局和收边重构其原有的长方形。",
+  "background": "伊基克地区博物馆保存的埃斯梅拉达随葬纺织组包括长方裹衣、披布和腰带等。Rojas 与 Hoces de la Guardia 将 MRI 0027 视为一件可能用于包裹出土女性的 acsu，并与秘鲁、哥伦比亚收藏中的同类裹衣比较。",
+  "caveat": "借研究提出的双层裹法和肩部别针展示这件裹衣的穿着可能。单件与哪位出土者对应、实际折法以及别针造型均未确定。",
+  "sources": [
+    [
+      "Rojas 与 Hoces de la Guardia · MRI 0027 织片、颜色及穿裹法，图 1、2",
+      "https://www.chungara.cl/Vols/2026/58/58202601_55_Rojas_y_Hoces_de_la_Guardia_Vol_58_e05526.pdf#page=6"
+    ],
+    [
+      "智利考古学会 · 埃斯梅拉达山随葬纺织组的功能研究",
+      "https://boletin.scha.cl/index.php/boletin/article/view/753"
+    ],
+    [
+      "伊基克地区博物馆 · Qhapaq Hucha 展览图录",
+      "https://centroestudioshistoricos.ubo.cl/wp-content/uploads/2016/01/CATALOGO_QHAPAQHUCHA_MUSEOREGIQQ.pdf#page=19"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}

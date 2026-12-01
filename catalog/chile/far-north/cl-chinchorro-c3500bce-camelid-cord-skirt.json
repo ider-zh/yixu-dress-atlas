@@ -1,0 +1,47 @@
+{
+  "id": "cl-chinchorro-c3500bce-camelid-cord-skirt",
+  "title": "钦乔罗文化的骆驼科毛绳围片",
+  "date": -3500,
+  "yearRange": [
+    -5000,
+    -2000
+  ],
+  "when": "公元前 5000–2000 年（馆方断代）",
+  "era": "工业革命前",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "史前与早期定居",
+  "chileRegion": "大北部与阿塔卡马沙漠",
+  "indexPlace": "智利 · 大北部海岸（馆藏分区）",
+  "place": "馆藏归入智利北部干旱区的钦乔罗文化；单件的详细出土点未见于公开目录。",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古服饰实物 · MChAP 2737",
+  "material": "馆方展览图录称为骆驼科动物毛纱制品；现存色泽呈赤褐，矿物染料与原本色调不明。",
+  "tags": [
+    "钦乔罗",
+    "围片",
+    "绳编",
+    "早期纺织"
+  ],
+  "short": "围片高 29.7 厘米、宽 28 厘米。多束细股拧绳并排系于上缘，成列垂下。展览图录将这种围片归入钦乔罗衣物。",
+  "background": "钦乔罗文化分布于今智利极北部与秘鲁南端海岸。阿里卡莫罗一号墓地的发掘报告也记载类似的植物纤维围片，说明相似的服装形制可用不同材料制作。",
+  "caveat": "穿者性别、年龄和该件围片的具体用途未知。复原按馆藏实物呈现赤褐色垂绳和腰前位置，深色内衬只用于衬托挂绳，属于展示用底层。",
+  "sources": [
+    [
+      "智利前哥伦布艺术博物馆 · 2737 号围片与断代",
+      "https://chileprecolombino.cl/en/coleccion/faldellin/"
+    ],
+    [
+      "智利前哥伦布艺术博物馆 · 《雾中渔民》图录，第 72 页，实物照片及材质",
+      "https://museo.precolombino.cl/documents/409/Pescadores-de-la-niebla.-Los-changos-y-sus-ancestros.pdf#page=37"
+    ],
+    [
+      "Vivien G. Standen · 阿里卡莫罗一号墓地随葬品研究，图 2",
+      "https://www.chungara.cl/Vols/2003/Vol35-2/Bienes_funerarios_del_cementerio_Chinchorro_Morro_1.pdf#page=5"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}
