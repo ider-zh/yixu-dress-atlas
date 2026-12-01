@@ -5,6 +5,7 @@ const polandRegionsOrder = ["北部", "西部", "中部", "南部", "东部", "�
 const colombiaRegionsOrder = ["安第斯地区", "加勒比地区", "太平洋地区", "奥里诺科地区", "亚马孙地区", "岛屿地区", "地点未详"];
 const vietnamRegionsOrder = ["北部", "中部沿海", "西原", "南部", "地点未详"];
 const thailandRegionsOrder = ["北部", "东北部", "中部", "东部", "西部", "南部", "地点未详"];
+const irelandRegionsOrder = ["伦斯特", "芒斯特", "康诺特", "阿尔斯特南部", "地点未详"];
 const croatiaRegionsOrder = ["亚得里亚海北部", "达尔马提亚", "中部与西北部", "斯拉沃尼亚与巴拉尼亚", "利卡与山区", "地点未详"];
 const swissRegionsOrder = ["日内瓦湖区", "米特兰", "西北部", "苏黎世", "东部", "中部", "提契诺", "地点未详"];
 const romaniaRegionsOrder = ["特兰西瓦尼亚及西北部", "摩尔达维亚与布科维纳", "蒙特尼亚", "奥尔特尼亚", "多布罗加", "巴纳特", "地点未详"];
@@ -142,6 +143,15 @@ const historicalStageRanges = {
     "立宪与工业化": "公元 1849–1913 年",
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
+  },
+  "爱尔兰": {
+    "史前与铁器时代": "史前至约公元 400 年",
+    "早期基督教与维京时代": "约公元 400–1168 年",
+    "盎格鲁-诺曼与中世纪诸领": "公元 1169–1533 年",
+    "都铎征服、移民殖垦与王国": "公元 1534–1800 年",
+    "联合王国与独立运动": "公元 1801–1921 年",
+    "自由邦、共和国与社会转型": "公元 1922–1972 年",
+    "欧洲一体化与当代": "公元 1973 年至今",
   },
   "克罗地亚": {
     "史前与古典时代": "史前至约公元 600 年",
@@ -431,6 +441,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "爱尔兰": "以今天爱尔兰共和国境内为索引，分伦斯特、芒斯特、康诺特和阿尔斯特南部，最后一组仅含今共和国的多尼戈尔、卡文和莫纳亨三郡。历史政权与服装传统跨越今边界。约 400 年为进入早期中世纪的导览界标，维京活动始于该阶段后段。1169 年是盎格鲁-诺曼诸军开始登陆的界标。1534 年托马斯·菲茨杰拉德的反叛标示都铎王权在岛上扩大控制的转折，1541 年通过王位法。1801 年联合生效，1922 年建立自由邦，1973 年加入欧洲经济共同体。物件断代与地点的具体依据见条目。",
   "克罗地亚": "以今克罗地亚境内为索引，亚得里亚海北部含伊斯特拉与克瓦内尔，达尔马提亚含杜布罗夫尼克，内陆分列中部与西北部、斯拉沃尼亚与巴拉尼亚、利卡与山区。历史政权、社群和衣着传统可跨今国界。约 600 年为晚期古典与中世纪的导览界标，海岸与内陆更替不同步。1527 年对应采廷会议推举哈布斯堡君主，威尼斯、拉古萨和奥斯曼仍分别控制部分地区。1797 年以威尼斯共和国覆亡为界，1918 年年底建立新的南斯拉夫王国前身，1945 年战后成立联邦，1946 年起列入社会主义时期。1991 年划入独立时期，次年获得国际承认。各条目保留原始断代与地点性质。",
   "瑞士": "以今天瑞士的七个统计大区为地理索引。约 400 年是古代与中世纪的导览界标，罗马统治及地方秩序在各地逐步变迁。1291 年为《联邦宪章》界标，各州和邻近诸领地纳入邦联的时间各异。1798 年建立赫尔维蒂共和国，1803 年进入调停时期，1815 年订立联邦条约，1848 年建立联邦国家。1914 至 1945 年合列两次世界大战及其间年代，1989 年冷战格局转变后从 1990 年进入当代分期。条目保留实际断代和地点性质。",
   "罗马尼亚": "以今罗马尼亚境内为地理索引，早期政权和服饰传统常跨越现代国界。约 275 年是罗马撤离多瑙河以北达契亚行省的导览界标，河流以南的多布罗加仍处罗马统治下。约 1300 年对应中世纪公国逐步形成，1600 年以勇敢者米哈伊短暂联合三个公国为界。1859 年摩尔达维亚与瓦拉几亚联合，1881 年建立王国。1918 年的条目按具体场景归组，战间、二战和战后过渡收录到 1947 年。1948 年以首部共和国宪法为界，1989 年革命后从 1990 年起列入当代。实际断代和地点性质见条目。",
@@ -465,6 +476,14 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "爱尔兰": [
+    ["爱尔兰外交部 · 爱尔兰简史", "https://www.dfa.ie/media/dfa/alldfawebsitemedia/ourrolesandpolicies/about_ireland_ireland_in_brief.pdf#page=11"],
+    ["爱尔兰议会 · 诺曼时期至联合前的议会史", "https://www.oireachtas.ie/en/visit-and-learn/history-and-buildings/history-of-parliament-in-ireland/"],
+    ["爱尔兰传记辞典 · 菲茨杰拉德家族与 1534 年反叛", "https://www.dib.ie/biography/fitzgerald-gerald-a3150"],
+    ["都柏林邮政总局博物馆 · 1916 年以来时间线", "https://www.gpomuseum.ie/explore/history/"],
+    ["爱尔兰旅游局 · 四个传统省的郡界与归属", "https://www.ireland.com/en-us/help-and-advice/practical-information/irelands-counties-and-provinces/"],
+    ["欧盟委员会驻爱尔兰代表处 · 1973 年加入欧洲经济共同体", "https://ireland.representation.ec.europa.eu/about-us/irelands-eu-membership_en"],
+  ],
   "克罗地亚": [
     ["米罗斯拉夫·克尔莱扎词典编纂研究所 · 克罗地亚历史概述", "https://croatia.eu/index.php/en/home-en/history"],
     ["米罗斯拉夫·克尔莱扎词典编纂研究所 · 威尼斯、维也纳与佩斯之间", "https://croatia.eu/index.php/en/home-en/history/between-venice-vienna-and-pest"],
@@ -696,6 +715,7 @@ const periodFields = {
   "罗马尼亚": "romaniaPeriod",
   "瑞士": "swissPeriod",
   "克罗地亚": "croatiaPeriod",
+  "爱尔兰": "irelandPeriod",
   "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod", "比利时": "belgiumPeriod", "捷克": "czechPeriod",
 };
 

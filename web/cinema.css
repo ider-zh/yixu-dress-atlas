@@ -51,7 +51,7 @@
   position: absolute;
   inset: 0;
 }
-.cinema-image > img[src$="/hr-konavle-19c-festive-hondelj.webp"] {
+.cinema-image > img:is([src$="/hr-konavle-19c-festive-hondelj.webp"], [src$="/ie-galway-c1904-mrs-heany-plaid-shawl.webp"]) {
   object-position: center top;
 }
 .cinema-hero::before {

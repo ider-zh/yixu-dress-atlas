@@ -1,0 +1,40 @@
+{
+  "id": "ie-galway-c1904-mrs-heany-plaid-shawl",
+  "title": "约 1904 年戈尔韦希尼夫人的格纹披肩",
+  "date": 1904,
+  "yearRange": [
+    1904,
+    1904
+  ],
+  "when": "约 1904 年（爱尔兰国家图书馆断代）",
+  "era": "近现代",
+  "country": "爱尔兰",
+  "region": "欧洲",
+  "irelandPeriod": "联合王国与独立运动",
+  "irelandRegion": "康诺特",
+  "indexPlace": "爱尔兰 · 戈尔韦郡阿哈斯克拉",
+  "place": "国家图书馆将照片关联至戈尔韦郡阿哈斯克拉的克隆布罗克庄园（Clonbrock House）。",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片底片 · 爱尔兰国家图书馆 CLON2101",
+  "material": "照片可辨有流苏的格纹织物，纤维及原色未详。",
+  "tags": [
+    "格纹披肩",
+    "长裙",
+    "庄园",
+    "康诺特"
+  ],
+  "short": "希尼夫人将大格纹披肩绕在肩和上臂，边缘可见短流苏。下穿深色长袖衣和长裙，双手交叠并持浅色布片。",
+  "background": "迪伦家族拍摄。馆方在这组照片中识别她为希尼夫人（Mrs Heany），并称她为年长女性，具体年龄未载。",
+  "caveat": "原照为黑白影像。复原按可见格纹、轮廓和明暗制作，配色、面料和披肩的固定方法未详。",
+  "sources": [
+    [
+      "爱尔兰国家图书馆 · 希尼夫人披肩肖像，CLON2101",
+      "https://catalogue.nli.ie/Record/vtls000524227"
+    ]
+  ],
+  "reference": null
+}

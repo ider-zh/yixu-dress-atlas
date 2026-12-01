@@ -1,0 +1,49 @@
+{
+  "id": "ie-waterford-c1480-green-cloth-of-gold-dalmatic",
+  "title": "15 世纪末沃特福德的绿绒金地达尔马提卡礼服",
+  "date": 1480,
+  "yearRange": [
+    1470,
+    1499
+  ],
+  "when": "约 1480 年（馆方同套达尔马提卡断代）",
+  "era": "工业革命前",
+  "country": "爱尔兰",
+  "region": "欧洲",
+  "irelandPeriod": "盎格鲁-诺曼与中世纪诸领",
+  "irelandRegion": "芒斯特",
+  "indexPlace": "爱尔兰 · 沃特福德基督教堂",
+  "place": "该组礼服原属沃特福德中世纪基督教堂，现陈列于沃特福德中世纪博物馆。目录注明同类礼服面料来自佛罗伦萨，人物刺绣饰带来自佛兰德。",
+  "group": [
+    "男性",
+    "教士"
+  ],
+  "evidence": true,
+  "evidenceType": "传世礼服与展柜照片 · 沃特福德中世纪博物馆",
+  "material": "金地绿纹丝绒、亚麻、彩色丝线与金线",
+  "tags": [
+    "教堂礼服",
+    "达尔马提卡",
+    "金纱",
+    "沃特福德",
+    "石榴纹"
+  ],
+  "short": "取沃特福德基督教堂图组 IMG_4758 正前方展柜中的 T 形礼服。宽袖在身侧展开，两条窄红边饰带从肩部纵向下垂，金地上间见深绿纹样。",
+  "background": "沃特福德馆藏同套达尔马提卡礼服体现爱尔兰港口城市教会对欧洲织物与刺绣的采购。虚拟馆藏说明记录了绿绒金地与石榴纹，也指出绣带上可辨认若干圣徒形象。",
+  "caveat": "基督教堂展柜照片未注单件编号，按同组馆藏和可见外形定位。复原依据礼服外侧，内穿浅色袍、人体比例和布料垂坠作示意。",
+  "sources": [
+    [
+      "沃特福德宝藏博物馆 · 中世纪博物馆礼服展",
+      "https://waterfordtreasures.com/museum/medieval-museum/"
+    ],
+    [
+      "沃特福德基督教堂 · 礼服组照片 IMG_4758",
+      "https://www.christchurchwaterford.com/medieval-gold-cloth"
+    ],
+    [
+      "沃特福德宝藏虚拟馆藏 · 同套约 1480 年达尔马提卡礼服",
+      "https://askaboutireland.ie/reading-room/arts-literature/the-virtual-museum/waterford-museum-of-treas/ecclesiastical/the-waterford-dalmatic/"
+    ]
+  ],
+  "reference": null
+}
