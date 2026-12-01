@@ -1,0 +1,45 @@
+{
+  "id": "mn-gobi-1994-older-man-vermilion-sash",
+  "title": "1994 年戈壁长者的深蓝袍与朱橙布腰带",
+  "date": 1994,
+  "yearRange": [
+    1994,
+    1994
+  ],
+  "when": "1994 年（照片图注）",
+  "era": "近现代",
+  "country": "蒙古国",
+  "region": "东亚",
+  "mongoliaPeriod": "民主转型与当代",
+  "mongoliaRegion": "南部戈壁",
+  "indexPlace": "蒙古国 · 戈壁地区",
+  "place": "东康涅狄格州立大学图集标注拍摄于蒙古国戈壁地区，未细分至某省。衣物制作地未载。",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "evidenceType": "有年份与地点图注的彩色现场照片 · 东康涅狄格州立大学地质研究图集",
+  "material": "深蓝近黑衣面、浅纹样窄边、朱橙色带和灰绿软帽可见，纤维与配件材料未详。",
+  "tags": [
+    "戈壁",
+    "长者",
+    "蒙古袍",
+    "布腰带",
+    "软檐帽"
+  ],
+  "short": "三代人合影左侧长者穿深蓝蒙古袍，立领与绕至右胸的衣缘有浅色细纹边，右肩近衣口可见小搭结。腰间束朱橙色布带，头戴灰绿软檐帽。",
+  "background": "原照片见地质研究人员的蒙古文化图集，图注为「三代人，戈壁地区，1994」。这一组着装可与同帧右侧成年女性及中央儿童的不同袍面和装饰对照。",
+  "caveat": "复原只取照片左侧长者的可见上装，保留色调与部位，未补入照片画幅以外的鞋具。姓名、年龄、袍面纹样的具体织法和所处聚落未载。",
+  "sources": [
+    [
+      "东康涅狄格州立大学 · 蒙古文化图集「戈壁地区三代人，1994」",
+      "https://www.easternct.edu/cunninghamw/research-activities/mongolianculturalphotos.html"
+    ],
+    [
+      "东康涅狄格州立大学 · 戈壁地区三代人原照",
+      "https://www.easternct.edu/cunninghamw/files/3-generations.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}

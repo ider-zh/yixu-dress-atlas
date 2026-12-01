@@ -1,0 +1,55 @@
+{
+  "id": "mn-bulgan-c660-shoroon-attendant-red-cap",
+  "title": "巴彦淖尔墓道壁画侍者的红色窄顶帽",
+  "date": 660,
+  "yearRange": [
+    650,
+    670
+  ],
+  "when": "约公元 650–670 年（发掘队估计）",
+  "era": "工业革命前",
+  "country": "蒙古国",
+  "region": "东亚",
+  "mongoliaPeriod": "史前与早期草原诸政权",
+  "mongoliaRegion": "北部与库苏古尔",
+  "indexPlace": "蒙古国 · 布尔干省巴彦淖尔苏木",
+  "place": "图像绘于布尔干省巴彦淖尔苏木乌兰赫列姆的绍龙包姆巴嘎尔墓道。所绘衣物本身未出土。",
+  "group": [
+    "男性",
+    "侍从"
+  ],
+  "evidence": true,
+  "evidenceType": "墓道壁画 · 绍龙包姆巴嘎尔墓第二段右壁",
+  "material": "壁画存红色、蓝灰色等色块。头帽及袍服的布料纤维和实际染料无法由图确认。",
+  "tags": [
+    "突厥时期",
+    "帽饰",
+    "翻领袍",
+    "系带红靴",
+    "墓道壁画"
+  ],
+  "short": "参考墓道第二段右壁牵马侍者。窄顶红帽向下略张，额前有小饰纹。蓝灰色袍有两片外翻领，向穿着者左侧交叠。图中侍者抬手指向墓室。",
+  "background": "发掘者将墓定在约公元 650–670 年。服饰研究者 Sergei Yatsenko 将此人辨认为墓道第二段的年轻牵马侍者，并指出其翻领、红帽与入口段若干唐式服饰人物的差别。",
+  "caveat": "红帽、袍形与穿着层次来自同一人物的残存壁画及服饰研究。补齐了壁画缺损处、鞋履和衣服的缝线。人物身份与穿着用途是学术解释；色值可能已变化。",
+  "sources": [
+    [
+      "Erdenebold、Park · 绍龙包姆巴嘎尔壁画墓的断代和地点",
+      "https://journal.num.edu.mn/actamongolica/article/view/5906"
+    ],
+    [
+      "Sergei Yatsenko · 壁画服饰图 2.5 及墓道段落研究",
+      "https://edspace.american.edu/silkroadjournal/wp-content/uploads/sites/984/2017/09/Yatsenko_SR12_2014_pp13_24.pdf#page=2"
+    ],
+    [
+      "Mukankhan · 墓道壁画局部照片与许可",
+      "https://commons.wikimedia.org/wiki/File:Shoroon_Bumbagar_tomb_Gokturk_Man_mural.jpg"
+    ],
+    [
+      "照片使用许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/mn-bulgan-c660-shoroon-attendant-red-cap-reference.webp",
+  "caption": "绍龙包姆巴嘎尔墓道壁画局部，Mukankhan 摄，CC BY-SA 4.0。未裁切，仅转码为 WebP。",
+  "referenceKind": "证据参考图"
+}

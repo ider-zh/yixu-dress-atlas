@@ -1,0 +1,44 @@
+{
+  "id": "mn-khangai-1998-child-deel-panel-cap",
+  "title": "1998 年杭爱山区儿童的深色蒙古袍与分片帽",
+  "date": 1998,
+  "yearRange": [
+    1998,
+    1998
+  ],
+  "when": "1998 年（照片图注）",
+  "era": "近现代",
+  "country": "蒙古国",
+  "region": "东亚",
+  "mongoliaPeriod": "民主转型与当代",
+  "mongoliaRegion": "杭爱山与中西部",
+  "indexPlace": "蒙古国 · 杭爱山区",
+  "place": "东康涅狄格州立大学图集图注为杭爱山区（Hangay region）。该地点为拍摄地，精确地点与衣物产地未详。",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "有年份与地点图注的彩色现场照片 · 东康涅狄格州立大学地质研究图集",
+  "material": "照片可辨深蓝平整衣面、黄褐色围腰、紫红袖内层及浅灰帽面；各部分的确切纤维与织法未详。",
+  "tags": [
+    "杭爱山",
+    "童装",
+    "蒙古袍",
+    "分片帽",
+    "腰带"
+  ],
+  "short": "图中靠着马鞍的儿童戴浅灰分片帽，片缝用深色线勾勒。深蓝蒙古袍（deel）宽袖间露出一段紫红衣层，宽的黄褐布带绕束腰间。",
+  "background": "大学的蒙古文化图集来自研究人员在不同地区的野外考察。此帧以「杭爱地区的年轻访客」为图注，记录了儿童接近马匹与鞍具时的穿用状态。",
+  "caveat": "复原保留可见帽面、袍身及腰带，不补入原照未见的鞋具。原照没有可靠前襟全貌，肩侧开合与垂落细节按可辨衣身概括。",
+  "sources": [
+    [
+      "东康涅狄格州立大学 · 蒙古文化图集「杭爱的年轻访客，1998」",
+      "https://www.easternct.edu/cunninghamw/research-activities/mongolianculturalphotos.html"
+    ],
+    [
+      "东康涅狄格州立大学 · 杭爱的年轻访客原照",
+      "https://www.easternct.edu/cunninghamw/files/hangay-boy.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}
