@@ -1,0 +1,40 @@
+{
+  "id": "at-vienna-1928-rabenhof-boy-jacket",
+  "title": "约 1928 年维也纳拉本霍夫院里男孩的翻领外套",
+  "date": 1928,
+  "yearRange": [
+    1927,
+    1929
+  ],
+  "when": "约 1928 年（馆方断代）",
+  "country": "奥地利",
+  "region": "欧洲",
+  "austriaPeriod": "第一共和国至二战",
+  "austriaRegion": "维也纳",
+  "indexPlace": "奥地利 · 维也纳 · 拉本霍夫",
+  "place": "拍摄地为维也纳第三区兰德大街的拉本霍夫（Rabenhof）市营住宅院落。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "儿童服饰",
+    "城市日常",
+    "外套"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片，维也纳博物馆 57962/36",
+  "short": "原照木围栏后从左数第二个男孩身穿深色长袖外套。尖翻领下可见正面的一列圆扣，两侧是带扣的翻盖胸袋，袖口露出浅色的内层衣袖。",
+  "background": "照片题名为“庭院里的儿童游戏”。这张市营住宅影像记录了两次世界大战之间维也纳儿童在公共院落的日常，也保留下不同孩子所穿的外套和针织衣。",
+  "caveat": "原照为黑白，色泽、纤维和儿童确切年龄未详。栏杆遮住下装，复原图以腰部以上为限。",
+  "sources": [
+    [
+      "维也纳博物馆 · Kinderspiel im Gartenhof，57962/36",
+      "https://sammlung.wienmuseum.at/objekt/421913-kinderspiel-im-gartenhof/"
+    ]
+  ],
+  "reference": "images/at-vienna-1928-rabenhof-boy-jacket-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《庭院里的儿童游戏》，摄影者不详，维也纳博物馆 57962/36，馆方标记 CC0。从左数第二个男孩为服饰依据。整幅等比转为 WebP，未裁切。"
+}

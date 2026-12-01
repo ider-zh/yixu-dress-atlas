@@ -1,0 +1,44 @@
+{
+  "id": "at-waldmuller-1839-ivory-satin-dress",
+  "title": "1839 年瓦尔德米勒肖像中的白缎礼服",
+  "date": 1839,
+  "yearRange": [
+    1839,
+    1839
+  ],
+  "when": "1839 年（作品署年）",
+  "era": "近现代",
+  "country": "奥地利",
+  "region": "欧洲",
+  "austriaPeriod": "奥地利帝国",
+  "austriaRegion": "地点未详",
+  "indexPlace": "奥地利 · 地点未详",
+  "place": "维也纳博物馆收藏；馆录未注明画中场景、作画地点或服装制作地。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "署年油画 · 维也纳博物馆 9666",
+  "tags": [
+    "历史图画",
+    "比德迈尔",
+    "礼服",
+    "缎面"
+  ],
+  "short": "白色缎面礼服有宽领口和密排交叠的胸褶，短泡袖堆叠出数层布结状褶饰。腰间有粉红花饰，宽大裙摆随坐姿铺开。",
+  "background": "斐迪南·格奥尔格·瓦尔德米勒在画面右下署年 1839。维也纳博物馆将此画纳入比德迈尔时期陈列；同馆题名提及白色缎衣，肖像提供了衣物缎面反光和褶线的视觉证据。",
+  "caveat": "馆录未明确人物身份和年龄，按女性肖像收录。复原图的裙摆下沿、鞋履、内衬结构、纤维成分和椅子靠背细节均依据画面作适度推定。",
+  "sources": [
+    [
+      "维也纳博物馆 · Sitzendes Mädchen in weißem Atlaskleid，9666",
+      "https://sammlung.wienmuseum.at/en/object/93421-sitzendes-maedchen-in-weissem-atlaskleid/"
+    ],
+    [
+      "美景宫博物馆 · 瓦尔德米勒及比德迈尔时期展览",
+      "https://www.belvedere.at/en/ferdinand-georg-waldmuller"
+    ]
+  ],
+  "reference": "images/at-waldmuller-1839-ivory-satin-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "斐迪南·格奥尔格·瓦尔德米勒，1839 年，维也纳博物馆 9666。摄影 Birgit und Peter Kainz，CC BY 4.0 Wien Museum。由馆方整图等比转为 WebP，未裁切。"
+}

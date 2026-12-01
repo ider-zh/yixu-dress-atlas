@@ -1,0 +1,47 @@
+{
+  "id": "at-hallstatt-bronze-age-blue-striped-wool",
+  "title": "哈尔施塔特盐矿的蓝条纹板织起边",
+  "date": -1350,
+  "yearRange": [
+    -1500,
+    -1200
+  ],
+  "when": "约公元前 1500–1200 年（发表图版断代）",
+  "era": "工业革命前",
+  "country": "奥地利",
+  "region": "欧洲",
+  "austriaPeriod": "史前至哈尔施塔特时代",
+  "austriaRegion": "上奥地利州",
+  "indexPlace": "奥地利 · 上奥地利州 · 哈尔施塔特",
+  "place": "今上奥地利州哈尔施塔特盐矿，考古出土地。",
+  "group": [
+    "未限定"
+  ],
+  "evidence": true,
+  "evidenceType": "盐矿出土织物 · 维也纳自然史博物馆 120.050，HallTex 288",
+  "material": "浅棕色平纹羊毛织物，起边有深蓝与浅棕细条",
+  "tags": [
+    "板织",
+    "羊毛",
+    "条纹",
+    "考古与馆藏证据"
+  ],
+  "short": "两片浅棕色平纹羊毛被撕成条状后系在一起。残片保留一小段用织板起织的窄边，深蓝和浅棕相间，各有三道细条。",
+  "background": "哈尔施塔特盐矿的高盐环境保存了纤维和部分色泽。HallTex 288 是中欧较早有实物可查的彩色条纹板织边，图版同时记录了织边和主体织物的衔接。",
+  "caveat": "残片的最后用途和原先织物形状不明，穿着者的性别及职业也无法确认。复原只用一件素色披布示范这类窄边如何显在穿着上，披法及其他衣物为推定。",
+  "sources": [
+    [
+      "Karina Grömer · Crafting Textiles，图 1.2–1.3，实物和显微图",
+      "https://api.pageplace.de/preview/DT0400.9781789257625_A49455232/preview-9781789257625_A49455232.pdf#page=18"
+    ],
+    [
+      "维也纳自然史博物馆 · 哈尔施塔特织物的纺织工艺",
+      "https://www.nhm.at/hallstatt/en/textiles/technology"
+    ],
+    [
+      "Karisto 与 Grömer · 板织比较及 HallTex 288 的断代",
+      "https://www.exar.org/wp-content/uploads/2024/11/2017-4_karisto-gromer.pdf#page=9"
+    ]
+  ],
+  "reference": null
+}

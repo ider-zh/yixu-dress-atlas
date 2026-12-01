@@ -1,0 +1,43 @@
+{
+  "id": "at-au-1939-embroidered-cap-and-jacket",
+  "title": "1939 年布雷根茨森林地区男子的绣花便帽与深色外套",
+  "date": 1939,
+  "yearRange": [
+    1939,
+    1939
+  ],
+  "when": "1939 年（州图书馆断代）",
+  "country": "奥地利",
+  "region": "欧洲",
+  "austriaPeriod": "第一共和国至二战",
+  "austriaRegion": "福拉尔贝格州",
+  "indexPlace": "奥地利 · 福拉尔贝格州 · 奥",
+  "place": "州图书馆将这一夏季肖像编入福拉尔贝格州布雷根茨森林地区的奥镇（Au）。",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方服饰",
+    "帽",
+    "外套"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片，福拉尔贝格州图书馆 Risch-Lau 馆藏 o:10384",
+  "short": "男子戴一顶无檐矮帽，帽身有一圈浅色花叶装饰，上缘有深色绳状饰边。他的深色翻领外套露出浅色衬衣领尖，近侧袖口可见两枚扣子。",
+  "background": "档案把这一人物肖像归入布雷根茨森林男装。当地不同场合采用的搭配有差异，肖像保留的是 1939 年这一位男子穿戴的上衣和帽子。",
+  "caveat": "原照为黑白半身像。复原按可见明暗表现，帽料、花线颜色、受遮挡的衣襟闭合结构均属推定；没有补绘照片未显示的下装。",
+  "sources": [
+    [
+      "福拉尔贝格州图书馆 · Bregenzerwälder in Tracht，o:10384",
+      "https://pid.volare.vorarlberg.at/o:10384"
+    ],
+    [
+      "绍珀瑙镇 · 布雷根茨森林地区的服饰",
+      "https://www.schoppernau.at/Die_Bregenzerwaelder_Tracht"
+    ]
+  ],
+  "reference": "images/at-au-1939-embroidered-cap-and-jacket-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "福拉尔贝格州图书馆 Risch-Lau 馆藏，o:10384，摄影归属按馆方标注为 Sammlung Risch-Lau，CC BY 4.0。整幅等比转为 WebP，未裁切。"
+}

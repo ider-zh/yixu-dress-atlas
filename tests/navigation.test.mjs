@@ -852,3 +852,16 @@ test("Austria's chronology preserves the legacy shoe and combines province, peri
   assert(all.evaluate(`getItems().every(item => austriaRegionsOrder.includes(item.austriaRegion) &&
     historicalStageRange("奥地利", item.austriaPeriod))`));
 });
+
+test("Austria's published catalog represents all nine periods and age filters", () => {
+  const atlas = load("?view=time&country=奥地利");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.austriaPeriod)).size, 9);
+  for (const group of ["女性", "男性", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/at-vienna-1770-maria-theresa-mourning.webp");
+  const portrait = load("?view=time&country=奥地利&austriaRegion=维也纳&period=哈布斯堡君主国#at-vienna-1770-maria-theresa-mourning");
+  assert.equal(portrait.node("#detail").open, true);
+});

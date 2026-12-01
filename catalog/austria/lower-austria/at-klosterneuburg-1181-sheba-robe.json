@@ -1,0 +1,27 @@
+{
+  "id": "at-klosterneuburg-1181-sheba-robe",
+  "title": "1181 年克洛斯特新堡珐琅板上的示巴女王长袍",
+  "date": 1181,
+  "yearRange": [1181, 1181],
+  "when": "1181 年（教堂原讲坛饰板的完工年份）",
+  "era": "工业革命前",
+  "country": "奥地利",
+  "region": "欧洲",
+  "austriaPeriod": "中世纪早期与巴本堡王朝",
+  "austriaRegion": "下奥地利州",
+  "indexPlace": "奥地利 · 下奥地利州 · 克洛斯特新堡",
+  "place": "作品制于克洛斯特新堡修道院，原为修道院教堂讲坛的栏板装饰。",
+  "group": ["女性"],
+  "evidence": true,
+  "evidenceType": "中世纪珐琅图像 · 萨尔茨堡大学 REALOnline 030012",
+  "tags": ["宗教图像", "长袍", "覆头巾", "披衣"],
+  "short": "画面中央站立的示巴女王头戴有尖饰的窄冠，布巾沿头部两侧垂下。长衣从胸前与腰侧堆叠成弧线，衣褶顺势垂至脚边。",
+  "background": "韦尔丹的尼古拉于 1181 年完成讲坛饰板。修道院在 14 世纪火灾后将饰板改装成祭坛画。此板以所罗门会见示巴女王为题，记录了巴本堡时期当地宗教艺术表现长袍、布巾和冠饰的方式。",
+  "caveat": "这是中世纪艺术家对圣经场景的描绘。珐琅金蓝对比属于图像技法，复原图中的布色、面料、裁缝结构和鞋履为推定。图中靠女王脚边的人物是随从，本条仅复原中央站立的女王。",
+  "sources": [
+    ["克洛斯特新堡修道院 · 讲坛饰板完工、制作地与改装历史", "https://www.stift-klosterneuburg.at/kultur/highlights/verduner-altar/"],
+    ["克洛斯特新堡修道院 · Nikolaus von Verdun 专题页，示巴女王图版", "https://www.stift-klosterneuburg.at/kultur/veranstaltungen/nikolaus-von-verdun-workshop/"],
+    ["萨尔茨堡大学 REALOnline · Salomo und die Königin von Saba，030012", "https://realonline.imareal.sbg.ac.at/en/detail/nr-030012"]
+  ],
+  "reference": null
+}

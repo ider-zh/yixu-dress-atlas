@@ -1,0 +1,39 @@
+{
+  "country": "奥地利",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "at-gastein-1840s-young-woman-tall-hat-and-floral-apron",
+  "title": "约 1840 年代加施泰因年轻女子的高筒帽与花纹围裙",
+  "date": 1845,
+  "yearRange": [
+    1840,
+    1850
+  ],
+  "when": "约公元 1840–1850 年（临摹稿铅笔断代；现存临摹作于 1910–1944 年）",
+  "era": "近现代",
+  "austriaPeriod": "奥地利帝国",
+  "austriaRegion": "萨尔茨堡州",
+  "indexPlace": "奥地利 · 萨尔茨堡州 · 加施泰因",
+  "place": "图版左上人物题作「加施泰因女孩」（Gasteiner Mädchen），指今萨尔茨堡州加施泰因谷的服饰类型，不指临摹地点。",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "历史服饰石版画的彩色临摹 · 萨尔茨堡博物馆 BIB ARV 26146",
+  "tags": [
+    "地方服饰",
+    "历史图画",
+    "高帽",
+    "围裙",
+    "颈巾"
+  ],
+  "short": "女子戴窄身高筒帽，肩颈围赭黄色布巾。深色上身收腰，袖肩有褶量，浅色印花大围裙覆盖长裙正面，侧边和下缘可见深蓝裙身。",
+  "background": "萨尔茨堡博物馆收藏了弗朗茨·库尔施特伦克根据约翰·马丁·本茨石版画所作的服饰临摹。临摹上四个形象分别题示加施泰因、萨尔茨堡与哈莱因一带，本站取左上题作「Gasteiner Mädchen」者。",
+  "caveat": "服装时期采用临摹上的铅笔年代注记，具体原画或穿用年份未详。德文 Mädchen 可指年轻女子，无法据此确定年龄。材质、花纹细部和背面剪裁为推定，色调参考所见临摹。",
+  "sources": [
+    [
+      "萨尔茨堡博物馆 · Trachtengrafik, Gastein, Hallein, Salzburg，BIB ARV 26146",
+      "https://collection.salzburgmuseum.at/detail/collection/95d7456d-01e6-46fc-8d83-f76fc8d37285"
+    ]
+  ],
+  "reference": null
+}

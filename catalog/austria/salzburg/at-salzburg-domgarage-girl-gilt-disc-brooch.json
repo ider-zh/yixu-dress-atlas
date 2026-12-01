@@ -1,0 +1,44 @@
+{
+  "id": "at-salzburg-domgarage-girl-gilt-disc-brooch",
+  "title": "萨尔茨堡古城少女墓的镀金圆衣扣",
+  "date": 850,
+  "yearRange": [
+    800,
+    900
+  ],
+  "when": "约公元 800–900 年（概况断代）",
+  "era": "工业革命前",
+  "country": "奥地利",
+  "region": "欧洲",
+  "austriaPeriod": "中世纪早期与巴本堡王朝",
+  "austriaRegion": "萨尔茨堡州",
+  "indexPlace": "奥地利 · 萨尔茨堡州 · 萨尔茨堡",
+  "place": "今萨尔茨堡历史城区卡皮特尔广场 4–6 号，施瓦岑贝格枢机住宅院内墓地，17 号骨架的出土地点。",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬出土服饰扣件 · 萨尔茨堡博物馆 ARCH 1999-2004",
+  "material": "镀金青铜薄片，背面留有铁制扣件残痕",
+  "tags": [
+    "衣扣",
+    "披衣",
+    "首饰",
+    "考古与馆藏证据"
+  ],
+  "short": "直径约 2.86 厘米的圆衣扣发现于下颌偏左的上胸位置。表面刻有十字和四叶形的组合纹样，空隙另有冲刻的小圆圈。",
+  "background": "17 号墓的右耳位置还发现了一枚简单的铜耳环。研究依据骨骼形态和随葬物推定墓主为年轻女孩，并将圆扣与当时从上胸位置扣合的女式披衣联系起来。",
+  "caveat": "穿着者的准确年龄与身份未定，衣料和整件披衣未保存。复原的年龄外观、衣料、颜色与外衣剪裁均为推定，衣扣位置参照出土记录。",
+  "sources": [
+    [
+      "萨尔茨堡历史文化 · Kastler、Tober，17 号墓与镀金圆衣扣研究",
+      "https://salzburg-geschichte-kultur.at/vergoldete-scheibenfibel/?print=pdf#page=1"
+    ],
+    [
+      "萨尔茨堡博物馆 · 考古收藏简介",
+      "https://www.salzburgmuseum.at/en/collection/archaeology/"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,53 @@
+{
+  "country": "奥地利",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "at-bregenzerwald-bopp-juppe-fozzelhaube",
+  "title": "布雷根茨森林地区女装的细褶长裙与洋葱形帽",
+  "date": 1875,
+  "yearRange": [
+    1865,
+    1884
+  ],
+  "when": "约公元 1865–1884 年（据摄影师活动年份估计；馆方原注「或早于 1900 年」）",
+  "era": "近现代",
+  "austriaPeriod": "奥匈帝国",
+  "austriaRegion": "福拉尔贝格州",
+  "indexPlace": "奥地利 · 福拉尔贝格州 · 布雷根茨森林地区",
+  "place": "服饰属于今福拉尔贝格州布雷根茨森林地区（Bregenzerwald）。馆方将拍摄地记为蒂罗尔，出版地为因斯布鲁克。",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "黑白名片尺寸照相馆肖像 · 奥地利民俗博物馆 pos/376",
+  "material": "现行 Juppe 制作可用当地加工的亮面亚麻；历史照片中这套服装的具体纤维未详。",
+  "tags": [
+    "地方服饰",
+    "历史照片",
+    "帽",
+    "褶裙"
+  ],
+  "short": "身穿黑衣的成年女子坐在雕花木椅上，高领长袖衣身下是一条密集细褶的裙子，裙面可见水平细带，头戴轮廓如洋葱的 Fozzelhaube。",
+  "background": "弗里德里希·博普的工作室拍摄了这张肖像。Juppe 既指布雷根茨森林地方传统女装，也用来称其标志性裙子。当地织物处理和压褶工艺延续至今。",
+  "caveat": "照片人物姓名和确切拍摄年未详；时间轴依摄影师活动期中段排在奥匈帝国。黑白图无法确定裙面条带颜色，复原按地方服饰对照使用蓝色，并推定用料和纹样细节。",
+  "sources": [
+    [
+      "维也纳民俗博物馆 · 布雷根茨森林女子肖像，pos/376",
+      "https://sammlung.volkskundemuseum.at/sammlungen/content/titleinfo/215973"
+    ],
+    [
+      "奥地利联合国教科文组织全国委员会 · Juppe 制作与穿着",
+      "https://www.unesco.at/kultur/immaterielles-kulturerbe/verzeichnis/element/herstellung-der-bregenzerwaelder-juppen-und-das-tragen-der-frauentracht"
+    ],
+    [
+      "奥地利国家旅游局 · Juppe 的褶裙与蓝色条带",
+      "https://typo-press.austria.info/de/trachten-und-tradition/bregenzerwaelder-juppen/"
+    ],
+    [
+      "Greven 档案摄影师名录 · 博普在因斯布鲁克的工作期",
+      "https://fotografenwiki.greven-archiv-digital.de/index.php?title=Friedrich_Bopp"
+    ]
+  ],
+  "reference": "images/at-bregenzerwald-bopp-juppe-fozzelhaube-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "弗里德里希·博普，维也纳民俗博物馆 pos/376；馆方标注 CC PDM 1.0，照片正面整幅等比转为 WebP。"
+}
