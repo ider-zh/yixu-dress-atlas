@@ -1,0 +1,44 @@
+{
+  "id": "ch-basel-1822-red-waistcoat-and-breeches",
+  "title": "1822 年巴塞尔州男子的红背心与及膝裤",
+  "date": 1822,
+  "yearRange": [
+    1822,
+    1822
+  ],
+  "when": "1822 年（图版出版）",
+  "era": "近现代",
+  "country": "瑞士",
+  "region": "欧洲",
+  "swissPeriod": "共和国、调停与复辟",
+  "swissRegion": "西北部",
+  "indexPlace": "瑞士 · 巴塞尔州（历史州）",
+  "place": "图版将服饰归为当时尚未分州的巴塞尔州，未注明具体村落。",
+  "group": [
+    "男性",
+    "成年人",
+    "农民"
+  ],
+  "evidence": true,
+  "evidenceType": "手工着色版画 · 英国图书馆 1787.aa.46",
+  "material": "可见厚实深色衣料和浅色袜套。图版未注明纤维或帽毡的具体成分。",
+  "tags": [
+    "巴塞尔",
+    "男装",
+    "三角帽",
+    "背心",
+    "及膝裤"
+  ],
+  "short": "着深色三角帽与长外衣，红背心在衣襟间露出一大片。深色及膝裤配浅色长袜、灰色护腿和黑鞋。",
+  "background": "版画题记称人物为巴塞尔州农民。这种按州描绘服饰的图集，用红背心、外衣和护腿的搭配来表现一位乡村男性。",
+  "caveat": "断代对应图版出版。着色版画只能说明这份图版的配色，数字版本也可能与实体原件存在色差。背心纽扣、护腿扣合和背面裁剪未能辨清。",
+  "sources": [
+    [
+      "英国图书馆原藏，维基共享资源 · 巴塞尔州农民原图与公有领域说明",
+      "https://commons.wikimedia.org/wiki/File:REINHARDT(1822),_Costumes_Suisses_-PAYSAN_DU_CANTON_DE_B%C3%82LE.jpg"
+    ]
+  ],
+  "reference": "images/ch-basel-1822-red-waistcoat-and-breeches-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "莱因哈特原画，1822 年彩色图版，英国图书馆 1787.aa.46。维基共享资源注明为原作国和美国的公有领域。完整图版未裁切，缩放转为 WebP。"
+}

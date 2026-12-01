@@ -1,0 +1,47 @@
+{
+  "id": "ch-lotschental-1896-bridal-striped-shawl",
+  "title": "1896 年勒奇山谷新娘的条纹披巾与白围裙",
+  "date": 1896,
+  "yearRange": [
+    1896,
+    1896
+  ],
+  "when": "1896 年 3 月 14 日（图版所据服装节表演）",
+  "era": "近现代",
+  "country": "瑞士",
+  "region": "欧洲",
+  "swissPeriod": "联邦国家与工业化",
+  "swissRegion": "日内瓦湖区",
+  "indexPlace": "瑞士 · 瓦莱州勒奇山谷",
+  "place": "图版所示礼服来自瓦莱州勒奇山谷（Lötschental），原照拍自苏黎世服装节。目录按联邦统计局大区将瓦莱全州归入日内瓦湖区。",
+  "group": [
+    "女性",
+    "成年人",
+    "新娘"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色照相凹版 · R. Ganz 原照 · 《瑞士服饰》图版 18",
+  "material": "同册文字记述厚重本地毛料和紧身上衣的硬衬骨条。围裙和饰带的具体纤维未详。",
+  "tags": [
+    "瓦莱州",
+    "勒奇山谷",
+    "婚礼",
+    "披巾",
+    "围裙",
+    "花冠"
+  ],
+  "short": "取图版左侧新娘。小冠居于头顶，斜搭的红褐条纹披巾覆在紧身上衣上，白围裙前垂窄橙色饰带，袖口层层收束。",
+  "background": "尤莉·海尔利参与编纂的服饰图集将这对人物标为勒奇山谷的婚礼男女。伴册文字记录新娘衣料和小冠 Schäppeli，帮助识别这件与日常服饰用途不同的礼服。",
+  "caveat": "原片出自服装节的陈列摆拍，光照与印刷会影响配色。围裙褶量、鞋面和长袖的具体缝法为复原推定。",
+  "sources": [
+    [
+      "SWI swissinfo.ch · 阿彭策尔博物馆藏勒奇山谷婚礼男女图版",
+      "https://www.swissinfo.ch/eng/costume-then-and-now/8980350"
+    ],
+    [
+      "1896 年苏黎世服装节图集 · 图版 18 和同册文字转录",
+      "https://world4.info/hochzeitsleute-wallis/"
+    ]
+  ],
+  "reference": null
+}
