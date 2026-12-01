@@ -1,0 +1,42 @@
+{
+  "id": "lk-vakarai-1911-elder-wrap",
+  "title": "瓦卡赖维达人群像中年长男子的浅色腰裹布",
+  "country": "斯里兰卡",
+  "region": "南亚、西亚与高加索",
+  "sriLankaRegion": "东部与乌沃",
+  "sriLankaPeriod": "英属锡兰时期",
+  "date": 1911,
+  "yearRange": [
+    1911,
+    1911
+  ],
+  "when": "1911 年出版（照片摄年未载）",
+  "indexPlace": "斯里兰卡 · 瓦卡赖",
+  "place": "图版题称瓦卡赖（Vakarai），今东部省拜蒂克洛区。",
+  "group": [
+    "男性",
+    "年长者",
+    "日常"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史图版照片",
+  "material": "单色印刷照片所示织物，纤维未详",
+  "tags": [
+    "历史图版照片"
+  ],
+  "short": "下方群像最右侧为一位呈年长外观的男子。盘腿坐姿下，浅布从腰处紧裹，在腿前叠成多层。",
+  "background": "C. G. 与 B. Z. Seligmann 1911 年著作的第 LXVIII 图版收录瓦卡赖三名维达人。此条记录图 2 的右侧一人。",
+  "caveat": "1911 年为出版年。年龄未详，条目依据外观归类。复原以坐姿全身图展示腰裹布，着色、系结与原布料成分未获确认。",
+  "sources": [
+    [
+      "Seligmann 夫妇 · The Veddas，图版 LXVIII，图 2",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d4/The_Veddas_%28IA_veddas01seli_0%29.pdf#page=493"
+    ],
+    [
+      "斯里兰卡政府 · 东部省瓦卡赖行政资料",
+      "https://rti.gov.lk/io-list/"
+    ]
+  ],
+  "reference": null
+}

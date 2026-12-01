@@ -1,0 +1,45 @@
+{
+  "id": "lk-polonnaruwa-gal-vihara-robe",
+  "title": "波隆纳鲁沃石窟寺立像的交臂披袍",
+  "country": "斯里兰卡",
+  "region": "南亚、西亚与高加索",
+  "sriLankaRegion": "北中部古都区",
+  "sriLankaPeriod": "波隆纳鲁沃与朱罗时代",
+  "date": 1165,
+  "yearRange": [
+    1101,
+    1200
+  ],
+  "when": "约 12 世纪（遗址断代）",
+  "indexPlace": "斯里兰卡 · 波隆纳鲁沃",
+  "place": "波隆纳鲁沃 Gal Vihara 石窟寺，花岗岩崖面立像所在处。",
+  "group": [
+    "成人",
+    "礼仪"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "遗址石刻",
+  "material": "石雕显示披袍轮廓，原织物用料和颜色未详",
+  "tags": [
+    "遗址石刻"
+  ],
+  "short": "立像双臂交叠，袍面有近于平行的弯曲衣纹，布料自肩延至脚踝上方。一侧长衣褶随身体轮廓落下。",
+  "background": "Gal Vihara 为波隆纳鲁沃的佛教石刻群。12 世纪立像的人物身份有不同解释，图录按所见披袍登记。",
+  "caveat": "复原依据立像的缠披与衣纹进行穿着示意。布料厚度、叠裹方式、服色与穿用者身份均未直接确认。",
+  "sources": [
+    [
+      "斯里兰卡旅游局 · 佛教遗址与 Gal Vihara",
+      "https://www.srilanka.travel/buddhist-places/pdf/brochure.pdf#page=47"
+    ],
+    [
+      "Michael Gunther · Gal Vihara 立像照片",
+      "https://commons.wikimedia.org/wiki/File:Polonnaruwa_0359.jpg"
+    ],
+    [
+      "联合国教科文组织 · 波隆纳鲁沃古城",
+      "https://whc.unesco.org/en/list/201/"
+    ]
+  ],
+  "reference": null
+}

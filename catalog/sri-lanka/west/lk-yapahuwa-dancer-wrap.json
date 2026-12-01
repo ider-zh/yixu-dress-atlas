@@ -1,0 +1,41 @@
+{
+  "id": "lk-yapahuwa-dancer-wrap",
+  "title": "亚帕胡瓦石刻舞者的宽缘裹裙和侧垂布",
+  "country": "斯里兰卡",
+  "region": "南亚、西亚与高加索",
+  "sriLankaRegion": "西部与西北海岸",
+  "sriLankaPeriod": "丹巴德尼耶与区域王国",
+  "date": 1280,
+  "yearRange": [
+    1272,
+    1284
+  ],
+  "when": "约 13 世纪晚期（古都与雕刻的断代）",
+  "indexPlace": "斯里兰卡 · 亚帕胡瓦",
+  "place": "今西北省库鲁内格勒区亚帕胡瓦古城阶道，石刻所在处。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "建筑石刻与线描",
+  "material": "石刻及摹图显示裹裙和带饰，原材料未详",
+  "tags": [
+    "建筑石刻与线描"
+  ],
+  "short": "图 16 的舞者系曲折叠层腰带，腰两侧有垂布，膝附近可见宽缘及呈弧形扬起的衣摆。",
+  "background": "斯里兰卡中央文化基金列出亚帕胡瓦古都阶道的舞者雕刻。莫勒图沃大学馆藏研究用图 16 至 17 对照不同下装式样。",
+  "caveat": "复原取图 16 下半身。纤维、染色和所描舞种未经石刻确认，布幅和层次采用近似处理。",
+  "sources": [
+    [
+      "斯里兰卡中央文化基金 · 亚帕胡瓦岩城",
+      "https://ccf.gov.lk/heritage-sites/yapahuwa-rock-fortress/"
+    ],
+    [
+      "Priyanka V. M. Karunaratne · Art and Tradition of Sri Lanka，图 16",
+      "https://dl.lib.uom.lk/server/api/core/bitstreams/01fd0f27-a825-4186-9edd-4250911b9a7f/content#page=23"
+    ]
+  ],
+  "reference": null
+}

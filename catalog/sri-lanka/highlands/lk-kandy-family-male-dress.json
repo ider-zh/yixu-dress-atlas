@@ -1,0 +1,37 @@
+{
+  "id": "lk-kandy-family-male-dress",
+  "title": "康提合影中男子的宽圆帽、鼓袖短衣与纹样腰布",
+  "country": "斯里兰卡",
+  "region": "南亚、西亚与高加索",
+  "sriLankaRegion": "中部高地与萨巴拉加穆瓦",
+  "sriLankaPeriod": "英属锡兰时期",
+  "date": 1885,
+  "yearRange": [
+    1880,
+    1899
+  ],
+  "when": "约 19 世纪 80–90 年代（照片题注）",
+  "indexPlace": "斯里兰卡 · 康提",
+  "place": "旧照题注将合影中的家庭归为康提。具体摄影地点没有单独记录。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "单色相片所示织物；原纤维和颜色未详",
+  "tags": [
+    "历史档案照片"
+  ],
+  "short": "右侧站立男子戴宽扁圆帽，深色短上衣的袖子鼓起并收在肘侧。浅色下装上缘叠有宽纹样腰布。",
+  "background": "所引合影数字本来自锡兰早期摄影研究，收录时将人像归为康提家庭。照片中站立者和坐者各有不同搭配。",
+  "caveat": "复原只取右侧站立者，省去手杖和背景。浅深关系根据原图近似，帽顶固定和布带系法无法确认。",
+  "sources": [
+    [
+      "维基共享资源 · 康提家庭合影；所引来源 A Reappraisal of Photography in Ceylon 1850–1900",
+      "https://commons.wikimedia.org/wiki/File:Sinhalese_Family_from_Kandy,_ca._1880.jpg"
+    ]
+  ],
+  "reference": null
+}

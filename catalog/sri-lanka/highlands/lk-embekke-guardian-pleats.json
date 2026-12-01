@@ -1,0 +1,41 @@
+{
+  "id": "lk-embekke-guardian-pleats",
+  "title": "恩贝凯木雕守护者的叠层头饰与扇褶下装",
+  "country": "斯里兰卡",
+  "region": "南亚、西亚与高加索",
+  "sriLankaRegion": "中部高地与萨巴拉加穆瓦",
+  "sriLankaPeriod": "丹巴德尼耶与区域王国",
+  "date": 1370,
+  "yearRange": [
+    1301,
+    1500
+  ],
+  "when": "约 14–15 世纪（寺院木雕断代）",
+  "indexPlace": "斯里兰卡 · 恩贝凯",
+  "place": "康提区恩贝凯神庙，门框守护者木雕所在处。",
+  "group": [
+    "未限定",
+    "礼仪"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "建筑木雕",
+  "material": "木雕显示头饰与下装结构，原织物不详",
+  "tags": [
+    "建筑木雕"
+  ],
+  "short": "研究图版左下守护者膝前有呈扇形展开的衣褶，腰腹可见装饰层，头顶有多层饰件。",
+  "background": "图版把这一守护者识别为恩贝凯神庙的雕刻；宾夕法尼亚大学的建筑图像档案将同一寺院的相关木柱雕刻断为 14–15 世纪。",
+  "caveat": "复原只展示雕像的服装轮廓，省去手持物及夸张姿势。罩身素布、织物颜色和帽饰材质为推定。",
+  "sources": [
+    [
+      "A Review on Gampola Era Door Entrance Decoration Carvings，印页 312，左下图",
+      "https://ijhssm.org/issue_dcp/A%20Review%20on%20Gampola%20Era%20Door%20Entrance%20Decoration%20Carvings%20in%20Sri%20Lanka.pdf#page=6"
+    ],
+    [
+      "宾夕法尼亚大学 · 恩贝凯木雕档案与年代",
+      "https://colenda.library.upenn.edu/catalog/81431-p31v5cf1p"
+    ]
+  ],
+  "reference": null
+}

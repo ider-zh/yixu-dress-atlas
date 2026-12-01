@@ -1,0 +1,37 @@
+{
+  "id": "lk-brandes-1785-wrap",
+  "title": "布兰德斯笔下锡兰士兵的浅头布与膝间围布",
+  "country": "斯里兰卡",
+  "region": "南亚、西亚与高加索",
+  "sriLankaRegion": "地点未详",
+  "sriLankaPeriod": "科特、康提与沿海殖民势力",
+  "date": 1785,
+  "yearRange": [
+    1785,
+    1786
+  ],
+  "when": "1785–1786 年（水彩档案）",
+  "indexPlace": "斯里兰卡 · 具体画中地点未详",
+  "place": "画稿馆藏题名为锡兰，未标明绘中村镇。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史水彩",
+  "material": "纸本水彩所示织物，原纤维未详",
+  "tags": [
+    "历史水彩"
+  ],
+  "short": "中间三人一组中，最靠前的人系浅色头布，腰间裹布在膝前交叠，边端下垂。邻近人物也有浅色下装。",
+  "background": "荷兰国立博物馆将 Jan Brandes 的画稿题为锡兰的 Lascorijns 或僧伽罗士兵。",
+  "caveat": "只复原中间三人中居前的一位。画稿对衣物颜色和褶皱作过取舍，原系法和各人身分没有单列确认。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · Lascorijns of Singalese soldaten op Ceylon",
+      "https://www.rijksmuseum.nl/en/collection/object/Lascorijns-of-Singalese-soldaten-op-Ceylon--8c8bf4e8599fde2b3199e20e4bc19fc5"
+    ]
+  ],
+  "reference": null
+}

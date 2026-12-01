@@ -1,0 +1,41 @@
+{
+  "id": "lk-sigiriya-wall-painting",
+  "title": "锡吉里耶岩画女子的高髻、圆耳饰和短项饰",
+  "country": "斯里兰卡",
+  "region": "南亚、西亚与高加索",
+  "sriLankaRegion": "北中部古都区",
+  "sriLankaPeriod": "阿努拉德普勒与早期王国",
+  "date": 485,
+  "yearRange": [
+    477,
+    495
+  ],
+  "when": "约 5 世纪晚期（遗址文献与壁画断代）",
+  "indexPlace": "斯里兰卡 · 锡吉里耶",
+  "place": "今马特莱区锡吉里耶岩壁内的壁画，列入北中部古都区。该地行政上属于中央省。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "考古壁画",
+  "material": "岩壁彩绘；发饰与首饰实物材质未详",
+  "tags": [
+    "考古壁画"
+  ],
+  "short": "所据照片中左侧女子头部高束，髻上有绿调椭圆饰，耳垂佩圆饰，颈部有弯曲的短项饰。",
+  "background": "联合国教科文组织将锡吉里耶宫城遗迹与迦叶波一世联系。留存的彩绘女子形象提供了装饰轮廓的图像证据。",
+  "caveat": "复原仅取头、颈及肩缘，照岩画色调近似表现。画中女子身份、发饰固定方式及饰件实材尚未确定。",
+  "sources": [
+    [
+      "联合国教科文组织 · 锡吉里耶古城",
+      "https://whc.unesco.org/en/list/202/"
+    ],
+    [
+      "Michael Gunther · 锡吉里耶壁画全幅，左侧人物",
+      "https://commons.wikimedia.org/wiki/File:Sigiriya_0161.jpg"
+    ]
+  ],
+  "reference": null
+}
