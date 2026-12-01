@@ -522,9 +522,9 @@ const chronologyNotes = {
 const chronologySources = {
   "格鲁吉亚": [
     ["联合国教科文组织世界遗产资料 · 科尔基斯、伊比利亚与格鲁吉亚统一", "https://whc.unesco.org/document/157523#page=34"],
-    ["格鲁吉亚国家档案馆 · 第一民主共和国", "https://www.archive.gov.ge/en/sakartelos-pirveli-demokratiuli-respublika"],
+    ["美国国会图书馆 · 卡尔特利—卡赫季并入俄罗斯帝国", "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ar/armeniaazerbaija00curt/armeniaazerbaija00curt.pdf#page=221"],
+    ["格鲁吉亚国家档案馆 · 第一民主共和国", "https://archive.gov.ge/en/sakartelos-pirveli-demokratiuli-respublika"],
     ["格鲁吉亚国家档案馆 · 1991 年恢复独立", "https://ais.archive.gov.ge/en/sakartvelos-damoukideblobis-aghdgena-1"],
-    ["联合国数字图书馆 · 格鲁吉亚国家历史概述", "https://digitallibrary.un.org/record/425055?ln=en"],
   ],
   "乌克兰": [
     ["加拿大乌克兰研究所 · 乌克兰历史总览", "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CHI%5CHistoryofUkraine.htm"],

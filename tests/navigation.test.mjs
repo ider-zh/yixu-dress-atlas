@@ -1446,3 +1446,49 @@ test("Ukraine combines its regions, chronology and ages with direct details", ()
   assert.equal(elder.node("#ukraine-region-filter").hidden, true);
   assert.equal(elder.writtenUrl().searchParams.has("ukraineRegion"), false);
 });
+
+test("Georgia lists seven historical stages before catalog entries are available", () => {
+  const atlas = load("?view=time&country=格鲁吉亚", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "格鲁吉亚") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "格鲁吉亚服饰时间线");
+  assert.equal(atlas.node("#georgia-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前、科尔基斯与伊比利亚", "基督教王国与统一时代", "王国分立与帝国之间",
+    "帝俄统治与民族复兴", "民主共和国与苏维埃初期", "战后苏维埃时期", "独立与当代",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("Georgia combines its regions, chronology and ages with direct details", () => {
+  const atlas = load("?view=time&country=格鲁吉亚");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.georgiaPeriod)).size, 7);
+  assert(atlas.evaluate(`getItems().every(item => georgiaRegionsOrder.includes(item.georgiaRegion)
+    && historicalStageRange("格鲁吉亚", item.georgiaPeriod) && item.region === "南亚、西亚与高加索")`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/ge-alpana-1912-akaki-and-gogutsa.webp");
+  for (const region of ["第比利斯与卡尔特利", "卡赫季", "中西部与黑海沿岸", "大高加索山地", "南部与梅斯赫季"]) {
+    atlas.node("#georgia-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.georgiaRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("georgiaRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const elder = load("?view=time&country=格鲁吉亚&georgiaRegion=中西部与黑海沿岸&period=帝俄统治与民族复兴&who=年长者#ge-alpana-1912-akaki-and-gogutsa");
+  assert.equal(elder.node("#detail").open, true);
+  assert.equal(elder.node("#georgia-region").value, "中西部与黑海沿岸");
+  assert.equal(elder.node("#period-jump").value, "帝俄统治与民族复兴");
+  assert(elder.evaluate(`getItems().some(item => item.id === "ge-alpana-1912-akaki-and-gogutsa")
+    && getItems().every(item => item.group.includes("年长者"))`));
+  elder.evaluate('setCountry("乌克兰")');
+  assert.equal(elder.node("#georgia-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("georgiaRegion"), false);
+});

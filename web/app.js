@@ -81,6 +81,7 @@ const coverIds = new Map([
   ["冰岛", "is-hegranes-1860-sigurlaug-skautbuningur"],
   ["菲律宾", "ph-1956-edith-nakpil-rabat-salvacion-lim-terno"],
   ["乌克兰", "ua-kyiv-1884-lesya-ukrainka-floral-wreath-and-beads"],
+  ["格鲁吉亚", "ge-alpana-1912-akaki-and-gogutsa"],
 ]);
 const countryCovers = new Map();
 for (const item of historicalItems) {
