@@ -481,6 +481,7 @@ const chronologySources = {
     ["爱尔兰议会 · 诺曼时期至联合前的议会史", "https://www.oireachtas.ie/en/visit-and-learn/history-and-buildings/history-of-parliament-in-ireland/"],
     ["都柏林邮政总局博物馆 · 1916 年以来时间线", "https://www.gpomuseum.ie/explore/history/"],
     ["爱尔兰旅游局 · 四个传统省的郡界与归属", "https://www.ireland.com/en-us/help-and-advice/practical-information/irelands-counties-and-provinces/"],
+    ["欧盟委员会驻爱尔兰代表处 · 1973 年加入欧洲经济共同体", "https://ireland.representation.ec.europa.eu/about-us/irelands-eu-membership_en"],
   ],
   "克罗地亚": [
     ["米罗斯拉夫·克尔莱扎词典编纂研究所 · 克罗地亚历史概述", "https://croatia.eu/index.php/en/home-en/history"],

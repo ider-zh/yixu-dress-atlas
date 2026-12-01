@@ -1267,3 +1267,47 @@ test("Croatia combines its periods, regions and age groups with direct links", (
   assert.equal(teen.node("#croatia-region-filter").hidden, true);
   assert.equal(teen.writtenUrl().searchParams.has("croatiaRegion"), false);
 });
+
+test("Ireland lists seven periods with an empty catalog", () => {
+  const atlas = load("?view=time&country=爱尔兰", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "爱尔兰") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "爱尔兰服饰时间线");
+  assert.equal(atlas.node("#ireland-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前与铁器时代", "早期基督教与维京时代", "盎格鲁-诺曼与中世纪诸领",
+    "都铎征服、移民殖垦与王国", "联合王国与独立运动", "自由邦、共和国与社会转型", "欧洲一体化与当代",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("Ireland supports its four regions, periods, age groups and direct details", () => {
+  const atlas = load("?view=time&country=爱尔兰");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.irelandPeriod)).size, 7);
+  assert(atlas.evaluate(`getItems().every(item => irelandRegionsOrder.includes(item.irelandRegion)
+    && historicalStageRange("爱尔兰", item.irelandPeriod))`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/ie-galway-c1904-mrs-heany-plaid-shawl.webp");
+  for (const region of ["伦斯特", "芒斯特", "康诺特", "阿尔斯特南部"]) {
+    atlas.node("#ireland-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.irelandRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("irelandRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const teen = load("?view=time&country=爱尔兰&irelandRegion=芒斯特&period=欧洲一体化与当代&who=青少年#ie-cork-1991-dave-lordan-teen-casualwear");
+  assert.equal(teen.node("#detail").open, true);
+  assert.equal(teen.node("#ireland-region").value, "芒斯特");
+  assert.equal(teen.node("#period-jump").value, "欧洲一体化与当代");
+  teen.evaluate('setCountry("克罗地亚")');
+  assert.equal(teen.node("#ireland-region-filter").hidden, true);
+  assert.equal(teen.writtenUrl().searchParams.has("irelandRegion"), false);
+});
