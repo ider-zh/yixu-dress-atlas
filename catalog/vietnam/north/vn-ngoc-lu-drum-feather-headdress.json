@@ -1,0 +1,52 @@
+{
+  "id": "vn-ngoc-lu-drum-feather-headdress",
+  "title": "东山文化玉缕铜鼓纹样中的鸟羽头冠与短围裙",
+  "date": -251,
+  "yearRange": [
+    -500,
+    -1
+  ],
+  "when": "距今约 2500–2000 年（馆方概略断代）",
+  "era": "工业革命前",
+  "country": "越南",
+  "region": "东亚与东南亚",
+  "vietnamPeriod": "史前与早期诸国",
+  "vietnamRegion": "北部",
+  "indexPlace": "今越南 · 红河三角洲",
+  "place": "铜鼓在红河三角洲如卓（Như Trác）、旧河南省里仁县一带出土，现藏河内越南国家历史博物馆。",
+  "group": [
+    "未限定"
+  ],
+  "evidence": true,
+  "evidenceType": "青铜器纹样 · 越南国家历史博物馆 LSb.5722",
+  "material": "青铜器线纹表现羽状头饰与围裙。实际纤维、羽种以及绑扎用材未详。",
+  "tags": [
+    "东山文化",
+    "玉缕铜鼓",
+    "羽冠",
+    "围裙",
+    "乐舞纹"
+  ],
+  "short": "鼓面内侧的人物纹样有戴高羽饰的队伍。选内圈乐舞队列中一位侧身羽饰人物，头饰向上张开，腰下的短围裳轮廓呈宽楔形。",
+  "background": "这件铜鼓的内外纹带分别记录人、屋、鹿、飞鸟等造型。越南国家历史博物馆将鼓面第六圈的羽饰人物与乐舞和节庆活动联系起来。",
+  "caveat": "图像被高度简化，人物性别与年龄未定。复原只根据侧影呈现冠与围裳，用成人示范；素色上衣及短内裤是现代展示配搭。羽种、布料、颜色与固定方式为推定，编年使用馆方约数对应的宽区间。",
+  "sources": [
+    [
+      "越南国家历史博物馆 · 玉缕铜鼓与鼓面的第六圈纹饰",
+      "https://baotanglichsuquocgia.vn/en/Articles/1004/19804/vietnams-national-treasure-ngoc-lu-bronze-drum.html"
+    ],
+    [
+      "越南国家历史博物馆 · 玉缕铜鼓 LSb.5722，越南文馆藏断代",
+      "https://vnmh.com.vn/vi/Articles/1001/73637/bao-vat-quoc-gia-trong-ngoc-lu.html"
+    ],
+    [
+      "越南国家数字文化库 · 玉缕铜鼓纹样与出土地",
+      "https://dt.gov.vn/data/trong-dong-ngoc-lu"
+    ],
+    [
+      "赫尔辛基艺术大学 · 东山鼓所绘羽冠及裙状下装",
+      "https://disco.teak.fi/asia/earliest-sources/"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vn-thanh-hoa-17c-trinh-thi-ngoc-truc-crown",
+  "title": "17 世纪郑氏玉竹像的莲纹冠与云肩礼服",
+  "date": 1650,
+  "yearRange": [
+    1601,
+    1700
+  ],
+  "when": "17 世纪（越南文化遗产局断代）",
+  "era": "工业革命前",
+  "country": "越南",
+  "region": "东亚与东南亚",
+  "vietnamPeriod": "莫黎对峙与郑阮分治",
+  "vietnamRegion": "中部沿海",
+  "indexPlace": "越南 · 清化密山寺",
+  "place": "漆木像采自清化密山寺（Mật Sơn，亦称大悲寺），今藏河内越南美术博物馆。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "漆木肖像 · 越南美术博物馆 2075.ĐK/a2 - 363",
+  "material": "雕像保有漆色，原着装织料、首饰用材和制作方法未详。",
+  "tags": [
+    "黎朝中兴",
+    "郑氏玉竹",
+    "冠",
+    "云肩",
+    "宗教肖像"
+  ],
+  "short": "郑氏玉竹端坐，叠层冠上见莲纹和焰纹，额前拱龛中有一尊小阿弥陀佛。宽袖红袍叠于内袍之上，外覆云肩，胸前的长串饰垂至膝前。",
+  "background": "郑氏玉竹（1595–1660）是黎神宗的皇后、郑梉之女，后于笔塔寺皈依佛门。越南文化遗产局指出雕像刻出三层内袍和外层云肩，并在云肩前部辨识出双龙朝凤。",
+  "caveat": "以密山寺这尊后佛肖像可见的着装和色块为据。像中的礼仪图像兼有佛教含义；复原不据其容貌确定确切年龄，细纹样、宝珠、衣料及不可见部分为推定。",
+  "sources": [
+    [
+      "越南文化遗产局 · 郑氏玉竹皇后像，2075.ĐK/a2 - 363",
+      "https://dsvh.gov.vn/tuong-hoang-hau-trinh-thi-ngoc-truc-3051"
+    ],
+    [
+      "维基共享资源 · Hoangkid 的 CC0 正面照",
+      "https://commons.wikimedia.org/wiki/File:Queen_Trinh_Thi_Ngoc_Truc,_Mat_pagoda,_Thanh_Hoa_province,_early_17th_century_AD,_lacquered_wood_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC04915.JPG"
+    ]
+  ],
+  "reference": "images/vn-thanh-hoa-17c-trinh-thi-ngoc-truc-crown-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "郑氏玉竹后佛像，越南美术博物馆 2075.ĐK/a2 - 363。Hoangkid 拍摄，CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/），保留原图比例、未裁切并转为 WebP。"
+}

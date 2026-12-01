@@ -1,0 +1,38 @@
+{
+  "id": "vn-haiduong-1632-duchess-gold-bordered-robe",
+  "title": "1632 年东阳寺阮世美夫人像的金纹衣边与宽袖",
+  "date": 1632,
+  "yearRange": [1632, 1632],
+  "when": "1632 年（木像原型的馆方标签断代）",
+  "era": "工业革命前",
+  "country": "越南",
+  "region": "东亚与东南亚",
+  "vietnamPeriod": "莫黎对峙与郑阮分治",
+  "vietnamRegion": "北部",
+  "indexPlace": "越南 · 历史上的海阳省东阳寺",
+  "place": "越南美术博物馆展签将原型木像标为海阳省四岐地区东阳寺（Chùa Đông Dương）来源。复原采用河内馆内的陈列造像。",
+  "group": ["女性", "贵族"],
+  "evidence": true,
+  "evidenceType": "馆陈木雕肖像 · 阮世美郡公夫人像",
+  "tags": ["后黎朝", "宽袖", "金纹缘饰", "木雕"],
+  "short": "木像作盘坐状，圆形内领外叠斜襟。金色卷纹缘带由双肩延伸至胸口和衣缘。肩上金纹下排列垂饰，袖片铺向盘坐的膝侧。",
+  "background": "造像表现后黎朝时期北部贵族女性的服饰层次。越南美术博物馆展签将人物记为郡公阮世美（Nguyễn Thế Mỹ）的夫人，赋予雕像明确的身份与地域线索。",
+  "caveat": "以博物馆陈列的复制像所见为依据，1632 年指展签所列原型断代。木雕漆层不能直接证明织物材质、染色或刺绣工艺，复原将其可辨颜色和金色缘饰转译为可穿服装。",
+  "sources": [
+    [
+      "Daderot · 越南美术博物馆展件与展签原照，CC0",
+      "https://commons.wikimedia.org/wiki/File:Duke_Nguyen_The_My%27s_wife,_Dong_Duong_pagoda,_Hai_Duong_province,_1632_AD,_lacquered_wood_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC04856.JPG"
+    ],
+    [
+      "Bridgeman Images · 东阳寺阮世美夫人像，5309889",
+      "https://www.bridgemanimages.com/en-US/vietnamese-school-17th-century/duchess-nguyen-the-my-dong-duong-pagoda-hai-duong-province-1632-lacquered-wood/lacquered-wood/asset/5309889"
+    ],
+    [
+      "《Mõ》服饰研究专刊 · 阮世美夫人像原型及馆陈复制件",
+      "https://cdnc.heyzine.com/files/uploaded/a1b19c79b54e0362cd8f4a88e4da2ed93e3146f0-1.pdf#page=101"
+    ]
+  ],
+  "reference": "images/vn-haiduong-1632-duchess-gold-bordered-robe-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Daderot 摄，越南美术博物馆陈列之阮世美郡公夫人像与展签，维基共享资源 CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。缩放转为 WebP，未裁切。"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "vn-long-toan-1969-child-donated-shirt",
+  "title": "1969 年隆全孤儿院儿童试穿的浅色短袖衣",
+  "date": 1969,
+  "yearRange": [
+    1969,
+    1969
+  ],
+  "when": "1969 年 8 月（照片档案）",
+  "era": "近现代",
+  "country": "越南",
+  "region": "东亚与东南亚",
+  "vietnamPeriod": "独立、战争与分治",
+  "vietnamRegion": "南部",
+  "indexPlace": "越南 · 巴地附近隆全",
+  "place": "档案定位于南部福绥省巴地附近隆全（Long Toan，越南语 Long Toàn）的一家孤儿院。",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "彩色档案照片",
+  "evidence": true,
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "画面中背向镜头、正在被协助试衣的孩子穿浅色短袖上衣和及大腿的浅色短裤，赤脚站立。",
+  "background": "澳大利亚战争纪念馆记录，这是 1969 年澳大利亚第一民事事务单位在孤儿院分发捐赠物时的照片。浅色短袖是当时正在试穿的捐赠衣物，照片也可看见孩子已穿的短裤。",
+  "caveat": "只复原画面中央试衣儿童。原照主要呈现背面，前领和开合方式、面料成分以及衣物产地未详，人物面貌亦不据原图推定。",
+  "sources": [
+    [
+      "澳大利亚战争纪念馆 · 隆全孤儿院照片 EKN/69/0070/VN",
+      "https://www.awm.gov.au/collection/C290276"
+    ],
+    [
+      "公有领域标识",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/vn-long-toan-1969-child-donated-shirt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "澳大利亚战争纪念馆 EKN/69/0070/VN，档案页标注版权已届满（公有领域）。原档案图版按比例转为 WebP，保留馆标。"
+}

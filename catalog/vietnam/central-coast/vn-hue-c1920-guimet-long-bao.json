@@ -1,0 +1,43 @@
+{
+  "id": "vn-hue-c1920-guimet-long-bao",
+  "title": "20 世纪前期顺化宫廷的金线刺绣龙袍",
+  "date": 1920,
+  "yearRange": [
+    1901,
+    1945
+  ],
+  "when": "20 世纪上半叶（阮朝，研究者推测约 1916–1925 年）",
+  "era": "近现代",
+  "country": "越南",
+  "region": "东亚与东南亚",
+  "vietnamPeriod": "殖民扩张与阮朝末期",
+  "vietnamRegion": "中部沿海",
+  "indexPlace": "越南 · 顺化",
+  "place": "此袍属于顺化阮朝宫廷礼服系统，单件的制作地点和实际穿用地点未详。现藏法国吉美博物馆。",
+  "group": [
+    "男性",
+    "君主"
+  ],
+  "evidence": true,
+  "evidenceType": "传世礼服 · 吉美博物馆 MA 12950",
+  "tags": [
+    "龙袍",
+    "阮朝",
+    "宫廷礼服",
+    "刺绣"
+  ],
+  "short": "黄缎袍为圆领右侧系合，衣身宽阔，两袖宽而长。龙纹与蓝色云纹分布于衣身和袖面，袍底以海水波纹为界。",
+  "background": "这类袍服可用于即位、寿辰和岁首典礼。吉美博物馆所藏龙袍以丝缎制成，绣金线并缀金属亮片；研究者依据龙纹构图推测它可能制作于启定帝在位期间。",
+  "caveat": "依据实物平展图复现裁剪轮廓、颜色与主纹样。实际穿者未经证实，亮片密度、内搭和鞋履为示意，背侧腋下结构仅见文献说明。",
+  "sources": [
+    [
+      "《Arts Asiatiques》 · 吉美博物馆纺织品入藏研究，图 31，MA 12950",
+      "https://www.persee.fr/doc/arasi_0004-3958_2020_num_75_1_2076"
+    ],
+    [
+      "越南国家历史博物馆 · 阮朝宫廷服饰制度",
+      "https://baotanglichsuquocgia.vn/vi/Articles/3096/18303/trang-phuc-cung-djinh-trieu-nguyen.html"
+    ]
+  ],
+  "reference": null
+}

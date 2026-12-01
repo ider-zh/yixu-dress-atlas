@@ -1,0 +1,27 @@
+{
+  "id": "vn-hmong-1964-ma-thi-mai-pleated-skirt",
+  "title": "1964 年马氏迈十五岁时缝制的赫蒙族百褶裙",
+  "date": 1964,
+  "yearRange": [1964, 1964],
+  "when": "1964 年（据制作者口述）",
+  "era": "近现代",
+  "country": "越南",
+  "region": "东亚与东南亚",
+  "vietnamPeriod": "独立、战争与分治",
+  "vietnamRegion": "北部",
+  "indexPlace": "越南 · 北部山区",
+  "place": "制作者迁居西原前的北部家乡，制作村镇未详。1987 年她把裙子带到多乐省，后捐给多乐博物馆。",
+  "group": ["女性", "青少年"],
+  "evidence": true,
+  "evidenceType": "传世织物 · 多乐博物馆展品与制作者口述",
+  "material": "馆方图版可见深色织物与彩线装饰，具体纤维未注",
+  "tags": ["赫蒙族", "百褶裙", "嫁妆", "织物实物", "北部山区"],
+  "short": "裙腰有绿色系带，深色裙身形成密褶。下段接宽幅蓝灰色纹带，间隔点缀红、粉、绿色小纹样。",
+  "background": "馆方记载，马氏迈（Ma Thị Mải）十五岁时花两个月缝好这条裙子，次年结婚。她随后携裙迁居多乐省并长期保存，裙子见证了北部山区服饰随家庭迁居进入西原。",
+  "caveat": "史料为平铺的裙子。穿着后褶量和长度随系法及体型变化。复原中的素色上衣、腿部搭配、鞋和人物面貌为示意。年龄指制作者缝制此裙时的年龄。",
+  "sources": [
+    ["多乐博物馆 · 北部山区民族服饰，马氏迈藏品图与口述", "https://daklakmuseum.vn/tin-tuc-su-kien/bai-viet/trang-phuc-cac-dan-toc-mien-nui-phia-bac--tai-bao-tang-dak-lak"],
+    ["多乐博物馆 · 百褶裙藏品图", "https://daklakmuseum.vn/static/huyquansu/imgs/165353421061811dd.-591.jpg"]
+  ],
+  "reference": null
+}

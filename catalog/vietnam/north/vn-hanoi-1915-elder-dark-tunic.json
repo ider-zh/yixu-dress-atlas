@@ -1,0 +1,45 @@
+{
+  "id": "vn-hanoi-1915-elder-dark-tunic",
+  "title": "1915 年河内年长男子的深色直身长衣与浅裤",
+  "date": 1915,
+  "yearRange": [
+    1915,
+    1915
+  ],
+  "when": "1915 年 2 月（彩色玻璃照片）",
+  "era": "近现代",
+  "country": "越南",
+  "region": "东亚与东南亚",
+  "vietnamPeriod": "殖民扩张与阮朝末期",
+  "vietnamRegion": "北部",
+  "indexPlace": "越南 · 河内",
+  "place": "阿尔贝·卡恩博物馆档案记为河内，街巷或具体住址未详。",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "evidence": true,
+  "evidenceType": "奥托克罗姆彩色玻璃照片 · 阿尔贝·卡恩博物馆 A5537",
+  "tags": [
+    "便服",
+    "包头巾",
+    "长衣",
+    "历史照片"
+  ],
+  "short": "男子戴深色包头巾，身穿及膝以下的深色长衣，衣侧露出宽松浅色裤腿，脚穿平底深色便鞋。",
+  "background": "莱昂·比西在「地球档案」项目赴印度支那期间拍摄此照。拍摄者将此人记为年长男子，照片具体呈现了北部河内的便服搭配和穿着层次。",
+  "caveat": "按原照可见色调与直身轮廓复原，染色深浅随彩色玻璃照与扫描版本而异。原照中的烟具、省略的手持动作与室内陈设均未重现。",
+  "sources": [
+    [
+      "阿尔贝·卡恩博物馆 · 莱昂·比西《一位抽水烟的年长男子》，A5537",
+      "https://collections.albert-kahn.hauts-de-seine.fr/document/un-homme-age-fumant-sa-pipe-a-eau/617a7a3bcf8b8968b334460a"
+    ],
+    [
+      "维基共享资源 · 阿尔贝·卡恩博物馆 A5537 的 CC0 数字图像",
+      "https://commons.wikimedia.org/wiki/File:Un_homme_%C3%A2g%C3%A9_fumant_sa_pipe_%C3%A0_eau_-_A5537.jpg"
+    ]
+  ],
+  "reference": "images/vn-hanoi-1915-elder-dark-tunic-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "阿尔贝·卡恩博物馆，莱昂·比西摄，地球档案 A5537，维基共享资源标注 CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。缩放转为 WebP，未裁切。"
+}

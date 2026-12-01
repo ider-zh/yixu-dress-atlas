@@ -1,0 +1,47 @@
+{
+  "id": "vn-tonkin-1931-copper-merchant-long-tunic",
+  "title": "1931 年展会照片中北圻铜器商人的深色长衣",
+  "date": 1931,
+  "yearRange": [
+    1931,
+    1931
+  ],
+  "when": "1931 年 10 月 8 日（彩色档案照片）",
+  "era": "近现代",
+  "country": "越南",
+  "region": "东亚与东南亚",
+  "vietnamPeriod": "殖民扩张与阮朝末期",
+  "vietnamRegion": "北部",
+  "indexPlace": "越南北部 · 北圻服饰",
+  "place": "照片摄于法国巴黎万森讷森林的国际殖民博览会。按馆方对画面中铜器商人为北圻（Tonkin，越南北部）人士的辨识归入北部。",
+  "group": [
+    "男性",
+    "商人"
+  ],
+  "evidenceType": "奥托克罗姆彩色玻璃底片",
+  "evidence": true,
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "取图中右侧坐着的铜器商人。他戴低矮深色圆形头饰，穿朴素深色长衣、浅白宽腿长裤及深棕色便鞋。深色衣片在膝前分开，露出浅色长裤。",
+  "background": "摄影者弗雷德里克·加德梅尔于 1931 年 10 月在巴黎展会拍摄当地展台的两名北越铜器商人。藏品属于阿尔贝·卡恩博物馆《地球档案》。",
+  "caveat": "照片呈现两名商人在境外展会中的服装。复原取右方坐姿人物，改为自然站姿。照片中不清楚的织物纤维、背部结构及扣合方式作近似处理。",
+  "sources": [
+    [
+      "阿尔贝·卡恩博物馆《地球档案》· A 66 076，官方编目",
+      "https://opendata.hauts-de-seine.fr/api/explore/v2.1/catalog/datasets/archives-de-la-planete/records?where=identifiant_fakir%20%3D%20%22IF52387%22"
+    ],
+    [
+      "阿尔贝·卡恩博物馆 · 数字馆藏使用说明",
+      "https://albert-kahn.hauts-de-seine.fr/en/les-collections/ressources-documentaires/nos-ressources-numeriques"
+    ],
+    [
+      "CC BY 4.0 授权",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/vn-tonkin-1931-copper-merchant-long-tunic-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "弗雷德里克·加德梅尔摄，阿尔贝·卡恩博物馆／法国上塞纳省《地球档案》，A 66 076；档案列明 CC BY 4.0。图版按原比例转为 WebP，未裁切。复原选右侧坐姿人物。"
+}
