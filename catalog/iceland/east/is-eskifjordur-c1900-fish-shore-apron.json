@@ -1,0 +1,46 @@
+{
+  "id": "is-eskifjordur-c1900-fish-shore-apron",
+  "title": "约 1900 年埃斯基菲厄泽尔洗鱼场景中的白头巾与围裙",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1900
+  ],
+  "when": "约 1900 年（馆方断代）",
+  "era": "近现代",
+  "country": "冰岛",
+  "region": "欧洲",
+  "icelandPeriod": "宪政与自治",
+  "icelandRegion": "东部",
+  "indexPlace": "冰岛 · 埃斯基菲厄泽尔海岸",
+  "place": "弗雷德里克·豪厄尔约在 1900 年拍摄于冰岛东部埃斯基菲厄泽尔（Eskifjörður）的碎石海岸。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片 · 康奈尔大学图书馆 1923.4.04",
+  "material": "照片显示浅色头巾和围裙、深色上衣和裙装，纤维与原色未详。",
+  "tags": [
+    "围裙",
+    "头巾",
+    "海岸劳动",
+    "东部",
+    "历史照片"
+  ],
+  "short": "取照片右后部、双手横在腰前站立的女性。她佩戴围绕脸部的浅色头巾，巾角向肩垂下，深色长袖上衣外系及膝浅色围裙，围裙下仍露出深色长裙。",
+  "background": "照片记录海边洗鱼与围观的人群。馆方标题同时提及冰岛和法罗群岛女性，未区分所选人物籍贯。",
+  "caveat": "身份与年龄未证实。照片没有清楚显示衣扣、袖口织法、围裙后部或鞋履，复原只示意原图可见轮廓与明暗。",
+  "sources": [
+    [
+      "康奈尔大学图书馆 · 1923.4.04，地点与断代",
+      "https://digital.library.cornell.edu/catalog/ss:269078"
+    ],
+    [
+      "康奈尔大学图书馆 · 公有领域照片",
+      "https://www.flickr.com/photos/cornelluniversitylibrary/4558930052/"
+    ]
+  ],
+  "reference": "images/is-eskifjordur-c1900-fish-shore-apron-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "弗雷德里克·豪厄尔，编号 1923.4.04。图源为康奈尔大学图书馆珍稀文献与手稿部，公有领域；保持全场景，缩放转 WebP。"
+}

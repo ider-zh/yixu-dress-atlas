@@ -1,0 +1,45 @@
+{
+  "id": "is-reykjavik-1910-posthusstraeti-peysufot",
+  "title": "1910 年雷克雅未克邮局街的女式长披风",
+  "date": 1910,
+  "yearRange": [
+    1910,
+    1910
+  ],
+  "when": "1910 年 7 月 3–4 日（底片说明）",
+  "era": "近现代",
+  "country": "冰岛",
+  "region": "欧洲",
+  "icelandPeriod": "宪政与自治",
+  "icelandRegion": "首都区与西南部",
+  "indexPlace": "冰岛 · 雷克雅未克邮局街",
+  "place": "在雷克雅未克市中心邮局街（Pósthússtræti）拍摄，镜头朝北。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片 · 雷克雅未克摄影博物馆 FFF 0067",
+  "material": "原图可见深色衣身、浅色衣缘围边与颈前覆布，具体纤维未确认。",
+  "tags": [
+    "民族服装",
+    "长披风",
+    "城市街景",
+    "历史照片"
+  ],
+  "short": "街景中央、与两位男性交谈的女性穿传统 peysuföt。外披长披风 möttull，垂至小腿下缘，前缘和下缘可见浅色饰边。",
+  "background": "雷克雅未克摄影博物馆保留的街景资料把中间女性的组合辨认为 peysuföt 与 möttull，呈现传统款式在城市街头的实际穿着。",
+  "caveat": "黑白照片中内层及披风背面不可见，复原保留轮廓和明暗关系，颈前的系结细部为推定。",
+  "sources": [
+    [
+      "雷克雅未克摄影博物馆 · FFF 0067 原照片及授权说明",
+      "https://commons.wikimedia.org/wiki/File:FFF_0067.jpg"
+    ],
+    [
+      "冰岛国民服装委员会 · peysuföt 与民族服装",
+      "https://www.heimilisidnadur.is/en/icelandic-costume/national-costumes"
+    ]
+  ],
+  "reference": "images/is-reykjavik-1910-posthusstraeti-peysufot-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "雷克雅未克摄影博物馆 FFF 0067，原图登记公有领域；参考图裁出中央人物及交谈对象并转换 WebP。"
+}

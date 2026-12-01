@@ -1,0 +1,46 @@
+{
+  "id": "is-stykkisholmur-c1900-ruched-bodice",
+  "title": "约 1900 年斯蒂基斯霍尔米的抽褶上衣",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1900
+  ],
+  "when": "约 1900 年（馆方断代）",
+  "era": "近现代",
+  "country": "冰岛",
+  "region": "欧洲",
+  "icelandPeriod": "宪政与自治",
+  "icelandRegion": "西部",
+  "indexPlace": "冰岛 · 斯蒂基斯霍尔米",
+  "place": "弗雷德里克·豪厄尔约在 1900 年于斯蒂基斯霍尔米（Stykkishólmur）为西居尔聚尔·贡纳尔松牧师一家拍摄合影。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片 · 康奈尔大学图书馆 1923.5.47",
+  "material": "照片可见轻薄抽褶面料与线状饰边，具体纤维与色彩未详。",
+  "tags": [
+    "肖像照",
+    "抽褶",
+    "褶袖",
+    "高领",
+    "西部"
+  ],
+  "short": "照片右前方的女性穿高领、抽褶前片的上衣。肩袖上部鼓起，肩侧两道深浅清楚的曲线饰带向腰间收束，下接窄带束腰和浅色裙。",
+  "background": "牧师一家站在西部港镇木建筑前。馆方给出合影题名，个别成员姓名没有在藏品条目中标定。",
+  "caveat": "按合影可见部分复原，具体年龄无据，色彩、织物、背面结构和下摆均未详。",
+  "sources": [
+    [
+      "康奈尔大学图书馆 · 牧师一家，馆号 1923.5.47",
+      "https://digital.library.cornell.edu/catalog/ss:269184"
+    ],
+    [
+      "康奈尔大学图书馆 · 公有领域照片",
+      "https://www.flickr.com/photos/cornelluniversitylibrary/4558291307/"
+    ]
+  ],
+  "reference": "images/is-stykkisholmur-c1900-ruched-bodice-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "弗雷德里克·豪厄尔，编号 1923.5.47。图源为康奈尔大学图书馆珍稀文献与手稿部，公有领域；全幅缩放转 WebP。"
+}
