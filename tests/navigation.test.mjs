@@ -1653,6 +1653,8 @@ test("Armenia lists historical stages independently from its clothing records", 
 test("Armenia links its six regions, periods and ages and keeps the Areni shoe detail URL", () => {
   const atlas = load("?view=time&country=亚美尼亚");
   const records = atlas.evaluate("getItems()");
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/am-gyumri-1897-chained-forehead-ornament.webp");
   assert.equal(new Set(records.map(item => item.armeniaPeriod)).size, 7);
   assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
   assert(atlas.evaluate(`getItems().every(item => armeniaRegionsOrder.includes(item.armeniaRegion)
