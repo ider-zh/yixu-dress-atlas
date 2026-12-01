@@ -1,0 +1,48 @@
+{
+  "id": "ro-curtea-de-arges-14c-castle-buckle-tunic",
+  "title": "阿尔杰什宫城圣尼古拉教堂十号墓的紫衣与城堡形金带扣",
+  "date": 1375,
+  "yearRange": [
+    1351,
+    1400
+  ],
+  "when": "14 世纪后半叶（带扣藏品断代）",
+  "era": "工业革命前",
+  "country": "罗马尼亚",
+  "region": "欧洲",
+  "romaniaPeriod": "中世纪诸公国",
+  "romaniaRegion": "蒙特尼亚",
+  "indexPlace": "今罗马尼亚 · 阿尔杰什县阿尔杰什宫城",
+  "place": "圣尼古拉王公教堂第十号墓，出土在阿尔杰什宫城。金带扣现藏罗马尼亚国家历史博物馆。",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "考古金带扣与墓葬服装记录 · 罗马尼亚国家历史博物馆 101908",
+  "tags": [
+    "瓦拉几亚",
+    "金带扣",
+    "短衣",
+    "哥特式",
+    "墓葬服饰"
+  ],
+  "short": "墓葬记录为贴身的紫色短衣，前中与袖部列金属钮。皮腰带以约十二厘米宽的三段式金带扣闭合，中央呈尖拱城门，两侧是多边形塔楼。",
+  "background": "这个墓葬保存了与瓦拉几亚宫廷关联的织物碎片、加工金属纽扣和金带扣。扣件的建筑造型与当时哥特式工艺语言相呼应。",
+  "caveat": "配搭依据发掘记载，完整衣片未存，依据档案范围估计衣长、袖口装饰及颜色。纽扣的金属底材在来源中表述有别，未作确定。墓主身份尚有不同解释，采用无名模型呈现。",
+  "sources": [
+    [
+      "罗马尼亚国家历史博物馆 · 城堡形金带扣实物图",
+      "https://muzeulvirtual.ro/imagini/pafta-princiara/"
+    ],
+    [
+      "罗马尼亚国家遗产名录 · 101908 带扣的尺寸、断代和材质",
+      "https://clasate.cimec.ro/omc/OMC-2021-2006-01-19.PDF#page=2"
+    ],
+    [
+      "《Argesis》· 十号墓紫衣与饰件的发掘记录，图 4 和注 30",
+      "https://biblioteca-digitala.ro/reviste/Argesis/Argesis-24-Studii-si-comunicari-Muzeul-Judetean-Arges-2015_059.pdf#page=12"
+    ]
+  ],
+  "reference": null,
+  "material": "金带扣、皮革腰带、丝织物残片、金属纽扣"
+}

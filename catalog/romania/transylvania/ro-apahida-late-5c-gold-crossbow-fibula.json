@@ -1,0 +1,48 @@
+{
+  "id": "ro-apahida-late-5c-gold-crossbow-fibula",
+  "title": "阿帕希达一号墓金制十字弓衣扣与肩披",
+  "date": 480,
+  "yearRange": [
+    450,
+    500
+  ],
+  "when": "公元 5 世纪后期（墓葬断代）",
+  "era": "工业革命前",
+  "country": "罗马尼亚",
+  "region": "欧洲",
+  "romaniaPeriod": "迁徙时代与早期中世纪",
+  "romaniaRegion": "特兰西瓦尼亚及北西部",
+  "indexPlace": "今罗马尼亚 · 克卢日县阿帕希达",
+  "place": "1889 年出土于阿帕希达一号高等级墓，邻近古纳波卡。罗马尼亚国家历史博物馆馆藏。",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "考古金饰 · 阿帕希达一号墓",
+  "tags": [
+    "格皮德",
+    "迁徙时代",
+    "斗篷",
+    "十字弓衣扣",
+    "权位标志"
+  ],
+  "short": "拱曲的金制衣扣有三个洋葱形端钮，针座成长方形，上有细密镂空装饰。参照馆方复原示意，将衣扣置于穿着者右肩，固定斜披。",
+  "background": "阿帕希达墓群通常归于格皮德精英。这类衣扣延续了晚期罗马官员服饰的视觉语言，作为身份标志，也见于罗马边境以外的精英墓葬。",
+  "caveat": "原件支持金饰的轮廓、端钮与针座细节。右肩佩法参考博物馆的复原示意，布料、酒红色披衣与其他搭配为推定。",
+  "sources": [
+    [
+      "罗马尼亚国家历史博物馆 · 阿帕希达墓群",
+      "https://www.mnir.ro/apahida/"
+    ],
+    [
+      "罗迪卡·瓦讷策-马尔吉图 · 一号墓金衣扣实物与馆刊复原示意",
+      "https://historia.ro/sectiune/general/fibula-de-aur-descoperita-in-primul-mormant-2523968.html"
+    ],
+    [
+      "大都会艺术博物馆馆刊 · 阿帕希达衣扣比较，图 19",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/A_Late_Antique_Crossbow_Fibula_in_MMA_The_Metropolitan_Museum_Journal_v_35_2000.pdf#page=19"
+    ]
+  ],
+  "reference": null,
+  "material": "金"
+}
