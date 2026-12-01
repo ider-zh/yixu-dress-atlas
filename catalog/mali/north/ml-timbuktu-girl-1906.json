@@ -1,0 +1,37 @@
+{
+  "id": "ml-timbuktu-girl-1906",
+  "title": "廷巴克图女孩的浅色宽身长衣",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "廷巴克图与北部",
+  "maliPeriod": "法国殖民时期",
+  "date": 1906,
+  "yearRange": [
+    1901,
+    1906
+  ],
+  "when": "约 1906 年（明信片题记）",
+  "indexPlace": "马里 · 廷巴克图",
+  "place": "历史明信片图题为廷巴克图，拍摄地点未细到街区。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "单色照片所见浅调织物，实际纤维与色泽未详",
+  "tags": [
+    "历史明信片"
+  ],
+  "short": "右边较小的儿童发侧有细束，穿整片浅调宽身长衣，胸上边缘较平直，肩部有浅色布层，脚未着鞋。",
+  "background": "据 Images & Mémoires 第 34 期所刊《Jeunes Filles》明信片。纸卡手写题记作 1906 年 7 月 14 日。",
+  "caveat": "题记给出纸卡年代的线索，拍摄年月、女孩确切年龄及衣料原色都未录。复原取右边小孩。",
+  "sources": [
+    [
+      "Images & Mémoires · 第 34 期，廷巴克图 Jeunes Filles 图版",
+      "https://www.imagesetmemoires.com/doc/Bulletins/bulletin-34-2012.pdf#page=33"
+    ]
+  ],
+  "reference": null
+}

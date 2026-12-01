@@ -1,0 +1,43 @@
+{
+  "id": "ml-segou-ahmadou-tall",
+  "title": "塞古艾哈迈杜·塔勒的高筒帽与宽袖长袍",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "塞古与尼日尔河中游",
+  "maliPeriod": "塞古、马西纳与区域变局",
+  "date": 1865,
+  "yearRange": [
+    1863,
+    1868
+  ],
+  "when": "约 1863–1868 年（见闻与首次刊图）",
+  "indexPlace": "马里 · 塞古",
+  "place": "版画题记标为塞古统治者，所据原画完成地点未详。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "版画所见深浅织物，材质与实际色泽未详",
+  "tags": [
+    "历史版画"
+  ],
+  "short": "细高的筒帽微收，深调外袍沿肩臂垂褶，袖口宽，胸口露出一截浅色内层，下有深色横缘。",
+  "background": "图版见 Eugène Mage 1868 年刊行的西苏丹游记第 291 页，后刊于 Camille Piétri 的《Les Français au Niger》第 95 页。两版同为侧身像。",
+  "caveat": "复原只展示上身衣物，使用单色版画推定的颜色。帽材、裤装、服装长度和手部姿势未作为证据。",
+  "sources": [
+    [
+      "维基共享资源 · Ahmadou, roi de Ségou，图版及刊行记录",
+      "https://commons.wikimedia.org/wiki/File:Ahmadou_segu_pietri_1880.jpeg"
+    ],
+    [
+      "纽约公共图书馆 · Ahmadou，图版 1233734",
+      "https://digitalcollections.nypl.org/items/510d47dc-8118-a3d9-e040-e00a18064a99"
+    ]
+  ],
+  "reference": "images/ml-segou-ahmadou-tall-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "塞古艾哈迈杜·塔勒历史版画，维基共享资源标注公有领域，整幅转为 WebP。"
+}

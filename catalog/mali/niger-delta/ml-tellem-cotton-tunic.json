@@ -1,0 +1,40 @@
+{
+  "id": "ml-tellem-cotton-tunic",
+  "title": "班迪亚加拉特莱姆 T 形宽袖棉上衣",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "尼日尔河内陆三角洲与多贡高地",
+  "maliPeriod": "桑海扩张与马里诸政权",
+  "date": 1510,
+  "yearRange": [
+    1401,
+    1600
+  ],
+  "when": "约 15–16 世纪（展览断代）",
+  "indexPlace": "马里 · 班迪亚加拉",
+  "place": "今马里班迪亚加拉断崖一带的特莱姆文化，展览索引未明列出土洞穴。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "出土织物展览图",
+  "material": "棉；色深与纤维老化程度未详",
+  "tags": [
+    "出土织物展览图"
+  ],
+  "short": "平铺原物有笔直横展的袖与长方形身片，织面可见交错细线。下端及中部有缺失。",
+  "background": "大都会艺术博物馆萨赫勒展览将这件 T 形棉衣断代为 15 至 16 世纪，另列同文化的袖片和 12 至 13 世纪上衣残片。",
+  "caveat": "按图版复原留存的衣廓。下摆补齐、肩袖在身体上的落点、佩穿者身份、颜色深浅及领缝均为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 萨赫勒展藏，Tunic",
+      "https://www.metmuseum.org/exhibitions/sahel-art-empire-sahara/exhibition-objects"
+    ],
+    [
+      "史密森尼图书馆 · 特莱姆洞穴中世纪纺织品发掘研究",
+      "https://collections.si.edu/search/detail/siris_sil_778299"
+    ]
+  ],
+  "reference": null
+}

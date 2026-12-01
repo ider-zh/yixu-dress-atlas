@@ -1970,3 +1970,29 @@ test("Senegal combines six periods with regional, age and detail filters", () =>
   assert.equal(child.node("#senegal-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("senegalRegion"), false);
 });
+
+test("Mali keeps the Tellem link and combines new period, regional and population controls", () => {
+  const atlas = load("?view=time&country=马里");
+  assert.equal(atlas.node("#heading").textContent, "马里服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.maliRegion)).size, 7);
+  for (const population of ["男性", "女性", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(population)), population);
+  }
+
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "马里", maliRegion: "廷巴克图与北部", period: "法国殖民时期", who: "儿童",
+  }) + "#ml-timbuktu-girl-1906");
+  assert.equal(child.node("#detail").open, true);
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["ml-timbuktu-girl-1906"]);
+  child.evaluate('setCountry("塞内加尔")');
+  assert.equal(child.node("#mali-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("maliRegion"), false);
+
+  const legacy = load("?view=time&country=马里#pre-africa-3");
+  assert.equal(legacy.node("#detail").open, true);
+  assert.equal(legacy.evaluate('historicalItems.find(item => item.id === "pre-africa-3").maliPeriod'), "早期城镇与瓦加杜");
+});

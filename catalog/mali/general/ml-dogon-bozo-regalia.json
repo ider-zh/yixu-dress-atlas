@@ -1,0 +1,40 @@
+{
+  "id": "ml-dogon-bozo-regalia",
+  "title": "多贡或博佐权杖坐像的纹饰胸带与腰布",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "地点未详",
+  "maliPeriod": "阿尔马政权与区域诸国",
+  "date": 1630,
+  "yearRange": [
+    1501,
+    1700
+  ],
+  "when": "约 16–17 世纪（馆藏推定）",
+  "indexPlace": "马里 · 具体地点未详",
+  "place": "馆方登记为马里，多贡或博佐风格；实物发现地点和雕像所指地区未详。",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "馆藏雕塑",
+  "material": "雕像为铜合金与铁；原衣料和配色未详",
+  "tags": [
+    "馆藏雕塑"
+  ],
+  "short": "权杖顶部坐像的冠部向上叠起，胸前有显眼垂饰，腰布和胸前缠布带纹，四肢有多处环形饰件。",
+  "background": "大都会艺术博物馆藏 1975.306 将坐像解释为高地位男性的全套礼服。馆方同时提出作品年代和具体归属仍有不确定性。",
+  "caveat": "复原只展示雕像所见衣饰。织物的颜色、纹样转译、披挂细节和真实穿着者均未由材料证实。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 权杖坐像 1975.306",
+      "https://www.metmuseum.org/art/collection/search/310001"
+    ]
+  ],
+  "reference": "images/ml-dogon-bozo-regalia-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆开放获取权杖照片，公有领域，整幅转为 WebP。"
+}

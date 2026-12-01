@@ -1,0 +1,40 @@
+{
+  "id": "ml-djenne-tilbi-1930s",
+  "title": "杰内 Tilbi 浅棉袍上的本色丝线螺旋",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "尼日尔河内陆三角洲与多贡高地",
+  "maliPeriod": "法国殖民时期",
+  "date": 1935,
+  "yearRange": [
+    1930,
+    1939
+  ],
+  "when": "20 世纪 30 年代（刺绣断代）",
+  "indexPlace": "马里 · 杰内",
+  "place": "巴塞尔文化博物馆研究的图注将这件 Tilbi 袍归为杰内。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "馆藏织物图版",
+  "material": "浅棉布，进口本色丝线",
+  "tags": [
+    "馆藏织物图版"
+  ],
+  "short": "浅棉袍上以接近底布色泽的丝线直接绣出小螺旋，部分纹样相接，边上还有细长线形轮廓。",
+  "background": "Bernhard Gardi 刊出巴塞尔文化博物馆 III 26’553 的图 5。研究把刺绣定于 20 世纪 30 年代，指出它与用盘线形成的螺旋不同。",
+  "caveat": "图版只显示刺绣局部。复原按图展示近色丝线与布面，领口之外的裁剪和整体纹样布局未详。",
+  "sources": [
+    [
+      "Bernhard Gardi · 巴塞尔文化博物馆，III 26’553，图注",
+      "https://www.panafprehistory.org/images/uploads/LES_BOUBOUS_MALIENS-_UNE_TRADITION_MILLENAIRE_Bernhard_Gardi.pdf#page=7"
+    ],
+    [
+      "图 5 · Tilbi 刺绣",
+      "https://www.panafprehistory.org/images/uploads/LES_BOUBOUS_MALIENS-_UNE_TRADITION_MILLENAIRE_Bernhard_Gardi.pdf#page=11"
+    ]
+  ],
+  "reference": null
+}

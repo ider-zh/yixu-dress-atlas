@@ -1,0 +1,41 @@
+{
+  "id": "ml-kabara-fisher",
+  "title": "卡巴拉渔人尼尤马内的深调长衣与浅帽",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "廷巴克图与北部",
+  "maliPeriod": "法国殖民时期",
+  "date": 1905,
+  "yearRange": [
+    1904,
+    1909
+  ],
+  "when": "约 1905 年（同组明信片推定）",
+  "indexPlace": "马里 · 卡巴拉",
+  "place": "法国欧洲与地中海文明博物馆的描述明确将场景登记为今马里廷巴克图近旁的卡巴拉。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "单色着色照片所见织物，纤维与实际颜色未详",
+  "tags": [
+    "历史明信片"
+  ],
+  "short": "坐在画面中央的尼尤马内戴浅色低帽，深调宽衣从肩头沿双臂垂下，在腿上叠出多道斜褶。",
+  "background": "法国欧洲与地中海文明博物馆档案 4P1375 题为尼尤马内修补渔网。图像史研究将此图列入廷巴克图及卡巴拉系列。",
+  "caveat": "1957 年是馆方接收纸卡的年份。索引用同系列的约略刊行年代，衣物原色和人物年龄未详。",
+  "sources": [
+    [
+      "法国欧洲与地中海文明博物馆 · 4P1375",
+      "https://mucem.org/notice/c/1067194/"
+    ],
+    [
+      "Images & Mémoires · 第 34 期，卡巴拉第 6 号明信片",
+      "https://www.imagesetmemoires.com/doc/Bulletins/bulletin-34-2012.pdf#page=28"
+    ]
+  ],
+  "reference": null
+}

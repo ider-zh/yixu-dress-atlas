@@ -1,0 +1,37 @@
+{
+  "id": "ml-kayes-woman-1914",
+  "title": "卡伊明信片中女子的及踝罩头披布",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "卡伊与西部",
+  "maliPeriod": "法国殖民时期",
+  "date": 1914,
+  "yearRange": [
+    1910,
+    1918
+  ],
+  "when": "约 1914 年（档案断代）",
+  "indexPlace": "马里 · 卡伊",
+  "place": "史密森尼馆藏把这张明信片的拍摄地点归为今马里西部卡伊。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "单色照片所见织物；纤维与实际色泽未详",
+  "tags": [
+    "历史明信片"
+  ],
+  "short": "照片最左侧女子将大幅深调披布从头顶绕过双肩，手处聚出垂褶，披布延到脚踝附近；头口边缘有一线浅色。",
+  "background": "史密森尼 Eliot Elisofon 档案 EEPA ML-20-05 保存了包括多位穿披布妇女的卡伊照片。明信片使用当时法文分类称谓。",
+  "caveat": "复原单取最左边一名成年女子。原图经单色印刷，披布颜色、内穿层数和个人姓名均未详。",
+  "sources": [
+    [
+      "史密森尼 Eliot Elisofon 摄影档案 · 卡伊女性，EEPA ML-20-05",
+      "https://collections.si.edu/search/detail/ead_component:sova-eepa-1985-014-ref6025"
+    ]
+  ],
+  "reference": null
+}
