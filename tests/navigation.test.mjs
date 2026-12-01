@@ -826,3 +826,42 @@ test("Czechia's catalog fills its nine periods, has region and generation covera
   assert(cloak.evaluate("getItems().some(item => item.id === 'cz-bohemia-1643-hollar-peasant-fur-trimmed-cloak')"));
   assert.equal(cloak.node("#detail").open, true);
 });
+
+test("Austria's chronology preserves the legacy shoe and combines province, period and age", () => {
+  const austria = load("?view=time&country=奥地利&austriaRegion=萨尔茨堡州&period=拉泰讷与罗马时代&who=儿童#shoe");
+  assert.equal(austria.node("#heading").textContent, "奥地利服饰时间线");
+  const stops = austria.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(button => button.dataset.period), [
+    "史前至哈尔施塔特时代", "拉泰讷与罗马时代", "中世纪早期与巴本堡王朝", "哈布斯堡王朝早期",
+    "哈布斯堡君主国", "奥地利帝国", "奥匈帝国", "第一共和国至二战", "第二共和国",
+  ]);
+  assert.equal(austria.node("#austria-region-filter").hidden, false);
+  assert.equal(austria.node("#austria-region").value, "萨尔茨堡州");
+  assert.equal(austria.node("#period-note").hidden, false);
+  assert.equal(austria.node("#detail").open, true);
+  assert(austria.evaluate('getItems().some(item => item.id === "shoe")'));
+  assert(austria.evaluate(`getItems().every(item => item.austriaRegion === "萨尔茨堡州" &&
+    item.austriaPeriod === "拉泰讷与罗马时代" && item.group.includes("儿童"))`));
+  austria.node("#austria-region").onchange({target: {value: ""}});
+  assert.equal(austria.writtenUrl().searchParams.has("austriaRegion"), false);
+  assert.equal(austria.writtenUrl().searchParams.get("period"), "拉泰讷与罗马时代");
+  austria.evaluate('setCountry("捷克")');
+  assert.equal(austria.node("#austria-region-filter").hidden, true);
+
+  const all = load("?view=time&country=奥地利");
+  assert(all.evaluate(`getItems().every(item => austriaRegionsOrder.includes(item.austriaRegion) &&
+    historicalStageRange("奥地利", item.austriaPeriod))`));
+});
+
+test("Austria's published catalog represents all nine periods and age filters", () => {
+  const atlas = load("?view=time&country=奥地利");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.austriaPeriod)).size, 9);
+  for (const group of ["女性", "男性", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/at-vienna-1770-maria-theresa-mourning.webp");
+  const portrait = load("?view=time&country=奥地利&austriaRegion=维也纳&period=哈布斯堡君主国#at-vienna-1770-maria-theresa-mourning");
+  assert.equal(portrait.node("#detail").open, true);
+});

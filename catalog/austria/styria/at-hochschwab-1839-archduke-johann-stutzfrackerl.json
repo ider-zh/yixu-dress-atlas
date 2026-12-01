@@ -1,0 +1,44 @@
+{
+  "country": "奥地利",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "at-hochschwab-1839-archduke-johann-stutzfrackerl",
+  "title": "1839 年霍赫施瓦布山上的约翰大公与施泰尔马克短燕尾外衣",
+  "date": 1839,
+  "yearRange": [
+    1839,
+    1839
+  ],
+  "when": "公元 1839 年（约翰·胡贝尔的油画年代）",
+  "era": "近现代",
+  "austriaPeriod": "奥地利帝国",
+  "austriaRegion": "施泰尔马克州",
+  "indexPlace": "奥地利 · 施泰尔马克州 · 霍赫施瓦布山",
+  "place": "油画题名所指为今施泰尔马克州霍赫施瓦布山（Hochschwab）。作品描绘当地服装的穿着场景，绘制地未据此认定。",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "历史肖像油画 · 约翰·胡贝尔据约翰·彼得·克拉夫特作",
+  "material": "洛登呢（缩绒织物）来自现代博物馆按历史裁片复作的材料参照；原画中的具体纤维不明。",
+  "tags": [
+    "地方服饰",
+    "历史图画",
+    "猎装",
+    "短外衣",
+    "长袜"
+  ],
+  "short": "约翰大公戴宽檐帽，身穿简素的施泰尔马克短燕尾外衣（Stutzfrackerl），深色及膝裤与绿色长袜相接，脚穿深色短靴。",
+  "background": "施泰尔马克传统服饰工坊和格拉茨约阿内乌姆在研究短燕尾外衣时以这幅 1839 年油画为据。工坊指出，这种款式受军用外套和当时燕尾服的剪裁影响，并参考历史缝制图样为博物馆制作了展示品。",
+  "caveat": "复原重点是画中可见的帽、外衣和腿部衣着，省去画中携带的猎具。绿灰色调、衣片内部和纽扣为据可见图像与工坊复制作的推定。",
+  "sources": [
+    [
+      "施泰尔马克传统服饰工坊 · 胡贝尔 1839 年原画图版及外衣复作说明",
+      "https://www.steirisches-heimatwerk.at/aktuelles/stutzfrackerl-und-langrock-fuer-das-neue-erzherzog-johann-museum-in-stainz-gefertigt/"
+    ],
+    [
+      "约阿内乌姆博物馆 · 施泰尔马克地方服饰与约翰大公",
+      "https://www.museum-joanneum.at/neue-galerie-graz/unser-programm/ausstellungen/event/wer-bist-du-2"
+    ]
+  ],
+  "reference": null
+}

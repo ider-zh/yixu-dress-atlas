@@ -1,0 +1,44 @@
+{
+  "id": "at-flavia-solva-noric-woman-hood",
+  "title": "弗拉维亚索尔瓦墓饰中的诺里库姆女子头巾",
+  "date": 215,
+  "yearRange": [
+    200,
+    230
+  ],
+  "when": "约公元 200–230 年（当地墓饰定年）",
+  "era": "工业革命前",
+  "country": "奥地利",
+  "region": "欧洲",
+  "austriaPeriod": "拉泰讷与罗马时代",
+  "austriaRegion": "施泰尔马克州",
+  "indexPlace": "奥地利 · 施泰尔马克州 · 塞高山",
+  "place": "墓葬浮雕发现于今施泰尔马克州莱布尼茨附近的塞高山，古地理归入罗马诺里库姆行省的弗拉维亚索尔瓦。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬浮雕 · 约阿内乌姆博物馆 172，Ubi Erat Lupa 1213",
+  "material": "原件为大理石浮雕，服饰材质与颜色未详",
+  "tags": [
+    "头巾",
+    "披衣",
+    "衣扣",
+    "项饰",
+    "历史雕刻"
+  ],
+  "short": "浮雕右侧的女子戴两侧隆起的诺里库姆式包头，外衣垂在肩头，身衣束带，另戴项链和带月牙饰件的颈环。",
+  "background": "塞维鲁时期的夫妻墓饰在同一块石面上刻出两位不同装束的穿着者。当地墓饰可与出土衣针等材料一起研究罗马行省中的区域女装。",
+  "caveat": "原件有磨损，且只刻出半身。复原采用画面右侧女子为对象，颜色、织物和浮雕没有展示的衣摆均为推定。",
+  "sources": [
+    [
+      "Ubi Erat Lupa · 夫妻墓饰照片与图像学记录 1213",
+      "https://lupa.at/1213"
+    ],
+    [
+      "约阿内乌姆博物馆 · 民俗馆服饰厅展柜一，诺里库姆装束和塞高山墓饰年代",
+      "https://www.museum-joanneum.at/en/folk-life-museum/our-programme/exhibitions/display-cases-trachtensaal/display-case-1"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "at-vienna-1770-maria-theresa-mourning",
+  "title": "1770 年玛丽亚·特蕾西娅的黑色寡妇装",
+  "date": 1770,
+  "yearRange": [
+    1770,
+    1770
+  ],
+  "when": "1770 年（作品署年）",
+  "era": "工业革命前",
+  "country": "奥地利",
+  "region": "欧洲",
+  "austriaPeriod": "哈布斯堡君主国",
+  "austriaRegion": "维也纳",
+  "indexPlace": "奥地利 · 维也纳",
+  "place": "原画与维也纳宫廷相关；版画由维也纳宫廷铜版画师雅各布·马蒂亚斯·施穆策据约瑟夫·迪克勒的肖像刻制。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "铜版肖像 · 阿尔贝蒂娜博物馆 DG2013/108",
+  "tags": [
+    "宫廷服饰",
+    "丧服",
+    "面纱"
+  ],
+  "short": "黑色帽缘以褶饰围住发际，面纱垂至背后。颈前垂下两片深色系带，在胸前打结。外衣有褶边和浅色袖口，胸前别有一枚勋饰。",
+  "background": "弗朗茨一世于 1765 年在因斯布鲁克去世后，玛丽亚·特蕾西娅长期穿着黑色寡妇装。这张 1770 年铜版肖像沿用约瑟夫·迪克勒的肖像样式，描绘她约 53 岁时的上半身。",
+  "caveat": "版画提供帽、面纱、颈前系带、衣缘和勋饰的位置。复原采用史料记载的黑色丧服，面料、纱的透度和勋饰细部均为推定。版画未及裙摆。",
+  "sources": [
+    [
+      "阿尔贝蒂娜博物馆 · Kaiserin Maria Theresia als Witwe，DG2013/108",
+      "https://sammlungenonline.albertina.at/objects/332392/kaiserin-maria-theresia-als-witwe"
+    ],
+    [
+      "奥地利 Kulturpool · 作品断代和公有领域授权",
+      "https://kulturpool.at/objekte/7f6a6cea-7de5-452f-b212-00b2239c1078"
+    ],
+    [
+      "Im Museum · 寡妇装及原肖像背景",
+      "https://www.immuseum.at/dossiers/maria-theresia"
+    ]
+  ],
+  "reference": "images/at-vienna-1770-maria-theresa-mourning-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "雅各布·马蒂亚斯·施穆策据约瑟夫·迪克勒所绘肖像刻制，1770 年，阿尔贝蒂娜博物馆 DG2013/108；原件照片 Caroline Heider。奥地利 Kulturpool 标注公有领域，原始取景等比转为 WebP，未裁切。"
+}

@@ -1,0 +1,48 @@
+{
+  "country": "奥地利",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "at-ambras-ferdinand-ii-silver-doublet",
+  "title": "斐迪南二世肖像中的银色开缝紧身上衣与黑天鹅绒外袍",
+  "date": 1560,
+  "yearRange": [
+    1557,
+    1591
+  ],
+  "when": "1557 年以后（馆方断代；时间轴按 16 世纪中叶起点附近排列）",
+  "era": "工业革命前",
+  "austriaPeriod": "哈布斯堡君主国",
+  "austriaRegion": "蒂罗尔州",
+  "indexPlace": "奥地利 · 蒂罗尔州 · 安布拉斯城堡",
+  "place": "画中人为后来统治蒂罗尔的奥地利大公斐迪南二世，画作来自今因斯布鲁克的安布拉斯收藏。画像所绘面貌与他于今捷克境内布热兹尼采成婚的时期相近，绘制地点未载。",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "绘至膝部的宫廷肖像 · 维也纳艺术史博物馆 Gemäldegalerie 7971",
+  "material": "按馆方图像说明，内层为银色织物，外袍为黑天鹅绒，手持皮手套。",
+  "tags": [
+    "宫廷服饰",
+    "历史图画",
+    "帽",
+    "外袍",
+    "紧身上衣"
+  ],
+  "short": "银色开缝紧身上衣、同色短裤与腰带悬挂的小袋构成内层。黑色天鹅绒外袍搭配深色软帽，胸前戴金羊毛骑士团项链，手中持浅色皮手套。",
+  "background": "半身以上的衣着沿用 16 世纪中叶的宫廷穿法。艺术史博物馆用金羊毛勋章推断画像应在斐迪南二世于 1557 年获授勋章之后绘制。安布拉斯城堡藏品目录列出两名可能的画家。",
+  "caveat": "图录用可能画家较晚的去世年作目录检索上限，具体绘制年仍未确定。复原以画中可见范围为限，银色织纹和开缝细部有简化。",
+  "sources": [
+    [
+      "安布拉斯城堡 · 斐迪南二世肖像，Gemäldegalerie 7971",
+      "https://www.schlossambras-innsbruck.at/object/2332"
+    ],
+    [
+      "维也纳艺术史博物馆 · 斐迪南二世肖像与服装解说",
+      "https://www.khm.at/kunstwerke/erzherzog-ferdinand-ii-1529-1595-kniestueck-2332"
+    ],
+    [
+      "奥地利国家银行货币博物馆 · 蒂罗尔与哈布斯堡展览图录，图版 6.11",
+      "https://www.oenb.at/dam/jcr%3Acd2023cf-2e91-46a8-bfff-e297c7959ccb/442_habsburg_tirol_und_die_muenzen.pdf#page=30"
+    ]
+  ],
+  "reference": null
+}

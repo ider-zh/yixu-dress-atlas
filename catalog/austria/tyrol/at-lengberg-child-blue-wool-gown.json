@@ -1,0 +1,45 @@
+{
+  "id": "at-lengberg-child-blue-wool-gown",
+  "title": "伦贝格城堡残存的女孩蓝色羊毛长裙",
+  "date": 1475,
+  "yearRange": [
+    1450,
+    1500
+  ],
+  "when": "公元 15 世纪下半叶（研究所用年代）",
+  "era": "工业革命前",
+  "country": "奥地利",
+  "region": "欧洲",
+  "austriaPeriod": "哈布斯堡王朝早期",
+  "austriaRegion": "蒂罗尔州",
+  "indexPlace": "奥地利 · 蒂罗尔州 · 尼科尔斯多夫",
+  "place": "伦贝格城堡位于今东蒂罗尔尼科尔斯多夫，纺织品残片于 2008 年在修缮中发现。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "evidence": true,
+  "evidenceType": "城堡填层中的出土纺织品 · Case、McNealy、Nutz，图 2.14–2.16 与图 3.17–3.18",
+  "material": "蓝色羊毛外层和亚麻衬里残片",
+  "tags": [
+    "羊毛",
+    "亚麻",
+    "长裙",
+    "童装",
+    "考古与馆藏证据"
+  ],
+  "short": "童裙保留了上身前片的一半和后片，亚麻衬里上仍附有蓝色羊毛。复原图从侧后方展示衣料在背中形成褶束，再向下垂落的效果。",
+  "background": "研究人员用约四岁儿童尺寸的人台展示残片，以发表图版记录布纹方向、肩部拼接及斜向剪裁。后背接缝的曲度和布纹的调度影响褶皱与垂坠。",
+  "caveat": "人台尺寸仅提示服装尺度。长袖、裙长和下摆参照论文中的研究复原，服装原穿着者的身份与配套衣物未详。",
+  "sources": [
+    [
+      "Case、McNealy、Nutz · 《The Lengberg Finds》，正文及图版，页 167–176、338",
+      "https://www.researchgate.net/publication/336532748_The_Lengberg_Finds_Remnants_of_a_lost_15th_century_tailoring_revolution"
+    ],
+    [
+      "因斯布鲁克大学 · 伦贝格纺织品发掘和研究",
+      "https://www.uibk.ac.at/de/newsroom/2018/textilarchaeologie-mittelalterliche-kleidung-unter-der-lupe/"
+    ]
+  ],
+  "reference": null
+}
