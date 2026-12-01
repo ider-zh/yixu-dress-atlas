@@ -1,0 +1,45 @@
+{
+  "id": "np-central-1922-gurung-wrap-and-topi",
+  "title": "1922 年中部山地古隆男子的围裹下装与布帽",
+  "date": 1922,
+  "yearRange": [
+    1922,
+    1922
+  ],
+  "when": "1922 年 3–6 月（馆方断代）",
+  "nepalPeriod": "拉纳家族执政时期",
+  "nepalRegion": "中部山地与喜马拉雅",
+  "indexPlace": "尼泊尔 · 中部山地（馆方旧卡片）",
+  "place": "剑桥大学博物馆的原卡标为尼泊尔中部，具体村镇和拍摄位置未载。",
+  "group": [
+    "男性",
+    "成人",
+    "古隆人"
+  ],
+  "evidenceType": "探险档案照片 · 剑桥大学考古与人类学博物馆 P.6185.ACH1",
+  "material": "黑白照片。布料纤维和手镯材质未详。",
+  "tags": [
+    "中部山地",
+    "古隆",
+    "topi 帽",
+    "围裹布"
+  ],
+  "short": "男子戴略尖的尼泊尔布帽，短上衣露出衣扣，斜搭布从胸前向肩后垂落。浅色下裹布垂到膝部，腰前宽布缠出一片斜搭的衣襟，下方为裸足。",
+  "background": "英国登山队成员查尔斯·约翰·莫里斯拍下这张全身照。剑桥馆卡注明画中人为中部尼泊尔的古隆人，将其下装记作 kilt，即围裹式裙状衣片。",
+  "caveat": "布料的灰棕及浅色层次按黑白原照推定。围裹布的缠扎次序、胸前固定方法和上衣布料在原照中无法确认。",
+  "sources": [
+    [
+      "剑桥大学考古与人类学博物馆 · Charles John Morris 古隆男子照片 P.6185.ACH1",
+      "https://collections.maa.cam.ac.uk/photographs/299457/"
+    ],
+    [
+      "剑桥大学考古与人类学博物馆 · 同一照片底片 N.36910.ACH2",
+      "https://collections.maa.cam.ac.uk/photographs/330182/"
+    ]
+  ],
+  "reference": null,
+  "country": "尼泊尔",
+  "region": "南亚、西亚与高加索",
+  "era": "近现代",
+  "evidence": true
+}

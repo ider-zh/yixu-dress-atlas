@@ -1,0 +1,47 @@
+{
+  "id": "np-east-1910-rai-mans-jacket-and-cummerbund",
+  "title": "1910 年出版图版中东部拉伊男子的短衣与缠腰",
+  "date": 1910,
+  "yearRange": [
+    1910,
+    1910
+  ],
+  "when": "1910 年出版（照片拍摄年未载）",
+  "nepalPeriod": "拉纳家族执政时期",
+  "nepalRegion": "东部山地与喜马拉雅",
+  "indexPlace": "尼泊尔 · 东部山地（图题所指）",
+  "place": "书中图题为「东部尼泊尔的拉伊人」，即人物的地域标识。拍摄地点和村镇未载。",
+  "group": [
+    "男性",
+    "成人",
+    "拉伊人"
+  ],
+  "evidenceType": "游记照片 · C. G. Bruce《喜马拉雅二十年》面对第 22 页",
+  "material": "黑白照片印本。衣、帽与腰布的纤维未详。",
+  "tags": [
+    "东部山地",
+    "拉伊",
+    "布帽",
+    "腰布"
+  ],
+  "short": "取图版左下拉伊男子。他戴深色圆帽，浅色长袖衣斜合于胸前，腰间绕多层宽布。膝上短下摆在前方交叠，看得到裸露的小腿和双脚。",
+  "background": "布鲁斯在尼泊尔与锡金章节前部安排这页照片，同时并列古隆女青年、拉伊男子和林布男子。地域标签来自原书图题。",
+  "caveat": "1910 年是出版时间。仅凭印本不能确定腰下是衣身延续还是另裹布片，复原用叠搭结构呈现该处，配色和布料为推定。",
+  "sources": [
+    [
+      "C. G. Bruce · 1910 年《喜马拉雅二十年》面对第 22 页图版左下",
+      "https://upload.wikimedia.org/wikipedia/commons/2/24/Twenty_Years_in_the_Himalaya_-_Charles_Granville_Bruce_-_IA_cu31924007496510.pdf#page=59"
+    ],
+    [
+      "康奈尔大学图书馆藏本 · 维基共享资源公有领域扫描",
+      "https://commons.wikimedia.org/wiki/File:Twenty_Years_in_the_Himalaya_-_Charles_Granville_Bruce_-_IA_cu31924007496510.pdf"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "《喜马拉雅二十年》1910 年初版面对第 22 页图版，取公有领域扫描的左下拉伊男子及图题裁切转码。",
+  "country": "尼泊尔",
+  "region": "南亚、西亚与高加索",
+  "era": "近现代",
+  "evidence": true,
+  "reference": "images/np-east-1910-rai-mans-jacket-and-cummerbund-reference.webp"
+}

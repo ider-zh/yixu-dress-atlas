@@ -1,0 +1,51 @@
+{
+  "id": "np-terai-1897-tharu-womans-drape-and-basket",
+  "title": "1896–1897 年特莱塔鲁女性的斜披布与顶篮",
+  "date": 1897,
+  "yearRange": [
+    1896,
+    1897
+  ],
+  "when": "1896–1897 年（档案拍摄年份范围，1897 年出版）",
+  "nepalPeriod": "拉纳家族执政时期",
+  "nepalRegion": "地点未详",
+  "indexPlace": "尼泊尔 · 特莱平原（地点未详）",
+  "place": "英国图书馆将拍摄地登记为尼泊尔特莱。图版出自蓝毗尼一带的考察报告，照片没有标明具体村镇，图录仅定位到特莱平原。",
+  "group": [
+    "女性",
+    "成人",
+    "塔鲁人"
+  ],
+  "evidenceType": "考察档案照片 · 英国图书馆 Photo 1007/3(635)",
+  "material": "原作是黑白照片，衣料纤维与首饰材质未详。",
+  "tags": [
+    "特莱平原",
+    "塔鲁",
+    "披布",
+    "篮筐"
+  ],
+  "short": "取图版左下两位顶篮妇女中靠右者。布从头侧和肩部垂下，在胸前斜绕，腰下叠出纵向长褶。可见手镯和裸足，头顶浅篮的边缘饰有密集短垂件。",
+  "background": "图版署名 Bhairon Bakhsh，随 1897 年印度考古调查报告付梓。同一页把当地居民肖像与石柱铭文并列，反映报告的取材方式。",
+  "caveat": "照片记录一次站姿摆拍，篮筐用途和衣装场合未载。复原的布色、厚度、篮边编法和衣料遮盖处均属推定。",
+  "sources": [
+    [
+      "英国图书馆 · 特莱塔鲁妇女照片 Photo 1007/3(635)",
+      "https://searcharchives.bl.uk/catalog/041-003144256"
+    ],
+    [
+      "印度考古调查局 · 1897 年《尼泊尔特莱佛陀诞生地考察报告》图版 VIII 左下",
+      "https://upload.wikimedia.org/wikipedia/commons/a/a4/Monograph_on_Buddha_Sakyamuni%27s_birth-place_in_the_Nepalese_tarai._%28IA_monographonbuddh00fuhr%29.pdf#page=80"
+    ],
+    [
+      "维基共享资源 · 1897 年报告公有领域扫描",
+      "https://commons.wikimedia.org/wiki/File:Monograph_on_Buddha_Sakyamuni%27s_birth-place.djvu"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "Bhairon Bakhsh 摄，1897 年报告的图版 VIII 左下，馆方编为 8b。取公有领域报告扫描中两位女性及其图题裁切转码。",
+  "country": "尼泊尔",
+  "region": "南亚、西亚与高加索",
+  "era": "近现代",
+  "evidence": true,
+  "reference": "images/np-terai-1897-tharu-womans-drape-and-basket-reference.webp"
+}

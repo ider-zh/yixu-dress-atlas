@@ -1,0 +1,49 @@
+{
+  "id": "np-unknown-1868-magar-elder-shawl-and-cap",
+  "title": "1860 年代马加尔老年男子的绕肩披巾与软帽",
+  "date": 1868,
+  "yearRange": [
+    1860,
+    1868
+  ],
+  "when": "1860 年代拍摄，1868 年出版",
+  "nepalPeriod": "拉纳家族执政时期",
+  "nepalRegion": "地点未详",
+  "indexPlace": "尼泊尔 · 马加尔人肖像（地点未详）",
+  "place": "影集中只以旧拼法 Nipal 标注尼泊尔，档案条目没有给出拍摄地或人物家乡。",
+  "group": [
+    "男性",
+    "年长者",
+    "马加尔人"
+  ],
+  "evidenceType": "档案肖像照片 · 英国图书馆 Photo 972, 2(65)",
+  "material": "黑白肖像。披巾与帽子的纤维未载。",
+  "tags": [
+    "马加尔",
+    "年长者",
+    "披巾",
+    "软帽"
+  ],
+  "short": "画面为一位老年男子的头肩像。软布帽紧裹头顶，帽侧可见叠层。宽大披巾从肩头斜过胸前，多层布缘自然叠落。",
+  "background": "历史照片附于沃森与凯伊 1868 年出版的摄影集第二卷图版 65。英国图书馆将此版编目归于本杰明·辛普森；《尼泊尔时报》在介绍这一组早期照片时归于克拉伦斯·科明·泰勒，并将此人辨为老年马加尔男子。",
+  "caveat": "现有来源对摄影归属的记载不同。照片只能辨识头肩范围，复原的色彩与布料手感为推定，未延伸到腰部以下。",
+  "sources": [
+    [
+      "英国图书馆 · 马加尔男子肖像 Photo 972, 2(65)",
+      "https://searcharchives.bl.uk/catalog/041-003297711"
+    ],
+    [
+      "史密森尼国家亚洲艺术博物馆 · 《印度诸民》第二卷图版 65",
+      "https://edan.si.edu/transcription/pdf_files/6548.pdf#page=18"
+    ],
+    [
+      "Kanak Mani Dixit，《尼泊尔时报》· 早期尼泊尔摄影中的马加尔老人",
+      "https://nepalitimes.com/the-first-photographs-of-us"
+    ]
+  ],
+  "reference": null,
+  "country": "尼泊尔",
+  "region": "南亚、西亚与高加索",
+  "era": "近现代",
+  "evidence": true
+}
