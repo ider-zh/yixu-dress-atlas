@@ -1,0 +1,61 @@
+{
+  "id": "hr-beram-1474-basket-bearer-belted-tunic",
+  "title": "贝拉姆《死亡之舞》中酒馆老板的束腰长衣",
+  "date": 1474,
+  "yearRange": [
+    1474,
+    1474
+  ],
+  "when": "1474 年（教堂题记断代）",
+  "croatiaPeriod": "中世纪王国与诸领地",
+  "croatiaRegion": "亚得里亚海北部",
+  "indexPlace": "今克罗地亚 · 伊斯特拉半岛贝拉姆",
+  "place": "贝拉姆圣玛利亚岩石教堂西墙。地点指壁画所在。",
+  "group": [
+    "男性",
+    "成人",
+    "宗教画人物",
+    "酒馆老板"
+  ],
+  "evidenceType": "纪年壁画 · 贝拉姆《死亡之舞》",
+  "material": "墙面颜料。所画衣料的纤维和编织方式未详。",
+  "tags": [
+    "伊斯特拉",
+    "晚期中世纪",
+    "壁画",
+    "束腰衣",
+    "提篮"
+  ],
+  "short": "取王后之后、执镰骷髅之前提着小篮的人物。他侧身向右，浅褐色长袖衣及膝，由窄蓝带束腰，配深色腿衣与鞋。",
+  "background": "卡斯塔夫的文森特工作室在 1474 年完成这座教堂的壁画。《死亡之舞》让不同身份的人物与骷髅同行，图中这位提篮男子是酒馆老板。",
+  "caveat": "这是寓意图像。复原保留衣服轮廓和浅深层次，窄带用较深的中性色示意，篮子材质、腰旁小物、帽口与鞋底均属推定。",
+  "sources": [
+    [
+      "克罗地亚文物修复研究所 · 贝拉姆圣玛利亚岩石教堂与 1474 年壁画",
+      "https://www.hrz.hr/en/spotlight/news-and-events/church-of-st-mary-of-the-rocks-near-beram/"
+    ],
+    [
+      "伊斯特拉旅游局 · 壁画场景与西墙位置",
+      "https://www.istra.hr/en/experience/culture/istrian-frescoes/istrian-frescoes-the-church-of-st-mary-on-skriljinah-beram"
+    ],
+    [
+      "Istria on the Internet · 画面角色顺序与执镰骷髅",
+      "https://www.istrianet.org/istria/architecture/churches/beram/murals-descriptions.htm"
+    ],
+    [
+      "Dguendel／维基共享资源 · 西墙壁画照片",
+      "https://commons.wikimedia.org/wiki/File:Beram,_church_Maria_in_rock,_the_fresco_Dance_of_Death.jpg"
+    ],
+    [
+      "原图许可 · CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "贝拉姆《死亡之舞》局部。Dguendel 摄，CC BY 3.0。沿提篮人物裁切并转码为 WebP。",
+  "country": "克罗地亚",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "reference": "images/hr-beram-1474-basket-bearer-belted-tunic-reference.webp"
+}

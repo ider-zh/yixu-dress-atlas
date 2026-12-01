@@ -1,0 +1,56 @@
+{
+  "id": "hr-cakovec-1668-adam-zrinski-child-red-dolman",
+  "title": "1668 年六岁亚当·兹林斯基的红色多尔曼上衣",
+  "date": 1668,
+  "yearRange": [
+    1668,
+    1668
+  ],
+  "when": "1668 年（肖像题记）",
+  "croatiaPeriod": "哈布斯堡、威尼斯与拉古萨",
+  "croatiaRegion": "中部与西北部",
+  "indexPlace": "今克罗地亚 · 梅吉穆列查科韦茨（家族驻地）",
+  "place": "以兹林斯基家族的查科韦茨驻地归档。画家可能在维也纳工作，确切作画地点未定。原作藏于捷克内拉霍泽韦斯的洛布科维茨收藏。",
+  "group": [
+    "男性",
+    "儿童",
+    "贵族"
+  ],
+  "evidenceType": "全身油画肖像 · 洛布科维茨收藏 LR4755",
+  "material": "布面油画。图中衣料与腰带纤维未核实。",
+  "tags": [
+    "查科韦茨",
+    "儿童服饰",
+    "贵族肖像",
+    "多尔曼",
+    "围腰织带"
+  ],
+  "short": "六岁的亚当身穿红色多尔曼上衣与同色紧裤，腰部系有宽幅、有纹样的金色织带，脚穿及踝靴。画中另有一件同色绳饰外衣放在地面。",
+  "background": "肖像清理后发现的题记载有姓名、年龄和 1668 年。艺术史研究把这套衣服与匈牙利贵族装束相联系，画中人是曾居查科韦茨的克罗地亚贵族家族继承人。",
+  "caveat": "复原只呈现肖像里穿在身上的衣物，裁减了象征身份的画中道具。织带纹样、纽扣细节和靴面颜色据油画推定。",
+  "sources": [
+    [
+      "克罗地亚艺术史研究所期刊 · Júlia Tátrai，第 99–100 页，图 5–6、题记与衣着",
+      "https://hrcak.srce.hr/file/315830#page=5"
+    ],
+    [
+      "克罗地亚艺术史研究所 · 梅吉穆列博物馆与兹林斯基家族，亚当与查科韦茨",
+      "https://podest.ipu.hr/conference_papers/ipu%3A19/download/0#page=3"
+    ],
+    [
+      "Silverije／维基共享资源 · 亚当童年肖像照片",
+      "https://commons.wikimedia.org/wiki/File:Adam_Zrinski_-_portret_u_dobi_od_%C5%A1est_godina.JPG"
+    ],
+    [
+      "原图许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "六岁的亚当·兹林斯基（1668），洛布科维茨收藏 LR4755。Silverije 摄，CC BY-SA 4.0。保留原构图，缩放并转码为同许可证的 WebP。",
+  "country": "克罗地亚",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "reference": "images/hr-cakovec-1668-adam-zrinski-child-red-dolman-reference.webp"
+}

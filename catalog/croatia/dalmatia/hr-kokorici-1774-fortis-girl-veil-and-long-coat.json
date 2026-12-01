@@ -1,0 +1,51 @@
+{
+  "id": "hr-kokorici-1774-fortis-girl-veil-and-long-coat",
+  "title": "1774 年科科里奇贵族姑娘的纱巾与长外衣",
+  "date": 1774,
+  "yearRange": [
+    1774,
+    1774
+  ],
+  "when": "1774 年（游记初版出版）",
+  "croatiaPeriod": "哈布斯堡、威尼斯与拉古萨",
+  "croatiaRegion": "达尔马提亚",
+  "indexPlace": "今克罗地亚 · 达尔马提亚内陆科科里奇",
+  "place": "图版以 Coccorich 标识中间人物的籍地，今为弗尔戈拉茨附近的科科里奇（Kokorići）。版画随游记在威尼斯出版。",
+  "group": [
+    "女性",
+    "贵族"
+  ],
+  "evidenceType": "18 世纪游记版画 · 《达尔马提亚游记》卷一图版 IV",
+  "material": "纸本版画。图中衣料和头饰材质未详。",
+  "tags": [
+    "达尔马提亚内陆",
+    "游记",
+    "头饰",
+    "纱巾",
+    "宽袖"
+  ],
+  "short": "取版画中间题为科科里奇贵族姑娘的人物。低冠饰有一排圆形细节，两侧垂下薄纱。深色长外衣和贴身胸襟搭浅色宽袖，敞露少许内裙花边。",
+  "background": "阿尔贝托·福尔蒂斯在游记中用当时的外称 Morlacchi 描绘达尔马提亚内陆居民。图版将三位不同身份或籍地的人物并列，科科里奇姑娘的姓名和年龄未载。",
+  "caveat": "日期为出版年份。黑白版画可见整体线条和深浅，复原图的颜色、纤维、纽扣材质及遮挡处的闭合结构属推定。",
+  "sources": [
+    [
+      "阿尔贝托·福尔蒂斯 · 《达尔马提亚游记》，1774 年图版 IV",
+      "https://commons.wikimedia.org/wiki/File:Viaggio_in_Dalmazia_(page_77_crop).jpg"
+    ],
+    [
+      "Irena Prosenc · 《Acta Histriae》28(3)，第 442 页图 4",
+      "https://zdjp.si/wp-content/uploads/2021/01/AH_28-2020-3_PROSENC.pdf#page=11"
+    ],
+    [
+      "弗尔戈拉茨地方史学会 · 福尔蒂斯在科科里奇的访问",
+      "https://vrgorskestarine.hr/2018/10/21/prije-246-godina-alberto-fortis-je-boravio-u-vrgorskoj-krajini/"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "1774 年《达尔马提亚游记》卷一图版 IV，中间为科科里奇贵族姑娘。维基共享资源的公有领域图，保留三人并排的版面缩放转码。",
+  "country": "克罗地亚",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "reference": "images/hr-kokorici-1774-fortis-girl-veil-and-long-coat-reference.webp"
+}
