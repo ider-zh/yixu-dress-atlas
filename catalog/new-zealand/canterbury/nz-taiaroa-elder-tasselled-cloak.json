@@ -1,0 +1,43 @@
+{
+  "id": "nz-taiaroa-elder-tasselled-cloak",
+  "title": "塔伊阿罗阿长者照片中的浅色穗饰披衣",
+  "date": 1900,
+  "yearRange": [
+    1890,
+    1905
+  ],
+  "when": "约公元 1890 年代至 1905 年；1905 年报刊刊载",
+  "era": "近现代",
+  "country": "新西兰",
+  "region": "大洋洲",
+  "newZealandPeriod": "殖民地时期",
+  "newZealandRegion": "坎特伯雷",
+  "indexPlace": "新西兰 · 坎特伯雷 · 陶穆图库藏关联",
+  "place": "坎特伯雷陶穆图（档案所记的家庭关联），确切拍摄地未详",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "evidenceType": "历史报刊与原照档案",
+  "evidence": true,
+  "tags": [
+    "毛利长披衣",
+    "考古与馆藏证据"
+  ],
+  "short": "最左侧站立的长者身披很长的浅色穗饰披衣。下方另露深浅纹带和带须的底缘。",
+  "background": "基督城图书馆的刊载图与新西兰国家图书馆的档案均识别了赫里·凯雷·塔伊阿罗阿（Hori Kerei Taiaroa）及家人。图录聚焦长者衣服。",
+  "caveat": "馆藏刊载年份为 1905 年，拍摄可能更早。原件为单色，穗饰材料、颜色和正面束系未详。",
+  "sources": [
+    [
+      "基督城图书馆 · 《Weekly Press》塔伊阿罗阿及家人 CCL-Selwyn-P7030217",
+      "https://www.canterburystories.nz/collections/publications/newspaper-extracts/weekly-press/ccl-cs-16878"
+    ],
+    [
+      "新西兰国家图书馆 · 塔伊阿罗阿家族照片",
+      "https://natlib.govt.nz/records/23189705"
+    ]
+  ],
+  "reference": "images/nz-taiaroa-elder-tasselled-cloak-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "基督城图书馆 CCL-Selwyn-P7030217，馆方标示无已知版权限制。原图缩放并转为 WebP。"
+}

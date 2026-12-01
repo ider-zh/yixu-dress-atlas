@@ -1,0 +1,40 @@
+{
+  "id": "nz-pounamu-hei-tiki-p2317",
+  "title": "P2317 绿石人形 hei tiki 坠饰",
+  "date": 1650,
+  "yearRange": [
+    1500,
+    1800
+  ],
+  "when": "约公元 1500–1800 年（馆方宽断代）",
+  "era": "工业革命前",
+  "country": "新西兰",
+  "region": "大洋洲",
+  "newZealandPeriod": "毛利社会发展与早期航海接触",
+  "newZealandRegion": "地点未详",
+  "indexPlace": "新西兰 · 奥特亚罗瓦 · 绿石坠",
+  "place": "馆方编为新西兰毛利器物，具体制作和采集地点未详",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "古代绿石饰件实物",
+  "evidence": true,
+  "tags": [
+    "hei tiki 项坠",
+    "考古与馆藏证据"
+  ],
+  "short": "深绿石材雕出偏向一侧的头、圆眼、屈肢和镂空，顶部有穿孔。器物高约 9.6 厘米。",
+  "background": "宾夕法尼亚大学博物馆按毛利人形坠饰 hei tiki 编目。馆方引述旧记录称它可能在库克第三次航行期间收藏。",
+  "caveat": "馆方断代跨越 1769 年，条目按制作区间的中段归组。挂绳、底衣、原有穿者及是否在 1777 年采集仍待确证。",
+  "sources": [
+    [
+      "宾夕法尼亚大学博物馆 · 绿石人形坠饰 P2317",
+      "https://collections.penn.museum/collections/object/189165"
+    ],
+    [
+      "Te Papa · Hei tiki 类型说明",
+      "https://collections.tepapa.govt.nz/topic/1999"
+    ]
+  ],
+  "reference": null
+}

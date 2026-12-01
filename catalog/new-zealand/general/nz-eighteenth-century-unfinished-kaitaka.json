@@ -1,0 +1,40 @@
+{
+  "id": "nz-eighteenth-century-unfinished-kaitaka",
+  "title": "18 世纪未完工的 kaitaka 细织披布",
+  "date": 1740,
+  "yearRange": [
+    1700,
+    1777
+  ],
+  "when": "公元 1700–1777 年（馆方断代）",
+  "era": "工业革命前",
+  "country": "新西兰",
+  "region": "大洋洲",
+  "newZealandPeriod": "毛利社会发展与早期航海接触",
+  "newZealandRegion": "地点未详",
+  "indexPlace": "新西兰 · 奥特亚罗瓦 · 细织披布",
+  "place": "馆方编为新西兰制，具体织造地未详",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "馆藏未完工织物",
+  "evidence": true,
+  "tags": [
+    "毛利细织披布",
+    "考古与馆藏证据"
+  ],
+  "short": "浅棕色细纤维形成平整布面，一边指向已织成的规则布缘，另一边留有长短不齐的游离经线。",
+  "background": "Te Papa 将它列为馆内现存极早的毛利服装实例之一。馆方认为它可能与 1777 年库克第三次航行的收藏有关，并注明这一关联仍待研究。",
+  "caveat": "制作用时与推测中的采集年份跨过 1769 年界线。图只示意未完成织片在肩上的垂落，成品边饰、束系与原有配衣未详。",
+  "sources": [
+    [
+      "新西兰国家博物馆 Te Papa · 未完成 kaitaka ME007852",
+      "https://collections.tepapa.govt.nz/object/64799"
+    ],
+    [
+      "Te Papa · Kaitaka 的制作与用途",
+      "https://collections.tepapa.govt.nz/topic/3632"
+    ]
+  ],
+  "reference": null
+}

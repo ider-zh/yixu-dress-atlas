@@ -1,0 +1,44 @@
+{
+  "id": "nz-wairau-bar-moa-bone-necklace",
+  "title": "怀劳沙洲出土的恐鸟骨项饰",
+  "date": 1310,
+  "yearRange": [
+    1250,
+    1400
+  ],
+  "when": "约公元 13 世纪后半至 14 世纪（遗址语境）",
+  "era": "工业革命前",
+  "country": "新西兰",
+  "region": "大洋洲",
+  "newZealandPeriod": "早期波利尼西亚定居",
+  "newZealandRegion": "马尔堡",
+  "indexPlace": "新西兰 · 马尔堡 · 怀劳沙洲",
+  "place": "南岛马尔堡的怀劳沙洲 Te Pokohiwi-o-Kupe（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古骨饰与馆藏照片",
+  "evidence": true,
+  "tags": [
+    "项饰",
+    "考古与馆藏证据"
+  ],
+  "short": "馆藏示范照里的骨片沿着颈前排列，中央下垂的较大骨片呈弯折双尖轮廓。",
+  "background": "新西兰百科全书介绍这批恐鸟骨项饰发现于怀劳沙洲。类似骨坠形制也见于东波利尼西亚，可用来对读早期定居者的饰物传统。",
+  "caveat": "年代取遗址语境，单件缺乏直接测年。图依据馆藏的现代佩戴照，串联顺序、底衣和早期佩戴情境未详。",
+  "sources": [
+    [
+      "Te Ara · 坎特伯雷博物馆藏恐鸟骨项饰照片",
+      "https://teara.govt.nz/en/photograph/11385/moa-bone-necklaces"
+    ],
+    [
+      "澳大利亚国立大学 · 怀劳沙洲年代研究",
+      "https://researchportalplus.anu.edu.au/en/publications/dating-the-first-new-zealanders-the-chronology-of-wairau-bar/"
+    ],
+    [
+      "马尔堡博物馆与 Rangitāne · 怀劳沙洲语境",
+      "https://marlboroughmuseum.org.nz/te-pokohiwi"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "nz-ambury-osborne-1911-silk-wedding-dress",
+  "title": "1911 年带丝穗的婚纱及 1949 年惠灵顿再穿记录",
+  "date": 1911,
+  "yearRange": [
+    1911,
+    1911
+  ],
+  "when": "公元 1911 年制作与首次穿用；1949 年再穿",
+  "era": "近现代",
+  "country": "新西兰",
+  "region": "大洋洲",
+  "newZealandPeriod": "自治领与两次世界大战",
+  "newZealandRegion": "惠灵顿",
+  "indexPlace": "新西兰 · 惠灵顿 · 1949 年穿用",
+  "place": "馆方记录为新西兰制，具体制作地点未详；1949 年在惠灵顿再穿",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "馆藏婚礼成衣",
+  "evidence": true,
+  "tags": [
+    "婚纱",
+    "考古与馆藏证据"
+  ],
+  "short": "浅色面料在裙两侧形成低垂的拢褶，褶端有浅色穗饰，下方还有层层裙摆。",
+  "background": "Te Papa 记录玛丽·莉莲·安伯里于 1911 年 1 月 1 日穿这件婚纱。其女乔伊于 1949 年 11 月 26 日在惠灵顿婚礼中再次穿用。",
+  "caveat": "按制作及首次穿用时段归组，地点筛选采用明确记录的第二次穿用地。复原以裙部层次为重点，配件和改动细节未详。",
+  "sources": [
+    [
+      "新西兰国家博物馆 Te Papa · 婚纱 PC004231",
+      "https://collections.tepapa.govt.nz/object/176597"
+    ]
+  ],
+  "reference": null
+}

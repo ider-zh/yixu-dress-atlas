@@ -1,0 +1,39 @@
+{
+  "id": "nz-dunedin-carte-de-visite-girl-tiered-dress",
+  "title": "约 1880 年达尼丁女孩的层褶裙",
+  "date": 1880,
+  "yearRange": [
+    1875,
+    1885
+  ],
+  "when": "约公元 1880 年（馆藏照片断代）",
+  "era": "近现代",
+  "country": "新西兰",
+  "region": "大洋洲",
+  "newZealandPeriod": "殖民地时期",
+  "newZealandRegion": "奥塔哥",
+  "indexPlace": "新西兰 · 达尼丁",
+  "place": "南岛奥塔哥达尼丁（照相馆所在地）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "evidenceType": "历史照相馆小像",
+  "evidence": true,
+  "tags": [
+    "儿童裙装",
+    "考古与馆藏证据"
+  ],
+  "short": "左侧坐着的女孩穿前面扣合的长袖高领裙。下摆有多层横褶，并配浅色长袜与深色短靴。",
+  "background": "Te Papa 将这幅小像编为达尼丁 London Portrait Rooms 拍摄的《女孩与男孩》，可同时观察照片中两套儿童穿法。",
+  "caveat": "复原采用坐姿展示裙褶。照片的色调不能确定衣料、原色与背面结构，饰边依可见轮廓作简化。",
+  "sources": [
+    [
+      "新西兰国家博物馆 Te Papa · 《女孩与男孩》O.004070",
+      "https://collections.tepapa.govt.nz/object/241626"
+    ]
+  ],
+  "reference": "images/nz-dunedin-carte-de-visite-girl-tiered-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "London Portrait Rooms 摄，Te Papa O.004070，馆方标示无已知版权限制。原图缩放并转为 WebP。"
+}
