@@ -1,0 +1,27 @@
+{
+  "id": "mn-urga-1888-buryat-boy-plain-deel-and-sash",
+  "title": "1888 年库伦 · 布里亚特男孩的素袍与布腰带",
+  "date": 1888,
+  "yearRange": [1888, 1888],
+  "when": "1888 年（馆藏研究图 14、15）",
+  "country": "蒙古国",
+  "region": "东亚",
+  "era": "近现代",
+  "mongoliaPeriod": "清代蒙古",
+  "mongoliaRegion": "乌兰巴托与中部",
+  "indexPlace": "蒙古国 · 库伦（今乌兰巴托）",
+  "place": "正面及侧面肖像均由尼古拉·恰鲁申在当时的库伦拍摄，袍服的制作地未载。",
+  "group": ["男性", "儿童"],
+  "evidence": true,
+  "evidenceType": "民族志照片 · 匈牙利民族志博物馆 NM F 10716、10717",
+  "material": "单色照片显示素面衣料、窄领、襟边扣件与软布腰带。纤维及原始颜色无法确认。",
+  "tags": ["库伦", "布里亚特", "童装", "蒙古袍", "腰带"],
+  "short": "两张档案照拍的是同一名男孩。素袍上身宽松，立领在颈部形成细褶，襟口扣件可辨，腰间用布带缠束。",
+  "background": "恰鲁申于 1888 年随波塔宁一行到库伦。匈牙利民族志博物馆所藏的正、侧两张相片都记有摄影者的编号 206。研究将其辨认为同一位布里亚特男孩的双视角肖像。",
+  "caveat": "按可见范围复原至腰下，并保留单色。档案未记载姓名、确切年龄和拍摄时的服饰用途，衣摆和鞋履未纳入复原。",
+  "sources": [
+    ["蒂梅娅·鲍陶 · Tabula Online 24(2)，图 14、15 与馆藏附表", "https://real.mtak.hu/213276/1/2023_2_02.pdf#page=13"],
+    ["《蒙古考察摄影（1880–1930）》 · 恰鲁申与 1888 年库伦考察", "https://historicimages.mn/sites/default/files/2021-02/Y_Konagaya_Expedition%20Photographs%20of%20Mongolia%20%281880-1930%29.pdf#page=5"]
+  ],
+  "reference": null
+}

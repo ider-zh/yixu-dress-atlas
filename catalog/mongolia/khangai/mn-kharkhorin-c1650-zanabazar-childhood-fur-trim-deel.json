@@ -1,0 +1,28 @@
+{
+  "id": "mn-kharkhorin-c1650-zanabazar-childhood-fur-trim-deel",
+  "title": "17 世纪中叶 · 扎那巴扎尔的海狸皮缘童袍",
+  "date": 1650,
+  "yearRange": [1640, 1660],
+  "when": "约 17 世纪中叶（蒙古国国家珍贵遗产名录断代）",
+  "country": "蒙古国",
+  "region": "东亚",
+  "era": "工业革命前",
+  "mongoliaPeriod": "北元与诸部并立",
+  "mongoliaRegion": "杭爱山与中西部",
+  "indexPlace": "蒙古国 · 前杭爱省哈拉和林 · 额尔德尼召博物馆",
+  "place": "蒙古国政府名录登记藏于今前杭爱省哈拉和林的额尔德尼召博物馆。2023 年论文用同一编号标注博克多汗宫博物馆，两出处的馆藏地说法不同。制作地和具体穿用地未记载。",
+  "group": ["男性", "儿童"],
+  "evidence": true,
+  "evidenceType": "馆藏实物 · 蒙古国珍贵遗产名录第 596 项",
+  "material": "红、黄色丝织物、棉织物与海狸皮（国家名录及研究论文）。",
+  "tags": ["童袍", "蒙古袍", "毛皮滚边", "扎那巴扎尔"],
+  "short": "现存童袍有窄立领、向穿着者右侧斜掩的前襟和渐宽下摆，襟边、袖口、袍底以深色皮毛收边。",
+  "background": "扎那巴扎尔生于 1635 年，童年受戒，后成为蒙古藏传佛教的第一世哲布尊丹巴。蒙古国政府名录将此袍登记为他童年使用的衣物。苏尔特波娃研究将袍服与一幅私人收藏的少年肖像相联系。",
+  "caveat": "复原以平铺实物照为主。孩童身形、袍长在人体上的落点、打底与靴形为推定。遗物现有颜色可能与初制时不同，不能确认具体穿用年份。",
+  "sources": [
+    ["蒙古国珍贵历史文化遗产名录 · 第 130 页，第 596 项（02-4-1，5/400）", "https://ncch.gov.mn/Files/Download/Unique_Objects.pdf#page=130"],
+    ["苏尔特波娃 · 《东方学》2023 年，第 541 页图 2", "https://lk.ivran.ru/media/215643.pdf#page=8"],
+    ["塞努奇博物馆之友 · 扎那巴扎尔生平与早年经历", "https://amis-musee-cernuschi.org/en/zanabazar-maitre-spirituel-artiste-et-diplomate-a-lorigine-du-renouveau-de-la-culture-mongole-au-17eme-siecle-2/"]
+  ],
+  "reference": null
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mn-altai-c290bce-olon-kurin-gol-striped-fur-coat",
+  "title": "奥隆库林郭勒墓的蓝条纹毛皮外套",
+  "date": -290,
+  "yearRange": [
+    -300,
+    -201
+  ],
+  "when": "约公元前 3 世纪初（墓室木材树轮研究）",
+  "era": "工业革命前",
+  "country": "蒙古国",
+  "region": "东亚",
+  "mongoliaPeriod": "史前与早期草原诸政权",
+  "mongoliaRegion": "西部与阿尔泰",
+  "indexPlace": "蒙古国 · 巴彦乌列盖省蒙古阿尔泰山",
+  "place": "巴彦乌列盖省蒙古阿尔泰山奥隆库林郭勒（Olon-Kurin-Gol）10 号地点第 1 座土墩墓出土。衣服的制作地点未详。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬出土服饰 · 巴泽雷克文化毛皮外套",
+  "material": "检测在蓝染部分确认绵羊类毛发；研究另在外套不同部位辨出紫貂、松鼠与牛类毛发。部分毛发原属皮块、内衬或饰边，不能由样本推及整件。",
+  "tags": [
+    "巴泽雷克文化",
+    "阿尔泰山",
+    "毛皮外套",
+    "蓝色横纹",
+    "毛毡靴"
+  ],
+  "short": "考古报告记载长袖毛皮外套在臀下还有延长片，下半部有间隔染成的蓝色横条，背面缀几何形贴饰。墓中另有装饰腰带用的雕刻木片，以及短裤与及膝毡靴。",
+  "background": "2006 年德、俄、蒙联合考古队发掘这座未遭盗扰的土墩墓。寒冷墓室保留了毛皮、毡与木制附件，也让后来研究者能分别检验服装不同部位的纤维。报告初步把墓主记为约 30 至 40 岁男性。",
+  "caveat": "复原以出土毛皮外套为主体，参考发掘照片与材料研究。原有整个开襟方式、皮块拼接、蓝纹的数量与色度仅能估计；腰带皮身未存。图中无头饰，简化了下装和鞋履。",
+  "sources": [
+    [
+      "Parzinger、Molodin、Ceveendor · 发掘报告图 23–24，毛皮外套与蓝纹",
+      "https://snmap.nl/wp-content/uploads/2024/06/Kroonvoordracht_30_2008.pdf#page=39"
+    ],
+    [
+      "德·俄·蒙联合发掘组 · 树轮测年与初步年龄",
+      "https://www.archaeologie-online.de/artikel/2006/ein-krieger-auf-eis/"
+    ],
+    [
+      "Krug 等 · 柏林国家博物馆材料分析，表 3",
+      "https://www.smb.museum/fileadmin/website/Institute/Rathgen-Forschungslabor/02_Forschung/03_Publikationen/BBA/Bd.23/07_BBA23_2015_DieHaaranalysenausdemSkythengrabOlon-Kurin-Gol10Kurgan1_85-101.pdf#page=15"
+    ]
+  ]
+}

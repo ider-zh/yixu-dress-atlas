@@ -1,0 +1,49 @@
+{
+  "id": "mn-khuvsgul-c1350-nogoon-gozgor-bogtag",
+  "title": "库苏古尔 6 号墓的高冠与凤牡丹纹袍",
+  "date": 1350,
+  "yearRange": [
+    1301,
+    1400
+  ],
+  "when": "14 世纪（牙齿样本放射性碳测年）",
+  "era": "工业革命前",
+  "country": "蒙古国",
+  "region": "东亚",
+  "mongoliaPeriod": "蒙古帝国与元代",
+  "mongoliaRegion": "北部与库苏古尔",
+  "indexPlace": "蒙古国 · 库苏古尔省汗赫苏木",
+  "place": "库苏古尔省汗赫苏木诺贡戈兹戈尔 1 号墓地（Nogoon Gozgor 1）6 号墓出土。织物制作地未定。",
+  "group": [
+    "女性",
+    "青少年",
+    "贵族"
+  ],
+  "evidence": true,
+  "evidenceType": "出土纺织物与考古复原 · 诺贡戈兹戈尔 1 号墓地 6 号墓",
+  "material": "高冠丝织套原覆桦皮骨架；冠座有深蓝色暗花织物。用金线织成的凤牡丹纹丝料与肩部织纹带来自 2 号袍。",
+  "tags": [
+    "博格塔高冠",
+    "凤纹",
+    "牡丹纹",
+    "织金",
+    "青少年"
+  ],
+  "short": "墓中保留博格塔高冠的丝织套、帽座、三件帽层及后垂饰。2 号袍存凤凰牡丹残片及肩部专门织造的纹带。图中按肩带、斜襟和宽垂袖复原轮廓。",
+  "background": "考古报告将墓主判定为约 16 至 18 岁的贵族女性。多层冠配件和两件带织金纹样的袍服有助于研究蒙古帝国时期贵族女性的分层穿着；研究者将博格塔冠与已婚女性的礼服联系起来。",
+  "caveat": "图示为 2 号袍与高冠的一种组合。原色、整套叠穿顺序不可完全确认；桦皮骨架本体未存，冠筒至少约 21 厘米的高度从织物推定，顶饰朝向、羽饰与样式参考图 6 的学术复原。",
+  "sources": [
+    [
+      "Shashunova 等 · 正式论文及墓主人年龄",
+      "https://doi.org/10.5564/sa.v46i1.4275"
+    ],
+    [
+      "蒙古科学院考古研究所《Studia Archaeologica》 · 袍料、裁剪与复原图组",
+      "https://www.mongoliajol.info/index.php/SA/article/view/4275/3892#page=10"
+    ],
+    [
+      "Shashunova 等 · 图 6，高冠穿用复原",
+      "https://www.mongoliajol.info/index.php/SA/article/view/4275/3892#page=14"
+    ]
+  ]
+}
