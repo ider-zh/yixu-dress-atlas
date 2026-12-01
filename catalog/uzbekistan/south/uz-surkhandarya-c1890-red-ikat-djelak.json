@@ -1,0 +1,44 @@
+{
+  "id": "uz-surkhandarya-c1890-red-ikat-djelak",
+  "title": "19 世纪晚期苏尔汉河的红地伊卡特披头衣",
+  "date": 1890,
+  "yearRange": [
+    1875,
+    1900
+  ],
+  "when": "19 世纪末（馆藏图录断代）",
+  "uzbekistanPeriod": "帝俄扩张、地方汗国与政权转型",
+  "uzbekistanRegion": "南部与苏尔汉河流域",
+  "indexPlace": "今乌兹别克斯坦 · 苏尔汉河州",
+  "place": "乌兹别克斯坦应用艺术博物馆图录列来源为苏尔汉河州，未细分到聚落。",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "馆藏服装实物 · 乌兹别克斯坦应用艺术博物馆图录第 195 页",
+  "material": "丝混纺阿德拉斯（adras）织物，手工缝制。",
+  "tags": [
+    "苏尔汉河州",
+    "披头衣",
+    "杰拉克",
+    "伊卡特",
+    "手缝"
+  ],
+  "short": "披头衣称 djelak。红色布面织有带飞白边的米白宽纹和零星橙色圆斑，缘口缀深色窄边和短穗。穿时从头顶披下，两侧织纹随肩垂落。",
+  "background": "苏尔汉河绿洲的罩衣既有可披在头上的款式，也有依礼俗、季节搭配的其他头衣。地方服饰研究记录部分杰拉克穿用时将长袖系在身后，肩前保留披覆的布面。",
+  "caveat": "馆藏图只展示单件，衣领落点、垂长与所搭内衣难以确定。复原图用素面底衣并展示披在头顶的穿法，收束位置依地方服饰研究示意。",
+  "sources": [
+    [
+      "乌兹别克斯坦应用艺术博物馆 ·《乌兹别克斯坦应用艺术》，2003 年，第 195 页",
+      "https://api.ziyonet.uz/uploads/books/217947/54605fddef1eb.pdf#page=191"
+    ],
+    [
+      "苏尔汉河与卡什卡达里亚服饰研究 · 杰拉克穿法，第 78 页",
+      "https://media.neliti.com/media/publications/600109-uzbek-national-costume-of-kashkadarya-su-018a274d.pdf#page=4"
+    ]
+  ],
+  "era": "近现代",
+  "country": "乌兹别克斯坦",
+  "region": "亚洲",
+  "evidence": true,
+  "reference": null
+}
