@@ -1,0 +1,54 @@
+{
+  "id": "co-muisca-t00017-painted-cotton-manta",
+  "title": "穆伊斯卡式彩绘几何纹棉披布",
+  "date": 1100,
+  "yearRange": [
+    600,
+    1600
+  ],
+  "when": "约公元 600–1600 年（类型参考范围；实物未见直接测年）",
+  "era": "工业革命前",
+  "country": "哥伦比亚",
+  "region": "南美洲",
+  "colombiaPeriod": "前殖民时期",
+  "colombiaRegion": "安第斯地区",
+  "indexPlace": "今哥伦比亚 · 东科迪勒拉山地",
+  "place": "学者据织物特征归为穆伊斯卡（Muisca）传统，归属今哥伦比亚东安第斯高原。两块残片的具体发现地点未详，现藏波哥大黄金博物馆。",
+  "group": [
+    "未限定"
+  ],
+  "evidence": true,
+  "evidenceType": "出土织物残片 · 波哥大黄金博物馆 MO T.00017a/b",
+  "material": "本色棉经纬纱；研究记录以棕、蓝两色绘饰。",
+  "tags": [
+    "穆伊斯卡",
+    "棉织",
+    "披布",
+    "彩绘几何纹",
+    "流苏"
+  ],
+  "short": "浅色棉布的边缘有细短流苏，绘饰分出条带、圆形和细线几何图形。研究人员将它归为第 V 类（先织后绘彩）披布。",
+  "background": "考古研究引用的早期记载显示，穆伊斯卡与瓜内人都使用矩形披布，部分穿法将披布系在肩上。类似织物也可用于交换和献祭。存世两块残片的角部装饰相近，是否来自同一件披布仍需查证。",
+  "caveat": "图示年代沿用黄金博物馆为同地域穆伊斯卡披布所用的归属范围。本件未见直接测年。披布尺寸、肩部搭法、下装和人物均为穿着示意，完整纹样与原使用者未知。",
+  "sources": [
+    [
+      "Kwaspen 等 · 《A Visual Method to Compare the Quality and Complexity of Archaeological Textiles》，图 2e 与补充数据",
+      "https://doi.org/10.1007/s10816-025-09758-w"
+    ],
+    [
+      "哥伦比亚黄金博物馆 · 同地域穆伊斯卡披布 T00054，馆藏类型断代参照",
+      "https://colecciones.banrepcultural.org/en/document/manta/63a069095d96b8790f2d3c91"
+    ],
+    [
+      "Emilia Cortés Moreno · 《Mantas muiscas》，《黄金博物馆公报》",
+      "https://publicaciones.banrepcultural.org/index.php/bmo/article/view/7066"
+    ],
+    [
+      "知识共享 CC BY 4.0 授权条款",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "Kwaspen、Escobar-Toro、Moreno-González 等（2026），图 2，波哥大黄金博物馆 MO T.00017（右下 e）。源论文以 CC BY 4.0 发布，完整图版转为 WebP，未裁切。",
+  "reference": "images/co-muisca-t00017-painted-cotton-manta-reference.webp"
+}

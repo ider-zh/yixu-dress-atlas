@@ -1,0 +1,50 @@
+{
+  "id": "co-cartagena-late-1700s-man-red-cape",
+  "title": "18 世纪末卡塔赫纳男子的红披风与宽檐帽",
+  "date": 1797,
+  "yearRange": [
+    1797,
+    1798
+  ],
+  "when": "1797–1798 年（原版著录）",
+  "era": "工业革命前",
+  "country": "哥伦比亚",
+  "region": "南美洲",
+  "colombiaPeriod": "殖民时期",
+  "colombiaRegion": "加勒比地区",
+  "indexPlace": "今哥伦比亚 · 卡塔赫纳",
+  "place": "版画描绘西属新格拉纳达的卡塔赫纳（今玻利瓦尔省），刊本在西班牙马德里印行。",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "手着色版画 · 弗朗西斯科·马蒂，《环球旅行者》",
+  "material": "彩色刊本所见朱红色披风、暖黄色饰缘、深色宽檐帽、浅色长袜。",
+  "tags": [
+    "卡塔赫纳",
+    "长披风",
+    "宽檐帽",
+    "长袜",
+    "版画"
+  ],
+  "short": "男子戴低顶宽檐帽，将红色长披风裹在身前。短肩覆和下摆开口缘有黄色装饰，披风底下可见白袜及深色浅口鞋。",
+  "background": "原版画题名用到了殖民社会归类非洲与欧洲血统混合者的术语，描绘对象未具名。历史学者索拉诺将此版画与卡塔赫纳的档案记述对照，指出当地某些城市中间阶层男性也采用披风与宽檐帽的搭配。",
+  "caveat": "复原依据共和国银行的手着色刊本。红色可核对该版，但无法证明实物用料或染料，披风遮住的衣物及闭合结构也未详。图中衣着只代表版画所绘个案。",
+  "sources": [
+    [
+      "哥伦比亚共和国银行历史图像馆 · 手着色版画，第 180a 页",
+      "https://www.banrepcultural.org/galeria-historica/449.htm"
+    ],
+    [
+      "Laura Liliana Vargas Murcia · 新格拉纳达版画研究，弗朗西斯科·马蒂及 1797 年版著录",
+      "https://www.redalyc.org/pdf/833/83312209003.pdf#page=22"
+    ],
+    [
+      "Sergio Paolo Solano · 卡塔赫纳社会与服饰，刊页 130 与图 2",
+      "https://rcientificas.uninorte.edu.co/index.php/memorias/article/download/5112/3155/18884#page=40"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "弗朗西斯科·马蒂，《环球旅行者》所收《卡塔赫纳男子》，哥伦比亚共和国银行历史图像馆提供。该展注明图像属于公有领域，按原比例转为 WebP，未裁切。",
+  "reference": "images/co-cartagena-late-1700s-man-red-cape-reference.webp"
+}

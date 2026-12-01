@@ -1,0 +1,45 @@
+{
+  "id": "co-zenu-met-2002-322-6-nose-ornament",
+  "title": "泽努式金质弧杆鼻饰",
+  "date": 500,
+  "yearRange": [
+    1,
+    1000
+  ],
+  "when": "公元 1–1000 年（大都会艺术博物馆断代）",
+  "era": "工业革命前",
+  "country": "哥伦比亚",
+  "region": "南美洲",
+  "colombiaPeriod": "前殖民时期",
+  "colombiaRegion": "加勒比地区",
+  "indexPlace": "今哥伦比亚 · 加勒比沿海低地",
+  "place": "大都会艺术博物馆将藏品归于泽努（Zenú）文化及加勒比沿海低地。具体出土地点未见馆方记载。",
+  "group": [
+    "未限定"
+  ],
+  "evidence": true,
+  "evidenceType": "考古实物与陶像类比 · 大都会艺术博物馆 2002.322.6",
+  "material": "馆方登记为金，正文认为也可能是金铜合金；主要采用失蜡铸造。",
+  "tags": [
+    "泽努",
+    "鼻饰",
+    "金工",
+    "失蜡铸造"
+  ],
+  "short": "圆截面的弯杆两端各有外扩的盘形端帽，全件宽约 4.8 厘米。馆方引用的部分泽努陶像显示，这类饰件可以挂在鼻中隔，两个端帽朝下。",
+  "background": "此件属于学者安娜·玛丽亚·法尔切蒂所划分的 n 形鼻饰第一类甲型。相似器物分布在锡努河、圣豪尔赫河、考卡河下游与内奇河流域。馆方也提到有一件相似陶像像是把鼻饰架在鼻上。",
+  "caveat": "本件原佩戴者的年龄、性别和衣物无从确认。图中以虚构的成年人物演示陶像所见的鼻中隔挂法，衣料与周身穿搭为示意。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Nose Ornament（2002.322.6），含陶像与佩戴方式说明",
+      "https://www.metmuseum.org/art/collection/search/318979"
+    ],
+    [
+      "大都会艺术博物馆 · Open Access",
+      "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 2002.322.6，Jan Mitchell and Sons Collection，Jan Mitchell 赠。图像标注 Public Domain，按原比例缩小并转为 WebP，未裁切。",
+  "reference": "images/co-zenu-met-2002-322-6-nose-ornament-reference.webp"
+}
