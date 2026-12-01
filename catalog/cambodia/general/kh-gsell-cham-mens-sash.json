@@ -1,0 +1,38 @@
+{
+  "id": "kh-gsell-cham-mens-sash",
+  "title": "格塞尔占族男子合影中的交襟与腰带",
+  "date": 1878,
+  "yearRange": [
+    1877,
+    1879
+  ],
+  "when": "公元 1877–1879 年（档案断代）",
+  "era": "近现代",
+  "country": "柬埔寨",
+  "region": "东亚与东南亚",
+  "cambodiaPeriod": "法国保护国时期",
+  "cambodiaRegion": "地点未详",
+  "indexPlace": "柬埔寨 · 占族男子合影",
+  "place": "原照题名指柬埔寨占族，拍摄村镇未详",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "历史合影",
+  "evidence": true,
+  "tags": [
+    "占族服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "右侧站立男子包深色头巾，套浅色长袖衣，胸前可见斜向衣叠；腰间浅色带的长端垂在深色下衣前。",
+  "background": "法国蔚蓝海岸大学 ASEMI 档案将这张格塞尔蛋白相片编为《柬埔寨的四名占族男子》。在同一照片中，几位男子的头巾和上衣组合也各有差异。",
+  "caveat": "复原选最右侧人物。单色相片可见深浅，布料、实际色泽、衣褶下方的拼接走向未详。",
+  "sources": [
+    [
+      "蔚蓝海岸大学 ASEMI · 四名占族男子 PH03-44",
+      "https://humazur.univ-cotedazur.fr/s/asemi/item/2818"
+    ]
+  ],
+  "reference": "images/kh-gsell-cham-mens-sash-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《柬埔寨的四名占族男子》，埃米尔·格塞尔摄，蔚蓝海岸大学 ASEMI 档案 PH03-44，公有领域。原图缩放并转为 WebP。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "kh-banteay-srei-devata-skirt",
+  "title": "女王宫神女浮雕的长围裙",
+  "date": 967,
+  "yearRange": [
+    960,
+    999
+  ],
+  "when": "公元 10 世纪（寺院于 967 年奉献）",
+  "era": "工业革命前",
+  "country": "柬埔寨",
+  "region": "东亚与东南亚",
+  "cambodiaPeriod": "早期吴哥",
+  "cambodiaRegion": "暹粒省",
+  "indexPlace": "柬埔寨 · 暹粒 · 女王宫",
+  "place": "今暹粒省女王宫（Banteay Srei）中央神殿外壁",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "寺院砂岩浮雕",
+  "evidence": true,
+  "tags": [
+    "围裹裙装",
+    "考古与馆藏证据"
+  ],
+  "short": "长裙从腰饰下垂至足踝上，正面中央叠出布褶；裙身贴近腿部，裙缘营造出层次。",
+  "background": "女王宫保留有神女和守护者雕刻；此处取照片正中的立姿神女观察寺院艺术中的裙形。",
+  "caveat": "奉献年份用作定位，单幅浮雕未独立断代。石材带色，织物原本的颜色及后侧固定法未详。",
+  "sources": [
+    [
+      "吴哥古迹保护管理局 · 女王宫",
+      "https://apsaraauthority.gov.kh/2021/08/04/banteay-srei/"
+    ],
+    [
+      "Jean-Pierre Dalbéra · 女王宫神女浮雕照片",
+      "https://commons.wikimedia.org/wiki/File:Devata_(Banteay_Srei,_Angkor)_(6883239911).jpg"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "reference": "images/kh-banteay-srei-devata-skirt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "女王宫神女，Jean-Pierre Dalbéra 摄，CC BY 2.0。原图缩放并转为 WebP。"
+}

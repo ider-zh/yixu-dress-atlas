@@ -1,0 +1,36 @@
+{
+  "id": "kh-kampong-cham-1959-school-age-portrait",
+  "title": "1959 年磅湛九岁儿童的衫裙与肩包",
+  "date": 1959,
+  "yearRange": [
+    1959,
+    1959
+  ],
+  "when": "公元 1959 年（照片题注）",
+  "era": "近现代",
+  "country": "柬埔寨",
+  "region": "东亚与东南亚",
+  "cambodiaPeriod": "独立初期",
+  "cambodiaRegion": "磅湛省",
+  "indexPlace": "柬埔寨 · 磅湛省",
+  "place": "磅湛省（档案题注），具体村镇未详",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "历史肖像",
+  "evidence": true,
+  "tags": [
+    "儿童日常服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "图集同页右侧的单人像中，儿童以浅色上衣配深色高腰裙，肩上有带翻盖的方形包。",
+  "background": "柬埔寨文献中心图集将此照片定为 1959 年，并标出姓名、拍摄省份和九岁年龄。",
+  "caveat": "图用相片右侧儿童的上衣、裙与包做局部复原。面料、颜色、袖缘结构与裙的完整长度未详。",
+  "sources": [
+    [
+      "柬埔寨文献中心 · The Forced Transfer 图集，第 39 页",
+      "https://d.dccam.org/Archives/Photographs/pdf/The_Forced_Transfer--The_Second_Evacuation_of_People_During_The_Khmer_Rouge_Regime.pdf#page=41"
+    ]
+  ],
+  "reference": null
+}

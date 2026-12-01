@@ -1,0 +1,38 @@
+{
+  "id": "kh-ikat-silk-sampot-fragment",
+  "title": "红底菱格纬扎染丝 sampot 裙布",
+  "date": 1880,
+  "yearRange": [
+    1800,
+    1925
+  ],
+  "when": "公元 19 世纪至 20 世纪初",
+  "era": "近现代",
+  "country": "柬埔寨",
+  "region": "东亚与东南亚",
+  "cambodiaPeriod": "法国保护国时期",
+  "cambodiaRegion": "地点未详",
+  "indexPlace": "柬埔寨 · 柬埔寨馆藏织物",
+  "place": "馆方归为柬埔寨，具体织造地和穿用地未详",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "馆藏丝织裙布",
+  "evidence": true,
+  "tags": [
+    "纬扎染",
+    "考古与馆藏证据"
+  ],
+  "short": "深红丝布中铺开细密的斜向菱格。端部和长边有不同的窄线和几何纹带。",
+  "background": "克利夫兰艺术博物馆收藏的是一半 sampot 裙布，记录了平纹丝织与纬扎染，也将菱格纹放在东南亚织物背景中比较。",
+  "caveat": "馆方断代横跨 1863 年界线，这里按区间中段归组。复原用现存织幅示意绕腰效果，缺失部分、原先折叠和束系位置未详。",
+  "sources": [
+    [
+      "克利夫兰艺术博物馆 · 半幅 sampot 裙布 1925.120",
+      "https://www.clevelandart.org/art/1925.120"
+    ]
+  ],
+  "reference": "images/kh-ikat-silk-sampot-fragment-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "克利夫兰艺术博物馆 1925.120，CC0。原图缩放并转为 WebP。"
+}

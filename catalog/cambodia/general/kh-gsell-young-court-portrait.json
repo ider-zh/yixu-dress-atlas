@@ -1,0 +1,43 @@
+{
+  "id": "kh-gsell-young-court-portrait",
+  "title": "格塞尔宫廷肖像中的绣胸短上衣",
+  "date": 1870,
+  "yearRange": [
+    1865,
+    1875
+  ],
+  "when": "约公元 1870 年（维也纳世界博物馆）",
+  "era": "近现代",
+  "country": "柬埔寨",
+  "region": "东亚与东南亚",
+  "cambodiaPeriod": "法国保护国时期",
+  "cambodiaRegion": "地点未详",
+  "indexPlace": "柬埔寨 · 宫廷肖像",
+  "place": "馆方记录为柬埔寨，拍摄地未详",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidenceType": "历史肖像",
+  "evidence": true,
+  "tags": [
+    "宫廷服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "照片中的年少坐姿人物穿合体长袖短上衣，前中扣合，胸前有集中装饰，腰下裹布随盘坐姿势折开。",
+  "background": "照片题记将穿者称为柬埔寨国王的继承人，维也纳世界博物馆以《王储》编目。",
+  "caveat": "人物的具体身份与年龄有待确证。肩袖和胸前图案依单色照片转译，色彩、背面和站姿衣长未详。",
+  "sources": [
+    [
+      "维也纳世界博物馆 · 王储 VF 235",
+      "https://www.weltmuseumwien.at/en/objects/kronprinz-397602"
+    ],
+    [
+      "维基共享资源 · VF 235 原照",
+      "https://commons.wikimedia.org/wiki/File:Csm_VF_235_63b19cc816_Cambodian_Khmer_child_Gsell.jpg"
+    ]
+  ],
+  "reference": "images/kh-gsell-young-court-portrait-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "埃米尔·格塞尔摄，维也纳世界博物馆 VF 235，公有领域。原图缩放并转为 WebP。"
+}

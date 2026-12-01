@@ -1,0 +1,46 @@
+{
+  "id": "kh-mondulkiri-bunong-ceremonial-stripes",
+  "title": "蒙多基里布农男子的条纹礼服",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "公元 2022 年（照片断代）",
+  "era": "近现代",
+  "country": "柬埔寨",
+  "region": "东亚与东南亚",
+  "cambodiaPeriod": "王国恢复以来",
+  "cambodiaRegion": "蒙多基里省",
+  "indexPlace": "柬埔寨 · 蒙多基里 · 布农社群",
+  "place": "蒙多基里省（合影说明所记社群来源），拍摄点未详",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "节庆合影",
+  "evidence": true,
+  "tags": [
+    "社群仪式服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "后排左起第二人戴深色头巾，穿前襟开放的深色衣和及膝围布。围布端部可见窄的彩色条纹。",
+  "background": "照片记录蒙多基里布农社群一组礼仪着装。当地文化中心另有布农织造、布面条纹和颜色的介绍。",
+  "caveat": "复原聚焦单人衣着，彩条和饰件小细节作简化。拍摄场合的具体仪节和原衣料未详。",
+  "sources": [
+    [
+      "Pygathrix nigripes · 布农社群礼服合影",
+      "https://commons.wikimedia.org/wiki/File:Bunong_ceremonial_clothing.jpg"
+    ],
+    [
+      "蒙多基里资源与文献中心 · 布农传统织物与纹样",
+      "https://mondulkiricentre.wordpress.com/2018/01/19/traditional-bunong-weaving-and-patterns/"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/kh-mondulkiri-bunong-ceremonial-stripes-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "布农社群礼服合影，Pygathrix nigripes 摄，CC BY-SA 4.0。原图缩放并转为 WebP。"
+}

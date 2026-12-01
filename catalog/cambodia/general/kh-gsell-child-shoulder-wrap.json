@@ -1,0 +1,42 @@
+{
+  "id": "kh-gsell-child-shoulder-wrap",
+  "title": "格塞尔儿童合影中的斜搭肩布",
+  "date": 1870,
+  "yearRange": [
+    1865,
+    1875
+  ],
+  "when": "约公元 1870 年（维也纳世界博物馆）",
+  "era": "近现代",
+  "country": "柬埔寨",
+  "region": "东亚与东南亚",
+  "cambodiaPeriod": "法国保护国时期",
+  "cambodiaRegion": "地点未详",
+  "indexPlace": "柬埔寨 · 儿童合影",
+  "place": "馆方记录为柬埔寨，拍摄村镇未详",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "历史合影",
+  "evidence": true,
+  "tags": [
+    "儿童服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "合影前排中央稍偏左的一位坐姿儿童肩上有浅布，从肩部斜搭胸前，腰和腿上可见另有布料。",
+  "background": "法国摄影家埃米尔·格塞尔拍摄的合影以《柬埔寨儿童群像》为题。此处只记录画面中该儿童身上的衣料位置。",
+  "caveat": "原件为单色相片，纤维、色彩和布边走向未详。图以中性色示意，并加素色底衣。",
+  "sources": [
+    [
+      "维也纳世界博物馆 · 儿童群像 VF 293",
+      "https://www.weltmuseumwien.at/en/objects/kindergruppe-397659"
+    ],
+    [
+      "维基共享资源 · VF 293 原照",
+      "https://commons.wikimedia.org/wiki/File:Csm_VF_293_78b42f332b_Cambodian_Khmer_children_Gsell.jpg"
+    ]
+  ],
+  "reference": "images/kh-gsell-child-shoulder-wrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "埃米尔·格塞尔摄，维也纳世界博物馆 VF 293，公有领域。原图缩放并转为 WebP。"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "kh-phnom-penh-woman-overlap-wrap",
+  "title": "1905–1907 年金边肖像中的胸前裹布",
+  "date": 1906,
+  "yearRange": [
+    1905,
+    1907
+  ],
+  "when": "公元 1905–1907 年（照片断代）",
+  "era": "近现代",
+  "country": "柬埔寨",
+  "region": "东亚与东南亚",
+  "cambodiaPeriod": "法国保护国时期",
+  "cambodiaRegion": "金边",
+  "indexPlace": "柬埔寨 · 金边",
+  "place": "今金边（照片档案所记地点）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "历史肖像",
+  "evidence": true,
+  "tags": [
+    "日常服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "布幅横包躯干，前面重叠布层形成斜向褶裥，近腰部可见收束的布端。",
+  "background": "维基共享资源所载照片来源为法国远东学院，作者栏为摄影家皮埃尔·迪厄勒菲斯。",
+  "caveat": "照片只显示上半身。图聚焦胸腰处绕布，布料和配色为推定。",
+  "sources": [
+    [
+      "皮埃尔·迪厄勒菲斯 · 金边柬埔寨女性肖像",
+      "https://commons.wikimedia.org/wiki/File:Cambodian_woman_Phnom_Penh.jpg"
+    ]
+  ],
+  "reference": "images/kh-phnom-penh-woman-overlap-wrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "金边柬埔寨女性肖像，皮埃尔·迪厄勒菲斯摄，公有领域。原图缩放并转为 WebP。"
+}
