@@ -1,0 +1,45 @@
+{
+  "id": "pt-lesenho-warrior-tunic-and-torc",
+  "title": "莱塞纽石像战士的束腰短衣、项圈与臂环",
+  "date": -1,
+  "yearRange": [
+    -100,
+    100
+  ],
+  "when": "约公元前 1 世纪至公元 1 世纪（断代有异）",
+  "era": "公元前证据",
+  "country": "葡萄牙",
+  "region": "欧洲",
+  "portugalPeriod": "史前与罗马以前",
+  "portugalRegion": "北部",
+  "indexPlace": "葡萄牙 · 北部 · 博蒂卡什",
+  "place": "今葡萄牙北部比拉雷亚尔区博蒂卡什的莱塞纽堡址（石像发现地），现藏里斯本",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "卡斯特罗文化花岗岩人物雕像",
+  "evidence": true,
+  "tags": [
+    "俑像与雕刻",
+    "头部饰件",
+    "考古与馆藏证据"
+  ],
+  "short": "石像刻出 V 领、短袖和束腰带。颈前有开口项圈，两条上臂上各有一道臂环。",
+  "background": "葡萄牙国家考古博物馆将石像归入伊比利亚西北部卡斯特罗文化，把项圈和臂环解释为身份饰件。该像为本地战士形象，图录按文化归入罗马以前的系列。",
+  "caveat": "馆方个件档案定为公元 1 世纪，国家文物总录把莱塞纽同批雕像宽定至可能的公元前 1 世纪。石像保留衣物轮廓，衣料、颜色与金属用材为复原推定。示意图聚焦穿着，略去原像手持物。",
+  "sources": [
+    [
+      "葡萄牙国家考古博物馆 · 莱塞纽战士像及服饰说明",
+      "https://artsandculture.google.com/asset/est%C3%A1tua-de-guerreiro-galaico-lusitano/7QELZeSbVmtRsA?hl=pt-PT"
+    ],
+    [
+      "葡萄牙文化遗产总录 · 蒙塔莱格雷卢西塔尼亚石像（莱塞纽雕像的旧称）",
+      "https://imovel.patrimoniocultural.gov.pt/detalhes.php?code=70632"
+    ],
+    [
+      "波尔图大学 · 外图拉斯－奥斯蒙特斯西部古代聚落研究，图 3",
+      "https://ler.letras.up.pt/uploads/ficheiros/12572.pdf#page=8"
+    ]
+  ],
+  "reference": null
+}

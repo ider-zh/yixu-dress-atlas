@@ -1,0 +1,47 @@
+{
+  "id": "pt-nazare-1936-fisherman-checks",
+  "title": "纳扎雷渔夫的格纹工装与黑色软帽",
+  "date": 1936,
+  "yearRange": [
+    1936,
+    1936
+  ],
+  "when": "公元 1936 年（相关渔业照片集断代）",
+  "era": "近现代",
+  "country": "葡萄牙",
+  "region": "欧洲",
+  "portugalPeriod": "共和国时期与当代",
+  "portugalRegion": "中部",
+  "indexPlace": "葡萄牙 · 莱里亚 · 纳扎雷",
+  "place": "纳扎雷海滩与城镇（照片拍摄地与所用渔业服饰的地点）",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "渔业档案照片、地方馆藏 2101_Etn 与服饰说明",
+  "material": "格纹织物；羊毛帽；布腰带",
+  "tags": [
+    "民族服饰",
+    "工作服",
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "典型搭配为宽松的格纹上衣、短裤式 ceroulas、绕腰的黑布腰带和黑色羊毛软帽。市镇的服饰说明记载这类工装通常不设口袋，渔夫常赤脚工作。",
+  "background": "里斯本市立档案馆所藏埃杜阿尔多·葡萄牙的 1936 年《纳扎雷》相册包含渔业生产与男女服饰照片。纳扎雷的若阿金·曼索民族博物馆另藏一套编号 2101_Etn 的 20 世纪男性工装。穿着图以同地区资料复原工装类型。",
+  "caveat": "1936 年为照片集年份，馆藏工装只能断至 20 世纪。复原不复刻某一张照片或某位渔夫的身份；格纹尺度、配色和上衣襟口为推定细节。",
+  "sources": [
+    [
+      "里斯本市立档案馆 · 1936 年《纳扎雷》相册 PT/AMLSB/POR/13/094",
+      "https://arquivomunicipal3.cm-lisboa.pt/X-arqWeb/Result.aspx?id=1536609&type=PCD"
+    ],
+    [
+      "若阿金·曼索民族博物馆 · 男性工装 2101_Etn",
+      "https://360.patrimoniocultural.gov.pt/pt/explorar/itens/museu-etnografico-dr-joaquim-manso/traje-de-trabalho-masculino"
+    ],
+    [
+      "纳扎雷市旅游资料 · 传统渔夫服装与材料",
+      "https://findoutnazare.pt/en/tipicidade-tradicao/"
+    ]
+  ],
+  "reference": null
+}

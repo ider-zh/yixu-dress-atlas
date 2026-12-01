@@ -1,0 +1,50 @@
+{
+  "id": "pt-geraz-do-lima-green-lavradeira",
+  "title": "热拉什-杜利马的绿色 lavradeira 女装",
+  "date": 1950,
+  "yearRange": [
+    1901,
+    2000
+  ],
+  "when": "公元 20 世纪（馆方断代）",
+  "era": "近现代",
+  "country": "葡萄牙",
+  "region": "欧洲",
+  "portugalPeriod": "共和国时期与当代",
+  "portugalRegion": "北部",
+  "indexPlace": "葡萄牙 · 米尼奥 · 维亚纳堡 · 热拉什-杜利马",
+  "place": "维亚纳堡热拉什-杜利马（馆方记录的制作地），现藏葡萄牙国家服饰博物馆",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "传世女装套件，葡萄牙国家服饰博物馆 26810",
+  "material": "羊毛平纹与斜纹织物、棉线、丝绒、玻璃珠和金属亮片",
+  "tags": [
+    "民族服饰",
+    "彩织与刺绣",
+    "考古与馆藏证据"
+  ],
+  "short": "绿底羊毛裙织出纵向彩条，黑色宽裙边绣有花叶和几何纹。围裙与背心以绿色为底，格纹与织绣并见。方头巾与三角肩巾也采用带彩色印花边的绿底羊毛。",
+  "background": "馆藏记录指向米尼奥同一村落的女性区域套装。各附件在馆藏中分别编号，裙、围裙、背心及头巾可交叉核对。馆方注明藏品来自女子组织 Mocidade Portuguesa Feminina 及其舞蹈演出 Verde Gaio 的关联藏品。",
+  "caveat": "馆方仅断至 20 世纪，时间轴用世纪中点排序。演出关联属于收藏流传线索，不能据此认定具体制作年、某位穿着者或日常用途。复原示意中的搭配、包巾手法、衬衣和人物外貌含合理推定。",
+  "sources": [
+    [
+      "葡萄牙国家服饰博物馆 · 26810 套件及各部件",
+      "https://raiz.museusemonumentos.pt/DetalhesConjunto/Index/2856"
+    ],
+    [
+      "葡萄牙国家服饰博物馆 · 26810/2 彩条羊毛裙",
+      "https://raiz.museusemonumentos.pt/DetalhesObra/Index/57189?tipo=OBJ"
+    ],
+    [
+      "葡萄牙国家服饰博物馆 · 26810/3 围裙",
+      "https://raiz.museusemonumentos.pt/DetalhesObra/Index/57190?tipo=OBJ"
+    ],
+    [
+      "葡萄牙国家服饰博物馆 · 26810/6 绿底印花头巾",
+      "https://raiz.museusemonumentos.pt/DetalhesObra?id=57211&tipo=MOV"
+    ]
+  ],
+  "reference": null
+}

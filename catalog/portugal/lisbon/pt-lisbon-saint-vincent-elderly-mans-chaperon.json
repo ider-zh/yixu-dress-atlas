@@ -1,0 +1,52 @@
+{
+  "id": "pt-lisbon-saint-vincent-elderly-mans-chaperon",
+  "title": "《圣文森特组画》年长男子的深色勃艮第帽",
+  "date": 1470,
+  "yearRange": [
+    1460,
+    1480
+  ],
+  "when": "约公元 1470 年（馆方研究）",
+  "era": "工业革命前",
+  "country": "葡萄牙",
+  "region": "欧洲",
+  "portugalPeriod": "葡萄牙王国中晚期",
+  "portugalRegion": "里斯本地区",
+  "indexPlace": "葡萄牙 · 里斯本地区 · 里斯本",
+  "place": "组画于里斯本圣文森特修道院重新发现，馆方推测原为里斯本主教座堂圣文森特礼拜堂所绘",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "evidenceType": "葡萄牙国家古代艺术博物馆 · 《圣文森特组画》王子板",
+  "evidence": true,
+  "tags": [
+    "头部饰件",
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "王子板后一排的年长男子戴深色勃艮第帽。帽布沿画面左侧直垂，右侧耳朵可见。近黑红棕色上衣在黑领下可见暗红色细襟线。",
+  "background": "组画汇集宫廷与多个社会群体。馆方介绍提到，过去有人根据相似的手稿肖像将这位长者认作航海家恩里克王子（Infante D. Henrique）。",
+  "caveat": "人物身份、组画主题和精确年代仍有争论。复原按局部画面展示帽布垂落方向与上衣襟线。帽布折法、背部、衣料与精确色调为示意。",
+  "sources": [
+    [
+      "葡萄牙国家古代艺术博物馆 · 组画藏品档案与六板馆藏编号",
+      "https://artsandculture.google.com/asset/pain%C3%A9is-de-s%C3%A3o-vicente/WAG9YcHHiWiS-g"
+    ],
+    [
+      "葡萄牙国家古代艺术博物馆 · 原置地点、约 1470 年及王子板人物辨识",
+      "https://artsandculture.google.com/story/the-saint-vincent-panels-national-museum-of-ancient-art/7AVh2HUw4kUvJQ?hl=en-GB"
+    ],
+    [
+      "葡萄牙国家文化中心 · 《圣文森特组画》修复及研究",
+      "https://www.cnc.pt/restauro-dos-paineis-de-sao-vicente-museu-nacional-de-arte-antiga/"
+    ],
+    [
+      "维基共享资源 · 王子板 1361 Pint 的人物局部（公有领域复制件）",
+      "https://commons.wikimedia.org/wiki/File:Henry_the_Navigator1.jpg"
+    ]
+  ],
+  "reference": "images/pt-lisbon-saint-vincent-elderly-mans-chaperon-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《圣文森特组画》王子板（葡萄牙国家古代艺术博物馆，1361 Pint）年长男性局部。来源为维基共享资源，标为公有领域（PD-Art），本图由其局部图转为 WebP，未二次裁切。"
+}

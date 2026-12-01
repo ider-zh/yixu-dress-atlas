@@ -663,3 +663,17 @@ test("Portugal shows the full timeline and combines periods with regions", () =>
   assert.equal(populated.node("#portugal-region-filter").hidden, true);
   assert.equal(populated.writtenUrl().searchParams.has("portugalRegion"), false);
 });
+
+test("Portuguese catalog reaches its eight stages, mainland and island locations, and ages", () => {
+  const portugal = load("?view=time&country=葡萄牙");
+  assert(portugal.evaluate("getItems().length >= 14"));
+  assert.equal(portugal.evaluate("new Set(getItems().map(item => item.portugalPeriod)).size"), 8);
+  for (const region of ["北部", "中部", "里斯本地区", "阿连特茹", "马德拉群岛", "亚速尔群岛"]) {
+    portugal.node("#portugal-region").onchange({target: {value: region}});
+    assert(portugal.evaluate("getItems().length > 0"));
+    assert(portugal.evaluate("getItems()").every(item => item.portugalRegion === region));
+  }
+  const child = load("?view=time&country=葡萄牙&portugalRegion=马德拉群岛&who=儿童#pt-madeira-1842-boy-blue-carapuca");
+  assert.equal(child.evaluate("getItems().map(item => item.id).join()"), "pt-madeira-1842-boy-blue-carapuca");
+  assert.equal(child.node("#detail").open, true);
+});
