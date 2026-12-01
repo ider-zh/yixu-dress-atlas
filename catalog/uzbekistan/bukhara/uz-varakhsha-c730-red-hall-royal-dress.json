@@ -1,0 +1,59 @@
+{
+  "id": "uz-varakhsha-c730-red-hall-royal-dress",
+  "title": "瓦拉赫沙红厅骑象王者的衣饰",
+  "date": 730,
+  "yearRange": [
+    700,
+    749
+  ],
+  "when": "公元 8 世纪上半叶，卢浮宫展览约断为 730 年",
+  "era": "工业革命前",
+  "country": "乌兹别克斯坦",
+  "region": "亚洲",
+  "uzbekistanPeriod": "粟特绿洲与突厥诸政权",
+  "uzbekistanRegion": "布哈拉与泽拉夫尚河下游",
+  "indexPlace": "乌兹别克斯坦 · 布哈拉附近瓦拉赫沙",
+  "place": "原壁画出自今布哈拉以西瓦拉赫沙（Varakhsha）宫殿红厅，藏于塔什干的乌兹别克斯坦国立艺术博物馆。",
+  "group": [
+    "男性",
+    "王者形象"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土壁画 · 瓦拉赫沙宫殿红厅，1618",
+  "material": "以壁画浅色衣面、染色线条和金色饰物为依据。珍宝与金属的具体材质无法从画面确认。",
+  "tags": [
+    "布哈拉绿洲",
+    "宫殿壁画",
+    "头饰",
+    "耳饰",
+    "项饰"
+  ],
+  "short": "以红厅壁画中位在象背上方的主要人物为据。浅色长袖衣与耳坠、颈饰和腕饰并见，画中头部周围还可见飘带般的浅线条。",
+  "background": "瓦拉赫沙是布哈拉绿洲的早期政治中心。卢浮宫特展将这块壁画标为约 730 年，并称其主角为王室人物。斯密森学会指出，红厅的多个骑象片段也可能构成史诗或神话主题。",
+  "caveat": "画中人无确切姓名，衣饰可能带理想化处理。复原仅呈现上身，帽形、飘带的连接与走向、衣料底色和饰件细节均为推定。",
+  "sources": [
+    [
+      "卢浮宫 · 乌兹别克斯坦绿洲特展手册第 14 页，红厅壁画",
+      "https://presse.louvre.fr/wp-content/uploads/2022/12/PR-LOUVRE-Splendours-of-Oasis-of-Ouzbekistan.pdf#page=14"
+    ],
+    [
+      "乌兹别克斯坦艺术与文化发展基金会 · 红厅壁画的首饰描述",
+      "https://artsandculture.google.com/story/TgVRrtsqK-HDLw"
+    ],
+    [
+      "斯密森学会 · 瓦拉赫沙宫殿壁画与红厅叙事",
+      "https://sogdians.si.edu/varakhsha-wall-paintings/"
+    ],
+    [
+      "Zunkir · 瓦拉赫沙红厅骑象人物照片，馆藏编号 1618",
+      "https://commons.wikimedia.org/wiki/File:Personnage_royal_elephant_Varakhsha.jpg"
+    ],
+    [
+      "照片使用许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/uz-varakhsha-c730-red-hall-royal-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "瓦拉赫沙红厅壁画，塔什干乌兹别克斯坦国立艺术博物馆藏，1618。Zunkir 摄，CC BY-SA 4.0。整图缩放并转为 WebP。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "uz-balalyk-tepe-c600-banquet-woman",
+  "title": "巴拉雷克丘宴饮壁画的披衣与圆坠耳饰",
+  "date": 600,
+  "yearRange": [
+    575,
+    625
+  ],
+  "when": "约公元 6 世纪末至 7 世纪初",
+  "era": "工业革命前",
+  "country": "乌兹别克斯坦",
+  "region": "亚洲",
+  "uzbekistanPeriod": "粟特绿洲与突厥诸政权",
+  "uzbekistanRegion": "南部与苏尔汉河流域",
+  "indexPlace": "乌兹别克斯坦 · 苏尔汉河州巴拉雷克丘",
+  "place": "原壁画出自今苏尔汉河州巴拉雷克丘（Balalyk Tepe／Bolaliktepa）遗址的宴饮室。",
+  "group": [
+    "女性",
+    "宴饮宾客"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土壁画 · 巴拉雷克丘宴饮场景",
+  "material": "壁画保存红、浅色和深色的衣纹及首饰轮廓；实际织物与饰件的材质未能确认。",
+  "tags": [
+    "吐火罗斯坦",
+    "宴饮",
+    "披衣",
+    "耳饰",
+    "手镯"
+  ],
+  "short": "参考宴饮图中举镜的女子。红色衣身上搭浅色外层，浅色部分可见成组的深线叶状纹；耳边垂着圆饰和小珠，腕上戴数道细镯。",
+  "background": "联合国教科文组织所刊《中亚文明史》将巴拉雷克丘的宴饮画断在 6 世纪末至 7 世纪初。宴席上留存的衣纹、饰物和杯镜，为南部早期中世纪上层社交场合提供了图像材料。",
+  "caveat": "本图集中呈现上半身。衣襟细节、接缝、色泽与金属质感为复原；壁画缺损处的服饰构造与下装形制未能确证。",
+  "sources": [
+    [
+      "联合国教科文组织《中亚文明史》 · 巴拉雷克丘宴饮壁画及其断代",
+      "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_III%20silk%20road_the%20hephthalite%20empire%20BIS.pdf#page=18"
+    ],
+    [
+      "Tukhtaeva Malika Saydiakhralovna · 巴拉雷克丘壁画中的女性图像",
+      "https://zenodo.org/records/7375653"
+    ],
+    [
+      "壁画人物局部 · 举镜女子及其衣饰",
+      "https://commons.wikimedia.org/wiki/File:Figure_of_a_banquet,_Balalyk_Tepe,_6th-7th_century.jpg"
+    ]
+  ],
+  "reference": null
+}
