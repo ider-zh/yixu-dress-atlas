@@ -1,0 +1,43 @@
+{
+  "id": "ge-kakheti-1930-alaverdoba-button-jacket",
+  "title": "1930 年阿拉韦尔多巴集会男子的深色立领短外衣",
+  "date": 1930,
+  "yearRange": [
+    1930,
+    1930
+  ],
+  "when": "1930 年（格鲁吉亚摄影博物馆）",
+  "era": "近现代",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaPeriod": "民主共和国与苏维埃初期",
+  "georgiaRegion": "卡赫季",
+  "indexPlace": "格鲁吉亚 · 卡赫季 · 阿拉韦尔多巴",
+  "place": "达维特·卡卡巴泽记录格鲁吉亚东部卡赫季（Kakheti）的阿拉韦尔多巴（Alaverdoba）集会，照片背景为教堂。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志活动照片 · 格鲁吉亚摄影博物馆达维特·卡卡巴泽家庭档案",
+  "material": "黑白照可辨深浅织物和前襟扣形，纤维和实色未详。",
+  "tags": [
+    "立领",
+    "钮扣外衣",
+    "直筒裤",
+    "节庆场景",
+    "乡村服饰"
+  ],
+  "short": "取右侧有纹车篷前、站在孩子身后的男子。他穿长袖及臀深色外衣，低立领和正中一列扣形清楚可见，下装的可见一侧较为平直。",
+  "background": "摄影博物馆将这次集会识别为卡赫季当地圣人纪念日。现场有牛车与临时车篷，这件素服为集会上乡村着装的一例。",
+  "caveat": "人物位于画面边缘，孩子遮住了他部分下身和一只鞋的位置。复原的帽、鞋、裤脚和颜色为推定，档案未注明这套服装的制式及用途。",
+  "sources": [
+    [
+      "格鲁吉亚摄影博物馆 · 达维特·卡卡巴泽，1930 年卡赫季阿拉韦尔多巴集会",
+      "https://photomuseum.ge/en/photo/alaverdoba-festival-kakheti-1930/"
+    ]
+  ],
+  "reference": "images/ge-kakheti-1930-alaverdoba-button-jacket-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "达维特·卡卡巴泽家族档案，1930 年。格鲁吉亚摄影博物馆标注 Public domain – Free to use。全图缩放转为 WebP，复原取右侧车篷前站在孩子后方的男子。"
+}
