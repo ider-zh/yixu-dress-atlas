@@ -1,0 +1,41 @@
+{
+  "id": "gt-kaminaljuyu-stela11",
+  "country": "危地马拉",
+  "region": "美洲",
+  "guatemalaRegion": "中部高地与首都",
+  "guatemalaPeriod": "前古典期",
+  "title": "卡米纳尔胡尤 11 号石碑统治者的鸟形头饰",
+  "date": 100,
+  "yearRange": [
+    -250,
+    250
+  ],
+  "when": "晚期前古典期，约公元前 250 年至公元 250 年",
+  "era": "工业革命前",
+  "indexPlace": "危地马拉 · 卡米纳尔胡尤",
+  "place": "今危地马拉城卡米纳尔胡尤遗址，石碑出自 D-III-10 与 D-IV-II 土丘之间。",
+  "group": [
+    "成人",
+    "礼仪"
+  ],
+  "evidence": true,
+  "evidenceType": "遗址石刻与摹图",
+  "tags": [
+    "遗址石刻与摹图"
+  ],
+  "material": "花岗岩浮雕，头饰原材未详",
+  "short": "石碑上的统治者侧像戴有鸟形头饰，额上有层叠构件，耳侧可见卷曲和外伸饰件。",
+  "background": "危地马拉文化主管部门为石碑标注晚期前古典期；琳达·舍勒的局部摹图描出统治者与神鸟的细节。",
+  "caveat": "断代范围为遗址图录所列。复原聚焦头肩，饰件层次、固定方式、纤维与色泽仍有不确定性。",
+  "sources": [
+    [
+      "危地马拉 CulturaGuate · Estela 11，年代、位置与材质",
+      "https://culturaguate.gob.gt/agua-liquido-vital-para-una-ciudad/"
+    ],
+    [
+      "洛杉矶郡立艺术博物馆 · 石碑头部摹图 AA.01.0768",
+      "https://www.ancientamericas.org/node/5525"
+    ]
+  ],
+  "reference": null
+}

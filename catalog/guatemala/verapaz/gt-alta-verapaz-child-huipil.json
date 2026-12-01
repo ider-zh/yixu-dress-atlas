@@ -1,0 +1,36 @@
+{
+  "id": "gt-alta-verapaz-child-huipil",
+  "country": "危地马拉",
+  "region": "美洲",
+  "guatemalaRegion": "韦拉帕斯与北部山地",
+  "guatemalaPeriod": "自由改革与近代国家",
+  "title": "上韦拉帕斯儿童的三片式彩纹筒衣",
+  "date": 1941,
+  "yearRange": [
+    1940,
+    1942
+  ],
+  "when": "1940–1942 年或更早（馆藏标注）",
+  "era": "近现代",
+  "indexPlace": "危地马拉 · 上韦拉帕斯",
+  "place": "哈佛皮博迪博物馆并列归属圣克里斯托瓦尔、科万和塔克蒂克，未落实到其中一地。",
+  "group": [
+    "儿童"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "tags": [
+    "馆藏实物"
+  ],
+  "material": "白棉布及染色附加纬线，背带织机",
+  "short": "三片白布拼接，红绿菱形与几何图案分行排列，领缘及袖端有深蓝的曲折纹。",
+  "background": "皮博迪博物馆藏品 2013.24.173 的对象说明明确将此件列为儿童筒衣，并记录了尺寸和双面附加纬纹样。",
+  "caveat": "档案未给出穿者的具体年龄或性别。所示下装为搭配示意，年代也可能早于索引区间。",
+  "sources": [
+    [
+      "哈佛大学皮博迪博物馆 · 儿童筒衣 2013.24.173",
+      "https://collections.peabody.harvard.edu/objects/details/652105"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": "gt-waka-kabel-stela",
+  "country": "危地马拉",
+  "region": "美洲",
+  "guatemalaRegion": "佩滕低地",
+  "guatemalaPeriod": "古典期",
+  "title": "瓦卡’王后卡贝尔的绿咬鹃羽冠与串珠饰",
+  "date": 692,
+  "yearRange": [
+    692,
+    692
+  ],
+  "when": "公元 692 年（石碑年代）",
+  "era": "工业革命前",
+  "indexPlace": "危地马拉 · 埃尔佩鲁－瓦卡’",
+  "place": "佩滕省埃尔佩鲁－瓦卡’遗址，原陈列地点为当地广场。",
+  "group": [
+    "女性",
+    "成人",
+    "礼仪"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏石碑",
+  "tags": [
+    "馆藏石碑"
+  ],
+  "material": "石灰岩；馆方将羽冠解读为绿咬鹃羽毛，串珠可能表现玉石",
+  "short": "王后卡贝尔侧身立于石碑上，头戴扇形羽冠，胸前覆盖多层珠饰，腰间可见鱼形动物的头部饰件。",
+  "background": "克利夫兰艺术博物馆藏 1967.29。馆方指出卡贝尔与配偶共同统治瓦卡’，这尊碑像与配偶的碑像原在广场并列。",
+  "caveat": "浮雕表现王室服饰。复原中的布料颜色、裁片、佩戴固定方式和部分纹样属于推定。",
+  "sources": [
+    [
+      "克利夫兰艺术博物馆 · Front Face of a Stela，1967.29",
+      "https://www.clevelandart.org/art/1967.29"
+    ]
+  ],
+  "reference": "images/gt-waka-kabel-stela-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "克利夫兰艺术博物馆藏品 1967.29，馆方开放获取图像（CC0），转为 WebP。"
+}

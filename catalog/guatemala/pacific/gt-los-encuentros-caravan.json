@@ -1,0 +1,46 @@
+{
+  "id": "gt-los-encuentros-caravan",
+  "country": "危地马拉",
+  "region": "美洲",
+  "guatemalaRegion": "阿蒂特兰与太平洋沿岸",
+  "guatemalaPeriod": "征服与殖民时期",
+  "title": "洛斯恩昆特罗斯商旅图中负重女子的筒衣与披巾",
+  "date": 1535,
+  "yearRange": [
+    1530,
+    1540
+  ],
+  "when": "约 1530–1540 年绘制，画面涉及 1527–1529 年的征服活动",
+  "era": "工业革命前",
+  "indexPlace": "危地马拉 · 洛斯恩昆特罗斯",
+  "place": "今索洛拉省洛斯恩昆特罗斯，《夸乌克乔兰绘布》E 区所示路线节点。",
+  "group": [
+    "女性",
+    "成人",
+    "日常"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民早期绘布",
+  "tags": [
+    "殖民早期绘布"
+  ],
+  "material": "绘布所示筒衣（huipil）与披巾（rebozo），原衣纤维未详",
+  "short": "E 区第一位女子留长发，穿筒衣并披巾，背部隆起表示背负的包裹。下一位女子用筒衣覆头。",
+  "background": "弗朗西斯科·马罗金大学图录将这一队人物解读为挑夫或商人。该校把绘布中穿筒衣的女性配角归为来自夸乌克乔兰的纳瓦人。",
+  "caveat": "索引采用绘布制作年代。所据为修复整理后的图录局部，复原补出的裙长、缝制方式、披巾结法与颜色均为推定。",
+  "sources": [
+    [
+      "弗朗西斯科·马罗金大学 · 绘布图录印页 58，E 区 2.1",
+      "https://lienzo.ufm.edu/wp-content/uploads/2014/08/catalogo-alta-resolucion.pdf#page=6"
+    ],
+    [
+      "弗朗西斯科·马罗金大学 · 人物解读",
+      "https://lienzo.ufm.edu/interpretacion-de-imagenes-lienzo/actores-secundarios/"
+    ],
+    [
+      "宾夕法尼亚大学 · 绘布制作与画面年代",
+      "https://dia.upenn.edu/en/content/WilliamsC002/"
+    ]
+  ],
+  "reference": null
+}

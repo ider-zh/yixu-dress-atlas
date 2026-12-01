@@ -1,0 +1,45 @@
+{
+  "id": "gt-ixlu-figurine",
+  "country": "危地马拉",
+  "region": "美洲",
+  "guatemalaRegion": "佩滕低地",
+  "guatemalaPeriod": "后古典期",
+  "title": "伊什卢长者陶像上的双层三角披衣、裙与羽饰",
+  "date": 1200,
+  "yearRange": [
+    1000,
+    1521
+  ],
+  "when": "后古典期（类型学断代，单件年份未详）",
+  "era": "工业革命前",
+  "indexPlace": "危地马拉 · 伊什卢",
+  "place": "中佩滕伊什卢遗址，研究图版所列的 IX005 标本。",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidence": true,
+  "evidenceType": "考古陶塑图版",
+  "tags": [
+    "考古陶塑图版"
+  ],
+  "material": "陶塑所示披衣、裙与羽形构件，原穿着用料未详",
+  "short": "年长女性陶偶有双层三角披衣（quechquemitl）、长裙与羽形头饰。图版同时给出侧面和正面的观察。",
+  "background": "考古学家 Christina T. Halperin 把这一标本列为后古典 I 型模制女性陶偶，后续研究进一步将其识别为年长女性形象。",
+  "caveat": "索引年份是后古典期内的取样点。陶像对织物和人体作了简化，复原中的纤维、色泽、装饰细部与褶裥为示意。",
+  "sources": [
+    [
+      "Christina T. Halperin · Latin American Antiquity，图 7d，IX005",
+      "https://doi.org/10.1017/laq.2017.38"
+    ],
+    [
+      "图 7 · 中佩滕后古典 I 型女性陶偶",
+      "https://www.academia.edu/35291211/TEMPORALITIES_OF_LATE_CLASSIC_TO_POSTCLASSIC_CA_AD_600_1521_MAYA_FIGURINES_FROM_CENTRAL_PET%C3%89N_GUATEMALA"
+    ],
+    [
+      "Christina T. Halperin · Americae，图 13a，IX005 年长女性陶偶",
+      "https://americae.fr/en/special-section/figurines-en/figurines-materiality-ancient-maya-humour/"
+    ]
+  ],
+  "reference": null
+}

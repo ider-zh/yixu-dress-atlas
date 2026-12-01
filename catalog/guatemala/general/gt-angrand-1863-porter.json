@@ -1,0 +1,42 @@
+{
+  "id": "gt-angrand-1863-porter",
+  "country": "危地马拉",
+  "region": "美洲",
+  "guatemalaRegion": "地点未详",
+  "guatemalaPeriod": "独立、联邦与早期共和国",
+  "title": "昂格朗水彩中的轿夫短裤、围腰与背披",
+  "date": 1863,
+  "yearRange": [
+    1863,
+    1863
+  ],
+  "when": "1863 年（水彩署年）",
+  "era": "近现代",
+  "indexPlace": "危地马拉 · 画中城镇未详",
+  "place": "画题标识危地马拉；图版未给出画中地点。",
+  "group": [
+    "男性",
+    "成人",
+    "日常"
+  ],
+  "evidence": true,
+  "evidenceType": "历史水彩",
+  "tags": [
+    "历史水彩"
+  ],
+  "material": "水彩所示浅色短裤、深蓝围腰与棕披层，纤维未详",
+  "short": "右侧前轿夫赤足，穿浅色及膝短裤，腰间围深蓝布，棕色披层落在背上，头发束在脑后。",
+  "background": "莱昂斯·昂格朗以水彩绘下两名抬轿人。法国国家图书馆藏图第 41 叶，刊载于介绍 19 世纪危地马拉衣着的文章。",
+  "caveat": "1863 年是画作署年，既有资料没有落实现场观察年份及人物社群。复原中布料纹理、固定方式和色泽为近似。",
+  "sources": [
+    [
+      "《La Hora》· 昂格朗图版 LXV 与图注",
+      "https://lahora.gt/secciones-para-ti/cultura/wpcomvip/2018/01/02/vida-e-indumentaria-la-guatemala-del-siglo-xix-2/"
+    ],
+    [
+      "法国国家图书馆藏图 · 原文附图",
+      "https://lahora.gt/wp-content/uploads/sites/5/2018/01/CUL19_1A-1.jpg"
+    ]
+  ],
+  "reference": null
+}

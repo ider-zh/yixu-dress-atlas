@@ -1877,3 +1877,27 @@ test("Ghana connects seven periods and seven regional groups to population and d
   assert.equal(child.node("#ghana-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("ghanaRegion"), false);
 });
+
+test("Guatemala connects all eight periods and regional and age filters to sourced records", () => {
+  const atlas = load("?view=time&country=危地马拉");
+  assert.equal(atlas.node("#heading").textContent, "危地马拉服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 8);
+  assert(stages.every(stop => !stop.disabled));
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.guatemalaRegion)).size, 8);
+  for (const group of ["女性", "男性", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const filters = new URLSearchParams({
+    view: "time", country: "危地马拉", guatemalaRegion: "韦拉帕斯与北部山地",
+    period: "自由改革与近代国家", who: "儿童",
+  });
+  const child = load(`?${filters}#gt-alta-verapaz-child-huipil`);
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#guatemala-region").value, filters.get("guatemalaRegion"));
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["gt-alta-verapaz-child-huipil"]);
+  child.evaluate('setCountry("加纳")');
+  assert.equal(child.node("#guatemala-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("guatemalaRegion"), false);
+});
