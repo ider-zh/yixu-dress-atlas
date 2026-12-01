@@ -1,0 +1,45 @@
+{
+  "era": "近现代",
+  "country": "罗马尼亚",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "ro-banat-c1900-princess-marie-binis-fota",
+  "title": "约 1900 年玛丽王储妃的巴纳特刺绣上衣与比尼什围布",
+  "date": 1900,
+  "yearRange": [
+    1893,
+    1914
+  ],
+  "when": "约 1900 年（王储妃肖像，原照未标拍摄年）",
+  "romaniaPeriod": "联合公国与罗马尼亚王国",
+  "romaniaRegion": "巴纳特",
+  "indexPlace": "罗马尼亚 · 巴纳特比尼什服饰",
+  "place": "布加勒斯特市博物馆出版图注将服饰归于巴纳特，并标明比尼什（Biniș）式围布。馆刊版图未注明具体拍摄地。",
+  "group": [
+    "女性",
+    "宫廷成员"
+  ],
+  "evidenceType": "黑白肖像 · 布加勒斯特市博物馆年刊 XXVIII，第 68 页",
+  "material": "可见浅地绣布、纹样围布和轻薄头巾，纤维未详",
+  "tags": [
+    "巴纳特",
+    "比尼什",
+    "围布",
+    "刺绣上衣",
+    "宫廷肖像"
+  ],
+  "short": "头巾从发髻后垂下，浅色上衣领口和宽袖以深色几何图案修边；腰部有一片密菱形纹围布，其下在照片上呈竖向深浅条纹。",
+  "background": "这张肖像以王储妃头衔刊印。玛丽于 1893 年与当时的王位继承人费迪南结婚，后随其于 1914 年即位而成为王后。照片见证宫廷人物将地方衣着纳入肖像服饰。",
+  "caveat": "年代依据原图称号与王室履历估定，拍摄与印刷年份可能不同。复原只使用馆刊图像可见部分，缝合方式、刺绣颜色和配料从黑白图像无法确定。",
+  "sources": [
+    [
+      "布加勒斯特市博物馆 · 《布加勒斯特历史与博物志资料》XXVIII，第 68 页",
+      "https://bmim.muzeulbucurestiului.ro/fisiere/28-Bucuresti-Materiale-de-Istorie-si-Muzeografie-XXVIII-2014.pdf#page=70"
+    ],
+    [
+      "佩莱什国家博物馆 · 玛丽王后传记",
+      "https://envechi.peles.ro/historical-figures/queen-marie/"
+    ]
+  ],
+  "reference": null
+}

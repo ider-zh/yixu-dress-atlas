@@ -1,0 +1,47 @@
+{
+  "id": "ro-bucharest-1975-pioneer-scarf",
+  "title": "1975 年布加勒斯特少先队男童的白衬衫与红领巾",
+  "date": 1975,
+  "yearRange": [
+    1975,
+    1975
+  ],
+  "era": "近现代",
+  "country": "罗马尼亚",
+  "region": "欧洲",
+  "evidence": true,
+  "when": "1975 年 6 月（据刊载照片目录）",
+  "romaniaPeriod": "社会主义时期",
+  "romaniaRegion": "蒙特尼亚",
+  "indexPlace": "罗马尼亚 · 布加勒斯特",
+  "place": "摄于布加勒斯特图多尔·阿尔盖齐纪念馆（Mărțișor）。",
+  "group": [
+    "男性",
+    "儿童",
+    "学生"
+  ],
+  "evidenceType": "黑白报刊照片 · 《勇敢者》（Cutezătorii）第 24 期（1975 年）",
+  "material": "照片可见衬衫、裤料和领巾，纤维未详。",
+  "tags": [
+    "儿童服饰",
+    "制服",
+    "领巾",
+    "布加勒斯特"
+  ],
+  "short": "取原照最左侧男孩。浅色衬衫掖进深色长裤，领巾折窄，系在翻领下面，头上未戴帽。",
+  "background": "该刊报道一组少先队员到访阿尔盖齐纪念馆，馆员米楚拉·阿尔盖齐在场。相关服制研究记载白衬衫、深蓝裤和红色三角领巾，红领巾沿边以罗马尼亚三色带装饰。",
+  "caveat": "报刊照片为单色。白、深蓝和红色参照服制研究，实穿色泽及领巾滚边无法从这张照片辨清。原图看不见鞋袜，复原止于大腿。",
+  "sources": [
+    [
+      "Wikimedia Commons · 《勇敢者》第 24 期少先队员参观纪念馆照片及出处",
+      "https://commons.wikimedia.org/wiki/File:Mitzura_Arghezi_with_a_Young_Pioneers_group_at_M%C4%83r%C8%9Bi%C8%99or,_June_1975.png"
+    ],
+    [
+      "康斯坦丁·布伦库西大学学报 · 罗马尼亚少先队服制与色彩",
+      "https://alss.utgjiu.ro/?mdocs-file=2942#page=4"
+    ]
+  ],
+  "reference": "images/ro-bucharest-1975-pioneer-scarf-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "原作者不详，《勇敢者》1975 年第 24 期。维基共享资源注明在罗马尼亚和美国均为公有领域。图版未裁切，缩放转为 WebP；复原选最左侧男孩。"
+}

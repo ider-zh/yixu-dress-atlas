@@ -1,0 +1,45 @@
+{
+  "id": "ro-dragus-1929-roma-mans-waist-girdle",
+  "title": "1929 年德勒古什罗姆男子的长衫、宽腰带与披搭短外套",
+  "date": 1929,
+  "yearRange": [
+    1929,
+    1929
+  ],
+  "era": "近现代",
+  "country": "罗马尼亚",
+  "region": "欧洲",
+  "evidence": true,
+  "when": "1929 年（档案断代）",
+  "romaniaPeriod": "大罗马尼亚、战间与二战",
+  "romaniaRegion": "特兰西瓦尼亚及西北部",
+  "indexPlace": "罗马尼亚 · 布拉索夫县德勒古什",
+  "place": "摄于今布拉索夫县德勒古什（Drăguș）。",
+  "group": [
+    "男性",
+    "成年人"
+  ],
+  "evidenceType": "黑白田野照片 · 迪米特里耶·古斯蒂国立乡村博物馆 MS 02246",
+  "material": "档案识别为宽腰带和皮挎包；衬衫、帽与外套的具体材质未详。",
+  "tags": [
+    "罗姆人",
+    "特兰西瓦尼亚",
+    "田野调查",
+    "工作服",
+    "宽腰带"
+  ],
+  "short": "取原照前景男子。他头戴宽檐帽，衣长过臀的浅衫以宽腰带（chimir）收束，斜跨皮包，外套随意披在右肩。",
+  "background": "约瑟夫·贝尔曼（Iosif Berman）记录了古斯蒂主持的德勒古什乡村调查。馆藏目录将前景穿着者辨认为罗姆男子，并将其衣着归为地方劳动装束。",
+  "caveat": "以馆方并列展示的黑白原照为依据，浅深对比可见，复原配色、织物纤维及背面细部为推定。画幅之外的搭配未作复原。",
+  "sources": [
+    [
+      "ROM(a)NOR Interferences · 乡村博物馆档案 MS 02246",
+      "https://romanorinterferences.ro/portret-de-barbat-rom-in-dragus-jud-brasov-1929/"
+    ],
+    [
+      "迪米特里耶·古斯蒂国立乡村博物馆 · 德勒古什民居与村落背景",
+      "https://muzeul-satului.ro/despre-noi/patrimoniul-muzeului/expozitia-permanenta-in-aer-liber/gospodaria-dragus/"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ro-bunesti-3c-bce-thracian-silver-bow-fibula",
+  "title": "布内什蒂出土的色雷斯式银弓衣扣",
+  "date": -275,
+  "yearRange": [
+    -400,
+    -201
+  ],
+  "when": "公元前 4 至前 3 世纪（藏品断代）",
+  "era": "工业革命前",
+  "country": "罗马尼亚",
+  "region": "欧洲",
+  "romaniaPeriod": "史前、达契亚与罗马",
+  "romaniaRegion": "摩尔达维亚与布科维纳",
+  "indexPlace": "今罗马尼亚 · 瓦斯卢伊县布内什蒂",
+  "place": "出土地点为瓦斯卢伊县布内什蒂村博布卢伊山（Dealul Bobului）。现为胡希市立博物馆馆藏。",
+  "group": [
+    "穿着者未详"
+  ],
+  "evidence": true,
+  "evidenceType": "考古银饰 · 胡希市立博物馆色雷斯式衣扣",
+  "tags": [
+    "盖塔－达契亚",
+    "色雷斯式",
+    "弓形衣扣",
+    "银饰"
+  ],
+  "short": "衣扣由一根银丝弯制，一端以一圈簧环转为长针，上方拱弓带棱面，另一端呈 S 形并接近小金字塔形的钮。",
+  "background": "罗马尼亚国家文化遗产名录将其归入拉泰讷时期盖塔－达契亚文化。扣件的簧圈和针闩用于穿过并固定布料。",
+  "caveat": "衣扣形制见实物，未有原织物或可确认的佩用者。图中女性模型、肩部佩法、粗毛质感、领缘和颜色均为演示性的推定。",
+  "sources": [
+    [
+      "罗马尼亚国家遗产研究院 · 布内什蒂银衣扣，胡希市立博物馆",
+      "https://clasate.cimec.ro/Detaliu_en.asp?k=6074DCE9548D4D6FBD342F73C47CCF94&tit=fibula--Fibula-de-tip-tracic"
+    ],
+    [
+      "罗马尼亚国家遗产研究院 · 入录文书 2813/18.12.2015",
+      "https://clasate.cimec.ro/omc/OMC-2813_18-12-2015.PDF"
+    ]
+  ],
+  "reference": "images/ro-bunesti-3c-bce-thracian-silver-bow-fibula-reference.webp",
+  "material": "银",
+  "referenceKind": "证据参考图",
+  "caption": "罗马尼亚国家遗产研究院公开图录所载胡希市立博物馆藏品照片，图录标注 CC BY-SA 4.0。保留全部画面，转为 WebP。"
+}

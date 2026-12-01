@@ -1,0 +1,44 @@
+{
+  "era": "近现代",
+  "country": "罗马尼亚",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "ro-dobruja-c1890-magrin-turkish-waist-wrap",
+  "title": "19 世纪末多布罗加土耳其男装中的宽腰布与条纹长裤",
+  "date": 1890,
+  "yearRange": [
+    1881,
+    1900
+  ],
+  "when": "1881–1900 年（档案断代）",
+  "romaniaPeriod": "联合公国与罗马尼亚王国",
+  "romaniaRegion": "多布罗加",
+  "indexPlace": "罗马尼亚 · 多布罗加",
+  "place": "档案将男装归于多布罗加，照片可能为布景中的写照，拍摄镇村未详。",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "单人历史照片 · 罗马尼亚国家历史博物馆 304622/47",
+  "material": "档案未注明服饰材质；照片可见层叠织物与条纹裤料",
+  "tags": [
+    "多布罗加",
+    "土耳其服饰",
+    "腰布",
+    "裤装",
+    "单人肖像"
+  ],
+  "short": "男子戴贴头的浅色帽，穿收拢袖口的浅衫，腰间层叠绕裹深色宽布；直条纹长裤在大腿部宽松，小腿处显出浅色包覆，与深鞋面形成对比。",
+  "background": "照片为阿纳托尔·马格兰（Anatole Magrin）的《多布罗加影集》一页。罗马尼亚国家历史博物馆藏档案把这一身服饰登记为多布罗加的土耳其服饰。",
+  "caveat": "年代是档案区间，穿者姓名、鞋型、帽缠法与织物颜色无法从照片确认。采用低饱和配色呈现原图深浅。服饰名称沿用照片馆录。",
+  "sources": [
+    [
+      "罗马尼亚国家历史博物馆 iMAGO Romaniae · 多布罗加土耳其服饰，304622/47",
+      "https://imagoromaniae.ro/produs/port-turcesc-din-dobrogea/"
+    ],
+    [
+      "Museum With No Frontiers · 罗马尼亚国家历史博物馆藏《多布罗加影集》",
+      "https://sharinghistory.museumwnf.org/database_item.php?id=object%3BAWE%3Brm%3B11%3Ben"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,44 @@
+{
+  "era": "近现代",
+  "country": "罗马尼亚",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "ro-saliste-c1910-elder-festive-apron",
+  "title": "约 1910 年瑟利什泰年长妇女的包头巾与流苏围裙",
+  "date": 1910,
+  "yearRange": [
+    1900,
+    1918
+  ],
+  "when": "1900–1918 年（国家遗产图录断代）",
+  "romaniaPeriod": "联合公国与罗马尼亚王国",
+  "romaniaRegion": "特兰西瓦尼亚及西北部",
+  "indexPlace": "今罗马尼亚 · 锡比乌县瑟利什泰",
+  "place": "摄影馆布景中的节庆衣着按档案归为瑟利什泰（Săliște）地方样式，原图现由 ASTRA 博物馆收藏。",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidenceType": "摄影馆合照 · 埃米尔·菲舍尔，ASTRA GD 68",
+  "material": "照片可见织物和皮鞋，实际纤维与原色未详",
+  "tags": [
+    "瑟利什泰",
+    "头巾",
+    "围裙",
+    "皮胸衣",
+    "节日服饰",
+    "档案照片"
+  ],
+  "short": "前排偏右的年长者用包头巾裹住头侧，身穿宽袖浅衫、闭合式胸衣和露在围裙两侧的长白裙。深色围裙下缘有穗，脚穿传统软皮鞋。",
+  "background": "埃米尔·菲舍尔在摄影馆拍下两对穿着节庆服的人。国家遗产图录记下前排两名女性的不同年龄和服饰，注明年长妇女穿闭合式胸衣（pieptar înfundat）与软皮鞋（opinci）。",
+  "caveat": "复原选前排靠右的年长妇女，保留相对深浅，被手和裙遮住的系扎、刺绣细节与原本颜色只能推定。摄影馆合照中的展示穿法可能不同于日常劳作。",
+  "sources": [
+    [
+      "罗马尼亚国家遗产研究院与 ASTRA 博物馆 · 《两对身着节庆服的罗马尼亚人》，GD 68",
+      "https://clasate.cimec.ro/Detaliu.asp?k=8ABE3FD0729B4A4A8CC4B45421191288"
+    ]
+  ],
+  "reference": "images/ro-saliste-c1910-elder-festive-apron-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "埃米尔·菲舍尔摄，ASTRA 博物馆 GD 68，罗马尼亚国家遗产研究院图版，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。保留整张合照及边框，等比缩放转为 WebP。"
+}

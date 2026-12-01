@@ -1,0 +1,45 @@
+{
+  "era": "工业革命前",
+  "country": "罗马尼亚",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "ro-iasi-1641-vasile-lupu-ceremonial-robe",
+  "title": "1641–1642 年雅西君主瓦西里·卢普的圆饰黑帽与红色礼服",
+  "date": 1641,
+  "yearRange": [
+    1641,
+    1642
+  ],
+  "when": "1641–1642 年（罗马尼亚国家历史博物馆断代）",
+  "romaniaPeriod": "近世诸公国",
+  "romaniaRegion": "摩尔达维亚与布科维纳",
+  "indexPlace": "今罗马尼亚 · 雅西三圣教堂",
+  "place": "壁画创作于雅西三圣教堂（Trei Ierarhi），19 世纪末修复期间截取，现藏罗马尼亚国家历史博物馆。",
+  "group": [
+    "男性",
+    "君主"
+  ],
+  "evidenceType": "湿壁画残片 · 罗马尼亚国家历史博物馆 131464",
+  "material": "画中可辨红衣、深色帽和金黄色饰件，织物与帽的实物材质未详",
+  "tags": [
+    "摩尔达维亚公国",
+    "宫廷礼服",
+    "黑帽",
+    "横襻",
+    "壁画"
+  ],
+  "short": "黑帽上有金黄色圆盘和向上伸出的小饰件，红衣上露出部分横襻。馆藏图录记载红衣有两行横襻和金黄色圆扣。",
+  "background": "瓦西里·卢普是雅西三圣教堂的创建者。原有湿壁画完成于 1641–1642 年，现存的一件残片保留了作为委托者的卢普的正面礼服像。",
+  "caveat": "复原以画面所见的胸部以上为限。黑帽的纤维、帽身轮廓与深色背景之间的界线、横襻的实际编法及颜色深浅无法完全由残片确认。",
+  "sources": [
+    [
+      "罗马尼亚国家历史博物馆展览图录 · 瓦西里·卢普壁画，131464，第 19 页",
+      "https://bibliotecacernauti.com/images/carte_pdf/Carti_si_reviste_SB/ctitori-donatori-mesteri-anonimi-arta-religioasa-medievala_2017.pdf#page=20"
+    ],
+    [
+      "罗马尼亚国家历史博物馆修复实验室 · 三圣教堂原壁画年代及现存残片",
+      "https://restauraremnir.ro/laboratoare-mnir/laboratorul-de-restaurare-pictura/portret-de-sfant-cu-aureola-in-relief/"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,55 @@
+{
+  "era": "工业革命前",
+  "country": "罗马尼亚",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "ro-horezu-c1700-marica-gold-caftan",
+  "title": "约 1700 年霍雷祖壁画里的玛丽卡与金色长外袍",
+  "date": 1700,
+  "yearRange": [
+    1690,
+    1709
+  ],
+  "when": "约 1690–1709 年（霍雷祖建筑群与造像年代）",
+  "romaniaPeriod": "近世诸公国",
+  "romaniaRegion": "奥尔特尼亚",
+  "indexPlace": "今罗马尼亚 · 沃尔恰县霍雷祖",
+  "place": "霍雷祖修道院大教堂前厅的家族供养人壁画，地点在今沃尔恰县霍雷祖。",
+  "group": [
+    "女性",
+    "宫廷成员"
+  ],
+  "evidenceType": "供养人壁画 · 霍雷祖修道院大教堂前厅",
+  "material": "画面可见赭金色外层和深色缘饰，实物纤维未详",
+  "tags": [
+    "霍雷祖",
+    "宫廷礼服",
+    "金色长外袍",
+    "供养人像",
+    "高帽"
+  ],
+  "short": "教堂模型右侧的大幅成年女子为玛丽卡。她戴上宽下窄的赭金色高帽，颈口叠有浅纹，长外袍两襟与其内的深、浅竖向衣片形成对比。",
+  "background": "康斯坦丁·布兰科韦亚努于 1690 年创立霍雷祖修道院。前厅家族像把他与夫人玛丽卡和子女绘在一起。罗马尼亚国家遗产档案将大教堂内壁画完工记为 1694 年，馆录也以 1690–1709 年为建筑群及所录图像的年代。",
+  "caveat": "约 1700 年用于时间线排序，保留资料中的较宽年代范围。只复原教堂模型右侧的玛丽卡，衣襟具体闭合、衣料纤维、首饰和被重叠人物遮住的下摆作推定。",
+  "sources": [
+    [
+      "罗马尼亚国家遗产研究院 · 霍雷祖大教堂、前厅家族像和分期",
+      "https://lacasuridecult.cimec.ro/RO/Documente/ASP/detaliu.asp?k=2360-4"
+    ],
+    [
+      "罗马尼亚国家遗产研究院 · 霍雷祖前厅肖像与所在地",
+      "https://cartipostale.cimec.ro/Detaliu.php?criteriu=Hurezi&id=6025"
+    ],
+    [
+      "维基共享资源 · Dan Mihai Pitea 摄霍雷祖供养人壁画",
+      "https://commons.wikimedia.org/wiki/File:M%C4%83n%C4%83stirea_Hurezi_(10_iulie_2020)_%E2%80%93_Tablou_votiv_Constantin_Br%C3%A2ncoveanu.jpg"
+    ],
+    [
+      "联合国教科文组织 · 霍雷祖修道院",
+      "https://whc.unesco.org/en/list/597/"
+    ]
+  ],
+  "reference": "images/ro-horezu-c1700-marica-gold-caftan-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "霍雷祖修道院前厅供养人壁画，Dan Mihai Pitea 摄，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。保留原图构图，等比缩放并转为 WebP。"
+}
