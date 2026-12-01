@@ -54,7 +54,8 @@
 .cinema-image > img:is(
   [src$="/hr-konavle-19c-festive-hondelj.webp"],
   [src$="/ie-galway-c1904-mrs-heany-plaid-shawl.webp"],
-  [src$="/is-hegranes-1860-sigurlaug-skautbuningur.webp"]
+  [src$="/is-hegranes-1860-sigurlaug-skautbuningur.webp"],
+  [src$="/ph-1956-edith-nakpil-rabat-salvacion-lim-terno.webp"]
 ) {
   object-position: center top;
 }

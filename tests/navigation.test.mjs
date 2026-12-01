@@ -1355,3 +1355,48 @@ test("Iceland combines region, period, age and direct detail links", () => {
   assert.equal(teen.node("#iceland-region-filter").hidden, true);
   assert.equal(teen.writtenUrl().searchParams.has("icelandRegion"), false);
 });
+
+test("The Philippines lists its seven stages even without catalog entries", () => {
+  const atlas = load("?view=time&country=菲律宾", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "菲律宾") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "菲律宾服饰时间线");
+  assert.equal(atlas.node("#philippines-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "殖民前诸社群与海上贸易", "西班牙殖民前中期", "西班牙殖民后期", "革命、美国统治与自治邦",
+    "战时占领与独立过渡", "共和国与战后社会", "民主转型与当代",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("The Philippines combines its regional, historical and age filters with direct details", () => {
+  const atlas = load("?view=time&country=菲律宾");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.philippinesPeriod)).size, 7);
+  assert(atlas.evaluate(`getItems().every(item => philippinesRegionsOrder.includes(item.philippinesRegion)
+    && historicalStageRange("菲律宾", item.philippinesPeriod))`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/ph-1956-edith-nakpil-rabat-salvacion-lim-terno.webp");
+  for (const region of ["吕宋北部与科迪勒拉", "吕宋中南部", "大马尼拉", "维萨亚斯", "棉兰老与苏禄", "民马罗巴"]) {
+    atlas.node("#philippines-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.philippinesRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("philippinesRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const elder = load("?view=time&country=菲律宾&philippinesRegion=吕宋北部与科迪勒拉&period=民主转型与当代&who=年长者#ph-buscalan-2023-whang-od-cover-bead-necklaces");
+  assert.equal(elder.node("#detail").open, true);
+  assert.equal(elder.node("#philippines-region").value, "吕宋北部与科迪勒拉");
+  assert.equal(elder.node("#period-jump").value, "民主转型与当代");
+  assert(elder.evaluate(`getItems().every(item => item.group.includes("年长者"))`));
+  elder.evaluate('setCountry("冰岛")');
+  assert.equal(elder.node("#philippines-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("philippinesRegion"), false);
+});
