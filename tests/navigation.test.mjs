@@ -1090,3 +1090,19 @@ test("Vietnam's records support the complete timeline and region, period and age
   assert.equal(skirt.node("#vietnam-region-filter").hidden, true);
   assert.equal(skirt.writtenUrl().searchParams.has("vietnamRegion"), false);
 });
+
+test("Thailand's eight timeline stages are listed even before record coverage", () => {
+  const atlas = load("?view=time&country=泰国", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "泰国") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "泰国服饰时间线");
+  assert.equal(atlas.node("#thailand-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前与早期诸国", "素可泰与兰纳", "阿瑜陀耶与地区王国", "吞武里时期",
+    "曼谷王朝前期", "改革与近代暹罗", "立宪、战争与战后", "当代泰国",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
