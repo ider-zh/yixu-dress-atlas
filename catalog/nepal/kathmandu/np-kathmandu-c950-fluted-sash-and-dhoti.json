@@ -1,0 +1,45 @@
+{
+  "id": "np-kathmandu-c950-fluted-sash-and-dhoti",
+  "title": "塔库里时期观音像的低腰褶带与裹衣",
+  "date": 950,
+  "yearRange": [
+    901,
+    1000
+  ],
+  "when": "10 世纪（塔库里时期）",
+  "era": "工业革命前",
+  "country": "尼泊尔",
+  "region": "南亚、西亚与高加索",
+  "nepalPeriod": "古代诸政权与李查维时期",
+  "nepalRegion": "加德满都谷地",
+  "indexPlace": "尼泊尔 · 加德满都谷地",
+  "place": "馆方将这尊鎏金铜像归于尼泊尔加德满都谷地，未给出可核对的具体铸造地或出土地。",
+  "group": [
+    "宗教图像"
+  ],
+  "evidenceType": "鎏金铜合金造像 · 大都会艺术博物馆 1988.282",
+  "material": "铜像可辨裹衣上的纹饰与褶带起伏，实际的纤维、织造方式和配色无实物可核。",
+  "tags": [
+    "塔库里",
+    "裹衣",
+    "低腰褶带",
+    "佛教造像"
+  ],
+  "short": "观音立像的下身裹布贴近双腿，正面留长褶。宽带低系，斜过前髋，密集的凹凸折褶沿一侧垂近地面。",
+  "background": "大都会艺术博物馆将造像列为塔库里时期作品，并指出它延续了 8 至 9 世纪李查维后期的造像程式。复原聚焦下身构造，保留简单臂饰作为比例参照。",
+  "caveat": "造像属于菩萨装束。复原使用匿名模特，采用低饱和布色和细小纹样表达雕塑层次。面料、裹法的隐蔽部分及褶带固定方式均为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Avalokiteshvara，1988.282",
+      "https://www.metmuseum.org/art/collection/search/38329"
+    ],
+    [
+      "大都会艺术博物馆 · 1988–1989 年新入藏作品馆刊",
+      "https://www.metmuseum.org/met-publications/recent-acquisitions-a-selection-1988-1989-the-metropolitan-museum-of-art-bulletin-v-47-no-2-fall-1989"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/np-kathmandu-c950-fluted-sash-and-dhoti-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "塔库里时期观音立像，大都会艺术博物馆 1988.282。馆方标注公共领域，整图缩放并转为 WebP。"
+}

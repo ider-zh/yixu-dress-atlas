@@ -1,0 +1,50 @@
+{
+  "id": "np-kathmandu-c1379-donor-family-wrap",
+  "title": "苏利耶曼荼罗施主家属的深色长袖上衣",
+  "date": 1379,
+  "yearRange": [
+    1301,
+    1400
+  ],
+  "when": "14 世纪，残存题记所指年份很可能为 1379 年",
+  "era": "工业革命前",
+  "country": "尼泊尔",
+  "region": "南亚、西亚与高加索",
+  "nepalPeriod": "马拉王朝与地方诸国",
+  "nepalRegion": "加德满都谷地",
+  "indexPlace": "尼泊尔 · 加德满都谷地",
+  "place": "大都会艺术博物馆将作品的文化归属标为尼泊尔加德满都谷地，画像中的仪轨场所及具体作画地点未详。",
+  "group": [
+    "施主家属"
+  ],
+  "evidenceType": "有题记的布面画 · 大都会艺术博物馆 2012.462",
+  "material": "画面以胶彩绘在布面上。人物服装的纤维和织法不可判定。",
+  "tags": [
+    "马拉",
+    "尼瓦尔",
+    "长袖上衣",
+    "裹布",
+    "仪式"
+  ],
+  "short": "选取全画底部右侧家属组、前排左起第四位双掌合拢者。其上衣袖长、前襟呈交叠轮廓，色调深青；膝上可见暖色裹布。",
+  "background": "题记留有画家 Kitaharasa 与施主 Bhisnudevesvara 的姓名。馆方识读出下栏记录了为施主庆贺生日举行的仪轨，右侧坐列其家属。",
+  "caveat": "画布磨损较多。衣片叠合、下摆边缘和少量配色按残存色块推定，人体、姿势微调与织物质感为复原示意。原画无法落实所选人物的姓名与年龄。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 苏利耶曼荼罗 2012.462",
+      "https://www.metmuseum.org/art/collection/search/78197"
+    ],
+    [
+      "Crowns of the Vajra Masters 展览 · 施主、仪轨和家属识别",
+      "https://www.asianart.com/exhibitions/vajra_masters/9.html"
+    ],
+    [
+      "大都会艺术博物馆开放图像 · 下半幅原图及 CC0 标记",
+      "https://commons.wikimedia.org/wiki/File:MET_DP284697_edt.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/np-kathmandu-c1379-donor-family-wrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "曼荼罗底部右侧家属组，大都会艺术博物馆 2012.462。馆方开放图像（CC0），从下半幅高分辨率图裁切并转为 WebP。"
+}
