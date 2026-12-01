@@ -1,0 +1,55 @@
+{
+  "id": "hr-prozor-c650-bce-iapodian-chain-head-ornament",
+  "title": "前 700–600 年利卡普罗佐尔的亚波迪人青铜环链头饰",
+  "date": -650,
+  "yearRange": [
+    -700,
+    -600
+  ],
+  "when": "公元前 700–600 年（展览图录断代）",
+  "era": "工业革命前",
+  "country": "克罗地亚",
+  "region": "欧洲",
+  "croatiaPeriod": "史前与古典时代",
+  "croatiaRegion": "利卡与山区",
+  "indexPlace": "克罗地亚 · 利卡奥托查茨附近普罗佐尔",
+  "place": "1881 年出土于奥托查茨附近的普罗佐尔（Prozor）墓地。现藏萨格勒布考古博物馆。",
+  "group": [
+    "未限定"
+  ],
+  "evidence": true,
+  "evidenceType": "铁器时代墓地实物 · 萨格勒布考古博物馆 P-20194",
+  "material": "青铜环链。图录推测曾固定在易腐底帽上，可能为皮革。",
+  "tags": [
+    "亚波迪人",
+    "铁器时代",
+    "头饰",
+    "青铜",
+    "利卡",
+    "考古"
+  ],
+  "short": "许多细小青铜环组成贴合头顶的网片，旁侧和后颈有多束较长的垂链。展览图录记录最大直径 20 厘米、总长 47 厘米。",
+  "background": "普罗佐尔墓地是亚波迪文化的重要出土地。展览图录把青铜环和后颈垂链列为该地区头饰的代表构造。这件实物为服饰搭配留下了可量测的证据。",
+  "caveat": "图录没有为这件头饰确定穿者性别或年龄。底帽、垂链戴在人头上的具体垂落角度及复原所配素色衣物属推定。",
+  "sources": [
+    [
+      "《First Kings of Europe》 · 第 89 号，萨格勒布考古博物馆藏 P-20194",
+      "https://escholarship.org/content/qt6kb7v336/qt6kb7v336_noSplash_a6075343e04f67f5a19cd0eb653aa691.pdf#page=142"
+    ],
+    [
+      "萨格勒布考古博物馆 · 亚波迪馆藏和普罗佐尔墓地",
+      "https://www.amz.hr/hr/muzej/strucni-odjeli/pretpovijesni-odjel/zbirke/japodska-zbirka/"
+    ],
+    [
+      "CryolophosaurusEllioti · 展柜藏品照片",
+      "https://commons.wikimedia.org/wiki/File:Bronze_head_ornament_-_Archaeological_Museum_in_Zagreb_P_20194.jpg"
+    ],
+    [
+      "知识共享署名 4.0 国际许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/hr-prozor-c650-bce-iapodian-chain-head-ornament-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "萨格勒布考古博物馆 P-20194。照片 CryolophosaurusEllioti，CC BY 4.0。按原比例缩小并转为 WebP。"
+}

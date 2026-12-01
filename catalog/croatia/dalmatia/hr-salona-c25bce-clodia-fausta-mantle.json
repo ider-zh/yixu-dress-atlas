@@ -1,0 +1,45 @@
+{
+  "id": "hr-salona-c25bce-clodia-fausta-mantle",
+  "title": "萨洛纳墓碑上克洛狄娅·福斯塔的覆头披衣",
+  "date": -25,
+  "yearRange": [
+    -50,
+    -1
+  ],
+  "when": "公元前 1 世纪后半叶（馆藏断代）",
+  "croatiaPeriod": "史前与古典时代",
+  "croatiaRegion": "达尔马提亚",
+  "indexPlace": "今克罗地亚 · 索林萨洛纳遗址",
+  "place": "墓碑在古萨洛纳（今索林）北城墙发现，当时已作为建筑材料嵌入墙中。现藏斯普利特考古博物馆。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "evidenceType": "罗马石灰岩墓碑 · 斯普利特考古博物馆 5193A",
+  "material": "石灰岩。披衣和内衣的纤维、颜色未详。",
+  "tags": [
+    "古罗马",
+    "萨洛纳",
+    "墓碑肖像",
+    "披衣",
+    "头巾"
+  ],
+  "short": "取墓碑壁龛中央的女子。外披从后头顶落到肩两侧，在胸前聚起并由手拢住。石刻保留袖部、胸侧与肩边的多道衣褶，额前仍露出梳理过的头发。",
+  "background": "铭文记载海商盖乌斯·乌提乌斯为自己、兄弟和伴侣立碑。馆方将中央肖像认作获释女子克洛狄娅·福斯塔。",
+  "caveat": "石刻主要保存上身，复原限于肖像可见范围。深浅配色、织料、衣片边缘和完整穿法均属推定。",
+  "sources": [
+    [
+      "斯普利特考古博物馆 · 盖乌斯·乌提乌斯墓碑，年代、出土地与原图",
+      "https://www.armus.hr/en/collections/-epigraphic-collection"
+    ],
+    [
+      "MAPPOLA 铭文数据库 · MPL00476，馆藏 5193A",
+      "https://db.mappola.eu/r/Inscriptions/show/476"
+    ]
+  ],
+  "reference": null,
+  "country": "克罗地亚",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true
+}

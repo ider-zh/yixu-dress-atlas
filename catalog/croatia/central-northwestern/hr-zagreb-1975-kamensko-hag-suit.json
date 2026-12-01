@@ -1,0 +1,46 @@
+{
+  "id": "hr-zagreb-1975-kamensko-hag-suit",
+  "title": "1975 年萨格勒布卡门斯科成衣目录的 HAG 男式西装",
+  "date": 1975,
+  "yearRange": [
+    1975,
+    1975
+  ],
+  "when": "1975 年（成衣宣传册）",
+  "era": "近现代",
+  "country": "克罗地亚",
+  "region": "欧洲",
+  "croatiaPeriod": "社会主义南斯拉夫时期",
+  "croatiaRegion": "中部与西北部",
+  "indexPlace": "克罗地亚 · 萨格勒布",
+  "place": "萨格勒布卡门斯科（Kamensko）成衣厂和宣传机构 OZEHA。照片拍摄地点未注。",
+  "group": [
+    "男性",
+    "成年人",
+    "模特"
+  ],
+  "evidence": true,
+  "evidenceType": "黑白成衣宣传照 · 萨格勒布市博物馆，卡门斯科 1975 年宣传册图 5",
+  "material": "照片可辨细纹织物，未能确认 HAG 款的具体纤维成分。",
+  "tags": [
+    "成衣厂",
+    "西装",
+    "男装",
+    "喇叭裤",
+    "时装目录"
+  ],
+  "short": "取图 5 左侧 HAG（odijelo）款。男模特穿细密花纹的长线条西装，配宽驳领、同纹裤和深色鞋。裤脚较膝部略微放宽。",
+  "background": "萨格勒布市博物馆保存的 1975 年宣传册以一组模特照片展示卡门斯科工厂的成衣。图 5 左款记录了社会主义时期当地纺织与城市成衣生产。",
+  "caveat": "宣传照为黑白，复原所用灰褐色与织物触感属于推定。内搭领口及前扣被姿势遮挡，依可见轮廓从简处理。",
+  "sources": [
+    [
+      "萨格勒布市博物馆馆藏 · 卡门斯科 1975 年成衣宣传册，图 5",
+      "https://hrcak.srce.hr/en/file/380823#page=3"
+    ],
+    [
+      "萨格勒布市博物馆 · 卡门斯科工厂档案入藏清单",
+      "https://www.mgz.hr/files/file/Izvjesca-o-radu-Muzeja-grada-Zagreba/Muzej-grada-Zagreba-2017.pdf#page=7"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "hr-konavle-19c-festive-hondelj",
+  "title": "19 世纪科纳夫莱女子礼服与 hondelj 头饰",
+  "date": 1875,
+  "yearRange": [
+    1801,
+    1900
+  ],
+  "when": "19 世纪（馆藏断代）",
+  "era": "近现代",
+  "country": "克罗地亚",
+  "region": "欧洲",
+  "croatiaPeriod": "帝国重组与近代民族运动",
+  "croatiaRegion": "达尔马提亚",
+  "indexPlace": "克罗地亚 · 科纳夫莱（Konavle）",
+  "place": "馆藏将这套礼服归于杜布罗夫尼克以南的科纳夫莱，未注明穿用者或所属村落。",
+  "group": [
+    "女性",
+    "成年人",
+    "已婚妇女"
+  ],
+  "evidence": true,
+  "evidenceType": "传世成套礼服 · 杜布罗夫尼克博物馆 DUM EM 1041/1–15",
+  "material": "馆藏照片可辨绣线、蕾丝及织带。作品说明未逐件公布纤维成分。",
+  "tags": [
+    "科纳夫莱",
+    "节庆礼服",
+    "头饰",
+    "绣花围裙",
+    "腰带"
+  ],
+  "short": "高起的 hondelj 外罩缀有蕾丝和短穗边的白色头巾，深色长衣上搭金黄色绣花胸片与条纹腰带。浅色围裙下端有彩色圆花纹边，配浅袜与红色鞋。",
+  "background": "头饰样式可传达婚姻身份。科纳夫莱博物馆资料也记载未婚女性穿用的变体，形制及装饰有别。杜布罗夫尼克博物馆保存了完整的节庆女装及这件少见的高头饰。",
+  "caveat": "馆方仅断为 19 世纪，1875 年为时间线排序用值。复原按馆藏整套陈列，系扎方式和头饰在发间的固定为推定。",
+  "sources": [
+    [
+      "杜布罗夫尼克博物馆 · 科纳夫莱服饰藏品 DUM EM 1041/1–15",
+      "https://www.dumus.hr/en/ethnographic-museum/collections/collection-of-traditional-attire-from-konavle/"
+    ],
+    [
+      "科纳夫莱博物馆与画廊 · Hondelj 的婚姻身份与形制",
+      "https://blog.migk.hr/2024/09/13/hondelj/"
+    ]
+  ],
+  "reference": null
+}
