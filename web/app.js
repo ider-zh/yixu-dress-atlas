@@ -51,6 +51,7 @@ const coverIds = new Map([
   ...featuredPlaces,
   ["西班牙", "es-madrid-velazquez-las-meninas-black-court-dress"],
   ["葡萄牙", "pt-geraz-do-lima-green-lavradeira"],
+  ["比利时", "be-bruges-1439-margareta-van-eyck-red-overgown"],
 ]);
 const countryCovers = new Map();
 for (const item of historicalItems) {

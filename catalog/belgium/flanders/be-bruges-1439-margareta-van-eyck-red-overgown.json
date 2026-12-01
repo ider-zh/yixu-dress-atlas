@@ -1,0 +1,52 @@
+{
+  "id": "be-bruges-1439-margareta-van-eyck-red-overgown",
+  "title": "1439 年布鲁日玛格丽塔的红色毛皮缘外衣",
+  "date": 1439,
+  "yearRange": [
+    1439,
+    1439
+  ],
+  "when": "公元 1439 年 6 月 15 日（画框题记）",
+  "era": "工业革命前",
+  "country": "比利时",
+  "region": "欧洲",
+  "belgiumPeriod": "勃艮第与哈布斯堡时期",
+  "belgiumRegion": "弗拉芒地区",
+  "indexPlace": "比利时 · 弗拉芒地区 · 布鲁日",
+  "place": "肖像由扬·凡·艾克于今比利时西弗兰德省布鲁日绘制，现藏布鲁日格罗宁格博物馆。",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "肖像油画 · 《玛格丽塔·凡·艾克像》，格罗宁格博物馆 0000.GRO0162.I",
+  "evidence": true,
+  "tags": [
+    "罩衣",
+    "头部饰件",
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "33 岁的玛格丽塔身穿以灰色松鼠毛皮缘饰的红外衣，宽带束于高腰。白色亚麻头巾覆于两侧角形发髻上，鬓侧露出格纹发网。",
+  "background": "画家在原画框题记中写明完成日期及穿者年纪。这件家属肖像展示了 15 世纪上半叶布鲁日精致的城市服装。",
+  "caveat": "画面主要提供上身信息。复原中的腰线以下轮廓、毛皮厚度、触感和穿着环境为推定。",
+  "sources": [
+    [
+      "布鲁日博物馆 · 《玛格丽塔·凡·艾克像》，格罗宁格博物馆 0000.GRO0162.I",
+      "https://www.museabrugge.be/collection/work/id/0000_gro0162_i"
+    ],
+    [
+      "佛兰德艺术收藏协会 · 衣着与原画框铭文说明",
+      "https://vlaamseprimitieven.vlaamsekunstcollectie.be/en/collection/portrait-of-margareta-van-eyck/"
+    ],
+    [
+      "英国国家美术馆 · 公布的借展相关档案，布鲁日为制作地",
+      "https://www.nationalgallery.org.uk/media/cruonxtm/van-eyck-the-portraits-immunity-from-seizure.pdf#page=5"
+    ],
+    [
+      "维基共享资源 · 公有领域（PD-Art）复制图",
+      "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Portrait_of_Margaret_van_Eyck_(1439).jpg"
+    ]
+  ],
+  "reference": "images/be-bruges-1439-margareta-van-eyck-red-overgown-reference.webp",
+  "caption": "扬·凡·艾克《玛格丽塔·凡·艾克像》，格罗宁格博物馆 0000.GRO0162.I。维基共享资源公有领域标记（PD-Art），原文件无外框，本图保持原画面缩放并转为 WebP。",
+  "referenceKind": "证据参考图"
+}

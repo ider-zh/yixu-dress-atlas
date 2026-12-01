@@ -746,3 +746,23 @@ test("Belgium's timeline remains complete and uses modern regions for combined f
   assert(actual.evaluate(`getItems().every(item =>
     belgiumRegionsOrder.includes(item.belgiumRegion) && historicalStageRange("比利时", item.belgiumPeriod))`));
 });
+
+test("Belgium's catalog exposes representative dress, the three regions and age groups", () => {
+  const atlas = load("?view=time&country=比利时");
+  const records = atlas.evaluate("getItems()");
+  assert(records.length >= 9);
+  assert.equal(new Set(records.map(item => item.belgiumPeriod)).size, 9);
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/be-bruges-1439-margareta-van-eyck-red-overgown.webp");
+  for (const region of ["弗拉芒地区", "瓦隆地区", "布鲁塞尔首都地区"]) {
+    atlas.node("#belgium-region").onchange({target: {value: region}});
+    assert(atlas.evaluate("getItems().length > 0"));
+    assert(atlas.evaluate("getItems()").every(item => item.belgiumRegion === region));
+  }
+  for (const group of ["女性", "男性", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const elder = load("?view=time&country=比利时&belgiumRegion=弗拉芒地区&who=年长者#be-bruges-sophie-linzeele-lace-maker-apron");
+  assert(elder.evaluate("getItems().some(item => item.id === 'be-bruges-sophie-linzeele-lace-maker-apron')"));
+  assert.equal(elder.node("#detail").open, true);
+});

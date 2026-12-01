@@ -1,0 +1,46 @@
+{
+  "id": "be-han-sur-lesse-gold-disc-pendants",
+  "title": "莱斯河畔昂洞穴的金箔圆盘坠饰",
+  "date": -1000,
+  "yearRange": [
+    -1100,
+    -900
+  ],
+  "when": "约公元前 1100–900 年（区域考古阶段，未单独测年）",
+  "era": "公元前证据",
+  "country": "比利时",
+  "region": "欧洲",
+  "belgiumPeriod": "史前与罗马征服前",
+  "belgiumRegion": "瓦隆地区",
+  "indexPlace": "比利时 · 瓦隆地区 · 莱斯河畔昂",
+  "place": "今比利时瓦隆地区那慕尔省、罗什福尔一带的莱斯河畔昂（Han-sur-Lesse）洞穴 Trou de Han 水下考古出土地",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古出土佩饰 · 迪迪埃·德翁图版 5，含五枚圆盘坠饰及第六枚残片",
+  "evidence": true,
+  "tags": [
+    "颈胸饰件",
+    "出土饰件",
+    "考古与馆藏证据"
+  ],
+  "short": "薄金片锤揲出中央凸包和同心圈，边缘有密排小凸珠，顶部折片带平行纹。考古图版记录五枚圆盘和第六枚残片。",
+  "background": "论文把这批金坠归入洞穴使用的早期阶段，并与西南德意志莱茵河流域发现的同类物比较。它们是在水下发掘中收集的。",
+  "caveat": "洞穴出土位置不能给出原佩用者的性别、年龄、实际佩用位置和组合方式。图示将圆盘沿颈绳排开，以说明一种可能的悬挂方式。绳、织物和人物均为推定。",
+  "sources": [
+    [
+      "比利时皇家自然科学研究所图书馆 · Didier Dehon，《莱斯河畔昂青铜时代晚期金铜佩饰》，图版 5 与第三节",
+      "https://biblio.naturalsciences.be/associated_publications/anthropologica-prehistorica/anthropologie-et-prehistoire/references/ap-103/ap103_71-84.pdf#page=5"
+    ],
+    [
+      "法梅讷—阿登地质公园 · 青铜时代晚期分期和昂洞穴材料",
+      "https://www.geoparcfamenneardenne.be/fr/histoire-locale/l-age-du-bronze.html"
+    ],
+    [
+      "瓦隆地区公共历史平台 · 昂洞穴金饰及出土背景",
+      "https://connaitrelawallonie.wallonie.be/histoire/timeline/c-1200-800-av-j-c-depot-en-or-au-trou-de-han"
+    ]
+  ],
+  "reference": null,
+  "caption": "原始资料和图版见下列出处。"
+}

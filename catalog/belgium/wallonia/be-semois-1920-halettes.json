@@ -1,0 +1,47 @@
+{
+  "id": "be-semois-1920-halettes",
+  "title": "1920 年文献所见瑟穆瓦河谷农妇的遮阳布帽",
+  "date": 1920,
+  "yearRange": [
+    1920,
+    1920
+  ],
+  "when": "公元 1920 年（图版刊行年；实拍可能更早）",
+  "belgiumPeriod": "两次世界大战与战间期",
+  "indexPlace": "比利时 · 瓦隆 · 瑟穆瓦河谷",
+  "place": "今比利时阿登南部瑟穆瓦河谷（地方称谓与服饰类型分布）；图版拍摄地点及穿者未详",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "1920 年民族志图版、比利时田野记录与跨境同类实物",
+  "material": "浅色棉布与支撑条；比利时田野记录可用金属丝或薄木条",
+  "tags": [
+    "历史照片",
+    "工作服",
+    "民族服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "hâlette 的帽口向脸前伸出，覆盖两侧，后部有披至肩颈的软布。比利时田野记录写到，帽体棉布可套在金属丝或薄木条支架上，在夏季田间劳作时遮阳。",
+  "background": "《比利时洛林》1920 年刊本图版 III 的图 6 题为「戴 hâlette 的农妇」。比利时皇家学院较早的田野记录把瑟穆瓦一带的名称记作 hâlette；昂布莱沃河谷相近的帽式另称 bâbeu。卢森堡博物馆藏同类品让前檐和后披的结构更易观察。",
+  "caveat": "1920 年是图版刊行年份。复原图用相邻卢森堡一件薄木条撑起的同类型帽作结构对照，不能据此判定比利时照片中的具体支架、原色及条数。身上其余衣物、扣结和鞋履为示意。",
+  "sources": [
+    [
+      "比利时皇家科学院、文学与美术学院 · Louis Verhulst，《La Lorraine belge》，1920，图版 III，图 6",
+      "https://academieroyale.be/academie/documents/ML8XI_41920VERHULST22946.pdf#page=34"
+    ],
+    [
+      "比利时皇家学院学报 · 阿登帽式与瑟穆瓦地方名称，印刷页 82",
+      "https://www.acad.be/sites/default/files/downloads/bulletin_1908-1910.pdf#page=87"
+    ],
+    [
+      "卢森堡 A Possen 博物馆 · 同型 hâlette 实物及支撑结构",
+      "https://musee-possen.lu/la-halette/"
+    ]
+  ],
+  "reference": null,
+  "country": "比利时",
+  "region": "欧洲",
+  "belgiumRegion": "瓦隆地区",
+  "evidence": true,
+  "era": "近现代"
+}

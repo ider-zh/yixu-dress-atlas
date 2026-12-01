@@ -1,0 +1,46 @@
+{
+  "id": "be-arlon-gallic-tunic-and-hooded-cape",
+  "title": "阿尔隆墓碑男子的高卢长衣与带兜帽披风",
+  "date": 175,
+  "yearRange": [
+    75,
+    299
+  ],
+  "when": "公元 1 世纪晚期至 3 世纪晚期（图像比较的服式年代）",
+  "era": "工业革命前",
+  "country": "比利时",
+  "region": "欧洲",
+  "belgiumPeriod": "罗马时期",
+  "belgiumRegion": "瓦隆地区",
+  "indexPlace": "比利时 · 瓦隆地区 · 阿尔隆",
+  "place": "今比利时瓦隆地区卢森堡省阿尔隆（Arlon）出土。原石藏于卢森堡大公国国立历史与艺术博物馆，馆藏号 524。",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "高卢—罗马墓碑浮雕 · 卢森堡国立历史与艺术博物馆 524；Espérandieu 5，4178",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "俑像与雕刻",
+    "考古与馆藏证据"
+  ],
+  "short": "墓碑右侧的男子穿有袖长衣，衣身不束腰，下缘在小腿附近。上层为带一体兜帽的高卢式披风，一手收拢披风布料。",
+  "background": "同碑左侧有另一人物，可比较高卢男女套装。罗马时期西北行省的人物墓碑常用本地衣式表达家族社会身份。",
+  "caveat": "年份是同期服式的比较范围。石雕的头部有缺损，原始衣料、颜色与具体个人身份未详。复原衣长来自雕刻，面貌、鞋面与粗细配色为示意，不复原未见的装饰。",
+  "sources": [
+    [
+      "Ursula Rothe 等 · American Journal of Archaeology 127，图 1，阿尔隆墓碑 524 和男女高卢服图像比较",
+      "https://pure.uva.nl/ws/files/163363385/725914.pdf#page=3"
+    ],
+    [
+      "《Roman Clavus Decoration on Gallic Dress: A Reevaluation Based on New Discoveries》正式出版页",
+      "https://www.journals.uchicago.edu/doi/full/10.1086/725914"
+    ],
+    [
+      "阿尔隆旅游办公室 · 阿尔隆考古博物馆及地区高卢—罗马遗迹",
+      "https://visitarlon.be/activites/activites-culturelles/le-musee-archeologique/"
+    ]
+  ],
+  "reference": null,
+  "caption": "原始资料和图版见下列出处。"
+}
