@@ -408,7 +408,7 @@ function timelineOptions(stages) {
   const rail = $("#period-rail");
   const buttons = [
     ["", stages.reduce((total, [, entries]) => total + entries.length, 0)],
-    ...((inSwedenTimeline() || inTurkeyTimeline() || inNetherlandsTimeline() || inIranTimeline() || inFranceTimeline() || inIndonesiaTimeline() || inNorwayTimeline() || inPeruTimeline() || inCambodiaTimeline() || inFinlandTimeline() || inNewZealandTimeline() || inGreeceTimeline() || inSpainTimeline() || inPortugalTimeline() || inBelgiumTimeline() || inCzechTimeline() || inAustriaTimeline() || inHungaryTimeline() || inPolandTimeline() || inColombiaTimeline() || inVietnamTimeline() || inThailandTimeline() || inRomaniaTimeline() || inSwissTimeline() || inCroatiaTimeline() || inIrelandTimeline() || inIcelandTimeline() || inPhilippinesTimeline() || inUkraineTimeline() || inGeorgiaTimeline())
+    ...((inSwedenTimeline() || inTurkeyTimeline() || inNetherlandsTimeline() || inIranTimeline() || inFranceTimeline() || inIndonesiaTimeline() || inNorwayTimeline() || inPeruTimeline() || inCambodiaTimeline() || inFinlandTimeline() || inNewZealandTimeline() || inGreeceTimeline() || inSpainTimeline() || inPortugalTimeline() || inBelgiumTimeline() || inCzechTimeline() || inAustriaTimeline() || inHungaryTimeline() || inPolandTimeline() || inColombiaTimeline() || inVietnamTimeline() || inThailandTimeline() || inRomaniaTimeline() || inSwissTimeline() || inCroatiaTimeline() || inIrelandTimeline() || inIcelandTimeline() || inPhilippinesTimeline() || inUkraineTimeline() || inGeorgiaTimeline() || inBulgariaTimeline())
       ? timelineStageOrder().map(period => [period, stages.find(([stage]) => stage === period)?.[1].length ?? 0])
       : stages.map(([label, items]) => [label, items.length])),
   ];
