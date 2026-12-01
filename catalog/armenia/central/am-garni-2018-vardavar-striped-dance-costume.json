@@ -1,0 +1,49 @@
+{
+  "id": "am-garni-2018-vardavar-striped-dance-costume",
+  "title": "2018 年加尔尼瓦尔达瓦尔民俗舞的竖条纹袍",
+  "date": 2018,
+  "yearRange": [
+    2018,
+    2018
+  ],
+  "when": "2018 年 7 月 8 日",
+  "era": "近现代",
+  "country": "亚美尼亚",
+  "region": "南亚、西亚与高加索",
+  "armeniaPeriod": "独立与当代",
+  "armeniaRegion": "阿拉加措特与科泰克中部",
+  "indexPlace": "亚美尼亚 · 科泰克州加尔尼",
+  "place": "影像记录加尔尼神庙前的户外表演。服装来源及舞者籍贯未见注明。",
+  "group": [
+    "舞者"
+  ],
+  "evidenceType": "数字纪实照片 · TonJ",
+  "material": "原照可辨红底细浅竖纹、浅色宽腰饰和深色内层；纤维不明。",
+  "tags": [
+    "民俗舞",
+    "条纹长衣",
+    "腰带",
+    "节庆服饰"
+  ],
+  "short": "画面偏左、背向镜头的舞者穿红色细竖条纹长衣，腰间横束色泽偏浅、带花纹的腰饰，下缘可见深红内层。",
+  "background": "照片记录瓦尔达瓦尔节在加尔尼神庙前的民俗舞。队列并穿不同色彩的服装，记录的是 2018 年活动现场的实际穿着。",
+  "caveat": "复原限于照片前排偏左的条纹衣舞者背面。正襟构造和帽饰局部被周围身影、姿势遮住，人物年龄与性别未见档案说明。",
+  "sources": [
+    [
+      "TonJ · 加尔尼神庙前的瓦尔达瓦尔节民间舞蹈",
+      "https://commons.wikimedia.org/wiki/File:Armenian_folk_dance_during_%22Vardavar%22.jpg"
+    ],
+    [
+      "Armenpress · 2018 年瓦尔达瓦尔节摄影记录",
+      "https://armenpress.am/en/article/1182238"
+    ],
+    [
+      "CC BY-SA 4.0 国际许可",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/am-garni-2018-vardavar-striped-dance-costume-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Armenian folk dance during \"Vardavar\".jpg，TonJ 摄；Wikimedia Commons，CC BY-SA 4.0。保留完整画幅，缩放并转为同许可的 WebP。"
+}
