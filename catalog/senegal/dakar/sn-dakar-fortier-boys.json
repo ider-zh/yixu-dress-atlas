@@ -1,0 +1,48 @@
+{
+  "id": "sn-dakar-fortier-boys",
+  "title": "达喀尔明信片中男孩的浅色细条短袖宽衣",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "达喀尔、佛得角半岛与戈雷岛",
+  "senegalPeriod": "法属西非时期",
+  "date": 1907,
+  "yearRange": [
+    1902,
+    1915
+  ],
+  "when": "20 世纪初（明信片断代）",
+  "indexPlace": "塞内加尔 · 达喀尔",
+  "place": "匈牙利民族志博物馆图注标作达喀尔，原卡只印有塞内加尔及达喀尔出版署名。",
+  "group": [
+    "男性",
+    "儿童",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "单色照片所见的浅调细条布，织物纤维未详",
+  "tags": [
+    "历史明信片"
+  ],
+  "short": "前排左侧短发男孩穿宽松套头衣，领口向下微开，宽袖垂近肘部，细条纹随前襟垂褶略微倾斜。",
+  "background": "匈牙利民族志博物馆的研究图 7 刊出 François-Edmond Fortier 的第 28 号明信片，近景记录了参加仪式的着衣儿童。不同来源对纸卡年份的估计略有出入。",
+  "caveat": "照片下方淡出，衣长、下装、织物实际颜色与儿童确切年龄未详。复原单取前排一位完整穿衣的孩子。",
+  "sources": [
+    [
+      "匈牙利民族志博物馆 · Fortier 明信片研究，图 7",
+      "https://etnofoto.neprajz.hu/index.php/2025/02/07/szenegali-pisztacia/"
+    ],
+    [
+      "Edmond Fortier 数字专题 · 明信片系列断代",
+      "https://edmondfortier.org.br/fr/la-collection-de-cartes-postales/"
+    ],
+    [
+      "维基共享资源 · 第 28 号明信片",
+      "https://commons.wikimedia.org/wiki/File:Circoncis-senegalais-ca1900edmondfortier28.jpg"
+    ]
+  ],
+  "reference": "images/sn-dakar-fortier-boys-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "François-Edmond Fortier 第 28 号明信片，维基共享资源标注公有领域，整幅转为 WebP。"
+}

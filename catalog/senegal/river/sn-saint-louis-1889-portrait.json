@@ -1,0 +1,42 @@
+{
+  "id": "sn-saint-louis-1889-portrait",
+  "title": "圣路易沃洛夫年轻女子的细条披布和格纹长裙",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "圣路易与塞内加尔河谷",
+  "senegalPeriod": "法国势力扩张与区域抵抗",
+  "date": 1889,
+  "yearRange": [
+    1889,
+    1889
+  ],
+  "when": "1889 年（出版日期）",
+  "indexPlace": "塞内加尔 · 圣路易",
+  "place": "图题为圣路易的沃洛夫年轻女子，个人姓名未录。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史插图",
+  "material": "单色版画所见织物，纤维和颜色未详",
+  "tags": [
+    "历史插图"
+  ],
+  "short": "坐者头发紧贴编束，颈部戴窄饰。双肩覆细条纹布，浅布横叠在腿前，下方长裙有密排斜格纹。",
+  "background": "1889 年《Le Tour du monde》刊载《Le Sénégal》。纽约公共图书馆收录这张圣路易女性的单色插图。",
+  "caveat": "史料只称年轻女子，实际年龄未知。复原保留坐姿和纹样分布，织物色泽、褶边与纤维为推定。",
+  "sources": [
+    [
+      "纽约公共图书馆 · Jeune fille wolof de Saint-Louis",
+      "https://old-digitalcollections.nypl.org/items/510d47dc-83c2-a3d9-e040-e00a18064a99"
+    ],
+    [
+      "维基共享资源 · 出版图版",
+      "https://commons.wikimedia.org/wiki/File:Jeune_fille_wolof_de_Saint-Louis-1889.jpg"
+    ]
+  ],
+  "reference": "images/sn-saint-louis-1889-portrait-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1889 年刊印图版，维基共享资源公有领域扫描，整幅转为 WebP。"
+}

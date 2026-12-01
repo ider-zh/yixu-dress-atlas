@@ -1,0 +1,36 @@
+{
+  "id": "sn-manjak-1970s-wrapper",
+  "title": "圣路易馆藏断代的曼贾克深色条纹围布",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "圣路易与塞内加尔河谷",
+  "senegalPeriod": "独立与当代",
+  "date": 1975,
+  "yearRange": [
+    1970,
+    1979
+  ],
+  "when": "20 世纪 70 年代（馆藏断代）",
+  "indexPlace": "塞内加尔 · 圣路易",
+  "place": "大都会艺术博物馆将地理归属登记为塞内加尔圣路易，葬礼举行地点未详。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "馆藏织物",
+  "material": "棉、合成纱与染料，窄幅织造",
+  "tags": [
+    "馆藏织物"
+  ],
+  "short": "深色布面由窄幅织物拼合，间隔排列多道细灰调横条，两侧可见边带。",
+  "background": "大都会艺术博物馆藏 2009.256，馆方记作 Sër-u-rabbal 或 sër-u-njaago，出自曼贾克织工。这件布曾用于葬礼，在送葬途中伴随逝者。",
+  "caveat": "复原把织物围在腰部以展示比例和纹样。馆方记录了葬礼上的用途，具体围法和穿用者未详。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Manjak artist, Sër-u-rabbal (2009.256)",
+      "https://www.metmuseum.org/art/collection/search/320504"
+    ]
+  ],
+  "reference": null
+}

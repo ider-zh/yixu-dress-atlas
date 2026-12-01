@@ -1,0 +1,51 @@
+{
+  "id": "sn-galam-boilat-soninke-woman",
+  "title": "加贾加图版中的索宁克女子蓝衣与罩头披巾",
+  "country": "塞内加尔",
+  "region": "西非",
+  "senegalRegion": "东部与东南高地",
+  "senegalPeriod": "法国势力扩张与区域抵抗",
+  "date": 1853,
+  "yearRange": [
+    1853,
+    1853
+  ],
+  "when": "1853 年（图集出版日期）",
+  "indexPlace": "塞内加尔 · 加贾加（加拉姆）",
+  "place": "图题取自塞内加尔河上游的加拉姆与加贾加。这两个名称指向同一历史区域，范围跨今塞内加尔东部和马里西部，图版未标具体聚落。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史彩色印刷图版",
+  "material": "版画中的蓝调织物与金色串饰，实物材质未详",
+  "tags": [
+    "历史彩色印刷图版"
+  ],
+  "short": "长蓝裙外罩一幅深蓝细条大披巾，布幅自头顶隆起后垂向肩背和一侧前臂；脸侧垂下金色串饰，脚穿低底凉鞋。",
+  "background": "塞内加尔作者 David Boilat 的《Esquisses sénégalaises》彩图集第 22 版把人物称为 Sarakollé，是该时期对索宁克人的外名。",
+  "caveat": "复原依照图版保留侧身、蓝调和披巾轮廓。图版着色无法确认染材、布料纤维和饰件金属。",
+  "sources": [
+    [
+      "史密森尼图书馆 · David Boilat《Esquisses sénégalaises》",
+      "https://library.si.edu/donate/adopt-a-book/esquisses-senegalaises"
+    ],
+    [
+      "卡昂诺曼底大学 · Boilat 图版索引，第 22 幅",
+      "https://mrsh.unicaen.fr/bvma/inventaires/recits/Ouvrages_Voyages_2024.xml/ead/BibAgriRecits_150.pdf#page=4"
+    ],
+    [
+      "Cameron D. Gokee · 加贾加政权的历史地理",
+      "https://deepblue.lib.umich.edu/bitstream/2027.42/93857/1/cdgokee_1.pdf#page=151"
+    ],
+    [
+      "维基共享资源 · 1853 年图版第 22 版",
+      "https://commons.wikimedia.org/wiki/File:Boilat-22-Femme_sarackoull%C3%A9e.jpg"
+    ]
+  ],
+  "reference": "images/sn-galam-boilat-soninke-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "David Boilat 1853 年出版的第 22 幅图版，维基共享资源标注公有领域，整幅转为 WebP。"
+}
