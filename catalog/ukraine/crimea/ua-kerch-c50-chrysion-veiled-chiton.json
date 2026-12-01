@@ -1,0 +1,48 @@
+{
+  "country": "乌克兰",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "ua-kerch-c50-chrysion-veiled-chiton",
+  "title": "约 1 世纪潘提卡派翁石碑上的克律西翁覆头希顿",
+  "date": 50,
+  "yearRange": [
+    1,
+    100
+  ],
+  "when": "公元 1 世纪（刻赤博物馆早期目录断代）",
+  "ukrainePeriod": "史前与古典时代",
+  "ukraineRegion": "克里米亚",
+  "indexPlace": "乌克兰 · 克里米亚刻赤（古潘提卡派翁）",
+  "place": "所据墓碑来自古潘提卡派翁（今刻赤）。图像为刻有希腊文的当地墓葬纪念物。",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "石刻墓碑浮雕 · 刻赤考古博物馆旧录 W. 318",
+  "material": "石刻保留衣褶轮廓；衣物纤维和色彩未详。",
+  "tags": [
+    "博斯普鲁斯王国",
+    "希顿",
+    "头巾",
+    "宽带",
+    "墓碑"
+  ],
+  "short": "取浮雕右侧的克律西翁。她穿希顿，腰束宽带，短帔覆头，右手在胸前扶住帔角，左手持一枚被解读为石榴的物件。",
+  "background": "墓碑题记以父名识别克律西翁。博物馆把她手中的石榴与德墨忒尔崇拜联系起来，左侧的较小人物另作陪侍形象解读。",
+  "caveat": "复原只呈现石刻所见衣褶与遮覆关系。衣料、帔角垂法与色彩为推定，完整下摆和鞋履未入画。",
+  "sources": [
+    [
+      "刻赤石刻古物博物馆 · 克律西翁墓碑及穿着描述",
+      "https://www.kerchmuseum.ru/ru/publish/bosporjanka-hrision-.html"
+    ],
+    [
+      "刻赤考古博物馆早期目录 · 第 18 项，W. 318",
+      "https://heritage-institute.ru/wp-content/uploads/library_elibs/750-preview.pdf#page=13"
+    ],
+    [
+      "Colors and Stones · 石碑照片与研究引文",
+      "https://colorsandstones.eu/2022/08/14/32283/"
+    ]
+  ],
+  "reference": null
+}

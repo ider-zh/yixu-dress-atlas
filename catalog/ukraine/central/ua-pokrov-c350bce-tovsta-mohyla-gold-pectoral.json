@@ -1,0 +1,49 @@
+{
+  "country": "乌克兰",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "ua-pokrov-c350bce-tovsta-mohyla-gold-pectoral",
+  "title": "前 4 世纪托夫斯塔莫希拉墓冢的新月形金胸饰",
+  "date": -350,
+  "yearRange": [
+    -400,
+    -301
+  ],
+  "when": "公元前 4 世纪（馆藏断代）",
+  "ukrainePeriod": "史前与古典时代",
+  "ukraineRegion": "基辅与第聂伯河中游",
+  "indexPlace": "乌克兰 · 第聂伯罗彼得罗夫斯克州波克罗夫附近",
+  "place": "1971 年出土于今波克罗夫附近的托夫斯塔莫希拉（Товста Могила）墓冢。现藏乌克兰国家历史博物馆珍宝馆。",
+  "group": [
+    "贵族"
+  ],
+  "evidenceType": "考古实物 · 乌克兰国家历史博物馆珍宝馆 AZS-2494",
+  "material": "金、珐琅。直径约 30.5 厘米，重约 1149 克。",
+  "tags": [
+    "斯基泰",
+    "金胸饰",
+    "镂空金工",
+    "墓冢"
+  ],
+  "short": "胸饰以四道绞索纹弧边分成三重新月带。上层铸有放牧场景，中层为卷曲植物，下层为动物相争。",
+  "background": "鲍里斯·莫佐列夫斯基率考古队发掘这座斯基泰墓冢。博物馆将胸饰视为统治阶层的饰物，研究仍在讨论其制作来源和象征含义。",
+  "caveat": "复原以无纹样的深色织物衬托金件，呈现胸前佩挂的一种可能。出土实物能确认金饰的尺寸与构造，未能确定同穿衣物、具体固定方式及原佩戴者姓名。",
+  "sources": [
+    [
+      "乌克兰国家历史博物馆珍宝馆 · 托夫斯塔莫希拉胸饰",
+      "https://nmiu.org/en/museums-treasury"
+    ],
+    [
+      "Leonid Babenko · 胸饰研究及馆藏编号 AZS-2494",
+      "https://www.mdpi.com/2076-0752/12/4/136"
+    ],
+    [
+      "世界历史百科 · Terminator 摄影及公有领域注明",
+      "https://www.worldhistory.org/image/7775/scythian-golden-pectoral-from-tovsta-mohyla/"
+    ]
+  ],
+  "caption": "托夫斯塔莫希拉金胸饰，Terminator 摄影，由《世界历史百科》注明为公有领域。原图缩放并转为 WebP。",
+  "referenceKind": "证据参考图",
+  "reference": "images/ua-pokrov-c350bce-tovsta-mohyla-gold-pectoral-reference.webp"
+}
