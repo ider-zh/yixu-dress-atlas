@@ -1,0 +1,50 @@
+{
+  "id": "pl-warsaw-1880-gierymski-orange-seller",
+  "title": "约 1880–1881 年华沙年长犹太女贩的裹头巾与披肩",
+  "date": 1880,
+  "yearRange": [
+    1880,
+    1881
+  ],
+  "when": "约 1880–1881 年（油画断代）",
+  "era": "近现代",
+  "country": "波兰",
+  "region": "欧洲",
+  "polandPeriod": "瓜分时期",
+  "polandRegion": "中部",
+  "indexPlace": "今波兰 · 马佐夫舍省华沙",
+  "place": "画作描绘华沙的市井人物与城市背景，摊位和写生地点未详。",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidence": true,
+  "evidenceType": "历史油画，华沙国家博物馆 MP 5526",
+  "tags": [
+    "城市日常",
+    "街头劳动",
+    "犹太社群",
+    "头巾",
+    "披肩"
+  ],
+  "short": "年长的卖橙妇人用红褐色布料包住头发，红褐相间的披肩从肩部交叠到前胸，露出深蓝灰长袖。两只编篮挎在臂上，双手捏住一块浅布。",
+  "background": "亚历山大·吉耶雷姆斯基（Aleksander Gierymski）在华沙生活期间描绘过当地市井人物。华沙国家博物馆所藏这件作品的波兰文原题是《卖橙子的犹太女人》（Żydówka z pomarańczami）。",
+  "caveat": "年龄为画中外貌所示，具体姓名和岁数未详。颜色与围裹关系以画作为据，织法和纤维为推定。画面未及小腿和鞋，复原也只展示画中可见的范围。",
+  "sources": [
+    [
+      "华沙国家博物馆 · 数字馆藏 MP 5526",
+      "https://cyfrowe.mnw.pl/pl/zbiory/454885"
+    ],
+    [
+      "Culture.pl · Gierymski《卖橙子的犹太女人》作品解说",
+      "https://culture.pl/en/work/jewess-with-oranges-aleksander-gierymski"
+    ],
+    [
+      "维基共享资源 · Google Art Project 提供的整幅画作数字图及公有领域标记",
+      "https://commons.wikimedia.org/wiki/File:Aleksander_Gierymski_-_Jewish_woman_selling_oranges_-_Google_Art_Project.jpg"
+    ]
+  ],
+  "reference": "images/pl-warsaw-1880-gierymski-orange-seller-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "亚历山大·吉耶雷姆斯基《卖橙子的犹太女人》，华沙国家博物馆 MP 5526。图像来自 Google Art Project，经维基共享资源标注为公有领域，整图等比转换为 WebP，未裁切。"
+}

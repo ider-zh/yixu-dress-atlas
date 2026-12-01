@@ -1,0 +1,47 @@
+{
+  "id": "pl-piotrkow-1902-wedding-man-sukmana",
+  "title": "1902 年皮奥特尔库夫村婚礼上的男式长外套",
+  "date": 1902,
+  "yearRange": [
+    1902,
+    1902
+  ],
+  "when": "1902 年（婚礼照片断代）",
+  "era": "近现代",
+  "country": "波兰",
+  "region": "欧洲",
+  "polandPeriod": "瓜分时期",
+  "polandRegion": "东部",
+  "indexPlace": "今波兰 · 卢布林省皮奥特尔库夫村",
+  "place": "摄于卢布林附近的皮奥特尔库夫村（Piotrków，属克日乔努夫历史教区），为婚礼合影。",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片，雅努什·希维日《克日乔努夫服饰》第 8 页重刊",
+  "tags": [
+    "婚礼",
+    "乡村服饰",
+    "长外套",
+    "帽",
+    "靴"
+  ],
+  "short": "取婚礼照最左侧站立的留须男子。他戴有浅色帽带的平顶宽檐帽，穿下摆低于膝盖的深色长外套。浅色横带束在腰间，肩前有一直延伸至腰际的竖向条饰，下配深色靴。",
+  "background": "波兰民族志学会出版的《波兰民间服饰图谱》重刊了这张村婚礼合影。克日乔努夫地区服饰的研究记载了长外套（sukmana）和筒靴，合影中也有人穿短外套与斜绶带。",
+  "caveat": "人物姓名与婚礼中的职责未详。复原按旧照片的明暗呈现，帽带和腰带原色、纤维、门襟结构与背面为推定。竖向条饰究竟缝在衣上还是独立佩戴，照片无法辨明。",
+  "sources": [
+    [
+      "雅努什·希维日（Janusz Świeży） · 《克日乔努夫服饰》，第 8 页",
+      "https://zbiory.etnologia.uw.edu.pl/items/show/9601"
+    ],
+    [
+      "维基共享资源 · 1902 年皮奥特尔库夫村婚礼照片扫描件",
+      "https://commons.wikimedia.org/wiki/File:Wesele_we_wsi_Piotrk%C3%B3w_(par._Krzczon%C3%B3w)_1902_r.png"
+    ],
+    [
+      "Pracownia Etnograficzna · 克日乔努夫服饰与男性着装研究",
+      "https://etnograficzna.pl/stroje-ludowe-stroj-krzczonowski/"
+    ]
+  ],
+  "reference": null
+}
