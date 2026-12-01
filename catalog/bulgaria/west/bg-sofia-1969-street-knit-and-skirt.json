@@ -1,0 +1,52 @@
+{
+  "id": "bg-sofia-1969-street-knit-and-skirt",
+  "title": "1969 年索菲亚街头的浅色针织衫与深色短裙",
+  "date": 1969,
+  "yearRange": [
+    1969,
+    1969
+  ],
+  "when": "1969 年 9 月（波兰数字档案馆摄影记录）",
+  "era": "近现代",
+  "country": "保加利亚",
+  "region": "欧洲",
+  "bulgariaPeriod": "人民共和国时期",
+  "bulgariaRegion": "索菲亚与西部",
+  "indexPlace": "保加利亚 · 索菲亚",
+  "place": "照片摄于索菲亚市中心的 Детмаг 商店附近。为穿用地点，制作来源未详。",
+  "group": [
+    "女性",
+    "男性",
+    "成人"
+  ],
+  "evidenceType": "有日期与地点的档案街景照片 · 格拉日娜·鲁托夫斯卡摄",
+  "material": "黑白影像可辨深色裙装和浅色上衣、长裤。该上衣外观似针织，照片无法确定织法、纤维与原色。",
+  "tags": [
+    "索菲亚",
+    "日常服",
+    "短裙",
+    "便装",
+    "街头摄影"
+  ],
+  "short": "取前景左侧长辫女子和中央正在跨越斑马线的男子。她穿浅领深上装、膝上深裙和低口平鞋；他穿浅色长袖上装、浅色长裤和深鞋。",
+  "background": "格拉日娜·鲁托夫斯卡（Grażyna Rutowska）在索菲亚拍摄的档案街景记录了两种同时出现的城市便装。",
+  "caveat": "两位穿者的身份、确切年龄和正面穿搭无法确定。图中保留背面视角，动作、人物间距和背景重新构图。",
+  "sources": [
+    [
+      "波兰国家数字档案馆 · 鲁托夫斯卡摄影档案，单元 5927459",
+      "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5927459"
+    ],
+    [
+      "维基共享资源 ·《1969 年索菲亚的行人》照片、坐标和使用条件",
+      "https://commons.wikimedia.org/wiki/File:Pedestrians_in_Sofia_1969.jpg"
+    ],
+    [
+      "波兰国家数字档案馆 · 数字档案再利用说明",
+      "https://www.szukajwarchiwach.gov.pl/ponowne-wykorzystanie"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/bg-sofia-1969-street-knit-and-skirt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "格拉日娜·鲁托夫斯卡摄，波兰国家数字档案馆藏，馆方权利允许自由再利用。保留原画幅，缩小并转码为 WebP。"
+}
