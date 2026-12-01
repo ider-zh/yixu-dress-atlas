@@ -1,0 +1,43 @@
+{
+  "id": "hu-lesencetomaj-child-disc-brooch",
+  "title": "莱申采托迈第 80 号儿童墓的圆形青铜衣扣",
+  "date": 775,
+  "yearRange": [
+    730,
+    810
+  ],
+  "when": "约公元 8 世纪至 9 世纪初（第 80 号儿童墓，墓地较晚阶段）",
+  "hungaryPeriod": "民族迁徙与征服时期",
+  "hungaryRegion": "多瑙河西部",
+  "indexPlace": "匈牙利 · 维斯普雷姆州 · 莱申采托迈",
+  "place": "莱申采托迈—皮罗什凯赖斯特（Lesencetomaj-Piroskereszt）凯斯特海伊文化墓地，第 80 号墓出土地。",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "儿童墓出土衣扣 · S. Perémi Ágota 发掘报告，图 2:1",
+  "material": "青铜前片和背片；同墓有项链珠、青铜手环与耳饰",
+  "tags": [
+    "衣扣",
+    "圆形衣扣",
+    "青铜",
+    "儿童服饰"
+  ],
+  "short": "圆片直径约 3.7 厘米，中央呈半球凸起，向边缘发散细线，外圈有小珠点。出土时衣扣位于下颌下方的串珠之间，背面有针的痕迹。",
+  "background": "此墓地位于巴拉顿湖西部一带，记录了凯斯特海伊文化中多种身体装饰及衣着配件。该墓还随葬篮形坠耳饰和瓜子形串珠项链，组合支持将圆片用作衣扣。",
+  "caveat": "衣扣面板近乎全毁，发表图 2:1 的纹样取自修复前描图。发掘报告仅将墓主识别为儿童，年龄与性别未详。复原图中的衣着、珠色与衣扣原来的固定方式是示意。",
+  "sources": [
+    [
+      "S. Perémi Ágota · 莱申采托迈墓地圆形衣扣报告，109 页及图 2:1",
+      "https://archeodatabase.hnm.hu/sites/default/files/rkm/2018-04/RKM_1998_0.pdf#page=109"
+    ],
+    [
+      "匈牙利考古数据库 · 衣扣图版，图 2:1 为第 80 号墓",
+      "https://archeodatabase.hnm.hu/sites/default/files/rkm/2018-04/RKM_1998_0.pdf#page=121"
+    ]
+  ],
+  "country": "匈牙利",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "reference": null
+}

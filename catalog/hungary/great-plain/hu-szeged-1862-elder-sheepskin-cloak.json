@@ -1,0 +1,44 @@
+{
+  "id": "hu-szeged-1862-elder-sheepskin-cloak",
+  "title": "1862 年塞格德合照中年长农民的镶毛皮披衣",
+  "date": 1862,
+  "yearRange": [
+    1862,
+    1862
+  ],
+  "when": "1862 年（摄影计划及地方报刊记载）",
+  "era": "近现代",
+  "country": "匈牙利",
+  "region": "欧洲",
+  "hungaryPeriod": "哈布斯堡君主国",
+  "hungaryRegion": "大平原",
+  "indexPlace": "匈牙利 · 塞格德",
+  "place": "拍摄与采集地点为今匈牙利南部塞格德（Szeged），历史上的琼格拉德县。",
+  "group": [
+    "男性",
+    "年长者",
+    "农民"
+  ],
+  "evidenceType": "历史手工着色照片 · 亚诺什·蒂耶杰《塞格德农民》",
+  "tags": [
+    "披衣",
+    "皮毛镶边",
+    "皮靴",
+    "历史照片"
+  ],
+  "short": "七人合照的中间坐位上，一名戴矮黑帽的男子将长披衣覆在双肩。披衣下沿及开口带有长毛状饰边，露出内里的深色排扣衣、窄裤和深色高靴。",
+  "background": "蒂耶杰为 1862 年伦敦国际博览会拍摄各地服饰。塞格德报道援引当时报纸，指出当地选出的七人包含一名年长男子。合照中的正中央坐者较年长，粗厚披衣与其他男子的短衣和白色宽腿裤形成可辨的轮廓差异。",
+  "caveat": "中央坐者与报载年长男子的对应关系据年龄外观判断，具体年龄和姓名未能确认。原照为手工着色，染色、毛皮种类和披衣内层无法由此精确复原。",
+  "sources": [
+    [
+      "Szeged.hu · 塞格德农民照片、拍摄时间及报刊所记七人构成",
+      "https://szeged.hu/cikk/igy-oltozkodtek-a-szegedi-parasztok-1862-ben-szegedi-foto-is-szerepel-az-elveszettnek-hitt-tiedge-janos-fenykepek-kozott"
+    ],
+    [
+      "布达佩斯民族志博物馆 · Hungary in Colour，1862 年摄影系列及展览背景",
+      "https://www.neprajz.hu/en/kiallitasok/idoszaki/2025/hungary-in-colour.-hidden-photographs-from-1862.html"
+    ]
+  ],
+  "reference": null,
+  "evidence": true
+}

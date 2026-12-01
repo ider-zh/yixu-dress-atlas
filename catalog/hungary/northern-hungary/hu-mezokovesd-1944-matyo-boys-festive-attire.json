@@ -1,0 +1,49 @@
+{
+  "id": "hu-mezokovesd-1944-matyo-boys-festive-attire",
+  "title": "1944 年迈泽克韦什德男童的马乔盛装",
+  "date": 1944,
+  "yearRange": [
+    1944,
+    1944
+  ],
+  "when": "1944 年（档案照片断代）",
+  "country": "匈牙利",
+  "region": "欧洲",
+  "hungaryPeriod": "两次大战之间与二战",
+  "hungaryRegion": "北部",
+  "indexPlace": "匈牙利 · 北部 · 迈泽克韦什德",
+  "place": "照片拍于博尔绍德-奥包乌伊-曾普伦州迈泽克韦什德（Mezőkövesd）。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "马乔",
+    "儿童服饰",
+    "刺绣",
+    "节庆服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "档案黑白合照 · Fortepan 100428",
+  "short": "合照前排从画面左侧数第三名男童戴多道横饰带的高圆帽。浅色宽袖衬衣的袖端有密纹，外搭深色马甲，腿前铺着密纹深色饰布。",
+  "background": "耶稣会档案馆捐赠的合照记录了这组身着马乔地方服饰的男孩。联合国教科文组织指出，附近马乔社区的传统衣饰常以平针绣花卉装饰，并在庆典和舞蹈活动中穿用。档案未注明本次拍摄所对应的具体活动。",
+  "caveat": "黑白照片只能核实明暗、轮廓、花纹分布及衣物层次。复原中的绣线颜色、纹样细部和受坐姿遮挡的衣物结构为推定。",
+  "sources": [
+    [
+      "Fortepan · 档案影像 100428，捐赠者 Jezsuita Levéltár",
+      "https://fortepan.hu/hu/photos/?id=100428"
+    ],
+    [
+      "联合国教科文组织 · 马乔地方刺绣与服饰的传统",
+      "https://ich.unesco.org/en/RL/folk-art-of-the-maty-embroidery-of-a-traditional-community-00633"
+    ],
+    [
+      "Fortepan · 署名与 CC BY-SA 3.0 授权",
+      "https://fortepan.hu/en/about-us/"
+    ]
+  ],
+  "reference": "images/hu-mezokovesd-1944-matyo-boys-festive-attire-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "FORTEPAN / Jezsuita Levéltár，档案号 100428，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。按原图比例转为 WebP，未裁切。"
+}

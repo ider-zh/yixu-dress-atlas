@@ -1,0 +1,27 @@
+{
+  "id": "hu-esterhazy-late-1500s-child-mente",
+  "title": "16 世纪后半叶埃斯特哈齐家藏男童织锦外套",
+  "date": 1575,
+  "yearRange": [1550, 1600],
+  "when": "16 世纪后半叶，馆方倾向世纪末",
+  "era": "工业革命前",
+  "country": "匈牙利",
+  "region": "欧洲",
+  "hungaryPeriod": "奥斯曼与哈布斯堡时期",
+  "hungaryRegion": "地点未详",
+  "indexPlace": "匈牙利 · 地点未详",
+  "place": "馆方在制作地栏列匈牙利，以及可能的布尔萨或伊斯坦布尔。家族藏衣原穿用地未详。",
+  "group": ["男性", "儿童"],
+  "evidence": true,
+  "evidenceType": "传世成衣 · 匈牙利应用艺术博物馆 64.40.1",
+  "material": "织锦丝料，织入镀金银线和银线",
+  "tags": ["儿童服饰", "织锦", "外衣", "贵族服饰"],
+  "short": "这件约 64 厘米长的门泰外套有宽翻领，髋部拼入加宽衣片。装饰性长管袖垂到衣摆，手臂从肩侧开口穿出。椭圆花框中织有石竹、玫瑰、郁金香与莲花纹。",
+  "background": "门泰（mente）是当时匈牙利贵族常罩在多尔曼上衣外的服装。馆方据尺度推测此件供约十岁男童穿着，并从领口接缝和花纹偏向判断它可能由奥斯曼丝料成衣改裁。",
+  "caveat": "约十岁的年龄为馆方估计，原穿者未明。馆方依据织料年代，排除了旧传埃斯泰尔戈姆总主教米克洛什·奥拉赫在童年穿过它的说法。复原的内层衣物、裤靴与用色细部为推定。",
+  "sources": [
+    ["匈牙利应用艺术博物馆 · 男童 mente，64.40.1", "https://collections.imm.hu/gyujtemeny/child-s-mente-overcoat-so-called-miklos-olah-mente/1059"],
+    ["匈牙利应用艺术博物馆 · 馆藏图录 PDF", "https://collections.imm.hu/pdfexport/1059-child-s-mente-overcoat-#page=1"]
+  ],
+  "reference": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "hu-szekesfehervar-coronation-mantle",
+  "title": "塞克什白堡匈牙利加冕披衣的金线刺绣",
+  "date": 1290,
+  "yearRange": [
+    1290,
+    1290
+  ],
+  "when": "约公元 1290 年的加冕传统（披衣主体原为公元 1031 年祭披）",
+  "hungaryPeriod": "匈牙利王国",
+  "hungaryRegion": "多瑙河西部",
+  "indexPlace": "匈牙利 · 费耶尔州 · 塞克什白堡",
+  "place": "现存主件前身捐献给塞克什白堡（Székesfehérvár）圣母教堂，当地也是安德烈三世加冕地。现藏布达佩斯。",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "传世加冕礼服 · 匈牙利国家博物馆，加冕披衣",
+  "material": "玫瑰花式纹样的拜占庭丝织物，金线刺绣；后配的领片有刺绣和缀珠",
+  "tags": [
+    "加冕礼服",
+    "披衣",
+    "金线刺绣",
+    "丝绸"
+  ],
+  "short": "半圆形无袖披衣从肩部垂下，背面以 Y 形十字为中心，交叉两翼有天使像，纵向排列两组基督像。先知、宗徒和殉道者分层排列于拱廊或圆框中。",
+  "background": "刺绣铭文注明，伊什特万一世及吉塞拉于 1031 年向塞克什白堡圣母教堂赠献这件钟形祭披。博物馆认为主件约在 12、13 世纪之交被裁改为开襟披衣并加配衣领；安德烈三世加冕的记述是馆方给出的早期使用线索。",
+  "caveat": "复原着重表现后期披衣的刺绣背面与下垂方式。人物为示范，里层衫、鞋和织线在使用时的色泽未据实物确定；纹样的细小笔画在图中有所简化。1031 年时礼服仍是闭合的祭披形制。",
+  "sources": [
+    [
+      "匈牙利国家博物馆 · 加冕披衣的主件原图、题铭与形制改动",
+      "https://mnm.hu/en/exhibitions/coronation-mantle-currently-closed-visitors"
+    ],
+    [
+      "莱顿纺织研究中心 · 加冕披衣及历史使用",
+      "https://trc-leiden.nl/trc-needles/individual-textiles-and-textile-types/secular-ceremonies-and-rituals/hungarian-coronation-mantle"
+    ],
+    [
+      "Historický časopis · 安德烈三世的塞克什白堡加冕地点",
+      "https://www.historickycasopis.sk/pdf/HCsupplement2008.pdf#page=6"
+    ]
+  ],
+  "country": "匈牙利",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "reference": null
+}

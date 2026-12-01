@@ -865,3 +865,71 @@ test("Austria's published catalog represents all nine periods and age filters", 
   const portrait = load("?view=time&country=奥地利&austriaRegion=维也纳&period=哈布斯堡君主国#at-vienna-1770-maria-theresa-mourning");
   assert.equal(portrait.node("#detail").open, true);
 });
+
+test("Hungary's nine-stop chronology supports empty periods and combines region, period and population", () => {
+  const emptyHungary = `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "匈牙利") catalog.splice(index, 1);
+    }
+  `;
+  const empty = load("?view=time&country=匈牙利", emptyHungary);
+  assert.equal(empty.node("#heading").textContent, "匈牙利服饰时间线");
+  assert.equal(empty.node("#country").value, "匈牙利");
+  assert.equal(empty.node("#period-note").hidden, false);
+  assert.equal(empty.node("#hungary-region-filter").hidden, true);
+  const stops = empty.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(button => button.dataset.period), [
+    "史前时代", "罗马时期", "民族迁徙与征服时期", "匈牙利王国", "奥斯曼与哈布斯堡时期",
+    "哈布斯堡君主国", "奥匈帝国", "两次大战之间与二战", "战后至今",
+  ]);
+  assert(stops.every(button => button.disabled));
+
+  const example = load("?view=time&country=匈牙利&hungaryRegion=大平原&period=匈牙利王国&who=儿童", emptyHungary + `
+    const hungaryFixture = {country: "匈牙利", region: "欧洲", title: "测试条目", tags: []};
+    catalog.push(
+      {...hungaryFixture, id: "plain-child", date: 1200, hungaryRegion: "大平原",
+        hungaryPeriod: "匈牙利王国", group: ["儿童"]},
+      {...hungaryFixture, id: "plain-adult", date: 1200, hungaryRegion: "大平原",
+        hungaryPeriod: "匈牙利王国", group: ["男性"]},
+      {...hungaryFixture, id: "plain-later-child", date: 1800, hungaryRegion: "大平原",
+        hungaryPeriod: "哈布斯堡君主国", group: ["儿童"]},
+      {...hungaryFixture, id: "northern-child", date: 1930, hungaryRegion: "北部",
+        hungaryPeriod: "两次大战之间与二战", group: ["儿童"]}
+    );
+  `);
+  assert.equal(example.node("#hungary-region-filter").hidden, false);
+  assert.equal(example.node("#hungary-region").value, "大平原");
+  assert.equal(example.node("#period-jump").value, "匈牙利王国");
+  assert.equal(example.evaluate("getItems().map(item => item.id).join()"), "plain-child");
+
+  example.node("#hungary-region").onchange({target: {value: "北部"}});
+  assert.equal(example.writtenUrl().searchParams.get("hungaryRegion"), "北部");
+  assert.equal(example.writtenUrl().searchParams.has("period"), false);
+  assert.equal(example.evaluate("getItems().map(item => item.id).join()"), "northern-child");
+  example.evaluate('setCountry("奥地利")');
+  assert.equal(example.node("#hungary-region-filter").hidden, true);
+  assert.equal(example.writtenUrl().searchParams.has("hungaryRegion"), false);
+
+  const actual = load("?view=time&country=匈牙利");
+  assert(actual.evaluate(`getItems().every(item => hungaryRegionsOrder.includes(item.hungaryRegion) &&
+    historicalStageRange("匈牙利", item.hungaryPeriod))`));
+});
+
+test("Hungary's catalog covers nine periods, four regions and multiple generations", () => {
+  const atlas = load("?view=time&country=匈牙利");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.hungaryPeriod)).size, 9);
+  for (const region of ["布达佩斯及中部", "多瑙河西部", "北部", "大平原"]) {
+    atlas.node("#hungary-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0);
+    assert(filtered.every(item => item.hungaryRegion === region));
+  }
+  for (const group of ["女性", "男性", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/hu-esterhazy-mid-1600s-coral-velvet-ensemble.webp");
+  const spinner = load("?view=time&country=匈牙利&hungaryRegion=北部&period=战后至今&who=年长者#hu-gagy-bator-1951-elder-spinner-apron");
+  assert.equal(spinner.node("#detail").open, true);
+});

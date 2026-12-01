@@ -1,0 +1,44 @@
+{
+  "id": "hu-aquincum-antonine-girl-tunic-and-mantle",
+  "title": "阿昆库姆安敦尼时期墓碑上女孩的长衣与披衣",
+  "date": 165,
+  "yearRange": [
+    138,
+    192
+  ],
+  "when": "约公元 2 世纪中后期（据女主人公发式归为安敦尼时期）",
+  "hungaryPeriod": "罗马时期",
+  "hungaryRegion": "布达佩斯及中部",
+  "indexPlace": "匈牙利 · 布达佩斯第三区 · 阿昆库姆",
+  "place": "墓碑出土于今布达佩斯第三区，古属下潘诺尼亚的阿昆库姆（Aquincum）。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "evidenceType": "石灰岩家庭肖像墓碑 · 匈牙利国家博物馆 269.1875，Ubi Erat Lupa 2879",
+  "material": "墓碑为石灰岩；衣料未有实物可核对",
+  "tags": [
+    "古罗马",
+    "儿童服饰",
+    "披衣",
+    "墓碑浮雕"
+  ],
+  "short": "浮雕前排中央的女孩右手持一枚果实，身穿长衣，肩部搭有披衣。长衣与披衣的轮廓在成人之间仍可辨认。",
+  "background": "地方居民与来自帝国其他地区的居民都参与了罗马潘诺尼亚的立碑传统。阿昆库姆家庭墓碑保存了女孩、女子、男子穿着层次并列的例子。复原只取前排这名女孩。",
+  "caveat": "安敦尼时期的归属主要依据浮雕上成年女子的发式，未记女孩的姓名或确切年龄。墓碑保留半身，复原图由此推定布色、材质、衣摆、下装和鞋履。",
+  "sources": [
+    [
+      "Ubi Erat Lupa · 2879，布达佩斯馆藏墓碑及图像说明",
+      "https://lupa.at/2879"
+    ],
+    [
+      "Szu、Oka 与 Madarassy · 阿昆库姆墓碑与罗马及凯尔特服饰复原研究",
+      "https://af.exarc.net/sites/default/files/exarc-eurorea_4_2007-reconstructing_the_roman_and_celtic_dress_of_aquincum.pdf"
+    ]
+  ],
+  "country": "匈牙利",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "reference": null
+}
