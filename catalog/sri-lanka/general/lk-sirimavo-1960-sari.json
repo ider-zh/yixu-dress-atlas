@@ -1,0 +1,41 @@
+{
+  "id": "lk-sirimavo-1960-sari",
+  "title": "西丽玛沃·班达拉奈克的浅色斜披纱丽",
+  "country": "斯里兰卡",
+  "region": "南亚、西亚与高加索",
+  "sriLankaRegion": "地点未详",
+  "sriLankaPeriod": "锡兰自治领",
+  "date": 1960,
+  "yearRange": [
+    1960,
+    1960
+  ],
+  "when": "1960 年 7 月 21 日（档案所列制作或刊发日）",
+  "indexPlace": "斯里兰卡 · 具体拍摄地点未详",
+  "place": "美国合众国际社照片题注为锡兰首相肖像，未单列拍摄地。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "新闻档案照片",
+  "material": "单色照片所示浅色纱丽及短袖内衫，材质与原色未详",
+  "tags": [
+    "新闻档案照片"
+  ],
+  "short": "坐姿上身着浅色纱丽，披片斜过前胸搭在一肩，里面露出接近同明度的短袖衣。",
+  "background": "1960 年合众国际社照片收录于美国国会图书馆报刊照相档案。所摄为锡兰首相西丽玛沃·班达拉奈克。",
+  "caveat": "照片只显示腰部以上。复原保持其裁幅，移去桌面文件，衣料、披布固定与原色无法鉴定。",
+  "sources": [
+    [
+      "美国国会图书馆 · UPI 照片，99405164",
+      "https://www.loc.gov/pictures/item/99405164/"
+    ],
+    [
+      "斯里兰卡国家图书馆 · 首相任命公告",
+      "https://diglib.natlib.lk/bitstream/handle/123456789/44292/052_1960-JULY-AUGUST_12161_I-SEC-I_EX_E.pdf?isAllowed=y&sequence=2#page=1"
+    ]
+  ],
+  "reference": null
+}

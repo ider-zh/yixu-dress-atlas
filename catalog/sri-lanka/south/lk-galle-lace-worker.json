@@ -1,0 +1,40 @@
+{
+  "id": "lk-galle-lace-worker",
+  "title": "加勒蕾丝工人合影中女子的浅色长袖上衣",
+  "country": "斯里兰卡",
+  "region": "南亚、西亚与高加索",
+  "sriLankaRegion": "南部海岸",
+  "sriLankaPeriod": "英属锡兰时期",
+  "date": 1885,
+  "yearRange": [
+    1862,
+    1903
+  ],
+  "when": "约 1862–1903 年（馆藏断代）",
+  "indexPlace": "斯里兰卡 · 加勒",
+  "place": "荷兰国立博物馆所藏印相的背题为加勒蕾丝工人。",
+  "group": [
+    "女性",
+    "成人",
+    "日常"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "单色照片中的浅色织物，纤维和原色未知",
+  "tags": [
+    "历史档案照片"
+  ],
+  "short": "前景左侧女子坐在工作垫边，穿领口较开阔的浅色长袖上衣，腿前叠覆浅布。右侧另一位女子的上衣下缘轮廓不同。",
+  "background": "荷兰国立博物馆 RP-F-F80083 把这幅照片归于 Skeen & Co.，并登记为三名加勒年轻女性制作蕾丝。",
+  "caveat": "复原取照片左前方的女子。镜头未完整显示她的下装，腿上布层与缝线按可见轮廓示意。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 三名加勒蕾丝工人，RP-F-F80083",
+      "https://www.rijksmuseum.nl/en/collection/object/Three-young-women-waving-lace-in-Galle-Sri-Lanka--7794b1a2a543476fedf8da0cd088bbf7"
+    ]
+  ],
+  "reference": "images/lk-galle-lace-worker-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "荷兰国立博物馆 RP-F-F80083，公有领域数字图，整幅缩放并转为 WebP。"
+}

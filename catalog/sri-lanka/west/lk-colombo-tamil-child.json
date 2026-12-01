@@ -1,0 +1,38 @@
+{
+  "id": "lk-colombo-tamil-child",
+  "title": "科伦坡泰米尔儿童的斜肩长布与多层首饰",
+  "country": "斯里兰卡",
+  "region": "南亚、西亚与高加索",
+  "sriLankaRegion": "西部与西北海岸",
+  "sriLankaPeriod": "英属锡兰时期",
+  "date": 1895,
+  "yearRange": [
+    1890,
+    1899
+  ],
+  "when": "19 世纪 90 年代（馆藏断代）",
+  "indexPlace": "斯里兰卡 · 科伦坡",
+  "place": "新西兰国立博物馆将相片拍摄地登记为科伦坡。",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "单色相片所示花纹织物和首饰，成分和颜色未鉴定",
+  "tags": [
+    "历史档案照片"
+  ],
+  "short": "儿童穿合体短袖衫，花纹长布自腰间斜上肩头，其边缘有多道纹带。颈前佩层叠饰件，双臂及腕部有环饰。",
+  "background": "新西兰国立博物馆藏 O.021120，馆方登记为泰米尔儿童肖像。照片中儿童立在椅子上。",
+  "caveat": "穿者性别和具体年龄未载。复原移去椅子，按相片明暗表现织物和饰件，实际颜色及金属成分未知。",
+  "sources": [
+    [
+      "新西兰国立博物馆 Te Papa · Tamil child，O.021120",
+      "https://collections.tepapa.govt.nz/object/441523"
+    ]
+  ],
+  "reference": "images/lk-colombo-tamil-child-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "新西兰国立博物馆 Te Papa，O.021120（无已知版权限制），整幅缩放并转为 WebP。"
+}

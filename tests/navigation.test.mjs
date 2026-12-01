@@ -1924,3 +1924,26 @@ test("Tunisia exposes eight periods and the regional and population filters on d
   assert.equal(child.node("#tunisia-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("tunisiaRegion"), false);
 });
+
+test("Sri Lanka shows seven periods and combines region, age and detail filters", () => {
+  const atlas = load("?view=time&country=斯里兰卡");
+  assert.equal(atlas.node("#heading").textContent, "斯里兰卡服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.sriLankaRegion)).size, 7);
+  for (const population of ["男性", "女性", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(population)), population);
+  }
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "斯里兰卡", sriLankaRegion: "西部与西北海岸",
+    period: "英属锡兰时期", who: "儿童",
+  }) + "#lk-colombo-tamil-child");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#sri-lanka-region").value, "西部与西北海岸");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["lk-colombo-tamil-child"]);
+  child.evaluate('setCountry("突尼斯")');
+  assert.equal(child.node("#sri-lanka-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("sriLankaRegion"), false);
+});
