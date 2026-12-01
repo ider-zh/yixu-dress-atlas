@@ -1,0 +1,29 @@
+{
+  "id": "ch-schwyz-c1905-jungferntracht",
+  "title": "约 1905 年施维茨未婚女子礼服的高冠与花纹围裙",
+  "date": 1905,
+  "yearRange": [1905, 1905],
+  "when": "约 1905 年（馆藏照片断代）",
+  "era": "近现代",
+  "country": "瑞士",
+  "region": "欧洲",
+  "swissPeriod": "联邦国家与工业化",
+  "swissRegion": "中部",
+  "indexPlace": "瑞士 · 施维茨州",
+  "place": "馆方将画面服饰和地点著录为施维茨州，未注明具体的照相馆。",
+  "group": ["女性"],
+  "evidence": true,
+  "evidenceType": "黑白全身照 · 瑞士国家图书馆 EAD-WEHR-38-B",
+  "material": "照片可见网状头饰、花纹织物和格纹下摆，具体纤维未详",
+  "tags": ["未婚女子礼服", "头饰", "围裙", "施维茨", "黑白照片"],
+  "short": "深色长袖上衣胸前露出浅色饰边，系长花纹围裙，裙脚留出一条深格纹。较高的椭圆形头饰以细密网纹构成，照片中女子手执合拢的伞。",
+  "background": "瑞士国家图书馆将这张全身照中的穿着著录为施维茨未婚女子服饰（Jungferntracht）。婚姻身份是当地服装样式的类别，照片没有记录模特的出生年份。",
+  "caveat": "复原沿用黑白照片所见轮廓和深浅关系，色彩、头饰材料与发间固定方法未详。图中省去合拢的伞。",
+  "sources": [
+    ["瑞士国家图书馆 · 施维茨州未婚女子服饰全身照，EAD-WEHR-38-B", "https://www.helveticarchives.ch/detail.aspx?id=1652258"],
+    ["瑞士国家图书馆／维基共享资源 · 藏品扫描与公有领域声明", "https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-38-B.tif"]
+  ],
+  "reference": "images/ch-schwyz-c1905-jungferntracht-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "瑞士国家图书馆 Photoglob–Wehrli 馆藏 EAD-WEHR-38-B，馆方标注公有领域。取原件正面整图，按原比例转为 WebP。"
+}
