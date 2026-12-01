@@ -1,0 +1,48 @@
+{
+  "id": "ie-dublin-c1740-robert-clayton-rochet-chimere",
+  "title": "约 1740 年罗伯特·克莱顿主教的束袖白袍与黑色罩袍",
+  "date": 1740,
+  "yearRange": [
+    1740,
+    1740
+  ],
+  "when": "约 1740 年（馆方断代）",
+  "irelandPeriod": "都铎征服、移民殖垦与王国",
+  "irelandRegion": "伦斯特",
+  "indexPlace": "今爱尔兰 · 都柏林（人物住所）",
+  "place": "以爱尔兰国家美术馆所述画中夫妇在都柏林圣斯蒂芬绿地的住宅归档。馆藏资料未注明肖像的确切作画地点。",
+  "group": [
+    "男性",
+    "成人",
+    "教士"
+  ],
+  "evidenceType": "双人布面油画 · 爱尔兰国家美术馆 NGI.4370",
+  "material": "画中白袍与黑色罩袍纤维未核实。",
+  "tags": [
+    "教士礼服",
+    "白袍",
+    "领片",
+    "黑色罩袍",
+    "都柏林"
+  ],
+  "short": "取左侧的克莱顿主教。白色束袖袍（rochet）的袖量很大，腕部收拢；无袖黑色罩袍前身敞开，颈下垂着并列的两片矩形白色领布。",
+  "background": "詹姆斯·莱瑟姆绘制克莱顿夫妇肖像。人物的生年、住所及身份见爱尔兰国家美术馆馆藏说明。画中服装为主教身份装束。",
+  "caveat": "复原限于原画可见的坐姿及衣长，保留白袍、黑罩袍与领片的明暗关系。布料光泽、缝线和未显露的层次为推定。",
+  "sources": [
+    [
+      "爱尔兰国家美术馆 · 克莱顿夫妇肖像，NGI.4370",
+      "https://onlinecollection.nationalgallery.ie/objects/8527/double-portrait-of-bishop-robert-clayton-16951758-and-his"
+    ],
+    [
+      "维基共享资源 · 原肖像扫描与公有领域声明",
+      "https://commons.wikimedia.org/wiki/File:Robert_and_Katherine_Clayton.jpg"
+    ]
+  ],
+  "country": "爱尔兰",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "reference": "images/ie-dublin-c1740-robert-clayton-rochet-chimere-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "詹姆斯·莱瑟姆《罗伯特·克莱顿主教与凯瑟琳》，约 1740 年，爱尔兰国家美术馆 NGI.4370。维基共享资源标明公有领域，保留双人原画幅并缩放转码为 WebP。"
+}
