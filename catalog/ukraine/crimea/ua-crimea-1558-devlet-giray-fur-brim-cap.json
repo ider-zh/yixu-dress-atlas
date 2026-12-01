@@ -1,0 +1,50 @@
+{
+  "country": "乌克兰",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "ua-crimea-1558-devlet-giray-fur-brim-cap",
+  "title": "1558 年奥斯曼细密画所绘克里米亚汗戴夫莱特·格莱的高帽与长袍",
+  "date": 1558,
+  "yearRange": [
+    1558,
+    1558
+  ],
+  "when": "1558 年（手稿绘制）；描绘 1551 年觐见",
+  "ukrainePeriod": "立陶宛、波兰与克里米亚汗国",
+  "ukraineRegion": "克里米亚",
+  "indexPlace": "克里米亚汗国（人物关联） · 伊斯坦布尔（画中地点）",
+  "place": "画面为伊斯坦布尔托普卡帕宫觐见场景。按戴夫莱特·格莱所统治的克里米亚汗国索引。",
+  "group": [
+    "男性",
+    "统治者"
+  ],
+  "evidenceType": "奥斯曼细密画 · 托普卡帕宫藏《苏莱曼书》H.1517，519r",
+  "material": "纸本水彩。研究者依据图像提出袍服可能为丝织物，帽沿可能用毛皮。",
+  "tags": [
+    "克里米亚汗国",
+    "长袍",
+    "毛边高帽",
+    "奥斯曼细密画"
+  ],
+  "short": "取座前俯身的戴夫莱特·格莱。细长高帽为浅色，基部深色毛边向一侧斜升。深色长袍布面遍布金色小枝状纹，胸前露出少量深蓝内层。",
+  "background": "这幅《苏莱曼书》细密画记录奥斯曼宫廷如何呈现克里米亚汗的觐见服饰。服饰研究提出画中的双层丝质袍服或为苏丹所赠。",
+  "caveat": "画中人物取自一次奥斯曼宫廷礼仪，袍服装饰、画面比例和色彩有表现程式。纹样的织法、背面、下肢遮挡部分与复原手势属推定。",
+  "sources": [
+    [
+      "米马尔锡南美术大学 · H.1517 第 519 叶正面，图 12",
+      "https://acikerisim.msgsu.edu.tr/xmlui/bitstream/handle/20.500.14124/6267/10220509.pdf?sequence=1#page=77"
+    ],
+    [
+      "《Стрій》服饰史研究 · 第 7 号，图 5b、T16-26",
+      "https://html.striy.org.ua/archive/7_2025/HC2-Tatar.html"
+    ],
+    [
+      "维基共享资源 · 1558 年手稿数字图及公有领域标记",
+      "https://commons.wikimedia.org/wiki/File:Devlet_I_Giray_and_Suleiman_I_in_1551.jpg"
+    ]
+  ],
+  "caption": "托普卡帕宫《苏莱曼书》H.1517，519r。数字图由维基共享资源标注为公有领域（PDM 1.0），按参考图画幅缩放并转为 WebP。",
+  "referenceKind": "证据参考图",
+  "reference": "images/ua-crimea-1558-devlet-giray-fur-brim-cap-reference.webp"
+}

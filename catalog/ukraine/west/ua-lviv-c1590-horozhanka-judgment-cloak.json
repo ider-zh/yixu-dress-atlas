@@ -1,0 +1,48 @@
+{
+  "country": "乌克兰",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "ua-lviv-c1590-horozhanka-judgment-cloak",
+  "title": "16 世纪末马拉霍罗然卡圣像的绿长袍与橙红披风",
+  "date": 1590,
+  "yearRange": [
+    1575,
+    1600
+  ],
+  "when": "16 世纪末（艺术史研究断代）",
+  "ukrainePeriod": "立陶宛、波兰与克里米亚汗国",
+  "ukraineRegion": "西部与喀尔巴阡",
+  "indexPlace": "乌克兰 · 利沃夫州马拉霍罗然卡村（圣像来源）",
+  "place": "圣像来自利沃夫州马拉霍罗然卡（Мала Горожанка），现归鲍里斯·沃兹尼茨基利沃夫国家美术馆收藏。该地点用于索引圣像，而画中人物为寓意形象。",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "蛋彩木板圣像 · 利沃夫国家美术馆 Ж-4284",
+  "material": "木板蛋彩。衣物纤维不详。",
+  "tags": [
+    "利沃夫",
+    "最后的审判",
+    "披风",
+    "长袍",
+    "尖帽"
+  ],
+  "short": "取右侧中部偏上的人群最右、站在前排的胡须男子。纵褶深绿长袍外披橙红色斗篷，颈前系结，头戴浅顶红边高帽。",
+  "background": "馆方记录这幅《最后的审判》圣像将不同群体置于叙事场面。服饰研究者将此队列中的这类人物解作鞑靼人，指出同时代圣像也有类似高帽。",
+  "caveat": "复原呈现利沃夫州画家笔下的服饰关系。群体认定是图像研究者的解释，衣料、扣法、细小饰线和颜料与实物的色差均未经证实。",
+  "sources": [
+    [
+      "利沃夫国家美术馆 · 《最后的审判》圣像 Ж-4284",
+      "https://collection-lvivgallery.org.ua/en/works/20-the-last-judgment"
+    ],
+    [
+      "《Стрій》服饰史研究 · 图 4г、T16-24",
+      "https://html.striy.org.ua/archive/7_2025/HC2-Tatar.html"
+    ],
+    [
+      "Andriy Lesiv · 15–17 世纪乌克兰《最后的审判》圣像研究",
+      "https://reference-global.com/download/article/10.2478/mik-2024-0001.pdf#page=11"
+    ]
+  ],
+  "reference": null
+}

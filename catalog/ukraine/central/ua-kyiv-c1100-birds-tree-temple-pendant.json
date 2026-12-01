@@ -1,0 +1,42 @@
+{
+  "country": "乌克兰",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "ua-kyiv-c1100-birds-tree-temple-pendant",
+  "title": "11–12 世纪基辅双鸟生命树掐丝珐琅鬓饰",
+  "date": 1100,
+  "yearRange": [
+    1001,
+    1200
+  ],
+  "when": "公元 11–12 世纪（大都会艺术博物馆断代）",
+  "ukrainePeriod": "罗斯诸公国",
+  "ukraineRegion": "基辅与第聂伯河中游",
+  "indexPlace": "乌克兰 · 基辅（制作地）",
+  "place": "大都会艺术博物馆将其制作地著录为基辅。条目不据此推断具体出土地点。",
+  "group": [
+    "贵族"
+  ],
+  "evidenceType": "传世佩饰 · 大都会艺术博物馆 17.190.700",
+  "material": "金、掐丝珐琅。含悬环高约 5.4 厘米，宽约 4.8 厘米。",
+  "tags": [
+    "基辅罗斯",
+    "鬓饰",
+    "双鸟",
+    "生命树",
+    "掐丝珐琅"
+  ],
+  "short": "这一对鬓饰中的单件有上端缺口和弧形细金悬环。正面两鸟相向，中间是生命树，反面为叶形与花结纹样。",
+  "background": "基辅罗斯上层服饰吸收拜占庭宫廷的审美，本地工匠以贵金属和珐琅制作类似佩饰。馆方认为这种鬓饰可能在面侧佩戴，男女皆有使用的可能。",
+  "caveat": "模特演示一种从头部织物将单枚饰物垂于面侧的方式。具体悬挂结构、同穿头巾、服装颜色及该件原主性别未经证实。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · 基辅双鸟生命树鬓饰 17.190.700",
+      "https://www.metmuseum.org/art/collection/search/464573"
+    ]
+  ],
+  "caption": "纽约大都会艺术博物馆 17.190.700，正面馆藏图，公开页标注 Public Domain。原图按比例缩放并转为 WebP。",
+  "referenceKind": "证据参考图",
+  "reference": "images/ua-kyiv-c1100-birds-tree-temple-pendant-reference.webp"
+}

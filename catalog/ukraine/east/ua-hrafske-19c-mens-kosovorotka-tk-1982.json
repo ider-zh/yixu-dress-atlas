@@ -1,0 +1,47 @@
+{
+  "id": "ua-hrafske-19c-mens-kosovorotka-tk-1982",
+  "title": "19 世纪赫拉夫斯凯村的红黑花枝绣男衬衫",
+  "date": 1850,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪（哈尔科夫历史博物馆断代）",
+  "era": "近现代",
+  "ukrainePeriod": "帝国统治与民族复兴",
+  "ukraineRegion": "东部与斯洛博达",
+  "indexPlace": "乌克兰 · 哈尔科夫州赫拉夫斯凯村",
+  "place": "馆方记载衬衣制作地为哈尔科夫地区赫拉夫斯凯村，曾由当时沃夫昌斯克区村民阿法纳西·涅姆琴科的家庭使用。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "evidenceType": "传世成衣 · 哈尔科夫历史博物馆 Тк-1982",
+  "material": "工制白棉布、棉线和纽扣；棉布经工制织造，成衣机缝，纹样手工十字绣。",
+  "tags": [
+    "斯洛博达",
+    "男式衬衫",
+    "十字绣",
+    "偏襟",
+    "哈尔科夫"
+  ],
+  "short": "白棉布衬衫立领偏襟，馆方记录五粒纽扣。领缘、胸前门襟与袖口有红黑花枝十字绣，腋下两侧的三角布片让衣身向下加宽。",
+  "background": "此件偏襟衬衫提供斯洛博达地区家庭实际使用的一件男装实物。哈尔科夫历史博物馆的地方刺绣项目同时公布了原物及花样。",
+  "caveat": "断代只到世纪，1850 年为排序中点。穿法及实物以外的深色裤装为复原呈现，未指定原穿者。",
+  "sources": [
+    [
+      "苏姆佐夫哈尔科夫历史博物馆 · 男衬衫 Тк-1982",
+      "https://museum.kh.ua/en/collection/tk-1982/"
+    ],
+    [
+      "馆方藏品照片许可 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "苏姆佐夫哈尔科夫历史博物馆，男衬衫 Тк-1982，馆方影像采用 CC BY 4.0。保留原照片画幅，缩放并转为 WebP。",
+  "country": "乌克兰",
+  "region": "欧洲",
+  "evidence": true,
+  "reference": "images/ua-hrafske-19c-mens-kosovorotka-tk-1982-reference.webp"
+}

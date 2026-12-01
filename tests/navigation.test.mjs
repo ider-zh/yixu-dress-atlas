@@ -1401,3 +1401,48 @@ test("The Philippines combines its regional, historical and age filters with dir
   assert.equal(elder.node("#philippines-region-filter").hidden, true);
   assert.equal(elder.writtenUrl().searchParams.has("philippinesRegion"), false);
 });
+
+test("Ukraine lists its seven stages even without catalog entries", () => {
+  const atlas = load("?view=time&country=乌克兰", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "乌克兰") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "乌克兰服饰时间线");
+  assert.equal(atlas.node("#ukraine-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前与古典时代", "罗斯诸公国", "立陶宛、波兰与克里米亚汗国", "哥萨克国家与诸政权",
+    "帝国统治与民族复兴", "革命、战间与苏维埃时期", "独立与当代",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("Ukraine combines its regions, chronology and ages with direct details", () => {
+  const atlas = load("?view=time&country=乌克兰");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.ukrainePeriod)).size, 7);
+  assert(atlas.evaluate(`getItems().every(item => ukraineRegionsOrder.includes(item.ukraineRegion)
+    && historicalStageRange("乌克兰", item.ukrainePeriod) && item.region === "欧洲")`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/ua-kyiv-1884-lesya-ukrainka-floral-wreath-and-beads.webp");
+  for (const region of ["基辅与第聂伯河中游", "西部与喀尔巴阡", "北部与波利西亚", "东部与斯洛博达", "南部与黑海沿岸", "克里米亚"]) {
+    atlas.node("#ukraine-region").onchange({target: {value: region}});
+    const records = atlas.evaluate("getItems()");
+    assert(records.length > 0, region);
+    assert(records.every(item => item.ukraineRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("ukraineRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const elder = load("?view=time&country=乌克兰&ukraineRegion=克里米亚&period=革命、战间与苏维埃时期&who=年长者#ua-crimea-1924-25-tatar-elder-fez-and-scarf");
+  assert.equal(elder.node("#detail").open, true);
+  assert.equal(elder.node("#ukraine-region").value, "克里米亚");
+  assert.equal(elder.node("#period-jump").value, "革命、战间与苏维埃时期");
+  assert(elder.evaluate(`getItems().every(item => item.group.includes("年长者"))`));
+  elder.evaluate('setCountry("菲律宾")');
+  assert.equal(elder.node("#ukraine-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("ukraineRegion"), false);
+});
