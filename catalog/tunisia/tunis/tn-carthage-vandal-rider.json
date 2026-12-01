@@ -1,0 +1,41 @@
+{
+  "id": "tn-carthage-vandal-rider",
+  "title": "迦太基汪达尔时期骑者的短衣与绑腿",
+  "country": "突尼斯",
+  "region": "北非",
+  "tunisiaRegion": "大突尼斯与东北海岸",
+  "tunisiaPeriod": "汪达尔与东罗马统治",
+  "date": 500,
+  "yearRange": [
+    450,
+    550
+  ],
+  "when": "约 5 世纪晚期至 6 世纪初",
+  "indexPlace": "突尼斯 · 迦太基博尔杰杰迪德",
+  "place": "博尔杰杰迪德（Bordj-Djedid），迦太基附近，地面马赛克出土地。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "晚期古代马赛克",
+  "tags": [
+    "晚期古代马赛克"
+  ],
+  "material": "镶嵌画所示披风、短衣、短裤和绑腿，原织品材质未存",
+  "short": "骑者留胡须与较长头发，搭配披风、膝上短衣、短裤及贴腿裹层。披风随侧身骑姿展开。",
+  "background": "大英博物馆将此图列作汪达尔时期狩猎镶嵌画的一部分。骑者可能属于当地上层社会，其确切族属未知。",
+  "caveat": "汪达尔时期指马赛克断代。复原改以站姿呈现分层，扣件位置、下装构造与织物色调据镶嵌画近似。",
+  "sources": [
+    [
+      "大英博物馆 · Floor mosaic，1967,0405.18",
+      "https://www.britishmuseum.org/collection/object/H_1967-0405-18"
+    ],
+    [
+      "大英博物馆 · Vandal horseman mosaic，图像与服饰解读",
+      "https://artsandculture.google.com/asset/vandal-horseman-mosaic/kAE-YTjhrDEmVg?hl=en"
+    ]
+  ],
+  "reference": null
+}

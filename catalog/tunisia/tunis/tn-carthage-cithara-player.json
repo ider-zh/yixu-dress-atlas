@@ -1,0 +1,41 @@
+{
+  "id": "tn-carthage-cithara-player",
+  "title": "迦太基拨弦女子陶像的弧形额冠与薄披巾",
+  "country": "突尼斯",
+  "region": "北非",
+  "tunisiaRegion": "大突尼斯与东北海岸",
+  "tunisiaPeriod": "腓尼基聚落与迦太基",
+  "date": -300,
+  "yearRange": [
+    -400,
+    -201
+  ],
+  "when": "约公元前 4–3 世纪（图录断代）",
+  "indexPlace": "突尼斯 · 迦太基圣莫妮克山一带",
+  "place": "迦太基圣莫妮克山附近的布匿墓地，陶像出土地。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "考古陶塑",
+  "tags": [
+    "考古陶塑"
+  ],
+  "material": "陶土，衣料和冠饰材质未定",
+  "short": "坐姿女像的中分卷发上方有弧形额冠。披巾跨过头顶并垂至肩背和大腿，长衣随交叠的腿形成褶皱。",
+  "background": "Zohra Chérif 将卢浮宫藏陶像列为目录 18，图说将乐器识别为基萨拉琴，并描述额冠花饰与珠状纹。",
+  "caveat": "陶塑的穿者身份无法落实到具体职业。复原所示纤维、披巾厚度和衣着颜色均为推定。",
+  "sources": [
+    [
+      "突尼斯国家遗产研究所 · Zohra Chérif，目录 18",
+      "https://www.inp2020.tn/periodiques/reppal/reppal13.pdf#page=71"
+    ],
+    [
+      "突尼斯国家遗产研究所 · 图版 18",
+      "https://www.inp2020.tn/periodiques/reppal/reppal13.pdf#page=85"
+    ]
+  ],
+  "reference": null
+}

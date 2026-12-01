@@ -1901,3 +1901,26 @@ test("Guatemala connects all eight periods and regional and age filters to sourc
   assert.equal(child.node("#guatemala-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("guatemalaRegion"), false);
 });
+
+test("Tunisia exposes eight periods and the regional and population filters on detail links", () => {
+  const atlas = load("?view=time&country=突尼斯");
+  assert.equal(atlas.node("#heading").textContent, "突尼斯服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 8);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.tunisiaRegion)).size, 7);
+  for (const population of ["男性", "女性", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(population)), population);
+  }
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "突尼斯", tunisiaRegion: "加贝斯、杰尔巴与东南",
+    period: "独立与当代", who: "儿童",
+  }) + "#tn-gabes-medenine-1965-girl");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#tunisia-region").value, "加贝斯、杰尔巴与东南");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["tn-gabes-medenine-1965-girl"]);
+  child.evaluate('setCountry("危地马拉")');
+  assert.equal(child.node("#tunisia-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("tunisiaRegion"), false);
+});

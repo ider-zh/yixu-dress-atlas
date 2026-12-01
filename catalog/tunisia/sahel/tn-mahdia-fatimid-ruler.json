@@ -1,0 +1,38 @@
+{
+  "id": "tn-mahdia-fatimid-ruler",
+  "title": "马赫迪耶浮雕持杯人物的重冠与绣长衣",
+  "country": "突尼斯",
+  "region": "北非",
+  "tunisiaRegion": "萨赫勒与中东部沿海",
+  "tunisiaPeriod": "伊弗里基亚与早期伊斯兰诸政权",
+  "date": 1000,
+  "yearRange": [
+    901,
+    1100
+  ],
+  "when": "公元 10–11 世纪（馆方断代）",
+  "indexPlace": "突尼斯 · 马赫迪耶",
+  "place": "马赫迪耶为大理石浮雕出土地；现藏突尼斯市巴尔多国家博物馆。",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "大理石浮雕",
+  "tags": [
+    "大理石浮雕"
+  ],
+  "material": "雕刻大理石；原冠材、衣料与颜色未详",
+  "short": "画面右侧的坐者戴厚重凸纹冠，穿装饰繁复的长袖衣，一手举杯。身旁另有吹笛者，袖上有几何条带。",
+  "background": "巴尔多藏 E 16 归于法蒂玛至齐里时期。馆方从冠饰推测右侧人物可能是统治者或军事首领。",
+  "caveat": "衣饰以坐者为复原对象。浮雕可能表现绣饰，染色、纤维、细部纹样与冠的制作材料无法从石刻恢复。",
+  "sources": [
+    [
+      "巴尔多国家博物馆／Museum With No Frontiers · 雕刻大理石浮雕 E 16",
+      "https://islamicart.museumwnf.org/database_item.php?id=object%3BISL%3Btn%3BMus01_A%3B35%3Ben"
+    ]
+  ],
+  "reference": null
+}
