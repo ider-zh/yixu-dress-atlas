@@ -1,0 +1,42 @@
+{
+  "id": "fi-inari-sotkaniemi-sami-mother-cap",
+  "title": "1938 年伊纳里萨米母亲的系帽与纹样上衣",
+  "date": 1938,
+  "yearRange": [
+    1938,
+    1938
+  ],
+  "when": "公元 1938 年（照片断代）",
+  "era": "近现代",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "独立初期与战争年代",
+  "finlandRegion": "拉普兰区",
+  "indexPlace": "芬兰 · 伊纳里 · 索特卡涅米",
+  "place": "今拉普兰区伊纳里索特卡涅米（拍摄地点）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "历史生活照片",
+  "evidence": true,
+  "tags": [
+    "帽饰与日常服装",
+    "考古与馆藏证据"
+  ],
+  "short": "坐姿母亲头戴贴头的系帽，沿额有浅色窄边，脑后可见垂带。上衣密布小纹，袖口另有横向带纹，膝上布有格纹。",
+  "background": "奥措·彼蒂宁的这张照片由芬兰文化遗产局编为伊纳里萨米母亲与孩子。衣装记录的是这位妇女在家中的具体搭配。",
+  "caveat": "原照片未标具体萨米社群或单件服装的名称。复原以照片的明暗关系示意，纹样间距和全身穿法仍有推定。",
+  "sources": [
+    [
+      "芬兰文化遗产局 · 伊纳里索特卡涅米母子 HK19731119:4572",
+      "https://www.finna.fi/Record/museovirasto.41282B20B15A57548BDB24F3C7623F3A"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-inari-sotkaniemi-sami-mother-cap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Otso Pietinen 摄，芬兰文化遗产局历史照片收藏 HK19731119:4572，CC BY 4.0。原图缩放并转为 WebP。"
+}

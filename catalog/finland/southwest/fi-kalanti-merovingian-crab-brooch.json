@@ -1,0 +1,42 @@
+{
+  "id": "fi-kalanti-merovingian-crab-brooch",
+  "title": "卡兰蒂卡尔穆迈基的蟹形青铜别针",
+  "date": 675,
+  "yearRange": [
+    550,
+    800
+  ],
+  "when": "公元 550–800 年（馆方类型断代）",
+  "era": "工业革命前",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "铁器时代早中期",
+  "finlandRegion": "西南芬兰区",
+  "indexPlace": "芬兰 · 新考蓬基 · 卡兰蒂",
+  "place": "今西南芬兰区新考蓬基卡兰蒂卡莱拉卡尔穆迈基（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古青铜饰件实物",
+  "evidence": true,
+  "tags": [
+    "服装扣件",
+    "考古与馆藏证据"
+  ],
+  "short": "长约 45.5 毫米，中央躯干部收窄，两侧留有透空。表面可见横直刻线。",
+  "background": "芬兰文化遗产局将其登记为墨洛温时期的蟹形别针，考古记录与火葬墓地相关。",
+  "caveat": "原针已遗失。将它置在肩胸间只示意尺度和外观，使用位置、扣法和搭配衣料未详。",
+  "sources": [
+    [
+      "芬兰文化遗产局 · 蟹形别针 KM8912:1118",
+      "https://www.finna.fi/Record/museovirasto.2EA5299BB73F68EE9D8B6F94858BEB0D"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-kalanti-merovingian-crab-brooch-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "芬兰文化遗产局考古器物收藏 KM8912:1118，CC BY 4.0。原图缩放并转为 WebP。"
+}

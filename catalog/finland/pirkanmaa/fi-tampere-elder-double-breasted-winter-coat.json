@@ -1,0 +1,43 @@
+{
+  "id": "fi-tampere-elder-double-breasted-winter-coat",
+  "title": "坦佩雷长者的双排扣冬外衣与高靴",
+  "date": 1914,
+  "yearRange": [
+    1910,
+    1919
+  ],
+  "when": "公元 1910–1919 年（照片断代）",
+  "era": "近现代",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "芬兰大公国时期",
+  "finlandRegion": "皮尔坎马区",
+  "indexPlace": "芬兰 · 坦佩雷 · 尤汉努斯屈莱",
+  "place": "今皮尔坎马区坦佩雷尤汉努斯屈莱（拍摄地点）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "evidenceType": "历史生活照片",
+  "evidence": true,
+  "tags": [
+    "冬装",
+    "考古与馆藏证据"
+  ],
+  "short": "合影右侧长者戴圆顶深色帽，外衣长至髋部以下，有两列扣子和交叠前襟，裤管在高靴上方收拢。",
+  "background": "瓦普里基影像档案保存卡尔洛·迈基宁所摄的这张冬日合影。右侧人物展示了一套与厚外衣搭配的保暖穿法。",
+  "caveat": "年代横跨 1917 年，按档案区间中点附近归组。原照为黑白，帽和外套的确切纤维、鞋底和深色配色未详。",
+  "sources": [
+    [
+      "瓦普里基影像档案 · 坦佩雷长者合影 HM 858:110",
+      "https://www.finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20080214%252F12029850633310.jpg"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-tampere-elder-double-breasted-winter-coat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Kaarlo Mäkinen 摄，瓦普里基影像档案 HM 858:110，CC BY 4.0。原图缩放并转为 WebP。"
+}

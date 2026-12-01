@@ -1,0 +1,42 @@
+{
+  "id": "fi-finnish-roma-mens-jacket-boots",
+  "title": "1970 年代至 1980 年代初芬兰罗姆男子的短外套与漆皮靴",
+  "date": 1978,
+  "yearRange": [
+    1970,
+    1982
+  ],
+  "when": "公元 1970 年代至 1980 年代初（馆方使用记录）",
+  "era": "近现代",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "战后与当代",
+  "finlandRegion": "地点未详",
+  "indexPlace": "芬兰 · 罗姆男子服装",
+  "place": "馆方记录穿用地包括洛伊马、凯米耶尔维及许温凯；部分制作记录关联土耳其",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "馆藏成套服装",
+  "evidence": true,
+  "tags": [
+    "罗姆服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "馆藏图将深色皮夹克罩在浅色衬衫与深色马甲外。宽裤从膝附近收拢，下接黑色高筒漆皮靴。",
+  "background": "芬兰国家博物馆登记这套罗姆男装共六件，包括可替换皮夹克的布外套。馆方将短夹克式样的普及追溯到 1960 年代。",
+  "caveat": "图采用馆藏正面图中的皮夹克搭配，简化胸部标记。单件与各使用地的对应关系未详。",
+  "sources": [
+    [
+      "芬兰国家博物馆 · 罗姆男装 IT69:3a–f",
+      "https://www.finna.fi/Record/museovirasto.86a93c55-f1c1-4707-a4d7-76d44ea09206"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-finnish-roma-mens-jacket-boots-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Timo Ahola 摄，芬兰国家博物馆独立时期收藏 IT69:3a–f，CC BY 4.0。原图缩放并转为 WebP。"
+}

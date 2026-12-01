@@ -1,0 +1,42 @@
+{
+  "id": "fi-marimekko-1965-printed-cotton-day-dress",
+  "title": "约 1965 年 Marimekko 印花棉裙",
+  "date": 1965,
+  "yearRange": [
+    1963,
+    1967
+  ],
+  "when": "约公元 1965 年（馆藏断代）",
+  "era": "近现代",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "战后与当代",
+  "finlandRegion": "地点未详",
+  "indexPlace": "芬兰 · 成衣工业",
+  "place": "服装布标记载芬兰，具体工厂与穿着地未详",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "馆藏工业制棉裙",
+  "evidence": true,
+  "tags": [
+    "印花裙装",
+    "考古与馆藏证据"
+  ],
+  "short": "黄色无袖裙有胸下横接缝和下方加宽的四片裙摆，配细布带。印花主要是红褐及绿色圆纹。",
+  "background": "芬兰国家博物馆把它编为 Marimekko 于 1960 年代中期生产的女装，馆藏记录衣长约 94 厘米，颈部存有品牌布标。",
+  "caveat": "图采用馆藏的印花分布与基本轮廓。图案细节与胸下接缝作简化，系带位置和裙长的穿着效果因人而异。",
+  "sources": [
+    [
+      "芬兰国家博物馆 · 棉裙 H2001057:6a-b",
+      "https://www.finna.fi/Record/museovirasto.C5DDE2A4ED1FA226AA90B0DA2E89C00D"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-marimekko-1965-printed-cotton-day-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "芬兰国家博物馆历史收藏 H2001057:6a-b，CC BY 4.0。原图缩放并转为 WebP。"
+}

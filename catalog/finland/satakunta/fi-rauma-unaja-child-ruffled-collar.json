@@ -1,0 +1,42 @@
+{
+  "id": "fi-rauma-unaja-child-ruffled-collar",
+  "title": "1919 年劳马儿童的荷叶边领裙",
+  "date": 1919,
+  "yearRange": [
+    1919,
+    1919
+  ],
+  "when": "公元 1919 年（照片断代）",
+  "era": "近现代",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "独立初期与战争年代",
+  "finlandRegion": "萨塔昆塔区",
+  "indexPlace": "芬兰 · 劳马 · 乌纳亚",
+  "place": "今萨塔昆塔区劳马乌纳亚（拍摄地点）",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "历史家庭合影",
+  "evidence": true,
+  "tags": [
+    "儿童裙装",
+    "考古与馆藏证据"
+  ],
+  "short": "合影中靠近坐姿男子左边的站立儿童穿浅色长袖裙，宽领边呈波状，肩至胸口形成一层装饰，裙身在腰下展开。",
+  "background": "萨塔昆塔博物馆把这张照片编为 1919 年乌纳亚家庭合影，画面记录同一家中儿童穿着的差异。",
+  "caveat": "复原取该儿童服装。原件为照片，衣料、设色、领缘做法及背部开合未详。",
+  "sources": [
+    [
+      "萨塔昆塔博物馆 · 劳马乌纳亚家庭照 SNL77848",
+      "https://www.finna.fi/Record/satakunnanmuseo.B5EE5472-6BB3-42DE-A4B8-DBC66F950FE2"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-rauma-unaja-child-ruffled-collar-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "萨塔昆塔博物馆照片收藏 SNL77848，CC BY 4.0。原图缩放并转为 WebP。"
+}

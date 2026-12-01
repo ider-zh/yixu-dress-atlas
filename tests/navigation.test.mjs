@@ -514,3 +514,32 @@ test("Cambodia historical stages combine with provincial and age filters", () =>
   assert(legacy.node("#detail").open);
   assert(legacy.evaluate('getItems().some(item => item.id === "pre-east-3")'));
 });
+
+test("Finland stages, areas and population filters support direct detail links", () => {
+  const atlas = load("?view=time&country=芬兰");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stages.map(button => button.dataset.period),
+    Array.from(atlas.evaluate('Object.keys(historicalStageRanges["芬兰"])')));
+  assert.equal(stages.length, 9);
+  assert(stages.every(button => !button.disabled));
+  assert.equal(atlas.evaluate("new Set(getItems().map(item => item.finlandRegion)).size"), 9);
+  assert(atlas.node("#period-note").children.some(link => link.href.includes("finland.fi")));
+
+  const child = load("?view=time&country=芬兰&finlandRegion=奥兰群岛&period=独立初期与战争年代&who=儿童#fi-asterholma-child-sailor-collar");
+  assert.equal(child.evaluate("getItems().map(item => item.id).join()"), "fi-asterholma-child-sailor-collar");
+  assert(child.node("#detail").open);
+  assert.equal(child.node("#finland-region-filter").hidden, false);
+  child.node("#finland-region").onchange({target: {value: "北萨沃区"}});
+  assert.equal(child.writtenUrl().searchParams.get("finlandRegion"), "北萨沃区");
+  assert.equal(child.writtenUrl().searchParams.has("period"), false);
+  assert(child.node("#period-rail").children.find(button => button.dataset.period === "独立初期与战争年代").disabled);
+  child.evaluate('setCountry("瑞典")');
+  assert.equal(child.node("#finland-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("finlandRegion"), false);
+
+  const elders = load("?view=time&country=芬兰&finlandRegion=皮尔坎马区&who=年长者");
+  assert.deepEqual(Array.from(elders.evaluate("getItems().map(item => item.id).sort()")), [
+    "fi-tampere-elder-double-breasted-winter-coat",
+    "fi-tampere-elder-woman-striped-apron",
+  ]);
+});

@@ -1,0 +1,46 @@
+{
+  "id": "fi-lieto-amber-pendant",
+  "title": "列托库卡尔科斯基出土的琥珀小坠",
+  "date": -3000,
+  "yearRange": [
+    -4000,
+    -2000
+  ],
+  "when": "约公元前 4000–2000 年（馆方宽断代）",
+  "era": "公元前证据",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "芬兰石器时代",
+  "finlandRegion": "西南芬兰区",
+  "indexPlace": "芬兰 · 列托 · 库卡尔科斯基 I",
+  "place": "今西南芬兰区列托库卡尔科斯基 I（发现地点）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古饰件实物",
+  "evidence": true,
+  "tags": [
+    "琥珀饰件",
+    "考古与馆藏证据"
+  ],
+  "short": "橙褐色琥珀件约长 18 毫米，轮廓狭长，一端有穿孔，另一端圆钝。",
+  "background": "芬兰文化遗产局将这件出土器物登记为新石器时代琥珀坠。该遗址同类材料可与石环饰件研究对读。",
+  "caveat": "馆方记录确定发现遗址。佩戴示意采用单股细绳与素色底衣，原穿绳、穿戴部位和衣料未详。",
+  "sources": [
+    [
+      "芬兰文化遗产局 · 琥珀坠 KM19727:409",
+      "https://www.finna.fi/Record/museovirasto.7D7E0799FFAA7AD69EE5FB3810C1921C"
+    ],
+    [
+      "赫尔辛基大学研究档案 · 石环与琥珀坠考古语境",
+      "https://tuhat.helsinki.fi/ws/files/209714344/Materializing_the_social_relationships_of_hunter_gatherers_final_draft.pdf#page=21"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-lieto-amber-pendant-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "芬兰文化遗产局考古器物收藏 KM19727:409，CC BY 4.0。原图缩放并转为 WebP。"
+}
