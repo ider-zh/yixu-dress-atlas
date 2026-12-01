@@ -25,6 +25,7 @@
 | `indonesiaPeriod`、`indonesiaRegion` | 印度尼西亚历史分期与今岛屿或群岛索引。具体制作、发现、使用、人物或影像地点见 `place`。 |
 | `iranPeriod`、`iranRegion` | 伊朗历史分期与今地理索引。古代政权跨今边界，图录标明出土、制作、穿用或档案所指地点。 |
 | `spainPeriod`、`spainRegion` | 西班牙历史分期与今地区索引。各地分期可交叠，条目标明制作、发现、使用或图像记录的地点。 |
+| `belgiumPeriod`、`belgiumRegion` | 比利时历史分期与今地区索引（弗拉芒地区、瓦隆地区、布鲁塞尔首都地区、地点未详）。1830 年以前的条目按史料地点归入今日地理索引。 |
 | `portugalPeriod`、`portugalRegion` | 葡萄牙历史分期与今地区索引（北部、中部、里斯本地区、阿连特茹、阿尔加维、马德拉群岛、亚速尔群岛、地点未详）。条目使用史料所支持的日期和地点性质。 |
 | `greecePeriod`、`greeceRegion` | 希腊历史分期与今地理索引。区分制作、出土、穿用以及影像记录地点，并注明有争议的服装名称与年代。 |
 | `newZealandPeriod`、`newZealandRegion` | 新西兰历史分期与今地区索引。注明毛利或莫里奥里等社群的来源，区分出土、制作、图像与穿用地点。 |

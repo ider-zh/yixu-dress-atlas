@@ -1,5 +1,6 @@
 "use strict";
 
+const belgiumRegionsOrder = ["弗拉芒地区", "瓦隆地区", "布鲁塞尔首都地区", "地点未详"];
 const portugalRegionsOrder = ["北部", "中部", "里斯本地区", "阿连特茹", "阿尔加维", "马德拉群岛", "亚速尔群岛", "地点未详"];
 const japanAreasOrder = ["北海道", "东北", "关东", "中部", "近畿", "中国地方", "四国", "九州", "冲绳・琉球", "地点未详"];
 const indiaRegionsOrder = ["印度北部", "印度西部", "印度中部", "印度东部", "印度东北部", "印度南部", "德干高原", "地点未详"];
@@ -128,6 +129,17 @@ const historicalStageRanges = {
     "立宪与工业化": "公元 1849–1913 年",
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
+  },
+  "比利时": {
+    "史前与罗马征服前": "约公元前 1 世纪中叶以前",
+    "罗马时期": "约公元前 1 世纪中叶至公元 5 世纪",
+    "法兰克与早期中世纪": "约公元 5–10 世纪",
+    "中世纪诸领地": "约公元 10 世纪至 14 世纪末",
+    "勃艮第与哈布斯堡时期": "约公元 1384–1713 年",
+    "奥地利属尼德兰与革命时期": "公元 1713–1830 年",
+    "比利时王国早期": "公元 1830–1914 年",
+    "两次世界大战与战间期": "公元 1914–1945 年",
+    "战后与当代": "公元 1945 年至今",
   },
   "葡萄牙": {
     "史前与罗马以前": "约公元前 2 世纪以前；部分卡斯特罗文化遗存可延续至公元 1 世纪",
@@ -306,6 +318,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "比利时": "以今天的弗拉芒、瓦隆和布鲁塞尔首都地区定位条目。比利时于 1830 年宣布独立；早期名称指当时在今境内活动的诸政权。晚期罗马与早期法兰克、中世纪诸领地与勃艮第的时段按地区交叠。1713–1830 年这一阶段也收入列日主教公国、法国统治和尼德兰联合王国时期的相关史料。精确史料断代和地点性质见条目。",
   "葡萄牙": "按今日葡萄牙本土、马德拉和亚速尔群岛索引。古代与中世纪的政权、文化及地理范围随地随时而异。15 世纪宫廷题材可与早期海洋扩张并行；海洋扩张段含伊比利亚联盟时期，立宪王国仍属布拉干萨王朝，共和国段含第一共和国、独裁统治与民主时期。条目年代以史料为准。",
   "西班牙": "按现今西班牙地理索引。罗马征服和中世纪政权更替在各地历时不同。安达卢斯与中世纪诸王国并存。加那利群岛等地区保留本地史料的时间与身份。",
   "希腊": "按现代希腊地理索引。基克拉泽斯、克里特与大陆青铜时代分期各异。罗马势力进入希腊的时间与希腊化艺术传统交叠。中世纪和近世的政权更替、19 至 20 世纪各地区并入希腊的时间各不相同。",
@@ -329,6 +342,15 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "比利时": [
+    ["通厄伦高卢罗马博物馆 · 从史前到高卢罗马", "https://galloromeinsmuseum.be/en/see-and-do/from-neanderthal-to-gallo-roman/"],
+    ["瓦隆大区历史图集 · 罗马征服", "https://connaitrelawallonie.wallonie.be/histoire-et-symboles/histoire/atlas-historique/conquete-romaine-du-nord-de-la-gaule-58-54-av-j-c"],
+    ["瓦隆大区 · 中世纪诸政权", "https://connaitrelawallonie.wallonie.be/histoire-et-symboles/histoire/moyen-age"],
+    ["比利时皇家图书馆 · 勃艮第时期图书、彩绘与音乐", "https://www.kbr.be/en/museum/"],
+    ["瓦隆大区历史图集 · 1789 年前后的奥地利属尼德兰", "https://connaitrelawallonie.wallonie.be/histoire-et-symboles/histoire/atlas-historique/les-pays-bas-autrichiens-la-veille-des-revolutions"],
+    ["比利时联邦政府 · 1830 年以来的历史", "https://www.belgium.be/nl/over_belgie/land/geschiedenis/belgie_vanaf_1830"],
+    ["比利时联邦政府 · 联邦制与当今地区", "https://www.belgium.be/en/about_belgium/government/federale_staat"],
+  ],
   "葡萄牙": [
     ["葡萄牙国家孔英布里加博物馆 · 青铜时代晚期至中世纪", "https://mnconimbriga.gov.pt/en/museu"],
     ["梅尔图拉博物馆 · 伊斯兰时期城堡及住宅遗址", "https://www.museudemertola.pt/nucleos-exposicao/alcacova-casa-islamica/"],
@@ -459,7 +481,7 @@ function japanArea(item) {
 
 const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
-  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod",
+  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod", "比利时": "belgiumPeriod",
 };
 
 function catalogPeriod(item) {

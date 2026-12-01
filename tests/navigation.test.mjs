@@ -708,3 +708,41 @@ test("Portuguese catalog reaches its eight stages, mainland and island locations
   assert.equal(child.evaluate("getItems().map(item => item.id).join()"), "pt-madeira-1842-boy-blue-carapuca");
   assert.equal(child.node("#detail").open, true);
 });
+
+test("Belgium's timeline remains complete and uses modern regions for combined filtering", () => {
+  const removeBelgium = `for (let index = catalog.length - 1; index >= 0; index--) {
+    if (catalog[index].country === "比利时") catalog.splice(index, 1);
+  }`;
+  const empty = load("?view=time&country=比利时", removeBelgium);
+  assert.equal(empty.node("#country").value, "比利时");
+  assert.equal(empty.node("#heading").textContent, "比利时服饰时间线");
+  const stops = empty.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(button => button.dataset.period), [
+    "史前与罗马征服前", "罗马时期", "法兰克与早期中世纪", "中世纪诸领地", "勃艮第与哈布斯堡时期",
+    "奥地利属尼德兰与革命时期", "比利时王国早期", "两次世界大战与战间期", "战后与当代",
+  ]);
+  assert(stops.every(button => button.disabled));
+  assert.equal(empty.node("#period-note").hidden, false);
+  assert.equal(empty.node("#belgium-region-filter").hidden, true);
+
+  const populated = load("?view=time&country=比利时&belgiumRegion=瓦隆地区&period=罗马时期", removeBelgium + `
+    const sample = {country: "比利时", title: "测试条目", group: ["未限定"], tags: [], region: "欧洲"};
+    catalog.push(
+      {...sample, id: "wallonia-fixture", date: 150, belgiumRegion: "瓦隆地区", belgiumPeriod: "罗马时期"},
+      {...sample, id: "flanders-fixture", date: 1880, belgiumRegion: "弗拉芒地区", belgiumPeriod: "比利时王国早期"}
+    );
+  `);
+  assert.equal(populated.node("#belgium-region-filter").hidden, false);
+  assert.equal(populated.evaluate("getItems().map(item => item.id).join()"), "wallonia-fixture");
+  populated.node("#belgium-region").onchange({target: {value: "弗拉芒地区"}});
+  assert.equal(populated.writtenUrl().searchParams.get("belgiumRegion"), "弗拉芒地区");
+  assert.equal(populated.writtenUrl().searchParams.has("period"), false);
+  assert.equal(populated.evaluate("getItems().map(item => item.id).join()"), "flanders-fixture");
+  populated.evaluate('setCountry("西班牙")');
+  assert.equal(populated.node("#belgium-region-filter").hidden, true);
+  assert.equal(populated.writtenUrl().searchParams.has("belgiumRegion"), false);
+
+  const actual = load("?view=time&country=比利时");
+  assert(actual.evaluate(`getItems().every(item =>
+    belgiumRegionsOrder.includes(item.belgiumRegion) && historicalStageRange("比利时", item.belgiumPeriod))`));
+});
