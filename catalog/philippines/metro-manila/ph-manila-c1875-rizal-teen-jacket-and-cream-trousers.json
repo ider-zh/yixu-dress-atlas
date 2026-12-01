@@ -1,0 +1,56 @@
+{
+  "id": "ph-manila-c1875-rizal-teen-jacket-and-cream-trousers",
+  "title": "约 1875 年少年何塞·黎刹的深外套与浅长裤",
+  "date": 1875,
+  "yearRange": [
+    1875,
+    1876
+  ],
+  "when": "约 1875–1876 年（按图版标注 14 岁及生年推算）",
+  "era": "近现代",
+  "country": "菲律宾",
+  "region": "东亚与东南亚",
+  "philippinesPeriod": "西班牙殖民后期",
+  "philippinesRegion": "大马尼拉",
+  "indexPlace": "菲律宾 · 马尼拉城中城（求学关联）",
+  "place": "黎刹少年时期就读马尼拉市立雅典耀学校。所用出版图版未注明原像的制作地点。",
+  "group": [
+    "男性",
+    "青少年",
+    "学生"
+  ],
+  "evidence": true,
+  "evidenceType": "历史印刷肖像 · 1918 年人口普查附卷（1920 年刊行）",
+  "material": "印刷图版可辨深浅与驳领、口袋结构，衣料及确切原色未详。",
+  "tags": [
+    "少年肖像",
+    "西装外套",
+    "浅色长裤",
+    "马尼拉",
+    "殖民时期"
+  ],
+  "short": "取图版正中的少年肖像。深色上衣有明显驳领和翻盖口袋，内见窄领带与浅色衣领，深色内层疑为背心，搭浅色长裤。",
+  "background": "菲律宾人口普查附卷把黎刹不同时期的肖像汇在图版上。正中像题注为 14 岁。菲律宾国家历史委员会记录他生于 1861 年，并于 1877 年从马尼拉市立雅典耀学校毕业。",
+  "caveat": "以这幅图版的年龄题注和生年定约束范围，原像拍摄日期与地点未注明。复原保留图版可见的穿着范围，配色、纤维和下装未入画部分未详。",
+  "sources": [
+    [
+      "菲律宾统计局 · 1918 年人口普查附卷，1920 年肖像图版",
+      "https://psa.gov.ph/system/files/main-publication/1918%2520CPH%2520vol1.pdf#page=6"
+    ],
+    [
+      "菲律宾国家历史委员会 · 黎刹生年与历史铭牌",
+      "https://philhistoricsites.nhcp.gov.ph/registry_database/jose-rizal-1861-1896-5/"
+    ],
+    [
+      "菲律宾国家历史委员会 · 马尼拉雅典耀学校",
+      "https://philhistoricsites.nhcp.gov.ph/registry_database/ateneo-de-manila/"
+    ],
+    [
+      "维基共享资源 · 同一附卷与公有领域标注",
+      "https://commons.wikimedia.org/wiki/File:Census_of_the_Philippine_Islands_taken_under_the_direction_of_the_Philippine_Legislature_in_the_year_1918_..._(IA_ajb5835.appe.001.umich.edu).pdf"
+    ]
+  ],
+  "reference": "images/ph-manila-c1875-rizal-teen-jacket-and-cream-trousers-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "菲律宾人口普查办公室 1920 年刊行的肖像图版，取标注 14 岁的正中一幅及题注。依据维基共享资源的美国公有领域标注，按原比例截取并转为 WebP。"
+}

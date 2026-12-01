@@ -1,0 +1,56 @@
+{
+  "id": "ph-manila-1734-bagay-fruit-vendor-camisa",
+  "title": "1734 年马尼拉街景中果贩的短上衣与围裳",
+  "date": 1734,
+  "yearRange": [
+    1734,
+    1734
+  ],
+  "when": "1734 年（菲律宾群岛海图出版年）",
+  "philippinesPeriod": "西班牙殖民前中期",
+  "philippinesRegion": "大马尼拉",
+  "indexPlace": "菲律宾 · 马尼拉（版画场景）",
+  "place": "马尼拉刊行的维拉尔德菲律宾群岛海图边饰街景，具体街道未标。",
+  "group": [
+    "女性",
+    "成人",
+    "商贩"
+  ],
+  "evidenceType": "铜版地图边饰 · 西班牙国家图书馆藏本，美国国会图书馆数字档 2021668467",
+  "material": "单色铜版画；图中上衣和围裳织物未详。",
+  "tags": [
+    "Camisa 上衣",
+    "围裳",
+    "马尼拉",
+    "铜版画",
+    "市井"
+  ],
+  "short": "取左下方街景边饰中头顶果篮的女子。她穿宽松有袖上衣，腰部有叠裹的围裳，裙摆以下露出脚部；一手举起托扶果篮，另一手垂于身侧。",
+  "background": "1734 年维拉尔德海图边缘用多幅小图表现社会生活。服饰史作者吉诺·冈萨雷斯将该图人物辨识为果贩，所穿为 camisa 上衣和环腰 tapis 围裳；同一街景也画到披罩衣前往礼拜的女子。",
+  "caveat": "铜版图幅有限，只能确认服装轮廓与搭配。画面无原始配色，复原使用低饱和单色，具体布料、腰部固定和服装内层均未详。",
+  "sources": [
+    [
+      "美国国会图书馆数字档 · 西班牙国家图书馆原藏维拉尔德海图，2021668467",
+      "https://www.loc.gov/item/2021668467/"
+    ],
+    [
+      "菲律宾文化中心百科 · 海图与两位刻版画家",
+      "https://epa.culturalcenter.gov.ph/3/82/2233/"
+    ],
+    [
+      "吉诺·冈萨雷斯 · 1734 年街景果贩的 camisa 与 tapis",
+      "https://artsofasia.com/the-philippine-dress-500-years-of-straddling-polarities/"
+    ],
+    [
+      "维基共享资源 · 国会图书馆数字母版与公有领域说明",
+      "https://commons.wikimedia.org/wiki/File:Carta_Hydrographica_y_Chorographica_de_la_Yslas_Filipinas_MANILA,_1734.jpg"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "西班牙国家图书馆藏，Library of Congress, World Digital Library, 2021668467，维基共享资源标记为公有领域。仅裁取海图街景边饰并转为 WebP。",
+  "evidence": true,
+  "country": "菲律宾",
+  "region": "东亚与东南亚",
+  "era": "工业革命前",
+  "reference": "images/ph-manila-1734-bagay-fruit-vendor-camisa-reference.webp"
+}

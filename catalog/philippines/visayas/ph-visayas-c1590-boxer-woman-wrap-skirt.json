@@ -1,0 +1,47 @@
+{
+  "id": "ph-visayas-c1590-boxer-woman-wrap-skirt",
+  "title": "约 1590 年比萨亚女子的粉色短袖衣与蓝色围裹下裳",
+  "date": 1590,
+  "yearRange": [
+    1590,
+    1599
+  ],
+  "when": "约 1590 年（《博克瑟手稿》断代）",
+  "philippinesPeriod": "西班牙殖民前中期",
+  "philippinesRegion": "维萨亚斯",
+  "indexPlace": "菲律宾 · 维萨亚斯群岛（图绘归属）",
+  "place": "手稿以「Bisayas」标注人物，展览以比萨亚群岛居民释读，未标具体城镇或岛屿。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "evidenceType": "彩绘手稿 · 印第安纳大学莉莉图书馆《博克瑟手稿》，图页 24",
+  "material": "原件为纸本彩绘，图中织物的纤维未明。",
+  "tags": [
+    "比萨亚",
+    "短袖衣",
+    "围裹裙",
+    "文身",
+    "博克瑟手稿"
+  ],
+  "short": "取「Bisayas」页右侧女子。她着粉红色宽短袖衣，袖口勾红线，下搭蓝灰色及踝下裳，正面见包裹产生的叠褶。原画颈部有饰物，前臂有文身纹样。",
+  "background": "手稿并列画了比萨亚男女。密歇根大学图书馆据图解释男子的橙色头巾与衣服，以及女子的粉蓝色组合。殖民时代绘者所用的人群分类不能据此推及全群岛。",
+  "caveat": "复原按原图显色与轮廓。长布究竟如何缝合、围裹固定方式、原织物及文身逐线位置未能确认。",
+  "sources": [
+    [
+      "密歇根大学图书馆展览 · 莉莉图书馆原藏《博克瑟手稿》第 24 页",
+      "https://apps.lib.umich.edu/online-exhibits/items/show/9337"
+    ],
+    [
+      "维基共享资源 · 莉莉图书馆藏「Bisayas」页扫描及公有领域说明",
+      "https://commons.wikimedia.org/wiki/File:Visayans_2.png"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "《博克瑟手稿》「Bisayas」第 24 页，莉莉图书馆藏，维基共享资源标为公有领域。保留双人页，转换 WebP。",
+  "evidence": true,
+  "country": "菲律宾",
+  "region": "东亚与东南亚",
+  "era": "工业革命前",
+  "reference": "images/ph-visayas-c1590-boxer-woman-wrap-skirt-reference.webp"
+}

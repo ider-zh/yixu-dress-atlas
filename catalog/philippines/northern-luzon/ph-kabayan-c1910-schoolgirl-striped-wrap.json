@@ -1,0 +1,48 @@
+{
+  "id": "ph-kabayan-c1910-schoolgirl-striped-wrap",
+  "title": "20 世纪初卡巴扬女学生的浅色头巾与条纹裹布",
+  "date": 1910,
+  "yearRange": [
+    1900,
+    1923
+  ],
+  "when": "约 1900–1923 年（照片目录范围）",
+  "era": "近现代",
+  "country": "菲律宾",
+  "region": "东亚与东南亚",
+  "philippinesPeriod": "革命、美国统治与自治邦",
+  "philippinesRegion": "吕宋北部与科迪勒拉",
+  "indexPlace": "菲律宾 · 本格特省卡巴扬",
+  "place": "美国国会图书馆将合影著录为卡巴扬学校（Kabayan School），未记具体拍摄日。",
+  "group": [
+    "女性",
+    "儿童",
+    "学生"
+  ],
+  "evidence": true,
+  "evidenceType": "黑白档案照片 · 美国国会图书馆 cph.3c03380",
+  "material": "照片可辨明暗相间的条纹织物，纤维和实际颜色未详。",
+  "tags": [
+    "卡巴扬",
+    "学生",
+    "头巾",
+    "条纹",
+    "科迪勒拉"
+  ],
+  "short": "取原合照最前排最右侧坐姿女生。她戴折叠的浅色头巾，浅色袖片与较深的条纹织物层叠，坐姿中可见布边延至膝腿。",
+  "background": "卡彭特收藏保存了本格特省卡巴扬的学校合影，并注明合影中的男子是学校教师。条目据照片记录一位女生的穿着，目录以儿童为主题。",
+  "caveat": "照片为黑白，具体年龄、纤维、配色与背部穿法未详。复原按画面可见布片，条纹和衣片被遮挡部分作示意。",
+  "sources": [
+    [
+      "美国国会图书馆 · 卡巴扬学校女学生合影，91730281",
+      "https://www.loc.gov/item/91730281/"
+    ],
+    [
+      "维基共享资源 · 同一档案照片数字副本",
+      "https://commons.wikimedia.org/wiki/File:Girls_at_the_Kabayan_school_with_their_teacher.jpg"
+    ]
+  ],
+  "reference": "images/ph-kabayan-c1910-schoolgirl-striped-wrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "美国国会图书馆卡彭特收藏，cph.3c03380。馆方注明无已知发表限制，公开数字副本按原幅缩放并转为 WebP。"
+}

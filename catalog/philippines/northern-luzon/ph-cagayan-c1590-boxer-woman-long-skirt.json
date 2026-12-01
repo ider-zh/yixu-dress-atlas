@@ -1,0 +1,46 @@
+{
+  "id": "ph-cagayan-c1590-boxer-woman-long-skirt",
+  "title": "约 1590 年卡加延河谷女子的靛色窄身上衣",
+  "date": 1590,
+  "yearRange": [
+    1590,
+    1599
+  ],
+  "when": "约 1590 年（《博克瑟手稿》断代）",
+  "philippinesPeriod": "西班牙殖民前中期",
+  "philippinesRegion": "吕宋北部与科迪勒拉",
+  "indexPlace": "菲律宾 · 吕宋北部卡加延河谷（图绘归属）",
+  "place": "手稿注明卡加延人。图绘人物按吕宋北部卡加延河谷地区归档，未据衣饰判定具体族群或村落。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "evidenceType": "彩绘手稿 · 印第安纳大学莉莉图书馆《博克瑟手稿》卡加延女子图",
+  "material": "纸本设色与金色绘饰；图中上衣、裙布纤维未详。",
+  "tags": [
+    "卡加延河谷",
+    "靛色衣裙",
+    "首饰",
+    "博克瑟手稿"
+  ],
+  "short": "图页所绘女子穿窄身蓝色长袖短上衣，胸前有两列三角形金色饰件，腕与颈处戴圈形饰物。下搭蓝色小腿中段长度的下裳，腰间可见浅色结布。",
+  "background": "《博克瑟手稿》把卡加延人与他加禄人、比萨亚人等分别绘出，留下了比较十六世纪末吕宋北部服饰的早期图绘记录。",
+  "caveat": "图中金色饰件究竟兼作纽扣、饰扣或纯装饰未明。背面结构、缝合方式与确切年龄未详。",
+  "sources": [
+    [
+      "菲律宾文化中心百科 ·《博克瑟手稿》插图与人物分区",
+      "https://epa.culturalcenter.gov.ph/3/82/2152/"
+    ],
+    [
+      "维基共享资源 · 莉莉图书馆原藏卡加延女子图及公有领域说明",
+      "https://commons.wikimedia.org/wiki/File:Cagayan_Woman.png"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "《博克瑟手稿》卡加延女子图，莉莉图书馆藏，维基共享资源标记为公有领域。保留该单人图的页边，转换 WebP。",
+  "evidence": true,
+  "country": "菲律宾",
+  "region": "东亚与东南亚",
+  "era": "工业革命前",
+  "reference": "images/ph-cagayan-c1590-boxer-woman-long-skirt-reference.webp"
+}
