@@ -1,0 +1,52 @@
+{
+  "id": "ua-pereiaslav-1750s-semen-sulyma-gold-edged-coat",
+  "title": "18 世纪 50 年代谢缅·苏利马的金色镶边外衣",
+  "date": 1753,
+  "yearRange": [
+    1750,
+    1759
+  ],
+  "when": "18 世纪 50 年代（乌克兰国家科学院出版物标作 1753 年）",
+  "era": "工业革命前",
+  "ukrainePeriod": "哥萨克国家与诸政权",
+  "ukraineRegion": "基辅与第聂伯河中游",
+  "indexPlace": "乌克兰 · 佩列亚斯拉夫（人物任职关联）",
+  "place": "据肖像人物在 1739–1766 年任佩列亚斯拉夫团团长归区，肖像制作地未详。",
+  "group": [
+    "男性",
+    "成人",
+    "贵族"
+  ],
+  "evidenceType": "传世肖像油画 · 乌克兰国家科学院出版物载图",
+  "material": "原画可辨外衣主色、金色饰带及花纹内衣，所绘织物的具体纤维和金线成分未核实。",
+  "tags": [
+    "哥萨克",
+    "金色滚边",
+    "花纹内衣",
+    "贵族肖像",
+    "佩列亚斯拉夫"
+  ],
+  "short": "深灰绿色宽袖外衣敞开，领缘和前襟有窄金色滚边，翻袖内侧有金色边条与深色花饰。花纹内衣露出一列小圆扣，腰际仍可见带纹装饰。",
+  "background": "这幅肖像与帕拉斯卡肖像同属苏利马家族。乌克兰国家科学院出版物以家族画像传承为背景刊出这对作品，可并看两位穿者的各层礼服。",
+  "caveat": "复原只取原作可见的衣层；袖底、裤装和金色饰带具体工艺未详。图中省略人物周边的徽记和仪仗物件。",
+  "sources": [
+    [
+      "乌克兰国家科学院历史研究所 · 谢缅·苏利马肖像，第 62 页",
+      "https://history.org.ua/LiberUA/978-966-02-6189-1/978-966-02-6189-1.pdf#page=62"
+    ],
+    [
+      "加拿大乌克兰研究所 · 苏利马家族与佩列亚斯拉夫",
+      "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CS%5CU%5CSulyma.htm"
+    ],
+    [
+      "维基共享资源 · 肖像公有领域复制件",
+      "https://commons.wikimedia.org/wiki/File:Semen-Sulima.png"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "无名画家《谢缅·苏利马肖像》，18 世纪 50 年代。采用维基共享资源公有领域复制图，保留原幅并转为 WebP。",
+  "country": "乌克兰",
+  "region": "欧洲",
+  "evidence": true,
+  "reference": "images/ua-pereiaslav-1750s-semen-sulyma-gold-edged-coat-reference.webp"
+}

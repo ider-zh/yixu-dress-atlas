@@ -1,0 +1,56 @@
+{
+  "id": "ua-pereiaslav-1750s-paraska-sulyma-brocade-coat",
+  "title": "18 世纪 50 年代帕拉斯卡·苏利马的织花外衣与高帽",
+  "date": 1753,
+  "yearRange": [
+    1750,
+    1759
+  ],
+  "when": "18 世纪 50 年代（乌克兰国家美术馆断代）",
+  "era": "工业革命前",
+  "ukrainePeriod": "哥萨克国家与诸政权",
+  "ukraineRegion": "基辅与第聂伯河中游",
+  "indexPlace": "乌克兰 · 佩列亚斯拉夫（家族与任职关联）",
+  "place": "按苏利马家族及其夫任佩列亚斯拉夫团团长的关联归区，肖像的确切绘制地点未见馆方著录。现藏基辅的乌克兰国家美术馆。",
+  "group": [
+    "女性",
+    "成人",
+    "贵族"
+  ],
+  "evidenceType": "传世油画 · 乌克兰国家美术馆藏无名画家作品",
+  "material": "油画可辨深色绒毛状门襟、织花纹理及内衣装饰，实物纤维与具体工艺待考。",
+  "tags": [
+    "哥萨克",
+    "织花外衣",
+    "高帽",
+    "贵族肖像",
+    "佩列亚斯拉夫"
+  ],
+  "short": "画中的帕拉斯卡戴高耸深色头饰，浅色内衣胸前有纵向花饰与成排横带。外衣披在肩上，宽袖和前襟显露花叶装饰及深色绒毛状镶边。",
+  "background": "国家美术馆识别她为谢缅·苏利马之妻。与夫妇共有的家族肖像背景相参，此画提供了哥萨克上层女性礼仪穿着的图像证据。乌克兰科学院出版物将此画标作 1753 年，馆方采用 18 世纪 50 年代。",
+  "caveat": "复原只画原作可见的上身和衣袖。帽体内部结构、绘饰与织纹的对应、翻边所用具体兽毛及画面缺失部位均未确证。",
+  "sources": [
+    [
+      "乌克兰国家美术馆 · 帕拉斯卡·苏利马肖像",
+      "https://artsandculture.google.com/asset/the-portrait-of-paraska-sulyma-the-wife-of-s-sulyma/hgHiKslCr2XBvw"
+    ],
+    [
+      "乌克兰国家科学院历史研究所 · 苏利马家族两幅肖像，第 62 页",
+      "https://history.org.ua/LiberUA/978-966-02-6189-1/978-966-02-6189-1.pdf#page=62"
+    ],
+    [
+      "加拿大乌克兰研究所 · 苏利马家族与佩列亚斯拉夫",
+      "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CS%5CU%5CSulyma.htm"
+    ],
+    [
+      "维基共享资源 · 原画公有领域复制件",
+      "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%80%D0%B0%D1%81%D0%BA%D0%B0_%D0%A1%D1%83%D0%BB%D0%B8%D0%BC%D0%B0.jpg"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "无名画家《帕拉斯卡·苏利马肖像》，18 世纪 50 年代。采用维基共享资源的公有领域复制图，保留画框及全幅并转为 WebP。",
+  "country": "乌克兰",
+  "region": "欧洲",
+  "evidence": true,
+  "reference": "images/ua-pereiaslav-1750s-paraska-sulyma-brocade-coat-reference.webp"
+}
