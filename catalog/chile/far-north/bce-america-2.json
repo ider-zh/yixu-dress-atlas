@@ -1,0 +1,56 @@
+{
+  "id": "bce-america-2",
+  "title": "智利北岸的骆驼科毛绳围片",
+  "date": -500,
+  "yearRange": [
+    -500,
+    400
+  ],
+  "when": "约公元前 500 年至公元 400 年（按馆方专题图录，在线条目另有断代）",
+  "era": "公元前证据",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "史前与早期定居",
+  "chileRegion": "大北部与阿塔卡马沙漠",
+  "indexPlace": "智利 · 大北部海岸",
+  "place": "馆方《Awakhuni》专题图录将这件围片定为智利北部海岸的法尔达斯德尔莫罗文化组合。该件的确切出土点未见公开记录。",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古服饰实物 · MChAP 2737",
+  "material": "馆方《Awakhuni》将该件的材料记为天然色和染赭的骆驼科动物毛纤维。",
+  "tags": [
+    "法尔达斯德尔莫罗",
+    "钦乔罗相关",
+    "围片",
+    "绳编",
+    "早期纺织"
+  ],
+  "short": "围片高 29.7 厘米、宽 28 厘米。多束纤维捻绳并排固定于上缘，下方垂成细列。部分绳束带有赭色。",
+  "background": "馆方《Awakhuni》将同一编号 MChAP 2737 归入法尔达斯德尔莫罗文化组合，断代为公元前 500 年至公元 400 年。馆方在线单件页和另一本展览图录则将它放在钦乔罗文化名下，在线页给出公元前 5000–2000 年。本图谱采用提供该件材料、技法和文化归属的专题图录断代。",
+  "caveat": "两套馆方断代在此并列。单件没有公开的直接测年，也未记载穿者年龄、性别或使用场合。复原按实物呈现垂绳，腰前悬挂方式与深色展示底层为示意。",
+  "sources": [
+    [
+      "智利前哥伦布艺术博物馆《Awakhuni》· 第 89 页实物图、第 110 页对应编号的断代和材质说明",
+      "https://museo.precolombino.cl/wp-content/uploads/2020/09/Awakhuni-tejiendo-la-historia-andina.pdf#page=110"
+    ],
+    [
+      "智利前哥伦布艺术博物馆 · 2737 号围片与断代",
+      "https://chileprecolombino.cl/en/coleccion/faldellin/"
+    ],
+    [
+      "智利前哥伦布艺术博物馆 · 《雾中渔民》图录，第 72 页，实物照片及材质",
+      "https://museo.precolombino.cl/documents/409/Pescadores-de-la-niebla.-Los-changos-y-sus-ancestros.pdf#page=37"
+    ],
+    [
+      "Vivien G. Standen · 阿里卡莫罗一号墓地随葬品研究，图 2",
+      "https://www.chungara.cl/Vols/2003/Vol35-2/Bienes_funerarios_del_cementerio_Chinchorro_Morro_1.pdf#page=5"
+    ]
+  ],
+  "evidence": true,
+  "reference": null,
+  "body": "单件的精确出土点、穿者性别与年龄未载。",
+  "geography": [
+    "馆方专题图录列为智利北部海岸；该件精确出土点未载。"
+  ]
+}

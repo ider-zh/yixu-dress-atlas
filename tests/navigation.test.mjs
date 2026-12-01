@@ -1736,3 +1736,12 @@ test("Chile combines seven regions, historical stages and ages and links to isla
   assert.equal(boy.node("#chile-region-filter").hidden, true);
   assert.equal(boy.writtenUrl().searchParams.has("chileRegion"), false);
 });
+
+test("Chile indexes one MChAP 2737 record and preserves its legacy BCE detail link", () => {
+  const atlas = load("?view=time&country=智利&chileRegion=大北部与阿塔卡马沙漠&period=史前与早期定居#bce-america-2");
+  assert.equal(atlas.node("#detail").open, true);
+  const pieces = atlas.evaluate('catalog.filter(item => [item.evidenceType, item.short, item.background].some(text => text?.includes("2737")) || item.id === "cl-chinchorro-c3500bce-camelid-cord-skirt")');
+  assert.deepEqual(Array.from(pieces, item => item.id), ["bce-america-2"]);
+  assert(atlas.evaluate('getItems().some(item => item.id === "bce-america-2")'));
+  assert.equal(load("?view=time&section=公元前证据#bce-america-2").node("#detail").open, true);
+});
