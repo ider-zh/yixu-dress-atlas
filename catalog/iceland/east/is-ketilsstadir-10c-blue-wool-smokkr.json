@@ -1,0 +1,44 @@
+{
+  "country": "冰岛",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "is-ketilsstadir-10c-blue-wool-smokkr",
+  "title": "10 世纪凯蒂尔斯斯塔迪尔墓葬的蓝色羊毛围裙衣",
+  "date": 950,
+  "yearRange": [
+    900,
+    999
+  ],
+  "when": "约 10 世纪（墓葬年代保留宽区间）",
+  "icelandPeriod": "定居与自由邦",
+  "icelandRegion": "东部",
+  "indexPlace": "冰岛 · 东部凯蒂尔斯斯塔迪尔出土（Ketilsstaðir）",
+  "place": "东部凯蒂尔斯斯塔迪尔墓葬出土，1938 年因修路发现，现藏冰岛国家博物馆。",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "墓葬服装残片与饰物 · K 12438-4a、K 12435a–b",
+  "material": "靛蓝色系染料染羊毛、较浅的板织边、亚麻内衣残片、铜合金胸针",
+  "tags": [
+    "维京时期",
+    "围裙衣",
+    "菱形斜纹",
+    "椭圆胸针",
+    "板织"
+  ],
+  "short": "出土羊毛残片为菱形斜纹，靠近浅色板织边。两枚带突饰的椭圆铜合金胸针与亚麻残片提供衣层和固定位置的线索。",
+  "background": "研究者据衣料和墓内遗物推定，女子将蓝色羊毛围裙衣（smokkr）穿在长亚麻内衣之外。骨骼研究估计女子去世时为 17–25 岁。冰岛早期定居者也从外部贸易网络取得珠饰和金属件。",
+  "caveat": "这是墓葬服饰，不能确定与生前日常穿着相同。围裙衣的完整裁片、肩带、饰珠排列和鞋履为推定。研究讨论的 10 世纪中叶仅为一种可能。",
+  "sources": [
+    [
+      "Smith、Smith、Frei ·《Tangled up in Blue》图 2、3、6–8 与碳十四讨论",
+      "https://par.nsf.gov/servlets/purl/10127202"
+    ],
+    [
+      "Medieval Archaeology 63(1) · 论文正式记录",
+      "https://doi.org/10.1080/00766097.2019.1589816"
+    ]
+  ],
+  "reference": null
+}

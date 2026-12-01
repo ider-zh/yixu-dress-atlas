@@ -490,6 +490,7 @@ const chronologySources = {
   "冰岛": [
     ["冰岛国家博物馆 · 冰岛史常设展", "https://thjodminjasafn.is/en/syningar-og-vidburdir/thjod-verdur-til"],
     ["冰岛政府 · 自由邦、宪政、王国及共和国概述", "https://www.stjornarradid.is/media/menntamalaraduneyti-media/media/ritogskyrslur/eurybase_2006.pdf#page=3"],
+    ["冰岛议会 · 王权时期、1800 年停办与 1845 年复会", "https://www.althingi.is/pdf/enska.pdf#page=9"],
     ["冰岛统计局 · 各统计区", "https://www.statice.is/publications/news-archive/inhabitants/population-1-january-2026/"],
   ],
   "爱尔兰": [

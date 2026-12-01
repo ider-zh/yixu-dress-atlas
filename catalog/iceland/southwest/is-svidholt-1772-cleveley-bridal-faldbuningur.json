@@ -1,0 +1,55 @@
+{
+  "country": "冰岛",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "is-svidholt-1772-cleveley-bridal-faldbuningur",
+  "title": "1772 年克利夫利水彩中的冰岛弯冠婚礼礼装",
+  "date": 1772,
+  "yearRange": [
+    1772,
+    1772
+  ],
+  "when": "1772 年（画作落款）",
+  "icelandPeriod": "宗教改革与丹麦统治",
+  "icelandRegion": "首都区与西南部",
+  "indexPlace": "冰岛 · 西南部阿尔夫塔内斯斯维德霍尔特（相关草图地点）",
+  "place": "同集相似服装草图明确在总督位于斯维德霍尔特（Sviðholt）的宅邸绘成。按该服装和人物的地理关联归入冰岛西南部；本水彩的具体作画地点未单独著录。",
+  "group": [
+    "女性",
+    "礼仪穿着"
+  ],
+  "evidenceType": "水彩画 · 英国图书馆 Add MS 15512，f. 17",
+  "material": "根据画中色彩和装饰复原，衣料、金饰的金属成分与后身结构未详",
+  "tags": [
+    "婚礼服",
+    "弯冠",
+    "红围裙",
+    "冰岛礼装",
+    "旅程图像"
+  ],
+  "short": "女子戴高耸后弯的白色冠帽（Krókfaldur），黑色短外衣以金色饰边装饰，佩长链和腰带，蓝裙前覆红围裙。",
+  "background": "小约翰·克利夫利随约瑟夫·班克斯考察并绘下这套礼装。英国图书馆认为画中人物或为辖区长官奥拉维尔·斯特凡森的妻子西格丽泽·马格努斯多蒂尔。",
+  "caveat": "人物身份为馆方推测。水彩可见的色彩与织物层次用于复原，缠冠方法、面料与省略的背面细节未能核实。",
+  "sources": [
+    [
+      "英国图书馆 · 婚礼礼装水彩 f. 17",
+      "https://searcharchives.bl.uk/catalog/041-003673305"
+    ],
+    [
+      "英国图书馆 · 标注斯维德霍尔特的同集相似衣着草图 f. 14r",
+      "https://searcharchives.bl.uk/catalog/041-003673300"
+    ],
+    [
+      "IK Foundation · 1772 年冰岛纺织观察与画作",
+      "https://www.ikfoundation.org/itextilis/textile-observations-on-iceland-in-1772.html"
+    ],
+    [
+      "英国图书馆授权数字件 · Wikimedia Commons",
+      "https://commons.wikimedia.org/wiki/File:An_Icelandic_woman_in_her_bridal_dress_-_Drawings_from_Sir_Joseph_Banks%27_Voyage_to_the_Hebrides%2C_Orkneys%2C_and_Iceland_%281772%29%2C_No.17_-_BL_Add_MS_15512.jpg"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "约翰·克利夫利（John Cleveley the Younger），英国图书馆藏 Add MS 15512，f. 17。图书馆数字稿在 Wikimedia Commons 以 CC0 1.0 发布，原画面缩放转 WebP。",
+  "reference": "images/is-svidholt-1772-cleveley-bridal-faldbuningur-reference.webp"
+}
