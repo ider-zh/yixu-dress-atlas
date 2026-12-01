@@ -408,11 +408,11 @@ const chronologyNotes = {
 };
 const chronologySources = {
   "哥伦比亚": [
-    ["哥伦比亚共和国银行文化网 · 加勒比早期接触与西班牙征服", "https://babel.banrepcultural.org/digital/api/collection/p17054coll10/id/2579/download#page=40"],
+    ["哥伦比亚共和国银行文化网 · 加勒比早期接触与西班牙征服", "https://cdm17054.contentdm.oclc.org/digital/api/collection/p17054coll10/id/2579/download#page=40"],
     ["哥伦比亚共和国银行文化网 · 1810 年波哥大执政委员会史料", "https://www.banrepcultural.org/multimedia/ha-leido-el-acta-de-la-revolucion-del-20-de-julio-de-1810"],
     ["哥伦比亚共和国银行文化网 · 宪政史与大哥伦比亚建立、解体", "https://enciclopedia.banrepcultural.org/Historia_constitucional"],
-    ["哥伦比亚共和国银行数字馆藏 · 1903 年巴拿马分离", "https://babel.banrepcultural.org/digital/api/collection/p17054coll10/id/1019/download#page=69"],
-    ["哥伦比亚共和国银行数字馆藏 · 1948 年波哥大事件", "https://babel.banrepcultural.org/digital/collection/p17054coll3/id/78/"],
+    ["哥伦比亚共和国银行数字馆藏 · 1903 年巴拿马分离", "https://cdm17054.contentdm.oclc.org/digital/api/collection/p17054coll10/id/1019/download#page=69"],
+    ["哥伦比亚共和国银行杂志 · 1948 年 4 月的波哥大事件", "https://publicaciones.banrepcultural.org/index.php/banrep/article/view/20312"],
     ["哥伦比亚共和国银行文化网 · 民族阵线", "https://enciclopedia.banrepcultural.org/El_Frente_Nacional"],
     ["哥伦比亚地质局 · 六个自然地理区", "https://www2.sgc.gov.co/LibroGeologiaColombia/Paginas/v1ch1.aspx"],
   ],

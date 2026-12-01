@@ -1018,3 +1018,31 @@ test("Colombia's explicit chronology is available before it has any records", ()
   ]);
   assert(stops.every(stop => stop.disabled));
 });
+
+test("Colombia's populated timeline supports all seven periods, six regions and direct detail links", () => {
+  const atlas = load("?view=time&country=哥伦比亚");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.colombiaPeriod)).size, 7);
+  assert(atlas.evaluate(`getItems().every(item => colombiaRegionsOrder.includes(item.colombiaRegion)
+    && historicalStageRange("哥伦比亚", item.colombiaPeriod))`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/co-orinoco-1972-joropo-floral-skirt.webp");
+  for (const region of ["安第斯地区", "加勒比地区", "太平洋地区", "奥里诺科地区", "亚马孙地区", "岛屿地区"]) {
+    atlas.node("#colombia-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.colombiaRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("colombiaRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const child = load("?view=time&country=哥伦比亚&colombiaRegion=安第斯地区&period=当代哥伦比亚&who=儿童#co-silvia-2005-wedding-child-blue-shawl");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#colombia-region").value, "安第斯地区");
+  assert.equal(child.node("#period-jump").value, "当代哥伦比亚");
+  child.evaluate('setCountry("波兰")');
+  assert.equal(child.node("#colombia-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("colombiaRegion"), false);
+});

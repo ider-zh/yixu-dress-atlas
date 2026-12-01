@@ -61,6 +61,7 @@ const coverIds = new Map([
   ["奥地利", "at-vienna-1770-maria-theresa-mourning"],
   ["匈牙利", "hu-esterhazy-mid-1600s-coral-velvet-ensemble"],
   ["波兰", "pl-wilanow-c1690-jan-iii-sobieski-delia"],
+  ["哥伦比亚", "co-orinoco-1972-joropo-floral-skirt"],
 ]);
 const countryCovers = new Map();
 for (const item of historicalItems) {

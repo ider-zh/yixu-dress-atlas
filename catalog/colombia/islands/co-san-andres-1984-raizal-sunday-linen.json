@@ -1,0 +1,26 @@
+{
+  "id": "co-san-andres-1984-raizal-sunday-linen",
+  "title": "1984 年圣安德烈斯岛拉伊萨尔女性的礼拜日亚麻裙",
+  "date": 1984,
+  "yearRange": [1984, 1984],
+  "when": "1984 年（档案照片）",
+  "era": "近现代",
+  "country": "哥伦比亚",
+  "region": "南美洲",
+  "colombiaPeriod": "当代哥伦比亚",
+  "colombiaRegion": "岛屿地区",
+  "indexPlace": "哥伦比亚 · 圣安德烈斯岛",
+  "place": "圣安德烈斯岛街道（照片场景），两位拉伊萨尔（Raizal）女性前往教堂。",
+  "group": ["女性"],
+  "evidenceType": "黑白档案照片 · Hernán Díaz，FT2050",
+  "evidence": true,
+  "tags": ["礼拜日服饰", "亚麻", "连衣裙", "拉伊萨尔", "白帽"],
+  "short": "照片前景右侧的女性戴浅色宽檐帽，帽檐一侧别花饰，穿短袖浅色亚麻连衣裙，前胸有同色镂纹饰片，腰部以细带收束。",
+  "background": "埃尔南·迪亚斯记录两位岛上拉伊萨尔女性在星期日前往教堂。两人都穿馆方识别为亚麻的一片式裙装，左侧戴白色头巾，右侧戴白帽。",
+  "caveat": "黑白原照只见帽子、上衣和部分裙身。复原用低饱和的白色及米白近似灰度。具体色相、花饰织法、裙摆长度、鞋及人物确切年龄未详。",
+  "sources": [
+    ["哥伦比亚共和国银行虚拟图书馆 ·《一个星期日的早晨，在前往教堂的路上》", "https://cdm17054.contentdm.oclc.org/digital/collection/hernan-diaz/id/771"],
+    ["哥伦比亚共和国银行数字馆藏 · 目录元数据", "https://cdm17054.contentdm.oclc.org/digital/api/singleitem/collection/hernan-diaz/id/771"]
+  ],
+  "reference": null
+}
