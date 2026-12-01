@@ -1001,3 +1001,20 @@ test("Polish records populate the eight periods, five regions and all five named
   const gown = load("?view=time&country=波兰&polandRegion=中部&period=波兰立陶宛联邦&who=青少年#pl-wilanow-c1690-teresa-kunegunda-court-gown");
   assert.equal(gown.node("#detail").open, true);
 });
+
+test("Colombia's explicit chronology is available before it has any records", () => {
+  const withoutColombia = `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "哥伦比亚") catalog.splice(index, 1);
+    }
+  `;
+  const atlas = load("?view=time&country=哥伦比亚", withoutColombia);
+  assert.equal(atlas.node("#heading").textContent, "哥伦比亚服饰时间线");
+  assert.equal(atlas.node("#colombia-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "前殖民时期", "殖民时期", "独立与共和国建立", "十九世纪共和国",
+    "二十世纪前半叶", "暴力时期与民族阵线", "当代哥伦比亚",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
