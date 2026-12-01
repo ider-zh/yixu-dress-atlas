@@ -1,0 +1,46 @@
+{
+  "id": "vn-thang-long-1685-tonkin-audience-robes",
+  "title": "1684–1685 年升龙朝见图中的君主冠袍",
+  "date": 1684,
+  "yearRange": [
+    1684,
+    1685
+  ],
+  "when": "1684–1685 年（图稿断代）",
+  "era": "工业革命前",
+  "country": "越南",
+  "region": "东亚与东南亚",
+  "vietnamPeriod": "莫黎对峙与郑阮分治",
+  "vietnamRegion": "北部",
+  "indexPlace": "越南 · 河内升龙皇城",
+  "place": "英国皇家学会说明图中朝见在河内升龙皇城举行，场景由原图画家描绘，后由巴伦临摹。",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "设色手稿图 · 英国皇家学会 RS.17473／MS/828",
+  "material": "水彩和墨线可辨深色冠、淡色长衣和胸前设色，实物织料未详。",
+  "tags": [
+    "黎朝中兴",
+    "升龙皇城",
+    "朝见",
+    "礼袍",
+    "宽袖"
+  ],
+  "short": "复原取画面居中高坐者。他戴顶部有双环状凸起的深冠，浅色长袍的宽袖内拢，下裾成重褶。胸前有金黄色装饰，肩侧外层带暗红缘。",
+  "background": "商人塞缪尔·巴伦临摹本地画家原作，收入描述北越政俗的手稿。现存彩稿定于 1684–1685 年，后来出现的出版雕版为另一版本。",
+  "caveat": "朝见图是设色稿，衣物的具体色泽、纹样含义、面料、下裾背面和鞋履未定。复原着重宽袖和衣冠轮廓，胸饰的色泽及纹样为约略示意；模特面貌和年龄均为演示选择。",
+  "sources": [
+    [
+      "英国皇家学会图像库 · 北越君主朝见图，RS.17473／MS/828",
+      "https://pictures.royalsociety.org/image-rs-17473"
+    ],
+    [
+      "维基共享资源 · 皇家学会同一手稿数字图版与 OGL v1.0",
+      "https://commons.wikimedia.org/wiki/File:MS_828_10.jpg"
+    ]
+  ],
+  "reference": "images/vn-thang-long-1685-tonkin-audience-robes-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "塞缪尔·巴伦摹本，英国皇家学会（© The Royal Society）MS/828，RS.17473。维基共享资源所列 OGL v1.0（https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/），保持原图比例、未裁切并转为 WebP。"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "vn-binh-dinh-c1100-cham-dancers-skirt",
+  "title": "约 1100 年占婆寺庙女舞者的层冠与围裙",
+  "date": 1100,
+  "yearRange": [
+    1075,
+    1125
+  ],
+  "when": "约 1075–1125 年（馆方断代）",
+  "era": "工业革命前",
+  "country": "越南",
+  "region": "东亚与东南亚",
+  "vietnamPeriod": "自主王朝与区域诸国",
+  "vietnamRegion": "中部沿海",
+  "indexPlace": "今越南 · 平定地区",
+  "place": "旧平定省守善寺庙（Thu Thiện）建筑雕刻，今越南中部沿海；现藏旧金山亚洲艺术博物馆。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "砂岩雕刻 · 旧金山亚洲艺术博物馆 BL77S3",
+  "material": "砂岩雕出冠、饰物和围裙的形状，无法确认实物材料。",
+  "tags": [
+    "占婆",
+    "舞服",
+    "层冠",
+    "耳饰",
+    "围裙"
+  ],
+  "short": "舞者戴有一圈圈三角纹的锥形层冠，配 U 形耳坠、叠链与臂钏。短围裳盖住髋部，两侧升高，前中收窄并向下垂。",
+  "background": "雕像原与另一尊舞者分立在寺庙主像附近，主像的宗教归属未定。馆方认为此类舞姿与占婆的节庆和仪式活动有关。",
+  "caveat": "复原保留冠、饰物和围裳轮廓，并为展示补加素色贴身上衣；原石雕的上躯干裸露。冠饰色泽、布料、穿系方式和残缺的足部为示意。",
+  "sources": [
+    [
+      "旧金山亚洲艺术博物馆 · 女舞者，BL77S3",
+      "https://searchcollection.asianart.org/objects/14601/a-female-dancer"
+    ],
+    [
+      "辛辛那提艺术博物馆 · 女舞者图版、服饰及场景说明",
+      "https://www.cincinnatiartmuseum.org/art/exhibitions/exhibition-archive/2022/beyond-bollywood-2000-years-of-dance-in-art/beyond-bollywood-audio-exhibition/female-dancer/"
+    ]
+  ],
+  "reference": null
+}

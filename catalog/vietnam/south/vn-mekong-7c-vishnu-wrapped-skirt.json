@@ -1,0 +1,46 @@
+{
+  "id": "vn-mekong-7c-vishnu-wrapped-skirt",
+  "title": "7 世纪下半叶湄公河三角洲毗湿奴像的筒冠与围裳",
+  "date": 675,
+  "yearRange": [
+    651,
+    700
+  ],
+  "when": "7 世纪下半叶（馆方断代）",
+  "era": "工业革命前",
+  "country": "越南",
+  "region": "东亚与东南亚",
+  "vietnamPeriod": "史前与早期诸国",
+  "vietnamRegion": "南部",
+  "indexPlace": "今越南 · 湄公河三角洲",
+  "place": "大都会艺术博物馆归为今越南南部湄公河三角洲的真腊时期作品，未记具体出土地。",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "石雕 · 大都会艺术博物馆 1992.53",
+  "material": "石雕中可辨冠、腰缘及裳幅，实际织物和冠材未详。",
+  "tags": [
+    "湄公河三角洲",
+    "真腊",
+    "印度教造像",
+    "围裳",
+    "高筒冠"
+  ],
+  "short": "这尊立像戴平顶高筒冠，冠基有一圈细缘。腰间裹布贴身，前中独留窄长垂幅，两侧裳边形成圆转的下摆。",
+  "background": "馆方将这尊四臂毗湿奴像定为前吴哥阶段的湄公河三角洲作品。雕塑可用于观察当地宗教图像里的冠帽和围裳处理。",
+  "caveat": "按神像可见的帽形与围裳做穿着示意。神祇的装束不直接代表地方居民日常衣着。复原改用双臂模特并加素色内衣，织料、颜色、背部及脚部未完全见于原件。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 四臂毗湿奴立像，1992.53",
+      "https://www.metmuseum.org/art/collection/search/38558"
+    ],
+    [
+      "大都会艺术博物馆 · 开放获取政策",
+      "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access"
+    ]
+  ],
+  "reference": "images/vn-mekong-7c-vishnu-wrapped-skirt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《四臂毗湿奴立像》，大都会艺术博物馆藏 1992.53。馆方公开档案图像，Public Domain，保持原图比例、未裁切并转为 WebP。"
+}

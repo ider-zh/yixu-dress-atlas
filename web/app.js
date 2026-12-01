@@ -63,6 +63,7 @@ const coverIds = new Map([
   ["匈牙利", "hu-esterhazy-mid-1600s-coral-velvet-ensemble"],
   ["波兰", "pl-wilanow-c1690-jan-iii-sobieski-delia"],
   ["哥伦比亚", "co-orinoco-1972-joropo-floral-skirt"],
+  ["越南", "vn-hue-c1920-guimet-long-bao"],
 ]);
 const countryCovers = new Map();
 for (const item of historicalItems) {
