@@ -2,6 +2,7 @@
 
 const czechRegionsOrder = ["波希米亚", "摩拉维亚", "捷克西里西亚", "地点未详"];
 const polandRegionsOrder = ["北部", "西部", "中部", "南部", "东部", "地点未详"];
+const colombiaRegionsOrder = ["安第斯地区", "加勒比地区", "太平洋地区", "奥里诺科地区", "亚马孙地区", "岛屿地区", "地点未详"];
 const hungaryRegionsOrder = ["布达佩斯及中部", "多瑙河西部", "北部", "大平原", "地点未详"];
 const austriaRegionsOrder = [
   "维也纳", "下奥地利州", "上奥地利州", "萨尔茨堡州", "蒂罗尔州",
@@ -136,6 +137,15 @@ const historicalStageRanges = {
     "立宪与工业化": "公元 1849–1913 年",
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
+  },
+  "哥伦比亚": {
+    "前殖民时期": "约公元 1500 年以前",
+    "殖民时期": "约公元 1500–1809 年",
+    "独立与共和国建立": "公元 1810–1830 年",
+    "十九世纪共和国": "公元 1831–1903 年",
+    "二十世纪前半叶": "公元 1904–1947 年",
+    "暴力时期与民族阵线": "公元 1948–1974 年",
+    "当代哥伦比亚": "公元 1975 年至今",
   },
   "波兰": {
     "史前与古代": "约公元 6 世纪以前",
@@ -368,6 +378,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "哥伦比亚": "以今哥伦比亚的六个自然地理区定位。各地与欧洲人接触和被殖民的时间不同，约 1500 年仅作导览界标。1810 年起陆续建立地方执政委员会，1819 年哥伦比亚共和国（通称大哥伦比亚）建立，1830 年开始解体。以 1903 年巴拿马分离、1948 年波哥大事件和 1974 年民族阵线正式结束作近现代导览界标。当代阶段包括 1991 年宪法颁布后的服饰记录。前殖民社群和地方服饰传统可跨越这些界线，条目保留各自的断代和地点说明。",
   "波兰": "按今日波兰国界和各省位置归为北部、西部、中部、南部、东部。早期考古分期因地而异。1025 年以首位波兰国王加冕为界；皮亚斯特与雅盖隆王朝阶段包含其间的安茹王室。1569 年卢布林联合和 1795 年第三次瓜分用作导航界标。1918 年恢复独立，1939–1945 年包括德国和苏联占领下的史料；战后阶段包括 1952 年国号变更前的重建，1989 年为民主转型界标。实际断代与地点性质见条目。",
   "匈牙利": "地区按照今日匈牙利国界归组。布达佩斯及中部包含佩斯州，多瑙河西部合并外多瑙地区，大平原合并南、北大平原。罗马时期含潘诺尼亚行省和同期多瑙河以东的社群。1526 年莫哈奇战役、1711 年萨特马尔和约与 1867 年奥匈妥协用作导航界标。战间期包括 1920 年《特里亚农条约》后的领土变动，战后阶段包括社会主义时期和 1989 年政治转型。各条目附史料断代和地点性质。",
   "奥地利": "条目按今日奥地利九个联邦州索引。哈尔施塔特与拉泰讷文化、晚期罗马与中世纪早期的断代因地区而异。1282 年以哈布斯堡家族获授奥地利公国为界，1526 年以费迪南取得波希米亚王位并争取匈牙利王位为界。1918–1945 年组包括第一共和国、1930 年代的威权统治、1938 年纳粹德国吞并及二战。1945 年恢复共和国，1955 年《奥地利国家条约》生效。同年的跨期史料按实际场景归组。",
@@ -396,6 +407,15 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "哥伦比亚": [
+    ["哥伦比亚共和国银行文化网 · 加勒比早期接触与西班牙征服", "https://cdm17054.contentdm.oclc.org/digital/api/collection/p17054coll10/id/2579/download#page=40"],
+    ["哥伦比亚共和国银行文化网 · 1810 年波哥大执政委员会史料", "https://www.banrepcultural.org/multimedia/ha-leido-el-acta-de-la-revolucion-del-20-de-julio-de-1810"],
+    ["哥伦比亚共和国银行文化网 · 宪政史与大哥伦比亚建立、解体", "https://enciclopedia.banrepcultural.org/Historia_constitucional"],
+    ["哥伦比亚共和国银行数字馆藏 · 1903 年巴拿马分离", "https://cdm17054.contentdm.oclc.org/digital/api/collection/p17054coll10/id/1019/download#page=69"],
+    ["哥伦比亚共和国银行杂志 · 1948 年 4 月的波哥大事件", "https://publicaciones.banrepcultural.org/index.php/banrep/article/view/20312"],
+    ["哥伦比亚共和国银行文化网 · 民族阵线", "https://enciclopedia.banrepcultural.org/El_Frente_Nacional"],
+    ["哥伦比亚地质局 · 六个自然地理区", "https://www2.sgc.gov.co/LibroGeologiaColombia/Paginas/v1ch1.aspx"],
+  ],
   "波兰": [
     ["华沙国家考古博物馆 · 从石器时代到早期中世纪", "https://www.pma.pl/nowe/en/exhibitions/prahistoria.php"],
     ["波兹南考古博物馆 · 大波兰史前与古代分期", "https://nowa.muzarp.poznan.pl/en/prehistory-of-greater-poland"],
@@ -574,6 +594,7 @@ const periodFields = {
   "奥地利": "austriaPeriod",
   "匈牙利": "hungaryPeriod",
   "波兰": "polandPeriod",
+  "哥伦比亚": "colombiaPeriod",
   "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod", "比利时": "belgiumPeriod", "捷克": "czechPeriod",
 };
 

@@ -1,0 +1,56 @@
+{
+  "id": "co-caqueta-1857-miguel-mosquera-tunic",
+  "title": "1857 年卡克塔向导米格尔·莫斯克拉的赭红长衫",
+  "date": 1857,
+  "yearRange": [
+    1857,
+    1857
+  ],
+  "when": "1857 年（水彩题记与馆藏记录）",
+  "era": "近现代",
+  "country": "哥伦比亚",
+  "region": "南美洲",
+  "colombiaPeriod": "十九世纪共和国",
+  "colombiaRegion": "亚马孙地区",
+  "indexPlace": "哥伦比亚 · 卡克塔地区",
+  "place": "原画题示历史上的卡克塔领地，索引对应安第斯东麓与亚马孙流域交界，具体画像制作地点未详。",
+  "group": [
+    "男性",
+    "向导"
+  ],
+  "evidence": true,
+  "evidenceType": "人物水彩 · 哥伦比亚国家图书馆，地理调查委员会 3038",
+  "material": "画中可见赭红、浅蓝织物和深色串珠，未能确认织物纤维与珠材。",
+  "tags": [
+    "向导",
+    "口译员",
+    "长衫",
+    "长裤",
+    "串珠",
+    "地理调查委员会"
+  ],
+  "short": "原画右侧的米格尔·莫斯克拉穿宽松的赭红色长衫，正面有窄纵襟和小领，胸前垂细串珠及十字形垂饰，配淡蓝直筒裤，赤足。",
+  "background": "题记记载莫斯克拉生于卡克塔，并在 1857 年担任地理调查委员会的向导和口译员。他也是当地商人及地方行政人士。画中左侧为另一位安达基男子。",
+  "caveat": "衣着记录专指右侧具名穿者。复原中的布料肌理、背面接缝与串珠细部为推定，画中未确认莫斯克拉的族属。",
+  "sources": [
+    [
+      "波哥大数字图书馆 · 哥伦比亚国家图书馆《卡克塔领地》，帕斯作",
+      "https://www.bibliotecadigitaldebogota.gov.co/resources/2125231/"
+    ],
+    [
+      "哥伦比亚共和国银行 · 卡克塔史料，地理调查委员会 305.898",
+      "https://www.banrepcultural.org/vertices-la-voragine/cita.html?cita=2&id=extravio"
+    ],
+    [
+      "《Los rostros de un estado delegado》 · 卡克塔地区研究，图 4.3",
+      "https://simehbucket.s3.amazonaws.com/miscfiles/los-rostros-de-un-estado-delegado_ogakkpsc.pdf#page=150"
+    ],
+    [
+      "维基共享资源 · 地理调查委员会原画数字图版，公有领域",
+      "https://commons.wikimedia.org/wiki/File:Manuel_Mar%C3%ADa_Paz_(watercolor_9094,_1857_CE).png"
+    ]
+  ],
+  "reference": "images/co-caqueta-1857-miguel-mosquera-tunic-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "曼努埃尔·马里亚·帕斯绘，《卡克塔领地》，1857 年，哥伦比亚国家图书馆地理调查委员会档案 3038。维基共享资源图版标注为公有领域，按原比例转为 WebP，未裁切；复原参考右侧莫斯克拉。"
+}

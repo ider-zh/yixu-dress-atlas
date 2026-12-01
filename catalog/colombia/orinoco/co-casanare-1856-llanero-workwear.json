@@ -1,0 +1,51 @@
+{
+  "id": "co-casanare-1856-llanero-workwear",
+  "title": "1856 年卡萨纳雷牧民的条纹上衣与卷腿裤",
+  "date": 1856,
+  "yearRange": [
+    1856,
+    1856
+  ],
+  "when": "1856 年（国家图书馆藏水彩）",
+  "era": "近现代",
+  "country": "哥伦比亚",
+  "region": "南美洲",
+  "colombiaPeriod": "十九世纪共和国",
+  "colombiaRegion": "奥里诺科地区",
+  "indexPlace": "哥伦比亚 · 卡萨纳雷平原",
+  "place": "画题指新格拉纳达共和国卡萨纳雷省的放牧平原，归入今哥伦比亚奥里诺科地区。具体牧场未详。",
+  "group": [
+    "男性",
+    "牧民"
+  ],
+  "evidence": true,
+  "evidenceType": "劳动场景水彩 · 哥伦比亚国家图书馆，地理调查委员会第 25 号",
+  "material": "画中可见灰色宽檐帽及红白、蓝白条纹织物，纤维未确认。",
+  "tags": [
+    "牧民",
+    "条纹上衣",
+    "卷腿裤",
+    "宽檐帽",
+    "地理调查委员会"
+  ],
+  "short": "画面最左侧站立的牧民戴灰色宽檐帽，粉红与浅色条纹长上衣遮住臀部，蓝白竖纹裤卷至膝下，露出浅色裤腿内层和赤足。",
+  "background": "帕斯的水彩记录卡萨纳雷平原的牛只标记和管理场景。图中各牧民穿着并不相同，复原选择最左侧站立的人物。",
+  "caveat": "原画能看出裤腿的卷折，但浅色布究竟是独立内层还是同一衣物的组成部分难以辨识。复原按可见层次示范，线迹、扣件尺寸和纤维均为推定。",
+  "sources": [
+    [
+      "波哥大数字图书馆 · 哥伦比亚国家图书馆《卡萨纳雷省标记牛只的牧民》",
+      "https://www.bibliotecadigitaldebogota.gov.co/resources/2123995/"
+    ],
+    [
+      "哥伦比亚文化部 · 平原劳动歌保护计划，水彩图版",
+      "https://www.mincultura.gov.co/direcciones/patrimonio-y-memoria/Documents/15-cantos-de-trabajo-de-llano-PES.pdf#page=21"
+    ],
+    [
+      "维基共享资源 · 地理调查委员会原画数字图版，公有领域",
+      "https://commons.wikimedia.org/wiki/File:Manuel_Mar%C3%ADa_Paz_(watercolor_9020,_1856_CE).png"
+    ]
+  ],
+  "reference": "images/co-casanare-1856-llanero-workwear-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "曼努埃尔·马里亚·帕斯绘，《卡萨纳雷省标记牛只的牧民》，1856 年，哥伦比亚国家图书馆地理调查委员会第 25 号。维基共享资源标注为公有领域，按原比例转为 WebP，未裁切；复原参考画面最左侧站立者。"
+}

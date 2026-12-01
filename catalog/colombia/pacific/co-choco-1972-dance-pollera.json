@@ -1,0 +1,26 @@
+{
+  "id": "co-choco-1972-dance-pollera",
+  "title": "1972 年照片中乔科舞者的白荷叶边上衣与红纹裙",
+  "date": 1972,
+  "yearRange": [1972, 1972],
+  "when": "1972 年（档案照片）",
+  "era": "近现代",
+  "country": "哥伦比亚",
+  "region": "南美洲",
+  "colombiaPeriod": "暴力时期与民族阵线",
+  "colombiaRegion": "太平洋地区",
+  "indexPlace": "哥伦比亚 · 乔科省",
+  "place": "照片表现乔科省服饰，馆方标注乔科，未注明具体院落的城市。",
+  "group": ["女性", "舞者"],
+  "evidenceType": "彩色档案照片 · Hernán Díaz，FT2054，数字馆藏 757",
+  "evidence": true,
+  "tags": ["舞蹈服饰", "荷叶边", "宽摆印花裙", "乔科"],
+  "short": "舞者穿带白色荷叶边的短袖上衣。舞动时她提起密布红色小纹样的宽摆裙（pollera），露出白裙边与白衬裙，双足赤裸。",
+  "background": "共和国银行的说明将这套装束放在乔科的节庆服饰中。埃尔南·迪亚斯拍摄的庭院全身照留住了裙摆在舞步中展开的形状，可以看到外裙与衬裙分层。",
+  "caveat": "照片能核对层次与配色。实际纤维、闭合结构和腰线细节未详，外裙静止时的长度与纹样细部在复原中依照片估计。",
+  "sources": [
+    ["哥伦比亚共和国银行虚拟图书馆 ·《穿乔科传统服饰的女性》", "https://cdm17054.contentdm.oclc.org/digital/collection/hernan-diaz/id/757"],
+    ["哥伦比亚共和国银行数字馆藏 · 目录元数据", "https://cdm17054.contentdm.oclc.org/digital/api/singleitem/collection/hernan-diaz/id/757"]
+  ],
+  "reference": null
+}

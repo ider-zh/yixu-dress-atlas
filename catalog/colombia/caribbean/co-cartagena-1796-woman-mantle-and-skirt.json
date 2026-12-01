@@ -1,0 +1,50 @@
+{
+  "id": "co-cartagena-1796-woman-mantle-and-skirt",
+  "title": "18 世纪末卡塔赫纳女子的长披巾与条纹裙",
+  "date": 1796,
+  "yearRange": [
+    1796,
+    1798
+  ],
+  "when": "1796–1798 年（据馆藏与不同刊本著录）",
+  "era": "工业革命前",
+  "country": "哥伦比亚",
+  "region": "南美洲",
+  "colombiaPeriod": "殖民时期",
+  "colombiaRegion": "加勒比地区",
+  "indexPlace": "今哥伦比亚 · 卡塔赫纳",
+  "place": "版画描绘西属新格拉纳达的卡塔赫纳（今玻利瓦尔省），刊本在西班牙马德里印行。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "手着色铜版画 · 《环球旅行者》与哥伦比亚国家博物馆 Reg. 2801",
+  "material": "彩色刊本所见浅色披巾、深浅条纹裙和红色鞋；纤维不详。",
+  "tags": [
+    "卡塔赫纳",
+    "披巾",
+    "条纹裙",
+    "尖头鞋",
+    "版画"
+  ],
+  "short": "女子把浅色长披巾横搭在双肩，前方两端垂落在深浅相间的直条纹裙上。她梳起头发，脚穿小巧的尖头红鞋。",
+  "background": "该图见西文刊本《环球旅行者》。哥伦比亚国家博物馆为同图的藏本登记 1796 年，学者记录的另一版著录为 1798 年。原题采用当时殖民社会的族裔分类用语。",
+  "caveat": "版画绘于西班牙的出版环境中，经殖民旅行记录转述。人物未具名，既有衣物的具体纤维、披巾固定方式及内层结构不详。复原色彩参考共和国银行所展示的手着色刊本。",
+  "sources": [
+    [
+      "哥伦比亚国家博物馆 · 《Moda y libertad. Respiro de vida》，第 1 页图 1（Reg. 2801）",
+      "https://www.museonacional.gov.co/Publicaciones/publicaciones-virtuales/Documents/Modaylibertad.pdf#page=1"
+    ],
+    [
+      "哥伦比亚共和国银行历史图像馆 · 手着色版画，第 180c 页",
+      "https://www.banrepcultural.org/galeria-historica/451.htm"
+    ],
+    [
+      "Sergio Paolo Solano · 卡塔赫纳社会与服饰，刊页 130 与图 2",
+      "https://rcientificas.uninorte.edu.co/index.php/memorias/article/download/5112/3155/18884#page=40"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "《环球旅行者》所收《卡塔赫纳女子》，哥伦比亚共和国银行历史图像馆提供。该展注明图像属于公有领域，按原比例转为 WebP，未裁切。",
+  "reference": "images/co-cartagena-1796-woman-mantle-and-skirt-reference.webp"
+}
