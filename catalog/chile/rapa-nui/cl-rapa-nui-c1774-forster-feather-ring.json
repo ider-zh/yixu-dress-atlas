@@ -1,0 +1,47 @@
+{
+  "id": "cl-rapa-nui-c1774-forster-feather-ring",
+  "title": "约 1774 年采集的拉帕努伊环状羽冠",
+  "date": 1774,
+  "yearRange": [
+    1774,
+    1774
+  ],
+  "when": "至迟于约 1774 年（福斯特父子采集时）",
+  "era": "工业革命前",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "西班牙殖民与边疆",
+  "chileRegion": "拉帕努伊",
+  "indexPlace": "智利 · 拉帕努伊（物件来源）",
+  "place": "牛津大学皮特里弗斯博物馆将物件来源定为拉帕努伊。福斯特父子在库克第二次航行期间收集，具体制作日期和岛内地点未载。",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "传世头饰实物 · PRM 1886.1.1528",
+  "material": "用植物材料盘作连续六道环，以植物纤维缠缚。馆方认为纤维或来自海滨木槿，推测羽毛可能为鸡或军舰鸟，物种未定。",
+  "tags": [
+    "羽冠",
+    "植物纤维",
+    "馆藏实物",
+    "拉帕努伊"
+  ],
+  "short": "羽冠内侧约六道环带结构清晰。短羽成束，沿芯密扎，博物馆记录前侧羽束较长、后侧较短。",
+  "background": "皮特里弗斯博物馆将其编为福斯特藏品 Forster 130，登录号 1886.1.1528。该馆研究将这顶羽冠列入库克第二次航行中从拉帕努伊收集的三件最早物品。",
+  "caveat": "时间线使用推定的采集年，制作时间、用途和穿者的年龄、性别未载。复原以实物为中心，近似显示羽束密度、前后差与佩戴位置，肩部只作为展示主体的背景。该分期在此作为时间索引。",
+  "sources": [
+    [
+      "牛津大学皮特里弗斯博物馆 · 1886.1.1528 实物及技术说明",
+      "https://web.prm.ox.ac.uk/cookvoyages/index.php/en/the-objects/99-objects/easter-island/281-1886-1-1528.html"
+    ],
+    [
+      "牛津大学皮特里弗斯博物馆 · 羽冠实物影像",
+      "https://web.prm.ox.ac.uk/cookvoyages/images/easterisland/PRM000011591.jpg"
+    ],
+    [
+      "Hicks 等 · 《Easter Island and Pitcairn Island》及福斯特父子采集记录",
+      "https://www.researchgate.net/publication/265907797_Easter_Island_and_Pitcairn_Island"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}
