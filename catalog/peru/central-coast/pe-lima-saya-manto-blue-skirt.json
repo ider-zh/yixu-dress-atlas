@@ -1,0 +1,38 @@
+{
+  "id": "pe-lima-saya-manto-blue-skirt",
+  "title": "约 1848 年风俗水彩中的蓝色 saya 与黑披巾",
+  "date": 1848,
+  "yearRange": [
+    1843,
+    1853
+  ],
+  "when": "约公元 1848 年（绘画断代）",
+  "era": "近现代",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "共和国早期",
+  "peruRegion": "中部海岸",
+  "indexPlace": "秘鲁 · 利马服饰图组",
+  "place": "利马（部分同组水彩标明地点），单幅未标地点",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "着装风俗水彩画",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "图中右边较高的女子穿蓝色长裙，腰部收拢。黑披巾由头顶包覆至脸颊，画中的侧脸只露一只眼。",
+  "background": "这份作品归于画家潘乔·菲耶罗，描绘了常与利马联系的 saya 裙与 manto 披巾。",
+  "caveat": "以同幅水彩右侧人物为据。织物类别、褶裥实际数量与脚下样式为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 穿 saya 裙的两位女子 38.145.463",
+      "https://www.metmuseum.org/art/collection/search/819284"
+    ]
+  ],
+  "reference": "images/pe-lima-saya-manto-blue-skirt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "穿 saya 裙的两位女子 38.145.463，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+}

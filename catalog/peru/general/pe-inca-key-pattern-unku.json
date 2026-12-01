@@ -1,0 +1,38 @@
+{
+  "id": "pe-inca-key-pattern-unku",
+  "title": "印加阶梯方格纹 unku 罩衫",
+  "date": 1470,
+  "yearRange": [
+    1400,
+    1540
+  ],
+  "when": "约公元 1400–1540 年",
+  "era": "工业革命前",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "晚期地平线与印加扩张",
+  "peruRegion": "地点未详",
+  "indexPlace": "秘鲁 · 印加文化区",
+  "place": "馆方编为秘鲁印加文化，制作和发现地点未详",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "馆藏安第斯罩衫",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "上部排列由阶梯、斜线和套方组成的重复方格，下部以交替横带分段。衣领处开有竖缝。",
+  "background": "克利夫兰艺术博物馆把这类标准纹样称作印加钥纹，说明精细的嵌接织物参与了印加国家礼物分配。",
+  "caveat": "以无袖男子罩衫的一种穿法演示，衣料和色调参照实物，底层、发式与具体身份未详。宽断代延至征服初期，按印加服饰传统归组。",
+  "sources": [
+    [
+      "克利夫兰艺术博物馆 · 印加罩衫 1957.136",
+      "https://www.clevelandart.org/art/1957.136"
+    ]
+  ],
+  "reference": "images/pe-inca-key-pattern-unku-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "克利夫兰艺术博物馆 1957.136，CC0。原图缩放并转为 WebP。"
+}

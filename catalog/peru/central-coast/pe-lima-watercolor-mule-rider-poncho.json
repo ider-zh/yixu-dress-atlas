@@ -1,0 +1,38 @@
+{
+  "id": "pe-lima-watercolor-mule-rider-poncho",
+  "title": "约 1848 年风俗水彩中骑手的灰披衣",
+  "date": 1848,
+  "yearRange": [
+    1843,
+    1853
+  ],
+  "when": "约公元 1848 年（绘画断代）",
+  "era": "近现代",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "共和国早期",
+  "peruRegion": "中部海岸",
+  "indexPlace": "秘鲁 · 利马服饰图组",
+  "place": "利马（部分同组水彩标明地点），单幅场景未详",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "着装风俗水彩画",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "画面右侧骑手肩披浅灰衣幅，头部有浅色包布，搭配蓝色裤装。",
+  "background": "这幅水彩归于潘乔·菲耶罗，与一组约 1848 年的秘鲁服饰风俗画同藏，部分同组作品标有利马。",
+  "caveat": "画中服饰为骑姿。复原改为站姿，衣片面料和站立时的垂坠为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 骑骡男子 38.145.451",
+      "https://www.metmuseum.org/art/collection/search/819121"
+    ]
+  ],
+  "reference": "images/pe-lima-watercolor-mule-rider-poncho-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "骑骡男子 38.145.451，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+}

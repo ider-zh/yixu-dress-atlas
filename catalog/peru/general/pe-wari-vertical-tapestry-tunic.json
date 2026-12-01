@@ -1,0 +1,38 @@
+{
+  "id": "pe-wari-vertical-tapestry-tunic",
+  "title": "瓦里罩衫上的褐底竖向织纹",
+  "date": 750,
+  "yearRange": [
+    600,
+    899
+  ],
+  "when": "公元 7–9 世纪",
+  "era": "工业革命前",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "中期地平线",
+  "peruRegion": "地点未详",
+  "indexPlace": "秘鲁 · 瓦里文化区",
+  "place": "馆方归为秘鲁瓦里文化，精确制作和出土地点未详",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "棉与骆驼科动物纤维织衫",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "深色竖带分隔反复的角形纹样。馆藏实物可见窄领口与无袖矩形衣片。",
+  "background": "大都会艺术博物馆把此类挂毯织法罩衫作为瓦里社会的高等级衣物讨论。",
+  "caveat": "真人图示范安第斯男子罩衫的一种穿用效果。该件穿着者、腰下配衣和实际配色变化未详。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 瓦里罩衫 1979.206.461",
+      "https://www.metmuseum.org/art/collection/search/312671"
+    ]
+  ],
+  "reference": "images/pe-wari-vertical-tapestry-tunic-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "瓦里罩衫 1979.206.461，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+}

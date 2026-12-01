@@ -1,0 +1,36 @@
+{
+  "id": "pe-yarinacocha-shipibo-chitonti",
+  "title": "亚里纳科查希皮博女子的连线纹围裙",
+  "date": 1960,
+  "yearRange": [
+    1955,
+    1965
+  ],
+  "when": "约公元 1960 年（制作）；1965–1966 年（征集）",
+  "era": "近现代",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "二十世纪以来",
+  "peruRegion": "亚马孙流域",
+  "indexPlace": "秘鲁 · 亚里纳科查",
+  "place": "今乌卡亚利大区亚里纳科查圣弗朗西斯科（征集地点）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "馆藏手绘棉裙",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "红褐地上有反复连接的深色线纹，裙缘留有串珠及种子类垂饰。",
+  "background": "馆藏登记当地称这件围裙为 chitonti，材料包括棉和玻璃珠等。",
+  "caveat": "复原展示围到腰下的效果。腰部折叠方向、上装和穿用者未详。",
+  "sources": [
+    [
+      "史密森学会美国印第安人国家博物馆 · 希皮博裙 23/9742",
+      "https://americanindian.si.edu/collections-search/object/NMAI_255466"
+    ]
+  ],
+  "reference": null
+}
