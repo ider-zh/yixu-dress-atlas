@@ -1,0 +1,48 @@
+{
+  "id": "ua-kyiv-1884-lesya-ukrainka-floral-wreath-and-beads",
+  "title": "1884 年基辅莱霞·乌克兰卡的花冠与多层珠链",
+  "date": 1884,
+  "yearRange": [
+    1884,
+    1884
+  ],
+  "when": "1884 年（摄影研究与原照说明）",
+  "era": "近现代",
+  "country": "乌克兰",
+  "region": "欧洲",
+  "ukrainePeriod": "帝国统治与民族复兴",
+  "ukraineRegion": "基辅与第聂伯河中游",
+  "indexPlace": "乌克兰 · 基辅",
+  "place": "照片摄于弗沃齐米日·维索茨基（Włodzimierz Wysocki）的基辅照相馆。服装的制作地点未载。",
+  "group": [
+    "女性",
+    "青少年",
+    "作家"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像照 · Włodzimierz Wysocki 摄",
+  "material": "照片可辨花冠、珠串、深色花纹衣片、带纹样的浅色袖布及格纹披织物；纤维与原色未详。",
+  "tags": [
+    "花冠",
+    "珠链",
+    "刺绣衬衣",
+    "基辅",
+    "照相馆"
+  ],
+  "short": "照片显示 13 岁的莱霞·乌克兰卡梳后辫，戴花冠和多层短珠链。浅色袖衣之外，胸前有散布小花的深色衣片。一幅带格纹的窄织物搭于肩侧。",
+  "background": "摄影研究载，1884 年奥莱娜·普奇尔卡带女儿赴维索茨基的照相馆拍摄，缘于其首篇诗作发表。该肖像记录了这一次纪念性穿着。",
+  "caveat": "复原只呈现原照片的胸像范围，配色沿用单色影像。珠材、花种、具体纤维和肩侧织物的用途未确认。",
+  "sources": [
+    [
+      "基辅国立文化艺术大学期刊 · 摄影研究，第 89 页",
+      "https://audiovisual-art.knukim.edu.ua/article/download/235094/234447/539684#page=6"
+    ],
+    [
+      "维基共享资源 · 1884 年维索茨基拍摄的同一肖像及公有领域说明",
+      "https://commons.wikimedia.org/wiki/File:Леся_Українка_1884.jpg"
+    ]
+  ],
+  "reference": "images/ua-kyiv-1884-lesya-ukrainka-floral-wreath-and-beads-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Włodzimierz Wysocki 1884 年所摄，维基共享资源标注公有领域。保持档案图的画幅比例，缩小并转为 WebP。"
+}
