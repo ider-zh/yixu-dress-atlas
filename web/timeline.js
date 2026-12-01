@@ -1,5 +1,6 @@
 "use strict";
 
+const portugalRegionsOrder = ["北部", "中部", "里斯本地区", "阿连特茹", "阿尔加维", "马德拉群岛", "亚速尔群岛", "地点未详"];
 const japanAreasOrder = ["北海道", "东北", "关东", "中部", "近畿", "中国地方", "四国", "九州", "冲绳・琉球", "地点未详"];
 const indiaRegionsOrder = ["印度北部", "印度西部", "印度中部", "印度东部", "印度东北部", "印度南部", "德干高原", "地点未详"];
 const indiaTimeline = {
@@ -127,6 +128,16 @@ const historicalStageRanges = {
     "立宪与工业化": "公元 1849–1913 年",
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
+  },
+  "葡萄牙": {
+    "史前与罗马以前": "约公元前 2 世纪以前；部分卡斯特罗文化遗存可延续至公元 1 世纪",
+    "罗马与晚期古代": "约公元前 2 世纪至公元 8 世纪初",
+    "阿尔安达卢斯与王国形成": "约公元 8 世纪初至 13 世纪中叶",
+    "葡萄牙王国中晚期": "约公元 13 世纪中叶至 15 世纪末，与海洋扩张早期重叠",
+    "海洋扩张与近世王国": "公元 1415–1640 年",
+    "复辟与布拉干萨王朝": "公元 1640–1820 年",
+    "十九世纪立宪王国": "公元 1820–1910 年",
+    "共和国时期与当代": "公元 1910 年至今",
   },
   "西班牙": {
     "史前青铜时代": "约公元前 2200–800 年，地区断代不同",
@@ -295,6 +306,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "葡萄牙": "按今日葡萄牙本土、马德拉和亚速尔群岛索引。古代与中世纪的政权、文化及地理范围随地随时而异。15 世纪宫廷题材可与早期海洋扩张并行；海洋扩张段含伊比利亚联盟时期，立宪王国仍属布拉干萨王朝，共和国段含第一共和国、独裁统治与民主时期。条目年代以史料为准。",
   "西班牙": "按现今西班牙地理索引。罗马征服和中世纪政权更替在各地历时不同。安达卢斯与中世纪诸王国并存。加那利群岛等地区保留本地史料的时间与身份。",
   "希腊": "按现代希腊地理索引。基克拉泽斯、克里特与大陆青铜时代分期各异。罗马势力进入希腊的时间与希腊化艺术传统交叠。中世纪和近世的政权更替、19 至 20 世纪各地区并入希腊的时间各不相同。",
   "新西兰": "按今天的新西兰地理索引，奥特亚罗瓦与雷科胡的社群史各有自己的年代。1769 年为与欧洲持续接触的导航起点，早于此年的个别航海接触和跨期藏品见条目。约 1500 年为考古分期约数；1840、1907 与 1975 年为制度界标。",
@@ -317,6 +329,14 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "葡萄牙": [
+    ["葡萄牙国家孔英布里加博物馆 · 青铜时代晚期至中世纪", "https://mnconimbriga.gov.pt/en/museu"],
+    ["梅尔图拉博物馆 · 伊斯兰时期城堡及住宅遗址", "https://www.museudemertola.pt/nucleos-exposicao/alcacova-casa-islamica/"],
+    ["葡萄牙政府 · 王国建立、共和国及现今领土", "https://portugal.gov.pt/pt/gc24/portugal/sobre-portugal"],
+    ["葡萄牙公民与性别平等委员会 · 葡萄牙历史年表", "https://www.cig.gov.pt/wp-content/uploads/2016/03/Igualdade-de-G%C3%A9nero-em-Portugal-2014.pdf#page=27"],
+    ["葡萄牙议会 · 立宪王国年表", "https://www.parlamento.pt/Parlamento/Paginas/Monarquia.aspx"],
+    ["葡萄牙议会 · 第一共和国至第三共和国", "https://www.parlamento.pt/sites/EN/Parliament/Paginas/Archives.aspx"],
+  ],
   "西班牙": [
     ["西班牙政府 · 《今日西班牙》历史及年表", "https://www.lamoncloa.gob.es/Documents/spain_today_1172013.pdf#page=57"],
     ["西班牙国家考古博物馆 · 埃尔阿尔加尔社会", "https://www.man.es/man/dam/jcr%3Aaffcb8f7-c71e-43e9-bc2d-a4b0617faef2/12-sociedad-de-el-argar.pdf#page=5"],
@@ -439,7 +459,7 @@ function japanArea(item) {
 
 const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
-  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod",
+  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod",
 };
 
 function catalogPeriod(item) {
