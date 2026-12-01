@@ -1,0 +1,42 @@
+{
+  "era": "近现代",
+  "country": "冰岛",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "is-vestmannaeyjar-1990-fish-worker-white-smock",
+  "title": "1990 年韦斯特曼纳群岛鱼厂女工的白工作服与红色护耳",
+  "date": 1990,
+  "yearRange": [
+    1990,
+    1990
+  ],
+  "when": "1990 年（厂史图注）",
+  "icelandPeriod": "共和国与当代",
+  "icelandRegion": "南部",
+  "indexPlace": "冰岛 · 南部韦斯特曼纳群岛",
+  "place": "韦斯特曼纳群岛 VSV 鱼类加工厂，依据企业档案出版物。",
+  "group": [
+    "女性",
+    "成人",
+    "鱼类加工工人"
+  ],
+  "evidenceType": "彩色厂史照片 · VSV 厂史第 124 页右上图",
+  "material": "白工作服、浅蓝防护发网与红色护耳，工作服面料未详。",
+  "tags": [
+    "女工",
+    "工作服",
+    "发网",
+    "护耳",
+    "鱼类加工"
+  ],
+  "short": "取照片右侧靠工作台的女工。她穿白色翻领工作服，袖口在肘部附近卷起，领下露出一小片蓝色上衣。她戴浅蓝发网，耳侧有醒目的红色护耳。",
+  "background": "厂史把两人记载为母女马特希尔迪尔·埃里克斯多蒂尔和雷贝卡·比约格文斯多蒂尔，底稿未给二人的具体左右位置。衣着是鱼类加工劳动场景的一部分。",
+  "caveat": "按原照片所见腰胯以上复原，保留发网和一侧护耳。下装、鞋子与衣片扣合被工作台遮挡。",
+  "sources": [
+    [
+      "Vinnslustöðin（VSV）· 韦斯特曼纳群岛厂史，第 124 页",
+      "https://www.vsv.is/media/vpalblj1/30-n%C3%B3v_2016_vsv-saga.pdf#page=124"
+    ]
+  ],
+  "reference": null
+}

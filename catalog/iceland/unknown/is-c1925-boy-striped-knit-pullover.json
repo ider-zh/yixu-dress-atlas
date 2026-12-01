@@ -1,0 +1,46 @@
+{
+  "era": "近现代",
+  "country": "冰岛",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "is-c1925-boy-striped-knit-pullover",
+  "title": "1920–1930 年档案照中男孩的平顶便帽与条纹针织衫",
+  "date": 1925,
+  "yearRange": [
+    1920,
+    1930
+  ],
+  "when": "1920–1930 年（馆方断代）",
+  "icelandPeriod": "主权王国",
+  "icelandRegion": "地点未详",
+  "indexPlace": "冰岛 · 拍摄地未详",
+  "place": "雷克雅未克摄影博物馆收藏，底片档案未注明拍摄地点。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidenceType": "黑白玻璃底片 · 雷克雅未克摄影博物馆 MAÓ 3240",
+  "material": "照片可辨针织纹与帽子缝线，纤维和原色未详。",
+  "tags": [
+    "儿童日常服",
+    "针织衫",
+    "平顶帽",
+    "家庭摄影"
+  ],
+  "short": "取档案原照中小狗右侧的男孩。他戴有短檐的软平顶帽，穿高圆领深色针织衫。衣身有多道窄横纹，袖子与衣身边缘较素净，下搭深色长裤。",
+  "background": "玛格努斯·奥拉夫松（Magnús Ólafsson）拍摄两名男孩和一只坐在椅上的狗。照片记录了同一场景中两种不同的童装针织纹样。",
+  "caveat": "原照为黑白，配色按明暗推定。袖口与下装细部有部分被小狗和椅子挡住。馆方断代为 1920–1930 年，网页数字文件信息记载的 2012 年是数字化日期。",
+  "sources": [
+    [
+      "雷克雅未克摄影博物馆 ·《两个男孩和一只狗》，MAÓ 3240",
+      "https://www.flickr.com/photos/9189488@N02/8090400449/"
+    ],
+    [
+      "维基共享资源 · 玻璃底片影像和授权说明",
+      "https://commons.wikimedia.org/wiki/File:Two_boys_and_a_dog,_1920-1930.jpg"
+    ]
+  ],
+  "reference": "images/is-c1925-boy-striped-knit-pullover-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "玛格努斯·奥拉夫松摄影，雷克雅未克摄影博物馆 MAÓ 3240。馆方标记无已知发表限制。保留整张照片的画幅，转为 WebP。"
+}
