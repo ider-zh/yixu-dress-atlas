@@ -1,0 +1,41 @@
+{
+  "id": "np-kathmandu-c800-yaksha-headband",
+  "title": "李查维石刻夜叉的额带与首饰",
+  "date": 800,
+  "yearRange": [
+    701,
+    900
+  ],
+  "when": "8 至 9 世纪（李查维时期）",
+  "era": "工业革命前",
+  "country": "尼泊尔",
+  "region": "南亚、西亚与高加索",
+  "nepalPeriod": "古代诸政权与李查维时期",
+  "nepalRegion": "加德满都谷地",
+  "indexPlace": "尼泊尔 · 加德满都谷地",
+  "place": "大都会艺术博物馆将石刻归于加德满都谷地，可能来自德奥帕坦（Deopatan）。具体建筑和出土地待考。",
+  "group": [
+    "宗教图像"
+  ],
+  "evidenceType": "石质建筑浮雕 · 大都会艺术博物馆 1991.44",
+  "material": "残存石雕呈现额带和首饰外形，饰件原材和颜色无法由石面确定。",
+  "tags": [
+    "李查维",
+    "额带",
+    "首饰",
+    "建筑浮雕"
+  ],
+  "short": "蹲坐在岩窟的蓄须夜叉额上有一圈束带，两侧近鬓角见小型卷曲饰部。颈肩附近还刻出了首饰轮廓。",
+  "background": "馆方推测此板原为宗教建筑承托柱子的浮雕。夜叉的岩窟背景沿用南亚较早的绘塑程式，为观察谷地饰物如何进入宗教图像提供一例。",
+  "caveat": "复原采用真人半身展示，重点为额带。卷饰的固定、首饰厚度、发式与金属色均为示意。夜叉为宗教形象，此件不足以确定同时代普通人佩戴的样式或频率。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Yaksha Relief，1991.44",
+      "https://www.metmuseum.org/art/collection/search/38475"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/np-kathmandu-c800-yaksha-headband-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "夜叉建筑浮雕，大都会艺术博物馆 1991.44。馆方标注公共领域，整图缩放并转为 WebP。"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "np-kathmandu-c1815-shah-feather-turban-and-jama",
+  "title": "约 1815 年吉尔万国王的羽饰宽帽与花藤纹袍",
+  "date": 1815,
+  "yearRange": [
+    1814,
+    1816
+  ],
+  "when": "约 1815 年（馆方断代，或绘于国王去世前一至两年）",
+  "nepalPeriod": "沙阿王朝扩张与早期统治",
+  "nepalRegion": "加德满都谷地",
+  "indexPlace": "尼泊尔 · 加德满都谷地（王廷关联）",
+  "place": "馆方登记制作地为尼泊尔。按画中君主所属的沙阿王廷归入加德满都谷地，作画地点未载。",
+  "group": [
+    "男性",
+    "青少年",
+    "王室"
+  ],
+  "evidenceType": "宫廷微型肖像画 · LACMA M.76.129",
+  "material": "原作为纸本不透明水彩与金彩。馆方识别帽饰镶有钻石、珍珠和祖母绿，袍服纤维未详。",
+  "tags": [
+    "沙阿王朝",
+    "羽冠",
+    "宫廷礼服",
+    "jama 袍"
+  ],
+  "short": "画中少年国王佩戴黄色宽檐头巾帽，帽前有羽饰 kigal、束羽饰 jigha 和横列宝饰 sarpati。白色 jama 袍绣金色花藤，肩部有近似云肩的纹样，搭珍珠项链和宝石臂钏。",
+  "background": "吉尔万·尤达·比克拉姆·沙阿 1797 年出生，1799 年继位，1816 年去世。馆方将宽檐头巾帽视为统一初期沙阿诸王及显贵的服饰。画面外圈的冠、鸟和花藤属于画框装饰。",
+  "caveat": "宫廷画显示侧坐上身与膝前衣褶。复原只呈现该范围，纹样、珠宝和帽体结构按可见轮廓简化。画面色彩可参考，实际纤维及针法未详。",
+  "sources": [
+    [
+      "洛杉矶郡艺术博物馆 · 吉尔万·尤达·比克拉姆·沙阿肖像 M.76.129",
+      "https://collections.lacma.org/object/5488"
+    ],
+    [
+      "维基共享资源 · 洛杉矶郡艺术博物馆公有领域图 M.76.129",
+      "https://commons.wikimedia.org/wiki/File:King_Girvan_Yuddhavikram_Shah_(1797-1816)_LACMA_M.76.129.jpg"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "约 1815 年《尼泊尔国王吉尔万·尤达·比克拉姆·沙阿》，LACMA M.76.129。维基共享资源的洛杉矶郡艺术博物馆公有领域图，保留原画画框，缩放转码。",
+  "country": "尼泊尔",
+  "region": "南亚、西亚与高加索",
+  "era": "近现代",
+  "evidence": true,
+  "reference": "images/np-kathmandu-c1815-shah-feather-turban-and-jama-reference.webp"
+}
