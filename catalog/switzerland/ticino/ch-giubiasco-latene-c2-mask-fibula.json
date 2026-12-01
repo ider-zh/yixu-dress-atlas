@@ -1,0 +1,48 @@
+{
+  "id": "ch-giubiasco-latene-c2-mask-fibula",
+  "title": "朱比亚斯科第 450 号墓的人面青铜衣扣",
+  "date": -175,
+  "yearRange": [
+    -200,
+    -150
+  ],
+  "when": "约公元前 200–150 年（拉泰讷 C2）",
+  "era": "工业革命前",
+  "country": "瑞士",
+  "region": "欧洲",
+  "swissPeriod": "史前、凯尔特与罗马",
+  "swissRegion": "提契诺",
+  "indexPlace": "今瑞士 · 提契诺州贝林佐纳朱比亚斯科",
+  "place": "朱比亚斯科（Giubiasco）墓地第 450 号墓出土，今瑞士提契诺州贝林佐纳。",
+  "group": [
+    "未限定"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物 · 朱比亚斯科墓地第 450 号墓第 3 件",
+  "tags": [
+    "铁器时代",
+    "拉泰讷 C2",
+    "青铜",
+    "人面",
+    "衣扣"
+  ],
+  "short": "扣身长逾 11 厘米，隆起的弓部饰四颗半珠，长足末端的青铜圆盘镶有红色玻璃。镂空铜片压在玻璃上构成十字纹，其上还探出一张小人脸。",
+  "background": "发掘报告把形制归入沿袭早期拉泰讷式样的人面衣扣第 3 型，并依据同墓出土物把这对衣扣定为中期拉泰讷 C2。图录里的具体年份采用《瑞士历史辞典》的阶段断代。",
+  "caveat": "复原以胸前扣合示范衣扣的用途。披衣的穿法、织料和颜色以及模特的年龄与面貌均属推定。",
+  "sources": [
+    [
+      "瑞士国家博物馆 · 朱比亚斯科墓地报告第 III 卷，第 55 页图 2.20，450(3)",
+      "https://www.sammlungszentrum.ch/nationalmuseum/publikationen/pdfs/giubiasco_iii.pdf#page=57"
+    ],
+    [
+      "瑞士国家博物馆 · 同卷第 300 页，第 450 号墓出土物断代",
+      "https://www.sammlungszentrum.ch/nationalmuseum/publikationen/pdfs/giubiasco_iii.pdf#page=302"
+    ],
+    [
+      "《瑞士历史辞典》 · 拉泰讷文化分期",
+      "https://hls-dhs-dss.ch/it/articles/008015/2014-02-19/"
+    ]
+  ],
+  "reference": null,
+  "material": "青铜、红色玻璃；衣料未存"
+}

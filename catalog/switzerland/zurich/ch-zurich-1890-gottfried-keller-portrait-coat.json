@@ -1,0 +1,27 @@
+{
+  "id": "ch-zurich-1890-gottfried-keller-portrait-coat",
+  "title": "1890 年苏黎世作家戈特弗里德·凯勒的翻领外套与背心",
+  "date": 1890,
+  "yearRange": [1890, 1890],
+  "when": "1890 年（瑞士国家博物馆藏照片）",
+  "era": "近现代",
+  "country": "瑞士",
+  "region": "欧洲",
+  "swissPeriod": "联邦国家与工业化",
+  "swissRegion": "苏黎世",
+  "indexPlace": "瑞士 · 苏黎世州苏黎世",
+  "place": "苏黎世，馆方著录的拍摄地。",
+  "group": ["男性", "年长者", "作家"],
+  "evidence": true,
+  "evidenceType": "明胶银盐照片 · 瑞士国家博物馆 LM-101026.1",
+  "material": "照片可见织物、纽扣和细框眼镜。服装纤维和确切颜色未详。",
+  "tags": ["翻领外套", "背心", "衬衫", "领带", "圆框眼镜", "肖像摄影"],
+  "short": "凯勒侧身朝右，戴细框圆眼镜。外套具有宽翻领，内搭纽扣背心、浅色衬衫与深色领带。",
+  "background": "鲁道夫·甘茨-巴滕费尔德于 1890 年在苏黎世拍摄。根据《瑞士历史辞典》记载的生卒日期，凯勒拍照时约 70 岁。",
+  "caveat": "原照为黑白胸像。复原保留原照视角与可见范围，棕灰配色和织物纹理属推定。",
+  "sources": [
+    ["瑞士国家博物馆 · 凯勒侧面肖像，LM-101026.1", "https://sammlung.nationalmuseum.ch/de/webcollection-pdf/100618737/snm_dig-2143_lm-101026.1#page=1"],
+    ["《瑞士历史辞典》 · 戈特弗里德·凯勒生平", "https://hls-dhs-dss.ch/de/articles/012024/2012-05-31/"]
+  ],
+  "reference": null
+}

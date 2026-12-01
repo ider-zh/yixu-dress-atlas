@@ -1,0 +1,48 @@
+{
+  "id": "ch-zurich-1970-suffrage-patterned-dress",
+  "title": "1970 年苏黎世妇女选举权活动中的长袖花纹衣",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "era": "近现代",
+  "country": "瑞士",
+  "region": "欧洲",
+  "evidence": true,
+  "when": "1970 年 11 月 2 日",
+  "swissPeriod": "战后与社会转型",
+  "swissRegion": "苏黎世",
+  "indexPlace": "瑞士 · 苏黎世",
+  "place": "档案记录为苏黎世妇女选举权宣传活动，照片中可见苏黎世州宣传海报。",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "黑白档案底片 · ETH 图书馆 Com L19-0681-0003-0001",
+  "material": "按图像可见的面料外观复原，纤维未详。",
+  "tags": [
+    "选举权",
+    "长袖",
+    "日常衣装"
+  ],
+  "short": "左侧妇人头发盘起，身穿小圆领、长袖衣装，衣身遍布轮廓清晰的大幅有机花形纹样。",
+  "background": "汉斯·格伯拍摄的这一场景留存了联邦投票前的宣传活动。瑞士女性于 1971 年 2 月 7 日获联邦层面的投票权及选举权。",
+  "caveat": "人物具体年龄、原始配色及纤维未详。照片没有清楚显示衣摆和鞋履，也无法判断上下装是否连成一件。复原的局部纹样据照片推估。",
+  "sources": [
+    [
+      "ETH 图书馆图片档案 · Hans Gerber，妇女选举权活动",
+      "https://doi.org/10.3932/ethz-a-000860581"
+    ],
+    [
+      "Wikimedia Commons · ETH 图书馆合作发布的原图与授权",
+      "https://commons.wikimedia.org/wiki/File:ETH-BIB-Frauenstimmrechtskampagne-Com_L19-0681-0003-0001.tif"
+    ],
+    [
+      "瑞士联邦档案馆 · 瑞士妇女选举权",
+      "https://www.bar.admin.ch/en/womens-suffrage-in-switzerland"
+    ]
+  ],
+  "reference": "images/ch-zurich-1970-suffrage-patterned-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Hans Gerber，Comet Photo AG / ETH-Bibliothek，Com L19-0681-0003-0001，CC BY-SA 4.0。全图未裁切，缩放转为 WebP。 https://creativecommons.org/licenses/by-sa/4.0/"
+}

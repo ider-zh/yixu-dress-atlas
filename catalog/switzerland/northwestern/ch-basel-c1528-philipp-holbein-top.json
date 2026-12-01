@@ -1,0 +1,50 @@
+{
+  "id": "ch-basel-c1528-philipp-holbein-top",
+  "title": "巴塞尔霍尔拜因家族肖像中的男童深色上衣",
+  "date": 1528,
+  "yearRange": [
+    1528,
+    1529
+  ],
+  "when": "约 1528–1529 年（画作断代）",
+  "era": "工业革命前",
+  "country": "瑞士",
+  "region": "欧洲",
+  "swissPeriod": "旧邦联与地方诸政权",
+  "swissRegion": "西北部",
+  "indexPlace": "今瑞士 · 巴塞尔城市州巴塞尔",
+  "place": "作品通常断为小汉斯·霍尔拜因自英格兰返回巴塞尔后所作，现藏巴塞尔艺术博物馆。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像 · 《艺术家夫人和两个年长孩子的肖像》，巴塞尔艺术博物馆 325",
+  "tags": [
+    "巴塞尔",
+    "男童",
+    "家庭肖像",
+    "深褐色上衣"
+  ],
+  "short": "画面左下方仰头的男童菲利普穿深褐色上衣，领口靠近颈根，肩部呈柔软褶线，衣物仅露出领缘与上胸。",
+  "background": "画家在家庭群像中描绘妻子和两个较年长的孩子。按菲利普约在 1522 年出生推算，画像中他约 6 岁。",
+  "caveat": "生成图限于领肩和上胸，采用可见的近圆形领缘与深色布面。布料质地、领口下缘和缝合细节带有推定。",
+  "sources": [
+    [
+      "巴塞尔艺术博物馆 · 展览资料中的原作题名与约 1528–1529 年断代",
+      "https://kunstmuseumbasel.ch/en/file/1749/7bab3628/Medienspiegel_BaselShortStories.pdf#page=14"
+    ],
+    [
+      "Web Gallery of Art · 家族肖像与菲利普的身份及年龄",
+      "https://www.wga.hu/html_m/h/holbein/hans_y/1531/2family.html"
+    ],
+    [
+      "维基共享资源 · 巴塞尔艺术博物馆藏品 325 原作图像及公有领域说明",
+      "https://commons.wikimedia.org/wiki/File:The_Artist%27s_Family,_by_Hans_Holbein_the_Younger.jpg"
+    ]
+  ],
+  "reference": "images/ch-basel-c1528-philipp-holbein-top-reference.webp",
+  "material": "纸本混合技法裱木板；图中衣料未详",
+  "referenceKind": "证据参考图",
+  "caption": "小汉斯·霍尔拜因《艺术家夫人和两个年长孩子的肖像》，巴塞尔艺术博物馆，藏品 325。来自维基共享资源，标记为公有领域（PD-Art / Public Domain Mark 1.0），保留全图，仅转换为 WebP。左下为菲利普。"
+}

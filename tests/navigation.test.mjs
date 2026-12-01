@@ -1178,3 +1178,47 @@ test("Romania's catalog covers the chronology and combines its regional and age 
   assert.equal(child.node("#romania-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("romaniaRegion"), false);
 });
+
+test("Switzerland's chronology is listed even without catalog entries", () => {
+  const empty = load("?view=time&country=瑞士", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "瑞士") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(empty.node("#heading").textContent, "瑞士服饰时间线");
+  assert.equal(empty.node("#swiss-region-filter").hidden, true);
+  const stops = empty.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前、凯尔特与罗马", "中世纪与早期诸领地", "旧邦联与地方诸政权", "共和国、调停与复辟",
+    "联邦国家与工业化", "两次世界大战之间及战时", "战后与社会转型", "当代瑞士",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("Switzerland has all eight periods and seven regions, with age and detail links", () => {
+  const atlas = load("?view=time&country=瑞士");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.swissPeriod)).size, 8);
+  assert(atlas.evaluate(`getItems().every(item => swissRegionsOrder.includes(item.swissRegion)
+    && historicalStageRange("瑞士", item.swissPeriod))`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/ch-schwyz-c1905-jungferntracht.webp");
+  for (const region of ["日内瓦湖区", "米特兰", "西北部", "苏黎世", "东部", "中部", "提契诺"]) {
+    atlas.node("#swiss-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.swissRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("swissRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const student = load("?view=time&country=瑞士&swissRegion=苏黎世&period=战后与社会转型&who=青少年#ch-uster-1951-schoolgirl-ring-print-dress");
+  assert.equal(student.node("#detail").open, true);
+  assert.equal(student.node("#swiss-region").value, "苏黎世");
+  assert.equal(student.node("#period-jump").value, "战后与社会转型");
+  student.evaluate('setCountry("罗马尼亚")');
+  assert.equal(student.node("#swiss-region-filter").hidden, true);
+  assert.equal(student.writtenUrl().searchParams.has("swissRegion"), false);
+});

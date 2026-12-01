@@ -1,0 +1,48 @@
+{
+  "id": "ch-vevey-1999-festival-messenger",
+  "title": "1999 年沃韦葡萄种植者节信使角色的蓝色长衣",
+  "date": 1999,
+  "yearRange": [
+    1999,
+    1999
+  ],
+  "era": "近现代",
+  "country": "瑞士",
+  "region": "欧洲",
+  "evidence": true,
+  "when": "1999 年演出（藏品照片拍于 2011 年）",
+  "swissPeriod": "当代瑞士",
+  "swissRegion": "日内瓦湖区",
+  "indexPlace": "瑞士 · 沃韦",
+  "place": "瑞士沃州沃韦节庆演出，服装陈列于沃韦葡萄种植者协会博物馆。",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "舞台服装陈列照 · 沃韦葡萄种植者协会博物馆",
+  "material": "按图像可见的面料外观复原，纤维未详。",
+  "tags": [
+    "葡萄种植者节",
+    "舞台服装",
+    "长外衣"
+  ],
+  "short": "这件蓝色长外衣搭配芥末色纽扣背心和及膝裤，领前为白色褶饰，帽侧插长羽毛，棕红色肩袋由斜背带固定。",
+  "background": "服装属于 1999 年葡萄种植者节，由让–吕克·桑索南（Jean-Luc Sansonnens）扮演 Messager boiteux。角色来自当地历书的封面形象，1999 年演出借用早期服装造型。",
+  "caveat": "原照片记录模特架上的 1999 年演出服；画册用虚构人物展示穿法。下肢道具、手杖及鞋履未复原，面料按照片外观推估。",
+  "sources": [
+    [
+      "Jmh2o · 沃韦博物馆 1999 年信使角色服装照片及说明",
+      "https://commons.wikimedia.org/wiki/File:Vevey_-_f%C3%AAte_des_vignerons_-_Messager_boiteux_1999.jpg"
+    ],
+    [
+      "沃韦葡萄种植者协会 · 1999 年节庆",
+      "https://www.confreriedesvignerons.ch/les-fetes/du-xviiie-a-nos-jours/1999-2/"
+    ],
+    [
+      "联合国教科文组织 · 沃韦葡萄种植者节",
+      "https://ich.unesco.org/en/RL/winegrowers-festival-in-vevey-01201"
+    ]
+  ],
+  "reference": "images/ch-vevey-1999-festival-messenger-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Jmh2o 摄，博物馆陈列照片摄于 2011 年，CC BY-SA 4.0。全图未裁切，缩放转为 WebP。 https://creativecommons.org/licenses/by-sa/4.0/"
+}
