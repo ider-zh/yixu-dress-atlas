@@ -1799,3 +1799,32 @@ test("Nepal links historical stages, region and age filters to catalog details",
   assert.equal(link.node("#nepal-region-filter").hidden, true);
   assert.equal(link.writtenUrl().searchParams.has("nepalRegion"), false);
 });
+
+test("Ethiopia links its chronology, eight surveyed regions and legacy jewelry record", () => {
+  const atlas = load("?view=time&country=埃塞俄比亚");
+  assert.equal(atlas.node("#heading").textContent, "埃塞俄比亚服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 8);
+  assert(stages.every(stop => !stop.disabled));
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.ethiopiaRegion)).size, 9);
+  assert(records.every(item => item.ethiopiaRegion && item.ethiopiaPeriod));
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const filters = new URLSearchParams({
+    view: "time", country: "埃塞俄比亚", ethiopiaRegion: "西部与西南部",
+    period: "意大利占领与帝制恢复", who: "年长者",
+  });
+  const elder = load(`?${filters}#ethiopia-dizi-dami-kyaz`);
+  assert.equal(elder.node("#detail").open, true);
+  assert.equal(elder.node("#ethiopia-region").value, "西部与西南部");
+  assert.deepEqual(Array.from(elder.evaluate("getItems()"), item => item.id), ["ethiopia-dizi-dami-kyaz"]);
+  elder.evaluate('setCountry("尼泊尔")');
+  assert.equal(elder.node("#ethiopia-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("ethiopiaRegion"), false);
+
+  assert.equal(load("?view=time&country=埃塞俄比亚&period=贡德尔时期与诸侯时代#pre-africa-6")
+    .node("#detail").open, true);
+});

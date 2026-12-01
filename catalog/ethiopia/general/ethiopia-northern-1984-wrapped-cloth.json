@@ -1,0 +1,38 @@
+{
+  "id": "ethiopia-northern-1984-wrapped-cloth",
+  "title": "1984 年北部档案照片中的素色披布",
+  "date": 1984,
+  "yearRange": [
+    1984,
+    1984
+  ],
+  "when": "约 1984 年（档案所记事件年代）",
+  "country": "埃塞俄比亚",
+  "region": "非洲",
+  "indexPlace": "埃塞俄比亚 · 北部",
+  "place": "档案标为埃塞俄比亚北部，照片的具体地点未详。",
+  "group": [
+    "女性",
+    "成人",
+    "日常"
+  ],
+  "ethiopiaPeriod": "德尔格时期",
+  "ethiopiaRegion": "地点未详",
+  "era": "近现代",
+  "tags": [
+    "新闻档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻档案照片",
+  "material": "素色布，档案未记纤维",
+  "short": "TBoARD 档案拼版左上，居中妇女以素色大布覆住头部，折边绕过下颌再披至双肩。布边呈磨损状态。",
+  "background": "该组档案影像记录了 1984 年埃塞俄比亚北部饥荒及人口迁移。此处只观察居中成年女性的包披形态。",
+  "caveat": "图像为黑白，颜色及纤维无法确认。复原用素色织物和非肖像化人物演示披裹方式，简化了磨损与遮挡。",
+  "sources": [
+    [
+      "提格雷农业与农村发展局档案／WOCAT 教学材料，第 40 页左上图",
+      "https://wocat.net/documents/340/Symposium_-_Topic_1-_Presentations.pdf#page=40"
+    ]
+  ],
+  "reference": null
+}

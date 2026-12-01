@@ -1,0 +1,44 @@
+{
+  "id": "ethiopia-afar-awash-2009",
+  "title": "阿瓦什河沿岸阿法尔年轻男子的肩披",
+  "date": 2009,
+  "yearRange": [
+    2009,
+    2009
+  ],
+  "when": "2009 年 11 月 7 日",
+  "country": "埃塞俄比亚",
+  "region": "非洲",
+  "indexPlace": "埃塞俄比亚 · 阿瓦什河沿岸",
+  "place": "阿瓦什河沿岸（作者记录的拍摄地），确切村镇未详。",
+  "group": [
+    "男性",
+    "成人",
+    "日常"
+  ],
+  "ethiopiaPeriod": "联邦转型与当代",
+  "ethiopiaRegion": "阿法尔与东部低地",
+  "era": "近现代",
+  "tags": [
+    "纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "布料纤维未详",
+  "short": "MarionLavabre 的照片记录了深浅细条纹的短袖衣与双肩上的浅色披布，披布边端有窄条纹，额前系有细带。",
+  "background": "阿法尔人生活在埃塞俄比亚东部低地及相邻国家。这张照片为阿瓦什河沿岸的一次穿着记录。",
+  "caveat": "照片裁幅限制了下装与背面信息的判断，复原中的衣片固定方式和手感属推定。",
+  "sources": [
+    [
+      "MarionLavabre · Jeune homme Afar en tenue traditionnelle",
+      "https://commons.wikimedia.org/wiki/File:Jeune_homme_Afar_en_tenue_traditionnelle.jpg"
+    ],
+    [
+      "原图许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ethiopia-afar-awash-2009-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "MarionLavabre 摄，2009 年，Wikimedia Commons，CC BY-SA 4.0。原图转换为 WebP，未裁切。"
+}
