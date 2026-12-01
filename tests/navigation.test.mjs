@@ -25,7 +25,7 @@ class Element {
   showModal() { this.open = true; }
 }
 
-function load(query = "") {
+function load(query = "", catalogFixture) {
   const nodes = new Map();
   const node = key => {
     if (!nodes.has(key)) nodes.set(key, new Element());
@@ -42,7 +42,10 @@ function load(query = "") {
     document: {querySelector: node, querySelectorAll: () => [], createElement: () => new Element()},
   });
   context.window = context;
-  for (const [name, body] of scripts) runInContext(body, context, {filename:name + ".js"});
+  for (const [name, body] of scripts) {
+    if (name === "app" && catalogFixture) runInContext(catalogFixture, context);
+    runInContext(body, context, {filename:name + ".js"});
+  }
   return {node, evaluate: code => runInContext(code, context), writtenUrl: () => url};
 }
 
@@ -641,4 +644,51 @@ test("Spain links nine stages to regions, ages and case details", () => {
 
   const elders = load("?view=time&country=西班牙&who=年长者");
   assert.equal(elders.evaluate("getItems().map(item => item.id).join()"), "es-anso-1911-older-woman-green-wrap");
+});
+
+test("Portugal shows the full timeline and combines periods with regions", () => {
+  const removePortugal = `for (let index = catalog.length - 1; index >= 0; index -= 1) {
+    if (catalog[index].country === "葡萄牙") catalog.splice(index, 1);
+  }`;
+  const empty = load("?view=time&country=葡萄牙", removePortugal);
+  assert.equal(empty.node("#heading").textContent, "葡萄牙服饰时间线");
+  const stages = empty.node("#period-rail").children.slice(1);
+  assert.deepEqual(stages.map(button => button.dataset.period), [
+    "史前与罗马以前", "罗马与晚期古代", "阿尔安达卢斯与王国形成", "葡萄牙王国中晚期",
+    "海洋扩张与近世王国", "复辟与布拉干萨王朝", "十九世纪立宪王国", "共和国时期与当代",
+  ]);
+  assert(stages.every(button => button.disabled));
+  assert.equal(empty.node("#portugal-region-filter").hidden, true);
+  assert(empty.node("#period-note").children.some(link => link.href.includes("parlamento.pt")));
+
+  const populated = load("?view=time&country=葡萄牙&portugalRegion=亚速尔群岛&period=十九世纪立宪王国", removePortugal + `
+    const sample = {country: "葡萄牙", title: "测试条目", group: ["未限定"], tags: [], region: "欧洲"};
+    catalog.push(
+      {...sample, id: "azores-fixture", date: 1880, portugalRegion: "亚速尔群岛", portugalPeriod: "十九世纪立宪王国"},
+      {...sample, id: "madeira-fixture", date: 1915, portugalRegion: "马德拉群岛", portugalPeriod: "共和国时期与当代"}
+    );
+  `);
+  assert.equal(populated.node("#portugal-region-filter").hidden, false);
+  assert.equal(populated.evaluate("getItems().map(item => item.id).join()"), "azores-fixture");
+  populated.node("#portugal-region").onchange({target: {value: "马德拉群岛"}});
+  assert.equal(populated.writtenUrl().searchParams.get("portugalRegion"), "马德拉群岛");
+  assert.equal(populated.writtenUrl().searchParams.has("period"), false);
+  assert.equal(populated.evaluate("getItems().map(item => item.id).join()"), "madeira-fixture");
+  populated.evaluate('setCountry("西班牙")');
+  assert.equal(populated.node("#portugal-region-filter").hidden, true);
+  assert.equal(populated.writtenUrl().searchParams.has("portugalRegion"), false);
+});
+
+test("Portuguese catalog reaches its eight stages, mainland and island locations, and ages", () => {
+  const portugal = load("?view=time&country=葡萄牙");
+  assert(portugal.evaluate("getItems().length >= 14"));
+  assert.equal(portugal.evaluate("new Set(getItems().map(item => item.portugalPeriod)).size"), 8);
+  for (const region of ["北部", "中部", "里斯本地区", "阿连特茹", "马德拉群岛", "亚速尔群岛"]) {
+    portugal.node("#portugal-region").onchange({target: {value: region}});
+    assert(portugal.evaluate("getItems().length > 0"));
+    assert(portugal.evaluate("getItems()").every(item => item.portugalRegion === region));
+  }
+  const child = load("?view=time&country=葡萄牙&portugalRegion=马德拉群岛&who=儿童#pt-madeira-1842-boy-blue-carapuca");
+  assert.equal(child.evaluate("getItems().map(item => item.id).join()"), "pt-madeira-1842-boy-blue-carapuca");
+  assert.equal(child.node("#detail").open, true);
 });

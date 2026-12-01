@@ -1,0 +1,47 @@
+{
+  "id": "pt-madeira-1842-boy-blue-carapuca",
+  "title": "1842 年马德拉男孩的蓝色布帽与亚麻短裤",
+  "date": 1842,
+  "yearRange": [
+    1842,
+    1842
+  ],
+  "when": "公元 1842 年（水彩画断代）",
+  "indexPlace": "葡萄牙 · 马德拉岛",
+  "place": "马德拉岛（水彩画所绘地区），画中村镇未详",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidenceType": "有纪年的水彩画",
+  "tags": [
+    "地方童装",
+    "头饰",
+    "历史图画",
+    "考古与馆藏证据"
+  ],
+  "short": "蓝色布帽（carapuça）配亚麻衬衣、短裤和地方皮靴（botas chãs）。男孩以肩杆挑着柳条篮和小木桶。",
+  "background": "英国画家艾米莉·热纳维耶芙·史密斯在一组记录马德拉风物的画册中描绘了这位男孩。金塔达斯克鲁济什博物馆把衬衣和短裤辨认为亚麻衣料。当地早期服饰文献也记录了裤口约在膝部的亚麻短裤和浅色低跟皮靴。",
+  "caveat": "画中人物未具名，确切年龄未有记载。AI 穿着复原依据画中服饰类型和馆方所述配件，亚麻本色、皮革色泽、帽尖与服装剪裁为推定，便于识别衣物结构。",
+  "sources": [
+    [
+      "马德拉金塔达斯克鲁济什博物馆 · Madeira Boy carrying Mellados & Rapadouros，MQC 1084.86",
+      "https://museus.madeira.gov.pt/DetalhesObra/Index/9141?tipo=OBJ"
+    ],
+    [
+      "马德拉诸博物馆 · 画家水彩与素描线上展 Olhar a Ilha",
+      "https://museus.madeira.gov.pt/Exposicao?exbID=6"
+    ],
+    [
+      "《马德拉百科》 · 服饰条，旧式亚麻裤、布帽与皮靴",
+      "https://elucidariomadeirense.pt/pt/a/indumentaria/"
+    ]
+  ],
+  "reference": null,
+  "era": "近现代",
+  "country": "葡萄牙",
+  "region": "欧洲",
+  "portugalPeriod": "十九世纪立宪王国",
+  "portugalRegion": "马德拉群岛",
+  "evidence": true
+}

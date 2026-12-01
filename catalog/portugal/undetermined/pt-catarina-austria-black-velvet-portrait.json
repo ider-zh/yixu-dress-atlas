@@ -1,0 +1,41 @@
+{
+  "id": "pt-catarina-austria-black-velvet-portrait",
+  "title": "卡塔琳娜王后肖像中的金绣黑绒礼服与贴头帽",
+  "date": 1560,
+  "yearRange": [
+    1552,
+    1600
+  ],
+  "when": "公元 16 世纪后半叶（以 1552 年王室肖像为范本）",
+  "era": "工业革命前",
+  "country": "葡萄牙",
+  "region": "欧洲",
+  "portugalPeriod": "海洋扩张与近世王国",
+  "portugalRegion": "地点未详",
+  "indexPlace": "葡萄牙 · 制作地点未详",
+  "place": "馆方列制作国为葡萄牙，确切城市与穿用地点未详。现藏里斯本圣罗克博物馆",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "圣罗克博物馆 · 葡萄牙王后卡塔琳娜肖像，馆藏编号 50",
+  "evidence": true,
+  "tags": [
+    "历史图画",
+    "头部饰件",
+    "考古与馆藏证据"
+  ],
+  "short": "馆方描述画中人穿黑天鹅绒金线绣礼服，戴贴头帽和金饰珍珠冠，并以珍珠作耳饰。",
+  "background": "里斯本圣罗克博物馆将肖像归于宫廷画家克里斯托旺·洛佩斯，并指出作品追随安东尼斯·莫尔于 1552 年为葡萄牙王室绘制的正式肖像范本。这类王室图样可因外交需要制成复本。",
+  "caveat": "画作只到半身。复原集中于领口、饰件、衣面与头饰。刺绣单元、袖部未明细节与珠饰布局采用简化。",
+  "sources": [
+    [
+      "里斯本圣罗克博物馆 · 卡塔琳娜王后肖像、衣料及 1552 年样本",
+      "https://artsandculture.google.com/asset/d-catarina-of-austria-queen-of-portugal-crist%C3%B3v%C3%A3o-lopes/pAGL2blsP5SaNw?hl=en"
+    ],
+    [
+      "德国历史博物馆 · 圣罗克馆藏编号 50、王室肖像复制背景",
+      "https://www.dhm.de/archiv/ausstellungen/neue-welten/pt/popups/popup_0875.html"
+    ]
+  ],
+  "reference": null
+}

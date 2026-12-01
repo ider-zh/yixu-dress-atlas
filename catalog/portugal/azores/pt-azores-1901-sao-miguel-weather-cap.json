@@ -1,0 +1,42 @@
+{
+  "id": "pt-azores-1901-sao-miguel-weather-cap",
+  "title": "约 1901 年圣米格尔岛男子的垂片毡帽",
+  "date": 1901,
+  "yearRange": [
+    1896,
+    1906
+  ],
+  "when": "约公元 1901 年（档案照片断代）",
+  "era": "近现代",
+  "country": "葡萄牙",
+  "region": "欧洲",
+  "portugalPeriod": "十九世纪立宪王国",
+  "portugalRegion": "亚速尔群岛",
+  "indexPlace": "葡萄牙 · 亚速尔群岛 · 圣米格尔岛",
+  "place": "圣米格尔岛（照片档案所指地区），确切摄影地点未详",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "地方服饰历史照片的档案复制件",
+  "evidence": true,
+  "tags": [
+    "地方男装",
+    "头饰",
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "浅色短外套内是深色背心，下穿长裤。帽檐下的深色长垂片覆住两侧颈部与肩头。男子赤足，持木杖坐在编篮上。",
+  "background": "圣卡塔琳娜历史地理研究所保存的三联照片记录了圣米格尔岛劳动者的地方服饰。本条取右幅坐姿男子。档案把带护颈垂片的毡帽称为 carapuça micaelense，并说明它可挡风避雨；此帽与马德拉地方同名的尖顶小帽轮廓迥异。",
+  "caveat": "黑白照仅能判断明暗，复原图的帽色、衣料颜色、织纹和五官为推定。档案仅断约 1901 年，时间索引用前后五年作检索范围。",
+  "sources": [
+    [
+      "圣卡塔琳娜历史地理研究所 · 圣米格尔岛习俗与传统服饰三联照片右幅，IHG-FOT-4468",
+      "https://ihgsc.org/acervo-fotografico/costumes-e-trajes-tradicionais-da-ilha-de-sao-miguel-nos-acores/"
+    ],
+    [
+      "蓬塔德尔加达文化研究所 · 圣米格尔岛传统服饰档案",
+      "https://www.icpd.pt/arquivo/ver.php?id=805"
+    ]
+  ],
+  "reference": null
+}

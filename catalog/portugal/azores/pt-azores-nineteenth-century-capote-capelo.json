@@ -1,0 +1,52 @@
+{
+  "id": "pt-azores-nineteenth-century-capote-capelo",
+  "title": "十九世纪亚速尔女式深蓝斗篷与立体大兜帽",
+  "date": 1860,
+  "yearRange": [
+    1801,
+    1900
+  ],
+  "when": "公元 19 世纪（馆藏成衣断代）",
+  "indexPlace": "葡萄牙 · 亚速尔群岛",
+  "place": "亚速尔群岛（地方服饰归属），实物具体制作或使用岛屿未详；现藏圣米格尔岛蓬塔德尔加达",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "传世羊毛罩衣实物",
+  "tags": [
+    "地方女装",
+    "头饰",
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "深蓝羊毛斗篷从肩部垂下，头部罩以结构挺括的大兜帽。颈部有双层领，其中一层为黑缎，并以金属钩扣合。",
+  "background": "卡洛斯·马沙多博物馆将这类女式罩衣记作 capote e capelo。它可作为嫁妆，也可经母亲传给女儿和孙女，个别家庭还会共用。斗篷与大兜帽的组合在圣米格尔岛的地方服饰图像中亦有记录。",
+  "caveat": "馆方仅断为十九世纪，排序年份为约数。AI 穿着复原参考该藏品文字和同馆展出的同类罩衣照片；兜帽开口、人身上的褶量与鞋履为推定。对照照片未标展品编号，具体是否为 MCM2584 未详。",
+  "sources": [
+    [
+      "卡洛斯·马沙多博物馆 · Capote e Capelo，MCM2584",
+      "https://ccmuseus.azores.gov.pt/index.php/Detail/objects/69408"
+    ],
+    [
+      "卡洛斯·马沙多博物馆 · 圣米格尔岛披斗篷女性形象，MCM2246",
+      "https://ccmuseus.azores.gov.pt/index.php/Detail/objects/70056"
+    ],
+    [
+      "Ymblanter · 同馆展出的同类罩衣，CC BY-SA 4.0",
+      "https://commons.wikimedia.org/wiki/File:Ponta_Delgada_Museu_Carlos_Machado_-_N%C3%BAcleo_de_Santa_B%C3%A1rbara_Capote_e_Capelo.jpg"
+    ],
+    [
+      "同类罩衣照片授权 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/pt-azores-nineteenth-century-capote-capelo-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "卡洛斯·马沙多博物馆圣巴尔巴拉展区的同类罩衣，编号未详。照片为 Ymblanter 摄（2018 年），CC BY-SA 4.0，原构图转码为 WebP。",
+  "era": "近现代",
+  "country": "葡萄牙",
+  "region": "欧洲",
+  "portugalPeriod": "十九世纪立宪王国",
+  "portugalRegion": "亚速尔群岛",
+  "evidence": true
+}

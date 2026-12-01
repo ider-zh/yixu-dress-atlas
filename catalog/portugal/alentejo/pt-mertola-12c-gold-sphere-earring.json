@@ -1,0 +1,45 @@
+{
+  "id": "pt-mertola-12c-gold-sphere-earring",
+  "title": "12 世纪梅尔图拉堡出土的球形金耳饰",
+  "date": 1125,
+  "yearRange": [
+    1101,
+    1150
+  ],
+  "when": "公元 12 世纪上半叶（馆方断代）",
+  "era": "工业革命前",
+  "country": "葡萄牙",
+  "region": "欧洲",
+  "portugalPeriod": "阿尔安达卢斯与王国形成",
+  "portugalRegion": "阿连特茹",
+  "indexPlace": "葡萄牙 · 阿连特茹 · 梅尔图拉",
+  "place": "今葡萄牙阿连特茹贝雅区梅尔图拉，城堡的上堡区（发掘地）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古出土金饰，梅尔图拉博物馆 BR/BRC3/102",
+  "evidence": true,
+  "tags": [
+    "耳部饰件",
+    "出土衣物",
+    "考古与馆藏证据"
+  ],
+  "short": "现存饰件由有凸起几何纹的金球和残缺的环构成。金球直径约 1.2 厘米，含残环的整体高约 1.9 厘米。",
+  "background": "饰件出土于梅尔图拉的上堡区。当地博物馆的伊斯兰艺术收藏保存了这处城镇九至十三世纪的金属、玻璃与建筑遗物。",
+  "caveat": "仅保存这件耳饰，穿者身份、年龄、性别及是否成对均未确认。耳环缺失部分与上身衣层用于示范，衣料与颜色为推定。",
+  "sources": [
+    [
+      "葡萄牙伊斯兰遗产数据库 · 梅尔图拉博物馆 BR/BRC3/102",
+      "https://patrimonioislamico.ulusofona.pt/detalhe.php?id=457"
+    ],
+    [
+      "葡萄牙国家考古博物馆《Portugal Islâmico》 · 第 261 项",
+      "https://www.museunacionalarqueologia.gov.pt/wp-content/uploads/Cat-Portugal-Islamico-COMP.pdf#page=190"
+    ],
+    [
+      "梅尔图拉博物馆 · 伊斯兰艺术展区",
+      "https://www.museudemertola.pt/nucleos-exposicao/arte-islamica/"
+    ]
+  ],
+  "reference": null
+}

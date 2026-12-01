@@ -1,0 +1,37 @@
+{
+  "id": "pt-mertola-roman-toga",
+  "title": "梅尔图拉罗马雕像的束带式托加",
+  "date": 50,
+  "yearRange": [
+    1,
+    100
+  ],
+  "when": "公元 1 世纪（馆方图录）",
+  "era": "工业革命前",
+  "country": "葡萄牙",
+  "region": "欧洲",
+  "portugalPeriod": "罗马与晚期古代",
+  "portugalRegion": "阿连特茹",
+  "indexPlace": "葡萄牙 · 阿连特茹 · 梅尔图拉",
+  "place": "今葡萄牙阿连特茹贝雅区梅尔图拉（石像发现地），现藏里斯本",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "罗马时期男性托加石像 994.9.4",
+  "evidence": true,
+  "tags": [
+    "俑像与雕刻",
+    "长衣与披巾",
+    "考古与馆藏证据"
+  ],
+  "short": "男子在有袖内衣外披宽大的托加。石像的狭长束带从右髋斜过身前，布褶搭上左肩，左臂弯曲承托垂布。",
+  "background": "葡萄牙国家考古博物馆将这尊雕像列为罗马帝国公元 1 世纪的穿衣形象。托加的斜向布带在馆方描述中称作 balteus。",
+  "caveat": "石像缺头、右臂和部分下肢，边缘也有损伤。复原用素色织物说明布层，以推定方式补齐身体和衣褶。布料颜色与真实穿者身份无从确认。",
+  "sources": [
+    [
+      "葡萄牙国家考古博物馆《罗马卢西塔尼亚：两个民族的起源》 · 第 44 项（994.9.4）",
+      "https://imprensanacional.pt/wp-content/uploads/2022/03/MNA_LusitaniaRomana.pdf#page=123"
+    ]
+  ],
+  "reference": null
+}
