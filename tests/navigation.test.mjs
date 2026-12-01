@@ -1538,3 +1538,49 @@ test("Bulgaria combines region, period and age filtering with exact deep links",
   assert.equal(child.node("#bulgaria-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("bulgariaRegion"), false);
 });
+
+test("Mongolia lists seven historical stages even without clothing records", () => {
+  const atlas = load("?view=time&country=蒙古国", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "蒙古国") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "蒙古国服饰时间线");
+  assert.equal(atlas.node("#mongolia-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前与早期草原诸政权", "蒙古帝国与元代", "北元与诸部并立", "清代蒙古",
+    "博克多汗国与政权转型", "蒙古人民共和国", "民主转型与当代",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("Mongolia combines six regions and age groups and preserves its existing robe deep link", () => {
+  const atlas = load("?view=time&country=蒙古国");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.mongoliaPeriod)).size, 7);
+  assert(atlas.evaluate(`getItems().every(item => mongoliaRegionsOrder.includes(item.mongoliaRegion)
+    && historicalStageRange("蒙古国", item.mongoliaPeriod) && item.region === "东亚")`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/pre-mongolia-nartiin-khad-gold-robe.webp");
+  for (const region of ["乌兰巴托与中部", "北部与库苏古尔", "东部草原", "南部戈壁", "西部与阿尔泰", "杭爱山与中西部"]) {
+    atlas.node("#mongolia-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.mongoliaRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("mongoliaRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const elder = load("?view=time&country=蒙古国&mongoliaRegion=南部戈壁&period=蒙古帝国与元代&who=年长者#pre-mongolia-nartiin-khad-gold-robe");
+  assert.equal(elder.node("#detail").open, true);
+  assert.equal(elder.node("#mongolia-region").value, "南部戈壁");
+  assert.equal(elder.node("#period-jump").value, "蒙古帝国与元代");
+  assert(elder.evaluate(`getItems().some(item => item.id === "pre-mongolia-nartiin-khad-gold-robe")
+    && getItems().every(item => item.group.includes("年长者"))`));
+  elder.evaluate('setCountry("保加利亚")');
+  assert.equal(elder.node("#mongolia-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("mongoliaRegion"), false);
+});
