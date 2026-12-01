@@ -128,6 +128,17 @@ const historicalStageRanges = {
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
   },
+  "秘鲁": {
+    "早期聚落与形成期": "约公元前 3000–900 年",
+    "早期地平线": "约公元前 900–200 年",
+    "早期区域发展期": "约公元前 200 年至公元 600 年",
+    "中期地平线": "约公元 600–1000 年",
+    "晚期区域发展期": "约公元 1000–1470 年代",
+    "晚期地平线与印加扩张": "约公元 1438–1532 年",
+    "西班牙征服与殖民时期": "公元 1532–1824 年",
+    "共和国早期": "公元 1824–1900 年",
+    "二十世纪以来": "公元 1900 年至今",
+  },
   "挪威": {
     "青铜时代": "约公元前 1700–500 年",
     "早期与中期铁器时代": "约公元前 500 年至公元 800 年",
@@ -230,6 +241,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "秘鲁": "按现今秘鲁地理索引，古代文化、帝国与贸易网络跨越今日国界。前殖民时期采用中安第斯传统分期，各地区起讫时间不一。秘鲁于 1821 年宣告独立，本时间线以 1824 年阿亚库乔战役作导航界标。零条目的时期仍会显示。",
   "挪威": "按现今挪威地理索引，条目分别说明出土、制作、着装或图像地点。史前与中世纪边界为导航约数。萨米服饰按个案所涉社群和地点收录，萨米传统及萨普米文化区跨越现代国界。零条目的时期仍会显示。",
   "印度尼西亚": "按今印度尼西亚的岛屿与群岛索引，历史政权边界、贸易网络与今日国界不同。王国、苏丹国及地方政权长期并存；殖民时期标签只是导航。独立于 1945 年宣告，1949 年荷兰移交主权。零条目的阶段仍会显示。",
   "法国": "本轮按法国欧洲本土的今地理索引。高卢、罗马和法兰克时期的疆域与今法国不同，地方政权、服饰传统与导览分期可以交叠。条目注明地点是制作地、穿用地、出土地还是图像场景。零条目的时期仍会显示。",
@@ -246,6 +258,10 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "秘鲁": [
+    ["秘鲁教育部 · 安第斯历史年表，第 112 页", "https://repositorios.perueduca.pe/pe-recursos/edures/7981497d-4f95-4d7b-9515-05ecf875893b.pdf#page=112"],
+    ["秘鲁官方旅游门户 · 秘鲁历史概览", "https://www.peru.travel/about-peru/history"],
+  ],
   "挪威": [
     ["《挪威大百科全书》· 挪威历史总览", "https://snl.no/Oversikt_over_Norges_historie"],
     ["《挪威大百科全书》· 挪威青铜时代", "https://snl.no/bronsealderen_i_Norge"],
@@ -341,7 +357,7 @@ function japanArea(item) {
 
 const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
-  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod",
+  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod",
 };
 
 function catalogPeriod(item) {
