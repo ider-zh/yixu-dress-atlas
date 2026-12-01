@@ -1,0 +1,53 @@
+{
+  "id": "uz-akchakhan-kala-srosh-panel-tunic",
+  "title": "阿克恰汗卡拉壁画的对鸟纹带长衣",
+  "date": 1,
+  "yearRange": [
+    -100,
+    100
+  ],
+  "when": "约公元前 1 世纪至公元 1 世纪",
+  "era": "工业革命前",
+  "country": "乌兹别克斯坦",
+  "region": "亚洲",
+  "uzbekistanPeriod": "史前、古代绿洲与贵霜",
+  "uzbekistanRegion": "花剌子模、卡拉卡尔帕克与咸海",
+  "indexPlace": "乌兹别克斯坦 · 卡拉卡尔帕克斯坦阿克恰汗卡拉",
+  "place": "壁画出土于今卡拉卡尔帕克斯坦阿姆河三角洲的阿克恰汗卡拉（Akchakhan-kala）遗址礼仪建筑柱厅。",
+  "group": [
+    "男性",
+    "神祇形象"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土壁画 · 阿克恰汗卡拉礼仪建筑柱厅",
+  "material": "壁画残片存白、红、黄等色。中央纹带以方框列纹，工艺可能是绣饰或附加饰片，原衣纤维未明。",
+  "tags": [
+    "古代花剌子模",
+    "礼仪壁画",
+    "长衣",
+    "方框纹带",
+    "腰带"
+  ],
+  "short": "浅地长衣沿身前设狭长纹带。方框内成对出现人首鸡身形象，两侧有红色联珠状圆圈，腰系带垂下两端。画中还可辨宽领饰与城垛形头冠。",
+  "background": "卡拉卡尔帕克与澳大利亚联合考古队在礼仪建筑柱厅发现多幅巨型壁画。格勒内与米纳尔迪依据衣纹中的宗教图像，将这幅辨为祆教神祇斯劳沙（Srōsh）。",
+  "caveat": "服饰来自神祇图像，含有当地礼仪艺术中的象征性纹样。穿搭根据考古队描图补全，披衣、纹带质感和局部形制带有推定。",
+  "sources": [
+    [
+      "Betts 等 · 考古原报告及年代，图 9a–b、12–14",
+      "https://unora.unior.it/handle/11574/202499"
+    ],
+    [
+      "联合考古队 · 巨像服装轮廓，发掘报告图 9b",
+      "https://www.academia.edu/figures/50041193/figure-9-the-colossal-preliminary-reconstruction-the"
+    ],
+    [
+      "Grenet 与 Minardi · 斯劳沙图像，图 6、8 及服装纹带",
+      "https://brill.com/view/journals/acss/27/1/article-p154_5.pdf#page=8"
+    ],
+    [
+      "米纳尔迪 · 壁画鸟纹原始残片照片和描图",
+      "https://www.academia.edu/figures/7538484/figure-3-akchakhan-kala-wall-painting-fragment-of-bird"
+    ]
+  ],
+  "reference": null
+}

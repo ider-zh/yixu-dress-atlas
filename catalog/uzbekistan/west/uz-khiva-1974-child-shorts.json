@@ -1,0 +1,50 @@
+{
+  "id": "uz-khiva-1974-child-shorts",
+  "title": "1974 年希瓦街巷儿童的短袖衫与短裤",
+  "date": 1974,
+  "yearRange": [
+    1974,
+    1974
+  ],
+  "when": "1974 年（摄影者图注）",
+  "uzbekistanRegion": "花剌子模、卡拉卡尔帕克与咸海",
+  "indexPlace": "乌兹别克斯坦 · 花剌子模州希瓦",
+  "place": "摄影者将这组照片标为乌兹别克斯坦希瓦。具体街巷、服装制作地点不详。",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "黑白街头照片 · 亚安·屈纳普 1974 年希瓦系列，第 045 帧",
+  "material": "照片可见深色短袖衫、较浅且布面略有斑驳的宽腿短裤，布料纤维与原色未详。",
+  "tags": [
+    "希瓦",
+    "童装",
+    "日常",
+    "短裤",
+    "苏维埃时期"
+  ],
+  "short": "照片左下方，一名大些的儿童抱着幼童从巷中走来。较大的孩子穿深色短袖衫、浅色宽腿短裤，光脚行走。",
+  "background": "摄影者在希瓦街巷拍下多张当地居民的生活照。这一帧为儿童日常穿着提供了具体年份、场景和可见的上下衣搭配。",
+  "caveat": "原照没有写明穿衣儿童的姓名、性别和确切年龄。幼童遮住部分上装，生成图补齐遮挡并以中性灰调表示明暗。",
+  "sources": [
+    [
+      "亚安·屈纳普 · 1974 年希瓦 045 号照片记录",
+      "https://commons.wikimedia.org/wiki/File:Khiva,_Uzbekistan_74_(045).jpg"
+    ],
+    [
+      "亚安·屈纳普 · 045 号照片原图",
+      "https://upload.wikimedia.org/wikipedia/commons/9/96/Khiva%2C_Uzbekistan_74_%28045%29.jpg"
+    ],
+    [
+      "参考照片许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "caption": "《Khiva, Uzbekistan 74 (045)》，Jaan Künnap 摄，CC BY-SA 4.0。未裁切，缩放并转码为 WebP。",
+  "era": "近现代",
+  "country": "乌兹别克斯坦",
+  "region": "亚洲",
+  "uzbekistanPeriod": "苏维埃时期",
+  "evidence": true,
+  "reference": "images/uz-khiva-1974-child-shorts-reference.webp",
+  "referenceKind": "证据参考图"
+}

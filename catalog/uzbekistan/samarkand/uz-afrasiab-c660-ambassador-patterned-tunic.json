@@ -1,0 +1,45 @@
+{
+  "id": "uz-afrasiab-c660-ambassador-patterned-tunic",
+  "title": "阿夫拉西阿卜使节厅的团纹开衩长衣",
+  "date": 660,
+  "yearRange": [
+    640,
+    680
+  ],
+  "when": "公元 7 世纪中叶",
+  "era": "工业革命前",
+  "country": "乌兹别克斯坦",
+  "region": "亚洲",
+  "uzbekistanPeriod": "粟特绿洲与突厥诸政权",
+  "uzbekistanRegion": "撒马尔罕与中部",
+  "indexPlace": "乌兹别克斯坦 · 撒马尔罕阿夫拉西阿卜",
+  "place": "原壁画来自今撒马尔罕阿夫拉西阿卜遗址使节厅西壁 XXIII:1，藏于阿夫拉西阿卜博物馆。",
+  "group": [
+    "男性",
+    "仪礼队列人物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土壁画 · 使节厅西壁 XXIII:1",
+  "material": "原壁画可辨长衣的浅地与团状纹样；各色纱线、实际染料、织造方法与鞋履材质待考。",
+  "tags": [
+    "粟特",
+    "礼仪",
+    "长衣",
+    "开衩",
+    "团纹"
+  ],
+  "short": "参考西壁图版左侧三名浅衣男子中最靠右的一位。长衣束腰，衣身有团状纹样；斯密森学会的研究将这组衣服辨为下摆侧开衩的长衣。",
+  "background": "使节厅壁画保存了撒马尔罕的仪礼画面。西壁多种服装并列，左侧三人的开衩长衣与右侧两人轮廓细窄的交叠袍可供对照。",
+  "caveat": "图中人物的具体身份与族属难以确认。穿搭补齐残损处的纹样、衣缘、鞋和内层，配色与团纹排列均作简化。",
+  "sources": [
+    [
+      "斯密森学会 · 粟特服装研究，图 3 西壁局部与衣式说明",
+      "https://sogdians.si.edu/sidebars/sogdian-fashion/"
+    ],
+    [
+      "斯密森学会 · 阿夫拉西阿卜使节厅壁画，遗址与作品说明",
+      "https://sogdians.si.edu/afrasiab-mural-paintings/"
+    ]
+  ],
+  "reference": null
+}

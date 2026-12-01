@@ -1,0 +1,52 @@
+{
+  "id": "uz-afrasiab-c1200-qarakhanid-scaled-cap",
+  "title": "喀喇汗宫殿壁画的鳞纹头饰",
+  "date": 1200,
+  "yearRange": [
+    1150,
+    1220
+  ],
+  "when": "约公元 1200 年，晚至 13 世纪初的宫殿壁画",
+  "era": "工业革命前",
+  "country": "乌兹别克斯坦",
+  "region": "亚洲",
+  "uzbekistanPeriod": "伊斯兰王朝与蒙古诸政权",
+  "uzbekistanRegion": "撒马尔罕与中部",
+  "indexPlace": "乌兹别克斯坦 · 撒马尔罕阿夫拉西阿卜城堡",
+  "place": "原画出土于今撒马尔罕阿夫拉西阿卜城堡的喀喇汗时期宫殿遗址，属于接见厅的侧壁画面。",
+  "group": [
+    "男性",
+    "王者形象"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土壁画 · 阿夫拉西阿卜宫殿盘坐人物",
+  "material": "壁画保存浅底鳞纹和帽沿纹带。鳞形是否源于织物、绣纹或覆贴饰件未能确认。",
+  "tags": [
+    "西喀喇汗王朝",
+    "鳞纹",
+    "帽饰",
+    "宫廷壁画"
+  ],
+  "short": "侧壁残片中的人物戴贴近头部的帽饰；浅色鳞形略微交叠排列，额上边沿有独立纹带，两侧垂下深色发绺。",
+  "background": "大都会艺术博物馆的图录将该盘坐人物解读为可能的君主。它与接见厅中体型较大的持箭站立者是不同图像；头饰提供了观察宫廷人物区分方式的一处细节。",
+  "caveat": "人物身份与帽纹工艺仍有待确认。复原以残片可见的头部和肩颈为范围，补全缺失轮廓，衣料与头饰颜色均有推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆《Court and Cosmos》 · 图 32 与鳞纹头饰解读",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Court_and_Cosmos.pdf#page=58"
+    ],
+    [
+      "法国巴黎高师考古研究 · 阿夫拉西阿卜城堡与宫殿断代",
+      "https://archeo.ens.fr/mission/afrasiab-samarkand/"
+    ],
+    [
+      "尤里·卡列夫 · 撒马尔罕城堡喀喇汗壁画的考古研究",
+      "https://s3.amazonaws.com/media.archnet.org/system/publications/contents/5419/original/DPC2164.pdf"
+    ],
+    [
+      "壁画残片照片 · 阿夫拉西阿卜的鳞纹头饰人物",
+      "https://commons.wikimedia.org/wiki/File:Kara-Khanid_ruler_(sitting_cross-legged_on_a_throne),_Afrasiab,_circa_1200_CE.jpg"
+    ]
+  ],
+  "reference": null
+}

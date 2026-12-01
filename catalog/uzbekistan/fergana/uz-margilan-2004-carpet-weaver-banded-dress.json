@@ -1,0 +1,52 @@
+{
+  "id": "uz-margilan-2004-carpet-weaver-banded-dress",
+  "title": "马尔吉兰织毯女工的黑白条纹衣与粉色头巾",
+  "date": 2004,
+  "yearRange": [
+    2004,
+    2004
+  ],
+  "when": "2004 年 9 月 19 日（摄影者图注）",
+  "uzbekistanRegion": "费尔干纳盆地",
+  "indexPlace": "乌兹别克斯坦 · 费尔干纳州马尔吉兰",
+  "place": "摄影者将工坊标为马尔吉兰尤德戈尔利克（Yodgorlik）丝绸厂。穿着衣物的制地未详。",
+  "group": [
+    "女性",
+    "织工"
+  ],
+  "evidenceType": "工坊彩色纪实照片 · upyernoz 摄，Flickr 497110",
+  "material": "彩照可见深浅宽条带、其间密集的点状或环状小纹以及微有光泽的浅粉巾面；实际纤维及织法未详。",
+  "tags": [
+    "马尔吉兰",
+    "劳作",
+    "织毯",
+    "条纹衣",
+    "头巾",
+    "当代"
+  ],
+  "short": "坐在立式织机前的女工穿黑白粗条相间的宽松衣裙。每条宽纹上有相间的细小反色纹样，腰间系深色细带，头巾在近耳侧打结。",
+  "background": "摄影者将画面说明为女子编织地毯，地点在马尔吉兰的丝绸厂。衣着与工作中的织物均可在同一张照片观察。",
+  "caveat": "原照保留坐姿一侧的样式。生成图补齐正面开合、部分衣摆和鞋履。照片无法判断女工身上织物的纤维成分或纹样染织技术。",
+  "sources": [
+    [
+      "upyernoz · 马尔吉兰尤德戈尔利克丝绸厂原始照片",
+      "https://www.flickr.com/photos/upyernoz/497110/"
+    ],
+    [
+      "Wikimedia Commons · 拍摄日期、图注及版权核验",
+      "https://commons.wikimedia.org/wiki/File:Yodgorlik_Silk_Factory,_Margilan_(497110).jpg"
+    ],
+    [
+      "参考照片许可 · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "caption": "《Yodgorlik Silk Factory, Margilan》，upyernoz 摄，CC BY 2.0。未裁切，转码为 WebP。",
+  "era": "近现代",
+  "country": "乌兹别克斯坦",
+  "region": "亚洲",
+  "uzbekistanPeriod": "独立与当代",
+  "evidence": true,
+  "reference": "images/uz-margilan-2004-carpet-weaver-banded-dress-reference.webp",
+  "referenceKind": "证据参考图"
+}

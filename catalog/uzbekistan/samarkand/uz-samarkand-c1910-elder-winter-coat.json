@@ -1,0 +1,50 @@
+{
+  "id": "uz-samarkand-c1910-elder-winter-coat",
+  "title": "20 世纪初撒马尔罕长者的褐色冬袍",
+  "date": 1910,
+  "yearRange": [
+    1905,
+    1915
+  ],
+  "when": "约 1905–1915 年（美国国会图书馆档案断代）",
+  "era": "近现代",
+  "country": "乌兹别克斯坦",
+  "region": "亚洲",
+  "uzbekistanPeriod": "帝俄扩张、地方汗国与政权转型",
+  "uzbekistanRegion": "撒马尔罕与中部",
+  "indexPlace": "乌兹别克斯坦 · 撒马尔罕",
+  "place": "美国国会图书馆编目注明图像拍摄地点为撒马尔罕，衣物制作地未载。",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "evidenceType": "档案照片 · LC-DIG-ppmsc-04441",
+  "material": "原照合成可见褐色袍身、白色缠头巾、条纹袖口和深色鞋。纤维与填絮未详。",
+  "tags": [
+    "长袍",
+    "缠头巾",
+    "冬衣",
+    "档案照片"
+  ],
+  "short": "雪地中的长者穿宽袖褐色长袍，袍摆放至小腿。白色缠头巾有一端垂到侧肩，袖口露出红色细条纹，脚穿深色皮鞋。",
+  "background": "普罗库金-戈尔斯基以三色玻璃底片记录这位手提鸟的男子。雪地和衣物层次记录了撒马尔罕地区一位长者的冬季户外穿戴。",
+  "caveat": "复原取原照中的男子，省去鸟，调整手势。原照未注明长者年龄及确切地点，档案沿用的历史称谓也无法确定其族属。长袍填絮、面料纤维和扣合方式无法从照片判断；合成影像的颜色有偏差，鞋线和遮挡部位为推定。",
+  "sources": [
+    [
+      "美国国会图书馆 · 撒马尔罕长者雪中像",
+      "https://www.loc.gov/pictures/item/2018680195/"
+    ],
+    [
+      "美国国会图书馆 · LC-DIG-ppmsc-04441 彩色合成",
+      "https://www.loc.gov/resource/ppmsc.04441/"
+    ],
+    [
+      "Wikimedia Commons · 原照彩色数字副本（公有领域）",
+      "https://commons.wikimedia.org/wiki/File:Prokudin-Gorskii-53.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/uz-samarkand-c1910-elder-winter-coat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "普罗库金-戈尔斯基摄，后据三色玻璃底片合成；美国国会图书馆版画与摄影部 LC-DIG-ppmsc-04441。Wikimedia Commons 公有领域版本，完整画面缩放并转为 WebP。"
+}

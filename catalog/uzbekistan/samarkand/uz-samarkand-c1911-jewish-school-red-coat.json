@@ -1,0 +1,51 @@
+{
+  "id": "uz-samarkand-c1911-jewish-school-red-coat",
+  "title": "约 1911 年撒马尔罕犹太学童的红袍",
+  "date": 1911,
+  "yearRange": [
+    1905,
+    1915
+  ],
+  "when": "约 1911 年（美国国会图书馆展览纪年，档案断代为 1905–1915 年）",
+  "era": "近现代",
+  "country": "乌兹别克斯坦",
+  "region": "亚洲",
+  "uzbekistanPeriod": "帝俄扩张、地方汗国与政权转型",
+  "uzbekistanRegion": "撒马尔罕与中部",
+  "indexPlace": "乌兹别克斯坦 · 撒马尔罕",
+  "place": "美国国会图书馆编目注明图像拍摄地点为撒马尔罕，衣物制作地未载。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidenceType": "档案照片 · LC-DIG-ppmsc-04442",
+  "material": "原照合成可见素红袍面、深色束带和圆帽，衣料纤维未详。",
+  "tags": [
+    "童装",
+    "长袍",
+    "布腰带",
+    "圆帽",
+    "学校"
+  ],
+  "short": "照片中站在长桌最左端的男孩穿素红长袍，袖身宽松，腰间束一圈窄深色布带，戴低矮深色圆帽。袍摆垂至小腿，露出深色鞋。",
+  "background": "普罗库金-戈尔斯基拍摄了老师与五名犹太学童围桌读书的场面。照片中也有男孩穿彩色伊卡特纹袍或戴皮帽，为同一地点和场合内的穿着差异留下了记录。",
+  "caveat": "复原取画面最左端束带的男孩。原照为玻璃底片三色分色记录的数字合成，配色随合成和媒介而变化。衣襟部分被手臂和桌边遮挡，复原中的开合线与鞋面补全为推定。馆方未载儿童年龄、衣料纤维或制作地。",
+  "sources": [
+    [
+      "美国国会图书馆 · 撒马尔罕犹太学童与老师合影",
+      "https://www.loc.gov/item/2018680204/"
+    ],
+    [
+      "美国国会图书馆 · 《曾经的俄罗斯帝国》展览原页",
+      "https://www.loc.gov/exhibits/empire/ethnic.html"
+    ],
+    [
+      "Wikimedia Commons · 原照彩色数字副本（公有领域）",
+      "https://commons.wikimedia.org/wiki/File:Jewish_Children_with_their_Teacher_in_Samarkand.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/uz-samarkand-c1911-jewish-school-red-coat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "普罗库金-戈尔斯基摄，后据三色玻璃底片合成；美国国会图书馆版画与摄影部 LC-DIG-ppmsc-04442。Wikimedia Commons 公有领域版本，完整画面缩放并转为 WebP。"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "uz-dalvarzintepa-kushan-donor-conical-cap",
+  "title": "达尔韦尔津丘贵霜供养人像的锥形高帽",
+  "date": 150,
+  "yearRange": [
+    1,
+    200
+  ],
+  "when": "公元 1–2 世纪（柏林展览清单断代）",
+  "era": "工业革命前",
+  "country": "乌兹别克斯坦",
+  "region": "亚洲",
+  "uzbekistanPeriod": "史前、古代绿洲与贵霜",
+  "uzbekistanRegion": "南部与苏尔汉河流域",
+  "indexPlace": "乌兹别克斯坦 · 苏尔汉河州达尔韦尔津丘",
+  "place": "头像出土于今苏尔汉河州达尔韦尔津丘（Dalvarzintepa）佛教圣所 DT-1。",
+  "group": [
+    "男性",
+    "供养人"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土彩塑头像 · FASI 0400",
+  "material": "原像为带彩绘的泥塑与石膏；帽身纤维、圆饰材质和初始颜色未能由头像确定。",
+  "tags": [
+    "贵霜",
+    "巴克特里亚",
+    "帽饰",
+    "佛教造像"
+  ],
+  "short": "头像所见高帽从额部向上逐渐收尖，帽面有数列凸起的圆饰，额际沿帽底另饰一行细圆珠，耳部外露。",
+  "background": "1973 年出土的头像常以「贵霜王子」为名展出，也有学者称其为王族供养人。达尔韦尔津丘是昔日北巴克特里亚城市，寺院中的供养人像留下了贵霜时期礼仪服饰的线索。",
+  "caveat": "人物身份为考古解释。不同目录的断代略有差异。本图主要呈现帽形和装饰分布，毡布质感、圆饰的颜色与领口为推定。",
+  "sources": [
+    [
+      "柏林国家博物馆 · 乌兹别克斯坦考古展清单第 33 页第 73 项，FASI 0400",
+      "https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2023/05/03_MVF_230503_Usbekistan_Objektliste.pdf#page=33"
+    ],
+    [
+      "乌兹别克斯坦艺术与文化发展基金会 · 贵霜王子头像照片与出土说明",
+      "https://artsandculture.google.com/asset/head-of-the-kushan-prince/IAGkoOOlXoKbhA?hl=en"
+    ],
+    [
+      "《伊朗百科全书》 · 达尔韦尔津丘佛教雕塑与供养人像",
+      "https://www.iranicaonline.org/articles/dalverzin-tepe/"
+    ]
+  ],
+  "reference": null
+}
