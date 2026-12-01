@@ -46,6 +46,21 @@ function load(query = "") {
   return {node, evaluate: code => runInContext(code, context), writtenUrl: () => url};
 }
 
+test("Period jump and adjacent navigation select stages without dragging the timeline", () => {
+  const {node, evaluate, writtenUrl} = load("?view=time&country=西班牙&period=罗马时期");
+  assert.equal(node("#period-jump").value, "罗马时期");
+  node("#period-jump").onchange({target: {value: "二十世纪以来"}});
+  assert.equal(writtenUrl().searchParams.get("period"), "二十世纪以来");
+  assert.equal(node("#period-forward").disabled, true);
+  node("#period-back").onclick();
+  assert.equal(writtenUrl().searchParams.get("period"), "十九世纪王朝与社会变迁");
+  assert(evaluate('getItems().every(item => item.spainPeriod === "十九世纪王朝与社会变迁")'));
+  const toggle = node("#results").children[0].children[1].children[0].children[1];
+  assert.equal(toggle.attributes["aria-pressed"], "false");
+  toggle.onclick();
+  assert.equal(toggle.attributes["aria-pressed"], "true");
+});
+
 test("All dated records are reachable in the timeline and retain their generated images", () => {
   const {evaluate, node} = load();
   assert.equal(evaluate("getItems().length"), evaluate("historicalItems.length"));

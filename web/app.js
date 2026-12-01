@@ -114,11 +114,28 @@ function cardFor(item) {
     label.textContent = "穿着图暂未载入";
     image.remove();
   }, {once: true});
-  thumb.append(image, label);
+  const fullImage = make("img", "gallery-full-image");
+  fullImage.src = image.src;
+  fullImage.alt = "";
+  fullImage.loading = "lazy";
+  fullImage.setAttribute("aria-hidden", "true");
+  thumb.append(image, fullImage, label);
   const copy = make("div", "card-copy");
   copy.append(make("small", "", [catalogPeriod(item), item.when, item.indexPlace || item.place].filter(Boolean).join(" · ")), make("h3", "", item.title), make("p", "", item.short));
   button.append(thumb, copy);
-  article.append(button);
+  const full = make("button", "gallery-full-toggle", "看全图");
+  full.type = "button";
+  full.setAttribute("aria-pressed", "false");
+  full.setAttribute("aria-label", "看全图：" + item.title);
+  let expanded = false;
+  full.onclick = () => {
+    expanded = !expanded;
+    full.setAttribute("aria-pressed", String(expanded));
+    full.textContent = expanded ? "收起全图" : "看全图";
+    full.setAttribute("aria-label", full.textContent + "：" + item.title);
+  };
+  image.addEventListener("error", () => { full.hidden = true; fullImage.remove(); }, {once: true});
+  article.append(button, full);
   return article;
 }
 function detailFigure(title, path, alt, caption) {
@@ -265,7 +282,8 @@ function timelineOptions(stages) {
       : stages.map(([label, items]) => [label, items.length])),
   ];
   const signature = JSON.stringify([state.country, buttons]);
-  if (rail.dataset.periods !== signature) {
+  const buttonsChanged = rail.dataset.periods !== signature;
+  if (buttonsChanged) {
     rail.dataset.periods = signature;
     rail.replaceChildren(...buttons.map(([period, count]) => {
       const button = make("button", "period-stop");
@@ -280,21 +298,25 @@ function timelineOptions(stages) {
       if (years) button.append(make("span", "period-years", years));
       else if (period === "跨时期") button.append(make("span", "period-years", "按条目断代"));
       button.append(make("small", "period-count", count + " 条"));
-      button.onclick = () => {
-        state.period = period;
-        sync();
-        render();
-      };
+      button.onclick = () => selectPeriod(period);
       return button;
+    }));
+    $("#period-jump").replaceChildren(...buttons.map(([period, count]) => {
+      const years = historicalStageRange(state.country, period);
+      const option = make("option", "", [period || "全部时期", years, count + " 条"].filter(Boolean).join(" · "));
+      option.value = period;
+      option.disabled = Boolean(period && !count);
+      return option;
     }));
     rail.scrollTo({left: 0, behavior: "instant"});
   }
+  $("#period-jump").value = state.period;
   const selectionChanged = rail.dataset.activePeriod !== state.period;
   rail.dataset.activePeriod = state.period;
   for (const button of rail.children) {
     button.setAttribute("aria-pressed", String(button.dataset.period === state.period));
   }
-  if (selectionChanged) revealActivePeriod(rail);
+  if (buttonsChanged || selectionChanged) revealActivePeriod(rail, !buttonsChanged);
   updatePeriodControls();
   const note = $("#period-note");
   const sources = chronologySources[state.country];
@@ -312,36 +334,63 @@ function timelineOptions(stages) {
   }
 }
 
-function revealActivePeriod(rail) {
+function selectPeriod(period) {
+  if (state.period === period) return;
+  state.period = period;
+  sync();
+  render();
+}
+
+function motionAllowed() {
+  return !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+}
+
+function revealActivePeriod(rail, animate = false) {
   const button = rail.querySelector('[aria-pressed="true"]');
   if (!button) return;
-  const start = button.offsetLeft;
-  const end = start + button.offsetWidth;
-  if (start < rail.scrollLeft) rail.scrollTo({left: start - 12, behavior: "instant"});
-  else if (end > rail.scrollLeft + rail.clientWidth) {
-    rail.scrollTo({left: end - rail.clientWidth + 12, behavior: "instant"});
-  }
+  const center = button.offsetLeft + button.offsetWidth / 2 - rail.clientWidth / 2;
+  rail.scrollTo({left: Math.max(0, center), behavior: animate && motionAllowed() ? "smooth" : "instant"});
+}
+
+function periodNavigation() {
+  const stops = [...$("#period-rail").children].filter(button => !button.disabled);
+  return {stops, index: stops.findIndex(button => button.dataset.period === state.period)};
 }
 
 function updatePeriodControls() {
-  const rail = $("#period-rail");
-  const remaining = rail.scrollWidth - rail.clientWidth;
-  $("#period-controls").hidden = remaining <= 2;
-  $("#period-back").disabled = rail.scrollLeft <= 1;
-  $("#period-forward").disabled = rail.scrollLeft >= remaining - 1;
+  const {stops, index} = periodNavigation();
+  $("#period-controls").hidden = stops.length <= 1;
+  $("#period-back").disabled = index <= 0;
+  $("#period-forward").disabled = index >= stops.length - 1;
+  const label = stops[index]?.dataset.period;
+  $("#period-position").textContent = label
+    ? label + " · " + index + " / " + (stops.length - 1)
+    : stops.length > 1 ? (stops.length - 1) + " 个可浏览时期" : "";
 }
 
 const periodRail = $("#period-rail");
-periodRail.addEventListener("scroll", updatePeriodControls, {passive: true});
 if (typeof ResizeObserver !== "undefined") {
-  new ResizeObserver(() => {
-    revealActivePeriod(periodRail);
-    updatePeriodControls();
-  }).observe(periodRail);
+  new ResizeObserver(() => revealActivePeriod(periodRail)).observe(periodRail);
 }
-$("#period-back").onclick = () => periodRail.scrollBy({left: -periodRail.clientWidth * .75});
-$("#period-forward").onclick = () => periodRail.scrollBy({left: periodRail.clientWidth * .75});
-
+function stepPeriod(direction, from) {
+  const {stops, index} = periodNavigation();
+  const focusedIndex = from ? stops.indexOf(from) : -1;
+  const nextIndex = (focusedIndex === -1 ? index : focusedIndex) + direction;
+  const target = direction === "first" ? stops[0] : direction === "last" ? stops.at(-1) : stops[nextIndex];
+  if (!target) return;
+  if (state.period === target.dataset.period) revealActivePeriod(periodRail, true);
+  else selectPeriod(target.dataset.period);
+  if (from) target.focus({preventScroll: true});
+}
+$("#period-jump").onchange = event => selectPeriod(event.target.value);
+$("#period-back").onclick = () => stepPeriod(-1);
+$("#period-forward").onclick = () => stepPeriod(1);
+periodRail.addEventListener("keydown", event => {
+  const commands = {ArrowLeft: -1, ArrowRight: 1, Home: "first", End: "last"};
+  if (!Object.hasOwn(commands, event.key) || event.altKey || event.ctrlKey || event.metaKey) return;
+  event.preventDefault();
+  stepPeriod(commands[event.key], event.target);
+});
 
 const galleryGrid = "row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4";
 
@@ -431,6 +480,7 @@ function render() {
     empty.append(make("p", "", "这个组合尚未收录条目。"), reset);
     results.append(empty);
   }
+  window.cinemaExperience?.update(state);
 }
 
 function openDetail(id){
