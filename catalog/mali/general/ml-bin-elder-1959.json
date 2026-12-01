@@ -1,0 +1,41 @@
+{
+  "id": "ml-bin-elder-1959",
+  "title": "宾村班马纳长者的浅色帽与深开领宽衣",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "地点未详",
+  "maliPeriod": "法国殖民时期",
+  "date": 1959,
+  "yearRange": [
+    1959,
+    1959
+  ],
+  "when": "1959 年 10 月（档案拍摄日期）",
+  "indexPlace": "马里 · 宾村",
+  "place": "Eliot Elisofon 的档案标作马里宾村（Bin）。同一底片卷的村景注明位于班马纳地区东部，现代行政归属未详。",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "田野档案照片",
+  "material": "单色照片所见织物，原色与纤维未详",
+  "tags": [
+    "田野档案照片"
+  ],
+  "short": "后排长者头戴贴头浅帽，肩上的浅调布宽展，深开领沿边向胸前聚褶，领下露出颜色较深的一层。",
+  "background": "史密森尼 Eliot Elisofon 摄影档案 EENG-XII-1, 32 明确将坐在后方的人题为长者。卡片据摄影师记录注明 1959 年 10 月。",
+  "caveat": "复原只取后方长者的头肩。档案未记录年龄数值、袖缝结构与领内的布料构造。",
+  "sources": [
+    [
+      "史密森尼 · Child and old man, Bin village，EENG-XII-1, 32",
+      "https://sova.si.edu/record/eepa.1973-001/ref27104"
+    ],
+    [
+      "史密森尼 · 同一底片卷的宾村村景",
+      "https://africa.si.edu/archives/object/sova-eepa-1973-001-ref32766"
+    ]
+  ],
+  "reference": null
+}

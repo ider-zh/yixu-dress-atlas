@@ -1,0 +1,43 @@
+{
+  "id": "ml-segou-fiber-performer",
+  "title": "塞古明信片中的束顶纤维罩衣",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "塞古与尼日尔河中游",
+  "maliPeriod": "法国殖民时期",
+  "date": 1906,
+  "yearRange": [
+    1906,
+    1906
+  ],
+  "when": "1906 年（明信片断代）",
+  "indexPlace": "马里 · 塞古一带",
+  "place": "François-Edmond Fortier 图题标为塞古一带，确切村镇不详。",
+  "group": [
+    "未限定",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "照片所见细条纤维，具体植物未详",
+  "tags": [
+    "历史明信片"
+  ],
+  "short": "群像中央偏左的表演者头戴顶端紧束的纤维帽，帽沿垂穗。肩上的长纤维绕身散开，原图仍可见面部和小腿。",
+  "background": "Fortier 的 1169 号纸卡题为塞古的鼓乐，后来的研究提出它可能表现 Kôrêdugaw 表演者。",
+  "caveat": "复原单取束顶纤维装。面部露出范围、纤维垂长与摆动为近似，植物种类、内层和仪式角色未详。",
+  "sources": [
+    [
+      "Edmond Fortier 研究项目 · 第 1169 号明信片",
+      "https://edmondfortier.org.br/postal/03-07-cgf1169/"
+    ],
+    [
+      "维基共享资源 · 塞古明信片的公有领域图版",
+      "https://commons.wikimedia.org/wiki/File:Soudan-R%C3%A9gion_de_S%C3%A9gou._Tam-Tam_de_griots._(AOF).jpg"
+    ]
+  ],
+  "reference": "images/ml-segou-fiber-performer-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "François-Edmond Fortier 1906 年明信片，整幅转为 WebP。维基共享资源标注公有领域。"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "ml-djenne-copper-necklace",
+  "title": "古杰内的梯形垂片铜合金项链",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "尼日尔河内陆三角洲与多贡高地",
+  "maliPeriod": "马里帝国兴盛",
+  "date": 1350,
+  "yearRange": [
+    1301,
+    1400
+  ],
+  "when": "可能为 14 世纪（馆藏推定）",
+  "indexPlace": "马里 · 古杰内一带",
+  "place": "大都会艺术博物馆归属今马里尼日尔河内陆三角洲的古杰内一带，未列具体发现地点。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "馆藏金属饰件",
+  "material": "铸造铜合金、棉绳（馆藏记录）",
+  "tags": [
+    "馆藏金属饰件"
+  ],
+  "short": "链上有一段大小不一的金属件；正中是最大的外展梯形垂片，两侧较短，间有一枚细束状垂件。",
+  "background": "大都会艺术博物馆 1998.480.6 将此物列入尼日尔河中游文化。馆方指出当地 13 至 14 世纪陶塑中可见相近佩饰。",
+  "caveat": "馆方对 14 世纪的断代保留问号。复原示意佩戴尺度，衣服、原绳结和金属刚制成时的色泽未详。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 项链 1998.480.6",
+      "https://www.metmuseum.org/art/collection/search/317909"
+    ]
+  ],
+  "reference": "images/ml-djenne-copper-necklace-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆开放获取原物照片，公有领域，整幅转为 WebP。"
+}

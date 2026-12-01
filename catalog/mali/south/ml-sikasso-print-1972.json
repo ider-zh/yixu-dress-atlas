@@ -1,0 +1,43 @@
+{
+  "id": "ml-sikasso-print-1972",
+  "title": "锡卡索农展上的棕红浅点长衣",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "巴马科、锡卡索与南部",
+  "maliPeriod": "独立与当代",
+  "date": 1972,
+  "yearRange": [
+    1972,
+    1972
+  ],
+  "when": "1972 年（幻灯片档案）",
+  "indexPlace": "马里 · 锡卡索",
+  "place": "马里南部锡卡索的农业展会，来源为莱顿非洲研究中心收藏的反转片。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史彩色照片",
+  "material": "彩照所见花纹布；实际纤维与印染方法未详",
+  "tags": [
+    "历史彩色照片"
+  ],
+  "short": "画面中央的女子从背后可见棕红浅点布、方形背领和稍外展的长下摆，头巾花色与衣身接近。",
+  "background": "Fred P. M. van der Kraaij 于 1972 年记录了锡卡索的展会。彩色反转片保留同场不同织物的色泽。",
+  "caveat": "背面细节较清晰，正面裁剪和腰间接合方式看不清。复原参照该女子的背面轮廓。",
+  "sources": [
+    [
+      "莱顿非洲研究中心 · Fred van der Kraaij 收藏，第 02–021 号",
+      "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_F._van_der_Kraaij_Collection_-_02_-_021_-_Une_femme_africaine_en_jupe_rouge_avec_un_panier_tress%C3%A9_lors_d%27une_foire_agricole_-_Sikasso,_Mali,_1972.tif"
+    ],
+    [
+      "照片与据此制作的衍生图 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ml-sikasso-print-1972-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Fred P. M. van der Kraaij 摄于 1972 年，CC BY-SA 4.0。保留首帧画幅并转为 WebP。"
+}

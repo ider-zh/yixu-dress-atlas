@@ -1,0 +1,36 @@
+{
+  "id": "ml-kolokani-mud-wrapper",
+  "title": "科洛卡尼织物师迪亚拉的十字与折线泥染围布",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "巴马科、锡卡索与南部",
+  "maliPeriod": "独立与当代",
+  "date": 1992,
+  "yearRange": [
+    1992,
+    1992
+  ],
+  "when": "1992 年（馆藏断代）",
+  "indexPlace": "马里 · 科洛卡尼",
+  "place": "史密森尼登记为马里；科洛卡尼是馆方标注的作者工作地。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "馆藏染织",
+  "material": "棉，泥染",
+  "tags": [
+    "馆藏染织"
+  ],
+  "short": "近方形深调围布上，从一边到另一边交替排列浅色小十字与折线块，四周以数列纤细重复纹围边。",
+  "background": "史密森尼国家非洲艺术博物馆藏 2012-9-1。作品由科洛卡尼的 Nakunte Diarra 创作，馆方把它放在贝莱杜古泥染传统中讨论。",
+  "caveat": "图录复原显示其作为围布上身时的尺寸关系，具体穿用者、年龄与场合未有记录。",
+  "sources": [
+    [
+      "史密森尼国家非洲艺术博物馆 · Cloth，2012-9-1",
+      "https://africa.si.edu/collection/object/nmafa_2012-9-1"
+    ]
+  ],
+  "reference": null
+}

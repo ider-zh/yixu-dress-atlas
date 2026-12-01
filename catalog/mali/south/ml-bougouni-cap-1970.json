@@ -1,0 +1,37 @@
+{
+  "id": "ml-bougouni-cap-1970",
+  "title": "布古尼班马纳男子的之字纹低圆帽",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "巴马科、锡卡索与南部",
+  "maliPeriod": "独立与当代",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年 7 月（档案拍摄日期）",
+  "indexPlace": "马里 · 布古尼",
+  "place": "马里南部布古尼，史密森尼照片的拍摄地点。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "田野档案照片",
+  "material": "单色照片所见织物，纤维和原色未详",
+  "tags": [
+    "田野档案照片"
+  ],
+  "short": "低圆帽贴额，帽面由浅底上的多列深色斜折纹组成，帽口有深色细边；宽领深衣下面露出浅色内层。",
+  "background": "Eliot Elisofon 摄影档案将这张肖像定在 1970 年 7 月，人物归为班马纳人。",
+  "caveat": "照片只覆盖头肩，复原沿用同样范围。帽面的织法、纤维、原色和下装未详。",
+  "sources": [
+    [
+      "史密森尼 Eliot Elisofon 摄影档案 · 布古尼肖像",
+      "https://africa.si.edu/archives/object/sova-eepa-1973-001-ref27097"
+    ]
+  ],
+  "reference": null
+}

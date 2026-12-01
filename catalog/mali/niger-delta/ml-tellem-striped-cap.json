@@ -1,0 +1,40 @@
+{
+  "id": "ml-tellem-striped-cap",
+  "title": "班迪亚加拉特莱姆条纹棉帽",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "尼日尔河内陆三角洲与多贡高地",
+  "maliPeriod": "早期城镇与瓦加杜",
+  "date": 1190,
+  "yearRange": [
+    1001,
+    1500
+  ],
+  "when": "约 11–15 世纪（展览断代）",
+  "indexPlace": "马里 · 班迪亚加拉",
+  "place": "今马里班迪亚加拉断崖一带的特莱姆文化，图版未注明这件帽子的具体洞穴。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "出土织物展览图",
+  "material": "棉，馆方登记；具体染料未详",
+  "tags": [
+    "出土织物展览图"
+  ],
+  "short": "四件棉质头饰中左下方一件，顶缘为圆弧，帽口横直，褐底上排列窄幅暖色和暗绿调竖纹。",
+  "background": "大都会艺术博物馆的萨赫勒展览将该组头饰断代为 11 至 15 世纪；标签包含三件兜帽与一件帽。",
+  "caveat": "索引落于展览断代的前段。原图同组材料的出土细节有限，复原中的帽深及头部大小为近似。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 萨赫勒展藏，Three Bonnets and a Cap",
+      "https://www.metmuseum.org/exhibitions/sahel-art-empire-sahara/exhibition-objects"
+    ],
+    [
+      "联合国教科文组织 · 班迪亚加拉断崖",
+      "https://whc.unesco.org/en/list/516/"
+    ]
+  ],
+  "reference": null
+}

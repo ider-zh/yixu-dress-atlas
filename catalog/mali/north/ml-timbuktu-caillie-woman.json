@@ -1,0 +1,43 @@
+{
+  "id": "ml-timbuktu-caillie-woman",
+  "title": "1830 年廷巴克图版画里的长宽袖女袍",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "廷巴克图与北部",
+  "maliPeriod": "塞古、马西纳与区域变局",
+  "date": 1830,
+  "yearRange": [
+    1828,
+    1830
+  ],
+  "when": "1828–1830 年（游历、刊图）",
+  "indexPlace": "马里 · 廷巴克图",
+  "place": "出版物图题指向廷巴克图，人物身份与原画完成地点未录。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "版画所见织物；纤维与色泽未详",
+  "tags": [
+    "历史版画"
+  ],
+  "short": "女子穿近脚踝的长袍，小圆领下布褶纵垂，两袖宽阔，颈部层叠饰串，发髻向上收束。",
+  "background": "图版刊在 René Caillié 的游记英译本第 2 卷。1828 年旅记对当地女子披垂的棉布和穿衣方式另有文字描述。",
+  "caveat": "以刊行版画的成人为复原对象。未记录原画是否直接写生，服装色泽、首饰材质与穿法细节按图推定。",
+  "sources": [
+    [
+      "纽约公共图书馆 · Woman of the City of Timbuctoo，图版 1257587",
+      "https://old-digitalcollections.nypl.org/items/510d47da-6f39-a3d9-e040-e00a18064a99"
+    ],
+    [
+      "普林斯顿大学图书馆 · René Caillié 旅行插图与引文",
+      "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/caillie/caillie-images.html"
+    ]
+  ],
+  "reference": "images/ml-timbuktu-caillie-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1830 年版画，纽约公共图书馆开放获取图像。裁出成人头肩与上衣，转为 WebP。"
+}

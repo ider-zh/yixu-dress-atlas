@@ -1,0 +1,48 @@
+{
+  "id": "ml-lomasa-indigo-1850",
+  "title": "约 1850 年 Lomasa 靛蓝宽袍的盘线刺绣",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "地点未详",
+  "maliPeriod": "塞古、马西纳与区域变局",
+  "date": 1850,
+  "yearRange": [
+    1830,
+    1870
+  ],
+  "when": "可能为约 1850 年（馆藏研究推定）",
+  "indexPlace": "马里 · 具体地点未详",
+  "place": "研究将这类刺绣袍与今马里索宁克服饰传统联系起来，馆藏 III 26’552 的具体制作地未列。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "馆藏织物图版与裁片图",
+  "material": "靛蓝染织物，进口丝线刺绣与盘线",
+  "tags": [
+    "馆藏织物图版与裁片图"
+  ],
+  "short": "深色衣料上有绕成大螺旋的连续线条，交叉的长刺形轮廓与小菱形交错，裁片图显示袖身横、竖条幅拼接。",
+  "background": "巴塞尔文化博物馆的 Bernhard Gardi 将这件 Lomasa 估为约 1850 年，并在图 1、图 4 刊出裁片和刺绣。另有 1894 年杰内男子穿同类袍的图像。",
+  "caveat": "实物与 1894 年照片是两件衣物。复原以所藏实物的刺绣和裁片图为依据，绣线精确色调、整衣穿法及穿者未详。",
+  "sources": [
+    [
+      "Bernhard Gardi · 巴塞尔文化博物馆，III 26’552，图注",
+      "https://www.panafprehistory.org/images/uploads/LES_BOUBOUS_MALIENS-_UNE_TRADITION_MILLENAIRE_Bernhard_Gardi.pdf#page=7"
+    ],
+    [
+      "图 1 · Lomasa 裁片",
+      "https://www.panafprehistory.org/images/uploads/LES_BOUBOUS_MALIENS-_UNE_TRADITION_MILLENAIRE_Bernhard_Gardi.pdf#page=8"
+    ],
+    [
+      "图 4 · Lomasa 刺绣",
+      "https://www.panafprehistory.org/images/uploads/LES_BOUBOUS_MALIENS-_UNE_TRADITION_MILLENAIRE_Bernhard_Gardi.pdf#page=10"
+    ],
+    [
+      "图 6 · 1894 年杰内穿着照片",
+      "https://www.panafprehistory.org/images/uploads/LES_BOUBOUS_MALIENS-_UNE_TRADITION_MILLENAIRE_Bernhard_Gardi.pdf#page=12"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ml-dourou-boro-yellow-bead",
+  "title": "杜鲁博罗墓地的短圆柱形黄色玻璃珠",
+  "country": "马里",
+  "region": "西非",
+  "maliRegion": "尼日尔河内陆三角洲与多贡高地",
+  "maliPeriod": "早期城镇与瓦加杜",
+  "date": 725,
+  "yearRange": [
+    600,
+    850
+  ],
+  "when": "约公元 600–850 年（墓地末期使用断代）",
+  "indexPlace": "马里 · 杜鲁博罗",
+  "place": "今马里班迪亚加拉断崖一带杜鲁博罗（Dourou-Boro）墓地。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "考古玻璃珠图版",
+  "material": "不透明黄色玻璃",
+  "tags": [
+    "考古玻璃珠图版"
+  ],
+  "short": "图 2 的 DB-4 是一颗短圆柱形黄珠，边沿圆钝，中心贯通；表 1 所列长 5.4 毫米、直径 6.7 毫米。",
+  "background": "日内瓦大学等机构发掘和研究了杜鲁博罗玻璃珠。研究以多件有机材料的碳十四测年把遗址最后的丧葬活动定在公元 600 至 850 年，DB-4 归于这一使用阶段。",
+  "caveat": "年代取自考古环境，珠子未单件测年。图录以单珠与细绳示意穿孔。原串联方式、使用部位及穿用者均未详。",
+  "sources": [
+    [
+      "Truffa Giachet 等 · PLOS ONE 考古和成分研究",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0242027"
+    ],
+    [
+      "Truffa Giachet 等 · 图 2 与样品 DB-4",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0242027#pone-0242027-g002"
+    ],
+    [
+      "原图授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/ml-dourou-boro-yellow-bead-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Miriam Truffa Giachet、Bernard Gratuze、Anne Mayor、Eric Huysecom，PLOS ONE（2020）图 2。CC BY 4.0，整幅转为 WebP。图中红色碎片 DB-5 后由研究判为近现代。"
+}
