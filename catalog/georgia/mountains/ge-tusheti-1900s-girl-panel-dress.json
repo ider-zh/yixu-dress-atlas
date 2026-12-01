@@ -1,0 +1,41 @@
+{
+  "id": "ge-tusheti-1900s-girl-panel-dress",
+  "title": "1900 年代图舍季女孩的横带前襟长裙",
+  "date": 1905,
+  "yearRange": [
+    1900,
+    1909
+  ],
+  "when": "1900 年代（摄影博物馆编年）",
+  "era": "近现代",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "georgiaRegion": "大高加索山地",
+  "indexPlace": "格鲁吉亚 · 图舍季",
+  "place": "馆方将影像人物与拍摄场景定为格鲁吉亚东北山区的图舍季（Tusheti），具体村落未详。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志群像照片 · 格鲁吉亚摄影博物馆《Tushetians in Traditional Dress》",
+  "material": "照片中可辨深色布料和明暗相间的横带，纤维及色彩未详。",
+  "tags": [
+    "儿童服饰",
+    "长袖",
+    "横带前襟",
+    "褶裙",
+    "山地服饰"
+  ],
+  "short": "采用画面从左数第三人，即坐着的成年男子右侧的女孩。她梳中分头发，长袖且袖身较窄，胸前中央布片上横排数道深色带纹，腰部下方展开为有纵褶的裙。",
+  "background": "格鲁吉亚摄影博物馆将照片归在图舍季的区域服饰资料中，同一张照片可见男、女和不同年龄人物的服装差异。影像由 Giorgi Gersamia 收藏，馆方将拍摄者归于 Vasil Roinashvili。",
+  "caveat": "摄影归属尚未完全确认，女孩姓名及确切年龄无记录。邻座挡住靠近裙摆及鞋的部分，复原补全的是裙长、鞋、背面与色泽，原照授权状况未明。",
+  "sources": [
+    [
+      "格鲁吉亚摄影博物馆 · 图舍季地区服饰群像",
+      "https://photomuseum.ge/en/photo/tushetians-in-traditional-dress/"
+    ]
+  ],
+  "reference": null
+}

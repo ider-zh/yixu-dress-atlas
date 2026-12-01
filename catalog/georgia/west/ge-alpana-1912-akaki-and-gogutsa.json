@@ -1,0 +1,31 @@
+{
+  "id": "ge-alpana-1912-akaki-and-gogutsa",
+  "title": "1912 年阿尔帕纳合影里的长者翻领套装与儿童连衣裙",
+  "date": 1912,
+  "yearRange": [1912, 1912],
+  "when": "1912 年 7 月 21 日（合影图注）",
+  "era": "近现代",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "indexPlace": "格鲁吉亚 · 莱奇胡米 · 阿尔帕纳",
+  "place": "原照图注指向莱奇胡米的阿尔帕纳村。这是两人在合影中穿用衣服的地点，制作地点未载。",
+  "group": ["男性", "女性", "儿童", "年长者"],
+  "evidence": true,
+  "evidenceType": "有地点与人物署名的历史合影 · 摄影者未详",
+  "material": "黑白影像可辨深色外套、浅色领口与袖口、浅色童裙、长袜及鞋面有横带的深色鞋。原色与纤维未详。",
+  "tags": ["莱奇胡米", "翻领外套", "儿童连衣裙", "长袜", "横带鞋", "历史照片"],
+  "short": "原照中央，72 岁的诗人阿卡基·采列捷利穿深色翻领外套、浅色衬衣和深色长裤。他抱着约 4 岁的果古察·库普拉什维利。女孩穿宽松的浅色短袖裙、浅色长袜和鞋面有横带的深色鞋。",
+  "background": "1912 年 7 月，阿卡基启程访问拉恰与莱奇胡米，沿途受到当地民众欢迎。村中合影记录了两个有姓名的穿着者。格鲁吉亚国家档案馆的电影节图录注明阿卡基旅行时 72 岁，格鲁吉亚国家科学院百科记录果古察生于 1908 年 4 月 15 日。",
+  "caveat": "复原沿用单色影像，只表现合影中央的诗人与怀中的女孩。人物站姿和背景经重新构图。原照遮挡处的衣片和鞋的结构做了低限度补全。图注将拍摄日期写为 1912 年 7 月 21 日，文件栏的 2008 年时间属于数字翻拍。同期纪录片另有摄影署名，不能据此判定合影作者。",
+  "sources": [
+    ["维基共享资源 · 阿尔帕纳合影、人物及日期的格鲁吉亚文图注", "https://commons.wikimedia.org/wiki/File:Akaki_Tsereteli_%26_Gogutsa_Kuprashvili.jpg"],
+    ["格鲁吉亚国家档案馆 · 阿卡基的 1912 年旅行及同期影像", "https://www.archive.gov.ge/en/akaki-tsereteli-180-1"],
+    ["格鲁吉亚国家档案馆 · 档案电影节图录，诗人 72 岁", "https://archive.gov.ge/storage/files/doc/programa_da_katalogi_opt.pdf#page=13"],
+    ["格鲁吉亚国家科学院百科 · 尼诺（果古察）·库普拉什维利生平", "https://georgianencyclopedia.ge/en/pdf-export/28251#page=1"]
+  ],
+  "reference": "images/ge-alpana-1912-akaki-and-gogutsa-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1912 年阿尔帕纳历史合影，摄影者未详。维基共享资源标注公有领域，保持原图画幅，转码为 WebP。"
+}

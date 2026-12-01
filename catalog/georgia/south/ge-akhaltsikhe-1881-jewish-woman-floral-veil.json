@@ -1,0 +1,30 @@
+{
+  "id": "ge-akhaltsikhe-1881-jewish-woman-floral-veil",
+  "title": "1881 年阿哈尔齐赫犹太女性的花纹盖巾与宽袖外衣",
+  "date": 1881,
+  "yearRange": [1881, 1881],
+  "when": "1881 年（照片图注及研究图版）",
+  "era": "近现代",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "georgiaRegion": "南部与梅斯赫季",
+  "indexPlace": "格鲁吉亚 · 阿哈尔齐赫",
+  "place": "照片的馆藏题名和研究图版均标注阿哈尔齐赫，未注明服装制作地点。",
+  "group": ["女性"],
+  "evidence": true,
+  "evidenceType": "民族志历史照片 · 德米特里·尼基京摄",
+  "material": "黑白图像可辨有光泽的面料、花纹织物、珠串状颈饰、盘片状垂饰与有纹腰带。原色、织物与装饰材质未详。",
+  "tags": ["阿哈尔齐赫", "格鲁吉亚犹太人", "花纹盖巾", "宽袖", "腰带", "民族志摄影"],
+  "short": "照片中的女子戴有窄浅边的深色头衣，花纹盖巾自头顶垂至双肩及膝上，下缘绕过下颌。颈部叠戴细密饰带并垂下圆片。外衣收腰，袖口由窄浅边勾出，腰带中央有小圆扣与垂饰。",
+  "background": "ANU 犹太人民博物馆记载，19 世纪有来自格鲁吉亚其他地方的犹太居民迁入阿哈尔齐赫，部分从事连接格鲁吉亚与周边地区的贸易。尼基京拍摄的是一位未留姓名的当地女性。研究图版将她列作格鲁吉亚犹太人。",
+  "caveat": "沿用档案照片的黑白和坐像取景。部分纹样、颈饰的连接与掩于盖巾下的层次为视觉推定。本次摄影的具体场合与衣物用途均未载。",
+  "sources": [
+    ["维基共享资源 · 尼基京 1881 年照片，转自库恩斯特卡梅拉博物馆展览档案", "https://commons.wikimedia.org/wiki/File:%D0%95%D0%B2%D1%80%D0%B5%D0%B9%D0%BA%D0%B0._%D0%90%D1%85%D0%B0%D0%BB%D1%86%D0%B8%D1%85._%D0%93%D1%80%D1%83%D0%B7%D0%B8%D1%8F._%D0%95%D0%B2%D1%80%D0%B5%D0%B8._%D0%A4%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84_%D0%94.%D0%90._%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D0%B8%D0%BD._1881_%D0%B3.jpg"],
+    ["阿里埃勒大学论文集 · 高加索、格鲁吉亚和布哈拉犹太人研究，同一照片图注", "https://iverieli.nplg.gov.ge/bitstream/1234/328873/1/StudiesInCaucasianGeorgianAndBukharanJewry.pdf#page=4"],
+    ["ANU 犹太人民博物馆 · 阿哈尔齐赫犹太社群", "https://dbs.anumuseum.org.il/skn/en/c6/e265521/Place/Akhaltsikhe"]
+  ],
+  "reference": "images/ge-akhaltsikhe-1881-jewish-woman-floral-veil-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "德米特里·尼基京 1881 年拍摄的阿哈尔齐赫女性，维基共享资源标记公有领域。保留原图画幅与编号，转码为 WebP。"
+}

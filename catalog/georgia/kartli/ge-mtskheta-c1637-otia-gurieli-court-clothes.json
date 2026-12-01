@@ -1,0 +1,60 @@
+{
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "ge-mtskheta-c1637-otia-gurieli-court-clothes",
+  "title": "生命之柱大教堂壁画中奥蒂亚的毛帽与花纹披衣",
+  "date": 1637,
+  "yearRange": [
+    1637,
+    1645
+  ],
+  "when": "约 1637–1638 年，另有图录将原作断为 1640 年代",
+  "georgiaPeriod": "王国分立与帝国之间",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "indexPlace": "格鲁吉亚 · 姆茨赫塔生命之柱大教堂",
+  "place": "所据初始图像为姆茨赫塔生命之柱大教堂（Svetitskhoveli）东南柱的玛丽亚姆与儿子奥蒂亚双人像。以 1847 年刊行摹本右侧的奥蒂亚为服饰主体。",
+  "group": [
+    "男性",
+    "青少年",
+    "贵族"
+  ],
+  "evidenceType": "同时代壁画及其 1847 年刊行摹本 · 格里戈里·加加林",
+  "material": "摹本画有带毛边的帽、披衣、花纹袍及白鞋。图像无法确定织物成分和毛皮种类。",
+  "tags": [
+    "奥蒂亚·古里埃利",
+    "宫廷服饰",
+    "毛帽",
+    "披衣",
+    "花卉纹"
+  ],
+  "short": "少年头戴带宽毛边与短羽的帽，披橙红色花纹披衣。浅色有袖袍露在内侧，前襟有短横列扣合细节，脚穿白色尖头鞋。",
+  "background": "奥蒂亚·古里埃利是卡尔特利王后玛丽亚姆·达迪亚尼之子。研究根据王后的再婚和奥蒂亚的生平将壁画断在 1637–1638 年，并将画中的他估作 12–13 岁。格鲁吉亚国家博物馆图录将这幅壁画的另一摹本标为原作 1640 年代。",
+  "caveat": "复原依据加加林在 19 世纪刊行的壁画摹本，披衣色彩、花纹密度和鞋面结构都可能受临摹与印刷影响。此处的时间索引指原作，不指 1847 年摹本。",
+  "sources": [
+    [
+      "格里戈里·加加林 ·《高加索风景图集》（1847），壁画摹本及 CC0 1.0 注明",
+      "https://commons.wikimedia.org/wiki/File:Mariam_Dadiani_with_her_son_Otia_Gurieli,_copy_by_Grigory_Gagarin.jpg"
+    ],
+    [
+      "格鲁吉亚艺术宫 · 加加林摹本的数字化出版物",
+      "https://artpalace.ge/assets/services_items/QSOVILI-SAQARTVELODAN-1.pdf"
+    ],
+    [
+      "Tamar Demetrashvili、Tamar Lekveishvili ·《16 至 17 世纪格鲁吉亚贵族服饰中的伊朗影响》",
+      "https://www.academia.edu/127753407/Iranian_Influence_on_the_Clothing_of_Georgian_Nobility_the_Evidence_from_16th_17th_Century_Frescoes_in_Western_Georgia"
+    ],
+    [
+      "Friends of Academic Research in Georgia · 玛丽亚姆传记与奥蒂亚的卒年",
+      "https://www.farig.org/images/pdfs/2020/Queen%20Mariam%20Dadiani.pdf#page=17"
+    ],
+    [
+      "格鲁吉亚国家博物馆馆刊 · 壁画另一摹本与原作年代，图 6",
+      "https://dspace.nplg.gov.ge/bitstream/1234/265794/1/Saqartvelos_Erovnuli_Muzeumis_Moambe_2015_N6.pdf#page=156"
+    ]
+  ],
+  "caption": "格里戈里·加加林的姆茨赫塔壁画摹本，1847 年刊行，维基共享资源的数字文件标注 CC0 1.0。保留全幅人物并缩放转为 WebP，奥蒂亚位于右侧。",
+  "referenceKind": "证据参考图",
+  "reference": "images/ge-mtskheta-c1637-otia-gurieli-court-clothes-reference.webp"
+}

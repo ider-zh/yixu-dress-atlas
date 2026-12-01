@@ -1,0 +1,48 @@
+{
+  "id": "ge-tbilisi-1919-sharashidze-white-collar",
+  "title": "1919 年沙拉希泽在制宪议会合照中的白翻领长裙",
+  "date": 1919,
+  "yearRange": [
+    1919,
+    1919
+  ],
+  "when": "1919 年（格鲁吉亚国家档案馆）",
+  "era": "近现代",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaPeriod": "民主共和国与苏维埃初期",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "indexPlace": "格鲁吉亚 · 第比利斯",
+  "place": "第比利斯原政府宫（今国立青年宫）阳台是格鲁吉亚国家档案馆记载的拍摄地点。",
+  "group": [
+    "女性",
+    "成人",
+    "议员"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案合照 · 格鲁吉亚国家档案馆《制宪议会主席团》",
+  "material": "黑白照片记录了浅色领缘与深色衣身，织物成分和实际配色未详。",
+  "tags": [
+    "白翻领",
+    "长袖",
+    "束腰长裙",
+    "公共事务",
+    "民主共和国"
+  ],
+  "short": "采用合影最右的克里斯蒂娜·沙拉希泽（Kristine Sharashidze）。她穿深色长袖裙装，宽浅翻领两侧成尖，袖口收束，腰间同色细带清晰可辨。",
+  "background": "1919 年格鲁吉亚民主共和国的制宪议会中共有五位女性议员，沙拉希泽担任议会主席团秘书。她的深色裙装和坐姿下清楚可见的白翻领，为当时第比利斯女性参与公共事务的着装留下一例。",
+  "caveat": "照片记录的是座位上的衣褶，颜色和纤维均未在档案注明。复原调整为站姿，裙长、鞋和部分遮挡线条为推定。",
+  "sources": [
+    [
+      "格鲁吉亚国家档案馆 · 制宪议会档案图册，第 25 页，主席团及拍摄地点说明",
+      "https://archive.gov.ge/storage/old_files/doc/2/2784.pdf#page=25"
+    ],
+    [
+      "维基共享资源 · 1919 年制宪议会主席团合照，Eduard Klar",
+      "https://commons.wikimedia.org/wiki/File:Presidium_of_Georgia_Constituent_Assembly,_1919.jpg"
+    ]
+  ],
+  "reference": "images/ge-tbilisi-1919-sharashidze-white-collar-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Eduard Klar，1919 年。格鲁吉亚国家档案馆藏，维基共享资源标注公共领域。全幅缩放转为 WebP。"
+}

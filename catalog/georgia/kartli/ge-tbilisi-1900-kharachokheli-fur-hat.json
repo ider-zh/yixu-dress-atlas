@@ -1,0 +1,47 @@
+{
+  "id": "ge-tbilisi-1900-kharachokheli-fur-hat",
+  "title": "约 1900 年第比利斯城市男子的高毛帽与深色长衣",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1900
+  ],
+  "when": "约 1900 年（馆藏编年 1900，藏照题名为 1900 年代）",
+  "era": "近现代",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "indexPlace": "格鲁吉亚 · 第比利斯",
+  "place": "格鲁吉亚摄影博物馆将合照关联至第比利斯。照片的具体照相馆未详。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "evidence": true,
+  "evidenceType": "历史群体肖像 · 格鲁吉亚摄影博物馆《Kharachokhelians Group Portrait》",
+  "material": "照片可辨卷曲毛面、深色织物与腰侧链状挂件，实际材料未详。",
+  "tags": [
+    "高毛帽",
+    "深色长衣",
+    "长靴",
+    "腰带",
+    "城市服饰"
+  ],
+  "short": "取画面从左数第二人，即戴高毛帽、侧首朝向画面右方的男子。他头戴高圆毛帽，高领内衣贴身，外衣前片垂下，腰带旁悬着短链。膝下可见收窄的深色长靴。",
+  "background": "馆方以 Kharachokhlebi 称呼这个第比利斯的城市社会群体，并将深色乔哈外衣视为他们的重要标志。这是摆拍群像，服装、姿态和人物之间的动作共同构成了时人表现城市身份的方式。",
+  "caveat": "同伴伸手端着的盘子遮住了部分腰带，坐姿与他人也遮挡了下摆。复原以黑白影像明暗为基础，站姿、下摆长度和织物颜色为推定。",
+  "sources": [
+    [
+      "格鲁吉亚摄影博物馆 · Kharachokhelians 群体肖像原照",
+      "https://photomuseum.ge/en/photo/kharachokhelians-group-portrait-1900s/"
+    ],
+    [
+      "格鲁吉亚摄影博物馆 · 旧第比利斯的 Kharachokhlebi 专题",
+      "https://photomuseum.ge/en/featured-project/kharachokhlebi/"
+    ]
+  ],
+  "reference": "images/ge-tbilisi-1900-kharachokheli-fur-hat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "格鲁吉亚摄影博物馆原照，馆方标注 Public domain – Free to use。全图转为 WebP，复原取左起第二人。"
+}
