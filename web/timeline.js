@@ -1,6 +1,10 @@
 "use strict";
 
 const czechRegionsOrder = ["波希米亚", "摩拉维亚", "捷克西里西亚", "地点未详"];
+const austriaRegionsOrder = [
+  "维也纳", "下奥地利州", "上奥地利州", "萨尔茨堡州", "蒂罗尔州",
+  "福拉尔贝格州", "克恩顿州", "施泰尔马克州", "布尔根兰州", "地点未详",
+];
 const belgiumRegionsOrder = ["弗拉芒地区", "瓦隆地区", "布鲁塞尔首都地区", "地点未详"];
 const portugalRegionsOrder = ["北部", "中部", "里斯本地区", "阿连特茹", "阿尔加维", "马德拉群岛", "亚速尔群岛", "地点未详"];
 const japanAreasOrder = ["北海道", "东北", "关东", "中部", "近畿", "中国地方", "四国", "九州", "冲绳・琉球", "地点未详"];
@@ -130,6 +134,17 @@ const historicalStageRanges = {
     "立宪与工业化": "公元 1849–1913 年",
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
+  },
+  "奥地利": {
+    "史前至哈尔施塔特时代": "约公元前 400 年以前",
+    "拉泰讷与罗马时代": "约公元前 400 年至公元 5 世纪",
+    "中世纪早期与巴本堡王朝": "约公元 5 世纪至 1282 年（巴本堡始于 976 年）",
+    "哈布斯堡王朝早期": "公元 1282–1526 年",
+    "哈布斯堡君主国": "公元 1526–1804 年",
+    "奥地利帝国": "公元 1804–1867 年",
+    "奥匈帝国": "公元 1867–1918 年",
+    "第一共和国至二战": "公元 1918–1945 年",
+    "第二共和国": "公元 1945 年至今",
   },
   "捷克": {
     "史前时代": "约公元前 5 世纪中叶以前（含晚期哈尔施塔特文化）",
@@ -330,6 +345,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "奥地利": "条目按今日奥地利九个联邦州索引。哈尔施塔特与拉泰讷文化、晚期罗马与中世纪早期的断代因地区而异。1282 年以哈布斯堡家族获授奥地利公国为界，1526 年以费迪南取得波希米亚王位并争取匈牙利王位为界。1918–1945 年组包括第一共和国、1930 年代的威权统治、1938 年纳粹德国吞并及二战。1945 年恢复共和国，1955 年《奥地利国家条约》生效。同年的跨期史料按实际场景归组。",
   "捷克": "按今日捷克境内的历史地理位置归入波希米亚、摩拉维亚和捷克西里西亚。晚期哈尔施塔特与早期拉泰讷的分界因地而异。早期分期用于导览，罗马时代可包括境外输入品与当地考古史料，未必出自罗马行省。大摩拉维亚与早期波希米亚诸政权曾并存；1415 年以扬·胡斯遇难为导览界标。1918–1945 年组包含捷克斯洛伐克建国、战间期和二战占领期间的捷克境内史料。各条目的来源地点与实际史料年代见详情。",
   "比利时": "以今天的弗拉芒、瓦隆和布鲁塞尔首都地区定位条目。比利时于 1830 年宣布独立；早期名称指当时在今境内活动的诸政权。晚期罗马与早期法兰克、中世纪诸领地与勃艮第的时段按地区交叠。1713–1830 年这一阶段也收入列日主教公国、法国统治和尼德兰联合王国时期的相关史料。精确史料断代和地点性质见条目。",
   "葡萄牙": "按今日葡萄牙本土、马德拉和亚速尔群岛索引。古代与中世纪的政权、文化及地理范围随地随时而异。15 世纪宫廷题材可与早期海洋扩张并行；海洋扩张段含伊比利亚联盟时期，立宪王国仍属布拉干萨王朝，共和国段含第一共和国、独裁统治与民主时期。条目年代以史料为准。",
@@ -355,6 +371,15 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "奥地利": [
+    ["维也纳自然史博物馆 · 史前盐矿、哈尔施塔特与拉泰讷分期", "https://www.nhm.at/hallstatt/en/site"],
+    ["下奥地利州馆藏 · 卡农图姆与罗马时代考古", "https://www.landessammlungen-noe.at/en/roman-archeology.html"],
+    ["奥地利外交部 · 巴本堡、哈布斯堡与共和国通史", "https://www.bmeia.gv.at/oev-wien/about-austria/history"],
+    ["美泉宫集团 · 1526 年后哈布斯堡家族争取的王位", "https://www.habsburger.net/en/chapter/ferdinand-i-new-crowns-habsburgs"],
+    ["欧洲议会 · 奥地利帝国、奥匈帝国及战后共和国", "https://www.europarl.europa.eu/RegData/etudes/note/join/2012/474561/IPOL-AGRI_NT%282012%29474561_EN.pdf#page=14"],
+    ["奥地利议会 · 第一共和国、威权与纳粹统治", "https://www.parlament.gv.at/verstehen/historisches/1918-1945"],
+    ["奥地利外交部 · 联邦州地图及行政区划", "https://www.bmeia.gv.at/fileadmin/user_upload/Vertretungen/Heiliger_Stuhl/Dokumente/OZDF-EN-23-24.pdf#page=10"],
+  ],
   "捷克": [
     ["捷克国家博物馆 · 石器时代至早期中世纪考古馆藏", "https://www.nm.cz/sbirky/archeologicka-sbirka"],
     ["捷克国家博物馆 · 凯尔特与拉泰讷考古", "https://www.nm.cz/historicke-muzeum/oddeleni-praveku-a-antickeho-staroveku/keltove"],
@@ -503,6 +528,7 @@ function japanArea(item) {
 
 const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
+  "奥地利": "austriaPeriod",
   "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod", "比利时": "belgiumPeriod", "捷克": "czechPeriod",
 };
 
