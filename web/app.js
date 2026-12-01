@@ -65,6 +65,7 @@ const coverIds = new Map([
   ["波兰", "pl-wilanow-c1690-jan-iii-sobieski-delia"],
   ["哥伦比亚", "co-orinoco-1972-joropo-floral-skirt"],
   ["越南", "vn-hue-c1920-guimet-long-bao"],
+  ["泰国", "th-ayutthaya-1686-kosa-pan-lomphok"],
 ]);
 const countryCovers = new Map();
 for (const item of historicalItems) {

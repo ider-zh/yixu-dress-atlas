@@ -1,0 +1,46 @@
+{
+  "id": "th-phetchaburi-1865-dancer-headpiece",
+  "title": "1865 年暹罗舞者的尖顶冠、披肩与长指套",
+  "date": 1865,
+  "yearRange": [
+    1865,
+    1865
+  ],
+  "when": "1865 年（据馆藏摄影年代）",
+  "era": "近现代",
+  "country": "泰国",
+  "region": "东亚与东南亚",
+  "thailandPeriod": "改革与近代暹罗",
+  "thailandRegion": "西部",
+  "indexPlace": "泰国 · 或摄于碧武里",
+  "place": "韦尔科姆收藏馆推测摄影师于碧武里访问时拍摄此照，准确拍摄点未确认。",
+  "group": [
+    "女性",
+    "舞者"
+  ],
+  "evidence": true,
+  "evidenceType": "立体玻璃底片照片 · 韦尔科姆收藏馆 19498i，原底片 625",
+  "tags": [
+    "舞蹈服饰",
+    "尖顶冠",
+    "碧武里",
+    "指套",
+    "舞台服饰"
+  ],
+  "short": "取每幅立体画面右侧、扮演女性角色的舞者。层叠尖顶冠下，宽披肩覆过双肘，长裙前幅包裹，手指戴细长弯曲的金属指套。",
+  "background": "约翰·汤姆森赴暹罗拍摄此双人表演照。档案辨认两位表演者均为女性，画面左侧穿男角装，右侧穿女角装。",
+  "caveat": "黑白底片无法确定原衣色彩及有刮痕处的纹饰。本图用低饱和配色，按女角服饰轮廓复原，姿态及局部饰边为推定。",
+  "sources": [
+    [
+      "韦尔科姆收藏馆 · 约翰·汤姆森《两位暹罗舞者》19498i",
+      "https://wellcomecollection.org/works/dvacgqsf"
+    ],
+    [
+      "韦尔科姆收藏馆图像目录 · 正片 L0056653 与公有领域标记",
+      "https://api.wellcomecollection.org/catalogue/v2/images/ajdjggb9"
+    ]
+  ],
+  "reference": "images/th-phetchaburi-1865-dancer-headpiece-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "约翰·汤姆森摄，韦尔科姆收藏馆 19498i 正片 L0056653，公有领域标记（https://creativecommons.org/publicdomain/mark/1.0/）。双幅立体图均保留，缩放转为 WebP；复原选每幅右侧舞者。"
+}
