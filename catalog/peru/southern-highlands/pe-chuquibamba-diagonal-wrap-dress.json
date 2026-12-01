@@ -1,0 +1,38 @@
+{
+  "id": "pe-chuquibamba-diagonal-wrap-dress",
+  "title": "丘基班巴女子的斜纹围裹长裙",
+  "date": 1420,
+  "yearRange": [
+    1300,
+    1525
+  ],
+  "when": "公元 14 世纪至 16 世纪初",
+  "era": "工业革命前",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "晚期区域发展期",
+  "peruRegion": "南部高地",
+  "indexPlace": "秘鲁 · 阿雷基帕附近",
+  "place": "今阿雷基帕一带的南部安第斯高地（馆方推测织造地区）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "馆藏围裹裙服",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "长方织物上反复出现斜列的浅色小纹，外缘为深红带。馆方介绍当时同类围裹裙固定在一肩，由宽腰带束起。",
+  "background": "馆方按纺织风格判为丘基班巴传统，年代与附近印加织物部分重叠。",
+  "caveat": "复原采用馆方说明的一肩固定方案，腰带和内搭为示意。断代跨期，按地区传统归组。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 丘基班巴女子裙服 1995.109",
+      "https://www.metmuseum.org/art/collection/search/317736"
+    ]
+  ],
+  "reference": "images/pe-chuquibamba-diagonal-wrap-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "丘基班巴女子裙服 1995.109，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+}

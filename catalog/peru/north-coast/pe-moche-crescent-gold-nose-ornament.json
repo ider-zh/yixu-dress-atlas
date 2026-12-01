@@ -1,0 +1,38 @@
+{
+  "id": "pe-moche-crescent-gold-nose-ornament",
+  "title": "莫切新月形金鼻饰",
+  "date": 200,
+  "yearRange": [
+    1,
+    300
+  ],
+  "when": "公元 1–3 世纪",
+  "era": "工业革命前",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "早期区域发展期",
+  "peruRegion": "北部海岸",
+  "indexPlace": "秘鲁 · 莫切文化区",
+  "place": "北部海岸莫切文化区（文化归属），单件出土点未详",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "馆藏金饰",
+  "evidence": true,
+  "tags": [
+    "服饰配件实物",
+    "考古与馆藏证据"
+  ],
+  "short": "金片呈宽大的新月形，上缘中央有小缺口，整件宽约 12.7 厘米。",
+  "background": "馆方将此件金饰登记为秘鲁莫切文化的鼻部饰件。",
+  "caveat": "复原聚焦鼻饰与口鼻的比例，扣接方法、人物与上衣均为示意。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 莫切金鼻饰 1996.372.1",
+      "https://www.metmuseum.org/art/collection/search/317800"
+    ]
+  ],
+  "reference": "images/pe-moche-crescent-gold-nose-ornament-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "莫切金鼻饰 1996.372.1，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+}

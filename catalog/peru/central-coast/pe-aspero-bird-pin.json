@@ -1,0 +1,40 @@
+{
+  "id": "pe-aspero-bird-pin",
+  "title": "阿斯佩罗婴儿墓的双海鸟骨饰",
+  "date": -2400,
+  "yearRange": [
+    -3000,
+    -1800
+  ],
+  "when": "公元前约 3000–1800 年（遗址阶段）",
+  "era": "公元前证据",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "早期聚落与形成期",
+  "peruRegion": "中部海岸",
+  "indexPlace": "秘鲁 · 阿斯佩罗",
+  "place": "今利马大区巴兰卡省苏佩港，阿斯佩罗 Huaca Alta 建筑（出土地）",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "棉绳与雕刻骨饰",
+  "evidence": true,
+  "tags": [
+    "服饰配件实物",
+    "考古与馆藏证据"
+  ],
+  "short": "细长骨饰顶端雕有两只形象不同的鲣鸟，雕刻下方保留缠绕的棉绳。",
+  "background": "卡拉尔考古区报告此物出自婴儿墓，随葬时以棉绳系住，呈项饰的布置。",
+  "caveat": "年代采用阿斯佩罗遗址阶段，骨饰没有单独测年。穿着图只是颈胸局部的佩戴示意，包裹布的材质与结法为推定。",
+  "sources": [
+    [
+      "秘鲁文化部卡拉尔考古区 · 双海鸟骨饰",
+      "https://zonacaral.gob.pe/es/noticias/visita-y-conoce-el-objeto-notable-del-mes-el-tupu-de-las-aves/"
+    ],
+    [
+      "秘鲁文化部卡拉尔考古区 · 阿斯佩罗遗址阶段",
+      "https://zonacaral.gob.pe/es/ruta-caral/zona-arqueologica-aspero/"
+    ]
+  ],
+  "reference": null
+}

@@ -32,5 +32,7 @@
     "已核到墓地名称及葬包编号，未核到该墓地的权威经纬度。"
   ],
   "evidenceType": "成衣与鞋履实物",
-  "country": "秘鲁"
+  "country": "秘鲁",
+  "peruPeriod": "早期地平线",
+  "peruRegion": "南部海岸"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "pe-chinchero-older-woman-montera",
+  "title": "钦切罗老年妇女的圆帽、红肩巾与深裙",
+  "date": 2014,
+  "yearRange": [
+    2014,
+    2014
+  ],
+  "when": "公元 2014 年（照片断代）",
+  "era": "近现代",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "二十世纪以来",
+  "peruRegion": "南部高地",
+  "indexPlace": "秘鲁 · 库斯科 · 钦切罗",
+  "place": "今库斯科大区钦切罗（照片场景）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidenceType": "实地服饰照片",
+  "evidence": true,
+  "tags": [
+    "历史照片",
+    "考古与馆藏证据"
+  ],
+  "short": "坐姿长者戴宽而扁的深色圆帽，红色围帽带有浅点装饰。肩上是鲜红的包布，与深色长裙并置。",
+  "background": "照片提供钦切罗一位老年妇女的具体着装个案。当地纺织传统由库斯科传统纺织中心的资料补充。",
+  "caveat": "复原用同一侧坐姿展示。帽上的具体纹样和背面、肩巾织料及裙背结构未详。",
+  "sources": [
+    [
+      "Jmillan325 · 钦切罗妇女档案照片",
+      "https://commons.wikimedia.org/wiki/File:Mujer_Ind%C3%ADgena_Chinchero_Cusco_Per%C3%BA.jpg"
+    ],
+    [
+      "库斯科传统纺织中心 · 钦切罗纺织传统",
+      "https://textilescusco.org/project-detail/the-giant-traditional-lliklla-of-chinchero/12"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/pe-chinchero-older-woman-montera-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "钦切罗妇女，Jmillan325 摄，CC BY-SA 4.0。原图缩放并转为 WebP。"
+}

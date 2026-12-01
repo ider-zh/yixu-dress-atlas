@@ -1,0 +1,36 @@
+{
+  "id": "pe-upper-ucayali-ashaninka-kithaarentze",
+  "title": "上乌卡亚利阿沙宁卡男子的竖条罩衣",
+  "date": 1925,
+  "yearRange": [
+    1920,
+    1930
+  ],
+  "when": "约公元 1925 年",
+  "era": "近现代",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "二十世纪以来",
+  "peruRegion": "亚马孙流域",
+  "indexPlace": "秘鲁 · 上乌卡亚利河",
+  "place": "上乌卡亚利河流域（馆方地理归属），具体定居点未详",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "馆藏棉质罩衣",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "浅棉布有几组深色纵条，衣身宽，边缘落至接近足踝。",
+  "background": "馆方记录阿沙宁卡人以背带织机织造罩衣，条纹方向可指示不同穿者，男装通常纵向。",
+  "caveat": "复原用该实物的条纹和轮廓；馆方附的 1964 年照片只辅助观察同类衣物的穿用方式。该件穿者及实际长度因人而异。",
+  "sources": [
+    [
+      "史密森学会美国印第安人国家博物馆 · 阿沙宁卡罩衣 19/5956",
+      "https://americanindian.si.edu/exhibitions/infinityofnations/amazon/195956.html"
+    ]
+  ],
+  "reference": null
+}

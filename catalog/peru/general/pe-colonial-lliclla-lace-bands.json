@@ -1,0 +1,38 @@
+{
+  "id": "pe-colonial-lliclla-lace-bands",
+  "title": "殖民时期仿蕾丝纹 lliclla 女披衣",
+  "date": 1700,
+  "yearRange": [
+    1600,
+    1799
+  ],
+  "when": "公元 17–18 世纪",
+  "era": "工业革命前",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "西班牙征服与殖民时期",
+  "peruRegion": "地点未详",
+  "indexPlace": "秘鲁 · 殖民时期织物",
+  "place": "馆方标为秘鲁，制作和穿用地点未详",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "馆藏披衣",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "红色披衣用多道狭窄横饰带隔开底纹，浅色饰带有仿蕾丝的图案。",
+  "background": "馆方指出，殖民时期对西班牙进口蕾丝的需求，影响了安第斯织工用织纹转译这类装饰。",
+  "caveat": "只展示一类肩披方式。扣件、内层衣服及原穿者未详。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 女子披衣 1994.35.67",
+      "https://www.metmuseum.org/art/collection/search/316892"
+    ]
+  ],
+  "reference": "images/pe-colonial-lliclla-lace-bands-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "女子披衣 1994.35.67，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+}

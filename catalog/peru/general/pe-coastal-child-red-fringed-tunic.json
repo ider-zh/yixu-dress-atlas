@@ -1,0 +1,36 @@
+{
+  "id": "pe-coastal-child-red-fringed-tunic",
+  "title": "秘鲁海岸童装的红色流苏罩衫",
+  "date": 1150,
+  "yearRange": [
+    1000,
+    1300
+  ],
+  "when": "公元 1000–1300 年",
+  "era": "工业革命前",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "晚期区域发展期",
+  "peruRegion": "地点未详",
+  "indexPlace": "秘鲁 · 中部或南部海岸",
+  "place": "馆方标为秘鲁南部或中部海岸，制作点未详",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "骆驼科动物纤维童衣",
+  "evidence": true,
+  "tags": [
+    "馆藏成衣",
+    "考古与馆藏证据"
+  ],
+  "short": "红地矩形罩衫的前后轮廓收在一条短切口领下，两侧各有一道纵向几何纹带，底沿垂红色未纺绒纤维。",
+  "background": "洛杉矶郡艺术博物馆将此件编为儿童罩衫，记载经面织法、刺绣与绒毛垂边等工艺。",
+  "caveat": "穿者年龄、性别、场合及可能搭配未详。复原人物和罩衫在身体上的长度为示意。",
+  "sources": [
+    [
+      "洛杉矶郡艺术博物馆 · 儿童罩衫 M.75.50.9",
+      "https://collections.lacma.org/object/34214"
+    ]
+  ],
+  "reference": null
+}

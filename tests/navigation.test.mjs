@@ -451,3 +451,36 @@ test("Norway exposes nine historical stages and combines region and age selectio
     assert(legacy.evaluate(`getItems().some(item => item.id === "${id}")`));
   }
 });
+
+test("Peru combines nine historical stages with region and age filters", () => {
+  const peru = load("?view=time&country=秘鲁");
+  const stages = peru.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 9);
+  assert.deepEqual(stages.map(button => button.dataset.period),
+    Array.from(peru.evaluate('Object.keys(historicalStageRanges["秘鲁"])')));
+  assert(stages.every(button => !button.disabled));
+  assert.equal(peru.evaluate("new Set(getItems().map(item => item.peruRegion)).size"), 6);
+
+  const children = load("?view=time&country=秘鲁&who=儿童");
+  assert.deepEqual(Array.from(children.evaluate("getItems().map(item => item.id).sort()")), [
+    "pe-aspero-bird-pin",
+    "pe-coastal-child-red-fringed-tunic",
+  ]);
+  const elder = load("?view=time&country=秘鲁&peruRegion=南部高地&period=二十世纪以来&who=年长者#pe-chinchero-older-woman-montera");
+  assert.equal(elder.evaluate("getItems().map(item => item.id).join()"), "pe-chinchero-older-woman-montera");
+  assert(elder.node("#detail").open);
+  assert.equal(elder.node("#peru-region-filter").hidden, false);
+  elder.node("#peru-region").onchange({target: {value: "北部海岸"}});
+  assert.equal(elder.writtenUrl().searchParams.get("peruRegion"), "北部海岸");
+  assert.equal(elder.writtenUrl().searchParams.has("period"), false);
+  assert(elder.node("#period-rail").children.find(button => button.dataset.period === "二十世纪以来").disabled);
+  elder.evaluate('setCountry("挪威")');
+  assert.equal(elder.node("#peru-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("peruRegion"), false);
+
+  for (const id of ["bce-extra-2", "pre-cahuachi-nasca-dress", "pre-america-2", "chimu-feather-tunic"]) {
+    const legacy = load("?view=time&country=秘鲁#" + id);
+    assert(legacy.node("#detail").open);
+    assert(legacy.evaluate(`getItems().some(item => item.id === "${id}")`));
+  }
+});

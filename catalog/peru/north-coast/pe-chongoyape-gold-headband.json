@@ -1,0 +1,36 @@
+{
+  "id": "pe-chongoyape-gold-headband",
+  "title": "琼戈亚佩墓葬的金质头箍",
+  "date": -750,
+  "yearRange": [
+    -1300,
+    -200
+  ],
+  "when": "公元前约 1300–200 年（馆方宽断代）",
+  "era": "公元前证据",
+  "country": "秘鲁",
+  "region": "南美洲",
+  "peruPeriod": "早期地平线",
+  "peruRegion": "北部海岸",
+  "indexPlace": "秘鲁 · 琼戈亚佩",
+  "place": "今兰巴耶克大区奇克拉约省琼戈亚佩阿尔门德拉尔庄园墓葬（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "墓葬金属头部饰件",
+  "evidence": true,
+  "tags": [
+    "服饰配件实物",
+    "考古与馆藏证据"
+  ],
+  "short": "薄金片形成窄条圆箍，局部有浅纹和破损。",
+  "background": "史密森学会将其编为形成期头部饰件，文化归属暂定查文或库皮斯尼克。",
+  "caveat": "馆方断代跨过本时间线的两个阶段，按早期地平线归组。头箍与发式、底布的搭配为示意。",
+  "sources": [
+    [
+      "史密森学会美国印第安人国家博物馆 · 金头箍 NMAI 173810",
+      "https://americanindian.si.edu/collections-search/object/NMAI_173810"
+    ]
+  ],
+  "reference": null
+}
