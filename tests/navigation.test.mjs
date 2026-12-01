@@ -1090,3 +1090,47 @@ test("Vietnam's records support the complete timeline and region, period and age
   assert.equal(skirt.node("#vietnam-region-filter").hidden, true);
   assert.equal(skirt.writtenUrl().searchParams.has("vietnamRegion"), false);
 });
+
+test("Thailand's eight timeline stages are listed even before record coverage", () => {
+  const atlas = load("?view=time&country=泰国", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "泰国") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "泰国服饰时间线");
+  assert.equal(atlas.node("#thailand-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前与早期诸国", "素可泰与兰纳", "阿瑜陀耶与地区王国", "吞武里时期",
+    "曼谷王朝前期", "改革与近代暹罗", "立宪、战争与战后", "当代泰国",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("Thailand's catalog fills eight stages and supports region, period and population filtering", () => {
+  const atlas = load("?view=time&country=泰国");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.thailandPeriod)).size, 8);
+  assert(atlas.evaluate(`getItems().every(item => thailandRegionsOrder.includes(item.thailandRegion)
+    && historicalStageRange("泰国", item.thailandPeriod))`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/th-ayutthaya-1686-kosa-pan-lomphok.webp");
+  for (const region of ["北部", "东北部", "中部", "东部", "西部", "南部"]) {
+    atlas.node("#thailand-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.thailandRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("thailandRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const elder = load("?view=time&country=泰国&thailandRegion=北部&period=当代泰国&who=年长者#th-chiang-mai-2018-tai-yong-weaver-headwrap");
+  assert.equal(elder.node("#detail").open, true);
+  assert.equal(elder.node("#thailand-region").value, "北部");
+  assert.equal(elder.node("#period-jump").value, "当代泰国");
+  elder.evaluate('setCountry("越南")');
+  assert.equal(elder.node("#thailand-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("thailandRegion"), false);
+});

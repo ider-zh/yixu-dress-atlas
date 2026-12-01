@@ -1,0 +1,44 @@
+{
+  "id": "th-siam-c1800-gilt-phaa-nung",
+  "title": "约 1800 年暹罗男式描金棉裹布",
+  "date": 1800,
+  "yearRange": [
+    1780,
+    1820
+  ],
+  "when": "约 1780–1820 年（按馆藏断代）",
+  "era": "工业革命前",
+  "country": "泰国",
+  "region": "东亚与东南亚",
+  "thailandPeriod": "曼谷王朝前期",
+  "thailandRegion": "地点未详",
+  "indexPlace": "暹罗 · 地点未详",
+  "place": "为泰地市场在印度制作，后在泰地施加金箔。加金与实际穿着的地点未详。",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "传世衣料 · 圣路易斯艺术博物馆 40:2023",
+  "tags": [
+    "裹布",
+    "描金棉布",
+    "染织贸易",
+    "Phaa Nung"
+  ],
+  "short": "棕红主体密布细小的菱形描金纹，两端有多道土黄、暗红和深蓝纹饰带。长布可裹住腰髋，以打褶和掖入方式固定。",
+  "background": "馆方将这件布定为男式下身裹布（phaa nung / phaa lai khain thong）。印度制布与泰地贴金显示同一件服饰经历了跨地区的加工。",
+  "caveat": "实物可核对布料、纹样和铺展比例；复原选择把布端从两腿间掖至背后的历史穿法。穿着者、裹褶、上衣与赤足搭配均为示意。馆藏断代跨越吞武里与曼谷王朝之交。",
+  "sources": [
+    [
+      "圣路易斯艺术博物馆 · 男式描金裹布 40:2023",
+      "https://www.slam.org/collection/objects/71358/"
+    ],
+    [
+      "英迪拉·甘地国家艺术中心 · 历史装裹方式，第 28 页",
+      "https://ignca.gov.in/PDF_data/20141229_01101_Reena_Bhatia.pdf#page=28"
+    ]
+  ],
+  "reference": "images/th-siam-c1800-gilt-phaa-nung-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "圣路易斯艺术博物馆 40:2023，馆方标明公有领域。图版保留原幅，缩放转为 WebP。"
+}

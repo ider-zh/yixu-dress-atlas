@@ -1,0 +1,27 @@
+{
+  "id": "th-siam-1830-crawfurd-striped-shoulder-cloth",
+  "title": "1830 年《暹罗女子》版画中的蓝条纹披巾与红裹裤",
+  "date": 1830,
+  "yearRange": [1830, 1830],
+  "when": "1830 年（手工上色版画著录年代）",
+  "era": "近现代",
+  "country": "泰国",
+  "region": "东亚与东南亚",
+  "thailandPeriod": "曼谷王朝前期",
+  "thailandRegion": "地点未详",
+  "indexPlace": "泰国 · 地点未详",
+  "place": "版画题名为《暹罗女子》，图中没有可定位的建筑或地标。人物的城镇和身份未详。",
+  "group": ["女性"],
+  "evidence": true,
+  "evidenceType": "手工上色的人物版画 · The Map House 著录",
+  "material": "图示为披巾和腰间裹布，实际纤维未能确认",
+  "tags": ["披巾", "裹裤", "早期曼谷王朝", "人物版画"],
+  "short": "蓝与浅色相间的条纹布自一侧肩头斜披过胸前，布尾垂到另一侧腰边。红褐色下装两腿之间收束，形成裹裤轮廓，画中女子赤足。",
+  "background": "版画著录关联到约翰·克劳福德，他曾率使团到访暹罗，相关旅行记在伦敦出版。画中下装接近泰语所谓 chong kraben（โจงกระเบน）的裤形裹布。",
+  "caveat": "采用版画著录年代，画稿日期和具体地点未能核实。蓝、红配色保留这一手工上色版本的视觉效果，织物纤维、绕裹结构和人物面貌为推定。",
+  "sources": [
+    ["The Map House · 1830 年手工上色版画《暹罗女子》", "https://www.themaphouse.com/artworks/240581-john-crawfurd-thailand-portrait-siamese-woman-1830/"],
+    ["朱拉隆功大学图书馆 · 克劳福德使团旅行记 1830 年版", "https://www.car.chula.ac.th/display7.php?bib=2156964"]
+  ],
+  "reference": null
+}

@@ -1,0 +1,29 @@
+{
+  "id": "th-ayutthaya-1686-kosa-pan-lomphok",
+  "title": "1686 年暹罗使臣戈萨潘的高尖礼帽与纹样袍",
+  "date": 1686,
+  "yearRange": [1686, 1686],
+  "when": "1686 年（法国刊刻的使臣肖像）",
+  "era": "工业革命前",
+  "country": "泰国",
+  "region": "东亚与东南亚",
+  "thailandPeriod": "阿瑜陀耶与地区王国",
+  "thailandRegion": "中部",
+  "indexPlace": "今泰国 · 阿瑜陀耶使团",
+  "place": "归入阿瑜陀耶王国派出的使团及宫廷礼服语境。人物访问法国时，肖像在法国制成。",
+  "group": ["男性", "使臣"],
+  "evidence": true,
+  "evidenceType": "人物版画 · 约翰·海因策尔曼，法国国家图书馆",
+  "tags": ["阿瑜陀耶", "帽饰", "礼服", "外交"],
+  "short": "尖帽（lomphok）高而细，帽身有横向缠绕纹，帽脚上方环列小花饰。浅色纹样袍有领口扣与从领口斜下的窄饰边。袍袖宽松。",
+  "background": "戈萨潘（Kosa Pan）为 1686 年暹罗访法使团首席使臣，同年使团在凡尔赛获路易十四接见。卢浮宫另藏夏尔·勒布伦为其绘制的肖像，并说明这幅海因策尔曼版画独立于勒布伦的素描。",
+  "caveat": "版画为上半身单色肖像。袍面细纹和斜襟按画面重构，丝线、象牙白及帽缘装饰的色彩为推定；图中未呈现裤装和鞋履。",
+  "sources": [
+    ["法国国家图书馆 Gallica · 暹罗使臣肖像系列", "https://gallica.bnf.fr/ark:/12148/btv1b525153907/"],
+    ["卢浮宫 · 首席暹罗使臣素描，与海因策尔曼版画的关系", "https://collections.louvre.fr/en/ark:/53355/cl020206526"],
+    ["维基共享资源 · 法国国家图书馆版画扫描及公有领域标记", "https://commons.wikimedia.org/wiki/File:Kosa_Pan_Portrait_Ambassador_of_Siam_1686.jpg"]
+  ],
+  "reference": "images/th-ayutthaya-1686-kosa-pan-lomphok-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "约翰·海因策尔曼刻，1686 年，法国国家图书馆 Gallica。维基共享资源图版标注 Public Domain Mark 1.0，缩放转为 WebP，未裁切。"
+}

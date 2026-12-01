@@ -1,0 +1,27 @@
+{
+  "id": "th-khu-bua-dvaravati-musician-shoulder-cloth",
+  "title": "堕罗钵底时期库布阿浮雕中女乐师的斜披与围布",
+  "date": 700,
+  "yearRange": [601, 800],
+  "when": "约公元 7–8 世纪（浮雕研究断代）",
+  "era": "工业革命前",
+  "country": "泰国",
+  "region": "东亚与东南亚",
+  "thailandPeriod": "史前与早期诸国",
+  "thailandRegion": "西部",
+  "indexPlace": "今泰国 · 叻丕府库布阿",
+  "place": "建筑灰泥浮雕出自今叻丕府库布阿（Khu Bua）古城第 10 号塔，现藏曼谷国家博物馆。",
+  "group": ["女性", "乐师"],
+  "evidence": true,
+  "evidenceType": "建筑灰泥浮雕 · 曼谷国家博物馆 311/2511",
+  "tags": ["堕罗钵底", "披巾", "围布", "乐师"],
+  "short": "五名女乐师并坐。复原取正中央持五弦琴的一名，斜披自其左肩覆向对侧，腿部穿系于腰身的围布式下装（pha nung），头发束成高髻。",
+  "background": "诗琳通人类学中心的东南亚艺术数据库将这件浮雕归入堕罗钵底（Dvāravatī）时期。画面记录了建筑装饰所表现的乐师衣着，也呈现了同一场景中多种乐器与姿势。",
+  "caveat": "所据为灰泥浮雕。围布的裹法、纤维、色彩、坐姿遮住的长度及下装褶量均为推定；复原移去乐器，并增加一件素色遮胸内搭以清晰展示斜披。",
+  "sources": [
+    ["诗琳通人类学中心 · 库布阿五乐师灰泥浮雕", "https://seaarts.sac.or.th/artwork/284?lang=en"],
+    ["《暹罗学会期刊》相关研究图版 · 约 7–8 世纪的库布阿乐师浮雕", "https://www.academia.edu/figures/35387247/figure-11-detail-of-relief-of-female-musicians-excavated-at"],
+    ["Manager Online · 库布阿与堕罗钵底遗存，五乐师浮雕图像", "https://mgronline.com/onlinesection/detail/9650000097031"]
+  ],
+  "reference": null
+}

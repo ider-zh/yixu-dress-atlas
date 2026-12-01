@@ -4,6 +4,7 @@ const czechRegionsOrder = ["波希米亚", "摩拉维亚", "捷克西里西亚",
 const polandRegionsOrder = ["北部", "西部", "中部", "南部", "东部", "地点未详"];
 const colombiaRegionsOrder = ["安第斯地区", "加勒比地区", "太平洋地区", "奥里诺科地区", "亚马孙地区", "岛屿地区", "地点未详"];
 const vietnamRegionsOrder = ["北部", "中部沿海", "西原", "南部", "地点未详"];
+const thailandRegionsOrder = ["北部", "东北部", "中部", "东部", "西部", "南部", "地点未详"];
 const hungaryRegionsOrder = ["布达佩斯及中部", "多瑙河西部", "北部", "大平原", "地点未详"];
 const austriaRegionsOrder = [
   "维也纳", "下奥地利州", "上奥地利州", "萨尔茨堡州", "蒂罗尔州",
@@ -138,6 +139,16 @@ const historicalStageRanges = {
     "立宪与工业化": "公元 1849–1913 年",
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
+  },
+  "泰国": {
+    "史前与早期诸国": "史前至约公元 1238 年",
+    "素可泰与兰纳": "约公元 1238–1438 年",
+    "阿瑜陀耶与地区王国": "约公元 1350–1767 年",
+    "吞武里时期": "公元 1767–1782 年",
+    "曼谷王朝前期": "公元 1782–1850 年",
+    "改革与近代暹罗": "公元 1851–1931 年",
+    "立宪、战争与战后": "公元 1932–1956 年",
+    "当代泰国": "公元 1957 年至今",
   },
   "越南": {
     "史前与早期诸国": "史前至公元 938 年",
@@ -388,6 +399,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "泰国": "按今泰国北部、东北部、中部、东部、西部和南部六区索引。史前与早期诸国包括今境内的考古文化和孟族、古高棉等地区政权。素可泰、兰纳、阿瑜陀耶与其他王国曾并立，时间段有重叠。兰纳约在 13 世纪末兴起，1438 年界标对应素可泰并入阿瑜陀耶的历史，兰纳此后仍存在。1767、1782 年分别标记吞武里和曼谷政权的建立，1851 年以拉玛四世即位为界。1932 年立宪，1940 年代包含战争与战后阶段，1957 年政权更迭为导览界标。史料的实际年代和地点性质见各条目。",
   "越南": "按今越南境内地理分为北部、中部沿海、西原和南部。北部以 938 年白藤江之战及 939 年吴朝建立为界。各地政权并行，占婆部分政权在 1471 年毗阇耶失守后继续存在。1527 年莫朝建立，跨界史料按实际背景归组。西山起事始于 1771 年，1778 年作为西山政权阶段的导览界标，1802 年阮朝建立。1858 年法军与西班牙军队进攻岘港。1945 年条目按阮朝末期或独立后的具体场景索引。1976 年国家层面正式统一，1986 年启动革新。各地服饰的实际年代、社群和地点性质见条目。",
   "哥伦比亚": "以今哥伦比亚的六个自然地理区定位。各地与欧洲人接触和被殖民的时间不同，约 1500 年仅作导览界标。1810 年起陆续建立地方执政委员会，1819 年哥伦比亚共和国（通称大哥伦比亚）建立，1830 年开始解体。以 1903 年巴拿马分离、1948 年波哥大事件和 1974 年民族阵线正式结束作近现代导览界标。当代阶段包括 1991 年宪法颁布后的服饰记录。前殖民社群和地方服饰传统可跨越这些界线，条目保留各自的断代和地点说明。",
   "波兰": "按今日波兰国界和各省位置归为北部、西部、中部、南部、东部。早期考古分期因地而异。1025 年以首位波兰国王加冕为界；皮亚斯特与雅盖隆王朝阶段包含其间的安茹王室。1569 年卢布林联合和 1795 年第三次瓜分用作导航界标。1918 年恢复独立，1939–1945 年包括德国和苏联占领下的史料；战后阶段包括 1952 年国号变更前的重建，1989 年为民主转型界标。实际断代与地点性质见条目。",
@@ -418,6 +430,14 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "泰国": [
+    ["泰国艺术厅 · 早期文化、素可泰、阿瑜陀耶和吞武里到曼谷", "https://www.finearts.go.th/storage/contents/file/Q8wnHDwIR3lgcdMMlKDNAXtKRmRJ4hVtHL2fjvse.pdf#page=19"],
+    ["泰国基金会 · 泰国历史导览", "https://www.thailandfoundation.or.th/wp-content/uploads/2025/05/2-Thailands-History.pdf#page=4"],
+    ["名古屋大学 · 泰国历史概览，含素可泰并入后的分期", "https://www.gsid.nagoya-u.ac.jp/sotsubo/Protected_OFW2008/ProfPhaisal_DP_3-History.pdf#page=1"],
+    ["美国国会图书馆 · 泰国宪政史与 1851 年改革背景", "https://tile.loc.gov/storage-services/service/ll/llglrdppub/2019668761/2019668761.pdf#page=9"],
+    ["英国议会图书馆 · 1932 年立宪及 1957 年政权更迭", "https://researchbriefings.files.parliament.uk/documents/RP11-78/RP11-78.pdf#page=55"],
+    ["泰国气候变化与环境厅 · 今泰国的六区地理分法", "https://www.dcce.go.th/wp-content/uploads/2025/02/Thailand-NC4_27Dec2022.pdf#page=35"],
+  ],
   "越南": [
     ["越南国家历史博物馆 · 东山铜鼓、考古区域与人物纹饰", "https://baotanglichsu.vn/en/Articles/1556/35784/collection-of-dong-son-bronze-drums-c-2-500-2-000-bp.html"],
     ["哥伦比亚大学亚洲教育资源 · 越南历史年表", "https://afe.easia.columbia.edu/timelines/vietnam_timeline.htm"],
@@ -616,6 +636,7 @@ const periodFields = {
   "波兰": "polandPeriod",
   "哥伦比亚": "colombiaPeriod",
   "越南": "vietnamPeriod",
+  "泰国": "thailandPeriod",
   "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod", "比利时": "belgiumPeriod", "捷克": "czechPeriod",
 };
 

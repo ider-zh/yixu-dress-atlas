@@ -1,0 +1,28 @@
+{
+  "id": "th-surin-early-8c-bronze-cone-hat-and-sampot",
+  "title": "8 世纪初泰国东北部菩萨铜像的锥帽与桑波围布",
+  "date": 813,
+  "yearRange": [801, 825],
+  "when": "公元 8 世纪初（大都会艺术博物馆断代）",
+  "era": "工业革命前",
+  "country": "泰国",
+  "region": "东亚与东南亚",
+  "thailandPeriod": "史前与早期诸国",
+  "thailandRegion": "东北部",
+  "indexPlace": "今泰国 · 东北部（或与素林府有关）",
+  "place": "大都会艺术博物馆将作品归为今泰国东北部，早期馆刊提到可能发现于素林府，确切出土点未核实。",
+  "group": ["男性", "宗教人物"],
+  "evidence": true,
+  "evidenceType": "传世铜合金造像 · 大都会艺术博物馆 1989.151",
+  "tags": ["东北部", "佛教造像", "帽饰", "围布", "桑波"],
+  "short": "男子立像戴分层锥帽，帽沿和帽身有小凸饰。桑波围布（sampot）围系于腰臀，束带中间有扣饰，布端在正面垂下。",
+  "background": "馆方认为这尊立像可能表现弥勒菩萨，锥形头饰也可能呼应佛塔造型。旧藏品研究将围布裹法与前吴哥时期部分造像比较，说明此图式在东北部及相邻地区存在交流。",
+  "caveat": "以铜像可见的头饰、束带和下装为依据。帽饰与纤维、褶法和配色为推定，复原加入素色上身打底，并以中立站姿显示衣物。",
+  "sources": [
+    ["大都会艺术博物馆 · 菩萨立像（可能为弥勒），1989.151", "https://www.metmuseum.org/art/collection/search/38949"],
+    ["大都会艺术博物馆 · 1984–1993 年收藏图录，第 60 页，围布与可能出土地", "https://resources.metmuseum.org/resources/metpublications/pdf/A_Decade_of_Collecting_1984_1993_Friends_of_Asian_Art_Gifts.pdf#page=61"]
+  ],
+  "reference": "images/th-surin-early-8c-bronze-cone-hat-and-sampot-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 1989.151，馆方开放获取藏品照，标注 Public Domain。按原比例缩放并转为 WebP，未裁切。"
+}

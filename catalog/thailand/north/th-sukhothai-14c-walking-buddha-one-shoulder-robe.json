@@ -1,0 +1,26 @@
+{
+  "id": "th-sukhothai-14c-walking-buddha-one-shoulder-robe",
+  "title": "14 世纪素可泰风格行走佛铜像的单肩僧衣",
+  "date": 1350,
+  "yearRange": [1300, 1399],
+  "when": "公元 14 世纪（大英博物馆断代）",
+  "era": "工业革命前",
+  "country": "泰国",
+  "region": "东亚与东南亚",
+  "thailandPeriod": "素可泰与兰纳",
+  "thailandRegion": "北部",
+  "indexPlace": "今泰国 · 素可泰风格",
+  "place": "馆方记载制作于今泰国，归入素可泰风格。按素可泰艺术文化关联索引北部，实物的具体制作地点未详。",
+  "group": ["男性", "宗教人物"],
+  "evidence": true,
+  "evidenceType": "传世青铜造像 · 大英博物馆 1947,0514.1",
+  "tags": ["素可泰", "僧衣", "单肩披挂", "佛教造像"],
+  "short": "光滑的铜面保留了从左肩斜覆的袍缘，右肩露出。袍布围裹下半身，侧缘沿伸至踝附近，并以外翻布角表现步行时的动势。",
+  "background": "大英博物馆将表现行走姿态的佛像视作素可泰艺术特色。这件作品以衣袍边线和步态展现僧人形象，服饰记录依据的是 14 世纪工匠的表现方式。",
+  "caveat": "以造像呈现的披挂和袍缘复原，人物改为普通成年僧人模特，淡赭色、纤维、折叠厚度与内层衣物为演示。铜像所示人物与其创作年代不同。",
+  "sources": [
+    ["大英博物馆 · 行走佛铜像，1947,0514.1", "https://www.britishmuseum.org/collection/object/A_1947-0514-1"],
+    ["大英博物馆 · 彩色藏品图与明确断代，Google Arts & Culture", "https://artsandculture.google.com/asset/bronze-figure-of-the-walking-buddha/iwFtonQcKX3IPw?hl=en"]
+  ],
+  "reference": null
+}

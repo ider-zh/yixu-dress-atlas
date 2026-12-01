@@ -1,0 +1,29 @@
+{
+  "id": "th-thonburi-1776-temiya-prince-dress",
+  "title": "1776 年吞武里《三界图》中特弥耶王子的尖冠与彩边围布",
+  "date": 1776,
+  "yearRange": [1776, 1776],
+  "when": "1776 年 9 月 24 日（柏林馆方题记断代）",
+  "era": "工业革命前",
+  "country": "泰国",
+  "region": "东亚与东南亚",
+  "thailandPeriod": "吞武里时期",
+  "thailandRegion": "中部",
+  "indexPlace": "今泰国 · 吞武里宫廷图绘",
+  "place": "吞武里王室委托绘制的暹罗手稿，现藏柏林亚洲艺术博物馆。题材为佛教故事，画内场景不作为泰国实地记录。",
+  "group": ["男性", "青少年", "故事人物"],
+  "evidence": true,
+  "evidenceType": "纸本彩绘手稿 · 柏林亚洲艺术博物馆 II 650 095v–096v",
+  "tags": ["吞武里", "本生故事", "尖冠", "围布"],
+  "short": "上层场景右侧举起车辕的十六岁特弥耶戴金色细尖冠，身有斜挂饰线，腰布以红、绿、黑等色和金色镶边表现重叠褶层。",
+  "background": "郑信王委托四名画师和四名抄写员制作《三界图》。柏林本保存 1776 年题记。图中人物来自特弥耶本生故事，画面可用于观察吞武里画师表现王室人物时采用的服饰图式。",
+  "caveat": "取上层场景右侧举车的少年。剪裁和材质无法由书页确认，复原拆去车辕并改为站姿。衣料的结构、细纹和浅色上身内搭为演示，年龄依据故事标注。",
+  "sources": [
+    ["柏林亚洲艺术博物馆 · 《三界图》特弥耶本生，II 650 095v–096v", "https://search.smb.museum/object/obj-3832471"],
+    ["汉堡大学书写文物研究中心 · 柏林《三界图》的制作与年代", "https://www.csmc.uni-hamburg.de/publications/aom/039-en.html"],
+    ["《Damrong》· 吞武里《三界图》的断代、画风和装饰", "https://so01.tci-thaijo.org/index.php/damrong/article/view/265484"]
+  ],
+  "reference": "images/th-thonburi-1776-temiya-prince-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "柏林国立博物馆亚洲艺术博物馆 II 650 095v–096v，Hagen Immel 摄。馆方标注 Public Domain Mark 1.0，保留馆方图版全部画面，缩放转为 WebP。"
+}
