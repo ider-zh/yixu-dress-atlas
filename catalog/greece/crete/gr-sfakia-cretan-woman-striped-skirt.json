@@ -1,0 +1,40 @@
+{
+  "id": "gr-sfakia-cretan-woman-striped-skirt",
+  "title": "斯法基亚明信片中的女装条纹长裙",
+  "date": 1900,
+  "yearRange": [
+    1890,
+    1910
+  ],
+  "when": "约公元 19 世纪末至 20 世纪初（明信片语境）",
+  "era": "近现代",
+  "country": "希腊",
+  "region": "欧洲",
+  "greecePeriod": "独立建国以来",
+  "greeceRegion": "克里特岛",
+  "indexPlace": "希腊 · 克里特岛 · 斯法基亚",
+  "place": "明信片题名所指克里特岛斯法基亚服饰，拍摄作坊未详",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "历史明信片肖像",
+  "evidence": true,
+  "tags": [
+    "克里特地方服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "女子头戴垂至肩侧的深色巾，浅色胸衣外有收身短上衣，下穿带细纵纹和宽深色下缘的长裙。",
+  "background": "SALT 研究档案保存印有斯法基亚女性服饰题名的明信片，同一图像也见于公开明信片档案。该照片保留全长的衣裙组合。",
+  "caveat": "照片只支持深浅与衣层轮廓。发行及拍摄年份未细定，复原的配色、面料和穿者身份未详。",
+  "sources": [
+    [
+      "SALT Research · 克里特岛斯法基亚女装明信片",
+      "https://archives.saltresearch.org/handle/123456789/114254"
+    ],
+    [
+      "维基共享资源 · 同幅明信片",
+      "https://commons.wikimedia.org/wiki/File:Crete_Sfakia.JPG"
+    ]
+  ],
+  "reference": null
+}

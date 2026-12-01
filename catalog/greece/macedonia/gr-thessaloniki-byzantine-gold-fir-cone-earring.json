@@ -1,0 +1,36 @@
+{
+  "id": "gr-thessaloniki-byzantine-gold-fir-cone-earring",
+  "title": "塞萨洛尼基出土的拜占庭松果形金耳环",
+  "date": 1200,
+  "yearRange": [
+    1100,
+    1299
+  ],
+  "when": "公元 12–13 世纪（馆方断代）",
+  "era": "工业革命前",
+  "country": "希腊",
+  "region": "欧洲",
+  "greecePeriod": "拜占庭与中世纪地方政权",
+  "greeceRegion": "中马其顿",
+  "indexPlace": "希腊 · 塞萨洛尼基 · 迪奥伊基蒂里翁广场",
+  "place": "今中马其顿塞萨洛尼基迪奥伊基蒂里翁广场（考古出土地）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古金饰",
+  "evidence": true,
+  "tags": [
+    "耳环",
+    "考古与馆藏证据"
+  ],
+  "short": "光面金丝形成约 2.5 厘米宽的圆环，下缘两粒小凸钮之间有长约 1.9 厘米的锥形金饰。锥形表面有细密层次。",
+  "background": "塞萨洛尼基拜占庭文化博物馆记录，中间装饰以金丝工艺制成，形似冷杉球果，原有耳部固定件残缺。",
+  "caveat": "复原按实物形制展示耳侧尺度。失落的耳后扣法、原穿者、发式和配衣未详。",
+  "sources": [
+    [
+      "拜占庭文化博物馆 · 金耳环 ΒΚΟ 230/44",
+      "https://www.mbp.gr/en/exhibit/enotio-chryso/"
+    ]
+  ],
+  "reference": null
+}

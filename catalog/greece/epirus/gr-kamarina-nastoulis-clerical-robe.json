@@ -1,0 +1,46 @@
+{
+  "id": "gr-kamarina-nastoulis-clerical-robe",
+  "title": "1913 年卡马里纳尼古拉奥斯祭司的黑色长袍",
+  "date": 1913,
+  "yearRange": [
+    1913,
+    1913
+  ],
+  "when": "公元 1913 年 5 月（照片断代）",
+  "era": "近现代",
+  "country": "希腊",
+  "region": "欧洲",
+  "greecePeriod": "独立建国以来",
+  "greeceRegion": "伊庇鲁斯",
+  "indexPlace": "希腊 · 卡马里纳 · 普雷韦扎",
+  "place": "今伊庇鲁斯普雷韦扎卡马里纳（照片地点）",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "历史肖像",
+  "evidence": true,
+  "tags": [
+    "东正教教士服",
+    "考古与馆藏证据"
+  ],
+  "short": "照片中人物戴深色直筒帽，帽顶外缘略宽。深色长袍衣身宽松，袖子随着屈臂形成宽褶。",
+  "background": "布瓦索纳在卡马里纳拍下东正教祭司尼古拉奥斯·纳斯图利斯（Nikolaos Nastoulis）。研究刊物也以此像记录其身份。",
+  "caveat": "复原用中性深色布示意长袍与帽形，照片下方被裁切，原袍的确切衣长、色泽和配衣未详。",
+  "sources": [
+    [
+      "布瓦索纳 · 卡马里纳祭司纳斯图利斯",
+      "https://commons.wikimedia.org/wiki/File:Nikolaos_Nastoulis_Kamarina_Boissonnas_1913.jpg"
+    ],
+    [
+      "《Prevezanika Chronika》· 照片研究图版",
+      "https://ejournals.epublishing.ekt.gr/index.php/prevchr/article/download/35248/26646/114578#page=8"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/gr-kamarina-nastoulis-clerical-robe-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Frédéric Boissonnas 摄，原照公有领域；Actia Nicopolis Foundation 数字化图 CC BY 4.0。原图缩放并转为 WebP。"
+}

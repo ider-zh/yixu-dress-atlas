@@ -1,0 +1,39 @@
+{
+  "id": "gr-rhodes-augustan-boy-himation",
+  "title": "罗得岛罗马时期少年像的希腊式披布",
+  "date": -5,
+  "yearRange": [
+    -27,
+    14
+  ],
+  "when": "公元前 27 年至公元 14 年（馆方断代）",
+  "era": "公元前证据",
+  "country": "希腊",
+  "region": "欧洲",
+  "greecePeriod": "罗马统治时期",
+  "greeceRegion": "多德卡尼斯群岛",
+  "indexPlace": "希腊 · 多德卡尼斯 · 罗得岛",
+  "place": "多德卡尼斯群岛罗得岛（雕像发现地点）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidenceType": "罗马时期青铜雕塑",
+  "evidence": true,
+  "tags": [
+    "围披",
+    "考古与馆藏证据"
+  ],
+  "short": "少年像的披布从一只前臂绕向腰部，斜褶跨过身体，侧面又留出聚拢的布幅。",
+  "background": "大都会艺术博物馆指出，这件罗马时代的少年像穿希腊式 himation，反映了罗得岛当时的服饰交流。",
+  "caveat": "图以腰至脚踝为重点。雕像为青铜，实际布料、配色及穿者身份未详。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 贵族少年铜像 14.130.1",
+      "https://www.metmuseum.org/art/collection/search/248891"
+    ]
+  ],
+  "reference": "images/gr-rhodes-augustan-boy-himation-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "贵族少年铜像 14.130.1，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+}

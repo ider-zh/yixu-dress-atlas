@@ -572,3 +572,32 @@ test("New Zealand timeline links islands, populations and legacy records", () =>
     assert(old.evaluate(`getItems().some(item => item.id === "${id}")`));
   }
 });
+
+test("Greece combines ten historical stages with regions and populations", () => {
+  const atlas = load("?view=time&country=希腊");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stages.map(button => button.dataset.period),
+    Array.from(atlas.evaluate('Object.keys(historicalStageRanges["希腊"])')));
+  assert.equal(stages.length, 10);
+  assert(stages.every(button => !button.disabled));
+  assert(atlas.node("#period-note").children.some(link => link.href.includes("namuseum.gr")));
+  assert.equal(atlas.evaluate("new Set(getItems().map(item => item.greeceRegion)).size"), 10);
+
+  const elder = load("?view=time&country=希腊&greeceRegion=斯波拉泽斯群岛&period=独立建国以来&who=年长者#gr-sporades-1936-elder-spinners-headscarf");
+  assert.equal(elder.evaluate("getItems().map(item => item.id).join()"), "gr-sporades-1936-elder-spinners-headscarf");
+  assert(elder.node("#detail").open);
+  assert.equal(elder.node("#greece-region-filter").hidden, false);
+  elder.node("#greece-region").onchange({target: {value: "维奥蒂亚"}});
+  assert.equal(elder.writtenUrl().searchParams.get("greeceRegion"), "维奥蒂亚");
+  assert.equal(elder.writtenUrl().searchParams.has("period"), false);
+  assert(elder.node("#period-rail").children.find(button => button.dataset.period === "独立建国以来").disabled);
+  elder.evaluate('setCountry("新西兰")');
+  assert.equal(elder.node("#greece-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("greeceRegion"), false);
+
+  const children = load("?view=time&country=希腊&greeceRegion=多德卡尼斯群岛&who=儿童");
+  assert.deepEqual(Array.from(children.evaluate("getItems().map(item => item.id).sort()")), [
+    "gr-karpathos-diafani-child-monopitsimo",
+    "gr-rhodes-augustan-boy-himation",
+  ]);
+});
