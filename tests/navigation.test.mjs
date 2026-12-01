@@ -933,3 +933,51 @@ test("Hungary's catalog covers nine periods, four regions and multiple generatio
   const spinner = load("?view=time&country=匈牙利&hungaryRegion=北部&period=战后至今&who=年长者#hu-gagy-bator-1951-elder-spinner-apron");
   assert.equal(spinner.node("#detail").open, true);
 });
+
+test("Poland's chronology shows all eight periods and combines region, period and population", () => {
+  const removePoland = `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "波兰") catalog.splice(index, 1);
+    }
+  `;
+  const empty = load("?view=time&country=波兰", removePoland);
+  assert.equal(empty.node("#heading").textContent, "波兰服饰时间线");
+  assert.equal(empty.node("#country").value, "波兰");
+  assert.equal(empty.node("#poland-region-filter").hidden, true);
+  const stops = empty.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(button => button.dataset.period), [
+    "史前与古代", "斯拉夫定居与早期国家", "皮亚斯特与雅盖隆王朝", "波兰立陶宛联邦",
+    "瓜分时期", "第二共和国与二战", "战后重建与人民共和国", "第三共和国",
+  ]);
+  assert(stops.every(button => button.disabled));
+
+  const example = load("?view=time&country=波兰&polandRegion=南部&period=瓜分时期&who=儿童", removePoland + `
+    const polishFixture = {country: "波兰", region: "欧洲", title: "测试条目", tags: []};
+    catalog.push(
+      {...polishFixture, id: "south-child", date: 1875, polandRegion: "南部",
+        polandPeriod: "瓜分时期", group: ["儿童"]},
+      {...polishFixture, id: "south-adult", date: 1880, polandRegion: "南部",
+        polandPeriod: "瓜分时期", group: ["女性"]},
+      {...polishFixture, id: "south-later-child", date: 1960, polandRegion: "南部",
+        polandPeriod: "战后重建与人民共和国", group: ["儿童"]},
+      {...polishFixture, id: "east-child", date: 1930, polandRegion: "东部",
+        polandPeriod: "第二共和国与二战", group: ["儿童"]}
+    );
+  `);
+  assert.equal(example.node("#poland-region-filter").hidden, false);
+  assert.equal(example.node("#poland-region").value, "南部");
+  assert.equal(example.node("#period-jump").value, "瓜分时期");
+  assert.equal(example.evaluate("getItems().map(item => item.id).join()"), "south-child");
+
+  example.node("#poland-region").onchange({target: {value: "东部"}});
+  assert.equal(example.writtenUrl().searchParams.get("polandRegion"), "东部");
+  assert.equal(example.writtenUrl().searchParams.has("period"), false);
+  assert.equal(example.evaluate("getItems().map(item => item.id).join()"), "east-child");
+  example.evaluate('setCountry("匈牙利")');
+  assert.equal(example.node("#poland-region-filter").hidden, true);
+  assert.equal(example.writtenUrl().searchParams.has("polandRegion"), false);
+
+  const actual = load("?view=time&country=波兰");
+  assert(actual.evaluate(`getItems().every(item => polandRegionsOrder.includes(item.polandRegion) &&
+    historicalStageRange("波兰", item.polandPeriod))`));
+});
