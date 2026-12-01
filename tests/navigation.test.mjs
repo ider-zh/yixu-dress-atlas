@@ -543,3 +543,32 @@ test("Finland stages, areas and population filters support direct detail links",
     "fi-tampere-elder-woman-striped-apron",
   ]);
 });
+
+test("New Zealand timeline links islands, populations and legacy records", () => {
+  const atlas = load("?view=time&country=新西兰");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stages.map(button => button.dataset.period),
+    Array.from(atlas.evaluate('Object.keys(historicalStageRanges["新西兰"])')));
+  assert.equal(stages.length, 7);
+  assert(stages.every(button => !button.disabled));
+  assert(atlas.node("#period-note").children.some(link => link.href.includes("archives.govt.nz")));
+  assert.equal(atlas.evaluate("new Set(getItems().map(item => item.newZealandRegion)).size"), 10);
+
+  const child = load("?view=time&country=新西兰&newZealandRegion=雷科胡%20·%20查塔姆群岛&period=殖民地时期&who=儿童#nz-manukau-pakura-teretiu-checked-shawl");
+  assert.equal(child.evaluate("getItems().map(item => item.id).join()"), "nz-manukau-pakura-teretiu-checked-shawl");
+  assert(child.node("#detail").open);
+  assert.equal(child.node("#new-zealand-region-filter").hidden, false);
+  child.node("#new-zealand-region").onchange({target: {value: "南地 · 拉基乌拉"}});
+  assert.equal(child.writtenUrl().searchParams.get("newZealandRegion"), "南地 · 拉基乌拉");
+  assert.equal(child.writtenUrl().searchParams.has("period"), false);
+  assert(child.node("#period-rail").children.find(button => button.dataset.period === "殖民地时期").disabled);
+  child.evaluate('setCountry("芬兰")');
+  assert.equal(child.node("#new-zealand-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("newZealandRegion"), false);
+
+  for (const id of ["pre-pacific-2", "hist-wi-tako-kahukuri"]) {
+    const old = load("?view=time&country=新西兰#" + id);
+    assert(old.node("#detail").open);
+    assert(old.evaluate(`getItems().some(item => item.id === "${id}")`));
+  }
+});

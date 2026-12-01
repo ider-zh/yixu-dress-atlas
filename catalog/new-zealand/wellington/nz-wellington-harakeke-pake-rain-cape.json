@@ -1,0 +1,40 @@
+{
+  "id": "nz-wellington-harakeke-pake-rain-cape",
+  "title": "19 世纪上半叶惠灵顿的 pākē 雨披",
+  "date": 1825,
+  "yearRange": [
+    1800,
+    1850
+  ],
+  "when": "公元 1800–1850 年（馆方断代）",
+  "era": "近现代",
+  "country": "新西兰",
+  "region": "大洋洲",
+  "newZealandPeriod": "持续跨海接触与交流",
+  "newZealandRegion": "惠灵顿",
+  "indexPlace": "新西兰 · 惠灵顿",
+  "place": "惠灵顿（馆方登记制作地），具体作坊和穿着地未详",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "馆藏植物纤维披衣",
+  "evidence": true,
+  "tags": [
+    "毛利防雨披衣",
+    "考古与馆藏证据"
+  ],
+  "short": "披衣长约 94.5 厘米，上缘紧密，下方覆以粗长植物纤维束。大部分纤维向下垂落，形成有叠层的粗糙外表。",
+  "background": "Te Papa 把这件织物编为 pākē 雨披。同类毛利披衣利用表面纤维压叠形成挡雨的外层。",
+  "caveat": "馆方断代跨过 1840 年，条目按区间中段归组。图中的穿着衣长和下缘位置随身高与披法而异，束系、配衣和人物为示意。",
+  "sources": [
+    [
+      "新西兰国家博物馆 Te Papa · Pākē 雨披 ME005223/B",
+      "https://collections.tepapa.govt.nz/object/66080"
+    ],
+    [
+      "Te Papa · Pākē 类型及挡雨用途",
+      "https://collections.tepapa.govt.nz/topic/3642"
+    ]
+  ],
+  "reference": null
+}

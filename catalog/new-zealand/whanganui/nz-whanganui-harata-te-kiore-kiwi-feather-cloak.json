@@ -1,0 +1,41 @@
+{
+  "id": "nz-whanganui-harata-te-kiore-kiwi-feather-cloak",
+  "title": "哈拉塔·特基奥雷的深浅条纹几维鸟羽披衣",
+  "date": 1910,
+  "yearRange": [
+    1905,
+    1915
+  ],
+  "when": "约公元 1910 年（穿用照片）；披衣为 19 世纪藏品",
+  "era": "近现代",
+  "country": "新西兰",
+  "region": "大洋洲",
+  "newZealandPeriod": "自治领与两次世界大战",
+  "newZealandRegion": "旺阿努伊",
+  "indexPlace": "新西兰 · 旺阿努伊河流域 · 穿者所属社群",
+  "place": "旺阿努伊河流域（照片人物所属社群），具体织造与拍摄地未详",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidenceType": "馆藏羽披与穿用照片",
+  "evidence": true,
+  "tags": [
+    "毛利羽饰披衣",
+    "考古与馆藏证据"
+  ],
+  "short": "披衣外面以棕羽及浅色羽毛组成宽条纹，内侧另有黄黑条纹的染色 muka 纤维。",
+  "background": "Te Papa 保存这件披衣。新西兰国家图书馆的约 1910 年照片辨认为旺阿努伊女性长者哈拉塔·特基奥雷（Hārata Te Kiore），并指出照片中的披衣现藏于 Te Papa。",
+  "caveat": "图以馆藏成衣的外观着色，依据照片将穿用归入 20 世纪初。具体束系、内搭和背部形态为示意。",
+  "sources": [
+    [
+      "新西兰国家博物馆 Te Papa · 几维鸟羽披衣 ME001378",
+      "https://collections.tepapa.govt.nz/object/64683"
+    ],
+    [
+      "新西兰国家图书馆 · 哈拉塔·特基奥雷照片 1/2-011077-G",
+      "https://natlib.govt.nz/records/22910464"
+    ]
+  ],
+  "reference": null
+}
