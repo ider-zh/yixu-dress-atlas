@@ -3,6 +3,7 @@
 const czechRegionsOrder = ["波希米亚", "摩拉维亚", "捷克西里西亚", "地点未详"];
 const polandRegionsOrder = ["北部", "西部", "中部", "南部", "东部", "地点未详"];
 const colombiaRegionsOrder = ["安第斯地区", "加勒比地区", "太平洋地区", "奥里诺科地区", "亚马孙地区", "岛屿地区", "地点未详"];
+const vietnamRegionsOrder = ["北部", "中部沿海", "西原", "南部", "地点未详"];
 const hungaryRegionsOrder = ["布达佩斯及中部", "多瑙河西部", "北部", "大平原", "地点未详"];
 const austriaRegionsOrder = [
   "维也纳", "下奥地利州", "上奥地利州", "萨尔茨堡州", "蒂罗尔州",
@@ -137,6 +138,15 @@ const historicalStageRanges = {
     "立宪与工业化": "公元 1849–1913 年",
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
+  },
+  "越南": {
+    "史前与早期诸国": "史前至公元 938 年",
+    "自主王朝与区域诸国": "公元 939–1527 年",
+    "莫黎对峙与郑阮分治": "公元 1527–1777 年",
+    "西山与阮朝前期": "公元 1778–1857 年",
+    "殖民扩张与阮朝末期": "公元 1858–1945 年",
+    "独立、战争与分治": "公元 1945–1975 年",
+    "统一与革新": "公元 1976 年至今",
   },
   "哥伦比亚": {
     "前殖民时期": "约公元 1500 年以前",
@@ -378,6 +388,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "越南": "按今越南境内地理分为北部、中部沿海、西原和南部。北部以 938 年白藤江之战及 939 年吴朝建立为界。各地政权并行，占婆部分政权在 1471 年毗阇耶失守后继续存在。1527 年莫朝建立，跨界史料按实际背景归组。西山起事始于 1771 年，1778 年作为西山政权阶段的导览界标，1802 年阮朝建立。1858 年法军与西班牙军队进攻岘港。1945 年条目按阮朝末期或独立后的具体场景索引。1976 年国家层面正式统一，1986 年启动革新。各地服饰的实际年代、社群和地点性质见条目。",
   "哥伦比亚": "以今哥伦比亚的六个自然地理区定位。各地与欧洲人接触和被殖民的时间不同，约 1500 年仅作导览界标。1810 年起陆续建立地方执政委员会，1819 年哥伦比亚共和国（通称大哥伦比亚）建立，1830 年开始解体。以 1903 年巴拿马分离、1948 年波哥大事件和 1974 年民族阵线正式结束作近现代导览界标。当代阶段包括 1991 年宪法颁布后的服饰记录。前殖民社群和地方服饰传统可跨越这些界线，条目保留各自的断代和地点说明。",
   "波兰": "按今日波兰国界和各省位置归为北部、西部、中部、南部、东部。早期考古分期因地而异。1025 年以首位波兰国王加冕为界；皮亚斯特与雅盖隆王朝阶段包含其间的安茹王室。1569 年卢布林联合和 1795 年第三次瓜分用作导航界标。1918 年恢复独立，1939–1945 年包括德国和苏联占领下的史料；战后阶段包括 1952 年国号变更前的重建，1989 年为民主转型界标。实际断代与地点性质见条目。",
   "匈牙利": "地区按照今日匈牙利国界归组。布达佩斯及中部包含佩斯州，多瑙河西部合并外多瑙地区，大平原合并南、北大平原。罗马时期含潘诺尼亚行省和同期多瑙河以东的社群。1526 年莫哈奇战役、1711 年萨特马尔和约与 1867 年奥匈妥协用作导航界标。战间期包括 1920 年《特里亚农条约》后的领土变动，战后阶段包括社会主义时期和 1989 年政治转型。各条目附史料断代和地点性质。",
@@ -407,6 +418,15 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "越南": [
+    ["越南国家历史博物馆 · 东山铜鼓、考古区域与人物纹饰", "https://baotanglichsu.vn/en/Articles/1556/35784/collection-of-dong-son-bronze-drums-c-2-500-2-000-bp.html"],
+    ["哥伦比亚大学亚洲教育资源 · 越南历史年表", "https://afe.easia.columbia.edu/timelines/vietnam_timeline.htm"],
+    ["美国国会图书馆 · 《越南国别研究》年表", "https://tile.loc.gov/storage-services/master/frd/frdcstdy/vi/vietnamcountryst00cima_0/vietnamcountryst00cima_0.pdf#page=20"],
+    ["《东南亚研究期刊》 · 占婆在 1832–1835 年的末期历史", "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/destruction-and-assimilation-of-campa-183235-as-seen-from-cam-sources/3BE62801898A772227D5E66235245065"],
+    ["越南国家旅游局 · 阮朝、殖民、独立、统一和革新", "https://vietnam.travel/things-to-do/vietnamese-history-primer/"],
+    ["越南政府网 · 1945 年独立、1975 年结束分治和 1986 年革新", "https://en.baochinhphu.vn/viet-nam-at-a-glance-111240902161120624.htm"],
+    ["美国国会图书馆 · 1976 年国家正式统一", "https://tile.loc.gov/storage-services/service/ll/llglrdppub/2019669095/2019669095.pdf#page=1"],
+  ],
   "哥伦比亚": [
     ["哥伦比亚共和国银行文化网 · 加勒比早期接触与西班牙征服", "https://cdm17054.contentdm.oclc.org/digital/api/collection/p17054coll10/id/2579/download#page=40"],
     ["哥伦比亚共和国银行文化网 · 1810 年波哥大执政委员会史料", "https://www.banrepcultural.org/multimedia/ha-leido-el-acta-de-la-revolucion-del-20-de-julio-de-1810"],
@@ -595,6 +615,7 @@ const periodFields = {
   "匈牙利": "hungaryPeriod",
   "波兰": "polandPeriod",
   "哥伦比亚": "colombiaPeriod",
+  "越南": "vietnamPeriod",
   "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod", "比利时": "belgiumPeriod", "捷克": "czechPeriod",
 };
 

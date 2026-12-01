@@ -1046,3 +1046,19 @@ test("Colombia's populated timeline supports all seven periods, six regions and 
   assert.equal(child.node("#colombia-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("colombiaRegion"), false);
 });
+
+test("Vietnam's seven historical stages remain navigable when the catalog is empty", () => {
+  const atlas = load("?view=time&country=越南", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "越南") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "越南服饰时间线");
+  assert.equal(atlas.node("#vietnam-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前与早期诸国", "自主王朝与区域诸国", "莫黎对峙与郑阮分治",
+    "西山与阮朝前期", "殖民扩张与阮朝末期", "独立、战争与分治", "统一与革新",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
