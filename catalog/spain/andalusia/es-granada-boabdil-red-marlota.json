@@ -1,0 +1,40 @@
+{
+  "id": "es-granada-boabdil-red-marlota",
+  "title": "15 世纪晚期格拉纳达博阿卜迪勒的红色 marlota 袍",
+  "date": 1483,
+  "yearRange": [
+    1475,
+    1483
+  ],
+  "when": "约公元 15 世纪晚期，馆方关联 1483 年",
+  "era": "工业革命前",
+  "country": "西班牙",
+  "region": "欧洲",
+  "spainPeriod": "安达卢斯与中世纪诸王国",
+  "spainRegion": "安达卢西亚",
+  "indexPlace": "西班牙 · 安达卢西亚 · 格拉纳达传统",
+  "place": "馆方关联格拉纳达纳斯里德王室及科尔多瓦省卢塞纳（收藏来历），确切织造地未详",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "馆藏成衣",
+  "evidence": true,
+  "tags": [
+    "宽身外袍",
+    "考古与馆藏证据"
+  ],
+  "short": "红色长袍肩部较收，衣片从肩向下自然展开。宽袖和袍身上有较深的植物纹与环状花纹。",
+  "background": "西班牙陆军博物馆记录这件 marlota 为丝麻织物，袍身的宽松结构可容纳内衣，并把它与 1483 年博阿卜迪勒被俘时留存的衣装相联系。",
+  "caveat": "馆方以可能曾穿用来说明来历，具体上身时间与套穿次序仍待证实。复原的领口、内搭与纹样细节采用简化。",
+  "sources": [
+    [
+      "西班牙陆军博物馆 · 博阿卜迪勒服饰藏品",
+      "https://ejercito.defensa.gob.es/museo/colecciones/uniformidad/"
+    ],
+    [
+      "西班牙文化部 · 藏品研究图 7 的袍服照片",
+      "https://www.cultura.gob.es/dam/jcr%3Af56f3b92-80f0-4358-a21d-f064b524866f/rev03-carolina-aguado.pdf#page=6"
+    ]
+  ],
+  "reference": null
+}

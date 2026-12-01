@@ -1,0 +1,36 @@
+{
+  "id": "es-merida-theatre-ceres-tunic-and-mantle",
+  "title": "梅里达罗马剧场刻瑞斯像的束带长衣与披布",
+  "date": 50,
+  "yearRange": [
+    1,
+    100
+  ],
+  "when": "公元 1 世纪（馆方断代）",
+  "era": "工业革命前",
+  "country": "西班牙",
+  "region": "欧洲",
+  "spainPeriod": "罗马时期",
+  "spainRegion": "埃斯特雷马杜拉",
+  "indexPlace": "西班牙 · 梅里达 · 罗马剧场",
+  "place": "今埃斯特雷马杜拉梅里达罗马剧场舞台立面（雕像原置地点）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "罗马大理石雕塑",
+  "evidence": true,
+  "tags": [
+    "长衣与披巾",
+    "考古与馆藏证据"
+  ],
+  "short": "坐姿人物的有袖长衣在胸下束起，外布罩过头部并顺肩下垂，膝部有宽布褶。",
+  "background": "西班牙国家罗马艺术博物馆把这尊雕塑编为刻瑞斯。馆方记录它原在梅里达罗马剧场。",
+  "caveat": "图集中展示布层，省略神祇冠饰并使用推定的素色料质。雕像服饰可说明舞台雕像的穿衣形象。",
+  "sources": [
+    [
+      "西班牙国家罗马艺术博物馆 · 刻瑞斯 CE00562",
+      "https://www.cultura.gob.es/mnromano/en/colecciones/nuestras-colecciones/seleccion-piezas/ceres.html"
+    ]
+  ],
+  "reference": null
+}

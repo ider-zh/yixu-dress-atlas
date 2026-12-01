@@ -1,0 +1,44 @@
+{
+  "id": "es-la-almoloya-grave38-silver-diadem",
+  "title": "拉阿尔莫洛亚第 38 号墓出土银额饰",
+  "date": -1650,
+  "yearRange": [
+    -1700,
+    -1601
+  ],
+  "when": "约公元前 17 世纪中叶（墓葬语境）",
+  "era": "公元前证据",
+  "country": "西班牙",
+  "region": "欧洲",
+  "spainPeriod": "史前青铜时代",
+  "spainRegion": "穆尔西亚",
+  "indexPlace": "西班牙 · 穆尔西亚 · 普列戈",
+  "place": "今穆尔西亚普列戈拉阿尔莫洛亚第 38 号墓（出土地）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "墓葬银饰实物",
+  "evidence": true,
+  "tags": [
+    "头部饰件",
+    "考古与馆藏证据"
+  ],
+  "short": "窄银片组成环带，前端细颈连圆盘。国家考古博物馆资料记录圆盘直径约 4.1 厘米。",
+  "background": "发掘研究把它列为埃尔阿尔加尔社会晚期一座双人墓中与女性相关的器物，并讨论这些银饰可能具有的社会地位含义。",
+  "caveat": "图按实物形态示意圆盘与环带的连接方式。发掘时圆盘朝下。图据出土方向展示，生前佩戴的确切高度、固定方式和底层头饰仍为推定。",
+  "sources": [
+    [
+      "西班牙国家考古博物馆 · 埃尔阿尔加尔银额饰图版，第 5 页",
+      "https://www.man.es/man/dam/jcr%3Aaffcb8f7-c71e-43e9-bc2d-a4b0617faef2/12-sociedad-de-el-argar.pdf#page=5"
+    ],
+    [
+      "Antiquity · 拉阿尔莫洛亚墓葬发掘研究",
+      "https://www.cambridge.org/core/journals/antiquity/article/abs/emblems-and-spaces-of-power-during-the-argaric-bronze-age-at-la-almoloya-murcia/B27A3C7AD23625DD39C6D4F2C3981C2F"
+    ],
+    [
+      "巴塞罗那自治大学考古团队 · 出土位置与入葬年代",
+      "https://www.uab.cat/web/newsroom/news-detail/elite-women-might-have-ruled-el-argar-4-000-years-ago-1345668003610.html?noticiaid=1345838033677"
+    ]
+  ],
+  "reference": null
+}
