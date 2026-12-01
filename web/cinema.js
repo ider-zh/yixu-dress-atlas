@@ -5,40 +5,29 @@ window.cinemaExperience = (() => {
   const countryDialog = $("#country-chooser");
   const countrySearch = $("#country-search");
   const countryResults = $("#country-results");
-  const scene = $("#country-scene");
   const openCountry = $("#country-open");
   const topButton = $("#back-to-top");
-  const covers = new Map(featuredPlaces);
-  const featuredByCountry = new Map();
-
-  for (const item of historicalItems) {
-    const country = timelinePlace(item);
-    const chosen = featuredByCountry.get(country);
-    if (!chosen || item.id === covers.get(country) || (!chosen.evidence && item.evidence && chosen.id !== covers.get(country))) {
-      featuredByCountry.set(country, item);
-    }
-  }
-  const fallbackCover = catalog.find(item => item.id === "egypt-pair");
   let activeCountry;
   let activePeriod;
   let activeView;
 
-  function setArt(container, item, className = "", animate = true) {
+  function setArt(container, item, {hero = false, animate = true} = {}) {
     if (!item || container.dataset.record === item.id) return;
     container.dataset.record = item.id;
-    const next = make("img", className);
+    const next = make("img");
     next.src = wornPath(item);
     next.alt = "";
     next.decoding = "async";
+    if (hero) next.fetchPriority = "high";
     const show = () => {
       if (container.dataset.record !== item.id) return;
       const previous = container.lastElementChild;
       container.replaceChildren(...(previous ? [previous, next] : [next]));
       if (animate && motionAllowed() && typeof next.animate === "function") {
         const shot = next.animate([
-          {opacity: 0, transform: "translateX(3%) scale(1.045)"},
-          {opacity: 1, transform: "translateX(0) scale(1)"},
-        ], {duration: 485, easing: "cubic-bezier(.22,.65,.32,1)"});
+          {opacity: 0, transform: "scale(1.035)"},
+          {opacity: 1, transform: "scale(1)"},
+        ], {duration: hero ? 760 : 420, easing: "cubic-bezier(.2,.75,.25,1)"});
         shot.finished.then(() => {
           if (container.lastElementChild === next) previous?.remove();
         }, () => {});
@@ -46,13 +35,18 @@ window.cinemaExperience = (() => {
     };
     if (!container.lastElementChild || typeof next.decode !== "function") show();
     else next.decode().then(show, () => {
-      if (container.dataset.record === item.id) delete container.dataset.record;
+      if (container.dataset.record !== item.id) return;
+      const reference = item.reference || (item.img ? "assets/" + item.img : "");
+      if (reference) {
+        next.src = reference;
+        next.decode().then(show, () => { if (container.dataset.record === item.id) delete container.dataset.record; });
+      } else delete container.dataset.record;
     });
   }
 
   function showCountryPreview(country) {
-    const item = featuredByCountry.get(country) || fallbackCover;
-    setArt($("#country-preview-art"), item, "", true);
+    const item = countryCovers.get(country) || worldCover;
+    setArt($("#country-preview-art"), item);
     $("#country-preview-caption").textContent = item
       ? demonstrationLabel(item) + " · " + item.title : "";
   }
@@ -117,6 +111,12 @@ window.cinemaExperience = (() => {
     if (button) applyCountry(button.dataset.country);
   });
 
+  $("#featured-places").addEventListener("click", event => {
+    if (!event.target.closest(".place-card")) return;
+    countryDialog.close();
+    openCountry.focus({preventScroll: true});
+  });
+
   let scheduled = false;
   function updateTop() {
     topButton.hidden = window.scrollY < Math.min(window.innerHeight, 540);
@@ -134,32 +134,50 @@ window.cinemaExperience = (() => {
     window.scrollTo({top: 0, behavior: motionAllowed() ? "smooth" : "instant"});
   };
   updateTop();
-  scene.hidden = false;
   $("#country-fallback").hidden = true;
 
-  function update(current) {
-    if (current.view === "time" && activeCountry !== current.country) {
-      const image = featuredByCountry.get(current.country) || fallbackCover;
-      const count = current.country ? placeCounts.get(current.country) || 0 : historicalItems.length;
-      $("#country-scene-name").textContent = current.country || "世界服饰";
-      $("#country-scene-count").textContent = current.country
-        ? count + " 条服饰 · 国家与地区"
-        : (countrySelect.options.length - 1) + " 个国家与地区 · " + count + " 条服饰";
-      $("#country-scene-credit").textContent = image
-        ? demonstrationLabel(image) + " · " + image.title : "";
-      setArt($("#country-scene-art"), image, "", activeCountry !== undefined);
+  const artwork = $("#cinema-image");
+  const frameButton = $("#feature");
+  frameButton.onclick = () => {
+    if (frameButton.dataset.record) openDetail(frameButton.dataset.record);
+  };
+
+  function update(current, items, stages) {
+    if (current.view === "time") {
+      const country = countryCovers.get(current.country);
+      const item = current.period
+        ? earliestLook(items) || earliestLook(stages.find(([period]) => period === current.period)?.[1] || [])
+        : items.find(record => record.id === (country || worldCover)?.id) || items[0] || country || worldCover;
+      if (!item) {
+        artwork.replaceChildren();
+        delete artwork.dataset.record;
+      }
+      const title = current.period || current.country || "世界服饰";
+      const era = current.period ? historicalStageRange(current.country, current.period) || current.period : "";
+      $("#cinema-country-name").textContent = current.country || "全部";
+      $("#cinema-title").textContent = title;
+      $("#cinema-title-meta").textContent = era || country?.region || "世界服饰图谱";
+      $("#cinema-title-count").textContent = items.length + " 条服饰记录";
+      frameButton.dataset.record = item?.id || "";
+      frameButton.hidden = !item;
+      $("#cinema-caption").hidden = !item;
+      if (item) {
+        $("#cinema-frame-name").textContent = item.title;
+        $("#cinema-frame-meta").textContent = [demonstrationLabel(item), item.when].filter(Boolean).join(" · ");
+        setArt(artwork, item, {hero: true});
+      }
     }
     const changed = activeView !== undefined && (current.country !== activeCountry || current.period !== activePeriod || current.view !== activeView);
     if (changed && motionAllowed() && current.view === "time") {
       $("#results").animate?.([
-        {opacity: .48, transform: "translateY(7px)"},
+        {opacity: .55, transform: "translateY(8px)"},
         {opacity: 1, transform: "translateY(0)"},
-      ], {duration: 315, easing: "ease-out"});
+      ], {duration: 360, easing: "ease-out"});
     }
-    activeCountry = current.view === "time" ? current.country : undefined;
+    activeCountry = current.country;
     activePeriod = current.period;
     activeView = current.view;
   }
-  update(state);
+  update(state, getItems(), state.view === "time" ? availableStages() : []);
   return {update};
 })();

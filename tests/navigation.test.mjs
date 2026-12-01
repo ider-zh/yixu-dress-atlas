@@ -64,6 +64,22 @@ test("Period jump and adjacent navigation select stages without dragging the tim
   assert.equal(toggle.attributes["aria-pressed"], "true");
 });
 
+test("Spain opens on the cinema landing and film frames use real catalog images", () => {
+  const {node, evaluate} = load("?view=time&country=西班牙");
+  const rail = node("#period-rail");
+  assert.equal(node("#cinema-hero").hidden, false);
+  assert.equal(node("#view-heading").hidden, true);
+  assert.equal(rail.children[0].children[0].src,
+    "assets/worn/es-madrid-velazquez-las-meninas-black-court-dress.webp");
+  const roman = rail.children.find(button => button.dataset.period === "罗马时期");
+  assert.equal(roman.children[0].src, "assets/worn/es-merida-theatre-ceres-tunic-and-mantle.webp");
+  roman.onclick();
+  assert.equal(node("#cinema-collection-title").textContent, "罗马时期");
+  evaluate('pickView("region")');
+  assert.equal(node("#cinema-hero").hidden, true);
+  assert.equal(node("#view-heading").hidden, false);
+});
+
 test("All dated records are reachable in the timeline and retain their generated images", () => {
   const {evaluate, node} = load();
   assert.equal(evaluate("getItems().length"), evaluate("historicalItems.length"));
