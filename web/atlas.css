@@ -87,7 +87,7 @@
 }
 .timeline-options label { display: flex; flex-direction: column; gap: 4px; color: var(--muted); font-size: 13px; }
 .timeline-options select, .timeline-options button {
-  min-height: 38px; border: 1px solid var(--rule); background: var(--paper);
+  min-height: 38px; border: 1px solid var(--rule); background-color: var(--paper);
   padding: 5px 10px; color: var(--ink); font-size: 14px;
 }
 .timeline-options button[aria-pressed="true"] { color: var(--paper); background: var(--green); border-color: var(--green); }
