@@ -1,0 +1,46 @@
+{
+  "era": "近现代",
+  "country": "冰岛",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "is-akureyri-1980-vigdis-knitted-wool-outfit",
+  "title": "1980 年维格迪丝的阿克雷里手织三件套",
+  "date": 1980,
+  "yearRange": [
+    1980,
+    1980
+  ],
+  "when": "1980 年 6 月选举后（原始影像）",
+  "icelandPeriod": "共和国与当代",
+  "icelandRegion": "北部",
+  "indexPlace": "冰岛 · 北部阿克雷里（制作）",
+  "place": "斯泰因盖尔迪尔·霍尔姆盖尔斯多蒂尔在阿克雷里制作，史料记录维格迪丝·芬博阿多蒂尔于雷克雅未克家中穿用。",
+  "group": [
+    "女性",
+    "成人",
+    "总统"
+  ],
+  "evidenceType": "同期穿用照片与设计博物馆展览记录",
+  "material": "羊毛针织，黑白原照下无法辨认精确线色色号。",
+  "tags": [
+    "手织羊毛",
+    "几何纹",
+    "阿克雷里",
+    "裙装",
+    "公共人物"
+  ],
+  "short": "立体针织纹在浅色圆领长袖衫与背心上形成深浅条带，胸前有两道纵向锯齿纹。长裙则以多道横向细纹与上身相呼应。",
+  "background": "阿克雷里编织者斯泰因盖尔迪尔匿名把服装送给总统候选人维格迪丝。文字惯称为针织裙，编织者的女儿回忆它包括裙子、背心与针织衫三个部分。取报道右侧的 1980 年照片。",
+  "caveat": "原穿用照为黑白，复原用近似色调表现明暗与织纹。三件套具体接缝及坐姿遮挡处的花样未完全可见。",
+  "sources": [
+    [
+      "Akureyri.net · 1980 年照片及编织者家属回忆",
+      "https://www.akureyri.net/is/mannlif/vigdis-nina-dogg-og-kjoll-steingerdar"
+    ],
+    [
+      "冰岛设计博物馆 ·《总统女士，您准备好了吗？》",
+      "https://www.honnunarsafn.is/en/syningar/1980-2"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,48 @@
+{
+  "era": "近现代",
+  "country": "冰岛",
+  "region": "欧洲",
+  "evidence": true,
+  "id": "is-thingvellir-1930-waitress-bodice-and-apron",
+  "title": "1930 年辛格韦德利酒店女侍者的深色背心与浅色围裙",
+  "date": 1930,
+  "yearRange": [
+    1930,
+    1930
+  ],
+  "when": "1930 年 6 月 28 日（照片档案）",
+  "icelandPeriod": "主权王国",
+  "icelandRegion": "南部",
+  "indexPlace": "冰岛 · 南部辛格韦德利",
+  "place": "瑞典国家遗产委员会著录摄影地点为南部的辛格韦德利（Þingvellir）。",
+  "group": [
+    "女性",
+    "成人",
+    "服务员"
+  ],
+  "evidenceType": "黑白胶片底片 · 瑞典国家遗产委员会 16001000120944",
+  "material": "照片显示有光泽差异的织物、围裙和深色袜子，未能确认纤维。",
+  "tags": [
+    "传统服饰",
+    "背心",
+    "围裙",
+    "女侍者",
+    "辛格韦德利"
+  ],
+  "short": "取照片最右侧、右侧身站立的女侍者。束身的深色无袖背心罩在浅色宽袖上衣外，系浅色长围裙，深色裙摆下见深袜和低帮鞋。",
+  "background": "贝丽特·瓦伦贝里（Berit Wallenberg）于 1930 年拍摄。档案将几名女子记作酒店侍者，并指出她们身上的这组衣着为冰岛传统服饰。",
+  "caveat": "以原照侧视角复原，围裙系带与背心前襟细节有遮挡。原照黑白，服饰确切颜色和衣料均未详。此图只涉及这一组侍者。",
+  "sources": [
+    [
+      "瑞典国家遗产委员会 ·《辛格韦德利的女子》，16001000120944",
+      "https://www.flickr.com/photos/swedish_heritage_board/6859272660/"
+    ],
+    [
+      "Arkivkopia · 馆方著录镜像",
+      "https://arkivkopia.se/sak/raa-16001000120944"
+    ]
+  ],
+  "reference": "images/is-thingvellir-1930-waitress-bodice-and-apron-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "贝丽特·瓦伦贝里摄影，瑞典国家遗产委员会。馆方标记无已知版权限制。保留原画幅，缩小并转为 WebP。"
+}

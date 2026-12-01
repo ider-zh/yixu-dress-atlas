@@ -1,0 +1,44 @@
+{
+  "country": "冰岛",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "is-hafnarfjordur-1772-harbor-short-jacket",
+  "title": "1772 年哈夫纳夫约杜尔港绘景中的短外套与及膝裤",
+  "date": 1772,
+  "yearRange": [
+    1772,
+    1772
+  ],
+  "when": "1772 年（画作落款）",
+  "icelandPeriod": "宗教改革与丹麦统治",
+  "icelandRegion": "首都区与西南部",
+  "indexPlace": "冰岛 · 西南部哈夫纳夫约杜尔港（Hafnarfjörður）",
+  "place": "水彩描绘哈夫纳夫约杜尔港前陆与丹麦商用仓房。",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "海港场景水彩 · 英国图书馆 Add MS 15511，f. 13",
+  "material": "水彩未注明成分；同期旅行记述可见冰岛人使用粗织羊毛布",
+  "tags": [
+    "短外套",
+    "及膝裤",
+    "长袜",
+    "港口",
+    "生活服饰"
+  ],
+  "short": "画面前景两条船之间的三位站立男子，取抱臂居中的一位。可见低帽、纽扣短外衣、宽松及膝裤、长袜和低帮鞋。",
+  "background": "画家约翰·克利夫利表现 1772 年考察队驻在商用仓房一带的港景。和单人婚礼肖像相比，此处描绘的是多位人物所穿的日常衣着。",
+  "caveat": "原画人物很小，款式只依据可见线条，服装具体用料、帽型、钮扣、缝法和配色为推定。",
+  "sources": [
+    [
+      "英国图书馆 · 哈夫纳夫约杜尔仓房风景水彩 f. 13",
+      "https://searcharchives.bl.uk/catalog/041-003673232"
+    ],
+    [
+      "IK Foundation · 图 3 与同期旅行服饰记录",
+      "https://www.ikfoundation.org/itextilis/textile-observations-on-iceland-in-1772.html"
+    ]
+  ],
+  "reference": null
+}

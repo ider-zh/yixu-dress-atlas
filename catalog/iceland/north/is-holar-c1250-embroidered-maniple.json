@@ -1,0 +1,49 @@
+{
+  "country": "冰岛",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "is-holar-c1250-embroidered-maniple",
+  "title": "约 1250 年霍拉尔主教座堂的金线刺绣臂带",
+  "date": 1250,
+  "yearRange": [
+    1240,
+    1260
+  ],
+  "when": "约 1240–1260 年（馆藏研究断代）",
+  "icelandPeriod": "定居与自由邦",
+  "icelandRegion": "北部",
+  "indexPlace": "冰岛 · 北部霍拉尔（Hólar）主教座堂原藏",
+  "place": "原属今冰岛北部霍拉尔主教座堂，刺绣在英格兰制作，现藏冰岛国家博物馆。",
+  "group": [
+    "男性",
+    "教士"
+  ],
+  "evidenceType": "刺绣礼仪服饰残件 · 冰岛国家博物馆 6028c",
+  "material": "彩色丝线、金银线和底布，采用钉线绣等工艺",
+  "tags": [
+    "宗教服饰",
+    "臂带",
+    "金线绣",
+    "霍拉尔",
+    "舶来品"
+  ],
+  "short": "窄条礼仪臂带（maniple）以暖红色为底，一端可见以金属线表现的教士与牧杖，邻近有圆形刺绣纹样。",
+  "background": "霍拉尔保存的成组礼仪织物包括臂带、领带式圣带和肩衣饰片，是冰岛教会使用英格兰高等级刺绣的实证。",
+  "caveat": "以馆藏臂带残片为细节依据，复原示意左臂佩用的方式。白色礼袍、完整条带、垂落长度与绣面未见部分均属推定。",
+  "sources": [
+    [
+      "莱顿纺织研究中心 · Hólar 祭服组、6028c 图像和断代",
+      "https://trc-leiden.nl/trc-needles/individual-textiles-and-textile-types/religious-vestments-and-other-textiles/holar-vestments-iceland"
+    ],
+    [
+      "V&A · 英格兰中世纪刺绣展",
+      "https://www.vam.ac.uk/exhibitions/opus-anglicanum-masterpieces-of-english-medieval-embroidery"
+    ],
+    [
+      "Arts · 礼仪臂带的历史与左前臂的穿戴方式",
+      "https://www.mdpi.com/2076-0752/11/4/73"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,44 @@
+{
+  "id": "is-hegranes-1860-sigurlaug-skautbuningur",
+  "title": "1860 年赫格拉内斯的黑色刺绣礼服与白纱头饰",
+  "date": 1860,
+  "yearRange": [
+    1860,
+    1860
+  ],
+  "when": "1860 年（冰岛国家博物馆断代）",
+  "era": "近现代",
+  "country": "冰岛",
+  "region": "欧洲",
+  "icelandPeriod": "民族复兴与自治诉求",
+  "icelandRegion": "北部",
+  "indexPlace": "冰岛 · 赫格拉内斯的奥斯与斯泰因内斯",
+  "place": "冰岛国家博物馆注明服装由北部赫格拉内斯（Hegranes）奥斯农庄的希格尔劳格·贡纳尔斯多蒂尔（Sigurlaug Gunnarsdóttir）制作，在斯泰因内斯（Steinnes）发现。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "传世礼服 · 冰岛国家博物馆 Þjms. 7232、7233、7230、7234、1986-1442",
+  "material": "黑色密织毛呢、羊毛、棉、金属绣线与鎏金头箍",
+  "tags": [
+    "民族服装",
+    "礼服",
+    "刺绣",
+    "披风",
+    "头饰"
+  ],
+  "short": "服装由黑色短上衣与长裙组成。上衣襟口饰细银线叶纹，裙摆有大幅花叶纹。馆方陈列搭配白纱罩头、鎏金头箍、垂带和边缘绣红金双色卷草的披风。",
+  "background": "这是馆方所知现存最早的 skautbúningur 礼服。制作者遵循画家西居尔聚尔·古德蒙松的设计，头箍由金匠西居尔聚尔·维格富松制作。",
+  "caveat": "复原依冰岛国家博物馆陈列组合，披风遮住的衣片及各组件最初使用情形未能一一确认。",
+  "sources": [
+    [
+      "冰岛国家博物馆 · 1860 年礼服及藏品编号",
+      "https://thjodminjasafn.is/en/syningar-og-vidburdir/thjod-verdur-til"
+    ],
+    [
+      "冰岛国民服装委员会 · 礼服种类与历史",
+      "https://www.heimilisidnadur.is/en/icelandic-costume/national-costumes"
+    ]
+  ],
+  "reference": null
+}

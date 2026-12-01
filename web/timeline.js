@@ -5,6 +5,7 @@ const polandRegionsOrder = ["北部", "西部", "中部", "南部", "东部", "�
 const colombiaRegionsOrder = ["安第斯地区", "加勒比地区", "太平洋地区", "奥里诺科地区", "亚马孙地区", "岛屿地区", "地点未详"];
 const vietnamRegionsOrder = ["北部", "中部沿海", "西原", "南部", "地点未详"];
 const thailandRegionsOrder = ["北部", "东北部", "中部", "东部", "西部", "南部", "地点未详"];
+const icelandRegionsOrder = ["首都区与西南部", "西部", "西峡湾", "北部", "东部", "南部", "地点未详"];
 const irelandRegionsOrder = ["伦斯特", "芒斯特", "康诺特", "阿尔斯特南部", "地点未详"];
 const croatiaRegionsOrder = ["亚得里亚海北部", "达尔马提亚", "中部与西北部", "斯拉沃尼亚与巴拉尼亚", "利卡与山区", "地点未详"];
 const swissRegionsOrder = ["日内瓦湖区", "米特兰", "西北部", "苏黎世", "东部", "中部", "提契诺", "地点未详"];
@@ -143,6 +144,15 @@ const historicalStageRanges = {
     "立宪与工业化": "公元 1849–1913 年",
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
+  },
+  "冰岛": {
+    "定居与自由邦": "约公元 870–1261 年",
+    "挪威王权与中世纪晚期": "公元 1262–1549 年",
+    "宗教改革与丹麦统治": "公元 1550–1799 年",
+    "民族复兴与自治诉求": "公元 1800–1873 年",
+    "宪政与自治": "公元 1874–1917 年",
+    "主权王国": "公元 1918–1943 年",
+    "共和国与当代": "公元 1944 年至今",
   },
   "爱尔兰": {
     "史前与铁器时代": "史前至约公元 400 年",
@@ -441,6 +451,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "冰岛": "以今日冰岛为地理索引。图录把统计区的首都区与西南部合列，把西北部与东北部合列为北部。约 870 年为大规模定居的导览界标，930 年议会建立。1262 年起各地陆续归附挪威王权，14 世纪后期转入与丹麦共有君主的王国体系。1550 年是路德宗改革的分期界标。1800 年旧议会停办，新议会于 1845 年在雷克雅未克开会，1874 年获宪法，1904 年实行地方自治。1918 年成为与丹麦共主的主权王国，1944 年建立共和国。各条目的断代、制作、出土或穿用地点见详情。",
   "爱尔兰": "以今天爱尔兰共和国境内为索引，分伦斯特、芒斯特、康诺特和阿尔斯特南部，最后一组仅含今共和国的多尼戈尔、卡文和莫纳亨三郡。历史政权与服装传统跨越今边界。约 400 年为进入早期中世纪的导览界标，维京活动始于该阶段后段。1169 年是盎格鲁-诺曼诸军开始登陆的界标。1534 年托马斯·菲茨杰拉德的反叛标示都铎王权在岛上扩大控制的转折，1541 年通过王位法。1801 年联合生效，1922 年建立自由邦，1973 年加入欧洲经济共同体。物件断代与地点的具体依据见条目。",
   "克罗地亚": "以今克罗地亚境内为索引，亚得里亚海北部含伊斯特拉与克瓦内尔，达尔马提亚含杜布罗夫尼克，内陆分列中部与西北部、斯拉沃尼亚与巴拉尼亚、利卡与山区。历史政权、社群和衣着传统可跨今国界。约 600 年为晚期古典与中世纪的导览界标，海岸与内陆更替不同步。1527 年对应采廷会议推举哈布斯堡君主，威尼斯、拉古萨和奥斯曼仍分别控制部分地区。1797 年以威尼斯共和国覆亡为界，1918 年年底建立新的南斯拉夫王国前身，1945 年战后成立联邦，1946 年起列入社会主义时期。1991 年划入独立时期，次年获得国际承认。各条目保留原始断代与地点性质。",
   "瑞士": "以今天瑞士的七个统计大区为地理索引。约 400 年是古代与中世纪的导览界标，罗马统治及地方秩序在各地逐步变迁。1291 年为《联邦宪章》界标，各州和邻近诸领地纳入邦联的时间各异。1798 年建立赫尔维蒂共和国，1803 年进入调停时期，1815 年订立联邦条约，1848 年建立联邦国家。1914 至 1945 年合列两次世界大战及其间年代，1989 年冷战格局转变后从 1990 年进入当代分期。条目保留实际断代和地点性质。",
@@ -476,6 +487,12 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "冰岛": [
+    ["冰岛国家博物馆 · 冰岛史常设展", "https://thjodminjasafn.is/en/syningar-og-vidburdir/thjod-verdur-til"],
+    ["冰岛政府 · 自由邦、宪政、王国及共和国概述", "https://www.stjornarradid.is/media/menntamalaraduneyti-media/media/ritogskyrslur/eurybase_2006.pdf#page=3"],
+    ["冰岛议会 · 王权时期、1800 年停办与 1845 年复会", "https://www.althingi.is/pdf/enska.pdf#page=9"],
+    ["冰岛统计局 · 各统计区", "https://www.statice.is/publications/news-archive/inhabitants/population-1-january-2026/"],
+  ],
   "爱尔兰": [
     ["爱尔兰外交部 · 爱尔兰简史", "https://www.dfa.ie/media/dfa/alldfawebsitemedia/ourrolesandpolicies/about_ireland_ireland_in_brief.pdf#page=11"],
     ["爱尔兰议会 · 诺曼时期至联合前的议会史", "https://www.oireachtas.ie/en/visit-and-learn/history-and-buildings/history-of-parliament-in-ireland/"],
@@ -716,6 +733,7 @@ const periodFields = {
   "瑞士": "swissPeriod",
   "克罗地亚": "croatiaPeriod",
   "爱尔兰": "irelandPeriod",
+  "冰岛": "icelandPeriod",
   "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod", "比利时": "belgiumPeriod", "捷克": "czechPeriod",
 };
 

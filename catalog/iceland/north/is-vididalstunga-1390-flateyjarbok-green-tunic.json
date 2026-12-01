@@ -1,0 +1,50 @@
+{
+  "country": "冰岛",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "is-vididalstunga-1390-flateyjarbok-green-tunic",
+  "title": "约 1390 年《弗拉泰书》彩绘中的绿短衣与红色贴腿袜",
+  "date": 1390,
+  "yearRange": [
+    1387,
+    1394
+  ],
+  "when": "1387–1394 年（手稿主体彩绘断代）",
+  "icelandPeriod": "挪威王权与中世纪晚期",
+  "icelandRegion": "北部",
+  "indexPlace": "冰岛 · 北部维迪达尔斯通加（委托者居住地）",
+  "place": "冰岛北部维迪达尔斯通加（Víðidalstunga）是委托者约恩·豪卡纳松的居住地，研究认为手稿或全部、或部分在此制作。故事讲述挪威人物。",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "冰岛羊皮纸手稿彩绘 · GKS 1005 fol.，76r",
+  "material": "依据图像推定短衣和长袜为羊毛，原画颜料色调不等于实物色",
+  "tags": [
+    "冰岛手稿",
+    "绿短衣",
+    "腰带",
+    "贴腿长袜",
+    "中世纪"
+  ],
+  "short": "彩绘右侧站立的哈拉尔穿绿色短衣，窄袖、红褐腰带与红色贴腿长袜轮廓鲜明，足踏深色鞋。",
+  "background": "由马格努斯·索尔哈尔松（Magnús Þórhallsson）彩绘的《弗拉泰书》在 76r 画出年轻哈拉尔从父亲哈尔夫丹接掌王国的场景。",
+  "caveat": "手稿图像反映 14 世纪末冰岛绘画对更早挪威故事的表现。人物的实际年龄、衣物纤维、部件缝法与颜料色和衣物颜色的对应均未证实。",
+  "sources": [
+    [
+      "阿尔尼·马格努松冰岛研究所 · 《弗拉泰书》GKS 1005 fol.",
+      "https://www.arnastofnun.is/is/flateyjarbok-gks-1005-fol"
+    ],
+    [
+      "Stefan Drechsler · 冰岛中世纪手稿画研究，图 6",
+      "https://bora.uib.no/bora-xmlui/bitstream/handle/11250/3076473/10.1515_culture-2022-0166.pdf?isAllowed=y&sequence=2#page=9"
+    ],
+    [
+      "Wikimedia Commons · 76r 局部公开原图",
+      "https://commons.wikimedia.org/wiki/File:Flateyjarbok_Haraldr_Halfdan_2.jpg"
+    ]
+  ],
+  "referenceKind": "证据参考图",
+  "caption": "原作《弗拉泰书》76r，马格努斯·索尔哈尔松彩绘。图源经 Wikimedia Commons 标注公有领域（PDM 1.0）；画页局部转为 WebP。",
+  "reference": "images/is-vididalstunga-1390-flateyjarbok-green-tunic-reference.webp"
+}

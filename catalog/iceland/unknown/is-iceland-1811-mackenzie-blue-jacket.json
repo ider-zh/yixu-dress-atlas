@@ -1,0 +1,46 @@
+{
+  "id": "is-iceland-1811-mackenzie-blue-jacket",
+  "title": "1811 年旅行图版中的蓝色男式红滚边短外套",
+  "date": 1811,
+  "yearRange": [
+    1811,
+    1811
+  ],
+  "when": "1811 年出版（记述 1810 年旅行）",
+  "era": "工业革命前",
+  "country": "冰岛",
+  "region": "欧洲",
+  "icelandPeriod": "民族复兴与自治诉求",
+  "icelandRegion": "地点未详",
+  "indexPlace": "冰岛 · 旅行图版未注人物地点",
+  "place": "作者于 1810 年旅行。图版标题仅称「冰岛服装」，未注明第 4 号人物所在的具体村镇。",
+  "group": [
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "手工着色旅行图版 · 英国图书馆 HMNTS 983.e.23",
+  "material": "图版可见着色与轮廓，原衣纤维未能检验。",
+  "tags": [
+    "短外套",
+    "滚边",
+    "及膝裤",
+    "长袜",
+    "旅行图版"
+  ],
+  "short": "第 4 号持杖人物穿蓝色短外套，立领、襟口、下摆及口袋边以红色饰条勾边。搭配浅色及膝裤、长袜、低帮鞋和深色宽檐帽。",
+  "background": "乔治·斯图尔特·麦肯齐的 1810 年旅行记于 1811 年在爱丁堡出版。该板并列不同装扮，本文只复原第 4 号男装。",
+  "caveat": "颜色来自着色版画，数字扫描可能改变色相。图版经过转绘，裁缝细节、穿着者身份与服装普及程度不明。",
+  "sources": [
+    [
+      "惠康收藏 · 旅行记与公有领域标识",
+      "https://wellcomecollection.org/works/mcjgper8"
+    ],
+    [
+      "英国图书馆数字化图版 · 第 118 页，编号 4",
+      "https://commons.wikimedia.org/wiki/File:Pg118_Icelandic_Costume.jpg"
+    ]
+  ],
+  "reference": "images/is-iceland-1811-mackenzie-blue-jacket-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "英国图书馆藏 HMNTS 983.e.23 第 118 页整幅图板，公有领域扫描；缩放转换 WebP。"
+}
