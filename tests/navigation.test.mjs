@@ -766,3 +766,43 @@ test("Belgium's catalog exposes representative dress, the three regions and age 
   assert(elder.evaluate("getItems().some(item => item.id === 'be-bruges-sophie-linzeele-lace-maker-apron')"));
   assert.equal(elder.node("#detail").open, true);
 });
+
+test("Czech chronology remains visible before records arrive and supports region and era links", () => {
+  const removeCzech = `for (let index = catalog.length - 1; index >= 0; index--) {
+    if (catalog[index].country === "捷克") catalog.splice(index, 1);
+  }`;
+  const empty = load("?view=time&country=捷克", removeCzech);
+  assert.equal(empty.node("#country").value, "捷克");
+  assert.equal(empty.node("#heading").textContent, "捷克服饰时间线");
+  const stops = empty.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(button => button.dataset.period), [
+    "史前时代", "凯尔特与罗马时代", "斯拉夫定居与大摩拉维亚", "波希米亚公国与王国",
+    "胡斯运动与晚期中世纪", "哈布斯堡王朝", "捷克斯洛伐克与二战", "战后捷克斯洛伐克", "捷克共和国",
+  ]);
+  assert(stops.every(button => button.disabled));
+  assert.equal(empty.node("#period-note").hidden, false);
+  assert.equal(empty.node("#czech-region-filter").hidden, true);
+
+  const sample = load("?view=time&country=捷克&czechRegion=摩拉维亚&period=斯拉夫定居与大摩拉维亚", removeCzech + `
+    const czechSample = {country: "捷克", title: "测试条目", group: ["未限定"], tags: [], region: "欧洲"};
+    catalog.push(
+      {...czechSample, id: "moravia-fixture", date: 870, czechRegion: "摩拉维亚", czechPeriod: "斯拉夫定居与大摩拉维亚"},
+      {...czechSample, id: "bohemia-fixture", date: 1880, czechRegion: "波希米亚", czechPeriod: "哈布斯堡王朝"},
+      {...czechSample, id: "silesia-fixture", date: 1926, czechRegion: "捷克西里西亚", czechPeriod: "捷克斯洛伐克与二战"}
+    );
+  `);
+  assert.equal(sample.node("#czech-region-filter").hidden, false);
+  assert.equal(sample.node("#czech-region").value, "摩拉维亚");
+  assert.equal(sample.evaluate("getItems().map(item => item.id).join()"), "moravia-fixture");
+  sample.node("#czech-region").onchange({target: {value: "捷克西里西亚"}});
+  assert.equal(sample.writtenUrl().searchParams.get("czechRegion"), "捷克西里西亚");
+  assert.equal(sample.writtenUrl().searchParams.has("period"), false);
+  assert.equal(sample.evaluate("getItems().map(item => item.id).join()"), "silesia-fixture");
+  sample.evaluate('setCountry("比利时")');
+  assert.equal(sample.node("#czech-region-filter").hidden, true);
+  assert.equal(sample.writtenUrl().searchParams.has("czechRegion"), false);
+
+  const actual = load("?view=time&country=捷克");
+  assert(actual.evaluate(`getItems().every(item =>
+    czechRegionsOrder.includes(item.czechRegion) && historicalStageRange("捷克", item.czechPeriod))`));
+});
