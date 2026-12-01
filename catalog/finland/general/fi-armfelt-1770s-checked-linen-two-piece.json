@@ -1,0 +1,42 @@
+{
+  "id": "fi-armfelt-1770s-checked-linen-two-piece",
+  "title": "1770 年代阿姆费尔特家族的格纹亚麻套装",
+  "date": 1775,
+  "yearRange": [
+    1770,
+    1779
+  ],
+  "when": "公元 1770 年代（馆方断代）",
+  "era": "工业革命前",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "瑞典王国近世时期",
+  "finlandRegion": "地点未详",
+  "indexPlace": "芬兰 · 阿姆费尔特家族服饰",
+  "place": "图尔库市博物馆藏，登记为阿姆费尔特家族旧藏；制作和穿用地点未详",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "馆藏两件式亚麻成衣",
+  "evidence": true,
+  "tags": [
+    "两件式裙装",
+    "考古与馆藏证据"
+  ],
+  "short": "短上衣与裙采用同类细格织物。短上衣前中有四对系带，窄长袖带褶饰，裙摆上方另有一道横带。",
+  "background": "图尔库市博物馆记为 1770 年代女式两件套，用手工纺织的亚麻面料，原所有者一栏标记阿姆费尔特家族。",
+  "caveat": "复原参照馆藏正面图。图中系带与裙缘细节有简化，布色的新旧变化及搭配内衣未详。",
+  "sources": [
+    [
+      "图尔库市博物馆 · 女式两件套 TKM8948",
+      "https://www.finna.fi/Record/tmk.161012344756600"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-armfelt-1770s-checked-linen-two-piece-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "图尔库市博物馆器物收藏 TKM8948，CC BY 4.0。原图缩放并转为 WebP。"
+}

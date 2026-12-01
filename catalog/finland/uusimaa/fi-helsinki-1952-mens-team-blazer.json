@@ -1,0 +1,42 @@
+{
+  "id": "fi-helsinki-1952-mens-team-blazer",
+  "title": "1952 年赫尔辛基奥运会芬兰队男式代表外套",
+  "date": 1952,
+  "yearRange": [
+    1950,
+    1959
+  ],
+  "when": "20 世纪 50 年代制作，馆方编为 1952 年奥运会外套",
+  "era": "近现代",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "战后与当代",
+  "finlandRegion": "新地区",
+  "indexPlace": "芬兰 · 赫尔辛基",
+  "place": "今新地区赫尔辛基（赛事使用场景），制作地未详",
+  "group": [
+    "男性"
+  ],
+  "evidenceType": "馆藏代表团制服",
+  "evidence": true,
+  "tags": [
+    "运动场合制服",
+    "考古与馆藏证据"
+  ],
+  "short": "单排两扣的蓝色西式夹克配驳领、胸袋和两侧衣袋。馆方记录左胸袋有芬兰队标志。",
+  "background": "芬兰体育博物馆登记为 1952 年赫尔辛基奥运会的代表团外套，穿用者为特波·塔帕尼·萨尔米萨里，外料记录为混纺羊毛。",
+  "caveat": "复原以外套为主，衬衣、下装和胸袋标识的微小图案只作示意。",
+  "sources": [
+    [
+      "芬兰体育博物馆 · 奥运代表外套 3346:1",
+      "https://www.finna.fi/Record/urheilumuseo.167079276932200"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-helsinki-1952-mens-team-blazer-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "芬兰体育博物馆器物收藏 3346:1，CC BY 4.0。原图缩放并转为 WebP。"
+}

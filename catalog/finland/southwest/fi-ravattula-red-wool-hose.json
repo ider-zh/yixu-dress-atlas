@@ -1,0 +1,40 @@
+{
+  "id": "fi-ravattula-red-wool-hose",
+  "title": "拉瓦图拉女子墓的茜草红羊毛长袜",
+  "date": 1220,
+  "yearRange": [
+    1170,
+    1275
+  ],
+  "when": "约公元 13 世纪初（墓葬断代）",
+  "era": "工业革命前",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "芬兰中世纪",
+  "finlandRegion": "西南芬兰区",
+  "indexPlace": "芬兰 · 卡里纳 · 拉瓦图拉",
+  "place": "今西南芬兰区卡里纳拉瓦图拉里斯蒂迈基墓 41/2016（出土地）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "墓葬织物残片",
+  "evidence": true,
+  "tags": [
+    "羊毛腿衣",
+    "考古与馆藏证据"
+  ],
+  "short": "缩绒斜纹羊毛残片经检测含茜草红染料，胫骨周围还保存窄板织带及其编结带头。",
+  "background": "考古团队依据残片在小腿的分布和织带位置，提出穿着者穿一双由布片缝成、接近膝上的长袜，并在膝下系带。",
+  "caveat": "图参考论文图 8，展示红袜与固定带的一种复原方案。袜料碳十四测年在 95.4% 概率下为 1170–1275 年。袜口高度、具体接缝及入镜鞋形为推定。",
+  "sources": [
+    [
+      "《考古纺织评论》· 拉瓦图拉红色缩绒长袜",
+      "https://tidsskrift.dk/atr/article/view/166604"
+    ],
+    [
+      "《考古纺织评论》· 长袜与板织带复原，图 8",
+      "https://tidsskrift.dk/atr/article/download/166604/207702#page=9"
+    ]
+  ],
+  "reference": null
+}

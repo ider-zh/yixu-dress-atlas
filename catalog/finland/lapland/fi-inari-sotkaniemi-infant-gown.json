@@ -1,0 +1,42 @@
+{
+  "id": "fi-inari-sotkaniemi-infant-gown",
+  "title": "1938 年伊纳里照片中怀抱婴儿的浅色衣",
+  "date": 1938,
+  "yearRange": [
+    1938,
+    1938
+  ],
+  "when": "公元 1938 年（照片断代）",
+  "era": "近现代",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "独立初期与战争年代",
+  "finlandRegion": "拉普兰区",
+  "indexPlace": "芬兰 · 伊纳里 · 索特卡涅米",
+  "place": "今拉普兰区伊纳里索特卡涅米（拍摄地点）",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "历史生活照片",
+  "evidence": true,
+  "tags": [
+    "婴幼儿服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "母亲抱着的婴儿穿浅色宽松长袖衣，手臂和衣下部分形成自然堆褶。",
+  "background": "同一照片还保留了大人抱持时婴儿衣服的穿着形态，可与坐姿母亲的衣服对读。",
+  "caveat": "复原仅示意婴儿衣的宽度和褶裥。手足局部有遮挡，衣长、布料、真实颜色和脚部穿件均为推定。",
+  "sources": [
+    [
+      "芬兰文化遗产局 · 伊纳里索特卡涅米母子 HK19731119:4572",
+      "https://www.finna.fi/Record/museovirasto.41282B20B15A57548BDB24F3C7623F3A"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-inari-sotkaniemi-infant-gown-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Otso Pietinen 摄，芬兰文化遗产局历史照片收藏 HK19731119:4572，CC BY 4.0。原图缩放并转为 WebP。"
+}

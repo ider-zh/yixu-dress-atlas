@@ -1,0 +1,40 @@
+{
+  "id": "fi-eura-luistari-56-peplos",
+  "title": "欧拉卢伊斯塔里第 56 号墓的扣针长衣",
+  "date": 990,
+  "yearRange": [
+    940,
+    1021
+  ],
+  "when": "公元 940–1021 年（论文引用的碳十四断代）",
+  "era": "工业革命前",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "铁器时代晚期",
+  "finlandRegion": "萨塔昆塔区",
+  "indexPlace": "芬兰 · 欧拉 · 卢伊斯塔里",
+  "place": "今萨塔昆塔区欧拉卢伊斯塔里墓地（出土地）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "出土织物与成组金属衣饰",
+  "evidence": true,
+  "tags": [
+    "别针固定长衣",
+    "考古与馆藏证据"
+  ],
+  "short": "成组衣饰包含圆拱扣针、青铜链和项饰。考古复原中，肩扣固定长衣，前方另有系在腰间的围裙。",
+  "background": "研究将它作为芬兰较早的科学重建服装个案之一。出土的织物、纤维痕迹和金属件共同支持对穿着层次的判断。",
+  "caveat": "复原图依论文图 1 的学术复原。整衣未完整留存，染色、局部裁片和装饰部件排列含复原推定。",
+  "sources": [
+    [
+      "《考古纺织评论》· 卢伊斯塔里第 56 号墓",
+      "https://tidsskrift.dk/atr/article/view/166829"
+    ],
+    [
+      "《考古纺织评论》· 论文所附复原照片，图 1",
+      "https://tidsskrift.dk/atr/article/download/166829/207884#page=2"
+    ]
+  ],
+  "reference": null
+}

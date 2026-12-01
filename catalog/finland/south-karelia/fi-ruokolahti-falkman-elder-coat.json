@@ -1,0 +1,43 @@
+{
+  "id": "fi-ruokolahti-falkman-elder-coat",
+  "title": "1880 年鲁奥科拉赫蒂长者的宽驳领外衣",
+  "date": 1880,
+  "yearRange": [
+    1880,
+    1880
+  ],
+  "when": "公元 1880 年（档案断代）",
+  "era": "近现代",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "芬兰大公国时期",
+  "finlandRegion": "南卡累利阿区",
+  "indexPlace": "芬兰 · 鲁奥科拉赫蒂",
+  "place": "今南卡累利阿区鲁奥科拉赫蒂（肖像档案地点）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "evidenceType": "历史着色人物画",
+  "evidence": true,
+  "tags": [
+    "外套",
+    "考古与馆藏证据"
+  ],
+  "short": "画中长者以侧身姿态出现。外衣为褐色，宽领沿肩背折下，胸部可见一条斜向驳领边线。",
+  "background": "芬兰文化遗产局保存塞韦林·法尔克曼在 1880 年的鲁奥科拉赫蒂人物画，可观察当地一个穿着个案。",
+  "caveat": "图示限于肖像可见的衣领、肩部与胸前。褐色依画面，衣料、完整衣长和闭合结构均未详。",
+  "sources": [
+    [
+      "芬兰文化遗产局 · 法尔克曼长者肖像 KK1011:53a",
+      "https://www.finna.fi/Record/museovirasto.A8C58549EFB5701CCB94074138A1FDCF"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-ruokolahti-falkman-elder-coat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "塞韦林·法尔克曼绘，芬兰文化遗产局民族志收藏 KK1011:53a，CC BY 4.0。原图缩放并转为 WebP。"
+}

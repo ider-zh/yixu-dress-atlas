@@ -1,0 +1,42 @@
+{
+  "id": "fi-inari-lusmasaari-bronze-neck-ring",
+  "title": "伊纳里卢斯马岛的扭纹青铜颈环",
+  "date": -1050,
+  "yearRange": [
+    -1800,
+    -500
+  ],
+  "when": "约公元前 1800–500 年（馆藏编目）",
+  "era": "公元前证据",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "青铜时代与东部早期金属时代",
+  "finlandRegion": "拉普兰区",
+  "indexPlace": "芬兰 · 伊纳里 · 卢斯马岛",
+  "place": "今拉普兰区伊纳里卢斯马岛（发现地点）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古青铜饰件实物",
+  "evidence": true,
+  "tags": [
+    "颈饰",
+    "考古与馆藏证据"
+  ],
+  "short": "青铜条弯成有缺口的圆，直径约 16.4 厘米。弧缘一段有细密扭纹，端头逐渐收窄。",
+  "background": "芬兰文化遗产局把它编为青铜时代颈环和卢斯马岛窖藏的一件。该馆亦记录这一地点出土数件形制相近的器物。",
+  "caveat": "复原示出颈环尺度与轮廓。开口在穿着时的方向、如何固定、搭配衣服以及佩戴者身份均未详。",
+  "sources": [
+    [
+      "芬兰文化遗产局 · 青铜颈环 KM8724:6",
+      "https://www.finna.fi/Record/museovirasto.4ADA6063CF2C72B0C926B9FF723803A3"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-inari-lusmasaari-bronze-neck-ring-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "芬兰文化遗产局考古器物收藏 KM8724:6，CC BY 4.0。原图缩放并转为 WebP。"
+}

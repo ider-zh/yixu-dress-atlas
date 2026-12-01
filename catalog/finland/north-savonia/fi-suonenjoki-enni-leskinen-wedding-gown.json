@@ -1,0 +1,42 @@
+{
+  "id": "fi-suonenjoki-enni-leskinen-wedding-gown",
+  "title": "1950 年苏奥嫩约基婚礼肖像中的长袖礼裙",
+  "date": 1950,
+  "yearRange": [
+    1950,
+    1950
+  ],
+  "when": "公元 1950 年 6 月 26 日（照片断代）",
+  "era": "近现代",
+  "country": "芬兰",
+  "region": "欧洲",
+  "finlandPeriod": "战后与当代",
+  "finlandRegion": "北萨沃区",
+  "indexPlace": "芬兰 · 苏奥嫩约基",
+  "place": "今北萨沃区苏奥嫩约基（档案所记地点）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "历史婚礼肖像",
+  "evidence": true,
+  "tags": [
+    "婚礼礼裙",
+    "考古与馆藏证据"
+  ],
+  "short": "照片右侧新娘穿浅色长袖长裙，裙身长及脚部，腰线收紧，手捧的花束下有长垂饰。",
+  "background": "芬兰文化遗产局档案记录照相馆、照片日期及婚礼两位主角。该处取新娘恩妮·莱斯基宁的衣服作为个案。",
+  "caveat": "花束遮住胸腰的一部分。图放低双手并省略花束及垂饰，以展示裙的轮廓。领边、被遮住的衣片、材质及色彩未详。",
+  "sources": [
+    [
+      "芬兰文化遗产局 · 莱斯基宁夫妇婚礼照 KK4372:7587",
+      "https://www.finna.fi/Record/museovirasto.9057C4BAE8DAC7D9C500B5A0A83112B1"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/fi-suonenjoki-enni-leskinen-wedding-gown-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Suonenjoen Kuvaamo 摄，芬兰文化遗产局民族志照片收藏 KK4372:7587，CC BY 4.0。原图缩放并转为 WebP。"
+}

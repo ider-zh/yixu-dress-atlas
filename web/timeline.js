@@ -128,6 +128,17 @@ const historicalStageRanges = {
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
   },
+  "芬兰": {
+    "芬兰石器时代": "约公元前 9000–1700 年",
+    "青铜时代与东部早期金属时代": "西部约公元前 1700–500 年；东部约公元前 1900 年至公元 400 年",
+    "铁器时代早中期": "约公元前 500 年至公元 800 年",
+    "铁器时代晚期": "约公元 800–1150 年，部分地区延至约 1300 年",
+    "芬兰中世纪": "约公元 1150–1520 年代，起点因地区而异",
+    "瑞典王国近世时期": "公元 1520 年代至 1809 年",
+    "芬兰大公国时期": "公元 1809–1917 年",
+    "独立初期与战争年代": "公元 1917–1945 年",
+    "战后与当代": "公元 1945 年至今",
+  },
   "柬埔寨": {
     "扶南与湄公河下游早期政权": "约公元 1–6 世纪",
     "真腊与前吴哥诸政权": "约公元 6 世纪中叶至 802 年",
@@ -252,6 +263,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "芬兰": "按今天的芬兰地理索引。参考芬兰文化遗产局的考古分期，东部早期金属时代与铁器时代、部分地区的铁器时代与中世纪交叠。萨米服饰按史料记录的社群和地点索引。",
   "柬埔寨": "按现今柬埔寨地理索引。古代政权和艺术传统跨越现代国界，早期政权的年代有不同解读。法国保护国时期以 1863 年条约作导航界标。1993 年条目按其拍摄或使用时的政治过渡阶段归组，零条目的时期仍会显示。",
   "秘鲁": "按现今秘鲁地理索引，古代文化、帝国与贸易网络跨越今日国界。前殖民时期采用中安第斯传统分期，各地区起讫时间不一。秘鲁于 1821 年宣告独立，本时间线以 1824 年阿亚库乔战役作导航界标。零条目的时期仍会显示。",
   "挪威": "按现今挪威地理索引，条目分别说明出土、制作、着装或图像地点。史前与中世纪边界为导航约数。萨米服饰按个案所涉社群和地点收录，萨米传统及萨普米文化区跨越现代国界。零条目的时期仍会显示。",
@@ -270,6 +282,10 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "芬兰": [
+    ["芬兰文化遗产局 · 芬兰史前与历史时期表", "https://museovirasto-craft-assets-production.s3.eu-north-1.amazonaws.com/Kulttuuriymparisto/vark/VARK-Project-Description-FINAL-and-Merged.pdf#page=61"],
+    ["芬兰外交部 · 芬兰历史概览", "https://finland.fi/life-society/main-outlines-of-finnish-history/"],
+  ],
   "柬埔寨": [
     ["大都会艺术博物馆 · 早期东南亚雕塑与艺术", "https://www.metmuseum.org/exhibitions/listings/2014/lost-kingdoms"],
     ["《亚洲研究期刊》· 柬埔寨历史分期", "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/sketch-of-cambodian-history/8CEC899D930A8DD80DF09F991F159D98"],
@@ -374,7 +390,7 @@ function japanArea(item) {
 
 const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
-  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod",
+  "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod",
 };
 
 function catalogPeriod(item) {
