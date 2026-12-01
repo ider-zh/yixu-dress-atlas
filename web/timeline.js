@@ -5,6 +5,7 @@ const polandRegionsOrder = ["北部", "西部", "中部", "南部", "东部", "�
 const colombiaRegionsOrder = ["安第斯地区", "加勒比地区", "太平洋地区", "奥里诺科地区", "亚马孙地区", "岛屿地区", "地点未详"];
 const vietnamRegionsOrder = ["北部", "中部沿海", "西原", "南部", "地点未详"];
 const thailandRegionsOrder = ["北部", "东北部", "中部", "东部", "西部", "南部", "地点未详"];
+const romaniaRegionsOrder = ["特兰西瓦尼亚及北西部", "摩尔达维亚与布科维纳", "蒙特尼亚", "奥尔特尼亚", "多布罗加", "巴纳特", "地点未详"];
 const hungaryRegionsOrder = ["布达佩斯及中部", "多瑙河西部", "北部", "大平原", "地点未详"];
 const austriaRegionsOrder = [
   "维也纳", "下奥地利州", "上奥地利州", "萨尔茨堡州", "蒂罗尔州",
@@ -139,6 +140,16 @@ const historicalStageRanges = {
     "立宪与工业化": "公元 1849–1913 年",
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
+  },
+  "罗马尼亚": {
+    "史前、达契亚与罗马": "史前至约公元 275 年",
+    "迁徙时代与早期中世纪": "约公元 276–1299 年",
+    "中世纪诸公国": "约公元 1300–1600 年",
+    "近世诸公国": "公元 1601–1858 年",
+    "联合公国与罗马尼亚王国": "公元 1859–1918 年",
+    "大罗马尼亚、战间与二战": "公元 1918–1947 年",
+    "社会主义时期": "公元 1948–1989 年",
+    "当代罗马尼亚": "公元 1990 年至今",
   },
   "泰国": {
     "史前与早期诸国": "史前至约公元 1238 年",
@@ -399,6 +410,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "罗马尼亚": "以今罗马尼亚境内为地理索引，早期政权和服饰传统常跨越现代国界。约 275 年是罗马撤离多瑙河以北达契亚行省的导览界标，河流以南的多布罗加仍处罗马统治下。约 1300 年对应中世纪公国逐步形成，1600 年以勇敢者米哈伊短暂联合三个公国为界。1859 年摩尔达维亚与瓦拉几亚联合，1881 年建立王国。1918 年的条目按具体场景归组，战间、二战和战后过渡收录到 1947 年。1948 年以首部共和国宪法为界，1989 年革命后从 1990 年起列入当代。实际断代和地点性质见条目。",
   "泰国": "按今泰国北部、东北部、中部、东部、西部和南部六区索引。史前与早期诸国包括今境内的考古文化和孟族、古高棉等地区政权。素可泰、兰纳、阿瑜陀耶与其他王国曾并立，时间段有重叠。兰纳约在 13 世纪末兴起，1438 年界标对应素可泰并入阿瑜陀耶的历史，兰纳此后仍存在。1767、1782 年分别标记吞武里和曼谷政权的建立，1851 年以拉玛四世即位为界。1932 年立宪，1940 年代包含战争与战后阶段，1957 年政权更迭为导览界标。史料的实际年代和地点性质见各条目。",
   "越南": "按今越南境内地理分为北部、中部沿海、西原和南部。北部以 938 年白藤江之战及 939 年吴朝建立为界。各地政权并行，占婆部分政权在 1471 年毗阇耶失守后继续存在。1527 年莫朝建立，跨界史料按实际背景归组。西山起事始于 1771 年，1778 年作为西山政权阶段的导览界标，1802 年阮朝建立。1858 年法军与西班牙军队进攻岘港。1945 年条目按阮朝末期或独立后的具体场景索引。1976 年国家层面正式统一，1986 年启动革新。各地服饰的实际年代、社群和地点性质见条目。",
   "哥伦比亚": "以今哥伦比亚的六个自然地理区定位。各地与欧洲人接触和被殖民的时间不同，约 1500 年仅作导览界标。1810 年起陆续建立地方执政委员会，1819 年哥伦比亚共和国（通称大哥伦比亚）建立，1830 年开始解体。以 1903 年巴拿马分离、1948 年波哥大事件和 1974 年民族阵线正式结束作近现代导览界标。当代阶段包括 1991 年宪法颁布后的服饰记录。前殖民社群和地方服饰传统可跨越这些界线，条目保留各自的断代和地点说明。",
@@ -430,6 +442,15 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "罗马尼亚": [
+    ["联合国教科文组织 · 罗马帝国边界与达契亚防线", "https://whc.unesco.org/en/list/1718/"],
+    ["《古代与中世纪史研究》 · 罗马撤离达契亚的阶段和断代", "https://preo.ube.fr/hima/index.php?id=2390&lang=en"],
+    ["欧洲议会研究资料 · 罗马尼亚早期史及中世纪公国", "https://www.europarl.europa.eu/enlargement_new/applicants/pdf/romania_profile_en.pdf#page=3"],
+    ["罗马尼亚国家通讯社 · 1600 年三个公国短暂联合", "https://agerpres.ro/documentare/2025/05/06/fragment-de-istorie-425-de-ani-de-la-prima-unire-a-celor-trei-tari-romane-mai-1600--1446109"],
+    ["罗马尼亚提交联合国的国家报告 · 1859 年联合、战后及 1989 年转型", "https://digitallibrary.un.org/record/245585"],
+    ["美国国会图书馆 · 罗马尼亚国别研究，1948 年宪法", "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ro/romaniacountryst00bach_0/romaniacountryst00bach_0.pdf#page=238"],
+    ["罗马尼亚农民博物馆 · 主要服饰区域与博物馆藏品", "https://www.mntr.ro/en/port"],
+  ],
   "泰国": [
     ["泰国艺术厅 · 早期文化、素可泰、阿瑜陀耶和吞武里到曼谷", "https://www.finearts.go.th/storage/contents/file/Q8wnHDwIR3lgcdMMlKDNAXtKRmRJ4hVtHL2fjvse.pdf#page=19"],
     ["泰国基金会 · 泰国历史导览", "https://www.thailandfoundation.or.th/wp-content/uploads/2025/05/2-Thailands-History.pdf#page=4"],
@@ -637,6 +658,7 @@ const periodFields = {
   "哥伦比亚": "colombiaPeriod",
   "越南": "vietnamPeriod",
   "泰国": "thailandPeriod",
+  "罗马尼亚": "romaniaPeriod",
   "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod", "比利时": "belgiumPeriod", "捷克": "czechPeriod",
 };
 

@@ -1134,3 +1134,19 @@ test("Thailand's catalog fills eight stages and supports region, period and popu
   assert.equal(elder.node("#thailand-region-filter").hidden, true);
   assert.equal(elder.writtenUrl().searchParams.has("thailandRegion"), false);
 });
+
+test("Romania shows eight historical stages even with no catalog records", () => {
+  const atlas = load("?view=time&country=罗马尼亚", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "罗马尼亚") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "罗马尼亚服饰时间线");
+  assert.equal(atlas.node("#romania-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前、达契亚与罗马", "迁徙时代与早期中世纪", "中世纪诸公国", "近世诸公国",
+    "联合公国与罗马尼亚王国", "大罗马尼亚、战间与二战", "社会主义时期", "当代罗马尼亚",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
