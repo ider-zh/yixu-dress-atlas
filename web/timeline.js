@@ -590,6 +590,7 @@ const chronologySources = {
   "尼泊尔": [
     ["牛津大学出版社 · Axel Michaels《尼泊尔史》历史年表", "https://academic.oup.com/book/56088/chapter-abstract/442702617"],
     ["尼泊尔旅游局 · 李查维、马拉与沙阿历史概述", "https://trade.ntb.gov.np/know-nepal/nepals-history/"],
+    ["剑桥大学出版社 · 《尼泊尔史》沙阿时期与谷地征服", "https://www.cambridge.org/core/books/abs/history-of-nepal/unification-and-sanskritisation-1743-1885/DAEF862FA8F8FA958A092FEA357440D0"],
     ["Mary Slusser《Nepal Mandala》· 加德满都谷地分期及过渡期", "https://pahar.in/pahar/Books%20and%20Articles/Nepal/1982%20Nepal%20Mandala--Cultural%20Study%20of%20Kathmandu%20Valley%20vol%201%20Text%20by%20Slusser%20s.pdf#page=38"],
   ],
   "智利": [

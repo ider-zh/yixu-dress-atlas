@@ -93,6 +93,7 @@ const coverIds = new Map([
   ["乌兹别克斯坦", "uz-samarkand-c1910-elder-winter-coat"],
   ["亚美尼亚", "am-gyumri-1897-chained-forehead-ornament"],
   ["智利", "cl-valdivia-c1870-mapuche-woman-wrapped-mantle"],
+  ["尼泊尔", "np-rara-1975-coin-necklace-and-waist-wrap"],
 ]);
 const countryCovers = new Map();
 for (const item of historicalItems) {
