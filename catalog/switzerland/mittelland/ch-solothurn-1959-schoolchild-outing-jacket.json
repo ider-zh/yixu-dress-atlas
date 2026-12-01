@@ -1,0 +1,40 @@
+{
+  "id": "ch-solothurn-1959-schoolchild-outing-jacket",
+  "title": "1959 年索洛图恩学童出游时的外套和帆布包",
+  "date": 1959,
+  "yearRange": [
+    1959,
+    1959
+  ],
+  "era": "近现代",
+  "country": "瑞士",
+  "region": "欧洲",
+  "evidence": true,
+  "when": "1959 年 11 月 24 日",
+  "swissPeriod": "战后与社会转型",
+  "swissRegion": "米特兰",
+  "indexPlace": "瑞士 · 索洛图恩州",
+  "place": "档案题签标为索洛图恩州 Niederwiler Stierenberg。",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "彩色档案幻灯片 · 索洛图恩中央图书馆 Ernst Klöti 0506",
+  "material": "按图像可见的面料外观复原，纤维未详。",
+  "tags": [
+    "儿童服饰",
+    "学校",
+    "户外活动"
+  ],
+  "short": "取档案从左数第四个孩子。背面可见棕调纹理的长袖短外套、深色针织帽和直筒长裤，斜肩带连至靠腰的浅褐色布包。",
+  "background": "馆藏题签写有四年级和 1949 年出生届（4. Kl. Jahrg. 49）。镜头只拍到背面，但记录了学校户外活动中防寒外套、帽和便携布包的搭配。",
+  "caveat": "服饰颜色取自有低角度阳光的彩色幻灯片。人物性别、正面衣扣、纤维和鞋袜未详，复原以示意性男童模特展示背面。",
+  "sources": [
+    [
+      "索洛图恩中央图书馆 · Ernst Klöti 0506，1959 年四年级户外照片",
+      "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Solothurn_Ernst_Kl%C3%B6ti_0506_Niederwiler_Stierenberg.jpg"
+    ]
+  ],
+  "reference": "images/ch-solothurn-1959-schoolchild-outing-jacket-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Ernst Klöti，索洛图恩中央图书馆藏，CC BY-SA 4.0。全图未裁切，缩放转为 WebP。 https://creativecommons.org/licenses/by-sa/4.0/"
+}

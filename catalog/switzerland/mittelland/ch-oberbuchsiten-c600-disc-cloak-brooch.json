@@ -1,0 +1,39 @@
+{
+  "id": "ch-oberbuchsiten-c600-disc-cloak-brooch",
+  "title": "上布赫西滕女子胸前圆盘披衣扣",
+  "date": 595,
+  "yearRange": [
+    575,
+    600
+  ],
+  "when": "6 世纪末（约公元 600 年）",
+  "era": "工业革命前",
+  "country": "瑞士",
+  "region": "欧洲",
+  "swissPeriod": "中世纪与早期诸领地",
+  "swissRegion": "米特兰",
+  "indexPlace": "今瑞士 · 索洛图恩州上布赫西滕",
+  "place": "瑞士国家博物馆将衣扣的出处标为今索洛图恩州上布赫西滕（Oberbuchsiten）。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "传世馆藏实物 · 瑞士国家博物馆所刊圆盘衣扣",
+  "tags": [
+    "6 世纪",
+    "披衣",
+    "衣扣",
+    "红色嵌石"
+  ],
+  "short": "圆盘金面饰细密卷纹，中间由数块深红嵌石围成花形，外缘亦有红色嵌石。馆方解释为扣在胸前、把披衣两侧固定在一起的装饰扣。",
+  "background": "馆方将衣扣归于约公元 600 年在今索洛图恩一带生活的一名女子，并将胸前扣披衣的搭法联系到迁入当地的日耳曼群体。",
+  "caveat": "来源照片只展示圆盘局部。生成图中的完整外缘、石格细节和衣扣比例是示意，披衣颜色、编织纹理和穿着者面貌均属推定。",
+  "sources": [
+    [
+      "瑞士国家博物馆 · 圆盘衣扣照片、材质和穿法",
+      "https://blog.nationalmuseum.ch/en/2017/03/how-the-roestigraben-came-to-be/"
+    ]
+  ],
+  "reference": null,
+  "material": "金、青铜、半宝石；衣料未存"
+}

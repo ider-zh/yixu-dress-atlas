@@ -1,0 +1,48 @@
+{
+  "id": "ch-mustair-c825-fresco-attendant-mantle",
+  "title": "米施泰尔壁画中的赭色披衣",
+  "date": 825,
+  "yearRange": [
+    800,
+    850
+  ],
+  "when": "约 825 年（9 世纪上半叶）",
+  "era": "工业革命前",
+  "country": "瑞士",
+  "region": "欧洲",
+  "swissPeriod": "中世纪与早期诸领地",
+  "swissRegion": "东部",
+  "indexPlace": "今瑞士 · 格劳宾登州米施泰尔",
+  "place": "米施泰尔（Müstair）圣约翰修道院教堂中殿北壁。地点指壁画所在，画面叙事出自福音书。",
+  "group": [
+    "宗教画人物",
+    "成人"
+  ],
+  "evidence": true,
+  "evidenceType": "加洛林时期壁画 · 《耶稣与儿童》",
+  "tags": [
+    "加洛林",
+    "披衣",
+    "斜向衣褶",
+    "宗教图像"
+  ],
+  "short": "取右侧人群中最靠近耶稣、前倾伸手的成人。其颈下露出浅色 V 形区域，赭褐色披衣的斜向衣褶绕过肩胸，下缘可见一道青绿色带。",
+  "background": "这幅壁画属于米施泰尔圣约翰修道院教堂的加洛林时期宗教画组。人物一般被解读为带儿童到耶稣面前的成人之一。",
+  "caveat": "衣褶、层次和色差按存留画面复原。壁画颜料状态影响辨色，具体面料、领口结构和下摆连续性属推定，人物的性别与身份未作确定。",
+  "sources": [
+    [
+      "米施泰尔中殿北壁 · 《耶稣与儿童》原画照片（Jean Hubert 等，1969 年，第 152 页）",
+      "https://commons.wikimedia.org/wiki/File:Meister_von_M%C3%BCstair_004.jpg"
+    ],
+    [
+      "基督教图像志 · 此画场景与右侧人物解读",
+      "https://christianiconography.info/Edited%20in%202013/2013%20trip/lifeJesusMuestair.children.html"
+    ],
+    [
+      "联合国教科文组织 · 米施泰尔圣约翰本笃会修道院",
+      "https://whc.unesco.org/en/list/269/"
+    ]
+  ],
+  "reference": null,
+  "material": "墙面颜料；图中衣料未详"
+}
