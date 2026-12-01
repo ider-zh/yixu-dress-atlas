@@ -1,0 +1,42 @@
+{
+  "id": "am-lchashen-bronze-openwork-bird-pendant",
+  "title": "塞凡湖畔勒恰申的青铜镂空鸟形坠",
+  "date": -1400,
+  "yearRange": [
+    -1500,
+    -1301
+  ],
+  "when": "约公元前 15–14 世纪（卫城博物馆展品断代）",
+  "era": "工业革命前",
+  "country": "亚美尼亚",
+  "region": "南亚、西亚与高加索",
+  "armeniaPeriod": "史前与青铜时代",
+  "armeniaRegion": "塞凡湖与东部",
+  "indexPlace": "亚美尼亚 · 格加尔库尼克州勒恰申",
+  "place": "来源地点为今塞凡湖岸勒恰申。原物由亚美尼亚历史博物馆收藏，公开展览条目未载此件的墓穴编号。",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古饰物 · 亚美尼亚历史博物馆 2748",
+  "material": "原件为青铜，高约 5.5 厘米，长约 5.2 厘米，宽约 2 厘米。",
+  "tags": [
+    "镂空青铜",
+    "鸟纹",
+    "挂坠"
+  ],
+  "short": "鸟有弯曲直立的长颈、短平喙和向后拉长的尾，身躯以窄条构成几何镂空。颈后有一圆环。",
+  "background": "勒恰申是塞凡湖畔的青铜时代遗址。雅典卫城博物馆借展目录将这件小型青铜物定名为鸟形坠，可从圆环观察其悬挂结构。",
+  "caveat": "展示图以素色织物为背景，把细绳穿过圆环示意。挂绳材料、挂坠原先在颈部或衣物上的位置、穿用者及服装均无直接证据。镂空细部和金属色为近似呈现。",
+  "sources": [
+    [
+      "雅典卫城博物馆 · 勒恰申鸟形坠 2748 原件及尺寸",
+      "https://www.theacropolismuseum.gr/en/ancient-armenia/bird-shaped-pendant"
+    ],
+    [
+      "亚美尼亚历史博物馆 · 青铜时代和铁器时代早期考古收藏",
+      "https://historymuseum.am/en/archaeological-collection/"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}

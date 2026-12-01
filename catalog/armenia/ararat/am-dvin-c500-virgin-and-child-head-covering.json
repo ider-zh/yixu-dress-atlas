@@ -1,0 +1,45 @@
+{
+  "id": "am-dvin-c500-virgin-and-child-head-covering",
+  "title": "德温柱头浮雕上的圣母头覆与袖口",
+  "date": 500,
+  "yearRange": [
+    401,
+    600
+  ],
+  "when": "约公元 5–6 世纪（馆藏断代）",
+  "era": "工业革命前",
+  "country": "亚美尼亚",
+  "region": "南亚、西亚与高加索",
+  "armeniaPeriod": "基督教化与中世纪诸王国",
+  "armeniaRegion": "埃里温与阿拉拉特平原",
+  "indexPlace": "亚美尼亚 · 阿拉拉特州德温",
+  "place": "凝灰岩构件由德温旧都遗址考古发掘获得。德温为出土地；雕刻作坊地点未明。",
+  "group": [
+    "女性",
+    "儿童",
+    "宗教图像"
+  ],
+  "evidenceType": "考古雕刻 · 亚美尼亚历史博物馆 2604-3",
+  "material": "凝灰岩浮雕所示为衣饰形态，纤维与配色未详。",
+  "tags": [
+    "头覆",
+    "袖缘",
+    "母子像",
+    "凝灰岩"
+  ],
+  "short": "石刻中圣母头部轮廓有贴近面缘的覆层，前臂承托幼儿，腕部可见刻线。幼儿位于正面，举起右手、左手执一卷。",
+  "background": "雅典卫城博物馆将构件著录为圣母抱子柱头，并指出顶部孔眼可能曾支承一件有翼石十字，使柱头成为纪念碑的一部分。石刻中的母子属于基督教图像。",
+  "caveat": "石面磨蚀，头部覆层的缠法、袖口刻线与孩童衣物在原刻中辨认有限。复原仅表现图像可见的上身和坐抱姿势，以近单色展示并省去经卷和光环；儿童的素衣、布面、褶皱和衣缘为推定。该图像无法说明同代德温家庭的实际穿衣。",
+  "sources": [
+    [
+      "雅典卫城博物馆 · 圣母抱子柱头 2604/3 高清展示",
+      "https://www.theacropolismuseum.gr/en/ancient-armenia/capital-virgin-mary-holding-child"
+    ],
+    [
+      "大都会艺术博物馆《Armenia!》展览图录 · 图版 8、出土地点及构件说明",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Armenia_Art_Religion_and_Trade_in_the_Middle_Ages.pdf#page=58"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}

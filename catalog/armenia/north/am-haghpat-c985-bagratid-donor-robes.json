@@ -1,0 +1,51 @@
+{
+  "id": "am-haghpat-c985-bagratid-donor-robes",
+  "title": "哈格帕特浮雕上两位巴格拉图尼国王的袍服与头饰",
+  "date": 985,
+  "yearRange": [
+    976,
+    991
+  ],
+  "when": "约公元 976–991 年（按圣标记教堂营建年代）",
+  "era": "工业革命前",
+  "country": "亚美尼亚",
+  "region": "南亚、西亚与高加索",
+  "armeniaPeriod": "基督教化与中世纪诸王国",
+  "armeniaRegion": "洛里与塔武什北部山地",
+  "indexPlace": "亚美尼亚 · 洛里州哈格帕特",
+  "place": "浮雕位于今洛里州哈格帕特修道院圣标记教堂东立面上部，服装产地未载。",
+  "group": [
+    "男性",
+    "宫廷"
+  ],
+  "evidenceType": "原地建筑浮雕 · 哈格帕特修道院东立面",
+  "material": "石材。头饰交织纹向、衣身轮廓和部分袖缘刻线可辨，原服纤维、色泽与构造未详。",
+  "tags": [
+    "王室",
+    "裹头巾",
+    "尖顶帽",
+    "长袍",
+    "供养人"
+  ],
+  "short": "两人相向托举教堂模型，身着宽松长袍。画面左侧的古尔根头戴有纵槽、宽帽箍的尖顶头饰；右侧的斯姆巴特戴有斜交纹的厚实圆头巾，前臂袖缘呈纵向刻线。",
+  "background": "联合国教科文组织确认两位人物为斯姆巴特与古尔根。艺术史家卡里莱将二人的不同头饰与各自王权身份相联系，并与同一对兄弟在萨纳欣教堂更早的造像相比较。",
+  "caveat": "复原取东立面两人，按原来方向站立，省略教堂模型并调整手势。头饰的织裹方式、衣袍和袖缘的结构、鞋的做法与近单色配色为推定，组织形态没有由同一场景的实物验证。",
+  "sources": [
+    [
+      "联合国教科文组织世界遗产中心 · 哈格帕特和萨纳欣修道院及东立面双王像",
+      "https://whc.unesco.org/en/list/777/"
+    ],
+    [
+      "玛丽亚·克里斯蒂娜·卡里莱 · 2014 年供养人建筑模型研究，图 6、注 24",
+      "https://www.researchgate.net/publication/266621892_Buildings_in_their_patrons%27_hands_The_multiform_function_of_small_size_models_between_Byzantium_and_Transcaucasia"
+    ],
+    [
+      "Wikimedia Commons · Yerevantsi 拍摄的东立面浮雕（CC BY-SA 4.0）",
+      "https://commons.wikimedia.org/wiki/File:Haghpat_monastery_bas_relief.jpg"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/am-haghpat-c985-bagratid-donor-robes-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Yerevantsi 摄，哈格帕特东立面两位国王浮雕。Wikimedia Commons，CC BY-SA 4.0，完整图像缩放并转成 WebP，转码文件沿用同一许可。"
+}

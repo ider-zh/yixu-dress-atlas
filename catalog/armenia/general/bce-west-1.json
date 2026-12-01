@@ -3,6 +3,7 @@
   "era": "公元前证据",
   "when": "公元前3627–3377年（3份鞋皮样品合并校正，95.4%区间）",
   "date": -3627,
+  "yearRange": [-3627, -3377],
   "title": "阿雷尼一号洞穴的单片皮右鞋",
   "region": "亚洲",
   "place": "亚美尼亚瓦约茨佐尔省，阿雷尼一号洞穴",
@@ -23,8 +24,8 @@
       "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0010984"
     ],
     [
-      "地点定位资料",
-      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0010984"
+      "亚美尼亚历史博物馆 · 阿雷尼鞋入藏记录",
+      "https://historymuseum.am/en/collections_type/5500-year-old-leather-shoe/"
     ]
   ],
   "evidence": true,
@@ -36,5 +37,8 @@
     "洞穴遗址，论文测点取近似值"
   ],
   "evidenceType": "成衣与鞋履实物",
-  "country": "亚美尼亚"
+  "country": "亚美尼亚",
+  "indexPlace": "亚美尼亚 · 阿雷尼",
+  "armeniaPeriod": "史前与青铜时代",
+  "armeniaRegion": "瓦约茨佐尔与休尼克南部"
 }
