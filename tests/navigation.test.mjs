@@ -1035,7 +1035,7 @@ test("Colombia's populated timeline supports all seven periods, six regions and 
     assert(filtered.every(item => item.colombiaRegion === region));
     assert.equal(atlas.writtenUrl().searchParams.get("colombiaRegion"), region);
   }
-  for (const group of ["女性", "男性", "儿童", "年长者"]) {
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
     assert(records.some(item => item.group.includes(group)), group);
   }
   const child = load("?view=time&country=哥伦比亚&colombiaRegion=安第斯地区&period=当代哥伦比亚&who=儿童#co-silvia-2005-wedding-child-blue-shawl");

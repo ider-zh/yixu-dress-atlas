@@ -1,0 +1,27 @@
+{
+  "id": "co-magangue-c1943-garcia-marquez-shirt",
+  "title": "约 1943 年合影中少年加西亚·马尔克斯的浅色衬衫",
+  "date": 1943,
+  "yearRange": [1943, 1943],
+  "when": "约 1943 年（刊载照片图注）",
+  "era": "近现代",
+  "country": "哥伦比亚",
+  "region": "南美洲",
+  "colombiaPeriod": "二十世纪前半叶",
+  "colombiaRegion": "加勒比地区",
+  "indexPlace": "哥伦比亚 · 玛甘格",
+  "place": "图注把合影系于玛甘格（Magangué）。今玛甘格属玻利瓦尔省，位于马格达莱纳河下游。",
+  "group": ["男性", "青少年"],
+  "evidenceType": "黑白照片转载 · Universidad Central《Nómadas》第 23 期，第 148 页",
+  "evidence": true,
+  "tags": ["少年服饰", "衬衫", "长裤", "合影"],
+  "short": "合影最右侧的少年穿浅色翻领衬衫，下摆扎入高腰长裤。袖口接近肘部，一段深色面料从左臂处垂下。",
+  "background": "皮耶达德·博内特的文章刊出这帧合影，图注指认最右侧为加夫列尔·加西亚·马尔克斯。共和国银行年表载他生于 1927 年 3 月，按照片的约略年代推算，当时约十六岁。",
+  "caveat": "原刊写作「Magangué, Magdalena」，共和国银行的地理资料把今玛甘格放在玻利瓦尔省。图谱按图注明示的城镇归入加勒比地区，具体场所与场合未详。原刊照片画质有限，实际配色、布料和袖口长度未详，左臂深色衣料在复原中处理为搭在臂弯的外套。",
+  "sources": [
+    ["哥伦比亚中央大学《Nómadas》· 皮耶达德·博内特文章，第 148 页合影", "https://www.redalyc.org/pdf/1051/105116741016.pdf#page=5"],
+    ["哥伦比亚共和国银行 · 加西亚·马尔克斯年表", "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/view/641/0"],
+    ["哥伦比亚共和国银行 · 玛甘格地理，与马格达莱纳河的关系", "https://www.banrep.gov.co/sites/default/files/publicaciones/archivos/dtser_228.pdf#page=4"]
+  ],
+  "reference": null
+}
