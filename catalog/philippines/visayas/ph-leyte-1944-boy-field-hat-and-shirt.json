@@ -1,0 +1,43 @@
+{
+  "id": "ph-leyte-1944-boy-field-hat-and-shirt",
+  "title": "1944 年莱特岛疏散儿童的宽檐帽与短袖上衣",
+  "date": 1944,
+  "yearRange": [
+    1944,
+    1944
+  ],
+  "when": "1944 年 11 月 1 日（档案纪年）",
+  "era": "近现代",
+  "country": "菲律宾",
+  "region": "东南亚",
+  "philippinesPeriod": "战时占领与独立过渡",
+  "philippinesRegion": "维萨亚斯",
+  "indexPlace": "菲律宾 · 莱特岛",
+  "place": "澳大利亚战争纪念馆将这组照片关联至莱特岛战役后的菲律宾民众疏散，未注明村镇。",
+  "group": [
+    "儿童",
+    "男性"
+  ],
+  "evidence": true,
+  "evidenceType": "黑白历史照片 · 澳大利亚战争纪念馆 017755",
+  "material": "软质帽与上衣织物，纤维与原色未详。",
+  "tags": [
+    "宽檐帽",
+    "短袖上衣",
+    "儿童",
+    "民间衣着",
+    "莱特岛"
+  ],
+  "short": "取照片右侧正捧杯的儿童。帽檐宽大、帽冠低，耳侧可见系绳，短袖上衣较宽松，下摆有不规则褶纹。",
+  "background": "克利福德·博顿利在莱特岛战役期间拍摄。纪念馆图注称这名当地疏散儿童接过一名美军士兵递来的饮料。姓名与确切年龄未载。",
+  "caveat": "按黑白照的明暗关系表现衣物。帽料、上衣纤维及下摆内侧的穿着细节难以判读。复原只突出帽子和上衣。",
+  "sources": [
+    [
+      "澳大利亚战争纪念馆 · 博顿利摄莱特岛疏散儿童，017755",
+      "https://www.awm.gov.au/collection/C361458"
+    ]
+  ],
+  "reference": "images/ph-leyte-1944-boy-field-hat-and-shirt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "澳大利亚战争纪念馆，Clifford Bottomley 摄，017755。馆方标注版权届满、公有领域。缩小并转为 WebP，保留原馆方字样。"
+}
