@@ -1,0 +1,51 @@
+{
+  "id": "bg-razlog-1950-striped-apron",
+  "title": "1950 年档案中的拉兹洛格条纹围裙与包头巾",
+  "date": 1950,
+  "yearRange": [
+    1950,
+    1950
+  ],
+  "when": "1950 年（档案照片题录）",
+  "era": "近现代",
+  "country": "保加利亚",
+  "region": "欧洲",
+  "bulgariaPeriod": "人民共和国时期",
+  "bulgariaRegion": "罗多彼山与西南山地",
+  "indexPlace": "保加利亚 · 拉兹洛格地区",
+  "place": "档案将服饰归于拉兹洛格地区。拍摄地点、制作地及村镇名称未载。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "evidenceType": "保加利亚中央国家档案照片 · 2072K-1-337-197",
+  "material": "黑白照片可见深外衣、聚集的袖口细纹、深底浅纹围裙、露出的浅底裙与袜鞋。纤维与原色未载。",
+  "tags": [
+    "拉兹洛格",
+    "围裙",
+    "条纹",
+    "包头巾",
+    "地方服饰"
+  ],
+  "short": "深色包头巾与浅色额带相叠在头上，深色长袖外衣敞于胸前。围裙可辨稀疏浅竖条与较浅横线，两袖前臂有密集横纹，浅底裙从围裙下方露出。",
+  "background": "档案来自民族志学家赫里斯托·瓦卡雷尔斯基的专档。拉兹洛格历史博物馆另有十九世纪末至二十世纪初的本地礼服收藏，衣衫和围裙上的织纹、刺绣是展览重点。据此可对照地区工艺，但档案照片记录的是 1950 年的穿用。",
+  "caveat": "照片只见正面。复原沿用黑白色调，衣服背面、款式的当地具体名称和人物身份未详。条纹布局按所见概括。",
+  "sources": [
+    [
+      "保加利亚中央国家档案馆 · 瓦卡雷尔斯基专档 2072K-1-337-197",
+      "https://commons.wikimedia.org/wiki/File:BASA-2072K-1-337-197-National_costume_from_Razlog_region.jpg"
+    ],
+    [
+      "拉兹洛格历史博物馆 · 民族志服装藏品",
+      "https://www.razlogmuseum.org/fund-ethnography"
+    ],
+    [
+      "参考照片授权 · CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/bg-razlog-1950-striped-apron-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未详，保加利亚中央国家档案馆 2072K-1-337-197，BASA Спасимир 数字化，CC BY-SA 3.0。原画幅缩小并转码为 WebP。"
+}

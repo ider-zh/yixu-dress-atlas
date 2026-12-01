@@ -1,0 +1,56 @@
+{
+  "country": "保加利亚",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "bulgariaPeriod": "罗马与早期拜占庭",
+  "bulgariaRegion": "黑海沿岸与多布罗加",
+  "id": "bg-silistra-4c-attendant-striped-tunic",
+  "title": "锡利斯特拉罗马墓女侍的纵向饰带长衣",
+  "date": 350,
+  "yearRange": [
+    301,
+    400
+  ],
+  "when": "公元 4 世纪（锡利斯特拉历史博物馆倾向君士坦丁一世在位末期）",
+  "indexPlace": "保加利亚 · 锡利斯特拉",
+  "place": "今多布罗加地区锡利斯特拉市南缘的罗马墓室，属古杜罗斯托鲁姆墓地。画中衣物的制作地点不详。",
+  "group": [
+    "女性",
+    "侍从"
+  ],
+  "evidenceType": "墓室壁画 · 杜罗斯托鲁姆罗马墓",
+  "material": "图上有浅色内袖、赭色长衣、灰蓝或深绿色纵饰带。实际纤维和染料未详。",
+  "tags": [
+    "锡利斯特拉",
+    "杜罗斯托鲁姆",
+    "晚古代罗马",
+    "纵饰带",
+    "侍从",
+    "壁画"
+  ],
+  "short": "取参考照片中单独可见、手提链悬盒状器的女侍。脚踝上方的长衣以深色纵带分隔前片，胸下收束，较浅的内袖露出，侧边下垂的红褐色布褶向外鼓起。",
+  "background": "墓室主画是一队男女侍从向主人夫妇呈上衣物和盥洗用品。博物馆认为墓室在君士坦丁一世晚期修建。鲍里索娃—卡察罗娃从衣长、束带位置和纵饰带辨认侍从服装的共同特征。",
+  "caveat": "壁画颜料有变化，复原配色据现存画面。衣料、装饰带实织结构、侧边布褶、鞋履和悬具精确金属样式均有推定。馆方并未给出这名女侍的名字。",
+  "sources": [
+    [
+      "锡利斯特拉区域历史博物馆 · 罗马墓与壁画群像",
+      "https://www.museumsilistra.com/en/sites/roman-tomb"
+    ],
+    [
+      "联合国教科文组织世界遗产预备名单 · 锡利斯特拉晚期古代墓",
+      "https://whc.unesco.org/en/tentativelists/48/"
+    ],
+    [
+      "《Bulgarian e-Journal of Archaeology》· 晚古代服饰研究，页 128–129",
+      "https://mail.be-ja.org/index.php/journal/article/download/359/343#page=15"
+    ],
+    [
+      "康斯坦丁·坦切夫 · 女侍壁画摄影",
+      "https://commons.wikimedia.org/wiki/File:Roman_Tomb_Silistra_fresco_servant.jpg"
+    ]
+  ],
+  "caption": "锡利斯特拉罗马墓女侍壁画单幅。摄影：Konstantin Tanchev，来源页标记为公有领域，沿用原照片画幅并转为 WebP。",
+  "reference": "images/bg-silistra-4c-attendant-striped-tunic-reference.webp",
+  "referenceKind": "证据参考图"
+}

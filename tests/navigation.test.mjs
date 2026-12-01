@@ -1492,3 +1492,49 @@ test("Georgia combines its regions, chronology and ages with direct details", ()
   assert.equal(elder.node("#georgia-region-filter").hidden, true);
   assert.equal(elder.writtenUrl().searchParams.has("georgiaRegion"), false);
 });
+
+test("Bulgaria lists its seven historical stages before catalog entries are available", () => {
+  const atlas = load("?view=time&country=保加利亚", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "保加利亚") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "保加利亚服饰时间线");
+  assert.equal(atlas.node("#bulgaria-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前与色雷斯", "罗马与早期拜占庭", "保加利亚帝国与中世纪诸政权", "奥斯曼统治与民族复兴",
+    "公国、王国与两次大战", "人民共和国时期", "民主转型与当代",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("Bulgaria combines region, period and age filtering with exact deep links", () => {
+  const atlas = load("?view=time&country=保加利亚");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.bulgariaPeriod)).size, 7);
+  assert(atlas.evaluate(`getItems().every(item => bulgariaRegionsOrder.includes(item.bulgariaRegion)
+    && historicalStageRange("保加利亚", item.bulgariaPeriod) && item.region === "欧洲")`));
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/bg-boyana-1259-desislava-brocade.webp");
+  for (const region of ["索菲亚与西部", "多瑙河平原与巴尔干山脉", "色雷斯平原与中南部", "罗多彼山与西南山地", "黑海沿岸与多布罗加", "地点未详"]) {
+    atlas.node("#bulgaria-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.bulgariaRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("bulgariaRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const child = load("?view=time&country=保加利亚&bulgariaRegion=色雷斯平原与中南部&period=公国、王国与两次大战&who=儿童#bg-yambol-c1930-anzhel-purim-paper-hat");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#bulgaria-region").value, "色雷斯平原与中南部");
+  assert.equal(child.node("#period-jump").value, "公国、王国与两次大战");
+  assert(child.evaluate(`getItems().some(item => item.id === "bg-yambol-c1930-anzhel-purim-paper-hat")
+    && getItems().every(item => item.group.includes("儿童"))`));
+  child.evaluate('setCountry("格鲁吉亚")');
+  assert.equal(child.node("#bulgaria-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("bulgariaRegion"), false);
+});

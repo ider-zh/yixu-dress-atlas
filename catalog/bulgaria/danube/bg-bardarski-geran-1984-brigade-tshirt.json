@@ -1,0 +1,51 @@
+{
+  "id": "bg-bardarski-geran-1984-brigade-tshirt",
+  "title": "1984 年巴尔达尔斯基格兰学生劳动队的圆领短袖与短裤",
+  "date": 1984,
+  "yearRange": [
+    1984,
+    1984
+  ],
+  "when": "1984 年（摄影者图注；2009 年为公开记录日期）",
+  "era": "近现代",
+  "country": "保加利亚",
+  "region": "欧洲",
+  "bulgariaPeriod": "人民共和国时期",
+  "bulgariaRegion": "多瑙河平原与巴尔干山脉",
+  "indexPlace": "保加利亚 · 弗拉察州巴尔达尔斯基格兰村",
+  "place": "摄影者注明地点为巴尔达尔斯基格兰村，行政登记归弗拉察州比亚拉斯拉蒂纳市镇。服装来源未详。",
+  "group": [
+    "女性",
+    "学生"
+  ],
+  "evidenceType": "有日期和地点的黑白学生劳动队照片 · Alex44 提供",
+  "material": "照片可见浅色上衣及短裤，纤维及原色未详。",
+  "tags": [
+    "巴尔达尔斯基格兰",
+    "学生劳动队",
+    "圆领短袖",
+    "短裤",
+    "日常工作衣着"
+  ],
+  "short": "取前景右侧、短发低头者。她穿浅色圆领短袖衣和浅色短裤，裤口有细缝边。原照的另一人站在她左侧。",
+  "background": "保加利亚人民共和国时期，中学及大学学生参加被组织起来的季节性劳动队。照片属于摄影者关于巴尔达尔斯基格兰 1984 年学生劳动队的组照，提供一份现场衣着记录。",
+  "caveat": "该人物姓名和年龄未载，也无法从相片判断衣物是否统一配发。黑白复原从头部至短裤下缘取景，布料颜色与精确织法未推断。",
+  "sources": [
+    [
+      "Alex44 · 巴尔达尔斯基格兰 1984 年劳动队组照",
+      "https://commons.wikimedia.org/wiki/File:Bard_geran_02.jpg"
+    ],
+    [
+      "保加利亚行政登记 · 巴尔达尔斯基格兰村",
+      "https://iisda.government.bg/ras/executive_power/townhall/1181"
+    ],
+    [
+      "伊万卡·彼得罗娃 · 关于学生季节性劳动的研究",
+      "https://discovery.ucl.ac.uk/id/eprint/10183758/1/Coercion-and-Wage-Labour.pdf#page=332"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/bg-bardarski-geran-1984-brigade-tshirt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Alex44 拍摄并将照片释放至公有领域。保留原画幅并转码为 WebP。"
+}

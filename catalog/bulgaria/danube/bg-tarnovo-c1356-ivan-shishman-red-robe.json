@@ -1,0 +1,54 @@
+{
+  "country": "保加利亚",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "bulgariaPeriod": "保加利亚帝国与中世纪诸政权",
+  "bulgariaRegion": "多瑙河平原与巴尔干山脉",
+  "id": "bg-tarnovo-c1356-ivan-shishman-red-robe",
+  "title": "《四福音书》彩绘中男童伊万·希什曼的红金花边礼袍",
+  "date": 1356,
+  "yearRange": [
+    1355,
+    1356
+  ],
+  "when": "1355–1356 年（大英图书馆手稿断代）",
+  "indexPlace": "保加利亚 · 特尔诺沃宫廷关联",
+  "place": "大英图书馆标注手稿制作于保加利亚。联合国教科文组织申报文件认为特尔诺沃为最可能的制作地点，确切地点未详。本条按其王廷关联索引。",
+  "group": [
+    "男性",
+    "儿童",
+    "王室"
+  ],
+  "evidenceType": "手稿彩绘 · 大英图书馆 Add MS 39627，叶 3r",
+  "material": "羊皮纸彩绘上的红袍和金色纹带。画中长衣的实际纤维、染料和金饰工艺未详。",
+  "tags": [
+    "第二保加利亚帝国",
+    "伊万·希什曼",
+    "儿童礼服",
+    "红色长袍",
+    "彩绘抄本"
+  ],
+  "short": "取第 3 叶正面四人中自左起第二位、站在父母之间的红袍男孩伊万·希什曼。红色长袍前中、上臂和下摆以金色纹带勾勒，腰际有一道斜露的金色饰带，头戴低圆冠。",
+  "background": "修士西缅为沙皇伊万·亚历山大抄写此书。手稿绘制时，伊万·希什曼约五六岁。多位王室成员同图，衣服和站位参与表现他在王位继承中的地位。",
+  "caveat": "图中光环属于彩绘象征，复原未把光环纳入衣饰。金带走向、袍纹、冠饰材料与人物面貌是从小幅图像转译的推定。",
+  "sources": [
+    [
+      "大英图书馆 · Add MS 39627 的抄本年代与叶 3r 王室画像",
+      "https://searcharchives.bl.uk/catalog/040-002059249"
+    ],
+    [
+      "联合国教科文组织世界记忆申报书 · 制作地与王位继承背景",
+      "https://media.unesco.org/sites/default/files/webform/mow001/bulgariauk_gospels_eng.pdf"
+    ],
+    [
+      "历史学家赫里斯托·马塔诺夫 · 伊万·希什曼出生时间",
+      "https://rastko.rs/files/books/5c47c09c14513.pdf#page=43"
+    ],
+    [
+      "《四福音书》叶 3r 王室图像 · 维基共享资源",
+      "https://commons.wikimedia.org/wiki/File:Ivan_ALexander_and_his_family_Tetraevangelia.jpg"
+    ]
+  ],
+  "reference": null
+}

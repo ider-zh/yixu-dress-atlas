@@ -1,0 +1,61 @@
+{
+  "country": "保加利亚",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "bulgariaPeriod": "史前与色雷斯",
+  "bulgariaRegion": "色雷斯平原与中南部",
+  "id": "bg-kazanlak-c310bce-banquet-veiled-woman",
+  "title": "卡赞勒克色雷斯墓壁画中女主人的薄纱与红褐披布",
+  "date": -310,
+  "yearRange": [
+    -325,
+    -300
+  ],
+  "when": "公元前 4 世纪末（联合国教科文组织断代）",
+  "indexPlace": "保加利亚 · 卡赞勒克色雷斯墓",
+  "place": "今旧扎戈拉州卡赞勒克色雷斯墓圆形墓室的主饰带，靠近色雷斯古城塞乌托波利斯。画中衣物的制作地点不明。",
+  "group": [
+    "女性",
+    "成人",
+    "贵族"
+  ],
+  "evidenceType": "墓室壁画 · 卡赞勒克色雷斯墓主饰带",
+  "material": "图像可辨浅色褶裥长衣、薄纱、额饰与红褐披布，实物衣料未留存。",
+  "tags": [
+    "色雷斯",
+    "卡赞勒克",
+    "薄纱",
+    "披布",
+    "丧葬宴饮",
+    "壁画"
+  ],
+  "short": "取宴饮图中面向男子、坐于高椅的女性。她的额饰上方在画面中呈暗色，浅色薄纱向后垂落。浅色长衣露在红褐披布下方，披布从腰间跨过膝部。",
+  "background": "卡赞勒克市伊斯克拉历史博物馆把墓壁绘画的中央描述为接受英雄礼敬的成年男女，周围人物携带物品相向而行。现今现场开放的主要是附近的等比例复制墓室。",
+  "caveat": "颜色参考壁画照片现状。衣物纤维、薄纱的精确系法、衣褶、鞋形与人物面容是推定。服饰反映所绘丧葬场景。",
+  "sources": [
+    [
+      "联合国教科文组织世界遗产中心 · 卡赞勒克色雷斯墓",
+      "https://whc.unesco.org/en/list/044/"
+    ],
+    [
+      "卡赞勒克市 · 伊斯克拉历史博物馆与墓室主画面",
+      "https://www.kazanlak.bg/index.php?p=c&r=155"
+    ],
+    [
+      "保加利亚科学院巴尔干研究所色雷斯学中心 · Europeana 馆藏图像",
+      "https://www.europeana.eu/item/2021502/jspui_handle_pub_66"
+    ],
+    [
+      "壁画摄影与作者信息 · 维基共享资源",
+      "https://commons.wikimedia.org/wiki/File:Kazanlak_Main_Scene.jpg"
+    ],
+    [
+      "参考图授权 · CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ]
+  ],
+  "caption": "卡赞勒克墓室主场景，尼古拉伊·格诺夫（Nikolay Genov）摄，保加利亚科学院巴尔干研究所色雷斯学中心来源，CC BY 3.0。保留所载照片的画幅与署名，转为 WebP。",
+  "reference": "images/bg-kazanlak-c310bce-banquet-veiled-woman-reference.webp",
+  "referenceKind": "证据参考图"
+}

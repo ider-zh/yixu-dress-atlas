@@ -1,0 +1,45 @@
+{
+  "id": "bg-smolyan-c1790-red-velvet-diplo",
+  "title": "18 世纪末斯莫梁新娘的红丝绒婚服与绣巾",
+  "date": 1790,
+  "yearRange": [
+    1775,
+    1799
+  ],
+  "when": "18 世纪末（馆藏图录定年）",
+  "era": "近现代",
+  "country": "保加利亚",
+  "region": "欧洲",
+  "bulgariaPeriod": "奥斯曼统治与民族复兴",
+  "bulgariaRegion": "罗多彼山与西南山地",
+  "indexPlace": "保加利亚 · 中罗多彼山 · 斯莫梁地区",
+  "place": "保加利亚国家民族志博物馆图录将该婚装归于斯莫梁地区，未列出村落或制作地点。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣 · 保加利亚国家民族志博物馆图录图 54",
+  "material": "图录保加利亚文标明红色丝绒外层衣（diplo）与有彩色透绣纹样的绣巾（ruchenik）。金属色腰带的成分未注明。",
+  "tags": [
+    "婚服",
+    "丝绒",
+    "diplo",
+    "ruchenik",
+    "罗多彼山"
+  ],
+  "short": "浅色头巾绕头并交叠在胸前，额前另有深色头饰。腰间的宽金属色饰带上方可见红色内层，两条绣有密集红花与彩线的浅色端部带流苏、垂于腰带下方。底层红橙织物有纵向宽条及横线。",
+  "background": "图录将这件婚礼外衣称为 diplo，并把红色丝绒外衣和有彩色透绣的 ruchenik 列为该藏品组合中特别的组件。图版记录的是馆藏陈列搭配。",
+  "caveat": "复原依据图 54 可见的层次和色块。头巾下遮住的接缝、垂布与腰带的固定细节、穿者面貌与姿势经过推定。图版仅能确认颜色外观，不能据此断定原染料。",
+  "sources": [
+    [
+      "保加利亚国家民族志博物馆 · 《保加利亚传统服装与民间艺术》图 54",
+      "https://protobulgarians.com/English%20translations/Bulgarian%20history%20in%20English/Bulgarian%20ethnography%201994.pdf#page=52"
+    ],
+    [
+      "OMDA 民族志选编 · 斯莫梁新娘套装及材料说明",
+      "https://www.omda.bg/public/engl/ethnography/female_costumes_en.htm"
+    ]
+  ],
+  "reference": null
+}

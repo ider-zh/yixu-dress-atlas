@@ -1,0 +1,56 @@
+{
+  "country": "保加利亚",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "bulgariaPeriod": "保加利亚帝国与中世纪诸政权",
+  "bulgariaRegion": "索菲亚与西部",
+  "id": "bg-boyana-1259-desislava-brocade",
+  "title": "博亚纳教堂 1259 年德西斯拉娃的大团纹长衣",
+  "date": 1259,
+  "yearRange": [
+    1259,
+    1259
+  ],
+  "when": "1259 年（博亚纳教堂捐建铭文）",
+  "indexPlace": "保加利亚 · 索菲亚博亚纳教堂",
+  "place": "今索菲亚博亚纳教堂前厅，1259 年绘制的捐建人肖像。长衣的具体织造地点未载。",
+  "group": [
+    "女性",
+    "成人",
+    "贵族"
+  ],
+  "evidenceType": "教堂壁画 · 博亚纳教堂捐建者德西斯拉娃",
+  "material": "壁画表现赭金色团纹长衣、红色外披和低冠。本件衣物无存，具体材质依图像推测。",
+  "tags": [
+    "博亚纳",
+    "保加利亚第二帝国",
+    "团纹",
+    "动物纹",
+    "教堂壁画"
+  ],
+  "short": "双人肖像取左侧德西斯拉娃。她戴较低的额冠，红色外披长垂，衣缘饰窄纹带。正面金赭色长衣上画有上下排列的大团纹，团内可见相向的动物状纹样。",
+  "background": "索菲亚博亚纳教堂的保加利亚文铭文记录了 1259 年捐建，壁画将德西斯拉娃与丈夫、贵族卡洛扬一同绘入前厅。布兰卡·波波维奇将衣上三组大型动物团纹与拜占庭团窠织物作比较。",
+  "caveat": "复原仅取壁画显示的正面衣层和冠饰。颜色随壁画及摄影有所变化，织法、动物纹的细节、背面和内衣结构为推定。",
+  "sources": [
+    [
+      "保加利亚国家历史博物馆 · 博亚纳教堂、铭文与捐建者",
+      "https://historymuseum.org/boyana-church-2/?lang=en"
+    ],
+    [
+      "保加利亚国家历史博物馆 · 博亚纳服饰研究会议资料，页 11",
+      "https://historymuseum.org/wp-content/uploads/2022/07/Pages-from-BoyanaChurch_conference_booklet.pdf#page=11"
+    ],
+    [
+      "布兰卡·波波维奇 · 博亚纳供养人服装及标志",
+      "https://www.academia.edu/26127767/"
+    ],
+    [
+      "博亚纳双人壁画与公有领域标记 · 维基共享资源",
+      "https://commons.wikimedia.org/wiki/File:Kalojan_desislava.jpg"
+    ]
+  ],
+  "caption": "博亚纳教堂 1259 年捐建者壁画，左为德西斯拉娃、右为卡洛扬。维基共享资源所载公有领域壁画复拍，原幅转为 WebP。",
+  "reference": "images/bg-boyana-1259-desislava-brocade-reference.webp",
+  "referenceKind": "证据参考图"
+}

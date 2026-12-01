@@ -1,0 +1,29 @@
+{
+  "id": "bg-ruse-1879-tonka-obretenova-urban-jacket",
+  "title": "1879 年鲁塞通卡·奥布雷特诺娃的系结头巾与短外衣",
+  "date": 1879,
+  "yearRange": [1879, 1879],
+  "when": "1879 年（保加利亚科学院历史研究所肖像研究）",
+  "era": "近现代",
+  "country": "保加利亚",
+  "region": "欧洲",
+  "bulgariaPeriod": "公国、王国与两次大战",
+  "bulgariaRegion": "多瑙河平原与巴尔干山脉",
+  "indexPlace": "保加利亚 · 鲁塞",
+  "place": "母女合影摄于多瑙河港城鲁塞，照片底部印有 S. G. DOITS 和城市旧名 RUSTSUK。衣物制作地点未载。",
+  "group": ["女性", "年长者"],
+  "evidence": true,
+  "evidenceType": "历史肖像照片 · 保加利亚科学院历史研究所科学档案",
+  "material": "单色影像可辨头巾窄边的浅纹、深浅层次不同的外衣内搭与下装。纤维与织物原色未详。",
+  "tags": ["鲁塞", "城市服饰", "系结头巾", "短外衣", "照相馆", "档案照片"],
+  "short": "原照左侧，年长的通卡·奥布雷特诺娃坐着，深色贴头帽外覆窄边头巾，巾角绕脸在下颌系结，双尾垂在胸前。深色长袖短外衣敞开前襟，袖口和襟边有细窄饰边，深色宽裙铺在膝间。",
+  "background": "右侧为女儿佩特拉娜。档案研究把这幅母女合影列为鲁塞传统城市着装的例证。鲁塞市以 1812 年为通卡生年，据此她拍照时约 67 岁。家人回忆、人口登记和死亡记录对生年记载不同。",
+  "caveat": "复原仅保留合影左侧坐姿人物，沿用单色并裁至膝部。女儿的手原先遮住一侧肩部，复原按可见剪裁补全这一小部分。头巾原色、纤维、衣物内结构与鞋履未详。",
+  "sources": [
+    ["查夫达尔·韦托夫，《科学》2021 年第 1 期，第 57 页图 11 · 鲁塞历史合影及档案出处", "https://spisanie-nauka.bg/arhiv/1-2021.pdf#page=59"],
+    ["鲁塞市政府 · 通卡·奥布雷特诺娃的生卒与生平", "https://obshtinaruse.bg/baba-tonka-1812-1893"],
+    ["韦塞利娜·安托诺娃，《巴巴通卡》第 18 页注 7 · 相关生年记载", "https://iztok-zapad.eu/image/catalog/materials/Baba-Tonka.pdf#page=18"],
+    ["鲁塞地方史展览资料 · 鲁塞 S. G. DOITS 照相馆", "https://www.roustchouk.com/statii/izvestiya/prez-obektiva-na-starite-rusenski-fotoatelieta/"]
+  ],
+  "reference": null
+}
