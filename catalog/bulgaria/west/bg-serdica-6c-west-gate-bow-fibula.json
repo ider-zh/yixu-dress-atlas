@@ -1,0 +1,48 @@
+{
+  "country": "保加利亚",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "bulgariaPeriod": "罗马与早期拜占庭",
+  "bulgariaRegion": "索菲亚与西部",
+  "id": "bg-serdica-6c-west-gate-bow-fibula",
+  "title": "塞尔迪卡西门出土的 6 世纪弓形别针",
+  "date": 550,
+  "yearRange": [
+    501,
+    600
+  ],
+  "when": "公元 6 世纪（遗物类型学断代）",
+  "indexPlace": "保加利亚 · 索菲亚 · 塞尔迪卡西门",
+  "place": "据发掘目录，2013 年在今索菲亚塞尔迪卡西门遗址 C4 方格出土，登记号 PIN 822（图 24）。服装和制作者所在地未详。",
+  "group": [
+    "佩戴者未详"
+  ],
+  "evidenceType": "考古实物 · 索菲亚区域历史博物馆考古报告，PIN 822",
+  "material": "别针为铜合金本体，局部弹簧为铁。针体未存。本件长约 38.5 毫米。",
+  "tags": [
+    "塞尔迪卡",
+    "弓形别针",
+    "铜合金",
+    "晚古代",
+    "衣扣"
+  ],
+  "short": "图 24 的别针呈突起弓形，足部留有狭长的开口，头部残存横向弹簧结构。复原将它示意固定在素色外衣的一处重叠边缘。",
+  "background": "该别针出自含混合年代钱币的堆积。考古学者亚历山大·斯塔内夫根据器形将 PIN 822 定为 6 世纪。西门遗址不同地层共发现数十件衣饰或腰带配件，用于比较本地服装扣具的形态变化。",
+  "caveat": "器形和材质据报告。披衣、扣合部位、扣针朝向、铜色及未保存针部的工作状态是示意，尚无证据确认此件别针的原佩戴者或实际衣物。",
+  "sources": [
+    [
+      "索菲亚区域历史博物馆 · 塞尔迪卡西门考古公园",
+      "https://www.sofiahistorymuseum.bg/en/chain-offices/west-gate-of-serdica-archeological-park"
+    ],
+    [
+      "亚历山大·斯塔内夫 · 西门服装配件考古图录，图 24",
+      "https://e-bulletin.sofiahistorymuseum.bg/images/pdf/Alexandar-Stanev.pdf#page=22"
+    ],
+    [
+      "同一考古目录 · PIN 822 器物登记与断代",
+      "https://e-bulletin.sofiahistorymuseum.bg/images/pdf/Alexandar-Stanev.pdf#page=14"
+    ]
+  ],
+  "reference": null
+}

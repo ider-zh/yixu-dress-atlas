@@ -533,6 +533,7 @@ const chronologyNotes = {
 const chronologySources = {
   "保加利亚": [
     ["联合国教科文组织 · 卡赞勒克色雷斯墓葬与壁画", "https://whc.unesco.org/en/list/44/"],
+    ["海德堡大学出版社 · 罗马色雷斯及默西亚诸行省", "https://heiup.uni-heidelberg.de/catalog/view/1176/2021/103939#page=1"],
     ["保加利亚国家历史博物馆 · 保加利亚中世纪国家", "https://historymuseum.org/hall-3-the-bulgarian-state-in-the-middle-ages-7th-14th-centuries/?lang=en"],
     ["保加利亚外交部 · 保加利亚历史分期", "https://www.mfa.bg/en/about_bulgaria/history"],
     ["保加利亚政府 · 建国、独立及 1989 年后的历史", "https://government.bg/en/About-Bulgaria/HISTORY/tabsss1"],

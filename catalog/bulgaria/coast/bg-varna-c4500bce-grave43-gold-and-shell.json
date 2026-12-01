@@ -1,0 +1,59 @@
+{
+  "country": "保加利亚",
+  "region": "欧洲",
+  "era": "工业革命前",
+  "evidence": true,
+  "bulgariaPeriod": "史前与色雷斯",
+  "bulgariaRegion": "黑海沿岸与多布罗加",
+  "id": "bg-varna-c4500bce-grave43-gold-and-shell",
+  "title": "瓦尔纳 43 号墓的厚金镯、镶金贝环与串珠",
+  "date": -4500,
+  "yearRange": [
+    -4570,
+    -4350
+  ],
+  "when": "公元前约 4500 年（以墓地晚期铜石并用时代断代为范围）",
+  "indexPlace": "保加利亚 · 瓦尔纳 43 号墓",
+  "place": "随葬装饰出自今瓦尔纳西部工业区、瓦尔纳湖附近的瓦尔纳铜石并用时代墓地 43 号墓，现藏瓦尔纳考古博物馆。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "evidenceType": "考古实物 · 瓦尔纳铜石并用时代墓地 43 号墓",
+  "material": "金、海菊蛤属贝壳。原有底衣的颜色、纤维和织法未明。",
+  "tags": [
+    "瓦尔纳",
+    "铜石并用时代",
+    "金手镯",
+    "贝壳",
+    "串珠"
+  ],
+  "short": "墓中可见厚重的光面金镯、小颗粒与长粒串珠，以及两处覆金片的浅色贝壳环。复原取项饰和臂部饰品，呈现它们与朴素材质底衣的比例。",
+  "background": "瓦尔纳区域历史博物馆的弗拉基米尔·斯拉夫切夫将墓主人描述为约 45 至 50 岁的成年男性，并按照墓内金片的位置解释带金饰的礼仪着装。成组黄金和外来的贝壳材质反映晚期铜石并用时代的交换网络与身份差异。",
+  "caveat": "博物馆照片是随葬品的展示安排。金镯与贝环的具体佩戴高度、串珠组合、服装剪裁、织物、发式和面容是示意。墓地测年范围不等于墓主的精确下葬年份。",
+  "sources": [
+    [
+      "瓦尔纳区域历史博物馆 · 斯拉夫切夫关于墓地、43 号墓与墓主的文章",
+      "https://www.bta.bg/upload/11349391/2025_07-Unesko-EN.pdf#page=124"
+    ],
+    [
+      "瓦尔纳市官方资料 · 出土位置与墓地断代",
+      "https://www.visit.varna.bg/en/za-otkritieto.html"
+    ],
+    [
+      "《Antiquity》· 瓦尔纳墓地的 AMS 测年",
+      "https://doi.org/10.1017/S0003598X00095636"
+    ],
+    [
+      "加布里埃莱·布尔基耶利 · 瓦尔纳考古博物馆 43 号墓展品摄影",
+      "https://commons.wikimedia.org/wiki/File:Grave_43_(Varna_Archaeology_Museum)_(36755886415).jpg"
+    ],
+    [
+      "参考图授权 · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "caption": "43 号墓的博物馆陈列局部，摄于瓦尔纳考古博物馆。摄影：Gabriele Burchielli，CC BY 2.0，裁取金饰和贝环区域并转为 WebP。",
+  "reference": "images/bg-varna-c4500bce-grave43-gold-and-shell-reference.webp",
+  "referenceKind": "证据参考图"
+}
