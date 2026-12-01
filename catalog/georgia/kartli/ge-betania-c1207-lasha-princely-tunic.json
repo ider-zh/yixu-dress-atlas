@@ -1,0 +1,55 @@
+{
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "ge-betania-c1207-lasha-princely-tunic",
+  "title": "贝塔尼亚壁画中拉沙的束腰短袍与低冠",
+  "date": 1207,
+  "yearRange": [
+    1206,
+    1210
+  ],
+  "when": "约 1207 年（研究将壁画置于约 1206/07 年之后）",
+  "georgiaPeriod": "基督教王国与统一时代",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "indexPlace": "格鲁吉亚 · 第比利斯西南贝塔尼亚修道院",
+  "place": "服饰见于贝塔尼亚（Betania）修道院圣母教堂北翼壁画。左侧第一位王室人物是拉沙·乔治，右邻的蓝袍人物为塔玛尔。",
+  "group": [
+    "男性",
+    "青少年",
+    "王室"
+  ],
+  "evidenceType": "同时代壁画 · 贝塔尼亚修道院圣母教堂",
+  "material": "可见带饰边的织物与低冠。壁画不能单独确定纤维、冠料或鞋材。",
+  "tags": [
+    "拉沙·乔治",
+    "宫廷短袍",
+    "低冠",
+    "束腰"
+  ],
+  "short": "拉沙身穿束腰至膝短袍，前襟有一道宽竖饰边，裙缘浅色，腿部着浅色贴身衣物。冠的体量比相邻的塔玛尔小。",
+  "background": "画面把王位继承人拉沙、当时的女王塔玛尔和先王乔治三世并列。格鲁吉亚艺术宫研究者据低冠与较简朴的服装辨别画中的王子形象。若按《格鲁吉亚百科全书》所载 1192 年和壁画的约略年代推算，他当时约十五至十八岁。",
+  "caveat": "壁画在 19 世纪大幅补绘，原始色彩难辨。复原采现存图像的深橄榄色、暗红与浅色饰边组合，织物纹样、鞋身和人物外貌为推定。",
+  "sources": [
+    [
+      "Irakli Tezelashvili ·《T’amar Bagrationi (1184–1210)》，第 5 节及图 4",
+      "https://www.mdpi.com/2673-8392/2/3/100"
+    ],
+    [
+      "格鲁吉亚艺术宫 George Kalandia ·《12 至 13 世纪格鲁吉亚国王和封建领主的服装》，第 231 页",
+      "https://dspace.nplg.gov.ge/bitstream/1234/529059/1/Pro_Georgia_2020_N30.pdf#page=231"
+    ],
+    [
+      "格鲁吉亚百科全书 · 乔治四世拉沙与出生年份",
+      "https://georgianencyclopedia.ge/ka/form/1532"
+    ],
+    [
+      "知识共享署名 4.0 国际许可（CC BY 4.0）",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "caption": "贝塔尼亚修道院王室壁画，Neli Chakvetadze 摄，载于 Irakli Tezelashvili《T’amar Bagrationi (1184–1210)》（2022）图 4，CC BY 4.0。全幅缩放并转为 WebP，拉沙为紧邻蓝袍塔玛尔左侧的人物。",
+  "referenceKind": "证据参考图",
+  "reference": "images/ge-betania-c1207-lasha-princely-tunic-reference.webp"
+}

@@ -1,0 +1,52 @@
+{
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "ge-vardzia-c1185-tamar-loros-and-crown",
+  "title": "瓦尔齐亚壁画中塔玛尔女王的拜占庭式冠与礼带",
+  "date": 1185,
+  "yearRange": [
+    1180,
+    1189
+  ],
+  "when": "12 世纪 80 年代（研究断代，约 1185 年）",
+  "georgiaPeriod": "基督教王国与统一时代",
+  "georgiaRegion": "南部与梅斯赫季",
+  "indexPlace": "格鲁吉亚 · 瓦尔齐亚洞窟修道院",
+  "place": "服饰见于今格鲁吉亚南部瓦尔齐亚（Vardzia）修道院圣母安息教堂壁画。所据画面为乔治三世左侧、手捧教堂模型的塔玛尔。",
+  "group": [
+    "女性",
+    "成人",
+    "王室"
+  ],
+  "evidenceType": "同时代壁画 · 瓦尔齐亚修道院圣母安息教堂",
+  "material": "画中可见冠冕、珠饰、礼带与彩色织物。原服饰的金属、织物和珠饰材质无法从图像单独核实。",
+  "tags": [
+    "塔玛尔",
+    "冠冕",
+    "拜占庭",
+    "礼带",
+    "宫廷礼服"
+  ],
+  "short": "女王头戴上缘外展并垂珠串的冠，穿及踝长袍与红鞋。宽幅拜占庭式礼带（loros）绕过腰间，前幅排着方格装饰，一端垂于前臂。",
+  "background": "塔玛尔在 1184 年继承王位。她与父亲乔治三世同入壁画，所着拜占庭帝王礼服借用了当时人熟悉的君权图像。",
+  "caveat": "壁画中的长袍现已发暗，复原沿用研究所述的酒红底色，并推定织物质地、首饰构造及部分装饰细节。面部曾在 19 世纪修补，复原人物外貌仅为示意。",
+  "sources": [
+    [
+      "Irakli Tezelashvili ·《T’amar Bagrationi (1184–1210)》，第 2 节及图 1",
+      "https://www.mdpi.com/2673-8392/2/3/100"
+    ],
+    [
+      "格鲁吉亚艺术宫 · 瓦尔齐亚塔玛尔壁画",
+      "https://artsandculture.google.com/asset/fresco-of-queen-tamar-of-georgia-0001/bgGb8GStYnlYqw"
+    ],
+    [
+      "知识共享署名 4.0 国际许可（CC BY 4.0）",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "caption": "瓦尔齐亚修道院王室壁画，Neli Chakvetadze 摄，载于 Irakli Tezelashvili《T’amar Bagrationi (1184–1210)》（2022）图 1，CC BY 4.0。完整现场图缩放并转为 WebP，塔玛尔是左侧捧教堂模型的人物。",
+  "referenceKind": "证据参考图",
+  "reference": "images/ge-vardzia-c1185-tamar-loros-and-crown-reference.webp"
+}

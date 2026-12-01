@@ -1,0 +1,44 @@
+{
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "era": "工业革命前",
+  "evidence": true,
+  "id": "ge-mtskheta-c150-armaziskhevi-amethyst-pendant",
+  "title": "姆茨赫塔阿尔马齐峡谷墓地的紫晶头像金坠",
+  "date": 150,
+  "yearRange": [
+    100,
+    199
+  ],
+  "when": "公元 2 世纪（考古图录断代）",
+  "georgiaPeriod": "史前、科尔基斯与伊比利亚",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "indexPlace": "格鲁吉亚 · 姆茨赫塔阿尔马齐峡谷",
+  "place": "出土于姆茨赫塔（Mtskheta）的阿尔马齐峡谷（Armaziskhevi）墓地 7 号墓，今藏格鲁吉亚国家博物馆。",
+  "group": [
+    "佩戴者未详"
+  ],
+  "evidenceType": "考古实物 · 阿尔马齐峡谷墓地 7 号墓",
+  "material": "金、紫晶。图录未注明环状排列的彩色镶件材质。",
+  "tags": [
+    "伊比利亚王国",
+    "项饰",
+    "紫晶",
+    "金工",
+    "墓葬"
+  ],
+  "short": "圆形金坠中央镶一枚深色紫晶头像，周缘环列红、绿色镶件。两侧细链下托一件带凸粒的球形金件。",
+  "background": "姆茨赫塔是古代伊比利亚王国的中心。墓地的首饰保存了金工和宝石雕刻并用的实例。图录将这件坠饰与同一墓地一件年代稍晚的黑色手镯分别著录。",
+  "caveat": "复原以胸前近照展示一种可能的佩挂方式。链长、金坠比例、素色织物和内层衣领均为示意。条目所据图录未提供原穿者的性别与年龄。",
+  "sources": [
+    [
+      "格鲁吉亚国家博物馆 · Gela Gamkrelidze 等考古图录，第 83 页上图",
+      "https://museum.ge/files/G%20Gamyrelidze/PDF/Qartuli_Arqeologiis_Kvaldakval.pdf#page=83"
+    ],
+    [
+      "格鲁吉亚国会国家图书馆 · 同一考古图录，第 83 页",
+      "https://dspace.nplg.gov.ge/bitstream/1234/6521/1/Qartuli_Arqeologiis_Kvaldakval.pdf#page=83"
+    ]
+  ],
+  "reference": null
+}
