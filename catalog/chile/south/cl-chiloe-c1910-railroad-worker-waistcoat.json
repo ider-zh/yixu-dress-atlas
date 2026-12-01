@@ -1,0 +1,46 @@
+{
+  "id": "cl-chiloe-c1910-railroad-worker-waistcoat",
+  "title": "约 1910 年奇洛埃铁路工地的深马甲与浅衬衫",
+  "date": 1910,
+  "yearRange": [
+    1910,
+    1930
+  ],
+  "when": "约 1910 年（档案图题，编目给 1910–1930 年）",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "领土变迁与共和国转型",
+  "chileRegion": "南部与湖区",
+  "era": "近现代",
+  "indexPlace": "智利 · 奇洛埃群岛安库德—卡斯特罗铁路",
+  "place": "图题地点为奇洛埃岛卡斯特罗和安库德之间的铁路工地，照片未标出具体区段。",
+  "group": [
+    "男性",
+    "劳动者"
+  ],
+  "evidenceType": "铁路档案照 · 奇洛埃历史文献档案 MC0012970",
+  "material": "单色照片可见帽子、马甲与衬衫明暗，不能确定布料纤维。",
+  "tags": [
+    "马甲",
+    "衬衫",
+    "铁路史",
+    "劳动现场"
+  ],
+  "short": "图右最前方牛队旁的站立男子戴深色有檐帽，穿深色无袖开襟马甲和浅色长袖衬衫。牛队与前景遮住部分下装。",
+  "background": "20 世纪初的奇洛埃铁路连接岛上卡斯特罗与安库德。此照展示人群、牛队与工地，反映铁路施工中使用的畜力。",
+  "caveat": "复原只做到原照可辨的腰部上下，衬衫与马甲无可核的独立件。袖口、衣门襟作简化，人物的具体分工、下装形式与色彩未载。图题约 1910 年用于索引，保留档案编目宽区间。",
+  "sources": [
+    [
+      "奇洛埃历史文献档案、智利国家图书馆 · 铁路施工影像 MC0012970",
+      "https://www.memoriachilena.gob.cl/602/w3-article-71128.html"
+    ],
+    [
+      "智利国家图书馆 · 20 世纪初奇洛埃铁路史",
+      "https://www.memoriachilena.gob.cl/602/w3-article-92786.html"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/cl-chiloe-c1910-railroad-worker-waistcoat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "奇洛埃历史文献档案图片，智利国家图书馆 MC0012970。馆方标明可自由使用和复制，保留原数字版全幅及水印，转存为 WebP。"
+}

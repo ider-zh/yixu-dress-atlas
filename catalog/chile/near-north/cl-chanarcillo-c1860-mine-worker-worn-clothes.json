@@ -1,0 +1,43 @@
+{
+  "id": "cl-chanarcillo-c1860-mine-worker-worn-clothes",
+  "title": "约 1860 年查尼亚尔西约矿区的矿工短上衣",
+  "date": 1860,
+  "yearRange": [
+    1855,
+    1865
+  ],
+  "when": "约 1860 年（区域博物馆图说）",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "独立与早期共和国",
+  "chileRegion": "小北部与半干旱谷地",
+  "era": "近现代",
+  "indexPlace": "智利 · 阿塔卡马大区查尼亚尔西约矿区",
+  "place": "阿塔卡马区域博物馆将拍摄场景标注为查尼亚尔西约，近科皮亚波。照片中的衣物制作地点未载。",
+  "group": [
+    "男性",
+    "劳动者"
+  ],
+  "evidenceType": "矿区档案照 · 阿塔卡马区域博物馆图版 8",
+  "material": "老照片能见衣服明暗及磨损，不能判定面料种类与颜色。",
+  "tags": [
+    "劳动服",
+    "矿业",
+    "旧照片"
+  ],
+  "short": "图中铁轨右边靠近镜头的站立男子穿宽圆领长袖上衣、偏短的宽裤，腰侧垂下一片布，膝下露出浅色布层与便鞋。",
+  "background": "区域博物馆的研究用此照片描述矿石堆场及取矿、选矿工作。衣饰朴素的劳动者和穿深色上装的监管人员同处一景。",
+  "caveat": "复原依据右侧前景站立男性，省略工具。人物身份及确切工种未载。单色影像只能支持基本衣形，腰侧布片结构、鞋口绑布和衣服织法均属近似。",
+  "sources": [
+    [
+      "阿塔卡马区域博物馆 · 查尼亚尔西约矿工图 8 及史释",
+      "https://www.museodeatacama.gob.cl/sites/www.museodeatacama.gob.cl/files/2021-07/Contrapunto%20de%20sociabilidades%20en%20una%20sociedad%20transicional%20a%20trav%C3%A9s%20de%20las%20colecciones%20del%20Museo%20Regional%20de%20Atacama.%20Copiap%C3%B3%201840-1900.pdf#page=14"
+    ],
+    [
+      "阿塔卡马区域博物馆 · 同一图像，照片归档号 85.01",
+      "https://www.museodeatacama.gob.cl/sites/www.museodeatacama.gob.cl/files/images/articles-88574_archivo_01.pdf#page=13"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}

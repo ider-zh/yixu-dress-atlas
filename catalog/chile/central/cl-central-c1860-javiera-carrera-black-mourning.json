@@ -1,0 +1,52 @@
+{
+  "id": "cl-central-c1860-javiera-carrera-black-mourning",
+  "title": "哈维耶拉·卡雷拉晚年肖像的黑色丧服",
+  "date": 1860,
+  "yearRange": [
+    1850,
+    1862
+  ],
+  "when": "约 1850–1862 年（馆方不同编目）",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "独立与早期共和国",
+  "chileRegion": "中部与中央谷地",
+  "era": "近现代",
+  "indexPlace": "智利 · 圣地亚哥或瓦尔帕莱索",
+  "place": "智利国家历史博物馆档案将拍摄地列为圣地亚哥或瓦尔帕莱索，均属今中部。实际拍摄地及服装制作地未详。",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidenceType": "达盖尔银版照片 · 智利国家历史博物馆 MHN 3-26762，FL-1",
+  "material": "馆方描述为黑色面纱与披风。披风纤维、面纱织法与胸针材质不详。",
+  "tags": [
+    "丧服",
+    "面纱",
+    "披风",
+    "银版摄影"
+  ],
+  "short": "肖像里的老年女性以紧覆头部的黑纱配黑色披风。喉部下方以小胸针收拢披风，布面自然垂落。",
+  "background": "哈维耶拉·卡雷拉于智利独立时期活跃。馆方将这张银版摄影归于威廉·乔治·赫尔斯比名下，并辨认其晚年丧服。照片中手持的小像所画人物在馆方不同文字中存在两种说法。",
+  "caveat": "数据库给约 1862 年，专题图录另列约 1850 年和约 1860 年。国家图书馆记该摄影师于 1856 年离开智利，仍应保留断代不确定性。复原展示半身并省略手中的小像，未补出裙摆或鞋履。",
+  "sources": [
+    [
+      "智利国家历史博物馆 SURDOC · 档案、归属与拍摄地",
+      "https://fotografia.surdoc.cl/registro/3-26762"
+    ],
+    [
+      "智利国家历史博物馆 · 专题图录中的约 1850 年断代",
+      "https://www.mhn.gob.cl/sites/www.mhn.gob.cl/files/images/articles-51067_archivo_01.pdf#page=27"
+    ],
+    [
+      "智利国家历史博物馆 · 展览图录中的约 1860 年断代",
+      "https://www.mhn.gob.cl/sites/www.mhn.gob.cl/files/images/articles-9736_archivo_01.pdf#page=18"
+    ],
+    [
+      "智利国家图书馆 · 赫尔斯比照相馆史",
+      "https://www.memoriachilena.gob.cl/602/w3-article-94035.html"
+    ]
+  ],
+  "evidence": true,
+  "reference": null
+}

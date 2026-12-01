@@ -1687,3 +1687,50 @@ test("Armenia links its six regions, periods and ages and keeps the Areni shoe d
   assert.equal(elder.node("#armenia-region-filter").hidden, true);
   assert.equal(elder.writtenUrl().searchParams.has("armeniaRegion"), false);
 });
+
+test("Chile shows eight historical stages before clothing records arrive", () => {
+  const atlas = load("?view=time&country=智利", `
+    for (let index = catalog.length - 1; index >= 0; index--) {
+      if (catalog[index].country === "智利") catalog.splice(index, 1);
+    }
+  `);
+  assert.equal(atlas.node("#heading").textContent, "智利服饰时间线");
+  assert.equal(atlas.node("#chile-region-filter").hidden, true);
+  const stops = atlas.node("#period-rail").children.slice(1);
+  assert.deepEqual(stops.map(stop => stop.dataset.period), [
+    "史前与早期定居", "安第斯区域文化与印加扩张", "西班牙殖民与边疆", "独立与早期共和国",
+    "领土变迁与共和国转型", "大众社会与工业化", "军事统治时期", "民主转型与当代",
+  ]);
+  assert(stops.every(stop => stop.disabled));
+});
+
+test("Chile combines seven regions, historical stages and ages and links to island records", () => {
+  const atlas = load("?view=time&country=智利");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.chilePeriod)).size, 8);
+  assert(atlas.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert(atlas.evaluate(`getItems().every(item => chileRegionsOrder.includes(item.chileRegion)
+    && item.region === "南美洲" && historicalStageRange("智利", item.chilePeriod))`));
+  for (const region of [
+    "大北部与阿塔卡马沙漠", "小北部与半干旱谷地", "中部与中央谷地", "南部与湖区",
+    "巴塔哥尼亚与火地岛", "拉帕努伊", "胡安费尔南德斯群岛",
+  ]) {
+    atlas.node("#chile-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.chileRegion === region));
+    assert.equal(atlas.writtenUrl().searchParams.get("chileRegion"), region);
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const boy = load("?view=time&country=智利&chileRegion=胡安费尔南德斯群岛&period=领土变迁与共和国转型&who=儿童#cl-juan-fernandez-1914-boy-striped-suit");
+  assert.equal(boy.node("#detail").open, true);
+  assert.equal(boy.node("#chile-region").value, "胡安费尔南德斯群岛");
+  assert.equal(boy.node("#period-jump").value, "领土变迁与共和国转型");
+  assert(boy.evaluate(`getItems().some(item => item.id === "cl-juan-fernandez-1914-boy-striped-suit")
+    && getItems().every(item => item.group.includes("儿童"))`));
+  boy.evaluate('setCountry("亚美尼亚")');
+  assert.equal(boy.node("#chile-region-filter").hidden, true);
+  assert.equal(boy.writtenUrl().searchParams.has("chileRegion"), false);
+});

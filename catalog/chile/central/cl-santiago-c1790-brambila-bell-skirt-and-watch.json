@@ -1,0 +1,53 @@
+{
+  "id": "cl-santiago-c1790-brambila-bell-skirt-and-watch",
+  "title": "约 1790 年圣地亚哥女装版画中的宽裙和挂表",
+  "date": 1790,
+  "yearRange": [
+    1790,
+    1790
+  ],
+  "when": "约 1790 年服饰（图版于 1795–1798 年间在马德里刊刻）",
+  "country": "智利",
+  "region": "南美洲",
+  "chilePeriod": "西班牙殖民与边疆",
+  "chileRegion": "中部与中央谷地",
+  "era": "工业革命前",
+  "indexPlace": "智利 · 圣地亚哥（图绘服饰语境）",
+  "place": "图题所指穿用地为智利。历史研究图录将画稿服饰归入圣地亚哥语境，版画的底图场景无法落实具体地点。",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "服饰版画 · 智利国家历史博物馆 MHN 3-2628",
+  "material": "印本为单色。裙纹和衣缘可见，织物纤维、染色、裙撑结构未详。",
+  "tags": [
+    "宽裙",
+    "挂表",
+    "披肩",
+    "服饰版画"
+  ],
+  "short": "版画最右侧女子穿收腰贴身上衣，宽领边有浅色饰缘，袖至肘。数道横向饰线分隔裙身的纵向纹样，裙下露出有跟便鞋。腰前一枚挂表，肩披一条 rebozo。",
+  "background": "费尔南多·布兰比拉的图版以三位女子的正背视角展示 18 世纪末的女装搭配。国家历史博物馆将其收入挂表专题，并指出腰前挂表受利马服饰风尚影响。",
+  "caveat": "复原取最右女子，配色沿用图版单色，剪裁及头饰细部为示意。原图手中枝叶省略。编目题名为 1790，展览图录另标 1795–1798 年为刊刻时间。",
+  "sources": [
+    [
+      "智利文化遗产门户 · MHN 3-2628 编目与右侧挂表",
+      "https://www.chilepatrimonios.gob.cl/ficha?doi=02SDC-3-2628"
+    ],
+    [
+      "智利国家图书馆 · 图版 MC0007017 及公开许可",
+      "https://www.memoriachilena.gob.cl/602/w3-article-67715.html"
+    ],
+    [
+      "智利国家历史博物馆 · 1795–1798 刊刻年",
+      "https://www.mhn.gob.cl/sites/www.mhn.gob.cl/files/images/articles-9744_archivo_01.pdf#page=73"
+    ],
+    [
+      "智利前哥伦布艺术博物馆出版《圣地亚哥》 · 服饰图所指城市",
+      "https://banco.santander.cl/uploads/000/047/425/6b6a6cf1-950a-4467-8275-e4955fc72b85/original/Santiago-de-Chile-catorce-mil-anos.pdf#page=113"
+    ]
+  ],
+  "evidence": true,
+  "reference": "images/cl-santiago-c1790-brambila-bell-skirt-and-watch-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "费尔南多·布兰比拉名下版画，智利国家历史博物馆 MHN 3-2628。智利国家图书馆 MC0007017 标注为可自由使用和复制的共同文化遗产。保留馆方数字版全幅及水印，转存为 WebP。"
+}
