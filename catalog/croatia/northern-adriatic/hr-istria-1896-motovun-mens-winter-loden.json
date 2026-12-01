@@ -1,0 +1,45 @@
+{
+  "id": "hr-istria-1896-motovun-mens-winter-loden",
+  "title": "1896 年伊斯特拉莫托武恩一带男子的冬季粗呢衣与白长裤",
+  "date": 1896,
+  "yearRange": [
+    1896,
+    1896
+  ],
+  "when": "1896 年（费舍尔发表服装图文及维也纳馆收集年份）",
+  "era": "近现代",
+  "country": "克罗地亚",
+  "region": "欧洲",
+  "croatiaPeriod": "帝国重组与近代民族运动",
+  "croatiaRegion": "亚得里亚海北部",
+  "indexPlace": "克罗地亚 · 伊斯特拉莫托武恩周边（Motovun）",
+  "place": "费舍尔称衣样得自莫托武恩，维也纳博物馆研究又将该套服装置于契恰里亚一带的服饰脉络下。具体制作者与穿用村落未详。",
+  "group": [
+    "男性",
+    "成年人"
+  ],
+  "evidence": true,
+  "evidenceType": "同时代民族志图文与传世成衣 · 维也纳民俗博物馆 2.301–2.309",
+  "material": "天然棕色羊毛粗呢、白色羊毛裤料、深棕毛毡帽、皮鞋。",
+  "tags": [
+    "伊斯特拉",
+    "冬衣",
+    "羊毛",
+    "呢料",
+    "白长裤"
+  ],
+  "short": "取费舍尔图 17 的正面冬装。深棕短外衣叠在及膝的无袖外衣上，领口可见浅色衬衣，配贴腿白长裤和低帮皮鞋。",
+  "background": "费舍尔描述了平顶毡帽和寒冷时两件外层的叠穿。维也纳馆藏研究逐件辨认该套服装，记有短外衣、长款无袖衣和白呢长裤，可互相核对。",
+  "caveat": "图 17 为黑白线描，颜色依据同文对材料的描述。扣件与袋口部分细节按线稿推定。1896 年是记录和采集年份，制作年月未详。",
+  "sources": [
+    [
+      "维也纳民俗博物馆 · 费舍尔 1896 年论文，图 17 冬装",
+      "https://volkskundemuseum.at/jart/prj3/volkskundemuseum/data/uploads/downloads/OeZV_Volltexte/ZOEV_1896.pdf#page=23"
+    ],
+    [
+      "维也纳民俗博物馆 · 伊斯特拉服饰研究，印刷页 52，藏品 2.301–2.309",
+      "https://www.volkskundemuseum.at/jart/prj3/volkskundemuseum/data/publikation/1538569889485/1538569889485.pdf#page=54"
+    ]
+  ],
+  "reference": null
+}
