@@ -10,7 +10,8 @@
   "indexPlace": "蒙古国 · 东戈壁省",
   "place": "蒙古国东戈壁省达兰扎尔嘎兰苏木纳尔廷哈德（Nartiin Khad）洞墓",
   "group": [
-    "女性"
+    "女性",
+    "年长者"
   ],
   "evidenceType": "出土服装实物",
   "short": "红地织金袍在右侧掩合，双层披领和贴腕短袖口用紫色织物拼成。宽大的长袖下缘呈弧形，只有袖端留出窄口。",
@@ -35,5 +36,7 @@
   ],
   "reference": null,
   "caption": null,
-  "country": "蒙古国"
+  "country": "蒙古国",
+  "mongoliaPeriod": "蒙古帝国与元代",
+  "mongoliaRegion": "南部戈壁"
 }
