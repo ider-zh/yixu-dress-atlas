@@ -15,13 +15,14 @@ const notes={[japanChapter]:"按时期浏览日本列岛的穿着。年代和地
 const detail=$("#detail");
 const state = {
   view: "time", selection: "全部时期", country: "", period: "",
-  chinaRegion: "", japanArea: "", indiaRegion: "", denmarkRegion: "", swedenRegion: "", turkeyRegion: "", netherlandsRegion: "", iranRegion: "", franceRegion: "", indonesiaRegion: "", norwayRegion: "", peruRegion: "", cambodiaRegion: "", finlandRegion: "", newZealandRegion: "", who: "全部人群", q: "",
+  chinaRegion: "", japanArea: "", indiaRegion: "", denmarkRegion: "", swedenRegion: "", turkeyRegion: "", netherlandsRegion: "", iranRegion: "", franceRegion: "", indonesiaRegion: "", norwayRegion: "", peruRegion: "", cambodiaRegion: "", finlandRegion: "", newZealandRegion: "", greeceRegion: "", who: "全部人群", q: "",
 };
 const inJapanChapter = () => state.view === "time" && state.country === "日本";
 const inDenmarkTimeline = () => state.view === "time" && state.country === "丹麦";
 const inCambodiaTimeline = () => state.view === "time" && state.country === "柬埔寨";
 const inFinlandTimeline = () => state.view === "time" && state.country === "芬兰";
 const inNewZealandTimeline = () => state.view === "time" && state.country === "新西兰";
+const inGreeceTimeline = () => state.view === "time" && state.country === "希腊";
 const inPeruTimeline = () => state.view === "time" && state.country === "秘鲁";
 const inNorwayTimeline = () => state.view === "time" && state.country === "挪威";
 const inIndonesiaTimeline = () => state.view === "time" && state.country === "印度尼西亚";
@@ -51,6 +52,7 @@ function matchesTimelinePlace(item) {
   if (inCambodiaTimeline() && state.cambodiaRegion && item.cambodiaRegion !== state.cambodiaRegion) return false;
   if (inFinlandTimeline() && state.finlandRegion && item.finlandRegion !== state.finlandRegion) return false;
   if (inNewZealandTimeline() && state.newZealandRegion && item.newZealandRegion !== state.newZealandRegion) return false;
+  if (inGreeceTimeline() && state.greeceRegion && item.greeceRegion !== state.greeceRegion) return false;
   if (inPeruTimeline() && state.peruRegion && item.peruRegion !== state.peruRegion) return false;
   if (inNorwayTimeline() && state.norwayRegion && item.norwayRegion !== state.norwayRegion) return false;
   if (inIndonesiaTimeline() && state.indonesiaRegion && item.indonesiaRegion !== state.indonesiaRegion) return false;
@@ -74,7 +76,7 @@ function getItems(){
  if (view === "region" && selection !== defaultChoice(view) && i.region !== selection) return false;
  if (view === "design" && selection !== defaultChoice(view) &&
      !(selection === "当代穿搭" ? i.date === null : i.tags.includes(selection))) return false;
- const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",catalogPeriod(i),i.indiaRegion,i.denmarkRegion,i.swedenRegion,i.turkeyRegion,i.netherlandsRegion,i.iranRegion,i.franceRegion,i.indonesiaRegion,i.norwayRegion,i.peruRegion,i.cambodiaRegion,i.finlandRegion,i.newZealandRegion,i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.group,...i.tags,i.id].join(" ").toLowerCase();
+ const searchable=[i.title,timelinePlace(i),i.japanPeriod && japanArea(i),i.era,i.frontier?frontierChapter:"",i.dynasty,i.dynasty&&(i.dynasty+"代 "+i.dynasty+"朝"),i.japanPeriod,i.japanPeriod&&i.japanPeriod+"时代",catalogPeriod(i),i.indiaRegion,i.denmarkRegion,i.swedenRegion,i.turkeyRegion,i.netherlandsRegion,i.iranRegion,i.franceRegion,i.indonesiaRegion,i.norwayRegion,i.peruRegion,i.cambodiaRegion,i.finlandRegion,i.newZealandRegion,i.greeceRegion,i.when,i.place,i.indexPlace,i.chinaRegion,i.region,i.short,i.material,i.evidenceType,i.background,...(i.geography || []),...i.group,...i.tags,i.id].join(" ").toLowerCase();
  return (who==="全部人群"||i.group.includes(who))&&terms.every(term=>{
    const year=/^(公元前?)?([0-9]{1,4})(年)?$/.exec(term);
    if (!year || !i.yearRange || (!year[1] && !year[3] && year[2].length<3)) return searchable.includes(term);
@@ -143,7 +145,7 @@ function setChoice(choice) {
 
 function setCountry(country) {
   if (country === state.country && state.selection === defaultChoice("time")) return;
-  Object.assign(state, {country, selection: defaultChoice("time"), period: "", chinaRegion: "", japanArea: "", indiaRegion: "", denmarkRegion: "", swedenRegion: "", turkeyRegion: "", netherlandsRegion: "", iranRegion: "", franceRegion: "", indonesiaRegion: "", norwayRegion: "", peruRegion: "", cambodiaRegion: "", finlandRegion: "", newZealandRegion: ""});
+  Object.assign(state, {country, selection: defaultChoice("time"), period: "", chinaRegion: "", japanArea: "", indiaRegion: "", denmarkRegion: "", swedenRegion: "", turkeyRegion: "", netherlandsRegion: "", iranRegion: "", franceRegion: "", indonesiaRegion: "", norwayRegion: "", peruRegion: "", cambodiaRegion: "", finlandRegion: "", newZealandRegion: "", greeceRegion: ""});
   sync();
   render();
 }
@@ -151,7 +153,7 @@ function setCountry(country) {
 function pickView(view) {
   Object.assign(state, {
     view, selection: defaultChoice(view), country: "", period: "",
-    chinaRegion: "", japanArea: "", indiaRegion: "", denmarkRegion: "", swedenRegion: "", turkeyRegion: "", netherlandsRegion: "", iranRegion: "", franceRegion: "", indonesiaRegion: "", norwayRegion: "", peruRegion: "", cambodiaRegion: "", finlandRegion: "", newZealandRegion: "", who: "全部人群", q: "",
+    chinaRegion: "", japanArea: "", indiaRegion: "", denmarkRegion: "", swedenRegion: "", turkeyRegion: "", netherlandsRegion: "", iranRegion: "", franceRegion: "", indonesiaRegion: "", norwayRegion: "", peruRegion: "", cambodiaRegion: "", finlandRegion: "", newZealandRegion: "", greeceRegion: "", who: "全部人群", q: "",
   });
   sync();
   render();
@@ -173,6 +175,7 @@ function sync() {
   if (inCambodiaTimeline() && state.cambodiaRegion) url.searchParams.set("cambodiaRegion", state.cambodiaRegion);
   if (inFinlandTimeline() && state.finlandRegion) url.searchParams.set("finlandRegion", state.finlandRegion);
   if (inNewZealandTimeline() && state.newZealandRegion) url.searchParams.set("newZealandRegion", state.newZealandRegion);
+  if (inGreeceTimeline() && state.greeceRegion) url.searchParams.set("greeceRegion", state.greeceRegion);
   if (inPeruTimeline() && state.peruRegion) url.searchParams.set("peruRegion", state.peruRegion);
   if (inNorwayTimeline() && state.norwayRegion) url.searchParams.set("norwayRegion", state.norwayRegion);
   if (inIndonesiaTimeline() && state.indonesiaRegion) url.searchParams.set("indonesiaRegion", state.indonesiaRegion);
@@ -217,6 +220,7 @@ function timelineOptions(stages) {
   $("#cambodia-region-filter").hidden = !inCambodiaTimeline();
   $("#finland-region-filter").hidden = !inFinlandTimeline();
   $("#new-zealand-region-filter").hidden = !inNewZealandTimeline();
+  $("#greece-region-filter").hidden = !inGreeceTimeline();
   $("#peru-region-filter").hidden = !inPeruTimeline();
   $("#norway-region-filter").hidden = !inNorwayTimeline();
   $("#indonesia-region-filter").hidden = !inIndonesiaTimeline();
@@ -225,6 +229,7 @@ function timelineOptions(stages) {
   $("#cambodia-region").value = state.cambodiaRegion;
   $("#finland-region").value = state.finlandRegion;
   $("#new-zealand-region").value = state.newZealandRegion;
+  $("#greece-region").value = state.greeceRegion;
   $("#peru-region").value = state.peruRegion;
   $("#norway-region").value = state.norwayRegion;
   $("#indonesia-region").value = state.indonesiaRegion;
@@ -250,7 +255,7 @@ function timelineOptions(stages) {
   const rail = $("#period-rail");
   const buttons = [
     ["", stages.reduce((total, [, entries]) => total + entries.length, 0)],
-    ...((inSwedenTimeline() || inTurkeyTimeline() || inNetherlandsTimeline() || inIranTimeline() || inFranceTimeline() || inIndonesiaTimeline() || inNorwayTimeline() || inPeruTimeline() || inCambodiaTimeline() || inFinlandTimeline() || inNewZealandTimeline())
+    ...((inSwedenTimeline() || inTurkeyTimeline() || inNetherlandsTimeline() || inIranTimeline() || inFranceTimeline() || inIndonesiaTimeline() || inNorwayTimeline() || inPeruTimeline() || inCambodiaTimeline() || inFinlandTimeline() || inNewZealandTimeline() || inGreeceTimeline())
       ? timelineStageOrder().map(period => [period, stages.find(([stage]) => stage === period)?.[1].length ?? 0])
       : stages.map(([label, items]) => [label, items.length])),
   ];
@@ -414,7 +419,7 @@ function render() {
     const empty = make("div", "no-results");
     const reset = make("button", "reset", "清除筛选");
     reset.onclick = () => {
-      Object.assign(state, {selection: defaultChoice(state.view), period: "", japanArea: "", chinaRegion: "", indiaRegion: "", denmarkRegion: "", swedenRegion: "", turkeyRegion: "", netherlandsRegion: "", iranRegion: "", franceRegion: "", indonesiaRegion: "", norwayRegion: "", peruRegion: "", cambodiaRegion: "", finlandRegion: "", newZealandRegion: "", q: "", who: "全部人群"});
+      Object.assign(state, {selection: defaultChoice(state.view), period: "", japanArea: "", chinaRegion: "", indiaRegion: "", denmarkRegion: "", swedenRegion: "", turkeyRegion: "", netherlandsRegion: "", iranRegion: "", franceRegion: "", indonesiaRegion: "", norwayRegion: "", peruRegion: "", cambodiaRegion: "", finlandRegion: "", newZealandRegion: "", greeceRegion: "", q: "", who: "全部人群"});
       sync();
       render();
     };
@@ -492,6 +497,8 @@ const japanAreas = japanAreasOrder.filter(region =>
   historicalItems.some(item => item.japanPeriod && japanArea(item) === region));
 const denmarkRegions = [...new Set(historicalItems.filter(item => item.country === "丹麦").map(item => item.denmarkRegion).filter(Boolean))]
   .sort((a, b) => a.localeCompare(b, "zh-CN"));
+const greeceRegions = [...new Set(historicalItems.filter(item => item.country === "希腊").map(item => item.greeceRegion).filter(Boolean))]
+  .sort((a, b) => a.localeCompare(b, "zh-CN"));
 const newZealandRegions = [...new Set(historicalItems.filter(item => item.country === "新西兰").map(item => item.newZealandRegion).filter(Boolean))]
   .sort((a, b) => a.localeCompare(b, "zh-CN"));
 const finlandRegions = [...new Set(historicalItems.filter(item => item.country === "芬兰").map(item => item.finlandRegion).filter(Boolean))]
@@ -522,6 +529,7 @@ addOptions($("#denmark-region"), denmarkRegions);
 addOptions($("#cambodia-region"), cambodiaRegions);
 addOptions($("#finland-region"), finlandRegions);
 addOptions($("#new-zealand-region"), newZealandRegions);
+addOptions($("#greece-region"), greeceRegions);
 addOptions($("#peru-region"), peruRegions);
 addOptions($("#norway-region"), norwayRegions);
 addOptions($("#indonesia-region"), indonesiaRegions);
@@ -556,6 +564,10 @@ $("#japan-area").onchange = event => {
 };
 $("#denmark-region").onchange = event => {
   state.denmarkRegion = event.target.value;
+  updateLocationFilter();
+};
+$("#greece-region").onchange = event => {
+  state.greeceRegion = event.target.value;
   updateLocationFilter();
 };
 $("#new-zealand-region").onchange = event => {
@@ -651,6 +663,7 @@ if (state.view === "time") {
   if (inCambodiaTimeline() && cambodiaRegions.includes(params.get("cambodiaRegion"))) state.cambodiaRegion = params.get("cambodiaRegion");
   if (inFinlandTimeline() && finlandRegions.includes(params.get("finlandRegion"))) state.finlandRegion = params.get("finlandRegion");
   if (inNewZealandTimeline() && newZealandRegions.includes(params.get("newZealandRegion"))) state.newZealandRegion = params.get("newZealandRegion");
+  if (inGreeceTimeline() && greeceRegions.includes(params.get("greeceRegion"))) state.greeceRegion = params.get("greeceRegion");
   if (inPeruTimeline() && peruRegions.includes(params.get("peruRegion"))) state.peruRegion = params.get("peruRegion");
   if (inNorwayTimeline() && norwayRegions.includes(params.get("norwayRegion"))) state.norwayRegion = params.get("norwayRegion");
   if (inIndonesiaTimeline() && indonesiaRegions.includes(params.get("indonesiaRegion"))) state.indonesiaRegion = params.get("indonesiaRegion");

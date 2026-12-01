@@ -1,0 +1,43 @@
+{
+  "id": "gr-sporades-1936-elder-spinners-headscarf",
+  "title": "1936 年斯波拉泽斯纺毛长者的头巾与褶裙",
+  "date": 1936,
+  "yearRange": [
+    1936,
+    1936
+  ],
+  "when": "公元 1936 年（照片断代）",
+  "era": "近现代",
+  "country": "希腊",
+  "region": "欧洲",
+  "greecePeriod": "独立建国以来",
+  "greeceRegion": "斯波拉泽斯群岛",
+  "indexPlace": "希腊 · 斯波拉泽斯群岛",
+  "place": "馆方标为斯波拉泽斯群岛，拍摄岛屿未详",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "evidenceType": "历史生活照片",
+  "evidence": true,
+  "tags": [
+    "头巾与日常裙装",
+    "考古与馆藏证据"
+  ],
+  "short": "站姿女子的浅纹头巾沿脸颊围下，衣袖收在腕部，宽褶裙下方可见浅暗横带和包足的低鞋。",
+  "background": "安东尼斯·伊科诺米迪斯的馆藏照片题名为纺羊毛的年长女子，记录了地方纺织劳动与日常着装。",
+  "caveat": "去除纺具以便看衣服。照片为单色，织料、配色、头巾结法和裙身背面未详。",
+  "sources": [
+    [
+      "希腊文学与历史档案 ELIA／MIET · 纺羊毛的年长女子 22_542607",
+      "https://www.searchculture.gr/aggregator/edm/ELIA/000100-22_542607"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/gr-sporades-1936-elder-spinners-headscarf-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Antonis Oikonomidis 摄，希腊文学与历史档案 ELIA／MIET 22_542607，CC BY 4.0。原图缩放并转为 WebP。"
+}

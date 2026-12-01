@@ -1,0 +1,38 @@
+{
+  "id": "gr-eighteenth-century-cotton-silk-jacket",
+  "title": "18 世纪希腊棉丝刺绣短上衣",
+  "date": 1750,
+  "yearRange": [
+    1700,
+    1799
+  ],
+  "when": "公元 18 世纪（馆方断代）",
+  "era": "工业革命前",
+  "country": "希腊",
+  "region": "欧洲",
+  "greecePeriod": "奥斯曼与威尼斯统治时期",
+  "greeceRegion": "地点未详",
+  "indexPlace": "希腊 · 馆藏短衣",
+  "place": "馆方标为希腊服装，制作与穿用的具体地区未详",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "馆藏棉丝成衣",
+  "evidence": true,
+  "tags": [
+    "短上衣",
+    "考古与馆藏证据"
+  ],
+  "short": "浅色衣片在前中大开领处有窄红边。长袖中部饰红色花纹，袖端与深色纹样块相接。",
+  "background": "大都会艺术博物馆将这件棉丝衣物编为 18 世纪希腊服饰。摊平图保留可观察的衣身比例与双袖纹样位置。",
+  "caveat": "复原只演示外衣的一种穿法。真实内搭、衣袖搭接和穿者身份未详，袖部纹样细节作简化。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 棉丝短上衣 23.275.3",
+      "https://www.metmuseum.org/art/collection/search/85887"
+    ]
+  ],
+  "reference": "images/gr-eighteenth-century-cotton-silk-jacket-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "棉丝短上衣 23.275.3，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+}

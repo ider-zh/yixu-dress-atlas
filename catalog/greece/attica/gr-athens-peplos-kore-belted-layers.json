@@ -1,0 +1,36 @@
+{
+  "id": "gr-athens-peplos-kore-belted-layers",
+  "title": "雅典卫城少女像的束带与双层长衣",
+  "date": -530,
+  "yearRange": [
+    -540,
+    -520
+  ],
+  "when": "公元前约 530 年（馆方断代）",
+  "era": "公元前证据",
+  "country": "希腊",
+  "region": "欧洲",
+  "greecePeriod": "古风时期",
+  "greeceRegion": "阿提卡",
+  "indexPlace": "希腊 · 阿提卡 · 雅典卫城",
+  "place": "雅典卫城（雕像出土地）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "古风大理石雕塑",
+  "evidence": true,
+  "tags": [
+    "带束腰的双层长衣",
+    "考古与馆藏证据"
+  ],
+  "short": "雕像腰有束带，长外衣之下另见较长的细褶里层，肩部存有可用于固定衣料的孔。",
+  "background": "卫城博物馆以「佩普洛斯少女像」收录此件，并记载检测出的蓝、绿色腰带与蓝色内层。",
+  "caveat": "据馆方的衣层辨识与检测色调做局部复原。已辨识的外衣动物纹和花饰边缘未作复原，完整配色、配件和人物身份有不同解读。",
+  "sources": [
+    [
+      "雅典卫城博物馆 · 佩普洛斯少女像 Ακρ. 679",
+      "https://www.theacropolismuseum.gr/en/node/22292"
+    ]
+  ],
+  "reference": null
+}

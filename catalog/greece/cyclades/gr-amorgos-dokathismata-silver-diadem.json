@@ -1,0 +1,40 @@
+{
+  "id": "gr-amorgos-dokathismata-silver-diadem",
+  "title": "阿莫尔戈斯岛多卡西斯马塔墓葬的银额箍",
+  "date": -2600,
+  "yearRange": [
+    -3200,
+    -2000
+  ],
+  "when": "公元前约 3200–2000 年内（早期基克拉泽斯）",
+  "era": "公元前证据",
+  "country": "希腊",
+  "region": "欧洲",
+  "greecePeriod": "爱琴早期青铜时代",
+  "greeceRegion": "基克拉泽斯群岛",
+  "indexPlace": "希腊 · 阿莫尔戈斯岛 · 多卡西斯马塔",
+  "place": "基克拉泽斯群岛阿莫尔戈斯岛多卡西斯马塔第 14 号墓（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "考古银饰与研究图版",
+  "evidence": true,
+  "tags": [
+    "头部配件",
+    "考古与馆藏证据"
+  ],
+  "short": "薄银带弯成环，带面有一列连续折线装饰，保留可观察的窄边与局部残缺。",
+  "background": "研究将它与同文化石像头部的彩绘带纹并列讨论。出土银带现存于希腊国家考古博物馆，编号 4729。",
+  "caveat": "年代按早期基克拉泽斯阶段记录。银带的固定形式、佩戴高度、使用者及社会含义未详，图以额部佩戴方式示意。",
+  "sources": [
+    [
+      "Hesperia · Elizabeth A. Hendrix，早期基克拉泽斯彩绘人像，图 7",
+      "https://www.ascsa.edu.gr/uploads/media/hesperia/3182012.pdf#page=17"
+    ],
+    [
+      "希腊国家考古博物馆 · 基克拉泽斯收藏",
+      "https://www.namuseum.gr/en/collection/syllogi-kykladikon-archaiotiton/"
+    ]
+  ],
+  "reference": null
+}

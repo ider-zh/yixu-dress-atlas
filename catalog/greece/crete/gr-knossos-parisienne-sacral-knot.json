@@ -1,0 +1,42 @@
+{
+  "id": "gr-knossos-parisienne-sacral-knot",
+  "title": "克诺索斯壁画残片上的肩后布结",
+  "date": -1350,
+  "yearRange": [
+    -1400,
+    -1300
+  ],
+  "when": "约公元前 1400–1350／1300 年（馆方断代）",
+  "era": "公元前证据",
+  "country": "希腊",
+  "region": "欧洲",
+  "greecePeriod": "米诺斯与迈锡尼时代",
+  "greeceRegion": "克里特岛",
+  "indexPlace": "希腊 · 克里特岛 · 克诺索斯",
+  "place": "克里特岛克诺索斯宫（壁画出土地）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "壁画残片",
+  "evidence": true,
+  "tags": [
+    "上衣与布结",
+    "考古与馆藏证据"
+  ],
+  "short": "侧面女性的人像肩背后画有带环折的布条。现存胸肩衣饰带红与深蓝紫色，并留有条带纹。",
+  "background": "伊拉克利翁考古博物馆把残片称作「巴黎女郎」，指出它来自描绘仪式场景的更大壁画，肩后布结在米诺斯礼仪图像中也出现。",
+  "caveat": "颜色依残片呈现。图聚焦胸肩局部，衣片后部、布结的实际系法与人物身份有待确证。",
+  "sources": [
+    [
+      "伊拉克利翁考古博物馆 · 「巴黎女郎」壁画",
+      "https://www.heraklionmuseum.gr/en/exhibit/la-parisienne-fresco/"
+    ],
+    [
+      "维基共享资源 · 壁画图像",
+      "https://commons.wikimedia.org/wiki/File:La_Parisienne,_fresque_de_Cnossos.jpg"
+    ]
+  ],
+  "reference": "images/gr-knossos-parisienne-sacral-knot-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《巴黎女郎》壁画，The Yorck Project 图像，维基共享资源标为公有领域。原图缩放并转为 WebP。"
+}

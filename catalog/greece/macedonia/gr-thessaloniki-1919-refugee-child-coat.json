@@ -1,0 +1,39 @@
+{
+  "id": "gr-thessaloniki-1919-refugee-child-coat",
+  "title": "约 1919 年塞萨洛尼基儿童身上的旧外套",
+  "date": 1919,
+  "yearRange": [
+    1919,
+    1919
+  ],
+  "when": "约公元 1919 年（档案于该年接收）",
+  "era": "近现代",
+  "country": "希腊",
+  "region": "欧洲",
+  "greecePeriod": "独立建国以来",
+  "greeceRegion": "中马其顿",
+  "indexPlace": "希腊 · 塞萨洛尼基",
+  "place": "今中马其顿塞萨洛尼基街头（拍摄地点）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidenceType": "历史救援档案照片",
+  "evidence": true,
+  "tags": [
+    "儿童日常穿着",
+    "考古与馆藏证据"
+  ],
+  "short": "画面中间儿童穿长及膝下的宽大深色旧外套，里侧有一块布，松裤聚到脚踝。",
+  "background": "美国国会图书馆保存这张美国红十字会照片。原始说明把外套记为旧军装，把内层和裤子分别记为床被片和睡衣裤。",
+  "caveat": "复原使用匿名人台呈现衣层。原照记录的是一名流离失所儿童的具体衣着。色调、外套针脚与补缀走向有简化。",
+  "sources": [
+    [
+      "美国国会图书馆 · 红十字会塞萨洛尼基儿童照片 LC-DIG-anrc-04424",
+      "https://www.loc.gov/item/2017670368/"
+    ]
+  ],
+  "reference": "images/gr-thessaloniki-1919-refugee-child-coat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "美国红十字会照片，美国国会图书馆 LC-DIG-anrc-04424，无已知发表限制。原图缩放并转为 WebP。"
+}

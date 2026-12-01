@@ -1,0 +1,36 @@
+{
+  "id": "gr-poros-hydra-striped-bodice-check-skirt",
+  "title": "1828 年前后版画中的波罗斯与伊兹拉女装",
+  "date": 1828,
+  "yearRange": [
+    1825,
+    1830
+  ],
+  "when": "约公元 1828 年（版画刊行）",
+  "era": "近现代",
+  "country": "希腊",
+  "region": "欧洲",
+  "greecePeriod": "奥斯曼与威尼斯统治时期",
+  "greeceRegion": "阿提卡",
+  "indexPlace": "希腊 · 波罗斯岛与伊兹拉岛",
+  "place": "今阿提卡大区岛屿行政区的波罗斯岛与伊兹拉岛（版画题名所指传统）",
+  "group": [
+    "女性"
+  ],
+  "evidenceType": "历史彩色版画",
+  "evidence": true,
+  "tags": [
+    "岛屿裙装",
+    "考古与馆藏证据"
+  ],
+  "short": "抱着孩子的女性戴长尾浅头巾。橙褐条纹上衣用深腰束收住，下穿格线绿长裙，底沿有暗红边。",
+  "background": "拉斯卡里迪斯基金会的旅行图像档案把此图编在施塔克尔贝格约 1828 年刊行的希腊服饰图集中。原图法文题名并列两岛。",
+  "caveat": "复原取成年女性衣服，省略怀中的孩子。图源只给两个岛屿名，单一穿者来历、染色色调及实际衣料未详。",
+  "sources": [
+    [
+      "拉斯卡里迪斯基金会 · 波罗斯与伊兹拉女性服饰版画",
+      "https://www.el.travelogues.gr/item.php?view=32839"
+    ]
+  ],
+  "reference": null
+}

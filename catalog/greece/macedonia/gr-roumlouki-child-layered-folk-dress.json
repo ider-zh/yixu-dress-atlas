@@ -1,0 +1,42 @@
+{
+  "id": "gr-roumlouki-child-layered-folk-dress",
+  "title": "19 世纪鲁姆卢基儿童的蓝短衣和深纹围裙",
+  "date": 1850,
+  "yearRange": [
+    1801,
+    1900
+  ],
+  "when": "公元 19 世纪（展品说明）",
+  "era": "近现代",
+  "country": "希腊",
+  "region": "欧洲",
+  "greecePeriod": "独立建国以来",
+  "greeceRegion": "中马其顿",
+  "indexPlace": "希腊 · 伊马夏 · 鲁姆卢基",
+  "place": "今中马其顿伊马夏鲁姆卢基地区（展品所指服饰产地或传统）",
+  "group": [
+    "儿童"
+  ],
+  "evidenceType": "博物馆陈列中的服装实物",
+  "evidence": true,
+  "tags": [
+    "儿童地方服饰",
+    "考古与馆藏证据"
+  ],
+  "short": "展柜中央的儿童小人台有白色底层、短袖深蓝上衣及深色纹样前裙，头上有深色帽。",
+  "background": "希腊国家历史博物馆陈列的服饰标为鲁姆卢基儿童地方服装。照片同时显示相邻成人尺度的地方服装。",
+  "caveat": "复原只取展柜中间服装，保留衣层与主色，面料、穿用场合、年龄及性别未详。",
+  "sources": [
+    [
+      "Catlemur · 鲁姆卢基儿童服装展品照片",
+      "https://commons.wikimedia.org/wiki/File:Roumlouki_child%27s_folk_costume.jpg"
+    ],
+    [
+      "参考图许可",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/gr-roumlouki-child-layered-folk-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "希腊国家历史博物馆陈列，Catlemur 摄，CC BY-SA 4.0。原图缩放并转为 WebP。"
+}
