@@ -1,0 +1,48 @@
+{
+  "id": "pl-malbork-wielbark-eye-brooch",
+  "title": "马尔堡维尔巴克墓地的眼纹衣扣",
+  "date": 125,
+  "yearRange": [
+    75,
+    175
+  ],
+  "when": "约公元 1 世纪后段至 2 世纪（考古类型断代）",
+  "country": "波兰",
+  "region": "欧洲",
+  "polandPeriod": "史前与古代",
+  "polandRegion": "北部",
+  "indexPlace": "波兰 · 波美拉尼亚省 · 马尔堡",
+  "place": "出土于今波美拉尼亚省马尔堡（Malbork）的维尔巴克墓地，第 2008/18 号墓。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "衣扣",
+    "眼纹",
+    "铜合金",
+    "维尔巴克文化"
+  ],
+  "evidence": true,
+  "evidenceType": "考古实物照片与测绘 · 《Sprawozdania Archeologiczne》74(2)，图 1",
+  "short": "图 1 的眼纹衣扣有弓起的针背和横向弹簧，扁平的扣脚饰有成对的圆形眼纹。扣针可穿过织物，使交叠的衣片相接。",
+  "background": "发掘及冶金分析记录第 2008/18 号墓的两枚普鲁士系列眼纹衣扣，类型分别为 A.57 和 A.61。研究指出，这类扣针在早期罗马时代于今波兰、波罗的海周边多地流通。",
+  "caveat": "年代来自类型学。复原着重呈现图 1 的实拍衣扣，只展示一种胸前固定披衣的穿法；人物、扣针在衣上的实际位置、织物材质与着色为推定。此墓入葬者年龄与性别未见于所引研究。",
+  "sources": [
+    [
+      "Łuczkiewicz 等 · Research of Roman-period metallurgy，图 1（实拍与测绘）",
+      "https://rcin.org.pl/Content/238659/275016.pdf#page=3"
+    ],
+    [
+      "Łuczkiewicz 等 · 类型断代讨论，253 页",
+      "https://rcin.org.pl/Content/238659/275016.pdf#page=5"
+    ],
+    [
+      "图版授权 · Creative Commons Attribution 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/pl-malbork-wielbark-eye-brooch-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "马尔堡维尔巴克墓地第 2008/18 号墓，图 1；照片 P. Maciuk，绘图 A. Kuzioła，载 Łuczkiewicz 等《Sprawozdania Archeologiczne》74(2)，2022 年，251 页。按 CC BY 4.0 裁切图版并转换格式。"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "pl-wilanow-c1690-jan-iii-sobieski-delia",
+  "title": "约 1690 年扬三世·索别斯基的红色德利亚披衣",
+  "date": 1690,
+  "yearRange": [1684, 1696],
+  "when": "约 1690 年（馆方定为 1683 年以后）",
+  "era": "工业革命前",
+  "country": "波兰",
+  "region": "欧洲",
+  "polandPeriod": "波兰立陶宛联邦",
+  "polandRegion": "中部",
+  "indexPlace": "波兰 · 华沙",
+  "place": "华沙维拉努夫宫是扬三世的夏季王宫，也是画作现藏地。条目按王室活动地点归入中部，画作的具体绘制地点未详。",
+  "group": ["男性", "年长者"],
+  "evidence": true,
+  "evidenceType": "人物油画 · 维拉努夫宫博物馆 Wil.1986",
+  "material": "画中可见金色纹织面料、红色面料、深棕色毛皮及深色凸面镶饰",
+  "tags": ["宫廷服饰", "德利亚", "茹潘", "毛皮披衣", "镶饰"],
+  "short": "金色纹织茹潘（żupan）外披红色德利亚（delia），深棕宽毛领盖住肩部，领口横扣镶着一排深色凸面饰件。",
+  "background": "维拉努夫宫博物馆把这幅匿名肖像放在扬三世的晚年。画中采用波兰贵族男服的层叠穿法，既能看见披衣，也保留了内层茹潘的成列扣件与斜带。",
+  "caveat": "复原依据画面可见的上半身。具体纤维、毛皮物种、饰件材质及披衣背面的剪裁无法由肖像确认，复原图的织纹和颜色随光线有所变化。",
+  "sources": [
+    ["维拉努夫宫博物馆 · 扬三世的德利亚披衣肖像，Wil.1986", "https://wilanow-palac.pl/sobiesciana/portret-jana-iii-w-delii-sobiesciana"],
+    ["维拉努夫宫博物馆 · 扬三世的夏季王宫", "https://wilanow-palac.pl/en/discover-the-royal-residence"]
+  ],
+  "reference": null
+}

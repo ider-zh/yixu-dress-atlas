@@ -1,0 +1,46 @@
+{
+  "id": "pl-gdansk-1760s-deisch-salmon-seller",
+  "title": "1762–1765 年格但斯克鲑鱼女贩的短上衣与围裙",
+  "date": 1763,
+  "yearRange": [
+    1762,
+    1765
+  ],
+  "when": "1762–1765 年（版画系列断代）",
+  "era": "工业革命前",
+  "country": "波兰",
+  "region": "欧洲",
+  "polandPeriod": "波兰立陶宛联邦",
+  "polandRegion": "北部",
+  "indexPlace": "今波兰 · 波美拉尼亚省格但斯克",
+  "place": "图绘场景为格但斯克（Gdańsk，当时德语称 Danzig）的街头。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "历史手工着色蚀刻版画，华沙大学图书馆版画室 Inw.Dz. 34，第 31 幅",
+  "tags": [
+    "城市日常",
+    "街头劳动",
+    "围裙",
+    "历史版画"
+  ],
+  "short": "取版画左侧站立的鲑鱼女贩。白色软帽外缘为深色，宽白领巾掖进胸前。旧粉色短上衣露出深灰色胸片和浅色翻袖口，橄榄褐裙前系浅围裙，脚穿浅色长袜和黑色搭扣鞋。",
+  "background": "马特乌斯·德伊施（Matthaeus Deisch）的《格但斯克街头叫卖者》系列以图像和叫卖歌记录港城小贩。鱼贩背负鱼篓，围裙与挽到前臂的袖口和她所做的买卖同时出现在画中。",
+  "caveat": "复原以这张手工着色版画的配色和衣层为据。原服纤维、胸片缝合或系结方式及衣物背面未详。人物外貌和站姿为示意。",
+  "sources": [
+    [
+      "华沙现代艺术博物馆与华沙大学图书馆版画室 · Handlarka łososiami，Inw.Dz. 34",
+      "https://oswiecenie.artmuseum.pl/pl/serie/0/buw-156"
+    ],
+    [
+      "华沙现代艺术博物馆 · 第 31 幅原始数字图",
+      "https://app.artmuseum.pl/microsites/galery/2000px/inwdz34%5B31%5D.jpg"
+    ],
+    [
+      "华沙大学图书馆 · 《格但斯克街头叫卖者》系列研究",
+      "https://buwlog.uw.edu.pl/wywolywacze-gdanscy-mattheusa-deischa-kilka-uwag-o-tym-jak-ozywic-przeszlosc-dzieki-bibliotece/"
+    ]
+  ],
+  "reference": null
+}

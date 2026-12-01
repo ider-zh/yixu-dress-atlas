@@ -1,6 +1,7 @@
 "use strict";
 
 const czechRegionsOrder = ["波希米亚", "摩拉维亚", "捷克西里西亚", "地点未详"];
+const polandRegionsOrder = ["北部", "西部", "中部", "南部", "东部", "地点未详"];
 const hungaryRegionsOrder = ["布达佩斯及中部", "多瑙河西部", "北部", "大平原", "地点未详"];
 const austriaRegionsOrder = [
   "维也纳", "下奥地利州", "上奥地利州", "萨尔茨堡州", "蒂罗尔州",
@@ -135,6 +136,16 @@ const historicalStageRanges = {
     "立宪与工业化": "公元 1849–1913 年",
     "两次世界大战时期": "公元 1914–1945 年",
     "战后与当代": "1945 年战后至今",
+  },
+  "波兰": {
+    "史前与古代": "约公元 6 世纪以前",
+    "斯拉夫定居与早期国家": "约公元 6 世纪至 1025 年",
+    "皮亚斯特与雅盖隆王朝": "约公元 1025–1569 年",
+    "波兰立陶宛联邦": "公元 1569–1795 年",
+    "瓜分时期": "公元 1795–1918 年",
+    "第二共和国与二战": "公元 1918–1945 年",
+    "战后重建与人民共和国": "公元 1945–1989 年",
+    "第三共和国": "公元 1989 年至今",
   },
   "匈牙利": {
     "史前时代": "约公元 1 世纪前",
@@ -357,6 +368,7 @@ const historicalStageRanges = {
   },
 };
 const chronologyNotes = {
+  "波兰": "按今日波兰国界和各省位置归为北部、西部、中部、南部、东部。早期考古分期因地而异。1025 年以首位波兰国王加冕为界；皮亚斯特与雅盖隆王朝阶段包含其间的安茹王室。1569 年卢布林联合和 1795 年第三次瓜分用作导航界标。1918 年恢复独立，1939–1945 年包括德国和苏联占领下的史料；战后阶段包括 1952 年国号变更前的重建，1989 年为民主转型界标。实际断代与地点性质见条目。",
   "匈牙利": "地区按照今日匈牙利国界归组。布达佩斯及中部包含佩斯州，多瑙河西部合并外多瑙地区，大平原合并南、北大平原。罗马时期含潘诺尼亚行省和同期多瑙河以东的社群。1526 年莫哈奇战役、1711 年萨特马尔和约与 1867 年奥匈妥协用作导航界标。战间期包括 1920 年《特里亚农条约》后的领土变动，战后阶段包括社会主义时期和 1989 年政治转型。各条目附史料断代和地点性质。",
   "奥地利": "条目按今日奥地利九个联邦州索引。哈尔施塔特与拉泰讷文化、晚期罗马与中世纪早期的断代因地区而异。1282 年以哈布斯堡家族获授奥地利公国为界，1526 年以费迪南取得波希米亚王位并争取匈牙利王位为界。1918–1945 年组包括第一共和国、1930 年代的威权统治、1938 年纳粹德国吞并及二战。1945 年恢复共和国，1955 年《奥地利国家条约》生效。同年的跨期史料按实际场景归组。",
   "捷克": "按今日捷克境内的历史地理位置归入波希米亚、摩拉维亚和捷克西里西亚。晚期哈尔施塔特与早期拉泰讷的分界因地而异。早期分期用于导览，罗马时代可包括境外输入品与当地考古史料，未必出自罗马行省。大摩拉维亚与早期波希米亚诸政权曾并存；1415 年以扬·胡斯遇难为导览界标。1918–1945 年组包含捷克斯洛伐克建国、战间期和二战占领期间的捷克境内史料。各条目的来源地点与实际史料年代见详情。",
@@ -384,6 +396,16 @@ const chronologyNotes = {
   "墨西哥": "前古典期至后古典期采用中部美洲考古分期，北部个案沿用当地断代。1521 年标记特诺奇蒂特兰陷落。部分时期交叠，条目保留史料原有断代。",
 };
 const chronologySources = {
+  "波兰": [
+    ["华沙国家考古博物馆 · 从石器时代到早期中世纪", "https://www.pma.pl/nowe/en/exhibitions/prahistoria.php"],
+    ["波兹南考古博物馆 · 大波兰史前与古代分期", "https://nowa.muzarp.poznan.pl/en/prehistory-of-greater-poland"],
+    ["Antiquity · 波兰早期斯拉夫遗存的断代", "https://doi.org/10.1017/S0003598X00080303"],
+    ["波兰政府 · 卢布林联合、波兰立陶宛联邦与三次瓜分", "https://www.gov.pl/attachment/f54d5abd-e8a2-43b1-a615-16f49b13378c#page=6"],
+    ["波兰国家记忆研究院 · 自瓜分时期至政治转型", "https://eng.ipn.gov.pl/en/brief-history-of-poland"],
+    ["波兰国家教育平台 · 早期国家与 1025 年加冕", "https://zpe.gov.pl/a/wprowadzenie/Dsgo8vEuL"],
+    ["波兰历史博物馆 · 1989 年政治转型与第三共和国", "https://muzhp.pl/wiedza-on-line/narodziny-lokalnej-demokracji-30-rocznica-pierwszych-wolnych-wyborow-samorzadowych-w-iii-rzeczpospolitej"],
+    ["波兰统计局 · 现今各省行政区划与地图", "https://stat.gov.pl/statystyka-regionalna/jednostki-terytorialne/podzial-administracyjny-polski"],
+  ],
   "匈牙利": [
     ["匈牙利国家博物馆 · 从史前到马扎尔人征服时期的考古展", "https://mnm.hu/en/exhibitions/border-between-east-and-west"],
     ["匈牙利国家博物馆 · 罗马潘诺尼亚与多瑙河以东地区", "https://mnm.hu/en/en/exhibitions/border-between-east-and-west/roman-age"],
@@ -551,6 +573,7 @@ const periodFields = {
   "中国": "dynasty", "日本": "japanPeriod", "韩国": "koreaPeriod",
   "奥地利": "austriaPeriod",
   "匈牙利": "hungaryPeriod",
+  "波兰": "polandPeriod",
   "印度": "indiaPeriod", "埃及": "egyptPeriod", "墨西哥": "mexicoPeriod", "丹麦": "denmarkPeriod", "瑞典": "swedenPeriod", "土耳其": "turkeyPeriod", "荷兰": "netherlandsPeriod", "伊朗": "iranPeriod", "法国": "francePeriod", "印度尼西亚": "indonesiaPeriod", "挪威": "norwayPeriod", "秘鲁": "peruPeriod", "柬埔寨": "cambodiaPeriod", "芬兰": "finlandPeriod", "新西兰": "newZealandPeriod", "希腊": "greecePeriod", "西班牙": "spainPeriod", "葡萄牙": "portugalPeriod", "比利时": "belgiumPeriod", "捷克": "czechPeriod",
 };
 

@@ -1,0 +1,41 @@
+{
+  "id": "pl-borek-bronze-age-diadem",
+  "title": "博雷克的青铜薄片头带",
+  "date": -1650,
+  "yearRange": [
+    -1801,
+    -1500
+  ],
+  "when": "约公元前 1801–1500 年（卡利什地区博物馆断代）",
+  "country": "波兰",
+  "region": "欧洲",
+  "polandPeriod": "史前与古代",
+  "polandRegion": "西部",
+  "indexPlace": "波兰 · 大波兰地区 · 博雷克",
+  "place": "出土于今大波兰地区的博雷克（Borek），现藏卡利什地区博物馆。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "头带",
+    "青铜",
+    "凸点錾纹"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物 · 卡利什地区博物馆",
+  "short": "头带以约 0.3 毫米厚的青铜薄片制成，带宽约 3.5–4.4 厘米。中央三列小凸点两旁对称排列较大的凸点，卷起的带端也饰有相近的点纹。",
+  "background": "馆方将其归入中欧青铜时代第二期的前卢萨蒂亚文化。博雷克墓地的发掘记录保留了当地青铜薄片与点纹饰件的其他资料。",
+  "caveat": "可确认的是薄片的材质、宽度、卷端与饰纹。原持有者的性别、年龄、头带在发间的固定方式和配套织物未明。图按成人前额佩戴复原，青铜的使用期色泽，以及未存衣物均为推定。",
+  "sources": [
+    [
+      "卡利什地区博物馆 · Diadem，藏品照片与说明",
+      "https://artsandculture.google.com/asset/diadem-unknown-pre-lusatian-culture/owFWzHhcSKhDCg?hl=pl"
+    ],
+    [
+      "波兹南考古博物馆《Fontes Archaeologici Posnanienses》36 · 博雷克青铜时代墓地发掘报告，图 13–15",
+      "https://www.fontes.muzarp.poznan.pl/fotki/files/files/FAP%20PDF/Fontes%2036.pdf#page=77"
+    ]
+  ],
+  "reference": null
+}
