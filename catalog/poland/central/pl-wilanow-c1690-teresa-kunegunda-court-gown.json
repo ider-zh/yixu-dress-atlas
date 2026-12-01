@@ -1,0 +1,31 @@
+{
+  "id": "pl-wilanow-c1690-teresa-kunegunda-court-gown",
+  "title": "约 1690 年特蕾莎·库内贡达的毛皮衬边宫廷礼服",
+  "date": 1690,
+  "yearRange": [1690, 1690],
+  "when": "约 1690 年（馆藏肖像）",
+  "era": "工业革命前",
+  "country": "波兰",
+  "region": "欧洲",
+  "polandPeriod": "波兰立陶宛联邦",
+  "polandRegion": "中部",
+  "indexPlace": "波兰 · 华沙",
+  "place": "与索别斯基王室在华沙维拉努夫宫的活动相关，肖像也现藏于此。画作的具体绘制地点未详。",
+  "group": ["女性", "青少年"],
+  "evidence": true,
+  "evidenceType": "双人油画肖像 · 维拉努夫宫博物馆 Wil.1152",
+  "material": "馆方辨识有白鼬毛皮衬里，画中可见浅蓝、珊瑚红及金色面料",
+  "tags": ["宫廷服饰", "礼服", "白鼬毛皮", "裙装", "肖像"],
+  "short": "原画左侧的特蕾莎身穿蓝调礼服，珊瑚红衣料从领口斜过胸前并垂向裙侧，浅色斑点皮毛覆于上臂，露出金黄袖褶和细腰带。",
+  "background": "特蕾莎生于 1676 年，画中约十四岁。她与母亲玛丽亚·卡齐米埃拉同在华盖下。这幅画与国王和儿子雅库布的肖像配对，呈现联邦王室家族的正式服饰。",
+  "caveat": "依据原画左侧人物。部分裙裾被遮挡，原有材料的纤维、打褶方式与内衣结构未明，复原仅作可见穿搭示范。",
+  "sources": [
+    ["维拉努夫宫博物馆 · 玛丽亚·卡齐米埃拉与女儿特蕾莎肖像，Wil.1152", "https://wilanow-palac.pl/sobiesciana/portret-krolowej-marii-kazimiery-sobieskiej-z-corka-teresa-kunegunda-sobiesciana"],
+    ["维拉努夫宫博物馆 · 特蕾莎·库内贡达生平", "https://wilanow-palac.pl/en/knowledge/teresa-kunegunda-sobieska"],
+    ["维拉努夫宫博物馆 · 扬三世的夏季王宫", "https://wilanow-palac.pl/en/discover-the-royal-residence"],
+    ["维基共享资源 · Wil.1152 的公有领域翻拍", "https://commons.wikimedia.org/wiki/File:Siemiginowski_Marie_Casimire_with_her_daughter.jpg"]
+  ],
+  "reference": "images/pl-wilanow-c1690-teresa-kunegunda-court-gown-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "耶日·埃莱乌特尔·希莫诺维奇-谢米吉诺夫斯基绘，维拉努夫宫博物馆 Wil.1152。维基共享资源标注为公有领域的忠实翻拍，按原比例转为 WebP，未裁切。复原参考左侧特蕾莎。"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pl-norblin-1818-jewish-innkeeper-festive-attire",
+  "title": "1817–1818 年版画中的波兰犹太女店主节庆服",
+  "date": 1818,
+  "yearRange": [1817, 1818],
+  "when": "1817–1818 年（版画出版时期）",
+  "era": "近现代",
+  "country": "波兰",
+  "region": "欧洲",
+  "polandPeriod": "瓜分时期",
+  "polandRegion": "地点未详",
+  "indexPlace": "波兰 · 地点未详",
+  "place": "图中人物的具体地点未详。描绘波兰衣着的彩色版画在法国巴黎制成和出版。",
+  "group": ["女性"],
+  "evidence": true,
+  "evidenceType": "彩色飞尘腐蚀版画 · 波兰犹太人历史博物馆 MPOLIN-M155",
+  "material": "馆方指出胸饰常用天鹅绒、锦缎或织锦；这幅版画无法确认实物纤维",
+  "tags": ["犹太服饰", "节庆服饰", "头带", "胸饰", "围裙", "版画"],
+  "short": "画中的女店主用金黄色宾德头带（binde）搭配白色饰帽；红色外衣露出胸前金色织物饰片，腰下覆白围裙，裙底透出深蓝。",
+  "background": "波兰犹太人历史博物馆把它识别为一位已婚妇女的节庆服。菲利贝尔-路易·德比库尔依据让-皮埃尔·诺尔布兰的画稿制作版画。馆方指出，胸饰可插入围裙或裙腰，兼具装饰与遮覆作用。",
+  "caveat": "图谱按版画出版年份收录。画稿何时、何地观察到图中穿着尚不清楚。配色依该馆的彩色版画版本，衣料材质、被遮住的接缝和衣背作推定处理。",
+  "sources": [
+    ["波兰犹太人历史博物馆 · 波兰犹太妇女，MPOLIN-M155", "https://kolekcje.polin.pl/en/polish-jewess"],
+    ["波兰犹太人历史博物馆 · 波兰语藏品记录与版画题记", "https://kolekcje.polin.pl/zydowka-polska-femme-juive"],
+    ["波兰犹太人历史博物馆 · 同版画图版，Maciek Jaźwiecki 摄", "https://polin.pl/en/news/2022/07/15/graphic-polish-jewess-femme-juive-usd-125"]
+  ],
+  "reference": null
+}

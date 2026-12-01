@@ -1,0 +1,53 @@
+{
+  "id": "pl-krakow-behem-tailors-client-gown",
+  "title": "《贝海姆法典》裁缝工坊中的蓝裙与白纱",
+  "date": 1505,
+  "yearRange": [
+    1505,
+    1506
+  ],
+  "when": "约 1505–1506 年（手稿及细密画断代）",
+  "country": "波兰",
+  "region": "欧洲",
+  "polandPeriod": "皮亚斯特与雅盖隆王朝",
+  "polandRegion": "南部",
+  "indexPlace": "波兰 · 小波兰省 · 克拉科夫",
+  "place": "图像来自克拉科夫（Kraków）城市行会手稿《贝海姆法典》，现藏雅盖隆图书馆，裁缝工坊一图见 250r 叶。",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "蓝裙",
+    "白袖",
+    "薄头纱",
+    "城市服饰",
+    "行会手稿"
+  ],
+  "evidence": true,
+  "evidenceType": "彩绘手稿 · 雅盖隆图书馆《贝海姆法典》BJ Rkp. 16 IV，250r 叶",
+  "short": "画面中央偏左的站立女子穿蓝色长裙，裙身贴合躯干，深色细系带穿过胸口一小段浅色衣片。浅色长袖从蓝色外层露出，薄白头纱垂至头部两侧，裙摆拖及地面。",
+  "background": "手稿保存克拉科夫市政及行会的法规。裁缝插图以裁台、剪刀、墙上布匹及工坊人物呈现行业。馆刊研究也指出，细密画借鉴当时的德意志版画，窗外的城市风景有佛兰芒绘画影响。",
+  "caveat": "手稿为画师绘制的工坊场景，女子身份和衣物实物未见记录。图尽量保留可见蓝裙、浅袖、系带与白纱，织物成分、背部裁剪及画面遮挡处为推定。",
+  "sources": [
+    [
+      "雅盖隆数字图书馆 · Kodeks Baltazara Behema，BJ Rkp. 16 IV",
+      "https://jbc.bj.uj.edu.pl/en/dlibra/publication/300330/edition/287325/kodeks-baltazara-behema-behem-baltazar-ca-1460-1508"
+    ],
+    [
+      "Wikimedia Commons · 裁缝工坊公版图",
+      "https://commons.wikimedia.org/wiki/File:Behem_Codex,_taylor%27s_workshop.JPG"
+    ],
+    [
+      "Landsknecht Sourcebook · 裁缝工坊图的叶码与断代",
+      "https://landsknechtsourcebook.org/sources"
+    ],
+    [
+      "克拉科夫城市历史博物馆馆刊 · Turdza，细密画中的行会生活",
+      "https://journals.akademicka.pl/krzysztofory/article/view/7143"
+    ]
+  ],
+  "reference": "images/pl-krakow-behem-tailors-client-gown-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《贝海姆法典》250r 叶的裁缝工坊细密画，雅盖隆图书馆藏 BJ Rkp. 16 IV，取自 Wikimedia Commons 的公版复制图。"
+}

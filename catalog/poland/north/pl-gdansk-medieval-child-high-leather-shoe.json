@@ -1,0 +1,46 @@
+{
+  "id": "pl-gdansk-medieval-child-high-leather-shoe",
+  "title": "格但斯克儿童的高帮皮鞋",
+  "date": 1400,
+  "yearRange": [
+    1301,
+    1500
+  ],
+  "when": "14–15 世纪（格但斯克考古博物馆断代）",
+  "country": "波兰",
+  "region": "欧洲",
+  "polandPeriod": "皮亚斯特与雅盖隆王朝",
+  "polandRegion": "北部",
+  "indexPlace": "波兰 · 波美拉尼亚省 · 格但斯克",
+  "place": "出土于今格但斯克（Gdańsk）坦代塔街（Tandeta）抢救性发掘现场，藏于格但斯克考古博物馆。",
+  "group": [
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "儿童鞋",
+    "高帮鞋",
+    "山羊皮",
+    "皮卷扣"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物 · 格但斯克考古博物馆 MAG/MM/GD/255/99/4/5179",
+  "short": "这只高帮左鞋的鞋底长约 160 毫米，鞋面按一片式版型裁切。鞋身原以至少五枚卷制皮扣固定，现存三枚，脚背另有一道扣合。检测识别出山羊皮鞋面和小牛皮鞋舌。",
+  "background": "格但斯克考古博物馆依据九件残存部件复合展示这只鞋。鞋身的磨损提供了实际使用的线索，馆方据尺码称其为儿童鞋。",
+  "caveat": "图依据馆方修复后的藏品呈现完好穿着状态。出土的是左鞋，右鞋依左鞋配对推定。儿童的确切年龄、性别、裤装与皮革原来的色泽未明。",
+  "sources": [
+    [
+      "波兰考古文物门户 · But dziecięcy wysoki，馆藏记录 330466",
+      "https://archeoportal.pl/zabytki/330466"
+    ],
+    [
+      "格但斯克考古博物馆 ·《W czym chodzili dawni gdańszczanie》，图录 40 页，实物照片",
+      "https://archeologia.pl/wp-content/uploads/2026/10/w_czym_chodzili_dawni_gdanszczanie.pdf#page=42"
+    ],
+    [
+      "格但斯克考古博物馆 · 同一藏品的 360° 图像",
+      "https://orbitvu.co/share/kyfCa7aezmxcBGnGRk7ExZ/5483006/360/view"
+    ]
+  ],
+  "reference": null
+}

@@ -981,3 +981,23 @@ test("Poland's chronology shows all eight periods and combines region, period an
   assert(actual.evaluate(`getItems().every(item => polandRegionsOrder.includes(item.polandRegion) &&
     historicalStageRange("波兰", item.polandPeriod))`));
 });
+
+test("Polish records populate the eight periods, five regions and all five named groups", () => {
+  const atlas = load("?view=time&country=波兰");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.polandPeriod)).size, 8);
+  assert(atlas.node("#period-rail").children.slice(1).every(button => !button.disabled));
+  for (const region of ["北部", "西部", "中部", "南部", "东部"]) {
+    atlas.node("#poland-region").onchange({target: {value: region}});
+    const filtered = atlas.evaluate("getItems()");
+    assert(filtered.length > 0, region);
+    assert(filtered.every(item => item.polandRegion === region));
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/pl-wilanow-c1690-jan-iii-sobieski-delia.webp");
+  const gown = load("?view=time&country=波兰&polandRegion=中部&period=波兰立陶宛联邦&who=青少年#pl-wilanow-c1690-teresa-kunegunda-court-gown");
+  assert.equal(gown.node("#detail").open, true);
+});

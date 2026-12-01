@@ -1,0 +1,42 @@
+{
+  "id": "pl-wolin-penannular-bronze-brooch",
+  "title": "沃林的波罗的海式青铜开环衣扣",
+  "date": 950,
+  "yearRange": [
+    901,
+    1000
+  ],
+  "when": "约公元 10 世纪（论文所述考古语境）",
+  "country": "波兰",
+  "region": "欧洲",
+  "polandPeriod": "斯拉夫定居与早期国家",
+  "polandRegion": "北部",
+  "indexPlace": "波兰 · 西波美拉尼亚省 · 沃林",
+  "place": "出土于今西波美拉尼亚省沃林（Wolin）。研究把它放在沃林港与波罗的海其他港口的往来背景下讨论。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "开环衣扣",
+    "青铜",
+    "冲錾饰纹",
+    "波罗的海贸易"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土实物照片 · 《Przegląd Archeologiczny》70，图 8d",
+  "short": "青铜扣身近圆，开口两头各有一个小方形端头，带轴的长针横越扣环。表面的细小冲錾纹是沃林同组金属饰件的特征之一。",
+  "background": "穆辛与斯塔尼斯瓦夫斯基比较沃林和旧拉多加的 10 世纪物质文化时，把这类开环衣扣与金属饰件列为波罗的海沿岸往来的一组证据。沃林当时是南波罗的海沿岸的手工业和贸易节点。",
+  "caveat": "论文提供了相关加工风格和交流网络的年代语境，没有给出图 8d 单件明确的地层年。图中的年长男性、衣扣位置、披衣与港边场景为穿搭示意，衣扣未保留原佩戴者信息。",
+  "sources": [
+    [
+      "Musin、Stanisławski · Nodal centres and trans-Baltic contacts，187–188 页，图 8d 及讨论",
+      "https://rcin.org.pl/Content/238590/274873.pdf#page=13"
+    ],
+    [
+      "同刊论文 DOI · 10.23858/PA70.2022.2708",
+      "https://doi.org/10.23858/PA70.2022.2708"
+    ]
+  ],
+  "reference": null
+}
