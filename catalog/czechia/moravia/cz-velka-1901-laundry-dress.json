@@ -1,0 +1,26 @@
+{
+  "id": "cz-velka-1901-laundry-dress",
+  "title": "霍尔尼亚茨科溪边女孩的白衫与提起的裙摆",
+  "date": 1901,
+  "yearRange": [1901, 1902],
+  "when": "20 世纪初，已于公元 1902 年展出",
+  "era": "近现代",
+  "country": "捷克",
+  "region": "欧洲",
+  "czechPeriod": "哈布斯堡王朝",
+  "czechRegion": "摩拉维亚",
+  "indexPlace": "捷克 · 韦利奇卡河畔韦尔卡",
+  "place": "今摩拉维亚韦利奇卡河畔韦尔卡（Velká nad Veličkou，画题所指服饰产地或穿用地区），画中溪流的位置未详",
+  "group": ["女性", "儿童"],
+  "evidence": true,
+  "evidenceType": "同时代油画",
+  "tags": ["历史图画", "传统服饰", "考古与馆藏证据"],
+  "short": "女孩赤脚站在溪边，穿蓬袖白衫，将深色裙摆提到膝下，露出浅色内裙。一只手拎着红棕色的待洗织物。",
+  "background": "画家约扎·乌普尔卡以摩拉维亚霍尔尼亚茨科地方服装入画。作品背面的展览标签记录了它于 1902 年在布拉格展出。",
+  "caveat": "馆方将作品定为 20 世纪初、1902 年展前，1902 年仅作为导航区间的上限。衣服轮廓和配色来自画面，纤维、缝线、发式与内衣结构据画意推定。",
+  "sources": [
+    ["西里西亚博物馆 · 约扎·乌普尔卡《穿韦尔卡地方服装的女孩》U 1973 A", "https://www.esbirky.cz/predmet/divka-ve-veleckem-kroji-14082188"],
+    ["捷克国家民俗文化研究所 · 霍尔尼亚茨科地方服饰传承", "https://www.nulk.cz/nositele-tradice/"]
+  ],
+  "reference": null
+}

@@ -1,0 +1,25 @@
+{
+  "id": "cz-tesin-1890s-silver-chain-belt",
+  "title": "捷克捷欣女子节庆服的银链腰带",
+  "date": 1895,
+  "yearRange": [1890, 1899],
+  "when": "公元 1890–1899 年（馆方断代）",
+  "era": "近现代",
+  "country": "捷克",
+  "region": "欧洲",
+  "czechPeriod": "哈布斯堡王朝",
+  "czechRegion": "捷克西里西亚",
+  "indexPlace": "捷克 · 捷克捷欣",
+  "place": "今捷克西里西亚捷克捷欣（Český Těšín，馆藏注明的关联地）",
+  "group": ["女性"],
+  "evidence": true,
+  "evidenceType": "传世服饰配件",
+  "tags": ["传统服饰", "考古与馆藏证据"],
+  "short": "十一股细银链横向连接花形镂空饰片，较长的链子垂在下缘，组成数道弧形链环。",
+  "background": "切申及亚布隆科夫一带的女性会在重要节日和婚礼佩戴这类银带。国家博物馆的馆藏包括铸造和花丝两类腰带，捷克捷欣这件可见数块圆花饰片及多股链条。",
+  "caveat": "馆方记录确认银带及其结构。图中衬衣、背心、头巾、裙装和鞋为复原搭配，饰片与链条的具体比例以原藏品为准。",
+  "sources": [
+    ["捷克国家博物馆 · 切申和亚布隆科夫的金属腰带 H4-26241", "https://muzeum3000.nm.cz/clanek/kovove-pasy-ze-slezska-oblast-tesinska-a-jablunkovska"]
+  ],
+  "reference": null
+}

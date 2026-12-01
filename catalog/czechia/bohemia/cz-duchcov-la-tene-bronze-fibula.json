@@ -1,0 +1,44 @@
+{
+  "id": "cz-duchcov-la-tene-bronze-fibula",
+  "title": "杜赫措夫的拉坦式青铜衣针",
+  "date": -350,
+  "yearRange": [
+    -600,
+    -200
+  ],
+  "when": "馆方断代为公元前 600–200 年，归入早期拉坦文化；当地同类实物可参照约公元前 4 世纪",
+  "era": "工业革命前",
+  "country": "捷克",
+  "region": "欧洲",
+  "czechPeriod": "凯尔特与罗马时代",
+  "czechRegion": "波希米亚",
+  "indexPlace": "捷克 · 波希米亚 · 杜赫措夫",
+  "place": "斯珀洛克博物馆将藏品来源登记为今波希米亚西北部杜赫措夫（Duchcov，旧称 Dux）。",
+  "group": [
+    "未限定"
+  ],
+  "evidenceType": "馆藏青铜衣针 · 伊利诺伊大学斯珀洛克博物馆 1922.07.0023",
+  "evidence": true,
+  "tags": [
+    "披衣",
+    "衣针",
+    "青铜",
+    "考古与馆藏证据"
+  ],
+  "material": "青铜；馆方登记为锻造",
+  "short": "馆藏衣针长 5.8 厘米，有隆起的弓身。图中示范它如何作为衣物扣件，将披衣固定在肩部。",
+  "background": "杜赫措夫同地名窖藏含有大量早期拉坦式青铜衣针，考古学家以之研究公元前 4 世纪波希米亚与中欧各地的联系。",
+  "caveat": "本件沿用馆方的宽断代，当地同类窖藏只作时代背景。馆方未给出具体出土单位或原穿着者，不能确认本件属于该窖藏。披衣的布料、颜色和别针具体位置是示范性推定。",
+  "sources": [
+    [
+      "伊利诺伊大学斯珀洛克博物馆 · Fibula，1922.07.0023",
+      "https://www.spurlock.illinois.edu/collections/search-collection/details.php?a=1922.07.0023"
+    ],
+    [
+      "Journal of Archaeological Science · 杜赫措夫窖藏及其公元前 4 世纪考古背景",
+      "https://www.sciencedirect.com/science/article/pii/S030544032030234X"
+    ]
+  ],
+  "reference": null,
+  "caption": "原始资料和图版见下列出处。"
+}

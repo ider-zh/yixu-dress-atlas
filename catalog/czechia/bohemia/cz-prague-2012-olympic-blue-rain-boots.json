@@ -1,0 +1,42 @@
+{
+  "id": "cz-prague-2012-olympic-blue-rain-boots",
+  "title": "2012 年捷克奥运代表团开幕式男装与蓝雨靴",
+  "date": 2012,
+  "yearRange": [
+    2012,
+    2012
+  ],
+  "when": "2012 年 6 月 28 日（布拉格发布）",
+  "country": "捷克",
+  "region": "欧洲",
+  "indexPlace": "捷克 · 布拉格",
+  "place": "捷克奥运代表团服饰在布拉格的国家美术馆发布，供伦敦奥运会开幕式入场穿着。",
+  "group": [
+    "男性",
+    "运动员"
+  ],
+  "czechPeriod": "捷克共和国",
+  "czechRegion": "波希米亚",
+  "era": "近现代",
+  "tags": [
+    "奥运代表团",
+    "仪式服装",
+    "雨靴"
+  ],
+  "evidence": true,
+  "evidenceType": "发布会照片与官方报道",
+  "short": "发布会合影中的男子款以深色夹克搭配白色帽衫和及膝白短裤，亮蓝橡胶雨靴带抽象线条，雨伞也是入场套装的一部分。",
+  "background": "捷克羽毛球运动员彼得·考卡尔（Petr Koukal）参与了布拉格发布会的男装展示。捷克奥运代表团称整体设计取材于画家弗朗季谢克·库普卡的《双色赋格》，雨靴和雨伞也呼应了伦敦多雨的印象。",
+  "caveat": "复原依据布拉格发布会记录，以匿名人物展示男子款。曲线图案作简化，省略品牌与会徽标识。",
+  "sources": [
+    [
+      "捷克电视台体育部 · 布拉格发布现场照片及考卡尔访谈",
+      "https://sport.ceskatelevize.cz/clanek/olympijske-hry/londyn-2012/holinky-a-paraple-sportovci-predstavili-odev-pro-londyn-150026"
+    ],
+    [
+      "捷克奥运代表团 · 开幕式套装发布和设计说明",
+      "https://www.olympijskytym.cz/article/pri-slavnostnim-zahajeni-oh-muze-klidne-prset"
+    ]
+  ],
+  "reference": null
+}

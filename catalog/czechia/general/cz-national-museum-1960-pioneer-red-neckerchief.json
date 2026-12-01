@@ -1,0 +1,43 @@
+{
+  "id": "cz-national-museum-1960-pioneer-red-neckerchief",
+  "title": "20 世纪 50 至 60 年代的捷克斯洛伐克少年先锋队红领巾",
+  "date": 1960,
+  "yearRange": [
+    1950,
+    1969
+  ],
+  "when": "20 世纪 50 至 60 年代（馆方断代）",
+  "country": "捷克",
+  "region": "欧洲",
+  "indexPlace": "捷克 · 地点未详",
+  "place": "馆方将实物来源列于今天的捷克境内，具体城镇和穿用地点未详。",
+  "group": [
+    "儿童",
+    "青少年"
+  ],
+  "czechPeriod": "战后捷克斯洛伐克",
+  "czechRegion": "地点未详",
+  "era": "近现代",
+  "material": "平纹布（领巾）",
+  "tags": [
+    "组织服饰",
+    "领巾",
+    "学校生活"
+  ],
+  "evidence": true,
+  "evidenceType": "传世服饰配件",
+  "short": "捷克国家博物馆保存的实物是一条素红色三角领巾，边缘有缝线。图中以约 1960 年常见的白衬衫与深色长裤展示系戴方式。",
+  "background": "捷克斯洛伐克的少年先锋组织于 1949 年成立，成员为 15 岁以下儿童，与学校关系紧密。红领巾是组织成员的识别标志，制服规格及配件后来随组织调整而变化。",
+  "caveat": "馆藏为单独一条领巾，原穿者和使用场合未详。白衬衫与深裤有同期服制记载，领巾结法、鞋款及人物为展示推定，图中略去服制资料另有记载的徽记。",
+  "sources": [
+    [
+      "捷克国家博物馆 · 先锋队领巾 H8-12493",
+      "https://www.esbirky.cz/predmet/atek-pionyrsky-6347769"
+    ],
+    [
+      "国际制服徽章百科 · 捷克斯洛伐克先锋组织服制沿革",
+      "https://www.uniforminsignia.net/en/publications/pionyrska-organizace-v-ceskoslovensku-vyvoj-kroju-a-insignii/"
+    ]
+  ],
+  "reference": null
+}

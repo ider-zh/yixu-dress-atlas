@@ -806,3 +806,23 @@ test("Czech chronology remains visible before records arrive and supports region
   assert(actual.evaluate(`getItems().every(item =>
     czechRegionsOrder.includes(item.czechRegion) && historicalStageRange("捷克", item.czechPeriod))`));
 });
+
+test("Czechia's catalog fills its nine periods, has region and generation coverage, and links artwork", () => {
+  const atlas = load("?view=time&country=捷克");
+  const records = atlas.evaluate("getItems()");
+  assert(records.length >= 10);
+  assert.equal(new Set(records.map(item => item.czechPeriod)).size, 9);
+  assert.equal(atlas.node("#period-rail").children[0].children[0].src,
+    "assets/worn/cz-bohemia-1643-hollar-peasant-fur-trimmed-cloak.webp");
+  for (const region of ["波希米亚", "摩拉维亚", "捷克西里西亚"]) {
+    atlas.node("#czech-region").onchange({target: {value: region}});
+    assert(atlas.evaluate("getItems().length > 0"));
+    assert(atlas.evaluate("getItems().every(item => item.czechRegion === " + JSON.stringify(region) + ")"));
+  }
+  for (const group of ["女性", "男性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  const cloak = load("?view=time&country=捷克&czechRegion=波希米亚&period=哈布斯堡王朝#cz-bohemia-1643-hollar-peasant-fur-trimmed-cloak");
+  assert(cloak.evaluate("getItems().some(item => item.id === 'cz-bohemia-1643-hollar-peasant-fur-trimmed-cloak')"));
+  assert.equal(cloak.node("#detail").open, true);
+});
