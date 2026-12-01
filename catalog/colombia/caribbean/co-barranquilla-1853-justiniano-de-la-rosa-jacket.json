@@ -1,0 +1,47 @@
+{
+  "id": "co-barranquilla-1853-justiniano-de-la-rosa-jacket",
+  "title": "1853 年巴兰基亚十一岁男孩的深色外套与领巾",
+  "date": 1853,
+  "yearRange": [
+    1853,
+    1853
+  ],
+  "when": "1853 年 5 月（原画题记）",
+  "era": "近现代",
+  "country": "哥伦比亚",
+  "region": "南美洲",
+  "colombiaPeriod": "十九世纪共和国",
+  "colombiaRegion": "加勒比地区",
+  "indexPlace": "哥伦比亚 · 大西洋省巴兰基亚",
+  "place": "画像题记指巴兰基亚，今属大西洋省，位于马格达莱纳河下游的加勒比沿岸。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "evidence": true,
+  "evidenceType": "板纸油画 · 库珀·休伊特史密森尼设计博物馆 1917-4-713",
+  "material": "可见白色衬衫、米色领巾与深色外套，具体纤维未知。",
+  "tags": [
+    "男童",
+    "童装",
+    "外套",
+    "领巾",
+    "板纸油画"
+  ],
+  "short": "胡斯蒂尼亚诺·德拉罗萨穿深色翻领外套，内搭高尖领浅色衬衫，领口系米色领巾，衬衫前襟可见细竖褶。",
+  "background": "美国画家弗雷德里克·埃德温·丘奇记录了 1853 年南美旅行中遇到的人和景物。这幅肖像的题记写明穿者姓名和十一岁的年龄。",
+  "caveat": "肖像只画到躯干。复原以深灰黑和暖白呈现可见衣物，未补绘裤装、鞋履与背面结构。画面无法判断所穿衣物的制作地与使用场合。",
+  "sources": [
+    [
+      "库珀·休伊特史密森尼设计博物馆 · 巴兰基亚男孩肖像，1917-4-713",
+      "https://collection.cooperhewitt.org/objects/18200977"
+    ],
+    [
+      "维基共享资源 · 博物馆数字图版与题记，公有领域",
+      "https://commons.wikimedia.org/wiki/File:Drawing,_Colombia,_Barranquilla,_portrait_of_boy,_May_1853_(CH_18200977).jpg"
+    ]
+  ],
+  "reference": "images/co-barranquilla-1853-justiniano-de-la-rosa-jacket-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "弗雷德里克·埃德温·丘奇绘，《巴兰基亚男孩肖像》，库珀·休伊特史密森尼设计博物馆 1917-4-713，路易斯·P. 丘奇赠。维基共享资源标注为公有领域，图版按原比例转制为 WebP，未裁切。"
+}

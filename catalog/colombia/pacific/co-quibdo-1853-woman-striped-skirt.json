@@ -1,0 +1,54 @@
+{
+  "id": "co-quibdo-1853-woman-striped-skirt",
+  "title": "1853 年基布多广场女子的浅黄披巾与蓝白格纹裙",
+  "date": 1853,
+  "yearRange": [
+    1853,
+    1853
+  ],
+  "when": "1853 年（国家图书馆藏水彩）",
+  "era": "近现代",
+  "country": "哥伦比亚",
+  "region": "南美洲",
+  "colombiaPeriod": "十九世纪共和国",
+  "colombiaRegion": "太平洋地区",
+  "indexPlace": "哥伦比亚 · 乔科省基布多",
+  "place": "水彩描绘今乔科省基布多的广场。乔科位于哥伦比亚西部，基布多在阿特拉托河畔。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "风俗水彩 · 哥伦比亚国家图书馆，地理调查委员会 3002",
+  "material": "画中为浅黄披巾、浅色上衣与蓝白格纹裙，纤维未详。",
+  "tags": [
+    "非裔哥伦比亚社群",
+    "披巾",
+    "格纹裙",
+    "广场",
+    "地理调查委员会"
+  ],
+  "short": "原画左侧成年女子披淡黄披巾，上衣领缘为浅色，蓝白裙竖纹明显，叠有浅横线，裙摆停在踝部上方，露出赤足。",
+  "background": "曼努埃尔·马里亚·帕斯随新格拉纳达地理调查委员会记录乔科省。画中有三人，复原选择牵着女孩的左侧非裔女子，呈现基布多广场场景中的一套日常衣着。",
+  "caveat": "穿者姓名与职业未详。画幅较小，复原中的裙料纹理与衣料接缝属推定。水彩反映调查者的观察与构图选择。",
+  "sources": [
+    [
+      "波哥大数字图书馆 · 哥伦比亚国家图书馆《乔科省基布多广场》",
+      "https://www.bibliotecadigitaldebogota.gov.co/resources/2124065/"
+    ],
+    [
+      "哥伦比亚人类学与历史研究所 · 《十九世纪下半叶哥伦比亚被种族化的底层形象》，图 20",
+      "https://estimulos.icanh.gov.co/wp-content/uploads/2024/09/1.-Imagen-Subalterno-.pdf#page=29"
+    ],
+    [
+      "哥伦比亚共和国银行《文化与书目通报》 · 原画图版及人物评论",
+      "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/20881/21279/41805#page=11"
+    ],
+    [
+      "维基共享资源 · 地理调查委员会原画数字图版，公有领域",
+      "https://commons.wikimedia.org/wiki/File:Manuel_Mar%C3%ADa_Paz_(watercolor_9058,_1853_CE).png"
+    ]
+  ],
+  "reference": "images/co-quibdo-1853-woman-striped-skirt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "曼努埃尔·马里亚·帕斯绘，《乔科省基布多广场》，1853 年，哥伦比亚国家图书馆藏。维基共享资源图版标注为公有领域，按原比例转为 WebP，未裁切；复原参考左侧牵着女孩的女子。"
+}

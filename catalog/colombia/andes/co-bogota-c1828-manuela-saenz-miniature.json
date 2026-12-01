@@ -1,0 +1,50 @@
+{
+  "id": "co-bogota-c1828-manuela-saenz-miniature",
+  "title": "约 1828 年曼努埃拉·萨恩斯的浅色礼服与斜戴头饰",
+  "date": 1828,
+  "yearRange": [
+    1827,
+    1829
+  ],
+  "when": "约 1828 年（微型肖像断代）",
+  "era": "近现代",
+  "country": "哥伦比亚",
+  "region": "南美洲",
+  "colombiaPeriod": "独立与共和国建立",
+  "colombiaRegion": "安第斯地区",
+  "indexPlace": "哥伦比亚 · 波哥大",
+  "place": "萨恩斯于 1828 年在波哥大参与哥伦比亚共和国的政治活动，肖像现藏当地独立博物馆。肖像绘制地点未详。",
+  "group": [
+    "女性"
+  ],
+  "evidence": true,
+  "evidenceType": "象牙微型肖像 · 独立博物馆—花瓶之家",
+  "material": "画像可见浅色织物、蓝棕头饰与深色腕带，衣料纤维不详。",
+  "tags": [
+    "礼服",
+    "高腰裙",
+    "泡袖",
+    "头饰",
+    "独立运动"
+  ],
+  "short": "约瑟·玛丽亚·埃斯皮诺萨笔下，萨恩斯身穿宽领、短泡袖的浅色礼服，胸下收腰，头顶斜戴蓝面棕边的有棱头饰。",
+  "background": "出生于基多的萨恩斯参与南美独立运动，并在 1828 年波哥大的九月密谋事件中救助玻利瓦尔。此处用她本人的同期肖像呈现新共和国早期的女性礼装。",
+  "caveat": "依据馆藏坐姿半身像，仅复原画中可见段落。织物成分、头饰的支撑结构与裙全长无法由肖像确认。椅背上的红白织物未列入穿搭。",
+  "sources": [
+    [
+      "哥伦比亚国家博物馆 · 独立两百周年展《辫子、裙装与火炮》",
+      "https://www.museonacional.gov.co/sitio/site_bicentenario_ico/pdfs/esp/05_trenzas_faldas_y_canones.pdf#page=1"
+    ],
+    [
+      "《Almanack》 · 独立时期图像研究，图 13 原画图版",
+      "https://new.scielo.br/j/alm/a/PJnft8HXwSDxf3x5rZYXXdK/?lang=es"
+    ],
+    [
+      "《Almanack》论文开放许可 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/co-bogota-c1828-manuela-saenz-miniature-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "约瑟·玛丽亚·埃斯皮诺萨绘，《曼努埃莉塔·萨恩斯像》，独立博物馆—花瓶之家藏。图版取自 Yobenj Aucardo Chicangana Bayona 发表于《Almanack》的论文图 13（2021 年，CC BY 4.0，https://creativecommons.org/licenses/by/4.0/），按图版原比例转为 WebP，未另行裁切。"
+}
