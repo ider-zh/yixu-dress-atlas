@@ -2486,3 +2486,27 @@ test("Ecuador connects nine periods, regional and age filters, and detail links"
   assert.equal(youth.node("#ecuador-region-filter").hidden, true);
   assert.equal(youth.writtenUrl().searchParams.has("ecuadorRegion"), false);
 });
+
+test("Slovenia exposes nine periods and links its region and age filters to evidence", () => {
+  const atlas = load("?view=time&country=斯洛文尼亚");
+  assert.equal(atlas.node("#heading").textContent, "斯洛文尼亚服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 9);
+  assert(stages.every(stage => !stage.disabled));
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.sloveniaRegion)).size, 10);
+  for (const group of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const filtered = load("?" + new URLSearchParams({
+    view: "time", country: "斯洛文尼亚", sloveniaRegion: "滨海地区、伊斯特拉与索查河谷",
+    period: "社会主义南斯拉夫时期", who: "青少年",
+  }) + "#si-soca-girls-dress");
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#slovenia-region").value, "滨海地区、伊斯特拉与索查河谷");
+  assert.deepEqual(Array.from(filtered.evaluate("getItems()"), item => item.id), ["si-soca-girls-dress"]);
+  filtered.evaluate('setCountry("厄瓜多尔")');
+  assert.equal(filtered.node("#slovenia-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("sloveniaRegion"), false);
+});

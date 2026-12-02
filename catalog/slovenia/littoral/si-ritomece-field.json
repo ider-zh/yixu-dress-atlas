@@ -1,0 +1,44 @@
+{
+  "id": "si-ritomece-field",
+  "title": "里托梅切七十六岁田间着装的头布与外层",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "社会主义南斯拉夫时期",
+  "sloveniaRegion": "滨海地区、伊斯特拉与索查河谷",
+  "date": 1955,
+  "yearRange": [
+    1955,
+    1955
+  ],
+  "when": "1955 年（拍摄）",
+  "indexPlace": "斯洛文尼亚 · 里托梅切，拍摄地",
+  "place": "范齐·沙尔夫为民族志馆留下里托梅切的玛丽娅·利波韦茨画面，题识为七十六岁、田间着装。",
+  "group": [
+    "女性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志劳动着装摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志劳动着装摄影",
+  "material": "深头覆、长袖和深裙；纤维未详",
+  "short": "站姿人物头部被布包覆，袖、腰和近脚长裙形成连续暗色层。",
+  "background": "当时档案区分她的田间衣服与节庆服。衣物是具姓名的长者个案。",
+  "caveat": "原照为黑白，复原限于衣层和可见束系，纤维未录。",
+  "sources": [
+    [
+      "图像档案 · Fanči Šarf／SEM F0000012377",
+      "https://commons.wikimedia.org/wiki/File:Marija_Lipovec%2C_76_let_%28pri_Polezovih%29%2C_oble%C4%8Dena_za_na_polje%2C_Ritome%C4%8De_1955.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-ritomece-field-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Fanči Šarf／SEM F0000012377 · 公共领域 · 缩放、转码"
+}

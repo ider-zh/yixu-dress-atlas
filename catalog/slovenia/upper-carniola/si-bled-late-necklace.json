@@ -1,0 +1,36 @@
+{
+  "id": "si-bled-late-necklace",
+  "title": "布莱德普里斯塔瓦琥珀与玻璃串饰",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "罗马统治与晚期古代",
+  "sloveniaRegion": "上卡尼奥拉与阿尔卑斯山区",
+  "date": 550,
+  "yearRange": [
+    500,
+    599
+  ],
+  "when": "公元 6 世纪（馆藏断代）",
+  "indexPlace": "斯洛文尼亚 · 布莱德普里斯塔瓦，出土墓地",
+  "place": "斯洛文尼亚国家博物馆第 S 514 号，布莱德普里斯塔瓦墓地第 252 号墓。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古服饰附件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古服饰附件",
+  "material": "琥珀、玻璃，长约 51 厘米",
+  "short": "串饰呈不规则深浅珠列，不同材质、颜色和珠径相间。",
+  "background": "馆方将其放在六世纪本地罗马化人群的饰品脉络下。此条不以装饰推断个人族属。",
+  "caveat": "年代跨站内导览分界，采用区间中段。照片组合中相邻金属环另属其他器件。",
+  "sources": [
+    [
+      "斯洛文尼亚国家博物馆 · S 514",
+      "https://www.nms.si/en/collections/online-collections/archaeological-collection/11844-Jewellery-of-the-indigenous-Roman-population"
+    ]
+  ],
+  "reference": null
+}

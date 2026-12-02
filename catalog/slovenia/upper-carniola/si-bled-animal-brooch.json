@@ -1,0 +1,36 @@
+{
+  "id": "si-bled-animal-brooch",
+  "title": "布莱德动物纹胸针的圆缘与珐琅面",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "中世纪早期与边区公国",
+  "sloveniaRegion": "上卡尼奥拉与阿尔卑斯山区",
+  "date": 962,
+  "yearRange": [
+    900,
+    1025
+  ],
+  "when": "10 世纪至 11 世纪初（馆藏断代）",
+  "indexPlace": "斯洛文尼亚 · 布莱德普里斯塔瓦，出土墓地",
+  "place": "普里斯塔瓦墓地第 83 号墓，国家博物馆藏品 S 174。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古服饰附件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古服饰附件",
+  "material": "青铜、珐琅",
+  "short": "圆沿有一圈细纹，中央图形可辨四足动物，珐琅表面残缺。",
+  "background": "馆藏图像保存另一种圆扣面构成，可和本地早期镀金铜扣并列。",
+  "caveat": "只示现存饰件，以不完整的色面表现。动物种类、配套衣物与主人未录。",
+  "sources": [
+    [
+      "斯洛文尼亚国家博物馆 · S 174",
+      "https://www.nms.si/si/zbirke/digitalne-zbirke/arheologija/srednji-vek/12323-okrasne-zaponke"
+    ]
+  ],
+  "reference": null
+}

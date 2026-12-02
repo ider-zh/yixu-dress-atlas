@@ -1,0 +1,43 @@
+{
+  "id": "si-bistrica-postcard-man",
+  "title": "斯洛文尼亚比斯特里察明信片男子的高筒帽与深短衣",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "两次大战之间与战时",
+  "sloveniaRegion": "下施蒂里亚与德拉瓦河谷",
+  "date": 1930,
+  "yearRange": [
+    1930,
+    1930
+  ],
+  "when": "1930 年（明信片纪年）",
+  "indexPlace": "斯洛文尼亚 · 斯洛文尼亚比斯特里察，明信片题识",
+  "place": "明信片写为斯洛文尼亚比斯特里察的传统服饰。取右侧站姿男子。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰摄影或印刷图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰摄影或印刷图像",
+  "material": "高帽、深短衣、花纹内层及深长靴；纤维未详",
+  "short": "明信片右侧高帽近圆筒形，深短衣的缘较浅，长靴包到小腿高处。",
+  "background": "灰调版式来自公共图档留存的旅游印刷品，收录为 1930 年的地方服饰表现。",
+  "caveat": "摄影或作图的准确地点未录，服装颜色和原材料无法从灰度图确定。",
+  "sources": [
+    [
+      "图像档案 · 斯洛文尼亚数字图书馆 · QXQIHNBQ",
+      "https://commons.wikimedia.org/wiki/File:Postcard_of_traditional_clothing_of_Slovenska_Bistrica_1930.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-bistrica-postcard-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "斯洛文尼亚数字图书馆 · QXQIHNBQ · 公共领域 · 缩放、转码"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "si-bled-gold",
+  "title": "布莱德湖岸两件青铜时代金饰片的孔边与冲点",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "史前与铁器时代",
+  "sloveniaRegion": "上卡尼奥拉与阿尔卑斯山区",
+  "date": -1201,
+  "yearRange": [
+    -1300,
+    -1101
+  ],
+  "when": "公元前 13 或 12 世纪（馆藏断代）",
+  "indexPlace": "斯洛文尼亚 · 布莱德湖岸，出土地",
+  "place": "国家博物馆把两件金饰片著录为布莱德湖滨埋藏的遗物。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古服饰附件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古服饰附件",
+  "material": "金质薄片",
+  "short": "两片略弯，边缘分布小孔，片面有成排冲点和浅纹。",
+  "background": "馆方认为可能缀在织物上，头部装饰是可能用法之一。",
+  "caveat": "主图仅呈现现存薄片。孔边支持可能的缀缝，但不能判定整件原服装位置。",
+  "sources": [
+    [
+      "斯洛文尼亚国家博物馆 · 两件金饰片",
+      "https://www.nms.si/en/collections/highlights/417-Two-appliques"
+    ]
+  ],
+  "reference": null
+}

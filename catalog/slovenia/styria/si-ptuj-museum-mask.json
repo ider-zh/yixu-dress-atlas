@@ -1,0 +1,46 @@
+{
+  "id": "si-ptuj-museum-mask",
+  "title": "普图伊城堡库伦特面具的长暗吻部与红缘眼孔",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "独立与当代传承",
+  "sloveniaRegion": "下施蒂里亚与德拉瓦河谷",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年（拍摄）",
+  "indexPlace": "斯洛文尼亚 · 普图伊，博物馆收藏地",
+  "place": "照片展示普图伊城堡博物馆的 Korant 面具。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代馆藏服饰摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "当代馆藏服饰摄影",
+  "material": "浅毛、深色面具与红色眼饰；具体材质未录",
+  "short": "展品侧向露出伸长的暗鼻吻部，眼缘红，周边覆有浅长毛。",
+  "background": "结构图像可和游行者的成套衣物对照。按有纪年的博物馆展品照归档。",
+  "caveat": "制作年份、帽顶未入镜部分及具体用料不详，主图仅呈现可见局部结构。",
+  "sources": [
+    [
+      "联合国教科文组织 · 库伦特逐户巡访传统",
+      "https://ich.unesco.org/en/RL/door-to-door-rounds-of-kurenti-01278"
+    ],
+    [
+      "图像档案 · Clemens Stockner",
+      "https://commons.wikimedia.org/wiki/File:Korant_Ptuj_02.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/si-ptuj-museum-mask-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Clemens Stockner · CC BY-SA 4.0 · 缩放、转码"
+}

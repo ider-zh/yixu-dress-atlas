@@ -1,0 +1,47 @@
+{
+  "id": "si-bergant-erberg",
+  "title": "埃尔贝格男爵肖像的金线衣边与浅领饰",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "哈布斯堡与亚得里亚诸政权",
+  "sloveniaRegion": "卢布尔雅那、利蒂亚与中部",
+  "date": 1764,
+  "yearRange": [
+    1760,
+    1769
+  ],
+  "when": "约 1760 年代（馆藏断代）",
+  "indexPlace": "斯洛文尼亚 · 卢布尔雅那，人物与画家活动关联",
+  "place": "国家美术馆收藏贝尔甘特为沃尔本克·达尼耶尔·埃尔贝格创作的肖像。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "十八世纪人物油画"
+  ],
+  "evidence": true,
+  "evidenceType": "十八世纪人物油画",
+  "material": "深色正式外衣、暖金纹边、浅颈布；纤维未详",
+  "short": "深外衣和袖端边线有密集暖金画纹，内层偏橄榄深色，领口和袖端为浅色。",
+  "background": "与安娜·玛丽亚肖像同属埃尔贝格家族样本，画面留下在正式场合使用的叠衣和袖层。",
+  "caveat": "本条采用画作可见上身及明暗，不把颜料色直接当作织物成分，也不补画画外裤型。",
+  "sources": [
+    [
+      "斯洛文尼亚国家美术馆 · NG S 6",
+      "https://www.ng-slo.si/sz-eng/NGS0006"
+    ],
+    [
+      "图像档案 · Fortunat Bergant／斯洛文尼亚国家美术馆",
+      "https://commons.wikimedia.org/wiki/File:Volbenk_Danijel_Erberg.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-bergant-erberg-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Fortunat Bergant／斯洛文尼亚国家美术馆 · 公共领域 · 缩放、转码"
+}

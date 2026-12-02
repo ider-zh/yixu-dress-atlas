@@ -149,7 +149,7 @@ const coverIds = new Map([
   ["巴拉圭", "py-poncho-2022"],
   ["阿尔巴尼亚", "al-shkoder-gold-coat"],
   ["厄瓜多尔", "ec-esmeraldas-francisco"],
-  ["斯洛文尼亚", "si-hrastovlje-queen"],
+  ["斯洛文尼亚", "si-hrastovlje-merchant"],
   ["埃塞俄比亚", "ethiopia-terunesh-blue-kabba"],
   ["尼泊尔", "np-rara-1975-coin-necklace-and-waist-wrap"],
 ]);

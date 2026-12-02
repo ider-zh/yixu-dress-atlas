@@ -1,0 +1,51 @@
+{
+  "id": "si-hrastovlje-beggar",
+  "title": "赫拉斯托夫列画中乞者的灰褐短衣和束带",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "中世纪晚期与各地领主",
+  "sloveniaRegion": "滨海地区、伊斯特拉与索查河谷",
+  "date": 1490,
+  "yearRange": [
+    1490,
+    1490
+  ],
+  "when": "1490 年（壁画纪年）",
+  "indexPlace": "斯洛文尼亚 · 赫拉斯托夫列，作品所在地",
+  "place": "科佩尔辖区赫拉斯托夫列圣三一教堂内，卡斯塔夫的亚内兹《死亡之舞》行列中的指定人物。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "晚期哥特壁画服饰图像"
+  ],
+  "evidence": true,
+  "evidenceType": "晚期哥特壁画服饰图像",
+  "material": "据壁画可见的衣层和色块，面料未详",
+  "short": "取片段左侧有胡须的乞者。短衣色近灰褐，身前有竖向线褶，带下露深色腿衣。",
+  "background": "图像用衣长、束带和色块呈现角色；复原移除寓意性伴随形象。",
+  "caveat": "宗教行列图所画的是社会角色类型。复原只借可见衣片、帽形与色块，原染色、实际衣料及本地日常穿法未确定。",
+  "sources": [
+    [
+      "科佩尔旅游局 · 赫拉斯托夫列 1490 年壁画",
+      "https://visitkoper.si/en/sight/hrastovlje/"
+    ],
+    [
+      "斯洛文尼亚国家美术馆 · 死亡之舞的人物与顺序",
+      "https://www.ng-slo.si/si/qr/ngs1513"
+    ],
+    [
+      "图像档案 · Janez iz Kastva 壁画／Ivo Frbezar 图版",
+      "https://commons.wikimedia.org/wiki/File:Hrastovlje_-_Mrtva%C5%A1ki_ples_-_freska.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-hrastovlje-beggar-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Janez iz Kastva 壁画／Ivo Frbezar 图版 · 公共领域 · 缩放、转码"
+}

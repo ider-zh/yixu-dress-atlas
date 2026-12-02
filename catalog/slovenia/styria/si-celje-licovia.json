@@ -1,0 +1,41 @@
+{
+  "id": "si-celje-licovia",
+  "title": "采列家族墓碑中的莉科维娅宽软帽与扣披",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "罗马统治与晚期古代",
+  "sloveniaRegion": "下施蒂里亚与德拉瓦河谷",
+  "date": 100,
+  "yearRange": [
+    80,
+    125
+  ],
+  "when": "公元 1 世纪末至 2 世纪初（石刻研究）",
+  "indexPlace": "斯洛文尼亚 · 采列，发现地",
+  "place": "采列罗马时期一家人的墓碑，区域博物馆收藏。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "罗马墓碑服饰图像"
+  ],
+  "evidence": true,
+  "evidenceType": "罗马墓碑服饰图像",
+  "material": "石刻表现帽、短披和肩胸饰，真实纤维未详",
+  "short": "左侧女子的帽形包住后脑，双肩上有短披与翼形扣件，胸颈处留层叠饰纹。",
+  "background": "石刻题识记录莉科维娅·因格努娅 50 岁。她的衣形是由正面人物和铭文相互校核的个案。",
+  "caveat": "仅将石刻可读的头肩转为布面示意。佩饰金属、织物和色泽均无法由石刻确认。",
+  "sources": [
+    [
+      "石刻档案 Ubi Erat Lupa · L 80，采列一家墓碑",
+      "https://lupa.at/3616"
+    ],
+    [
+      "Ursula Rothe · 《The Toga and Roman Identity》图 6.5",
+      "https://www.bloomsbury.com/uk/toga-and-roman-identity-9781472571540/"
+    ]
+  ],
+  "reference": null
+}

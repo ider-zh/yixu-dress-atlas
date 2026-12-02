@@ -1,0 +1,43 @@
+{
+  "id": "si-labor-woman",
+  "title": "拉博尔旧式女子装的白头覆与条纹袖",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "社会主义南斯拉夫时期",
+  "sloveniaRegion": "滨海地区、伊斯特拉与索查河谷",
+  "date": 1950,
+  "yearRange": [
+    1950,
+    1950
+  ],
+  "when": "1950 年（拍摄）",
+  "indexPlace": "斯洛文尼亚 · 拉博尔，拍摄地",
+  "place": "鲍里斯·奥雷尔民族志照片的题识为拉博尔旧女装。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰摄影",
+  "material": "浅帽、浅肩层和深外衣；纤维未详",
+  "short": "人物白头覆在头顶垂叠，胸前浅布与深衣面分开，肘部可见平行条纹。",
+  "background": "1950 年田野记录拍的是展示旧式服装，年代以摄影为准。",
+  "caveat": "仅呈照片可辨的上身，原衣制作时间、纤维和具体色泽未录。",
+  "sources": [
+    [
+      "图像档案 · Boris Orel／SEM F0000004133",
+      "https://commons.wikimedia.org/wiki/File:Nekdanja_%C5%BEenska_no%C5%A1a_v_Laborju%2C_Labor_1950_%282%29.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-labor-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Boris Orel／SEM F0000004133 · 公共领域 · 缩放、转码"
+}

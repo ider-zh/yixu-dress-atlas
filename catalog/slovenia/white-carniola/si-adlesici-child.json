@@ -1,0 +1,42 @@
+{
+  "id": "si-adlesici-child",
+  "title": "阿德莱希奇合影中孩子的深帽和浅衣",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "两次大战之间与战时",
+  "sloveniaRegion": "白卡尼奥拉与科尔帕河谷",
+  "date": 1920,
+  "yearRange": [
+    1918,
+    1925
+  ],
+  "when": "约 1920 年（档案估年）",
+  "indexPlace": "斯洛文尼亚 · 阿德莱希奇，档案题识",
+  "place": "博物馆照片题为阿德莱希奇的男子与小孩。选合影中的坐姿孩子。",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰摄影或印刷图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰摄影或印刷图像",
+  "material": "深帽、浅上衣；纤维未详",
+  "short": "坐姿孩子的头帽呈深色，与肩胸浅衣分开。其他人和长衣下缘未入主图。",
+  "background": "可以和白卡尼奥拉婚礼成人衣物对读年龄与用途，合照未给孩子的姓名。",
+  "caveat": "保留照片黑白的头肩关系，原题未载性别及具体年龄；下装被遮挡。",
+  "sources": [
+    [
+      "图像档案 · 斯洛文尼亚民族志博物馆照片图版",
+      "https://commons.wikimedia.org/wiki/File:Mo%C5%A1ki_in_otrok_v_Adle%C5%A1i%C4%8Dih.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-adlesici-child-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "斯洛文尼亚民族志博物馆照片图版 · 公共领域 · 缩放、转码"
+}

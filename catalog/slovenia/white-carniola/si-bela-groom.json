@@ -1,0 +1,43 @@
+{
+  "id": "si-bela-groom",
+  "title": "白卡尼奥拉新郎的深马甲、腰带与浅前幅",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "十九世纪与帝国末期",
+  "sloveniaRegion": "白卡尼奥拉与科尔帕河谷",
+  "date": 1908,
+  "yearRange": [
+    1908,
+    1908
+  ],
+  "when": "1908 年（印本纪年）",
+  "indexPlace": "斯洛文尼亚 · 白卡尼奥拉，图版题识",
+  "place": "斯洛文尼亚国家图书馆数字图版，来源标题标明白卡尼奥拉。按图版刊行年索引。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰摄影或印刷图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰摄影或印刷图像",
+  "material": "暗低帽、马甲、宽腰带、浅衫裤及前幅；纤维未详",
+  "short": "合照右边新郎低帽有下垂带，白袖外为暗马甲，腰以下有长浅色布面。",
+  "background": "婚礼角色已有题识，人物的普通劳动服从这张照片无法判定。",
+  "caveat": "复原只据前方衣片。前幅构造及原布料因黑白照片而未录。",
+  "sources": [
+    [
+      "图像档案 · 斯洛文尼亚数字图书馆图版",
+      "https://commons.wikimedia.org/wiki/File:Belokranjski_%C5%BEenin_in_nevesta_1908.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-bela-groom-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "斯洛文尼亚数字图书馆图版 · 公共领域 · 缩放、转码"
+}

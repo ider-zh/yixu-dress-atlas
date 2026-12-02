@@ -1,0 +1,36 @@
+{
+  "id": "si-novo-glass",
+  "title": "新梅斯托墓葬深色玻璃珠串与中央波纹珠",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "史前与铁器时代",
+  "sloveniaRegion": "下卡尼奥拉与东南丘陵",
+  "date": -801,
+  "yearRange": [
+    -900,
+    -701
+  ],
+  "when": "公元前 9–8 世纪（展览断代）",
+  "indexPlace": "斯洛文尼亚 · 新梅斯托卡皮特列斯卡尼瓦，墓葬出土地",
+  "place": "下卡尼奥拉博物馆展陈第 54 号墓的玻璃珠串。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古服饰附件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古服饰附件",
+  "material": "玻璃珠",
+  "short": "大部分珠片呈深蓝黑色，中央较大的棕色珠有浅黄波线。",
+  "background": "博物馆展示明确墓号和墓地，可和北部的金饰片对读。",
+  "caveat": "主图示现存珠列，重新装串方式、佩戴者和原有搭配未录。",
+  "sources": [
+    [
+      "下卡尼奥拉博物馆 · 考古展陈第 54 号墓",
+      "https://www.dolenjskimuzej.si/en/exhibitions/the-archaeological-image-of-dolenjska/"
+    ]
+  ],
+  "reference": null
+}

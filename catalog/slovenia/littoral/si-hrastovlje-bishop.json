@@ -1,0 +1,51 @@
+{
+  "id": "si-hrastovlje-bishop",
+  "title": "赫拉斯托夫列画中主教的高冠与金色罩衣",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "中世纪晚期与各地领主",
+  "sloveniaRegion": "滨海地区、伊斯特拉与索查河谷",
+  "date": 1490,
+  "yearRange": [
+    1490,
+    1490
+  ],
+  "when": "1490 年（壁画纪年）",
+  "indexPlace": "斯洛文尼亚 · 赫拉斯托夫列，作品所在地",
+  "place": "科佩尔辖区赫拉斯托夫列圣三一教堂内，卡斯塔夫的亚内兹《死亡之舞》行列中的指定人物。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "晚期哥特壁画服饰图像"
+  ],
+  "evidence": true,
+  "evidenceType": "晚期哥特壁画服饰图像",
+  "material": "据壁画可见的衣层和色块，面料未详",
+  "short": "取图右主教：帽冠上抬并有红边，金色罩衣下露粉色长袍。",
+  "background": "壁画中另有低饱和深长衣的修士，此条只取主教礼仪服。",
+  "caveat": "宗教行列图所画的是社会角色类型。复原只借可见衣片、帽形与色块，原染色、实际衣料及本地日常穿法未确定。",
+  "sources": [
+    [
+      "科佩尔旅游局 · 赫拉斯托夫列 1490 年壁画",
+      "https://visitkoper.si/en/sight/hrastovlje/"
+    ],
+    [
+      "斯洛文尼亚国家美术馆 · 死亡之舞的人物与顺序",
+      "https://www.ng-slo.si/si/qr/ngs1513"
+    ],
+    [
+      "图像档案 · Cristina Sanvito",
+      "https://commons.wikimedia.org/wiki/File:Danza_macabra_%2848660078252%29.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "reference": "images/si-hrastovlje-bishop-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Cristina Sanvito · CC BY 2.0 · 缩放、转码"
+}

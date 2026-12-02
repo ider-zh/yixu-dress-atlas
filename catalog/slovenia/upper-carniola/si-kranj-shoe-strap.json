@@ -1,0 +1,36 @@
+{
+  "id": "si-kranj-shoe-strap",
+  "title": "克拉尼墓葬鞋带镀金银端片的交错线",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "中世纪早期与边区公国",
+  "sloveniaRegion": "上卡尼奥拉与阿尔卑斯山区",
+  "date": 580,
+  "yearRange": [
+    550,
+    599
+  ],
+  "when": "公元 6 世纪后半（馆藏断代）",
+  "indexPlace": "斯洛文尼亚 · 克拉尼莱赫，墓葬地点",
+  "place": "克拉尼 Lajh 墓地第 5 号墓，国家博物馆第 S 669 号。",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古服饰附件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古服饰附件",
+  "material": "镀金银",
+  "short": "端片正面有交错斜线装饰，长片边缘和窄端可辨。",
+  "background": "馆方将它识为女性鞋带端片。埋藏于晚期古代至中世纪分界附近，按断代中段归档。",
+  "caveat": "只呈留存端片，未复原整个皮鞋、两端连接或脚上系法。",
+  "sources": [
+    [
+      "斯洛文尼亚国家博物馆 · S 669",
+      "https://www.nms.si/si/zbirke/digitalne-zbirke/arheologija/srednji-vek/11877-Nakit-in-deli-nose"
+    ]
+  ],
+  "reference": null
+}

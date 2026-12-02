@@ -1,0 +1,51 @@
+{
+  "id": "si-vace-plain",
+  "title": "瓦切青铜桶中段坐姿人物的素披与弯顶帽",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "史前与铁器时代",
+  "sloveniaRegion": "卢布尔雅那、利蒂亚与中部",
+  "date": -476,
+  "yearRange": [
+    -500,
+    -451
+  ],
+  "when": "公元前 5 世纪前半（馆藏断代）",
+  "indexPlace": "斯洛文尼亚 · 瓦切，发现地",
+  "place": "青铜桶出自利蒂亚附近瓦切。取展开图中间一带中可辨的指定人物。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "青铜器刻纹中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "青铜器刻纹中的服饰",
+  "material": "原证据为青铜板刻纹；衣服纤维未详",
+  "short": "中段级别居首的坐姿男子戴向前弯的高帽，肩上及胸前以较少刻线表现衣层。",
+  "background": "博物馆解读辨出不同人物在宴饮图中的帽形和衣面。馆方把他识作中部图带的首位人物，所持物在复原中省略。",
+  "caveat": "展开图是青铜器的线条转录，主图只示衣形，色调为展示用；帽和衣物材质、衣长与背部看不到。",
+  "sources": [
+    [
+      "斯洛文尼亚国家博物馆 · 瓦切青铜桶",
+      "https://www.nms.si/en/collections/highlights/420-Vace-Situla"
+    ],
+    [
+      "国家博物馆 · 青铜桶图像各带与人物",
+      "https://artsandculture.google.com/asset/the-va%C4%8De-situla/MwENyQl39dmiZA?hl=en"
+    ],
+    [
+      "图像档案 · 斯洛文尼亚国家博物馆档案／展开线图",
+      "https://commons.wikimedia.org/wiki/File:Pla%C5%A1%C4%8D_va%C5%A1ke_situle.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-vace-plain-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "斯洛文尼亚国家博物馆档案／展开线图 · 公共领域 · 缩放、转码"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "si-lopar-singer",
+  "title": "洛帕尔八十五岁歌者的浅开领衫与宽深裤",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "社会主义南斯拉夫时期",
+  "sloveniaRegion": "滨海地区、伊斯特拉与索查河谷",
+  "date": 1950,
+  "yearRange": [
+    1950,
+    1950
+  ],
+  "when": "1950 年（拍摄）",
+  "indexPlace": "斯洛文尼亚 · 洛帕尔，拍摄地",
+  "place": "民族志题识为八十五岁的约热·多布里尼亚，洛帕尔的老歌演唱者。",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志人物摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志人物摄影",
+  "material": "浅开领衫、深宽裤；纤维未详",
+  "short": "坐姿老人胸前露浅色敞领，深色裤在膝上有宽松折面；近脚保留照中轮廓。",
+  "background": "为有年龄记录的男性长者衣着个案；题签没有把所着服装称为表演礼服。",
+  "caveat": "使用原像黑白层次和坐姿，略去背景，面料和更细裤带不详。",
+  "sources": [
+    [
+      "图像档案 · Boris Orel／SEM F0000004062",
+      "https://commons.wikimedia.org/wiki/File:Dobrinja_Jo%C5%BEe%2C_star_85_let%2C_pevec_starih_pesmi%2C_Lopar_1950.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-lopar-singer-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Boris Orel／SEM F0000004062 · 公共领域 · 缩放、转码"
+}

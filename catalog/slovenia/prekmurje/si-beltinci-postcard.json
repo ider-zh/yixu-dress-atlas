@@ -1,0 +1,43 @@
+{
+  "id": "si-beltinci-postcard",
+  "title": "贝尔廷齐明信片中舞者的青蓝衣裙与白泡袖",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "社会主义南斯拉夫时期",
+  "sloveniaRegion": "普雷克穆列与穆拉河平原",
+  "date": 1971,
+  "yearRange": [
+    1961,
+    1981
+  ],
+  "when": "1961–1981 年（明信片馆藏断代）",
+  "indexPlace": "斯洛文尼亚 · 贝尔廷齐，明信片题识",
+  "place": "斯洛文尼亚数字图书馆的贝尔廷齐民族服装明信片。取前景青蓝服装女性。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰摄影或印刷图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰摄影或印刷图像",
+  "material": "青蓝头巾、合体衣身和宽裙；面料未详",
+  "short": "青蓝头巾在颈旁折起，宽浅白袖衬出青蓝衣身，下方裙褶呈同色。",
+  "background": "明信片记录的是民族服饰的摄影呈现，年代按馆藏区间。",
+  "caveat": "不据此反推十九世纪贝尔廷齐衣物颜色。色调、服饰位置按图所示。",
+  "sources": [
+    [
+      "图像档案 · Jože Kološa／斯洛文尼亚数字图书馆 IMG-5EPTP5U4",
+      "https://commons.wikimedia.org/wiki/File:Postcard_of_Slovenian_national_costume_in_Beltinci_1961-81.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-beltinci-postcard-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Jože Kološa／斯洛文尼亚数字图书馆 IMG-5EPTP5U4 · 公共领域 · 缩放、转码"
+}
