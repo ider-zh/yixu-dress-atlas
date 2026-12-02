@@ -1,0 +1,36 @@
+{
+  "id": "pa-darien-engraved-nose-1699",
+  "title": "达连古纳版画上的环形鼻饰",
+  "country": "巴拿马",
+  "region": "美洲",
+  "panamaRegion": "达连与东部雨林",
+  "panamaPeriod": "西班牙殖民统治",
+  "date": 1699,
+  "yearRange": [
+    1699,
+    1699
+  ],
+  "when": "1699 年（图版出版）",
+  "indexPlace": "巴拿马 · 达连，图像所述社群",
+  "place": "史密森尼展册将图刻作为达连一带古纳社群的英国出版图像。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史版画图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画图像",
+  "material": "版画呈现环状饰件，实物材质未详",
+  "short": "局部图版可见鼻部下方的环形线条。铜版笔线同时表现面部和发丝。",
+  "background": "史密森尼《巴拿马通道》展册摘录这件 1699 年出版的图刻，原件由约翰·卡特·布朗图书馆提供。",
+  "caveat": "主图为鼻饰局部线描复原。观看地点、材质、制作者与穿戴者年龄未录。",
+  "sources": [
+    [
+      "史密森尼学会 · 《巴拿马通道》展册，1699 年版画",
+      "https://learninglab.si.edu/cabinet/file/e1bb39e2-914b-4c90-8aa6-98d33dc2ebf4/Final_Panamanian_Passages_Exhibition_Brochure.pdf#page=1"
+    ]
+  ],
+  "reference": null
+}

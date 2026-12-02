@@ -1,0 +1,42 @@
+{
+  "id": "pa-colon-schoolgirl-1906",
+  "title": "1906 年科隆学校合影中的宽帽与长下装",
+  "country": "巴拿马",
+  "region": "美洲",
+  "panamaRegion": "科隆与加勒比海岸",
+  "panamaPeriod": "共和国初期与运河建设",
+  "date": 1906,
+  "yearRange": [
+    1906,
+    1906
+  ],
+  "when": "1906 年（原书图注）",
+  "indexPlace": "巴拿马 · 科隆",
+  "place": "Robinson 的书将该团体图像定位于 1906 年科隆学校。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史学校合照"
+  ],
+  "evidence": true,
+  "evidenceType": "历史学校合照",
+  "material": "帽、浅上衣和深下装，纤维未详",
+  "short": "画面右端站立者戴带檐帽，上衣浅而领口较暗，与延至近踝的较深下装相配。",
+  "background": "合照发表于 1907 年的巴拿马回忆录。学校照片可见同场人物采用不同帽形和分层。",
+  "caveat": "取最右侧站立者。其年龄、身份和衣料颜色未获确认，保留历史灰阶。",
+  "sources": [
+    [
+      "Robinson 1907 年书中科隆学校图版",
+      "https://commons.wikimedia.org/wiki/File:Panama%3B_a_personal_record_of_forty-six_years%2C_1861-1907_%281907%29_%2814573997999%29.jpg"
+    ],
+    [
+      "参考图授权 · 公有领域标记 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/pa-colon-schoolgirl-1906-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《Panama: A Personal Record of Forty-Six Years》，1907，科隆学校图版，公有领域，转 WebP。"
+}

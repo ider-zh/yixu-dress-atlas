@@ -1,0 +1,41 @@
+{
+  "id": "pa-isthmus-orejano-1882",
+  "title": "巴拿马地峡乡民版画的卷檐帽与浅短衣",
+  "country": "巴拿马",
+  "region": "美洲",
+  "panamaRegion": "地点未详",
+  "panamaPeriod": "独立与哥伦比亚时期",
+  "date": 1882,
+  "yearRange": [
+    1882,
+    1882
+  ],
+  "when": "1882 年（图版出版）",
+  "indexPlace": "巴拿马 · 巴拿马地峡，具体地点未详",
+  "place": "木刻题名将穿者概括为地峡乡民，没有给出具名村落。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰版画",
+  "material": "图中帽、上衣和短下装，纤维未详",
+  "short": "木刻记下一顶两侧卷起的宽帽，穿者的上衣松宽，浅色下装止于膝附近。",
+  "background": "由 Alberto Urdaneta 绘、Antonio Rodríguez 刻制的 1882 年图版，以 orejano 表示巴拿马地峡乡民。",
+  "caveat": "这个人物只是版画中的地峡形象。复原省略肩披织物、持物和地景，仅保留帽、衣身和裤装。服饰原色及地点细分未录。",
+  "sources": [
+    [
+      "展览档案 · 《地峡乡民》原版及题注",
+      "https://guerrerosfragores.omeka.net/files/show/58"
+    ],
+    [
+      "巴拿马国家图书馆 · 《Lotería》1944 年复印图版",
+      "https://bdigital.binal.ac.pa/bdp/revistas/loteria/julio1944%20-1.pdf#page=13"
+    ]
+  ],
+  "reference": null
+}

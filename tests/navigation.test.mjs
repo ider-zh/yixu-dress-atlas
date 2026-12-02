@@ -2281,3 +2281,27 @@ test("Bangladesh exposes seven periods and supports regional and age filters", (
   assert.equal(child.node("#bangladesh-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("bangladeshRegion"), false);
 });
+
+test("Panama exposes seven periods and supports regional and age filters", () => {
+  const atlas = load("?view=time&country=巴拿马");
+  assert.equal(atlas.node("#heading").textContent, "巴拿马服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.panamaRegion)).size, 9);
+  for (const role of ["男性", "女性", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "巴拿马", panamaRegion: "科隆与加勒比海岸",
+    period: "共和国发展与运河主权运动", who: "儿童",
+  }) + "#pa-colon-charlene-1957");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#panama-region").value, "科隆与加勒比海岸");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["pa-colon-charlene-1957"]);
+  child.evaluate('setCountry("孟加拉国")');
+  assert.equal(child.node("#panama-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("panamaRegion"), false);
+});
