@@ -1,0 +1,43 @@
+{
+  "id": "lv-riga-market-woman",
+  "title": "里加街头中产女子的宽帽与长裙",
+  "country": "拉脱维亚",
+  "region": "欧洲",
+  "latviaRegion": "里加与道加瓦河口",
+  "latviaPeriod": "公国、波兰－立陶宛与瑞典诸辖区",
+  "date": 1785,
+  "yearRange": [
+    1769,
+    1794
+  ],
+  "when": "约 18 世纪后半（绘图估年）",
+  "indexPlace": "拉脱维亚 · 里加",
+  "place": "布罗策图版题示里加街头；第 7 号人物标为中产妇女。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰绘图"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰绘图",
+  "material": "绘图所示浅色衣料、深色帽及垂幅，纤维未详",
+  "short": "人物戴深色宽帽，浅色衣裙外有深色下垂织物，正面露出浅色围裹。",
+  "background": "布罗策在同张图记录里加街头不同职业、社会阶层及年龄的人物。",
+  "caveat": "1785 年为浏览索引。原图未给此人物的确切作画年、身份或成衣材质。",
+  "sources": [
+    [
+      "约翰·克里斯托夫·布罗策 · 里加街头人物，第 6–14 号",
+      "https://commons.wikimedia.org/wiki/File:People_in_streets_of_Riga_by_Brotze_6-14.jpg"
+    ],
+    [
+      "参考图授权 · 公有领域标记 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/lv-riga-market-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "约翰·克里斯托夫·布罗策《里加街头人物》，第 7 号在上排左起第二位。公有领域，整张图缩放转 WebP。"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lv-courland-princess-dress",
+  "title": "库尔泽梅公主克里斯蒂娜·索菲的浅色丝裙",
+  "country": "拉脱维亚",
+  "region": "欧洲",
+  "latviaRegion": "泽姆加莱与南部平原",
+  "latviaPeriod": "公国、波兰－立陶宛与瑞典诸辖区",
+  "date": 1650,
+  "yearRange": [
+    1649,
+    1650
+  ],
+  "when": "约 1650 年（墓室服装）",
+  "indexPlace": "拉脱维亚 · 叶尔加瓦，公爵墓室",
+  "place": "服装属于叶尔加瓦库尔泽梅公爵墓室展览。",
+  "group": [
+    "女性",
+    "儿童",
+    "婴幼儿"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓室服装实物"
+  ],
+  "evidence": true,
+  "evidenceType": "墓室服装实物",
+  "material": "浅色有纹丝绸，银色锦缎花边",
+  "short": "襟身与裙摆有浅色纹理及银色花边，裙身自腰部向下展开。",
+  "background": "博物馆将服装归于 Christine Sophie（1649–1650），并记录 Maruta Tālante 处理脆弱丝织物的修复工作。",
+  "caveat": "图中只依据修复后衣物。年龄来自档案记载的生卒年，条目只涉及一件贵族墓室服装。",
+  "sources": [
+    [
+      "伦达莱宫博物馆 · 库尔泽梅公爵墓室纺织品修复",
+      "https://rundale.net/en/vault/restoration-and-preservation/"
+    ]
+  ],
+  "reference": null
+}

@@ -2184,3 +2184,27 @@ test("Lithuania exposes all seven stages and combines its regional and children 
   assert.equal(child.node("#lithuania-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("lithuaniaRegion"), false);
 });
+
+test("Latvia exposes all seven periods and preserves its region and youth deep links", () => {
+  const atlas = load("?view=time&country=拉脱维亚");
+  assert.equal(atlas.node("#heading").textContent, "拉脱维亚服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.latviaRegion)).size, 6);
+  for (const role of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "拉脱维亚", latviaRegion: "拉特加莱与东部",
+    period: "俄罗斯帝国与民族复兴", who: "儿童",
+  }) + "#lv-krustpils-girl-1866");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#latvia-region").value, "拉特加莱与东部");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["lv-krustpils-girl-1866"]);
+  child.evaluate('setCountry("立陶宛")');
+  assert.equal(child.node("#latvia-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("latviaRegion"), false);
+});

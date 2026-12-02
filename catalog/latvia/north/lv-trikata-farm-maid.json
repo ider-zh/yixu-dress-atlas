@@ -1,0 +1,43 @@
+{
+  "id": "lv-trikata-farm-maid",
+  "title": "特里卡塔农家女子的宽檐帽与深色围裙",
+  "country": "拉脱维亚",
+  "region": "欧洲",
+  "latviaRegion": "维泽梅与北部",
+  "latviaPeriod": "俄罗斯帝国与民族复兴",
+  "date": 1799,
+  "yearRange": [
+    1799,
+    1799
+  ],
+  "when": "1799 年（图版标注）",
+  "indexPlace": "拉脱维亚 · 特里卡塔",
+  "place": "布罗策的题记将画中农家女子服饰归于特里卡塔。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰绘图"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰绘图",
+  "material": "绘图所见衣料与帽料，纤维未详",
+  "short": "右侧女子戴深色宽檐帽，浅袖与深色围裙形成明暗对比，下方露出较浅的裙摆。",
+  "background": "拉脱维亚大学学术图书馆保存的布罗策手稿图页并列三名当地农家女子。",
+  "caveat": "图中颜色、裙褶及帽缘为复原依据。不同人物的头饰和围裙应按各自图像观察。",
+  "sources": [
+    [
+      "拉脱维亚大学学术图书馆 · 布罗策特里卡塔服饰图页",
+      "https://commons.wikimedia.org/wiki/File:BM08165Am.jpg"
+    ],
+    [
+      "参考图授权 · 公有领域标记 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/lv-trikata-farm-maid-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "布罗策 1799 年特里卡塔图页，条目取画面最右人物。公有领域，完整图页转 WebP。"
+}

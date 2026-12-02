@@ -1,0 +1,37 @@
+{
+  "id": "lv-livonian-woman",
+  "title": "斯特劳佩研究中的利沃尼亚女子披衣与串珠",
+  "country": "拉脱维亚",
+  "region": "欧洲",
+  "latviaRegion": "维泽梅与北部",
+  "latviaPeriod": "里加建城与中世纪利沃尼亚",
+  "date": 1350,
+  "yearRange": [
+    1201,
+    1399
+  ],
+  "when": "13–14 世纪（复原所指年代）",
+  "indexPlace": "拉脱维亚 · 斯特劳佩，考古研究所述地区",
+  "place": "资料以斯特劳佩地区讨论中世纪当地人服饰。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古研究复原图"
+  ],
+  "evidence": true,
+  "evidenceType": "考古研究复原图",
+  "material": "研究所述玻璃珠与锡制蔷薇花饰，复原披衣",
+  "short": "研究刊出的复原人物披深蓝色衣料，胸前可见多串珠饰，额前为窄头带。",
+  "background": "Vija Stikāne 将现代服饰复原与中世纪材料一起讨论，记述玻璃珠与锡饰等出土线索。",
+  "caveat": "服饰的人体复原为现代诠释。图中的完整搭配、具体蓝色和穿法依复原展示，未归于单一已确认墓主。",
+  "sources": [
+    [
+      "Vija Stikāne · 《14–16 世纪的斯特劳佩》，第 39 页",
+      "https://lielstraupespils.lv/files/uploadfiles/Vija%20Stik%C4%81ne.%20Straupe%20during%20the%2014.-16th%20Century.pdf#page=39"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "lv-latgale-balvi-bridal-wreath",
+  "title": "巴尔维新娘花冠上的粉蓝饰结",
+  "country": "拉脱维亚",
+  "region": "欧洲",
+  "latviaRegion": "拉特加莱与东部",
+  "latviaPeriod": "俄罗斯帝国与民族复兴",
+  "date": 1850,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪（馆藏断代）",
+  "indexPlace": "拉脱维亚 · 巴尔维",
+  "place": "拉脱维亚民族志露天博物馆将花冠 BDM 4787 的地点著录为巴尔维。",
+  "group": [
+    "女性",
+    "新娘"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏实物",
+  "material": "带织物饰结的环状底，纤维未详",
+  "short": "不规则环圈上附有粉红、深蓝与暗绿色的饰结。若干接缝及编缠的底部可辨。",
+  "background": "博物馆将物件著录为新娘花冠。它为拉特加莱北部的婚礼头饰提供了一件有明确地点的实物。",
+  "caveat": "1850 年为时间线索引值。复原取馆藏现状，正面朝向、初制色泽和具体婚礼穿法未详。",
+  "sources": [
+    [
+      "拉脱维亚民族志露天博物馆 · 纺织品馆藏",
+      "https://www.lebm.gov.lv/lv/galerija/tekstiliju-krajums"
+    ]
+  ],
+  "reference": null
+}
