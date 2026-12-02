@@ -1,0 +1,45 @@
+{
+  "id": "mt-rabat-bulla",
+  "title": "拉巴特罗马男童像的托加与护身坠",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "罗马与拜占庭时期",
+  "maltaRegion": "姆迪纳与内陆",
+  "date": 50,
+  "yearRange": [
+    40,
+    65
+  ],
+  "when": "约公元 50 年（雕塑研究估年）",
+  "indexPlace": "马耳他 · 拉巴特，罗马宅邸出土",
+  "place": "雕像出自拉巴特的罗马宅邸，遗址位于姆迪纳城墙外。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古大理石像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古大理石像",
+  "material": "原证据为大理石；衣料未详",
+  "short": "男童像着托加，衣褶从肩胸斜过并垂落，雕刻研究另记佩有 bulla 护身坠。",
+  "background": "Lowe 将孩子与宅邸发现的罗马皇室像联系起来，推测可能是年少时的尼禄。",
+  "caveat": "雕像头部缺失，复原采用裁切并依雕像色调示意。名字、布料和服装原色未定。",
+  "sources": [
+    [
+      "Benedict Lowe · 罗马麦利特宅邸考古图版",
+      "https://d-nb.info/1376985985/34#page=9"
+    ],
+    [
+      "马耳他遗产局 · 罗马宅邸",
+      "https://heritagemalta.mt/explore/domvs-romana/"
+    ],
+    [
+      "Anthony Bonanno · 罗马时期马耳他艺术遗存",
+      "https://www.um.edu.mt/library/oar/bitstream/123456789/45407/1/The_Maltese_artistic_heritage_of_the_Roman_period_1986.pdf#page=15"
+    ]
+  ],
+  "reference": null
+}

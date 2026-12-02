@@ -1,0 +1,36 @@
+{
+  "id": "mt-xaghra-twin-skirt",
+  "title": "戈佐舍拉圆环双坐像中的纵纹裙段",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "史前时代",
+  "maltaRegion": "戈佐与科米诺",
+  "date": -3000,
+  "yearRange": [
+    -3600,
+    -2500
+  ],
+  "when": "约公元前 3600–2500 年（展览估年）",
+  "indexPlace": "马耳他 · 戈佐，舍拉圆环出土地",
+  "place": "纽约大学古代世界研究所展品标明出土于戈佐舍拉圆环，马耳他遗产局馆藏 32189。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古雕塑"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕塑",
+  "material": "原证据为石雕和残留颜料；实际衣料未详",
+  "short": "正面右侧持杯者的膝部外层密布纵向垂纹。展览记录两人的裙细节有别，裙上有黑色颜料痕迹。",
+  "background": "舍拉双坐像把戈佐岛有确定出土地的服饰轮廓和残彩补入史前图录。",
+  "caveat": "复原只取右侧人物的裙段轮廓，黑色色块按残留颜料示意。两人的性别、裙料和完整原色未定。",
+  "sources": [
+    [
+      "纽约大学古代世界研究所 · 舍拉双坐像与馆藏 32189",
+      "https://isaw.nyu.edu/exhibitions/malta/highlight-3"
+    ]
+  ],
+  "reference": null
+}

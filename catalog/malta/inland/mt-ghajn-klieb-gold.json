@@ -1,0 +1,40 @@
+{
+  "id": "mt-ghajn-klieb-gold",
+  "title": "加因克列布出土的荷鲁斯与阿努比斯金坠",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "腓尼基与布匿时期",
+  "maltaRegion": "姆迪纳与内陆",
+  "date": -460,
+  "yearRange": [
+    -700,
+    -219
+  ],
+  "when": "约公元前 700–219 年（按时期归档）",
+  "indexPlace": "马耳他 · 加因克列布，出土地",
+  "place": "马耳他国家考古博物馆将 942 号金饰的出土地记为 Għajn Klieb。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "黄金",
+  "short": "两个立像背向相接，顶部以双环连在一起，手中分别有小型器形。",
+  "background": "馆方识别两个神像为荷鲁斯和阿努比斯。小件体现马耳他腓尼基时期饰物上的埃及主题。",
+  "caveat": "馆藏条目只给时期，范围沿用本馆时间线。原系带和具体佩戴方式未录。",
+  "sources": [
+    [
+      "马耳他国家考古博物馆 · 942 号金饰",
+      "https://artsandculture.google.com/asset/horus-and-anubis-amulet/NQFkCOMTTegO8g?hl=en"
+    ],
+    [
+      "马耳他遗产局 · 国家考古博物馆出土品介绍",
+      "https://heritagemalta.mt/news/open-day-at-the-national-museum-of-archaeology/"
+    ]
+  ],
+  "reference": null
+}

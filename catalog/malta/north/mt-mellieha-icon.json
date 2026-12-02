@@ -1,0 +1,41 @@
+{
+  "id": "mt-mellieha-icon",
+  "title": "梅利哈圣像的贴头外披",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "阿拉伯统治与中世纪",
+  "maltaRegion": "马耳他岛北部",
+  "date": 1200,
+  "yearRange": [
+    1090,
+    1299
+  ],
+  "when": "约 11 世纪末至 13 世纪（图像估年）",
+  "indexPlace": "马耳他 · 梅利哈，圣母圣所壁画",
+  "place": "画层位于北部梅利哈圣母圣所。著录以此为保存及画面位置。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画",
+  "material": "覆头披层；原画颜色与布料未详",
+  "short": "圣母图像有贴头的深色披层和一圈较明亮的折边，余幅包裹肩胸。",
+  "background": "邮票研究资料将画面归入西西里—拜占庭风格，修复记述说明旧画层曾被覆盖。",
+  "caveat": "这是一件宗教图像，复原只取可辨的披层并采用灰阶。局部重绘、修复和残损使细节无法完整辨别。",
+  "sources": [
+    [
+      "马耳他大学资料库 · 梅利哈圣像的历史和断代",
+      "https://www.um.edu.mt/library/oar/bitstream/123456789/131703/12/Marian%20Stamp%20Album%20%2811%29.pdf#page=2"
+    ],
+    [
+      "马耳他大学资料库 · 梅利哈圣像修复记录",
+      "https://www.um.edu.mt/library/oar/handle/123456789/72192"
+    ]
+  ],
+  "reference": null
+}

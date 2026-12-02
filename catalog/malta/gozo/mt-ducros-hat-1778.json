@@ -1,0 +1,37 @@
+{
+  "id": "mt-ducros-hat-1778",
+  "title": "迪克罗戈佐水彩右侧男子的灰宽檐帽与赭色肩幅",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "骑士团与法国时期",
+  "maltaRegion": "戈佐与科米诺",
+  "date": 1778,
+  "yearRange": [
+    1778,
+    1778
+  ],
+  "when": "1778 年（水彩画册）",
+  "indexPlace": "马耳他 · 戈佐岛，画中服饰题名",
+  "place": "馆藏编号 RP-T-00-494-18C，图题《戈佐服饰》。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰水彩"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰水彩",
+  "material": "灰色宽檐帽、褐色衣裤与赭色肩幅；纤维未详",
+  "short": "画页右侧站者戴灰色宽帽，衣裤呈棕褐，肩前有颜色更暖的布幅。",
+  "background": "与同画册其他戈佐人像对照，可以观察不同帽形和衣层搭配。",
+  "caveat": "主图取右侧靠边人物，省略场景物件；颜色依水彩，纤维和肩幅原用途未录。",
+  "sources": [
+    [
+      "荷兰国家博物馆 · 路易·迪克罗《戈佐服饰》18C",
+      "https://www.rijksmuseum.nl/en/collection/object/Klederdrachten-van-eiland-Gozo--2d29db5200dd62734c5d62117ba0279e"
+    ]
+  ],
+  "reference": null
+}

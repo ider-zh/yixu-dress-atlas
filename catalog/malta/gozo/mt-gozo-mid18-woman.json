@@ -1,0 +1,37 @@
+{
+  "id": "mt-gozo-mid18-woman",
+  "title": "戈佐服饰画稿中背身女子的浅头巾与广袖",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "骑士团与法国时期",
+  "maltaRegion": "戈佐与科米诺",
+  "date": 1750,
+  "yearRange": [
+    1730,
+    1770
+  ],
+  "when": "约 18 世纪中叶（图册研究）",
+  "indexPlace": "马耳他 · 戈佐岛，画稿服饰归属",
+  "place": "马耳他皇家图书馆藏手稿 B 290 卷 I, fol. 123，论文将图像归为戈佐服饰。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史服饰画稿"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰画稿",
+  "material": "浅头巾、广袖、合身上衣和较深长裙；纤维未详",
+  "short": "背视女子的浅巾覆盖头和上背，衣袖蓬起，裙身深而长。",
+  "background": "论文刊载的一对服饰图像提供同一归属下男女服装、前背视角的比较。",
+  "caveat": "所用图版为灰阶。复原沿用背视及明暗，正面结构、年代细节与原色未能确认。",
+  "sources": [
+    [
+      "马耳他大学 · Cassar-Pullicino《马耳他服饰史札记》",
+      "https://www.um.edu.mt/library/oar/bitstream/123456789/124271/1/Notes_for_a_history_of_Maltese_costume.pdf#page=9"
+    ]
+  ],
+  "reference": null
+}

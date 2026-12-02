@@ -1,0 +1,37 @@
+{
+  "id": "mt-gozo-mid18-man",
+  "title": "戈佐服饰画稿中男子的高冠帽与及膝裤",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "骑士团与法国时期",
+  "maltaRegion": "戈佐与科米诺",
+  "date": 1750,
+  "yearRange": [
+    1730,
+    1770
+  ],
+  "when": "约 18 世纪中叶（图册研究）",
+  "indexPlace": "马耳他 · 戈佐岛，画稿服饰归属",
+  "place": "马耳他皇家图书馆藏手稿 B 290 卷 I, fol. 123，论文将这组画稿归为戈佐服饰。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史服饰画稿"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰画稿",
+  "material": "高冠帽、前胸带饰上衣、及膝裤和袜鞋；纤维未详",
+  "short": "画稿男子帽顶较高，浅袖伸出，躯干前部有饰，下装止于膝附近，露出袜鞋。",
+  "background": "同一手稿图版保留 18 世纪中叶的男性和女性服饰表现。",
+  "caveat": "按图版示意可见比例，原始色彩、纤维和穿用场合未录。",
+  "sources": [
+    [
+      "马耳他大学 · Cassar-Pullicino《马耳他服饰史札记》",
+      "https://www.um.edu.mt/library/oar/bitstream/123456789/124271/1/Notes_for_a_history_of_Maltese_costume.pdf#page=9"
+    ]
+  ],
+  "reference": null
+}

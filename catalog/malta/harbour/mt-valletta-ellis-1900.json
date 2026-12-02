@@ -1,0 +1,48 @@
+{
+  "id": "mt-valletta-ellis-1900",
+  "title": "瓦莱塔埃利斯影楼男长者的长外套与表链",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "英国管治时期",
+  "maltaRegion": "瓦莱塔与大港",
+  "date": 1900,
+  "yearRange": [
+    1895,
+    1905
+  ],
+  "when": "约 1900 年（档案估年）",
+  "indexPlace": "马耳他 · 瓦莱塔，影楼归址",
+  "place": "摄影肖像的卡背印有瓦莱塔 Strada Stretta 43 号影楼地址。",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史摄影肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史摄影肖像",
+  "material": "深衣裤、长外套、马甲、浅领襟及链饰；纤维未详",
+  "short": "长外套前襟敞开，里面有深色马甲，马甲前弧形链条可辨，衬衣领口较浅。",
+  "background": "Richard Ellis 的名片照以影楼姿势记录用来拍正式肖像的衣着。",
+  "caveat": "人物身份、籍贯和确切实龄未录，依原照题识及外观标为长者。公开参考图缩放转码。",
+  "sources": [
+    [
+      "Richard Ellis · 《Old man》，原照与档案标注",
+      "https://commons.wikimedia.org/wiki/File:Richard_Ellis%2C_Old_man.jpg"
+    ],
+    [
+      "Gozo Album · 摄影者 Richard Ellis 档案简介",
+      "https://gozoalbum.gov.mt/album/photographers/richard-ellis-17"
+    ],
+    [
+      "参考图版权标识 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mt-valletta-ellis-1900-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Richard Ellis · 公有领域 · 缩放、转码"
+}

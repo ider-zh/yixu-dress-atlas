@@ -1,0 +1,40 @@
+{
+  "id": "mt-rabat-claudia",
+  "title": "拉巴特罗马宅邸女性像的斜褶外披",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "罗马与拜占庭时期",
+  "maltaRegion": "姆迪纳与内陆",
+  "date": 50,
+  "yearRange": [
+    40,
+    65
+  ],
+  "when": "约公元 50 年（雕塑研究估年）",
+  "indexPlace": "马耳他 · 拉巴特，罗马宅邸出土",
+  "place": "雕像残件由拉巴特罗马宅邸发掘，博物馆在遗址旁。",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古大理石像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古大理石像",
+  "material": "原证据为大理石；衣料未详",
+  "short": "胸下的雕刻褶层由一侧向下斜拢，可见较宽的外披叠在贴身衣层上。",
+  "background": "遗产局和 Lowe 将雕像与克劳狄乌斯之女克劳迪娅·安东尼娅联系。",
+  "caveat": "主图取可见衣褶，避开展示时分开的头和躯干。衣料、原色和佩戴者年龄未录。",
+  "sources": [
+    [
+      "Benedict Lowe · 罗马麦利特宅邸考古图版",
+      "https://d-nb.info/1376985985/34#page=8"
+    ],
+    [
+      "马耳他遗产局 · 罗马宅邸",
+      "https://heritagemalta.mt/explore/domvs-romana/"
+    ]
+  ],
+  "reference": null
+}

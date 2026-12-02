@@ -1,0 +1,40 @@
+{
+  "id": "mt-hypogeum-fringe",
+  "title": "哈尔萨夫列尼陶像的刻线流苏裙",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "史前时代",
+  "maltaRegion": "马耳他岛南部",
+  "date": -3000,
+  "yearRange": [
+    -3600,
+    -2500
+  ],
+  "when": "约公元前 3600–2500 年（神庙时期）",
+  "indexPlace": "马耳他 · 保拉，哈尔萨夫列尼地下墓群",
+  "place": "马耳他国家考古博物馆记录来自哈尔萨夫列尼地下墓群。",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古陶像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古陶像",
+  "material": "原证据为陶土；裙料未详",
+  "short": "侧卧人物腰下的裙身刻有线条，长度约及小腿中部，裙缘表现为成排流苏。",
+  "background": "馆藏《沉睡的女子》保留马耳他神庙时期衣物长度和裙缘轮廓的少见证据。",
+  "caveat": "主图示意陶像可见的裙段。裙色、纤维和真实系结方式未录，人物身份亦未确定。",
+  "sources": [
+    [
+      "马耳他国家考古博物馆 · 《沉睡的女子》",
+      "https://artsandculture.google.com/asset/the-sleeping-lady/8gF0W3WUq3SKnw?hl=en"
+    ],
+    [
+      "马耳他遗产局 · 国家考古博物馆出土品介绍",
+      "https://heritagemalta.mt/news/open-day-at-the-national-museum-of-archaeology/"
+    ]
+  ],
+  "reference": null
+}

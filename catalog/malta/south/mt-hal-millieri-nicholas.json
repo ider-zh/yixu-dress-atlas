@@ -1,0 +1,45 @@
+{
+  "id": "mt-hal-millieri-nicholas",
+  "title": "哈尔米列里圣尼古拉壁画的主教冠与宽饰边",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "阿拉伯统治与中世纪",
+  "maltaRegion": "马耳他岛南部",
+  "date": 1485,
+  "yearRange": [
+    1470,
+    1500
+  ],
+  "when": "约 15 世纪末（壁画研究估年）",
+  "indexPlace": "马耳他 · 祖里格附近，哈尔米列里圣母领报礼拜堂",
+  "place": "马耳他文物清单记礼拜堂建于约 15 世纪中叶、1480 年祝圣，壁画仍在旧址。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画",
+  "material": "主教冠、宽饰边和长衣层；纤维未详",
+  "short": "圣尼古拉图像戴画有花形纹样的主教冠，肩胸宽缘与层叠长衣可辨。",
+  "background": "研究图版说明了晚中世纪宗教图像如何表现主教礼仪服。",
+  "caveat": "复原依据保存的衣冠明暗，省略手持器物和光环。壁画表现圣徒服饰，人物身份属于宗教叙事。",
+  "sources": [
+    [
+      "马耳他文化遗产主管部门 · 礼拜堂清单",
+      "https://schmalta.mt/wp-content/uploads/2023/08/DC-01307.pdf"
+    ],
+    [
+      "马耳他大学资料库 · 哈尔米列里壁画，图版 1",
+      "https://www.um.edu.mt/library/oar/bitstream/123456789/42025/1/11-2-2-1993.pdf#page=8"
+    ],
+    [
+      "马耳他大学资料库 · 壁画断代讨论",
+      "https://www.um.edu.mt/library/oar/bitstream/123456789/53504/1/The_Hal_Millieri_frescoes_and_Maurice_Caruana_Curran_2018.pdf#page=15"
+    ]
+  ],
+  "reference": null
+}
