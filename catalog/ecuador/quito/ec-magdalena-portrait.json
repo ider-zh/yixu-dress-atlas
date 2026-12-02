@@ -1,0 +1,37 @@
+{
+  "id": "ec-magdalena-portrait",
+  "title": "拉马格达莱纳女子的垂头布与胸前系披",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "共和国初期",
+  "ecuadorRegion": "基多与皮钦查",
+  "date": 1872,
+  "yearRange": [
+    1870,
+    1875
+  ],
+  "when": "约 1870–1875 年（档案估年）",
+  "indexPlace": "厄瓜多尔 · 基多拉马格达莱纳，照片题识",
+  "place": "国家摄影档案原题识指基多拉马格达莱纳的一位原住民女子。佩德罗·何塞·巴尔加斯工作室肖像，精确拍摄位置未录。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案摄影",
+  "material": "垂头布、胸前系披、浅内衣与细颈串；纤维未详",
+  "short": "头顶可见卷起的布，侧边布幅下垂。外层在胸前束合，颈侧露出多列细串。",
+  "background": "照片与同一摄影师的拉塔昆加男子记录估于相近年代，可以区分各自的胸肩包覆。",
+  "caveat": "主图限肖像所见的头肩与上身。棕灰层次随照片处理，原衣染料与纤维未录。",
+  "sources": [
+    [
+      "厄瓜多尔国家文化遗产研究所 · INPC 5204",
+      "https://fotografia.patrimoniocultural.gob.ec/web/es/galeria/element/5204"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ec-tolita-leaf-nose",
+  "title": "托利塔－图马科四叶片连珠鼻饰",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "区域发展时期",
+  "ecuadorRegion": "埃斯梅拉达斯、北部海岸与西侧山麓",
+  "date": -100,
+  "yearRange": [
+    -500,
+    300
+  ],
+  "when": "公元前 500 年至公元 300 年",
+  "indexPlace": "厄瓜多尔 · 埃斯梅拉达斯至哥伦比亚南部海岸，跨界文化范围",
+  "place": "博物馆的实物来源著录为哥伦比亚或厄瓜多尔。该制作传统跨两国沿海，包括今厄瓜多尔埃斯梅拉达斯省北部。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古服饰饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古服饰饰件",
+  "material": "金、银",
+  "short": "细金属丝圈出四片叶形，围绕小球并连接到中央形成镂空。",
+  "background": "托利塔－图马科金工留下给生活中的人及绘塑形象使用的饰件。这件有具体馆藏编号，可与邻件比较不同焊接方式。",
+  "caveat": "按文化范围归入本国索引，具体原产国和出土遗址未记。主图示现存结构。具体佩戴者、用途和鼻孔位置未给。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 1979.206.1136",
+      "https://www.metmuseum.org/art/collection/search/318636"
+    ],
+    [
+      "参考图版权标识 · CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/ec-tolita-leaf-nose-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 · 1979.206.1136 · CC0 · 缩放、转码"
+}

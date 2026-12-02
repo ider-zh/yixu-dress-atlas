@@ -1,0 +1,51 @@
+{
+  "id": "ec-quito-yapanga",
+  "title": "基多 Yapanga 人物的饰帽与金边裙片",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "西班牙殖民与基多审理院",
+  "ecuadorRegion": "基多与皮钦查",
+  "date": 1783,
+  "yearRange": [
+    1783,
+    1783
+  ],
+  "when": "1783 年（画作纪年）",
+  "indexPlace": "厄瓜多尔 · 基多，画作题识所指",
+  "place": "阿尔班系列记录基多殖民时期服饰类型。取指定画面人物。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "殖民时期风俗画"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民时期风俗画",
+  "material": "宽边饰帽、浅肩层、红腰带、多色裙片；纤维未详",
+  "short": "人物戴宽金边帽，浅色布搭于肩，红色束腰下部展开金边裙片。",
+  "background": "沿用原画历史用语 Yapanga 作为图像题识。该画与画家表现礼装与劳动角色的诸画同组。",
+  "caveat": "历史称呼有殖民社会语境，不能据衣物反推人物族属。饰边和染色依据图像，原织法未录。",
+  "sources": [
+    [
+      "西班牙美洲博物馆 · 比森特·阿尔班的基多服饰系列",
+      "https://www.cultura.gob.es/museodeamerica/en/coleccion/america-virreinal/vicente-alb-n.html"
+    ],
+    [
+      "Smarthistory · 1783 年服饰画的委托与社会背景",
+      "https://smarthistory.org/vicente-alban-series/"
+    ],
+    [
+      "图像档案 · Vicente Albán／西班牙美洲博物馆 00074",
+      "https://commons.wikimedia.org/wiki/File:Yapanga_de_Quito_con_traje_que_usa_esta_clase_de_mujeres_que_tratan_de_agradar_01.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ec-quito-yapanga-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Vicente Albán／西班牙美洲博物馆 00074 · 公共领域 · 缩放、转码"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ec-cuenca-costillar",
+  "title": "昆卡修道院舞蹈壁画的条带褶裙",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "西班牙殖民与基多审理院",
+  "ecuadorRegion": "卡尼亚尔、阿苏艾与洛哈",
+  "date": 1801,
+  "yearRange": [
+    1790,
+    1805
+  ],
+  "when": "约 1801 年（壁画研究）",
+  "indexPlace": "厄瓜多尔 · 昆卡，壁画所在地",
+  "place": "壁画位于昆卡圣母升天加尔默罗修道院，选择舞伴中偏右的女子。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "殖民建筑壁画服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民建筑壁画服饰",
+  "material": "浅衣、红、绿与浅色裙条；纤维未详",
+  "short": "右侧舞者穿浅色短袖上衣，褶裙展开，红白与深绿色横带随摆幅变化。",
+  "background": "壁画题为《El baile del costillar》。研究把它放在昆卡殖民末期服饰与舞蹈艺术背景中。",
+  "caveat": "年代依研究估年。主图提取右侧衣物并简化舞姿，壁画原颜料和衣料不对应。",
+  "sources": [
+    [
+      "安第斯大学《Procesos》 · 昆卡壁画与服饰史",
+      "https://revistas.uasb.edu.ec/index.php/procesos/es/article/view/3796/4937"
+    ],
+    [
+      "Martínez Borrero · 图版与服饰细节",
+      "https://dialnet.unirioja.es/descarga/articulo/9092625.pdf#page=18"
+    ]
+  ],
+  "reference": null
+}

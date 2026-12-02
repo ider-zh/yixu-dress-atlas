@@ -1,0 +1,52 @@
+{
+  "id": "ec-papa-roncon",
+  "title": "帕帕·龙孔肖像中的彩色印花短袖",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "当代社会与服饰传承",
+  "ecuadorRegion": "埃斯梅拉达斯、北部海岸与西侧山麓",
+  "date": 2015,
+  "yearRange": [
+    2015,
+    2015
+  ],
+  "when": "2015 年（拍摄）",
+  "indexPlace": "厄瓜多尔 · 埃斯梅拉达斯，人物关联地",
+  "place": "照片人物为埃斯梅拉达斯的非裔音乐家吉列尔莫·阿约维·埃拉索，通称 Papá Roncón。拍摄活动的具体地点未录。",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代音乐人肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "当代音乐人肖像",
+  "material": "彩色印花短袖上衣；纤维未详",
+  "short": "显色的重复纹样沿短袖与前胸连续铺开，可辨前部开合处。",
+  "background": "该条是民族音乐家的当代着装实例，可与同省的学生舞装和查奇衣着交叉浏览。",
+  "caveat": "原图为活动记录。主图只示上身，具体场合、面料和图案来历未录。",
+  "sources": [
+    [
+      "联合国教科文组织 · 埃斯梅拉达斯与哥伦比亚南太平洋马林巴音乐",
+      "https://ich.unesco.org/en/RL/marimba-music-traditional-chants-and-dances-from-colombias-south-pacific-region-and-esmeraldas-province-of-ecuador-01099"
+    ],
+    [
+      "厄瓜多尔国家文化遗产研究所 · 音乐人生",
+      "https://revistas.patrimoniocultural.gob.ec/ojs/index.php/PCI/article/download/82/154/730#page=1"
+    ],
+    [
+      "图像档案 · Ministerio de Cultura y Patrimonio",
+      "https://commons.wikimedia.org/wiki/File:Guillermo_Ayovi_Erazo-_Pap%C3%A1_Ronc%C3%B3n.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ec-papa-roncon-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Ministerio de Cultura y Patrimonio · 公共领域 · 缩放、转码"
+}

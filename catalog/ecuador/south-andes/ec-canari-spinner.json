@@ -1,0 +1,43 @@
+{
+  "id": "ec-canari-spinner",
+  "title": "因加皮尔卡纺线女子的深披和红色宽裙",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "当代社会与服饰传承",
+  "ecuadorRegion": "卡尼亚尔、阿苏艾与洛哈",
+  "date": 2013,
+  "yearRange": [
+    2013,
+    2013
+  ],
+  "when": "2013 年（拍摄）",
+  "indexPlace": "厄瓜多尔 · 因加皮尔卡，拍摄地",
+  "place": "摄影档案标为卡尼亚尔女子在因加皮尔卡纺线，主图只呈衣服。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "在地工艺服饰摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "在地工艺服饰摄影",
+  "material": "深色披、深檐帽及红裙；纤维未详",
+  "short": "深披围至肩，边缘较浅并见点状饰。红裙坐姿中展宽，帽檐较平。",
+  "background": "记录劳动姿势中的穿着，提供和昆卡节庆裙的用途对照。",
+  "caveat": "主图省略制线工具，颜色依据单张照片，披布材料未录。",
+  "sources": [
+    [
+      "图像档案 · Kleverenrique",
+      "https://commons.wikimedia.org/wiki/File:Mujer_ca%C3%B1ari.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ]
+  ],
+  "reference": "images/ec-canari-spinner-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Kleverenrique · CC BY-SA 3.0 · 缩放、转码"
+}

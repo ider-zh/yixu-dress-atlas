@@ -1,0 +1,51 @@
+{
+  "id": "ec-napo-woman-watercolor",
+  "title": "纳波女子水彩中的锈红围裹与腰绳",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "独立与大哥伦比亚",
+  "ecuadorRegion": "亚马孙东部低地",
+  "date": 1820,
+  "yearRange": [
+    1815,
+    1825
+  ],
+  "when": "约 1820 年（画册编目）",
+  "indexPlace": "厄瓜多尔 · 纳波，画册题识",
+  "place": "原图为纳波女子与小孩，主图只取成年女子腰部至裙缘衣片。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "独立时期风俗水彩"
+  ],
+  "evidence": true,
+  "evidenceType": "独立时期风俗水彩",
+  "material": "锈红布与细腰绳；纤维未详",
+  "short": "画上锈红衣幅由腰向下围裹，下缘在膝部附近。一条细灰带束腰。",
+  "background": "《基多习俗》手绘册第 2 幅，用单幅人物设色记录这一服饰轮廓。",
+  "caveat": "按图书馆约 1820 年编目，原型身份与准确作画时间未录。参考图为历史水彩图册。主图用展陈衣模限制在裹幅处，纤维和围裹的背面未知。",
+  "sources": [
+    [
+      "纽伯里图书馆 · Costumbres de Quito，Ayer MS 2176",
+      "https://www.newberry.org/uploads/files/ColonialSpanishSourcesforIndianEthnohistory.pdf#page=256"
+    ],
+    [
+      "纽伯里图书馆 · 数字资料使用说明",
+      "https://www.newberry.org/rights-and-reproductions"
+    ],
+    [
+      "Ayer MS 2176 · 第 2 幅 · 数字图像",
+      "https://picryl.com/media/costumbres-de-quito-art-original-albun-conteniendo-ocho-acuarelas-que-representan-e298f1-70499"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ec-napo-woman-watercolor-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "原绘者未署名／纽伯里图书馆 · Ayer MS 2176 · 第 2 幅 · 公共领域 · 缩放、转码"
+}

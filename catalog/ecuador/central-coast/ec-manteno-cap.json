@@ -1,0 +1,43 @@
+{
+  "id": "ec-manteno-cap",
+  "title": "曼特尼奥卧像陶器的深帽与浅色回纹",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "区域整合时期",
+  "ecuadorRegion": "马纳维与中部海岸",
+  "date": 1125,
+  "yearRange": [
+    800,
+    1450
+  ],
+  "when": "公元 800–1450 年（馆藏断代）",
+  "indexPlace": "厄瓜多尔 · 马纳维一带，文化分布",
+  "place": "馆藏地理为厄瓜多尔，文化归属为曼特尼奥。采用中部沿海的文化范围索引，具体出土点未录。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古陶像服饰图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古陶像服饰图像",
+  "material": "陶器、颜料；实物帽材未详",
+  "short": "卧姿男性头顶部有帽样刻纹，浅纹在磨光深底上清晰。相似纹样也出现在陶像手臂及腿部。",
+  "background": "馆方区分帽面纹样和身体装饰，提出身体图案可能以滚印形成。本条只示帽面。",
+  "caveat": "深底和浅线取自陶器表面。未确认真实帽面的染色、织法或完全弧度。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 1988.117.10",
+      "https://www.metmuseum.org/art/collection/search/316004"
+    ],
+    [
+      "参考图版权标识 · CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/ec-manteno-cap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 · 1988.117.10 · CC0 · 缩放、转码"
+}

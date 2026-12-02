@@ -1,0 +1,42 @@
+{
+  "id": "ec-tostada-hat",
+  "title": "蒙图维奥传统 Tostada 帽的平冠与宽檐",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "当代社会与服饰传承",
+  "ecuadorRegion": "马纳维与中部海岸",
+  "date": 2015,
+  "yearRange": [
+    2015,
+    2015
+  ],
+  "when": "2015 年（拍摄）",
+  "indexPlace": "厄瓜多尔 · 海岸蒙图维奥传统，照片未标地点",
+  "place": "图片题识为典型 Tostada 帽，归于海岸蒙图维奥衣着，具体工坊与拍摄地未记。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方服饰实物摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "地方服饰实物摄影",
+  "material": "麦黄编织纤维与黑带；草种未检",
+  "short": "帽冠低且平，帽檐展开成大圆盘，冠根绕深带，编面有连续交叠。",
+  "background": "可和有冠脊与弯檐的蒙特克里斯蒂草帽对应观察。两件为各自的实物样本。",
+  "caveat": "2015 年为摄影时间，生产年份和佩戴者未录；中部海岸档为海岸传统索引。",
+  "sources": [
+    [
+      "图像档案 · Edjoerv",
+      "https://commons.wikimedia.org/wiki/File:Sombrero_t%C3%ADpico_Tostada.JPG"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ec-tostada-hat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Edjoerv · CC BY-SA 4.0 · 缩放、转码"
+}

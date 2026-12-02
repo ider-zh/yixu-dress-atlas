@@ -1,0 +1,47 @@
+{
+  "id": "ec-esmeraldas-school",
+  "title": "埃斯梅拉达斯学生马林巴舞装的红衣与黄裙",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "当代社会与服饰传承",
+  "ecuadorRegion": "埃斯梅拉达斯、北部海岸与西侧山麓",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年（拍摄）",
+  "indexPlace": "厄瓜多尔 · 埃斯梅拉达斯，学校所在地",
+  "place": "联合国儿童基金会照片记录路易斯·巴尔加斯·托雷斯学校一位学生在舞蹈活动中的衣服。",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "学校节庆服装摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "学校节庆服装摄影",
+  "material": "红衣、黄裙及浅色条边；纤维未详",
+  "short": "上身红衣由黄与浅色肩袖带点亮，宽黄裙的裙边转为红色。",
+  "background": "学校活动影像留下年轻一代学习埃斯梅拉达斯马林巴舞的服饰样本。",
+  "caveat": "青少年为基于学段及图像的大类索引，照片没有公开确切岁数。主图移除周边人物。",
+  "sources": [
+    [
+      "联合国教科文组织 · 埃斯梅拉达斯与哥伦比亚南太平洋马林巴音乐",
+      "https://ich.unesco.org/en/RL/marimba-music-traditional-chants-and-dances-from-colombias-south-pacific-region-and-esmeraldas-province-of-ecuador-01099"
+    ],
+    [
+      "图像档案 · UNICEF Ecuador／Arcos",
+      "https://commons.wikimedia.org/wiki/File:%C2%A9UNICEF_ECU_2024_Arcos_%2853694980228%29.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "reference": "images/ec-esmeraldas-school-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "UNICEF Ecuador／Arcos · CC BY 2.0 · 缩放、转码"
+}

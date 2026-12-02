@@ -1,0 +1,47 @@
+{
+  "id": "ec-chachi-youth",
+  "title": "查奇青年图版中的浅短袖与深领边",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "自由主义革命至二十世纪中叶",
+  "ecuadorRegion": "埃斯梅拉达斯、北部海岸与西侧山麓",
+  "date": 1909,
+  "yearRange": [
+    1908,
+    1909
+  ],
+  "when": "1908–1909 年（田野摄影）",
+  "indexPlace": "厄瓜多尔 · 埃斯梅拉达斯，卡亚帕斯河流域",
+  "place": "巴雷特在埃斯梅拉达斯省的查奇社群田野调查。单张照片的村落位置未录。",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史民族志摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史民族志摄影",
+  "material": "浅色短袖、深领边和侧方条饰；纤维未详",
+  "short": "青年穿短袖浅衣，领口深色，侧面有纵向色带。",
+  "background": "1925 年出版图版称人物为 youth，田野摄影年代早于成书，对照片中的青年衣形提供依据。",
+  "caveat": "青年归为青少年索引，精确岁数未录。主图用灰阶限制在照片中的衣服。",
+  "sources": [
+    [
+      "史密森学会图书馆 · S. A. Barrett《The Cayapa Indians of Ecuador》",
+      "https://library.si.edu/digital-library/book/cayapaindiansofe01barr"
+    ],
+    [
+      "巴雷特田野照片 · 图版 XVI",
+      "https://archive.org/download/cayapaindiansofe01barr/cayapaindiansofe01barr.pdf#page=104"
+    ],
+    [
+      "参考图版权标识 · 美国无版权",
+      "https://rightsstatements.org/page/NoC-US/1.0/"
+    ]
+  ],
+  "reference": "images/ec-chachi-youth-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "S. A. Barrett／史密森学会图书馆 · 图版 XVI · 美国无版权 · 裁切、转码"
+}

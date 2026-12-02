@@ -1,0 +1,42 @@
+{
+  "id": "ec-jama-skirt",
+  "title": "哈马－科阿克女陶像的直筒长裙与项链垂饰",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "区域发展时期",
+  "ecuadorRegion": "马纳维与中部海岸",
+  "date": 180,
+  "yearRange": [
+    -240,
+    450
+  ],
+  "when": "公元前 240 年至公元 450 年（馆藏断代）",
+  "indexPlace": "厄瓜多尔 · 马纳维北部沿海，文化分布",
+  "place": "大都会艺术博物馆把陶像归于厄瓜多尔哈马－科阿克文化，两处命名遗址位于马纳维省，具体出土点未录。",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古陶像服饰图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古陶像服饰图像",
+  "material": "陶器、烧后彩绘；雕像所示服饰面料未录",
+  "short": "陶像正面可辨腰线及直落的裙体；从多股项链垂下的饰件伸到腰部。",
+  "background": "泥像由模制并加贴塑细节制成，馆方指出背部较简略。主图聚焦正面衣片。",
+  "caveat": "衣裙纤维和套穿方式未录。主图的色面与轮廓取自陶像现存状态。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 1980.34.38a",
+      "https://www.metmuseum.org/art/collection/search/314183"
+    ],
+    [
+      "参考图版权标识 · CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/ec-jama-skirt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 · 1980.34.38a · CC0 · 缩放、转码"
+}

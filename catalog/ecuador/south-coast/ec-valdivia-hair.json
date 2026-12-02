@@ -1,0 +1,42 @@
+{
+  "id": "ec-valdivia-hair",
+  "title": "瓦尔迪维亚陶像的刻槽垂发",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "史前与形成期",
+  "ecuadorRegion": "圣埃莱娜半岛与瓜亚斯湾",
+  "date": -2100,
+  "yearRange": [
+    -2200,
+    -2000
+  ],
+  "when": "公元前 2200–2000 年（馆藏断代）",
+  "indexPlace": "厄瓜多尔 · 圣埃莱娜半岛一带，文化分布",
+  "place": "大都会艺术博物馆定为厄瓜多尔瓦尔迪维亚文化，相关陶像传统见于圣埃莱娜一带，具体出土地点未记。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古陶像发式图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古陶像发式图像",
+  "material": "陶质证据；发上所用材料未录",
+  "short": "陶像在脸侧塑出厚重垂发，表面有近竖直的刻纹，顶部较平整。",
+  "background": "陶偶由两段陶泥捏塑而成。以头部发式为索引，部分胸腹刻点可能有不同解释。",
+  "caveat": "复原仅呈现陶像头部的可辨轮廓，深色为展示用。陶像没有证明帽体、发饰材料或整套衣物。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 1980.83.12",
+      "https://www.metmuseum.org/art/collection/search/314201"
+    ],
+    [
+      "参考图版权标识 · CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/ec-valdivia-hair-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 · 1980.83.12 · CC0 · 缩放、转码"
+}

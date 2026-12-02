@@ -1,0 +1,48 @@
+{
+  "id": "ec-arobe-bishop",
+  "title": "基多主教索布里诺的深披风与细红缘",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "西班牙殖民与基多审理院",
+  "ecuadorRegion": "基多与皮钦查",
+  "date": 1783,
+  "yearRange": [
+    1783,
+    1783
+  ],
+  "when": "1783 年（馆藏纪年）",
+  "indexPlace": "厄瓜多尔 · 基多，人物与教区关联地",
+  "place": "画中人物为基多主教布拉斯·曼努埃尔·索布里诺，馆藏记录画像出自比森特·阿尔班。",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "殖民肖像中的礼仪服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民肖像中的礼仪服饰",
+  "material": "深蓝披外层、红缘与下垂金色十字饰；纤维未详",
+  "short": "深色长披覆盖肩胸，两侧见窄红边和浅袖，长链随胸部下垂。",
+  "background": "该肖像记录教会正式着装。与同年画家创作的基多服饰系列可对读礼装用色及层次。",
+  "caveat": "主图只取画面服饰层次。原衣制作地未录。",
+  "sources": [
+    [
+      "西班牙国家馆藏目录 · 2006/05/01",
+      "https://ceres.mcu.es/pages/Main?idt=29282&inventary=2006%2F05%2F01&museum=MAM&table=FMUS"
+    ],
+    [
+      "图像档案 · Vicente Albán／西班牙美洲博物馆 2006/05/01",
+      "https://commons.wikimedia.org/wiki/File:Vicente_alban-retrato_del_obispo_de_quito_manuel_blas_sobrino.JPG"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ec-arobe-bishop-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Vicente Albán／西班牙美洲博物馆 2006/05/01 · 公共领域 · 缩放、转码"
+}

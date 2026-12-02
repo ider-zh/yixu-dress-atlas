@@ -1,0 +1,51 @@
+{
+  "id": "ec-quito-indigenous-woman",
+  "title": "阿尔班图中的原住民礼装女子红裙与浅蕾丝领",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "西班牙殖民与基多审理院",
+  "ecuadorRegion": "基多与皮钦查",
+  "date": 1783,
+  "yearRange": [
+    1783,
+    1783
+  ],
+  "when": "1783 年（画作纪年）",
+  "indexPlace": "厄瓜多尔 · 基多，画作题识所指",
+  "place": "阿尔班系列记录基多殖民时期服饰类型。取指定画面人物。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "殖民时期风俗画"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民时期风俗画",
+  "material": "深色披层、砖红裙、浅蕾丝领与颈饰；材质未详",
+  "short": "画中女子的深色覆盖层与砖红裙相叠。浅领缘宽，胸前垂暖色饰，袖端有浅色边。",
+  "background": "馆方题名为着礼装的原住民女子，与同系列男子的宽披服形成对照。",
+  "caveat": "主图保留画作给出的衣层和色调，蕾丝结构、染料和里层不可考。",
+  "sources": [
+    [
+      "西班牙美洲博物馆 · 比森特·阿尔班的基多服饰系列",
+      "https://www.cultura.gob.es/museodeamerica/en/coleccion/america-virreinal/vicente-alb-n.html"
+    ],
+    [
+      "Smarthistory · 1783 年服饰画的委托与社会背景",
+      "https://smarthistory.org/vicente-alban-series/"
+    ],
+    [
+      "图像档案 · Vicente Albán／西班牙美洲博物馆 00072",
+      "https://commons.wikimedia.org/wiki/File:India_en_traje_de_gala.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ec-quito-indigenous-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Vicente Albán／西班牙美洲博物馆 00072 · 公共领域 · 缩放、转码"
+}

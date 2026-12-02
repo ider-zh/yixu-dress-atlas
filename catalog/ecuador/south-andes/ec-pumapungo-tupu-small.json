@@ -1,0 +1,36 @@
+{
+  "id": "ec-pumapungo-tupu-small",
+  "title": "普马蓬戈印加别针的窄横钮",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "印加扩张与征服",
+  "ecuadorRegion": "卡尼亚尔、阿苏艾与洛哈",
+  "date": 1485,
+  "yearRange": [
+    1438,
+    1533
+  ],
+  "when": "1438–1533 年（馆藏断代）",
+  "indexPlace": "厄瓜多尔 · 昆卡，博物馆收藏地",
+  "place": "厄瓜多尔国家博物馆平台著录为普马蓬戈考古博物馆的印加收藏，具体出土处未列。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古衣物别针"
+  ],
+  "evidence": true,
+  "evidenceType": "考古衣物别针",
+  "material": "铜，约 13.9 × 1.4 厘米",
+  "short": "窄横钮，下接细长针杆。",
+  "background": "安第斯地区的 Tupu 可用于固定围裹布或肩披。该收藏保留不同针头形制。",
+  "caveat": "区域按现收藏地点索引，制作地和佩戴者未详。日期跨图录分期边界，采用中段索引。主图沿馆藏正面图，只呈可见的针和小横头。",
+  "sources": [
+    [
+      "普马蓬戈考古博物馆 · C-456-2-91",
+      "https://colecciones-ecuador.skin-web.org/es/documento/tupu/6a57749f5879bbf720e8118d"
+    ]
+  ],
+  "reference": null
+}

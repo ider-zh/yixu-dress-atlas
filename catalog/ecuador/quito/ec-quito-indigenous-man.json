@@ -1,0 +1,51 @@
+{
+  "id": "ec-quito-indigenous-man",
+  "title": "阿尔班图中的基多原住民礼装男披衣",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "西班牙殖民与基多审理院",
+  "ecuadorRegion": "基多与皮钦查",
+  "date": 1783,
+  "yearRange": [
+    1783,
+    1783
+  ],
+  "when": "1783 年（画作纪年）",
+  "indexPlace": "厄瓜多尔 · 基多，画作题识所指",
+  "place": "阿尔班系列记录基多殖民时期服饰类型。取指定画面人物。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "殖民时期风俗画"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民时期风俗画",
+  "material": "红边帽形头衣、深披衣及金浅纹前围；纤维未详",
+  "short": "画面男子披着红内面的深色大幅外衣。帽形外缘红，前方纹样层为暖金与浅色。",
+  "background": "画面题识将他归为身穿礼服的基多原住民上层男子。",
+  "caveat": "依据画家画出的正面层次，颜色、鞋与包覆方式按可见范围示意。档案没有证实画中衣料的纤维。",
+  "sources": [
+    [
+      "西班牙美洲博物馆 · 比森特·阿尔班的基多服饰系列",
+      "https://www.cultura.gob.es/museodeamerica/en/coleccion/america-virreinal/vicente-alb-n.html"
+    ],
+    [
+      "Smarthistory · 1783 年服饰画的委托与社会背景",
+      "https://smarthistory.org/vicente-alban-series/"
+    ],
+    [
+      "图像档案 · Vicente Albán／西班牙美洲博物馆 00071",
+      "https://commons.wikimedia.org/wiki/File:Indio_Principal_de_Quito_con_traje_de_gala.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ec-quito-indigenous-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Vicente Albán／西班牙美洲博物馆 00071 · 公共领域 · 缩放、转码"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ec-cuenca-chola",
+  "title": "昆卡 Chola Cuencana 女装的深底彩花裙缘",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "当代社会与服饰传承",
+  "ecuadorRegion": "卡尼亚尔、阿苏艾与洛哈",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年（拍摄）",
+  "indexPlace": "厄瓜多尔 · 昆卡，服饰传统归属",
+  "place": "摄影题名指昆卡 Chola Cuencana 服装。具体拍摄点未录。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方民俗服饰摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "地方民俗服饰摄影",
+  "material": "淡色衫、宽檐帽与暖深底彩花裙；纤维未详",
+  "short": "可见白衫和浅色帽，宽摆深裙近下缘排列蓝绿红花纹。",
+  "background": "照片是对一套地方服装的呈现，保留不同颜色的花样边饰。",
+  "caveat": "以穿着展示作为样本。主图按照片近似细花，原织法及日常使用程度未录。",
+  "sources": [
+    [
+      "图像档案 · Belenpro",
+      "https://commons.wikimedia.org/wiki/File:Chola_cuencana.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ec-cuenca-chola-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Belenpro · CC BY-SA 4.0 · 缩放、转码"
+}
