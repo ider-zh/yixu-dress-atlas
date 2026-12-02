@@ -1,6 +1,6 @@
 {
   "id": "al-butrint-ali",
-  "title": "布特林特湖图版中阿里帕夏的浅袍与头巾",
+  "title": "布特林特湖图版中船尾随行者的浅衣与腰布",
   "country": "阿尔巴尼亚",
   "region": "欧洲",
   "albaniaPeriod": "奥斯曼时期",
@@ -15,8 +15,7 @@
   "place": "路易·迪普雷标注场景为今阿尔巴尼亚南部布特林特湖上。",
   "group": [
     "男性",
-    "成人",
-    "年长者"
+    "成人"
   ],
   "era": "近现代",
   "tags": [
@@ -24,10 +23,10 @@
   ],
   "evidence": true,
   "evidenceType": "旅行图册石版画",
-  "material": "浅色头巾及叠合袍服，纤维未详",
-  "short": "选船尾有篷处阿里帕夏，画中可辨浅色头巾和裹叠的淡色上身。",
-  "background": "石版画 1825 年出版，题名回记 1819 年 3 月在布特林特湖的活动。这个样本对应奥斯曼上层人物。",
-  "caveat": "按事件年编排。图中人物尺度小，主图留头肩与腰上衣层，不能据此确认扣件及下摆。",
+  "material": "浅色长袖上衣、外层与腰布；纤维未详",
+  "short": "取船尾最右端的未署名随行者，可见浅长袖、带缘外层和较醒目的腰部色带。他左边斜卧的白须人物才是阿里帕夏。",
+  "background": "石版画 1825 年出版，题名回记 1819 年 3 月在布特林特湖的活动。这一条观察随行者的衣层，记录奥斯曼上层出行场景中的另一位人物。",
+  "caveat": "按事件年编排。人物在图中很小，主图胸腰轮廓与配色为近似；深红小帽在复原中示为浅色裹布，形制属于推定，细部与纤维未确认。",
   "sources": [
     [
       "图像档案 · Louis Dupré",
@@ -36,6 +35,10 @@
     [
       "参考图版权标识 · 公共领域",
       "https://creativecommons.org/publicdomain/mark/1.0/"
+    ],
+    [
+      "Humanitas · 图版与阿里帕夏人物考证",
+      "https://humanitas.ro/assets/pdf/Luxury-Fashion-and-Other-Political-Bagatelles.pdf#page=205"
     ]
   ],
   "reference": "images/al-butrint-ali-reference.webp",
