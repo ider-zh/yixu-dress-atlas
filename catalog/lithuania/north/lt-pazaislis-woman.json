@@ -1,0 +1,37 @@
+{
+  "id": "lt-pazaislis-woman",
+  "title": "帕扎伊斯利斯照片里的深裙与浅袖",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "奥克什泰蒂亚与中北部",
+  "lithuaniaPeriod": "共和国初期",
+  "date": 1935,
+  "yearRange": [
+    1930,
+    1939
+  ],
+  "when": "1930 年代（照片题注）",
+  "indexPlace": "立陶宛 · 考纳斯，帕扎伊斯利斯",
+  "place": "照片题名将地方服饰人物与考纳斯帕扎伊斯利斯院落相联。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见布料，纤维和原色未详",
+  "short": "前景右侧并立的两位中取左位。她穿长裙或围裙组合，较浅袖部从深色层间露出。",
+  "background": "1930 年代合影记录地方服饰与公共场景。摄影者和个别衣装的来源未载。",
+  "caveat": "复原只按前景人物的明暗与层次。地点为照片场景，未据此推断衣物制作地。",
+  "sources": [
+    [
+      "帕扎伊斯利斯院落照片，1930 年代",
+      "https://commons.wikimedia.org/wiki/File:Lithuanian_woman_in_national_costumes_in_Pažaislis,_1930s,_Lithuania.jpg"
+    ]
+  ],
+  "reference": null
+}

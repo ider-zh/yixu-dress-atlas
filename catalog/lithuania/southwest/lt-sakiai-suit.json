@@ -1,0 +1,37 @@
+{
+  "id": "lt-sakiai-suit",
+  "title": "沙基艾馆藏组合的暗红长裙与织纹围裙",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "苏瓦尔基亚与西南部",
+  "lithuaniaPeriod": "帝国统治与民族复兴",
+  "date": 1875,
+  "yearRange": [
+    1850,
+    1899
+  ],
+  "when": "19 世纪下半叶（馆藏断代）",
+  "indexPlace": "立陶宛 · 沙基艾区",
+  "place": "论文图 19a 将该组合归于苏瓦尔基亚的沙基艾区。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏织物组合"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏织物组合",
+  "material": "裙布、背心、围裙、长袖衬衣与织带",
+  "short": "组照中外层为暗红长裙与纹饰围裙，紧身背心和浅袖另成对比。",
+  "background": "图版所列编号包括 LDM LA-1743 长裙、LDM LA-1792 围裙与 Tamošaitis 画廊 833 号背心。",
+  "caveat": "藏品组合由研究者配套。图谱示意纹织布局，未将它视为某一人的原装整套遗存。",
+  "sources": [
+    [
+      "Kumpikaitė 与 Milašius · 《Societies》图 19a",
+      "https://res.mdpi.com/d_attachment/societies/societies-11-00017/article_deploy/societies-11-00017.pdf#page=24"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "lt-minor-minzloff-elder",
+  "title": "小立陶宛长者的浅头布、围裙与深织带",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "小立陶宛与波罗的海沿岸",
+  "lithuaniaPeriod": "帝国统治与民族复兴",
+  "date": 1912,
+  "yearRange": [
+    1898,
+    1912
+  ],
+  "when": "1912 年（已核刊本），照片拍摄年代未录",
+  "indexPlace": "立陶宛 · 小立陶宛服饰文化区",
+  "place": "史料把形象归于历史上的东普鲁士小立陶宛；现国境内的精确穿用地未录。",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见织物及条带，实物纤维未详",
+  "short": "坐姿女性以浅头布包头，浅色宽袖及大围裙包围深色腰部纹带。",
+  "background": "立陶宛民间艺术研究重刊 R. Minzloff 的历史图像，并列 Ambrassat 1912 年印行出处。",
+  "caveat": "年代按已核刊本索引，图像仿布的花纹和实际颜色未载。仅将本例归于历史文化区。",
+  "sources": [
+    [
+      "《Tautodailės metraštis》· R. Minzloff 影像，印刷来源见图注",
+      "https://www.lietuvostautodaile.lt/wp-content/uploads/2017/07/tm32.pdf#page=43"
+    ]
+  ],
+  "reference": null
+}

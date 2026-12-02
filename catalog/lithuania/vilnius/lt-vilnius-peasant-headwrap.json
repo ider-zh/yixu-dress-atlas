@@ -1,0 +1,50 @@
+{
+  "id": "lt-vilnius-peasant-headwrap",
+  "title": "《立陶宛农民》里左侧人物的头布与束腰长衣",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "维尔纽斯及周边",
+  "lithuaniaPeriod": "波兰－立陶宛联邦与普鲁士边境",
+  "date": 1775,
+  "yearRange": [
+    1750,
+    1799
+  ],
+  "when": "18 世纪后半（画作年代）",
+  "indexPlace": "立陶宛 · 维尔纽斯地区，图像研究归属",
+  "place": "图像研究将画中男装放在维尔纽斯地区讨论，原画未题具体村镇。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史油画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史油画",
+  "material": "画中布料与头布，实际材质未详",
+  "short": "最左人物以浅布覆头并缠至下颏。暖褐长衣在腰部束起，下露较浅腿装。",
+  "background": "立陶宛国家艺术博物馆藏《立陶宛农民》。图像研究以画面为例观察 18 世纪后半的帽式和外衣。",
+  "caveat": "人物姓名、性别与实际年龄未知。1775 年用于浏览索引，画作未获确切年。",
+  "sources": [
+    [
+      "立陶宛国家艺术博物馆 · Lithuanian Peasants",
+      "https://artsandculture.google.com/asset/lithuanian-peasants-0101/uwE9Q5AcE2nIog"
+    ],
+    [
+      "Smuglevičius 工作室 · 《立陶宛农民》开放版",
+      "https://commons.wikimedia.org/wiki/File:Lithuanian_peasants.jpg"
+    ],
+    [
+      "图像研究，服饰部分",
+      "https://res.mdpi.com/d_attachment/societies/societies-11-00017/article_deploy/societies-11-00017.pdf#page=3"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/lt-vilnius-peasant-headwrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《立陶宛农民》，Smuglevičius 工作室，公有领域。保留原画并缩放转为 WebP。"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lt-vilna-pauly-man",
+  "title": "维尔纳省石印男子的蓝外衣与长靴",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "维尔纽斯及周边",
+  "lithuaniaPeriod": "帝国统治与民族复兴",
+  "date": 1862,
+  "yearRange": [
+    1862,
+    1862
+  ],
+  "when": "1862 年（印本出版）",
+  "indexPlace": "立陶宛 · 历史上的维尔纳省",
+  "place": "画页标有维尔纳省今称维尔纽斯一带。旧行政区范围曾超出现国界，人物所在村未录。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色石印"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色石印",
+  "material": "印刷所示服饰与靴，原材未详",
+  "short": "左侧男子穿蓝调及膝长衣，腰部系带收拢，配深帽及长筒靴。",
+  "background": "德奥多尔·保利 1862 年民族志以彩色图版展示维尔纳省一对男女。1877 年版本另有重绘。",
+  "caveat": "复原以 1862 年图版的左侧男子为准。原布料、姓名与画图采样过程未确认。",
+  "sources": [
+    [
+      "德奥多尔·保利 · 1862 年俄罗斯帝国民族志图版",
+      "https://upload.wikimedia.org/wikipedia/commons/a/aa/Description_ethnographique_des_peuples_de_la_Russie.pdf#page=166"
+    ],
+    [
+      "图版研究与再版考证",
+      "https://res.mdpi.com/d_attachment/societies/societies-11-00017/article_deploy/societies-11-00017.pdf#page=5"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/lt-vilna-pauly-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "保利 1862 年公有领域刊本，裁出原版画，转为 WebP。"
+}

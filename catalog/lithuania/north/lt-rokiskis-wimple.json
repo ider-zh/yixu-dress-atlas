@@ -1,0 +1,37 @@
+{
+  "id": "lt-rokiskis-wimple",
+  "title": "罗基什基斯藏品组合的白头巾与蓝格裙",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "奥克什泰蒂亚与中北部",
+  "lithuaniaPeriod": "帝国统治与民族复兴",
+  "date": 1850,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪（馆藏断代）",
+  "indexPlace": "立陶宛 · 罗基什基斯区",
+  "place": "Kumpikaitė 与 Milašius 将图 13a 的馆藏服饰归于罗基什基斯一带。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏织物组合"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏织物组合",
+  "material": "头巾、衬衣、背心、裙布及织带",
+  "short": "展示中的高白头巾包过头颈，下以蓝白格长裙配深浅对比的衣身。",
+  "background": "研究将 LDM LA-1640 头巾、LDM LA-1467 裙、ČDM E-1372 背心等藏品组合为奥克什泰蒂亚服饰的一例。",
+  "caveat": "图谱呈现研究者搭配的藏品。其中各件可能原先分属不同穿着者，实穿系结和确切年龄未详。",
+  "sources": [
+    [
+      "Kumpikaitė 与 Milašius · 《Societies》图 13a",
+      "https://res.mdpi.com/d_attachment/societies/societies-11-00017/article_deploy/societies-11-00017.pdf#page=16"
+    ]
+  ],
+  "reference": null
+}

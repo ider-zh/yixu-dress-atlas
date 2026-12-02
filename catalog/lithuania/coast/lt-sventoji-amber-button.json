@@ -1,0 +1,42 @@
+{
+  "id": "lt-sventoji-amber-button",
+  "title": "什文托伊新石器时代琥珀钮饰的孔口",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "小立陶宛与波罗的海沿岸",
+  "lithuaniaPeriod": "史前聚落与波罗的海诸社群",
+  "date": -3000,
+  "yearRange": [
+    -4000,
+    -2001
+  ],
+  "when": "公元前第 4 至第 3 千纪（研究所涉遗址年代）",
+  "indexPlace": "立陶宛 · 帕兰加，什文托伊 6 号遗址",
+  "place": "研究列出这件器物的出土地点为立陶宛西部什文托伊 6 号遗址。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "琥珀",
+  "short": "纽饰呈椭圆，直径约 1.3 厘米，厚 0.4 厘米。论文显微图显示钻孔时近孔表面产生的损伤。",
+  "background": "Ostrauskienė、Slah 与 Rimkus 分析了西部石器时代的钮形琥珀珠。图 5 为 EM 2138:550 的放大照。",
+  "caveat": "分期取论文所涉地域与时段。复原图依据显微照片呈现钻孔附近的崩痕。完整轮廓及与衣物的固定方式未推定。",
+  "sources": [
+    [
+      "维尔纽斯艺术学院期刊 · 琥珀钮饰研究，图 5 及表 1",
+      "https://aaav.vda.lt/journal/article/download/288/302#page=13"
+    ],
+    [
+      "论文图像授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/lt-sventoji-amber-button-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Gvidas Slah 摄，图 5，EM 2138:550，CC BY 4.0。保留完整显微图与 1 毫米标尺，转为 WebP。"
+}

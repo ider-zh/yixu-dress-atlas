@@ -1,0 +1,36 @@
+{
+  "id": "lt-child-monk-habit",
+  "title": "大公国儿童身后肖像上的深色兜帽衣",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "地点未详",
+  "lithuaniaPeriod": "波兰－立陶宛联邦与普鲁士边境",
+  "date": 1700,
+  "yearRange": [
+    1680,
+    1720
+  ],
+  "when": "约 1700 年（档案断代）",
+  "indexPlace": "立陶宛 · 历史上的立陶宛大公国，绘画地点未详",
+  "place": "大公宫博物馆展览将像中衣装置于大公国历史中。未记绘画地和儿童居住地。",
+  "group": [
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史油画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史油画",
+  "material": "画中深色衣料与浅袖口，原料未详",
+  "short": "儿童身穿深色垂落的衣裳，头部以同色兜帽包覆。窄浅袖边从手边露出。",
+  "background": "大公宫博物馆所展作品为匿名画家约 1700 年绘制的儿童身后肖像，《LRT》刊有图版。",
+  "caveat": "记录画中纪念形象。原穿着者、日常穿法与布料未知，复原省去手中物件。",
+  "sources": [
+    [
+      "立陶宛公共广播 LRT · 大公国童年专题，Child in a Monk's Habit",
+      "https://www.lrt.lt/en/news-in-english/19/1811386/childhood-and-death-in-the-grand-duchy-of-lithuania"
+    ]
+  ],
+  "reference": null
+}

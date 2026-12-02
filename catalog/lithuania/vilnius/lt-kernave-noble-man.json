@@ -1,0 +1,37 @@
+{
+  "id": "lt-kernave-noble-man",
+  "title": "克尔纳韦贵族服饰复原中的金红纹样披衣",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "维尔纽斯及周边",
+  "lithuaniaPeriod": "王国与立陶宛大公国",
+  "date": 1340,
+  "yearRange": [
+    1275,
+    1399
+  ],
+  "when": "13 世纪末至 14 世纪（考古展览的复原时期）",
+  "indexPlace": "立陶宛 · 克尔纳韦，展览所述遗址",
+  "place": "克尔纳韦考古博物馆以当地都城遗址为展览主题。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古展览复原图"
+  ],
+  "evidence": true,
+  "evidenceType": "考古展览复原图",
+  "material": "展览复原的织物与毛皮外观，原料见展方",
+  "short": "展览画面前方男子戴棕色毛边帽，肩上为金黄和深红交织的宽披衣，袖部为红调。",
+  "background": "克尔纳韦博物馆将贵族服饰与制衣、皮件等手工史并置展出。图谱沿用博物馆示范中的具体服装。",
+  "caveat": "图中装束是现代研究复原，纹样配色、组合穿法与完整裁片包含复原假设。未将该装束归于某座墓中的一位具体人物。",
+  "sources": [
+    [
+      "克尔纳韦考古博物馆 · 13–14 世纪贵族服饰展",
+      "https://www.kernave.lt/naujienos/kvieciame-i-parodos-kernaves-didikai-xiii-xiv-a-kostiumai-atidaryma/"
+    ]
+  ],
+  "reference": null
+}

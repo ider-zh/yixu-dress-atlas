@@ -1,0 +1,37 @@
+{
+  "id": "lt-tverai-ensemble",
+  "title": "特韦赖研究搭配中的条纹围裙、披巾与头布",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "萨莫吉希亚与西部",
+  "lithuaniaPeriod": "战争、占领与苏联时期",
+  "date": 1974,
+  "yearRange": [
+    1974,
+    1974
+  ],
+  "when": "1974 年（图谱刊载），原藏品年代不一",
+  "indexPlace": "立陶宛 · 萨莫吉希亚，特韦赖",
+  "place": "研究将馆藏组合的服装文化归于特韦赖，拍摄地点未明。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰组合图版"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰组合图版",
+  "material": "亚麻、毛、棉织物及琥珀饰品",
+  "short": "展示中红白条围裙多层折叠，外披织物带同色条纹，头布呈红调。",
+  "background": "1974 年《Lietuvių liaudies menas. Drabužiai》刊图，大学研究图 56 登记衣料各件。上衣 E1627/3、围裙 E2231、披巾 E2380 为其中三件。",
+  "caveat": "依刊物展示的明确穿搭复原。照片的确切拍摄年及各馆藏实物的单独年代不同，篮子为原图道具。",
+  "sources": [
+    [
+      "维陶塔斯马格努斯大学 · 特韦赖服饰，图 56",
+      "https://portalcris.vdu.lt/server/api/core/bitstreams/8860ed21-c863-4c6f-9abb-50a4202f153f/content#page=171"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lt-samogitia-lewicki-woman",
+  "title": "萨莫吉希亚石印女子的头巾、披幅与长裙",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "萨莫吉希亚与西部",
+  "lithuaniaPeriod": "帝国统治与民族复兴",
+  "date": 1841,
+  "yearRange": [
+    1841,
+    1841
+  ],
+  "when": "1841 年（印本出版）",
+  "indexPlace": "立陶宛 · 萨莫吉希亚，图题归属",
+  "place": "Jan Nepomucen Lewicki 图题为 Żmudzini，指萨莫吉希亚当地人。村镇未录。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服装石印"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服装石印",
+  "material": "单色石印所示织物，原色未详",
+  "short": "画面中间朝前的女性戴头部包覆件，裙和围系织幅叠在一起，轮廓垂至脚边。",
+  "background": "原版载于 Leon Zienkowicz 的服饰图录。图像研究指出部分围裙与书中其他地点的版式相似。",
+  "caveat": "复原取中间女像。图录的绘图来源未明，不能据该画确定配色和所有使用习惯。",
+  "sources": [
+    [
+      "波兰国家图书馆开放图版 · Jan Nepomucen Lewicki，Żmudzini",
+      "https://commons.wikimedia.org/wiki/File:Jan_Nepomucen_Lewicki_-_Żmudzini_(1841).jpg"
+    ],
+    [
+      "服饰史图像对勘",
+      "https://res.mdpi.com/d_attachment/societies/societies-11-00017/article_deploy/societies-11-00017.pdf#page=3"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/lt-samogitia-lewicki-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Jan Nepomucen Lewicki，1841，公有领域扫描，等比转为 WebP。"
+}
