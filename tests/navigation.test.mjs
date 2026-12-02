@@ -2510,3 +2510,29 @@ test("Slovenia exposes nine periods and links its region and age filters to evid
   assert.equal(filtered.node("#slovenia-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("sloveniaRegion"), false);
 });
+
+test("Bosnia and Herzegovina combines nine periods, regional and age filters, and linked evidence", () => {
+  const atlas = load("?view=time&country=波斯尼亚和黑塞哥维那");
+  assert.equal(atlas.node("#heading").textContent, "波斯尼亚和黑塞哥维那服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 9);
+  assert(stages.every(stage => !stage.disabled));
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.bosniaRegion)).size, 9);
+  for (const group of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const filtered = load("?" + new URLSearchParams({
+    view: "time", country: "波斯尼亚和黑塞哥维那", bosniaRegion: "波萨维纳与萨瓦河平原",
+    period: "奥匈行政与帝国末期", who: "儿童",
+  }) + "#ba-posavina-girl-1910");
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#bosnia-region").value, "波萨维纳与萨瓦河平原");
+  assert.deepEqual(Array.from(filtered.evaluate("getItems()"), item => item.id), ["ba-posavina-girl-1910"]);
+  assert.equal(filtered.writtenUrl().searchParams.get("who"), "儿童");
+
+  filtered.evaluate('setCountry("斯洛文尼亚")');
+  assert.equal(filtered.node("#bosnia-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("bosniaRegion"), false);
+});

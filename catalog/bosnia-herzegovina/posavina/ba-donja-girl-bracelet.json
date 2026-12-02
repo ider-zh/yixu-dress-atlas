@@ -1,0 +1,37 @@
+{
+  "id": "ba-donja-girl-bracelet",
+  "title": "下多利纳的小尺寸凸钮青铜镯",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "史前、铁器时代与罗马扩张",
+  "bosniaRegion": "波萨维纳与萨瓦河平原",
+  "date": -276,
+  "yearRange": [
+    -300,
+    -251
+  ],
+  "when": "公元前 3 世纪前半",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 格拉迪什卡附近下多利纳，出土地",
+  "place": "格拉迪什卡附近下多利纳，出土地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬服饰附件"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬服饰附件",
+  "material": "青铜",
+  "short": "开口镯表面有凸钮，开口两端邻近横向细肋。",
+  "background": "馆方依据内径较小判断这件下多利纳型铜镯可能由女孩使用，并单独记载当地一处可确认的同类手镯墓葬组合。",
+  "caveat": "主图示现存器物形态，年龄根据馆方对尺寸的解释索引，佩戴手与配套袖口未详。",
+  "sources": [
+    [
+      "波黑国家博物馆 · 下多利纳型手镯",
+      "https://zemaljskimuzej.ba/predmet/narukvica-tipa-donja-dolina/"
+    ]
+  ],
+  "reference": null
+}

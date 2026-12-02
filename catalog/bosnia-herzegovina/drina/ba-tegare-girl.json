@@ -1,0 +1,37 @@
+{
+  "id": "ba-tegare-girl",
+  "title": "泰加雷墓浮雕中女童的长袖衣与肩披",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "罗马时期与晚期古代",
+  "bosniaRegion": "东部波斯尼亚与德里纳河谷",
+  "date": 249,
+  "yearRange": [
+    200,
+    299
+  ],
+  "when": "公元 3 世纪",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 布拉图纳茨泰加雷，发现地",
+  "place": "布拉图纳茨泰加雷，发现地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "石刻中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "石刻中的服饰",
+  "material": "石刻；纤维未详",
+  "short": "上层刻出成年女子与女孩同着长袖衣，肩部留有披层。",
+  "background": "Lozić 目录第 178 号，波黑国家博物馆编号 266。只取上排女性之间可辨的女童。",
+  "caveat": "主图用素色衣模呈可见的长袖与肩披。纤维、颜色与完整下摆未详。",
+  "sources": [
+    [
+      "Edisa Lozić · 罗马达尔马提亚内陆墓碑 178 号",
+      "https://omp.zrc-sazu.si/zalozba/catalog/download/1950/8063/1433?inline=1#page=189"
+    ]
+  ],
+  "reference": null
+}

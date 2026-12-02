@@ -1,0 +1,41 @@
+{
+  "id": "ba-kupres-mower",
+  "title": "库普雷斯割草赛的男子工作衣层",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "独立、战争年代与当代",
+  "bosniaRegion": "中西部高原与利夫诺",
+  "date": 2026,
+  "yearRange": [
+    2020,
+    2026
+  ],
+  "when": "2020 年列入名录；照片发表于 2026 年",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 库普雷斯高原斯特尔利亚尼察草地，习俗与活动所在地",
+  "place": "库普雷斯高原斯特尔利亚尼察草地，习俗与活动所在地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代习俗纪实"
+  ],
+  "evidence": true,
+  "evidenceType": "当代习俗纪实",
+  "material": "影像可见布料；纤维未详",
+  "short": "前景选手用白衫和白裤搭配宽红腰带，衣层随割草动作散开。",
+  "background": "联合国教科文组织记录活动每年七月举行。本站取部方图片可见层次，用来补充高原地区的劳动语境。",
+  "caveat": "图像最初拍摄日期未载。主图只示一位选手的搭配，不能代表赛事全体或其他时期。",
+  "sources": [
+    [
+      "波黑联邦文化体育部 · 库普雷斯割草比赛",
+      "https://fmks.gov.ba/en/intangible-heritage/custom-of-grass-mowing-competitions-in-kupres/"
+    ],
+    [
+      "UNESCO · 库普雷斯割草比赛习俗",
+      "https://ich.unesco.org/en/RL/grass-mowing-competition-custom-in-kupres-01512"
+    ]
+  ],
+  "reference": null
+}

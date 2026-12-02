@@ -1,0 +1,37 @@
+{
+  "id": "ba-travnik-townswoman",
+  "title": "特拉夫尼克城镇女子的短宽袖 libade",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥匈行政与帝国末期",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": 1904,
+  "yearRange": [
+    1890,
+    1918
+  ],
+  "when": "1890–1918 年（档案范围）",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 特拉夫尼克，照相馆肖像",
+  "place": "特拉夫尼克，照相馆肖像",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰照片",
+  "material": "面料未详",
+  "short": "肩线向外展，短上衣袖口宽开，胸前留垂直衣襟。",
+  "background": "历史档案标注其为本地城镇装，拍摄者为 Justina Mlađenović。",
+  "caveat": "主图仅示肖像覆盖的可辨部位；档案断代跨 1918 年，取区间中段。",
+  "sources": [
+    [
+      "萨拉热窝历史档案馆／格拉茨大学 · ZF-1022",
+      "https://gams.uni-graz.at/o:vase.2167"
+    ]
+  ],
+  "reference": null
+}

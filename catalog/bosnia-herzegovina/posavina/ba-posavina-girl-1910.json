@@ -1,0 +1,43 @@
+{
+  "id": "ba-posavina-girl-1910",
+  "title": "波萨维纳女孩的鼓袖、短背心与花纹前围",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥匈行政与帝国末期",
+  "bosniaRegion": "波萨维纳与萨瓦河平原",
+  "date": 1910,
+  "yearRange": [
+    1910,
+    1910
+  ],
+  "when": "1910 年刊载",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 萨瓦河流域的波萨维纳，服饰归属",
+  "place": "历史期刊题为波萨维纳，未标到具体城镇。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰照片",
+  "material": "照片灰阶，纤维未详",
+  "short": "浅衫鼓袖，上有饰边短背心，裙前为大面积花纹围片。",
+  "background": "刊载的肖像将着装标为该地女孩的塞尔维亚民俗服饰。",
+  "caveat": "照片可见轮廓与明暗，具体染色未载。题名指女孩，实际岁数未知。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未署名／贝尔格莱德城市图书馆期刊",
+      "https://commons.wikimedia.org/wiki/File:Narodna_no%C5%A1nja_iz_Posavine.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ba-posavina-girl-1910-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未署名／贝尔格莱德城市图书馆期刊 · 公共领域 · 缩放、转码"
+}

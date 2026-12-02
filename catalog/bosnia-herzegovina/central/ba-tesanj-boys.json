@@ -1,0 +1,43 @@
+{
+  "id": "ba-tesanj-boys",
+  "title": "泰沙尼梅希奇家族合影中两名男孩的便帽与夹衣",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥匈行政与帝国末期",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": 1905,
+  "yearRange": [
+    1900,
+    1910
+  ],
+  "when": "约 1900–1910 年",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 泰沙尼，拍摄关联地",
+  "place": "梅希奇家族的奥匈时期照片由泰沙尼当地门户刊印。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家庭合影中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "家庭合影中的服饰",
+  "material": "照片灰阶；织物未详",
+  "short": "前排两位男孩与后排成人同框，短帽及扣衣轮廓清楚，衣长和姿势有别。",
+  "background": "地方档案转录把两人认作伊索的两个儿子。",
+  "caveat": "主图仅示前排儿童的可见衣着。照片中的身份有当地来源，穿着色彩未录。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未署名／Tesanj.net",
+      "https://commons.wikimedia.org/wiki/File:Iso%2C_Adem-aga_and_Hamza_Me%C5%A1i%C4%87_with_children_Mujaga_and_Muhamed%2C_Te%C5%A1anj_%28circa_1905%29-bs.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ba-tesanj-boys-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未署名／Tesanj.net · 公共领域 · 缩放、转码"
+}

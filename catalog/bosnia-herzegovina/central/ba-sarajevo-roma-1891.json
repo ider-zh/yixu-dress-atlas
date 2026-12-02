@@ -1,0 +1,43 @@
+{
+  "id": "ba-sarajevo-roma-1891",
+  "title": "萨拉热窝罗姆女性展装的条纹 anterija 与金线胸衣",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥匈行政与帝国末期",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": 1891,
+  "yearRange": [
+    1891,
+    1891
+  ],
+  "when": "1891 年展览与出版",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 萨拉热窝，服饰归属；展陈于维也纳",
+  "place": "萨拉热窝，服饰归属；展陈于维也纳",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史博览会图录"
+  ],
+  "evidence": true,
+  "evidenceType": "历史博览会图录",
+  "material": "图录记丝及金色刺绣，帽巾纤维未齐载",
+  "short": "展览图版第 9 幅左侧女性穿长条纹内层，胸前有短蓝衣，头部为多层包巾。",
+  "background": "出版说明列作萨拉热窝罗姆女装，另记蓝衣金绣与条纹的红黄色。",
+  "caveat": "年代是出展时间。色彩据同册文字，主图示陈列形态，不外推为该地所有人的常服。",
+  "sources": [
+    [
+      "维也纳奥地利博物馆 · 1891 年服饰展图录",
+      "https://archive.org/details/diecostumausstel00kkos/page/n64/mode/1up"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ba-sarajevo-roma-1891-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "J. Löwy／Karl Masner 服饰展图录 · 公共领域 · 缩放、转码"
+}

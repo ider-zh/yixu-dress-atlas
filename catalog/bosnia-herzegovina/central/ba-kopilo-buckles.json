@@ -1,0 +1,36 @@
+{
+  "id": "ba-kopilo-buckles",
+  "title": "科皮洛成年墓的两件锥形带件",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "史前、铁器时代与罗马扩张",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": -613,
+  "yearRange": [
+    -650,
+    -575
+  ],
+  "when": "约公元前 7 世纪中叶至 6 世纪初",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 泽尼察附近科皮洛，出土墓地",
+  "place": "泽尼察附近科皮洛，出土墓地",
+  "group": [
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬服饰附件"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬服饰附件",
+  "material": "青铜",
+  "short": "两件锥形带件以弧线纹形成外环。",
+  "background": "墓 18 个体经研究估计约 25 至 35 岁，另见扣针、耳或鬓侧环饰等。",
+  "caveat": "主图只示两件带件，纺织品、固定方式与性别均不作推定。",
+  "sources": [
+    [
+      "波黑国家博物馆考古年刊 · 科皮洛墓 18，图 3",
+      "https://zemaljskimuzej.ba/app/uploads/glasnik/gzm-ns-a-56-2024.pdf#page=19"
+    ]
+  ],
+  "reference": null
+}

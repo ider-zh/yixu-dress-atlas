@@ -1,0 +1,43 @@
+{
+  "id": "ba-interwar-street-men",
+  "title": "萨拉热窝街拍中两位男子的无檐帽、宽裤与束腿",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "南斯拉夫王国与二战时期",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": 1930,
+  "yearRange": [
+    1925,
+    1935
+  ],
+  "when": "约 1930 年",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 萨拉热窝，摄制地",
+  "place": "游客相册中的萨拉热窝银盐照片。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史街头照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史街头照片",
+  "material": "摄影灰阶；纤维未详",
+  "short": "两人的短帽与裤脚搭法各异，明亮鞋面及窄脚口可辨。",
+  "background": "相册把拍摄时间整体归为约 1930 年。",
+  "caveat": "主图取老街照片人物的可见衣形，布色、工作种类与具体身份未详。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未署名",
+      "https://commons.wikimedia.org/wiki/File:Two_men_in_Sarajevo%2C_ca.1930.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ba-interwar-street-men-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未署名 · 公共领域 · 缩放、转码"
+}

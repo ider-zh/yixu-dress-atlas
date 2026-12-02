@@ -1,0 +1,50 @@
+{
+  "id": "ba-radimlja-figure",
+  "title": "拉迪姆利亚墓石举臂人物的腰身刻线",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥斯曼时期",
+  "bosniaRegion": "黑塞哥维那与内雷特瓦河谷",
+  "date": 1500,
+  "yearRange": [
+    1450,
+    1550
+  ],
+  "when": "约 15 世纪后半至 16 世纪前半（墓地历史）",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 斯托拉茨附近拉迪姆利亚，石刻所在地",
+  "place": "斯托拉茨边的拉迪姆利亚石墓群。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "石刻中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "石刻中的服饰",
+  "material": "石刻；织物材质未知",
+  "short": "人物举臂，躯干与腰部留有明显水平刻线。",
+  "background": "墓地多处墓碑有高度程式化的人物。衣着只能取可读腰线和少量躯干层次。",
+  "caveat": "年代跨王国及奥斯曼时期，按范围中点索引；主图中的带状布和下缘衣褶是对横向刻线的示意，无法由刻石判定实际腰带、布色或材质。",
+  "sources": [
+    [
+      "斯托拉茨市 · 拉迪姆利亚墓地",
+      "https://stolac.gov.ba/radimlja-nekropola-stecaka/"
+    ],
+    [
+      "波斯尼亚王国博物馆 · 拉迪姆利亚",
+      "https://muzejbosanskogkraljevstva.ba/en/radimlja-2/"
+    ],
+    [
+      "图像档案 · Prof saxx",
+      "https://commons.wikimedia.org/wiki/File:Radimlja_gable_chest_knight.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/ba-radimlja-figure-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Prof saxx · CC BY 4.0 · 缩放、转码"
+}

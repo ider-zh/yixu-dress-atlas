@@ -1,0 +1,36 @@
+{
+  "id": "ba-ribic-dancer",
+  "title": "里比奇刻纹葬瓮舞者的收腰上衣与钟形裙",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "史前、铁器时代与罗马扩张",
+  "bosniaRegion": "西北克拉伊纳与乌纳河谷",
+  "date": -401,
+  "yearRange": [
+    -500,
+    -301
+  ],
+  "when": "刻纹暂定公元前 5–4 世纪",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 比哈奇附近里比奇，出土地",
+  "place": "比哈奇附近里比奇，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "刻纹中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "刻纹中的服饰",
+  "material": "刻纹载体为石质葬瓮；衣料未知",
+  "short": "葬礼队列的一类人物上身较收，裙轮廓外张，留少量纵向线纹。",
+  "background": "Wilkes 将刻纹与乌纳河谷亚波德人的墓葬图像同读，并讨论葬瓮后期使用。",
+  "caveat": "刻线有不同读法。主图以中性色示轮廓，无从判断织物、身份和具体穿法。",
+  "sources": [
+    [
+      "John J. Wilkes · The Illyrians 图 23",
+      "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Adriatic/Illyrians-Wilkes1996.pdf#page=219"
+    ]
+  ],
+  "reference": null
+}

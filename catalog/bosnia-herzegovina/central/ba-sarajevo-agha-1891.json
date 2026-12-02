@@ -1,0 +1,43 @@
+{
+  "id": "ba-sarajevo-agha-1891",
+  "title": "萨拉热窝阿迦展装的斑点缠头与深蓝垂袖衣",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥匈行政与帝国末期",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": 1891,
+  "yearRange": [
+    1891,
+    1891
+  ],
+  "when": "1891 年展览与出版",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 萨拉热窝，服饰归属；展陈于维也纳",
+  "place": "萨拉热窝，服饰归属；展陈于维也纳",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史博览会图录"
+  ],
+  "evidence": true,
+  "evidenceType": "历史博览会图录",
+  "material": "图录记丝质内层、条纹衣和深蓝外衣",
+  "short": "右侧展像留长白须，配点纹缠头、条纹内层和小腿收束的深色下衣。",
+  "background": "展览图录将图版右像标为萨拉热窝的阿迦（头衔）。白须只体现展像所呈的年龄印象。",
+  "caveat": "年代是出展时间。色彩据同册文字，主图示陈列形态，不外推为该地所有人的常服。",
+  "sources": [
+    [
+      "维也纳奥地利博物馆 · 1891 年服饰展图录",
+      "https://archive.org/details/diecostumausstel00kkos/page/n64/mode/1up"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ba-sarajevo-agha-1891-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "J. Löwy／Karl Masner 服饰展图录 · 公共领域 · 缩放、转码"
+}

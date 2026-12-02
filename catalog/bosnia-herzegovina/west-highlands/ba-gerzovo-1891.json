@@ -1,0 +1,43 @@
+{
+  "id": "ba-gerzovo-1891",
+  "title": "盖尔佐沃少女服饰的浅色呢披与银币饰层",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥匈行政与帝国末期",
+  "bosniaRegion": "中西部高原与利夫诺",
+  "date": 1891,
+  "yearRange": [
+    1891,
+    1891
+  ],
+  "when": "1891 年展览与出版",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 盖尔佐沃，旧亚伊采辖区，服饰归属；展陈于维也纳",
+  "place": "盖尔佐沃，旧亚伊采辖区，服饰归属；展陈于维也纳",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史博览会图录"
+  ],
+  "evidence": true,
+  "evidenceType": "历史博览会图录",
+  "material": "图录记呢料、绣巾、银币",
+  "short": "浅色衫裙和白绣巾着于同组，胸、腰和头部分布银币装饰，前围有多色纹。",
+  "background": "第 19 图版中央，以乡村东正教少女衣装展出。原文未记录穿着者实际岁数。",
+  "caveat": "年代是出展时间。色彩据同册文字，主图示陈列形态，不外推为该地所有人的常服。",
+  "sources": [
+    [
+      "维也纳奥地利博物馆 · 1891 年服饰展图录",
+      "https://archive.org/details/diecostumausstel00kkos/page/n84/mode/1up"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ba-gerzovo-1891-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "J. Löwy／Karl Masner 服饰展图录 · 公共领域 · 缩放、转码"
+}

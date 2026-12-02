@@ -1,0 +1,41 @@
+{
+  "id": "ba-zvornik-boy",
+  "title": "兹沃尔尼克墓碑中男孩的短肩披",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "罗马时期与晚期古代",
+  "bosniaRegion": "东部波斯尼亚与德里纳河谷",
+  "date": 225,
+  "yearRange": [
+    150,
+    250
+  ],
+  "when": "约公元 150–250 年（石刻数据库）",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 兹沃尔尼克，发现地",
+  "place": "兹沃尔尼克，发现地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "石刻中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "石刻中的服饰",
+  "material": "石刻；纤维未详",
+  "short": "孩童肩头披层沿胸口下降，一旁成年男子穿有类似肩披。",
+  "background": "碑铭与石刻档案将儿童识为 Hermetianus。Lozić 编号 171，笼统归于公元 3 世纪。",
+  "caveat": "基于正面石刻示可读的肩披，男孩的腿部衣着、纤维与本色未详。",
+  "sources": [
+    [
+      "罗马石像数据库 Ubi Erat Lupa · 23740",
+      "https://lupa.at/23740"
+    ],
+    [
+      "Edisa Lozić · 罗马达尔马提亚内陆墓碑 171 号",
+      "https://omp.zrc-sazu.si/zalozba/catalog/download/1950/8063/1433?inline=1#page=184"
+    ]
+  ],
+  "reference": null
+}

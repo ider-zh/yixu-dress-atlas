@@ -1,0 +1,45 @@
+{
+  "id": "ba-sarajevo-family-1900",
+  "title": "萨拉热窝青年夫妇与婴儿的照相馆衣装",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥匈行政与帝国末期",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": 1901,
+  "yearRange": [
+    1898,
+    1905
+  ],
+  "when": "约 1900 年",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 萨拉热窝，摄制地",
+  "place": "Anton Schädler 在萨拉热窝的照相馆。",
+  "group": [
+    "男性",
+    "女性",
+    "成人",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家庭照相馆肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "家庭照相馆肖像",
+  "material": "摄影未确证面料",
+  "short": "两张合成档案的左幅有婴儿，成人身上的硬领和扣衣与婴儿包裹的柔软布层相对。",
+  "background": "同一档案右幅较早，只有夫妇，可见欧洲城市式照相馆服装。",
+  "caveat": "主图仅以左幅三人可见层次作研究。具体颜色和衣物购买地点未录。",
+  "sources": [
+    [
+      "图像档案 · Anton Schädler／档案合成文件",
+      "https://commons.wikimedia.org/wiki/File:Anton_Sch%C3%A4dler%2C_Young_couple_with_child_%28Sarajevo%2C_1900%29.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ba-sarajevo-family-1900-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Anton Schädler／档案合成文件 · CC BY-SA 4.0 · 缩放、转码"
+}
