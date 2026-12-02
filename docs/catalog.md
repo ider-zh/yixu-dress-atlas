@@ -52,6 +52,7 @@
 | `algeriaPeriod`、`algeriaRegion` | 阿尔及利亚七期服饰时间线与今地理分区。沿海城市、山地、撒哈拉北缘及南部绿洲分别以证据地点归组。 |
 | `madagascarPeriod`、`madagascarRegion` | 马达加斯加六期服饰时间线与今地理分区。高地、东部、南部、西部和北部按证据地点归组。 |
 | `boliviaPeriod`、`boliviaRegion` | 玻利维亚七期服饰时间线与今地理分区。高原、山谷、查科及东部和北部低地按证据地点归组。 |
+| `albaniaPeriod`、`albaniaRegion` | 阿尔巴尼亚八个历史分期和地域标签。按现国界索引，区分出土、产地、所描地域、摄制地及传承地。 |
 | `paraguayPeriod`、`paraguayRegion` | 巴拉圭七个历史分期和地域标签。区分出土、制作、图像所描、拍摄及服饰传统归属。 |
 | `maltaPeriod`、`maltaRegion` | 马耳他七个历史分期和地域标签。区分出土、制作、图像所描、拍摄及服饰传统归属。 |
 | `cyprusPeriod`、`cyprusRegion` | 塞浦路斯七个历史分期和地域标签。区分出土、制作、图像所描、拍摄及服饰传统归属。 |
