@@ -1,0 +1,37 @@
+{
+  "id": "bo-moxos-wegner-weaver",
+  "title": "莫霍斯织工坐姿中的浅调宽衣",
+  "country": "玻利维亚",
+  "region": "南美洲",
+  "boliviaRegion": "贝尼、潘多与北部低地",
+  "boliviaPeriod": "共和国建立至全国革命前",
+  "date": 1928,
+  "yearRange": [
+    1927,
+    1929
+  ],
+  "when": "约 1927 年 4 月至 1929 年 3 月（档案估计）",
+  "indexPlace": "玻利维亚 · 莫霍斯，贝尼",
+  "place": "档案注明记录区域为玻利维亚莫霍斯，村镇未录。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "田野档案照片",
+  "material": "单色照片所见织物；纤维未详",
+  "tags": [
+    "田野档案照片"
+  ],
+  "short": "背向坐在机具前的女子身上有浅调宽衣，布褶由肩背向腰下垂，头发覆盖一部分肩颈线。",
+  "background": "Richard N. Wegner 照片由德累斯顿相关档案收藏，摄影研究以《莫霍斯妇女》为图注。",
+  "caveat": "复原取坐姿背影，省去织机和背景。衣领、袖口、前面系合方式及面料在该角度无法确定；局部内搭是展示选择。",
+  "sources": [
+    [
+      "《El tejido en las fotografías etnohistóricas》 · 莫霍斯妇女照片",
+      "https://www.scielo.org.bo/scielo.php?pid=S2077-33232020000200010&script=sci_arttext"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bo-chiquitos-1831-tunic",
+  "title": "奇基托斯男子的浅色无袖长衣",
+  "country": "玻利维亚",
+  "region": "南美洲",
+  "boliviaRegion": "圣克鲁斯与东部低地",
+  "boliviaPeriod": "共和国建立至全国革命前",
+  "date": 1831,
+  "yearRange": [
+    1831,
+    1831
+  ],
+  "when": "1831 年（旅行绘图），约 1846–1847 年图版刊行",
+  "indexPlace": "玻利维亚 · 奇基托斯，今圣克鲁斯省",
+  "place": "图版把服装归于奇基托斯省，未列人物村落。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史旅行图版",
+  "material": "印刷图示织物；原料与颜色未载",
+  "tags": [
+    "历史旅行图版"
+  ],
+  "short": "左起第二人穿浅色直身长衣。领口呈浅 V 形，臂口无长袖，下缘抵膝附近，颈部垂小十字形饰。",
+  "background": "Alcide d’Orbigny 旅行图版收录奇基托斯男女人物。维基共享资源将画稿对应的旅行年份标为 1831 年，部分图版索引刊行为 1846 年，卷册另见 1847 年。",
+  "caveat": "复原只取左起第二位男子。线刻表现及深浅为依据，服装纤维、色泽、人物名字和原场景不详。",
+  "sources": [
+    [
+      "维基共享资源 · Alcide d’Orbigny，Chiquitos 历史图版",
+      "https://commons.wikimedia.org/wiki/File:Chiquitos.jpg"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/bo-chiquitos-1831-tunic-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Alcide d’Orbigny《Chiquitos》约 1846–1847 年刊图，公有领域。保留完整图版并转为 WebP。"
+}

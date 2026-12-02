@@ -1,0 +1,40 @@
+{
+  "id": "bo-oruro-puqui-unku",
+  "title": "奥鲁罗普基褐色 Unku 束衣",
+  "country": "玻利维亚",
+  "region": "南美洲",
+  "boliviaRegion": "奥鲁罗与西部高原",
+  "boliviaPeriod": "地方诸政权与印加扩张",
+  "date": 1210,
+  "yearRange": [
+    1000,
+    1420
+  ],
+  "when": "公元 1000–1420 年（馆藏断代）",
+  "indexPlace": "玻利维亚 · 普基，拉迪斯劳·卡夫雷拉省",
+  "place": "MUSEF 将织物产地登记为奥鲁罗普基。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "馆藏染织",
+  "material": "骆驼科动物纤维、天然染料",
+  "tags": [
+    "馆藏染织"
+  ],
+  "short": "褐底织物在双肩折合成衣身，臂口和领旁有阶梯形彩纹。侧缘还有窄红蓝条。",
+  "background": "MUSEF 3106 为普基风格的封闭式 Unku。单幅织物沿肩对折，侧边以圈缝合，留出领口和两臂孔。",
+  "caveat": "断代跨越蒂瓦纳科末期和晚期地方诸政权。复原以区间中值归组，内搭、原佩戴者及实际腰部处理未详。",
+  "sources": [
+    [
+      "玻利维亚国立民族志与民俗博物馆 · 普基 Unku，3106（图版）",
+      "https://www.musef.gob.bo/medios/editorial/catalogos/2019_Vistiendo_Memorias.pdf#page=241"
+    ],
+    [
+      "馆藏目录 · 对应的器物说明",
+      "https://www.musef.gob.bo/medios/editorial/catalogos/2019_Vistiendo_Memorias.pdf#page=242"
+    ]
+  ],
+  "reference": null
+}

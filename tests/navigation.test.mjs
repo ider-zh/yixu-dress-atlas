@@ -2065,3 +2065,28 @@ test("Madagascar combines period, region and population with a carrier detail li
   assert.equal(carrier.node("#madagascar-region-filter").hidden, true);
   assert.equal(carrier.writtenUrl().searchParams.has("madagascarRegion"), false);
 });
+
+test("Bolivia exposes seven periods and combines highland region and children's detail", () => {
+  const atlas = load("?view=time&country=玻利维亚");
+  assert.equal(atlas.node("#heading").textContent, "玻利维亚服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.boliviaRegion)).size, 8);
+  for (const population of ["男性", "女性", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(population)), population);
+  }
+
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "玻利维亚", boliviaRegion: "拉巴斯与的的喀喀湖",
+    period: "共和国建立至全国革命前", who: "儿童",
+  }) + "#bo-la-paz-child-sailor");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#bolivia-region").value, "拉巴斯与的的喀喀湖");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id).sort(),
+    ["bo-la-paz-child-sailor", "bo-murillo-child-ruffled-cap"]);
+  child.evaluate('setCountry("马达加斯加")');
+  assert.equal(child.node("#bolivia-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("boliviaRegion"), false);
+});

@@ -1,0 +1,41 @@
+{
+  "id": "bo-tiwanaku-barbado-skirt",
+  "title": "蒂瓦纳科巴尔瓦多石像的裙形纹带",
+  "country": "玻利维亚",
+  "region": "南美洲",
+  "boliviaRegion": "拉巴斯与的的喀喀湖",
+  "boliviaPeriod": "早期聚落与高地形成期",
+  "date": 150,
+  "yearRange": [
+    -200,
+    500
+  ],
+  "when": "约公元前 200 年至公元 500 年（晚期形成阶段）",
+  "indexPlace": "玻利维亚 · 蒂瓦纳科半地下神庙",
+  "place": "巴尔瓦多石像现立于蒂瓦纳科半地下神庙。发掘与遗址管理机构将其列为当地雕刻。",
+  "group": [
+    "未限定",
+    "礼仪"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "遗址石刻图像",
+  "material": "砂岩；所示衣料原材未详",
+  "tags": [
+    "遗址石刻图像"
+  ],
+  "short": "石像下部有横带和连续刻纹。蒂瓦纳科遗址管理机构把该处释为裙形服饰，带有人面猫科动物图纹。",
+  "background": "John W. Janusek 将巴尔瓦多石像纳入晚期形成阶段，研究图 8C 展示正侧两个视角。",
+  "caveat": "复原只示意可辨的下部纹带。刻纹的织法、色彩、服饰的实用裁法及穿着者身份均未确定。",
+  "sources": [
+    [
+      "蒂瓦纳科考古管理机构 · Monolito Barbado",
+      "https://tiwanaku.gob.bo/sitio-arqueologico/"
+    ],
+    [
+      "John W. Janusek · 蒂瓦纳科晚期形成阶段石刻，图 8",
+      "https://biblioteca.munimollendo.gob.pe/wp-content/uploads/2021/10/PATIOS-HUNDIDOS-ENCUENTROS-RITUALES-Y-EL-AUGE-DE-TIWANAKU-COMO-CENTRO-RELIGIOSO-PANREGIONAL.pdf#page=16"
+    ]
+  ],
+  "reference": null
+}

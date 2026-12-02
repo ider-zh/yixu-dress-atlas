@@ -1,0 +1,42 @@
+{
+  "id": "bo-titicaca-walters-tunic-panel",
+  "title": "蒂瓦纳科束衣织片上的棋格与放射纹",
+  "country": "玻利维亚",
+  "region": "南美洲",
+  "boliviaRegion": "拉巴斯与的的喀喀湖",
+  "boliviaPeriod": "蒂瓦纳科与区域中心",
+  "date": 600,
+  "yearRange": [
+    400,
+    800
+  ],
+  "when": "公元 400–800 年（馆藏断代）",
+  "indexPlace": "玻利维亚 · 蒂瓦纳科，的的喀喀湖南侧",
+  "place": "沃尔特斯艺术博物馆将产地归为玻利维亚蒂瓦纳科，具体出土位置未列。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "馆藏染织残片",
+  "material": "骆驼科动物纤维",
+  "tags": [
+    "馆藏染织残片"
+  ],
+  "short": "红赭和浅色棋格位于织片两翼。深色中区有正面人物，头周由短线向外放射。",
+  "background": "沃尔特斯艺术博物馆藏 2011.20.8。馆方把织片图像与蒂瓦纳科太阳门的人物图像对照，定为公元 400–800 年。",
+  "caveat": "馆藏年代跨图谱分期，按中值索引。衣身全貌、织片的原衣位置、穿着者身份与场合尚不清楚，复原只示意织片在素衣上的比例。",
+  "sources": [
+    [
+      "沃尔特斯艺术博物馆 · Tunic Panel，2011.20.8",
+      "https://art.thewalters.org/object/2011.20.8/"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/bo-titicaca-walters-tunic-panel-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "沃尔特斯艺术博物馆 2011.20.8，CC0 1.0。织片照片等比缩放并转为 WebP。"
+}
