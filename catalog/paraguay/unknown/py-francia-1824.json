@@ -1,0 +1,44 @@
+{
+  "id": "py-francia-1824",
+  "title": "弗朗西亚铅笔肖像里的宽檐帽与高襟外衣",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "独立与共和国早期",
+  "paraguayRegion": "地点未详",
+  "date": 1824,
+  "yearRange": [
+    1824,
+    1824
+  ],
+  "when": "1824 年（肖像画稿）",
+  "indexPlace": "巴拉圭 · 巴拉圭人物，具体作画地点未录",
+  "place": "画者贝尔纳迪诺·比利亚马约尔为巴拉圭领导人弗朗西亚的前秘书。",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史铅笔肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史铅笔肖像",
+  "material": "深色宽帽、闭合高襟外衣；纤维未详",
+  "short": "左侧面人物戴帽檐翻起的宽帽，深色衣襟接近下颌，肩臂以明暗表现。",
+  "background": "画稿著录为 1824 年的在世肖像。弗朗西亚生于 1766 年，作画时近 60 岁。",
+  "caveat": "主图保留画稿的侧视及灰阶。复原裁到图中有依据的位置，扣结、颜色与纤维未录。",
+  "sources": [
+    [
+      "贝尔纳迪诺·比利亚马约尔 · 弗朗西亚肖像画稿",
+      "https://commons.wikimedia.org/wiki/File:Dr._Francia_dibujo.jpg"
+    ],
+    [
+      "参考图版权标识 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/py-francia-1824-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Bernardino Villamayor · 公有领域 · 缩放、转码"
+}

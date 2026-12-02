@@ -2404,3 +2404,30 @@ test("Malta exposes seven periods and combines region, age and detail links", ()
   assert.equal(elder.node("#malta-region-filter").hidden, true);
   assert.equal(elder.writtenUrl().searchParams.has("maltaRegion"), false);
 });
+
+test("Paraguay exposes seven periods and combines region, age and detail links", () => {
+  const atlas = load("?view=time&country=巴拉圭");
+  assert.equal(atlas.node("#heading").textContent, "巴拉圭服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert.equal(stages[0].disabled, true);
+  assert(stages.slice(1).every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.paraguayRegion)).size, 7);
+  for (const role of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+
+  assert(items.some(item => item.group.includes("男性") && item.group.includes("年长者")));
+
+  const youth = load("?" + new URLSearchParams({
+    view: "time", country: "巴拉圭", paraguayRegion: "东部省份与巴拉那河沿岸",
+    period: "民主转型以来", who: "青少年",
+  }) + "#py-ache-birthday-2022");
+  assert.equal(youth.node("#detail").open, true);
+  assert.equal(youth.node("#paraguay-region").value, "东部省份与巴拉那河沿岸");
+  assert.deepEqual(Array.from(youth.evaluate("getItems()"), item => item.id), ["py-ache-birthday-2022"]);
+  youth.evaluate('setCountry("不丹")');
+  assert.equal(youth.node("#paraguay-region-filter").hidden, true);
+  assert.equal(youth.writtenUrl().searchParams.has("paraguayRegion"), false);
+});

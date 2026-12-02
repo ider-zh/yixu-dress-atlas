@@ -1,0 +1,41 @@
+{
+  "id": "py-ciera-woman-1757",
+  "title": "谢拉水彩左幅女子的浅色覆肩布与长裙",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "西班牙殖民与传教区",
+  "paraguayRegion": "阿松森与中央省",
+  "date": 1754,
+  "yearRange": [
+    1754,
+    1758
+  ],
+  "when": "约 1754 年（图版研究）",
+  "indexPlace": "巴拉圭 · 阿松森，服饰研究指认",
+  "place": "Beatriz G. de Bosio 将画册这对服饰图归为阿松森服装。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "殖民水彩画稿"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民水彩画稿",
+  "material": "浅色头肩覆布与长裙；纤维未详",
+  "short": "水彩左幅女子头肩覆有浅布，衣身及踝，裙脚附近有偏冷的色面。",
+  "background": "米格尔·安东尼奥·谢拉把人物服饰编入描写拉普拉塔河、巴拉那河与巴拉圭河流域的手稿地图册。",
+  "caveat": "图版研究估在约 1754 年，整册馆藏定为 1758 年。主图沿用画面的色面和轮廓，原始纤维和系法未录。",
+  "sources": [
+    [
+      "巴西国家图书馆数字馆藏 · Miguel Antônio Ciera 水彩地图册",
+      "https://bdlb.bn.gov.br/acervo/handle/20.500.12156.3/15217?locale-attribute=en"
+    ],
+    [
+      "Beatriz G. de Bosio · 阿松森服饰，水彩图版",
+      "https://www.corredordelasideas.org/docs/ppt/paisaje_fisico_politico_octubre.pdf#page=49"
+    ]
+  ],
+  "reference": null
+}

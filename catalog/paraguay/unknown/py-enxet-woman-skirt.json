@@ -1,0 +1,36 @@
+{
+  "id": "py-enxet-woman-skirt",
+  "title": "恩赫特馆藏彩绘皮质女裙",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "三国同盟战争至战后重建",
+  "paraguayRegion": "地点未详",
+  "date": 1925,
+  "yearRange": [
+    1925,
+    1925
+  ],
+  "when": "1925 年（入藏记录）",
+  "indexPlace": "巴拉圭 · 巴拉圭，具体采集点未录",
+  "place": "馆藏目录归于巴拉圭恩赫特，具体地点未录。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰实物",
+  "material": "皮革、颜料；约 148 × 77 厘米",
+  "short": "皮质展开呈长方形，面上留有深浅不一的线纹和色块。",
+  "background": "彩绘皮裙可与查科的缀珠流苏皮裙对读，观察不同的表面处理。",
+  "caveat": "1925 年为购入时间，原收购来源、制作年份、穿着者与系法未录。",
+  "sources": [
+    [
+      "史密森尼国家美洲印第安人博物馆 · 14/600",
+      "https://americanindian.si.edu/collections-search/object/NMAI_151235"
+    ]
+  ],
+  "reference": null
+}

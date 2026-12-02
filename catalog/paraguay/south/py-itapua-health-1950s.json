@@ -1,0 +1,37 @@
+{
+  "id": "py-itapua-health-1950s",
+  "title": "伊塔普阿卫生人员群照中的浅色宽翻领衣",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "斯特罗斯纳时期",
+  "paraguayRegion": "南部伊塔普阿与米西奥内斯",
+  "date": 1955,
+  "yearRange": [
+    1950,
+    1959
+  ],
+  "when": "20 世纪 50 年代（图录估年）",
+  "indexPlace": "巴拉圭 · 伊塔普阿地区，档案归类",
+  "place": "卫生部历史图册将照片归为本地区 20 世纪 50 年代卫生人员合影。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "浅色宽翻领衣，原料未详",
+  "short": "前排近中央站起的女性长衣偏浅，折领跨向肩部，在合影中较醒目。",
+  "background": "群像可观察卫生人员合影中正式着装的差异。",
+  "caveat": "图录给出十年范围，跨越 1954 年分界。本条以中点索引，具体职业与衣服是否统一制式未录。",
+  "sources": [
+    [
+      "巴拉圭公共卫生部 · 伊塔普阿地区历史照片，图录第 166 页",
+      "https://www.mspbs.gov.py/dependencias/portal/adjunto/a354cf-LasaludentiemposdeStroessner19541989.pdf#page=166"
+    ]
+  ],
+  "reference": null
+}

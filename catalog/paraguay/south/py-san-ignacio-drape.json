@@ -1,0 +1,40 @@
+{
+  "id": "py-san-ignacio-drape",
+  "title": "圣伊格纳西奥木雕圣像的肩腰缠披",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "西班牙殖民与传教区",
+  "paraguayRegion": "南部伊塔普阿与米西奥内斯",
+  "date": 1750,
+  "yearRange": [
+    1700,
+    1799
+  ],
+  "when": "18 世纪（雕像照片著录）",
+  "indexPlace": "巴拉圭 · 圣伊格纳西奥瓜苏，收藏地",
+  "place": "图照记录巴拉圭南部圣伊格纳西奥瓜苏教区博物馆展出的殖民宗教木雕。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "殖民彩绘木雕"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民彩绘木雕",
+  "material": "原证据为彩绘木雕，服饰纤维未详",
+  "short": "深浅布层横绕肩部，再汇合到腰间，较长的折面下垂。",
+  "background": "国家文化秘书处记录博物馆包含瓜拉尼工匠与耶稣会人员在 17 至 18 世纪制作的木雕。",
+  "caveat": "本条只取馆照这尊雕像的衣褶，省略人物和所持之物。藏址已知，制作村落和衣料未确认。",
+  "sources": [
+    [
+      "巴拉圭国家文化秘书处 · 圣伊格纳西奥瓜拉尼耶稣会博物馆",
+      "https://agendarte.cultura.gov.py/evento/museo-jesuitico-guarani-de-san-ignacio"
+    ],
+    [
+      "Wikimedia Commons · 圣伊格纳西奥博物馆雕像档案 7507",
+      "https://commons.wikimedia.org/wiki/File:Museo_Diocesano_de_San_Ignacio_Guaz%C3%BA_7507.jpg"
+    ]
+  ],
+  "reference": null
+}

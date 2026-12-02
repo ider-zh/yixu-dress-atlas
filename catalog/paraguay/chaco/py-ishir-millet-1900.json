@@ -1,0 +1,41 @@
+{
+  "id": "py-ishir-millet-1900",
+  "title": "五月十四日港米列特肖像的羽饰",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "三国同盟战争至战后重建",
+  "paraguayRegion": "查科与巴拉圭河西岸",
+  "date": 1900,
+  "yearRange": [
+    1896,
+    1901
+  ],
+  "when": "约 1896–1901 年（照片著录）",
+  "indexPlace": "巴拉圭 · 五月十四日港，照片地点",
+  "place": "博贾尼照片转录将人物标为米列特，摄于五月十四日港。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史民族志照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史民族志照片",
+  "material": "羽毛和系绳；细部材料未详",
+  "short": "正面人物头上可辨低位环束和横向伸展的少量羽饰。",
+  "background": "肖像可与史密森尼收藏的伊希尔实物并列观察形态。图注使用历史族名 Chamacoco。",
+  "caveat": "只示头饰局部。单张历史肖像没有确认羽种、编结方式及特定仪式含义。",
+  "sources": [
+    [
+      "Guido Boggiani · 米列特肖像转录",
+      "https://commons.wikimedia.org/wiki/File:Boggiani00.jpg"
+    ],
+    [
+      "史密森尼国家人类学档案 · 博贾尼照片收藏目录",
+      "https://sova.si.edu/record/naa.photolot.8"
+    ]
+  ],
+  "reference": null
+}
