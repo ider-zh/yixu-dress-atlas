@@ -1,0 +1,60 @@
+name: One-time merged branch cleanup
+on:
+  push:
+    paths:
+      - '.github/workflows/prune-merged-branches.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: read
+
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete only unchanged heads of merged pull requests
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const { owner, repo } = context.repo;
+            const prs = await github.paginate(github.rest.pulls.list, {
+              owner, repo, state: 'closed', per_page: 100,
+            });
+            const branches = await github.paginate(github.rest.repos.listBranches, {
+              owner, repo, per_page: 100,
+            });
+            const merged = new Map();
+            for (const pr of prs) {
+              if (pr.merged_at && pr.base.ref === 'main' &&
+                  pr.head.repo?.full_name === `${owner}/${repo}`) {
+                merged.set(pr.head.ref, pr.head.sha);
+              }
+            }
+            const deleted = [];
+            const skipped = [];
+            for (const branch of branches) {
+              if (branch.name === 'main' || branch.protected) continue;
+              const expectedSha = merged.get(branch.name);
+              if (!expectedSha || expectedSha !== branch.commit.sha) {
+                skipped.push(branch.name);
+                continue;
+              }
+              const { data: ref } = await github.rest.git.getRef({
+                owner, repo, ref: `heads/${branch.name}`,
+              });
+              if (ref.object.sha !== expectedSha) {
+                skipped.push(branch.name + ' (head moved)');
+                continue;
+              }
+              await github.rest.git.deleteRef({
+                owner, repo, ref: `heads/${branch.name}`,
+              });
+              deleted.push(branch.name);
+              core.info(`Deleted ${branch.name}`);
+            }
+            await core.summary.addHeading('Merged branch cleanup')
+              .addRaw(`Deleted: ${deleted.length} | Skipped: ${skipped.length}`)
+              .write();
+            core.info(JSON.stringify({ deleted, skipped }));
