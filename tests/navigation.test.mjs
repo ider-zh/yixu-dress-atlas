@@ -2305,3 +2305,27 @@ test("Panama exposes seven periods and supports regional and age filters", () =>
   assert.equal(child.node("#panama-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("panamaRegion"), false);
 });
+
+test("Bhutan exposes five periods and combines region, population and detail links", () => {
+  const atlas = load("?view=time&country=不丹");
+  assert.equal(atlas.node("#heading").textContent, "不丹服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 5);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.bhutanRegion)).size, 8);
+  for (const role of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "不丹", bhutanRegion: "伦孜与东北部",
+    period: "宪政时期与当代", who: "儿童",
+  }) + "#bt-yangtse-school-2013");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#bhutan-region").value, "伦孜与东北部");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["bt-yangtse-school-2013"]);
+  child.evaluate('setCountry("巴拿马")');
+  assert.equal(child.node("#bhutan-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("bhutanRegion"), false);
+});

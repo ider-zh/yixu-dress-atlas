@@ -1,0 +1,40 @@
+{
+  "id": "bt-eastern-aikapur-1900",
+  "title": "不丹东北部野蚕丝 Aikapur 基拉",
+  "country": "不丹",
+  "region": "亚洲",
+  "bhutanPeriod": "杜阿尔战争至王国建立前",
+  "bhutanRegion": "伦孜与东北部",
+  "date": 1900,
+  "yearRange": [
+    1890,
+    1910
+  ],
+  "when": "约 1900 年（馆藏估年）",
+  "indexPlace": "不丹 · 不丹东部的北段，具体织造点未详",
+  "place": "旧金山亚洲艺术博物馆将该类织造地点记为不丹东部的北段，未记具体村庄。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "material": "野蚕丝 bura，平纹与补经织纹",
+  "short": "橙底织物交替出现红、绿补经纹及细彩条。三幅织机宽度的布合为可绕裹至踝的基拉。",
+  "background": "馆藏 2003.23 的色组称 lungserma，用作特定场合的贵重织物。馆方说明基拉在肩部扣合，并在腰间束带。",
+  "caveat": "年代跨越 1907 年索引界线，按馆藏约 1900 年归档。内衫及扣件为说明基拉穿法的示意。",
+  "sources": [
+    [
+      "旧金山亚洲艺术博物馆 · 野蚕丝基拉 2003.23",
+      "https://searchcollection.asianart.org/objects/15479/womans-garment-kira"
+    ],
+    [
+      "不丹国家博物馆 · 基拉穿法",
+      "https://nationalmuseum.gov.bt/collections/third-floor/"
+    ]
+  ],
+  "reference": null
+}

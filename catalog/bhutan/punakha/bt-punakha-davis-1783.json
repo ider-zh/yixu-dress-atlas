@@ -1,0 +1,42 @@
+{
+  "id": "bt-punakha-davis-1783",
+  "title": "普那卡宗堡水彩中的赭色折角帽与浅袍",
+  "country": "不丹",
+  "region": "亚洲",
+  "bhutanPeriod": "竹巴政权与宗堡时期",
+  "bhutanRegion": "普那卡与旺杜波德朗",
+  "date": 1783,
+  "yearRange": [
+    1783,
+    1783
+  ],
+  "when": "1783 年（画作断代）",
+  "indexPlace": "不丹 · 普那卡宗堡，画中地点",
+  "place": "耶鲁英国艺术中心所藏水彩画题名标明普那卡旧冬都。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史水彩人物细节"
+  ],
+  "evidence": true,
+  "evidenceType": "历史水彩人物细节",
+  "material": "画中浅袍、赭帽与浅袖缘；实际材料未详",
+  "short": "近景最右侧站者着偏浅的垂袍，头部有赭色尖折轮廓，前臂露出浅部。",
+  "background": "Samuel Davis 随 1783 年使团行经不丹，在这幅水彩的前景描绘多位不同穿着的人物。",
+  "caveat": "人物在原画中比例小。主图重建可辨的帽、袖缘和浅袍，裁片、束腰与下衣鞋履为示意，人物身份与职业未定。",
+  "sources": [
+    [
+      "耶鲁英国艺术中心 · 普那卡宗堡水彩，B1977.14.284",
+      "https://collections.britishart.yale.edu/catalog/tms:13181"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/bt-punakha-davis-1783-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Samuel Davis，1783，耶鲁英国艺术中心 B1977.14.284。CC0 局部裁切，显示近景人物。"
+}

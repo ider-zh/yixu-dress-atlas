@@ -1,0 +1,42 @@
+{
+  "id": "bt-kushuthara-1930",
+  "title": "二十世纪初多彩补纬纹 Kushuthara 基拉",
+  "country": "不丹",
+  "region": "亚洲",
+  "bhutanPeriod": "旺楚克王朝初期",
+  "bhutanRegion": "地点未详",
+  "date": 1930,
+  "yearRange": [
+    1900,
+    1939
+  ],
+  "when": "二十世纪初（展品断代）",
+  "indexPlace": "不丹 · 不丹，织造地点未详",
+  "place": "檀香山艺术博物馆展品照片图注列不丹，未列细分产地。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "material": "棉、丝，补纬织纹",
+  "short": "布面以窄条分隔不同粗细的织纹，彩色三角形和相接的折线占据主纹带。",
+  "background": "檀香山艺术博物馆的展品标识这件服装为 Kira kushuthara。图录据其成幅织物观察纹带与服装结构。",
+  "caveat": "绝对年份与完整搭配未录。主图仅取原布纹色和基拉围裹方式，内衫及配件为示意。",
+  "sources": [
+    [
+      "檀香山艺术博物馆展品 · Kushuthara 基拉",
+      "https://commons.wikimedia.org/wiki/File:%27Kira_kushuthara%27_%28woman%27s_dress%29%2C_cotton_and_silk_with_supplementary_weft%2C_early_20th_century_Bhutanese.jpg"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/bt-kushuthara-1930-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Hiart 摄，檀香山艺术博物馆藏展品，CC0 1.0，缩放转 WebP。"
+}

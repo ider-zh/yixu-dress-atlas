@@ -1,0 +1,36 @@
+{
+  "id": "bt-cross-kira-1925",
+  "title": "彩条与十字分区的丝质基拉",
+  "country": "不丹",
+  "region": "亚洲",
+  "bhutanPeriod": "旺楚克王朝初期",
+  "bhutanRegion": "地点未详",
+  "date": 1925,
+  "yearRange": [
+    1900,
+    1950
+  ],
+  "when": "1900–1950 年（馆藏估年）",
+  "indexPlace": "不丹 · 不丹，馆藏未列具体地点",
+  "place": "馆藏归于不丹，馆方说明纹样受到拉萨织物的影响。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "material": "丝；十二条窄幅拼合",
+  "short": "彩虹细条把浅白、黄色地段隔开，小型蓝、红十字错落重复。",
+  "background": "馆藏 2001.50 的窄幅织物以丝模仿带彩条及十字的拉萨羊毛织物，记录喜马拉雅织物样式的交流。",
+  "caveat": "馆藏断代跨越 1907 年界线，按年代中点索引。局部十字及条纹接续为示意。腰带、肩扣与内衫用来展示裹穿方式。",
+  "sources": [
+    [
+      "旧金山亚洲艺术博物馆 · 丝质基拉 2001.50",
+      "https://searchcollection.asianart.org/objects/14878/womans-garment-kira"
+    ]
+  ],
+  "reference": null
+}

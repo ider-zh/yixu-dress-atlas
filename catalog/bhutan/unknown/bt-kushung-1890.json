@@ -1,0 +1,42 @@
+{
+  "id": "bt-kushung-1890",
+  "title": "十九世纪末菱纹羊毛 Kushung 长衣",
+  "country": "不丹",
+  "region": "亚洲",
+  "bhutanPeriod": "杜阿尔战争至王国建立前",
+  "bhutanRegion": "地点未详",
+  "date": 1890,
+  "yearRange": [
+    1870,
+    1899
+  ],
+  "when": "十九世纪后期（展品断代）",
+  "indexPlace": "不丹 · 不丹，产地未细分",
+  "place": "展品图注将此衣归于不丹，未列出具体地点。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "material": "羊毛，补纬织纹",
+  "short": "浅色底上菱形与长梭形暗纹上下连列，底部深色纹带下留有窄穗边。",
+  "background": "檀香山艺术博物馆展品图注将其称作 Kushung，属于羊毛补纬长衣。",
+  "caveat": "主图仅复原面料与前幅垂坠，内搭为展示所用。身份、原配下装和背面形态未录。",
+  "sources": [
+    [
+      "檀香山艺术博物馆展品 · 羊毛 Kushung",
+      "https://commons.wikimedia.org/wiki/File:%27Kushung%27_%28tunic%29%2C_wool_with_supplementary_weft%2C_late_19th_century_Bhutanese.jpg"
+    ],
+    [
+      "参考图版权标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/bt-kushung-1890-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "檀香山艺术博物馆展品。参考图采用 Wikimedia Commons 公有领域版本，缩放转 WebP。"
+}
