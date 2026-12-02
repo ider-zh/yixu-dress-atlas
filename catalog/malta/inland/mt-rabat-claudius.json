@@ -1,0 +1,41 @@
+{
+  "id": "mt-rabat-claudius",
+  "title": "拉巴特克劳狄乌斯像的大幅托加",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "罗马与拜占庭时期",
+  "maltaRegion": "姆迪纳与内陆",
+  "date": 50,
+  "yearRange": [
+    40,
+    65
+  ],
+  "when": "约公元 50 年（雕塑研究估年）",
+  "indexPlace": "马耳他 · 拉巴特，罗马宅邸出土",
+  "place": "罗马宅邸研究把该像与同址发现的其他皇室成员像并列。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古大理石像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古大理石像",
+  "material": "原证据为大理石；衣料未详",
+  "short": "服装在前身交叠，厚褶沿胸与身侧绕过，余幅向下垂落。",
+  "background": "Lowe 将此像认作皇帝克劳狄乌斯。雕塑表现罗马公共礼服的披裹层次。",
+  "caveat": "考古场所是马耳他。像主的身份指罗马皇帝，主图范围限于服饰保存部分，原料和颜色未定。",
+  "sources": [
+    [
+      "Benedict Lowe · 罗马麦利特宅邸考古图版",
+      "https://d-nb.info/1376985985/34#page=8"
+    ],
+    [
+      "马耳他遗产局 · 罗马宅邸",
+      "https://heritagemalta.mt/explore/domvs-romana/"
+    ]
+  ],
+  "reference": null
+}

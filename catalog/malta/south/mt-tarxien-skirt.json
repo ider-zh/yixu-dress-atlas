@@ -1,0 +1,40 @@
+{
+  "id": "mt-tarxien-skirt",
+  "title": "塔尔欣巨像残件的厚褶与流苏裙边",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "史前时代",
+  "maltaRegion": "马耳他岛南部",
+  "date": -3000,
+  "yearRange": [
+    -3600,
+    -2500
+  ],
+  "when": "约公元前 3600–2500 年（神庙时期）",
+  "indexPlace": "马耳他 · 塔尔欣，南部神庙遗址",
+  "place": "马耳他遗产局把这尊巨像残件定位于塔尔欣神庙建筑群南部建筑。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古雕塑"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕塑",
+  "material": "石雕服饰造型；真实衣料未详",
+  "short": "巨像只余下半部，裙缘成排垂落，局部还刻有人形轮廓。",
+  "background": "遗产局与博物馆分别用褶裙及流苏裙边描述残件，馆藏编号 14406。",
+  "caveat": "主图限于可见裙段。性别、上身穿着、纤维及局部人形刻划的用途未定。",
+  "sources": [
+    [
+      "马耳他遗产局 · 塔尔欣神庙建筑群",
+      "https://heritagemalta.mt/explore/hal-tarxien-prehistoric-complex/"
+    ],
+    [
+      "马耳他国家考古博物馆 · 馆藏 14406",
+      "https://artsandculture.google.com/asset/tarxien-colossal-statue/3gHjHEFnR1slaA?hl=en"
+    ]
+  ],
+  "reference": null
+}

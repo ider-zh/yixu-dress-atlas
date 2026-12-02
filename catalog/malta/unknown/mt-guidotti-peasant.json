@@ -1,0 +1,37 @@
+{
+  "id": "mt-guidotti-peasant",
+  "title": "圭多蒂画稿中的马耳他赤足乡村女子",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "骑士团与法国时期",
+  "maltaRegion": "地点未详",
+  "date": 1585,
+  "yearRange": [
+    1570,
+    1600
+  ],
+  "when": "约 16 世纪末（画稿研究）",
+  "indexPlace": "马耳他 · 马耳他，画稿未记村镇",
+  "place": "原题 Vilana Maltese 将画中人物指为马耳他乡村女性。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史服饰画稿"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰画稿",
+  "material": "浅长衣和兜头披布；纤维未详",
+  "short": "衣裙及踝，披布遮头并向肩背垂落，穿者赤足。",
+  "background": "马耳他旅游研究期刊引用威尼斯骑士圭多蒂的草图来辨识长衣及披布。",
+  "caveat": "主图省略画中篮筐。画稿未录村镇及纤维，色调采用研究所刊图版的可见色。",
+  "sources": [
+    [
+      "Futouristic · 早期比尔古女性服饰研究图 3",
+      "https://futouristic.scholasticahq.com/article/131672.pdf#page=21"
+    ]
+  ],
+  "reference": null
+}

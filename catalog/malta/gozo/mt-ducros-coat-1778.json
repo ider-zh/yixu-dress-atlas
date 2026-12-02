@@ -1,0 +1,47 @@
+{
+  "id": "mt-ducros-coat-1778",
+  "title": "迪克罗戈佐水彩右侧男子的深外衣和高帽",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "骑士团与法国时期",
+  "maltaRegion": "戈佐与科米诺",
+  "date": 1778,
+  "yearRange": [
+    1778,
+    1778
+  ],
+  "when": "1778 年（水彩画册）",
+  "indexPlace": "马耳他 · 戈佐岛，画中服饰题名",
+  "place": "馆藏编号 RP-T-00-494-18A，图题《戈佐服饰》；具体地点未给出。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰水彩"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰水彩",
+  "material": "深色外层、较窄下装、高帽；纤维未详",
+  "short": "画面右侧站者侧向，戴较高的帽，前臂横拢，外层溢出明显褶量。",
+  "background": "路易·迪克罗旅行画册的一页并列数人，可比较裤装、头饰和衣量。",
+  "caveat": "复原取画中右侧人物，保留画面侧视。原色、用料及精确裁剪未录。 参考图系同页画册缩放转码。",
+  "sources": [
+    [
+      "荷兰国家博物馆 · 路易·迪克罗《戈佐服饰》18A",
+      "https://www.rijksmuseum.nl/en/collection/object/Klederdrachten%2Bvan%2Beiland%2BGozo--862b0ac17f93f685334463a39f89d85d"
+    ],
+    [
+      "Wikimedia Commons · Rijksmuseum 数字版和授权",
+      "https://commons.wikimedia.org/wiki/File:Klederdrachten_van_eiland_Gozo_Costume_de_Ghozo_%28titel_op_object%29_Voyage_en_Italie%2C_en_Sicile_et_%C3%A0_Malte_-_1778_%28serietitel%29%2C_RP-T-00-494-18A.jpg"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/mt-ducros-coat-1778-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Louis Ducros／荷兰国家博物馆 · RP-T-00-494-18A · CC0 · 缩放、转码"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mt-valletta-laundry-1943",
+  "title": "瓦莱塔战时晾晒者的宽松浅色连衣裙",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "英国管治时期",
+  "maltaRegion": "瓦莱塔与大港",
+  "date": 1943,
+  "yearRange": [
+    1943,
+    1943
+  ],
+  "when": "约 1943 年（档案估年）",
+  "indexPlace": "马耳他 · 瓦莱塔，照片地点",
+  "place": "澳大利亚战争纪念馆记录拍摄于瓦莱塔。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "战时档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "战时档案照片",
+  "material": "浅色宽松连衣裙；纤维未详",
+  "short": "画面中央较近的女子抬手晾衣，穿浅色过膝裙装，袖长可见。",
+  "background": "战时照片记录了街坊晾晒衣物时的日常穿着。条目只给前景晾衣者建档。",
+  "caveat": "复原省略悬挂织物，服装原色、材质及款式来源未录。 原照由馆方标为公有领域，参考图缩放、转码。",
+  "sources": [
+    [
+      "澳大利亚战争纪念馆 · MED1128",
+      "https://www.awm.gov.au/collection/C361350"
+    ],
+    [
+      "参考图版权标识 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mt-valletta-laundry-1943-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "馆藏照片／澳大利亚战争纪念馆 · MED1128 · 公有领域 · 缩放、转码"
+}

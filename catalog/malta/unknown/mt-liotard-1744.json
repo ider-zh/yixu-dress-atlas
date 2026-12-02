@@ -1,0 +1,43 @@
+{
+  "id": "mt-liotard-1744",
+  "title": "里奥塔尔肖像里的黑披、浅胸衣与金色饰边",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "骑士团与法国时期",
+  "maltaRegion": "地点未详",
+  "date": 1744,
+  "yearRange": [
+    1740,
+    1748
+  ],
+  "when": "约 1744 年（馆藏估年）",
+  "indexPlace": "马耳他 · 马耳他服饰题材，画中地点未录",
+  "place": "馆藏题名标记马耳他服饰，未给出作画地点或人物原籍。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史服饰肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰肖像",
+  "material": "黑覆头披、黑长裙、浅胸衣与蓝布；纤维未详",
+  "short": "黑披延伸到肩部，胸前浅色，裙装配金色饰边，手中持蓝布。",
+  "background": "作品以粉彩表现 18 世纪衣层，是可查馆藏的马耳他服装个案。",
+  "caveat": "主图参考画色，蓝布用途、原料和人物姓名未定。参考图转码缩放。",
+  "sources": [
+    [
+      "美国国家美术馆 · 里奥塔尔《穿马耳他服饰的年轻女子》",
+      "https://www.nga.gov/artworks/125692-elegant-young-woman-maltese-costume"
+    ],
+    [
+      "参考图版权标识 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mt-liotard-1744-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Jean-Étienne Liotard／美国国家美术馆 · 125692 · 公有领域 · 缩放、转码"
+}

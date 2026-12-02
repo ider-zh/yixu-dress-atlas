@@ -1,0 +1,43 @@
+{
+  "id": "mt-wartime-mother-1942",
+  "title": "马耳他战时母亲抱幼儿照片里的头巾与纹样衣",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "英国管治时期",
+  "maltaRegion": "地点未详",
+  "date": 1942,
+  "yearRange": [
+    1942,
+    1942
+  ],
+  "when": "1942 年 2 月 17 日（照片）",
+  "indexPlace": "马耳他 · 马耳他，照片地点未细记",
+  "place": "澳大利亚战争纪念馆档案关联马耳他，未列出具体城镇。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "战时档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "战时档案照片",
+  "material": "头巾、浅色纹样上衣和深下层；纤维未详",
+  "short": "画面中的母亲坐在门边，头部被包覆，上身局部有细纹。",
+  "background": "这张照片记录 1942 年 2 月在马耳他的家庭生活。条目选取抱幼儿的成年人。",
+  "caveat": "复原限于人物可见衣层，幼儿和手部遮挡下的部分未详。 原照由馆方标为公有领域，参考图缩放、转码。",
+  "sources": [
+    [
+      "澳大利亚战争纪念馆 · MED0425",
+      "https://www.awm.gov.au/collection/C353540"
+    ],
+    [
+      "参考图版权标识 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mt-wartime-mother-1942-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "馆藏照片／澳大利亚战争纪念馆 · MED0425 · 公有领域 · 缩放、转码"
+}

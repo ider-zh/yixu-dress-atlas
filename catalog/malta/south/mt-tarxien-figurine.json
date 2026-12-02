@@ -1,0 +1,36 @@
+{
+  "id": "mt-tarxien-figurine",
+  "title": "塔尔欣小立像的纵纹裙",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "史前时代",
+  "maltaRegion": "马耳他岛南部",
+  "date": -3000,
+  "yearRange": [
+    -3600,
+    -2500
+  ],
+  "when": "约公元前 3600–2500 年（展览估年）",
+  "indexPlace": "马耳他 · 塔尔欣，神庙出土地",
+  "place": "纽约大学古代世界研究所展品注明出土于塔尔欣神庙。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古雕塑"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕塑",
+  "material": "原证据为黏土；真实裙料未详",
+  "short": "小立像裙段有密排纵纹，轮廓近直筒，腰际略收束。",
+  "background": "展览目录用「祭司或女祭司」作为暂定题名，另明确描述为穿裙立像，馆藏编号 9529。",
+  "caveat": "复原只示意可辨裙段，身份或性别未定，褶纹的具体制作方法未录。",
+  "sources": [
+    [
+      "纽约大学古代世界研究所 · 塔尔欣穿裙立像",
+      "https://isaw.nyu.edu/exhibitions/malta/highlight-2"
+    ]
+  ],
+  "reference": null
+}

@@ -2378,3 +2378,29 @@ test("Cyprus exposes seven periods and combines region, age and detail links", (
   assert.equal(child.node("#cyprus-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("cyprusRegion"), false);
 });
+
+test("Malta exposes seven periods and combines region, age and detail links", () => {
+  const atlas = load("?view=time&country=马耳他");
+  assert.equal(atlas.node("#heading").textContent, "马耳他服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.maltaRegion)).size, 6);
+  for (const role of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+
+  assert(items.some(item => item.group.includes("男性") && item.group.includes("年长者")));
+
+  const elder = load("?" + new URLSearchParams({
+    view: "time", country: "马耳他", maltaRegion: "瓦莱塔与大港",
+    period: "英国管治时期", who: "年长者",
+  }) + "#mt-valletta-ellis-1900");
+  assert.equal(elder.node("#detail").open, true);
+  assert.equal(elder.node("#malta-region").value, "瓦莱塔与大港");
+  assert.deepEqual(Array.from(elder.evaluate("getItems()"), item => item.id), ["mt-valletta-ellis-1900"]);
+  elder.evaluate('setCountry("不丹")');
+  assert.equal(elder.node("#malta-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("maltaRegion"), false);
+});

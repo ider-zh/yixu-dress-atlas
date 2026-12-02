@@ -1,0 +1,41 @@
+{
+  "id": "mt-nicolay-1580",
+  "title": "尼科莱版画中马耳他女子的束身衣与长裙",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "骑士团与法国时期",
+  "maltaRegion": "地点未详",
+  "date": 1580,
+  "yearRange": [
+    1580,
+    1580
+  ],
+  "when": "1580 年（威尼斯版刻出版）",
+  "indexPlace": "马耳他 · 马耳他服饰题材，威尼斯出版",
+  "place": "版刻题名《马耳他岛的女子》，未给出岛上具体地点。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰版画",
+  "material": "头饰、衣身、长裙；纤维未详",
+  "short": "版画用黑白线条表现衣身轮廓、裙部垂纹和头部配搭。",
+  "background": "尼科莱 1551 年经马耳他，现条目所用的是 1580 年意大利语版画页。",
+  "caveat": "1580 年指本版出版。灰阶复原依图，不据画中姿态推断穿者职业、社会身份或原料。",
+  "sources": [
+    [
+      "拉斯卡里迪斯基金会 · 1580 年版《马耳他岛的女子》",
+      "https://www.searchculture.gr/aggregator/edm/travelogues/000116-40357?language=en"
+    ],
+    [
+      "马耳他大学博士论文 · 尼科莱图像上下文",
+      "https://www.um.edu.mt/library/oar/bitstream/123456789/22054/1/17PHDHST001.pdf#page=91"
+    ]
+  ],
+  "reference": null
+}

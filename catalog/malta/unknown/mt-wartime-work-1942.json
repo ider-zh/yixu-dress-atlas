@@ -1,0 +1,43 @@
+{
+  "id": "mt-wartime-work-1942",
+  "title": "马耳他战时洗衣照片里赤足女子的浅色裙装",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "英国管治时期",
+  "maltaRegion": "地点未详",
+  "date": 1942,
+  "yearRange": [
+    1942,
+    1942
+  ],
+  "when": "1942 年 2 月 17 日（照片）",
+  "indexPlace": "马耳他 · 马耳他，照片地点未细记",
+  "place": "澳大利亚战争纪念馆档案关联马耳他，未列出具体城镇。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "战时档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "战时档案照片",
+  "material": "浅色裙装，赤足；纤维未详",
+  "short": "画面左侧弯身劳动者的裙衣偏浅，接近小腿，未穿鞋。",
+  "background": "与同日家庭照相邻的档案保存了不同劳动状态下的衣着。",
+  "caveat": "复原保留左侧女子衣长和侧面，省略洗衣用品，颜色为照片灰阶。 原照由馆方标为公有领域，参考图缩放、转码。",
+  "sources": [
+    [
+      "澳大利亚战争纪念馆 · MED0426",
+      "https://www.awm.gov.au/collection/C353541"
+    ],
+    [
+      "参考图版权标识 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mt-wartime-work-1942-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "馆藏照片／澳大利亚战争纪念馆 · MED0426 · 公有领域 · 缩放、转码"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mt-feneck-faldetta",
+  "title": "费内克水彩中女式法尔代塔罩头披",
+  "country": "马耳他",
+  "region": "欧洲",
+  "maltaPeriod": "英国管治时期",
+  "maltaRegion": "地点未详",
+  "date": 1850,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪（馆藏估年）",
+  "indexPlace": "马耳他 · 马耳他服饰题材，绘画地点未录",
+  "place": "大都会艺术博物馆收录的马耳他服饰研究水彩，画作未指明城镇。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰水彩"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰水彩",
+  "material": "深法尔代塔（faldetta）、浅头部内层、暖色胸前衣层；纤维未详",
+  "short": "画面右侧近景女子的黑披形成抬高轮廓，前方露浅头部内层和暖色束身衣层。",
+  "background": "Vincenzo Feneck 的水彩叠用不透明色，清楚保留深披与胸前衣层的对比。",
+  "caveat": "博物馆仅定为 19 世纪。「古装」是画题的一部分，图示服装的首次流行年代未录。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · Feneck 水彩 67.539.321",
+      "https://www.metmuseum.org/art/collection/search/363586"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/mt-feneck-faldetta-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Vincenzo Feneck／纽约大都会艺术博物馆 · 67.539.321 · CC0 · 缩放、转码"
+}
