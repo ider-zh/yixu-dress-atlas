@@ -1,0 +1,43 @@
+{
+  "id": "me-skadar-dzupeleta",
+  "title": "斯库台湖畔阿尔巴尼亚式钟形裙 dzupeleta",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "波德戈里察与泽塔平原",
+  "date": 1875,
+  "yearRange": [
+    1852,
+    1899
+  ],
+  "when": "19 世纪（馆展断代）",
+  "indexPlace": "黑山 · 斯库台湖周边，跨今黑山与阿尔巴尼亚；采蒂涅馆藏",
+  "place": "斯库台湖周边，跨今黑山与阿尔巴尼亚；采蒂涅馆藏",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "织物；横向纹带",
+  "short": "深色裙体下部外扩，横纹随裙体弧面排列。",
+  "background": "采蒂涅民族志馆将物件归入湖区阿尔巴尼亚女装。",
+  "caveat": "目录未注明湖的哪一岸，本条以跨境湖区索引，裙体以外的穿法未载。",
+  "sources": [
+    [
+      "图像档案 · Sailko／黑山国家博物馆民族志馆",
+      "https://commons.wikimedia.org/wiki/File:Dzupeleta%2C_abito_femminile_albanese_da_dintorni_del_lago_di_skandarskog%2C_xix_sec._01.JPG"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ]
+  ],
+  "reference": "images/me-skadar-dzupeleta-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码"
+}

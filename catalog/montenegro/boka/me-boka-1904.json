@@ -1,0 +1,47 @@
+{
+  "id": "me-boka-1904",
+  "title": "约 1905 年博卡水手会合影中的礼服",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "科托尔湾与西岸",
+  "date": 1905,
+  "yearRange": [
+    1905,
+    1905
+  ],
+  "when": "1905 年（照片）",
+  "indexPlace": "黑山 · 科托尔，组织关联地",
+  "place": "科托尔，组织关联地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "团体历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "团体历史照片",
+  "material": "黑白照片；纤维未详",
+  "short": "前排成员穿成组深色衣，浅纹沿襟、胸和腰段分布。",
+  "background": "照片档案标为约 1905 年，组织礼服与科托尔的海事仪式传统相连。",
+  "caveat": "只示合影中的一套衣装，照片年代仅按档案。",
+  "sources": [
+    [
+      "联合国教科文组织 · 科托尔博卡水手会的文化实践",
+      "https://ich.unesco.org/en/RL/cultural-heritage-of-boka-navy-kotor-a-festive-representation-of-a-memory-and-cultural-identity-01727"
+    ],
+    [
+      "图像档案 · 摄影者未详",
+      "https://commons.wikimedia.org/wiki/File:Bokeljska_mornarica.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/me-boka-1904-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未详 · 公共领域 · 缩放、转码"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "me-gradac-roman",
+  "title": "格拉达茨墓石成年女子的肩旁垂布",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "罗马时期与晚期古代",
+  "montenegroRegion": "杜米托尔、塔拉河与普列夫利亚",
+  "date": 274,
+  "yearRange": [
+    250,
+    299
+  ],
+  "when": "公元 3 世纪后半",
+  "indexPlace": "黑山 · 普列夫利亚格拉达茨，出土地",
+  "place": "普列夫利亚格拉达茨，出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓碑浮雕"
+  ],
+  "evidence": true,
+  "evidenceType": "墓碑浮雕",
+  "material": "石刻；织物未详",
+  "short": "女像头覆贴近两侧脸颊，在肩旁落下，儿童位于两位女子之间。",
+  "background": "研究将此碑置于三世纪后半科米尼一带的墓石传统，细部见图 1。",
+  "caveat": "主图按石刻可读形态使用灰阶，衣身长度、原色和材料未详。",
+  "sources": [
+    [
+      "塞尔维亚考古学会 · 格拉达茨图版及断代",
+      "https://arheologija.rs/wp-content/uploads/2023/08/GSAD_25_2009.pdf#page=160"
+    ]
+  ],
+  "reference": null
+}

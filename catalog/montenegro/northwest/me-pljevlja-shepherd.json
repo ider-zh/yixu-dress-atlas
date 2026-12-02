@@ -1,0 +1,42 @@
+{
+  "id": "me-pljevlja-shepherd",
+  "title": "普列夫利亚牧人长披衣",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "杜米托尔、塔拉河与普列夫利亚",
+  "date": 1875,
+  "yearRange": [
+    1852,
+    1899
+  ],
+  "when": "19 世纪（馆展断代）",
+  "indexPlace": "黑山 · 普列夫利亚，服饰归属",
+  "place": "普列夫利亚，服饰归属",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "深色织物",
+  "short": "衣身为较重的深色织物，线条由肩至下缘长垂。",
+  "background": "采蒂涅民族志馆展品分类为牧人披衣。",
+  "caveat": "只展示披衣。馆签限于职业与地域，穿衣人性别和年龄不详。",
+  "sources": [
+    [
+      "图像档案 · Sailko／黑山国家博物馆民族志馆",
+      "https://commons.wikimedia.org/wiki/File:Mantello_da_pastore%2C_pljevlja%2C_xix_sec.JPG"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ]
+  ],
+  "reference": "images/me-pljevlja-shepherd-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码"
+}

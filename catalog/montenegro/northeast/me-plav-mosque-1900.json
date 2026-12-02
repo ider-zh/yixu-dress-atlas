@@ -1,0 +1,37 @@
+{
+  "id": "me-plav-mosque-1900",
+  "title": "普拉夫聚会旧照中的头帽和颈肩衣层",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "利姆河谷、普拉夫与古西涅",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1900
+  ],
+  "when": "约 1900 年（图片随文断代）",
+  "indexPlace": "黑山 · 普拉夫，照片关联地",
+  "place": "普拉夫，照片关联地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "地方历史照片",
+  "material": "黑白照片；纤维未详",
+  "short": "前排人物头部有宽窄不一的浅暗覆盖，外衣肩部下垂。",
+  "background": "史料回顾将这幅人群照片与普拉夫宗教建筑启用相关联。",
+  "caveat": "人物并排又有遮挡，主图只展示照片中可辨的上半身。",
+  "sources": [
+    [
+      "Fatih Hadžić · 普拉夫与古西涅的回顾照片",
+      "https://avlija.me/fatih-hadzic-plav-gusinje/"
+    ]
+  ],
+  "reference": null
+}

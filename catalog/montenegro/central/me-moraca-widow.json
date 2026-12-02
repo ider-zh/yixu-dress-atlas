@@ -1,0 +1,37 @@
+{
+  "id": "me-moraca-widow",
+  "title": "莫拉查修道院寡妇像的头披与长衣",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "杜克利亚与泽塔",
+  "montenegroRegion": "尼克希奇与中西部",
+  "date": 1255,
+  "yearRange": [
+    1250,
+    1260
+  ],
+  "when": "约 1252 年（壁画断代）",
+  "indexPlace": "黑山 · 莫拉查河上游，科拉欣市域内陆，壁画所在地",
+  "place": "莫拉查河上游，科拉欣市域内陆，壁画所在地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画衣装",
+  "material": "壁画颜料；纤维未详",
+  "short": "女性的垂披与袖身在头肩和手臂处交叠，与先知以利亚的衣层形成对照。",
+  "background": "壁画以先知和寡妇的故事为题。服饰可作为本地壁画视觉证据。",
+  "caveat": "人物属于宗教叙事；主图依据壁画，纤维和现实穿用场合未确认。",
+  "sources": [
+    [
+      "Hrčak · 莫拉查修道院壁画研究",
+      "https://hrcak.srce.hr/file/76638#page=3"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": "me-little-admiral",
+  "title": "科托尔博卡水手会小提督的深色礼服",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "联邦转型与当代黑山",
+  "montenegroRegion": "科托尔湾与西岸",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年 1 月（节庆照片）",
+  "indexPlace": "黑山 · 科托尔圣特里丰主教座堂，活动所在地",
+  "place": "科托尔圣特里丰主教座堂，活动所在地",
+  "group": [
+    "男性",
+    "儿童",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "儿童节庆礼仪衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "儿童节庆礼仪衣装",
+  "material": "彩色照片；织物纤维未详",
+  "short": "小提督身着深色短帽、礼服上衣，颈部浅色，照片另可见手套。",
+  "background": "科托尔市政府照片记录六年级学生马蒂亚·拉迪米里担任小提督，在阳台诵读赞辞。",
+  "caveat": "按当地报道的学级归入年龄筛选，主图限上半身。服饰属节庆角色。",
+  "sources": [
+    [
+      "科托尔市政府 · 赞辞与节庆照片",
+      "https://www.kotor.me/me/vijesti/celnici-opstine-kotor-na-lodama-i-savindanu/"
+    ],
+    [
+      "科托尔电台 · 小提督选任与学级",
+      "https://radiokotor.info/clanak/drustvo/matija-radimiri-mali-admiral-bokeljske-mornarice/0"
+    ]
+  ],
+  "reference": null
+}

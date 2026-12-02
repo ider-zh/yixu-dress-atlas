@@ -1,0 +1,43 @@
+{
+  "id": "me-kolasin-women-1943",
+  "title": "科拉欣战时照片中女子的领口和外衣",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "南斯拉夫王国与二战",
+  "montenegroRegion": "尼克希奇与中西部",
+  "date": 1943,
+  "yearRange": [
+    1943,
+    1943
+  ],
+  "when": "1943 年 7 月",
+  "indexPlace": "黑山 · 科拉欣，人物关押地；照片与转押斯图代尼察相关",
+  "place": "科拉欣，人物关押地；照片与转押斯图代尼察相关",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白图像；织物材质未详",
+  "short": "前排女子肩颈处可辨外衣的翻折和浅暗分层。",
+  "background": "黑山历史研究所的资料集将她们标为由科拉欣监狱转押至斯图代尼察的女性。",
+  "caveat": "记住强制处境对照片的影响。条目只记录可见衣物，不能据此推定平时的搭配。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未详／黑山历史研究所",
+      "https://commons.wikimedia.org/wiki/File:%C5%BDene_iz_kola%C5%A1inskog_%C4%8Detni%C4%8Dkog_zatvora.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/me-kolasin-women-1943-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未详／黑山历史研究所 · 公共领域 · 缩放、转码"
+}

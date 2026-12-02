@@ -1,0 +1,47 @@
+{
+  "id": "me-kotor-female-saint",
+  "title": "科托尔圣路加教堂殉道女圣的冠与胸肩衣",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "杜克利亚与泽塔",
+  "montenegroRegion": "科托尔湾与西岸",
+  "date": 1202,
+  "yearRange": [
+    1195,
+    1210
+  ],
+  "when": "约 1200 年前后（壁画断代）",
+  "indexPlace": "黑山 · 科托尔圣路加教堂，壁画所在地",
+  "place": "科托尔圣路加教堂南墙早期壁画。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画衣装",
+  "material": "壁画颜料；纤维未详",
+  "short": "残存人物仍可辨冠形上缘和胸肩的色块分界。",
+  "background": "研究将这位女圣辨为凯瑟琳，同画的另一位女圣身份有不同解释。",
+  "caveat": "复原限于残存画面，衣料、下摆和佩饰背面无法判断。",
+  "sources": [
+    [
+      "Hrčak · 科托尔圣路加教堂壁画研究",
+      "https://hrcak.srce.hr/193117"
+    ],
+    [
+      "图像档案 · Wolfgang Sauber",
+      "https://commons.wikimedia.org/wiki/File:Kotor_St_Luka_-_Fresco.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/me-kotor-female-saint-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Wolfgang Sauber · CC BY-SA 4.0 · 缩放、转码"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "me-kotor-bishop",
+  "title": "科托尔圣路加壁画的主教肩衣",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "杜克利亚与泽塔",
+  "montenegroRegion": "科托尔湾与西岸",
+  "date": 1202,
+  "yearRange": [
+    1195,
+    1210
+  ],
+  "when": "约 1200 年（壁画断代）",
+  "indexPlace": "黑山 · 科托尔圣路加教堂，壁画所在地",
+  "place": "科托尔圣路加教堂，壁画所在地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画衣装",
+  "material": "壁画颜料；纤维未详",
+  "short": "壁画中央有低锥形浅帽、装饰带与披在胸肩、带黑色十字的浅色礼仪衣层。",
+  "background": "圣路加教堂建于 1195 年，现存早期壁画以基督教圣人为题。",
+  "caveat": "主图取壁画中可读的胸肩结构。关于人物身份的不同解读与衣料无涉。",
+  "sources": [
+    [
+      "Hrčak · 科托尔圣路加教堂壁画研究，图 2",
+      "https://hrcak.srce.hr/file/284970"
+    ]
+  ],
+  "reference": null
+}

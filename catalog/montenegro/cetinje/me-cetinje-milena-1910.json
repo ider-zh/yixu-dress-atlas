@@ -1,0 +1,44 @@
+{
+  "id": "me-cetinje-milena-1910",
+  "title": "米莱娜王后在采蒂涅宫廷合照中的礼服",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "采蒂涅、洛夫琴与旧黑山",
+  "date": 1910,
+  "yearRange": [
+    1910,
+    1910
+  ],
+  "when": "1910 年 8 月（合照）",
+  "indexPlace": "黑山 · 采蒂涅，王室活动关联地",
+  "place": "采蒂涅，王室活动关联地",
+  "group": [
+    "女性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白图像；织物材质未详",
+  "short": "中央坐姿人物胸前有浅暗分区，衣身、袖层与颈部配件可辨。",
+  "background": "米莱娜王后生于 1847 年，照片摄于王国建立庆典时。",
+  "caveat": "主图以黑白照片为准；宫廷衣装对应特定身份和场合。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未详",
+      "https://commons.wikimedia.org/wiki/File:King_Nicholas_I_of_Montenegro_with_his_family.png"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/me-cetinje-milena-1910-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未详 · 公共领域 · 缩放、转码"
+}

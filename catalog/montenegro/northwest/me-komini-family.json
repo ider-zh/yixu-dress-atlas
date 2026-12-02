@@ -1,0 +1,37 @@
+{
+  "id": "me-komini-family",
+  "title": "科米尼家庭墓碑成年男子的肩披",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "罗马时期与晚期古代",
+  "montenegroRegion": "杜米托尔、塔拉河与普列夫利亚",
+  "date": 199,
+  "yearRange": [
+    100,
+    299
+  ],
+  "when": "罗马时期（约公元 2–3 世纪，地区比较）",
+  "indexPlace": "黑山 · 普列夫利亚科米尼，出土地",
+  "place": "普列夫利亚科米尼，出土地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓碑浮雕"
+  ],
+  "evidence": true,
+  "evidenceType": "墓碑浮雕",
+  "material": "石刻；织物未详",
+  "short": "成年男子半身像的外层覆盖肩头，胸前可辨衣褶。",
+  "background": "墓碑从左至右见男性、女性与较小人物。",
+  "caveat": "主图仅示成人男子的胸肩装束；墓碑未保存服饰原色，具体断代以地区墓碑研究作参考。",
+  "sources": [
+    [
+      "Ubi Erat Lupa · 墓碑 29965",
+      "https://lupa.at/29965"
+    ]
+  ],
+  "reference": null
+}

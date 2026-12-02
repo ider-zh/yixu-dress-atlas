@@ -1,0 +1,36 @@
+{
+  "id": "me-bronze-pendant",
+  "title": "格鲁达·博列维恰墓的穿孔红石坠",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "史前与古代诸部族",
+  "montenegroRegion": "波德戈里察与泽塔平原",
+  "date": -2200,
+  "yearRange": [
+    -2500,
+    -1900
+  ],
+  "when": "约公元前 3 千纪末至前 2 千纪初",
+  "indexPlace": "黑山 · 波德戈里察附近格鲁达·博列维恰，出土地",
+  "place": "波德戈里察附近格鲁达·博列维恰，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬饰件",
+  "material": "红色斑岩",
+  "short": "磨光石件呈梯形，窄端附近有悬挂用穿孔。",
+  "background": "论文图 8 示出此件，与两枚金环同墓。",
+  "caveat": "主图只展示石件；系绳、佩戴位置与使用者年龄均未确认。",
+  "sources": [
+    [
+      "考古论文 · 《Gruda Boljevića》图 7–8",
+      "https://www.godisnjak.anubih.ba/index.php/godisnjak/en/article/download/234/233/262#page=6"
+    ]
+  ],
+  "reference": null
+}

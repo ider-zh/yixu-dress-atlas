@@ -1,0 +1,38 @@
+{
+  "id": "me-pljevlja-georgije",
+  "title": "普列夫利亚老年修士格奥尔吉耶的肩披",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "近世沿岸诸政权与黑山主教辖地",
+  "montenegroRegion": "杜米托尔、塔拉河与普列夫利亚",
+  "date": 1592,
+  "yearRange": [
+    1592,
+    1592
+  ],
+  "when": "1592 年（壁画题年）",
+  "indexPlace": "黑山 · 普列夫利亚圣三一修道院，壁画所在地",
+  "place": "普列夫利亚圣三一修道院，壁画所在地",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画衣装",
+  "material": "壁画颜料；纤维未详",
+  "short": "年长人物带灰白胡须，深色头服在肩边垂落，长袍叠有肩布。",
+  "background": "图中是捐助者格奥尔吉耶·波布拉查宁，研究随人物记录了肩披与头覆。",
+  "caveat": "年龄按壁画和研究描述。主图只示上半身，保留深色块与层次。",
+  "sources": [
+    [
+      "Miljana M. Matić · 圣三一修道院捐助者图版",
+      "https://www.academia.edu/figures/12825772/figure-15-drw-ktetor-composition-georgije-poblacanin-and"
+    ]
+  ],
+  "reference": null
+}

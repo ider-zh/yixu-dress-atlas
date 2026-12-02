@@ -1,0 +1,37 @@
+{
+  "id": "me-niksic-belt",
+  "title": "尼克希奇银腰带",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "尼克希奇与中西部",
+  "date": 1908,
+  "yearRange": [
+    1900,
+    1917
+  ],
+  "when": "20 世纪初（馆藏断代）",
+  "indexPlace": "黑山 · 尼克希奇，馆藏关联地",
+  "place": "尼克希奇，馆藏关联地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "银",
+  "short": "宽腰带由连续的金属饰片组成，可见连接方式与扣合处。",
+  "background": "贝尔格莱德民族志博物馆收藏，编号 8609。",
+  "caveat": "早期 20 世纪的宽断代可能跨越 1918 年，条目按世纪初归档。",
+  "sources": [
+    [
+      "贝尔格莱德民族志博物馆 · 黑山服饰馆藏",
+      "https://etnografskimuzej.rs/en/zbirka/folk-costumes-from-montenegro/"
+    ]
+  ],
+  "reference": null
+}

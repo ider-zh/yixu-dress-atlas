@@ -1,0 +1,37 @@
+{
+  "id": "me-podgorica-koret",
+  "title": "波德戈里察女子浅绿色上衣 koret",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "波德戈里察与泽塔平原",
+  "date": 1907,
+  "yearRange": [
+    1907,
+    1907
+  ],
+  "when": "1907 年（馆藏传承记录）",
+  "indexPlace": "黑山 · 波德戈里察，馆藏关联地",
+  "place": "波德戈里察，馆藏关联地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "浅绿色织物；饰边",
+  "short": "浅绿衣身与窄边形成对照，短上衣开襟可辨。",
+  "background": "馆方记录 1907 年与德莱维奇家庭相关的购买史，藏品编号 25262。",
+  "caveat": "1907 指购买记录。主图只示上衣；原穿用年代可能略早。",
+  "sources": [
+    [
+      "贝尔格莱德民族志博物馆 · 黑山服饰馆藏",
+      "https://etnografskimuzej.rs/en/zbirka/folk-costumes-from-montenegro/"
+    ]
+  ],
+  "reference": null
+}

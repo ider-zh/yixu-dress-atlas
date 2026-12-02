@@ -1,0 +1,41 @@
+{
+  "id": "me-perast-bujovic",
+  "title": "佩拉斯特船长布约维奇肖像中的胸甲与饰襟",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "近世沿岸诸政权与黑山主教辖地",
+  "montenegroRegion": "科托尔湾与西岸",
+  "date": 1705,
+  "yearRange": [
+    1690,
+    1720
+  ],
+  "when": "约 1700 年前后（肖像）；人物卒于 1709 年",
+  "indexPlace": "黑山 · 科托尔湾佩拉斯特，人物关联地；科托尔博物馆",
+  "place": "科托尔湾佩拉斯特，人物关联地；科托尔博物馆",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "肖像绘画衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "肖像绘画衣装",
+  "material": "肖像所示胸甲和衣层；用料未完全确认",
+  "short": "暗色肩袖与有金属光泽的胸甲相接，领口与饰边在画面中较暗。",
+  "background": "科托尔博物馆将作品归于佩拉斯特画家特里波·科科利亚，画中人为维茨科·布约维奇。",
+  "caveat": "画幅不能核实衣料、扣件工艺以及腰部以下的细节。",
+  "sources": [
+    [
+      "科托尔博物馆 · 布约维奇肖像",
+      "https://muzejikotor.me/portret-vicka-bujovica-autor-tripo-kokolja-xviii-vijek/"
+    ],
+    [
+      "肖像研究 · 图版",
+      "https://hrcak.srce.hr/en/file/470108#page=25"
+    ]
+  ],
+  "reference": null
+}

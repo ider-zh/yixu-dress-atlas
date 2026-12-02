@@ -2561,3 +2561,28 @@ test("North Macedonia combines nine periods, regional and age filters, and linke
   assert.equal(filtered.node("#macedonia-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("macedoniaRegion"), false);
 });
+
+test("Montenegro combines nine periods, regional and age filters, and linked evidence", () => {
+  const atlas = load("?view=time&country=黑山");
+  assert.equal(atlas.node("#heading").textContent, "黑山服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 9);
+  assert(stages.every(stage => !stage.disabled));
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.montenegroRegion)).size, 8);
+  for (const group of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const filtered = load("?" + new URLSearchParams({
+    view: "time", country: "黑山", montenegroRegion: "科托尔湾与西岸",
+    period: "联邦转型与当代黑山", who: "青少年",
+  }) + "#me-little-admiral");
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#montenegro-region").value, "科托尔湾与西岸");
+  assert.deepEqual(Array.from(filtered.evaluate("getItems()"), item => item.id), ["me-little-admiral"]);
+
+  filtered.evaluate('setCountry("北马其顿")');
+  assert.equal(filtered.node("#montenegro-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("montenegroRegion"), false);
+});

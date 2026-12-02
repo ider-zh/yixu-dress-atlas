@@ -1,0 +1,42 @@
+{
+  "id": "me-gruda-1913",
+  "title": "图齐格鲁达群像里的儿童衣装",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "波德戈里察与泽塔平原",
+  "date": 1913,
+  "yearRange": [
+    1913,
+    1913
+  ],
+  "when": "1913 年",
+  "indexPlace": "黑山 · 图齐附近格鲁达，照片人物归属",
+  "place": "图齐附近格鲁达，照片人物归属",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白图像；织物材质未详",
+  "short": "群像中有明显较小的站立人物，衣层和深浅与旁边成人并列。",
+  "background": "Franz Nopcsa 的 1913 年照片将人物组记为格鲁达阿尔巴尼亚人。",
+  "caveat": "儿童按画面相对体量识别；照片无年龄和人物姓名，衣料及原色未确认。",
+  "sources": [
+    [
+      "图像档案 · Franz Nopcsa",
+      "https://commons.wikimedia.org/wiki/File:Gruda1913.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/me-gruda-1913-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Franz Nopcsa · 公共领域 · 缩放、转码"
+}

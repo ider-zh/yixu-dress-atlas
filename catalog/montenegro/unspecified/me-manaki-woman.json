@@ -1,0 +1,43 @@
+{
+  "id": "me-manaki-woman",
+  "title": "马纳基照相馆里的黑山式女装",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "南斯拉夫王国与二战",
+  "montenegroRegion": "地点未详",
+  "date": 1929,
+  "yearRange": [
+    1918,
+    1941
+  ],
+  "when": "1918–1941 年（档案断代）",
+  "indexPlace": "黑山 · 黑山式套装；摄于今北马其顿比托拉",
+  "place": "黑山式套装；摄于今北马其顿比托拉",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "照相馆历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "照相馆历史照片",
+  "material": "黑白图像；织物材质未详",
+  "short": "长层、腰段饰带及浅色衣袖在黑白肖像中彼此对照。",
+  "background": "北马其顿国家档案馆比托拉分馆把服装标为黑山式。",
+  "caveat": "照片说明跨地区传播，人物籍贯、黑山境内衣装分支及纤维未载。",
+  "sources": [
+    [
+      "图像档案 · 马纳基兄弟／北马其顿国家档案馆比托拉分馆",
+      "https://commons.wikimedia.org/wiki/File:Zena_vo_crnogorska_nosija.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/me-manaki-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "马纳基兄弟／北马其顿国家档案馆比托拉分馆 · 公共领域 · 缩放、转码"
+}

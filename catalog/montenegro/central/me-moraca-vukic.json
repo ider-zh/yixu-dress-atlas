@@ -1,0 +1,37 @@
+{
+  "id": "me-moraca-vukic",
+  "title": "莫拉查捐助者武基奇像的毛缘外衣",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "近世沿岸诸政权与黑山主教辖地",
+  "montenegroRegion": "尼克希奇与中西部",
+  "date": 1574,
+  "yearRange": [
+    1574,
+    1574
+  ],
+  "when": "1574 年（壁画断代）",
+  "indexPlace": "黑山 · 科拉欣市域莫拉查修道院，壁画所在地",
+  "place": "科拉欣市域莫拉查修道院，壁画所在地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "捐助者壁画衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "捐助者壁画衣装",
+  "material": "壁画着色；衣料未详",
+  "short": "其外衣肩颈有宽毛状饰缘，长衣下露出赭色鞋。",
+  "background": "壁画捐助者武基奇·武切蒂奇的衣装见于 Miljana M. Matić 的研究图 1。",
+  "caveat": "颜料的保存关系到配色，毛缘的实际动物种类及鞋材无从图中辨认。",
+  "sources": [
+    [
+      "Miljana M. Matić · 黑山 16 世纪捐助者衣装研究，图 1",
+      "https://www.mpu.rs/zbornik/pdf/stampana_izdanja/zbornik-15-2019-mpu.pdf#page=19"
+    ]
+  ],
+  "reference": null
+}

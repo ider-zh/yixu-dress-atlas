@@ -1,0 +1,43 @@
+{
+  "id": "me-pljevlja-zubun",
+  "title": "普列夫利亚女子无袖外衣 zubun",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "杜米托尔、塔拉河与普列夫利亚",
+  "date": 1875,
+  "yearRange": [
+    1852,
+    1899
+  ],
+  "when": "19 世纪（馆展断代）",
+  "indexPlace": "黑山 · 普列夫利亚，服饰归属",
+  "place": "普列夫利亚，服饰归属",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "织物；装饰边",
+  "short": "无袖长身开襟，前缘饰条和边缘走线在光下可辨。",
+  "background": "采蒂涅民族志馆收有普列夫利亚同地区外衣和围裙。",
+  "caveat": "展品为单件；与其他普列夫利亚馆藏共同展出无法确认原曾成套。",
+  "sources": [
+    [
+      "图像档案 · Sailko／黑山国家博物馆民族志馆",
+      "https://commons.wikimedia.org/wiki/File:Zubun%2C_abito_femminile%2C_da_pljevlja%2C_xix_sec.JPG"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ]
+  ],
+  "reference": "images/me-pljevlja-zubun-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码"
+}

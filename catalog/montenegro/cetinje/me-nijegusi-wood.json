@@ -1,0 +1,43 @@
+{
+  "id": "me-nijegusi-wood",
+  "title": "涅古希运木途中劳动者的深色外衣",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "社会主义南斯拉夫时期",
+  "montenegroRegion": "采蒂涅、洛夫琴与旧黑山",
+  "date": 1960,
+  "yearRange": [
+    1960,
+    1960
+  ],
+  "when": "1960 年（照片）",
+  "indexPlace": "黑山 · 洛夫琴山区涅古希，照片摄制地",
+  "place": "洛夫琴山区涅古希，照片摄制地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "田野纪实照片",
+  "material": "黑白照片；纤维未详",
+  "short": "负载骡旁的人物身着深色外层，下衣长至小腿附近，鞋袜与路面对照。",
+  "background": "波兰民族学家约瑟夫·布尔什塔在当地拍摄运木情景。",
+  "caveat": "照片所示是一次运输活动。主图限于前景人可辨的衣装轮廓。",
+  "sources": [
+    [
+      "图像档案 · Józef Burszta",
+      "https://commons.wikimedia.org/wiki/File:Transportowanie_drewna_na_mule_-_Negoszewo_-_003303n.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 3.0/pl",
+      "https://creativecommons.org/licenses/by-sa/3.0/pl/"
+    ]
+  ],
+  "reference": "images/me-nijegusi-wood-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Józef Burszta · CC BY-SA 3.0/pl · 缩放、转码"
+}
