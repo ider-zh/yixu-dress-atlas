@@ -1,0 +1,44 @@
+{
+  "id": "bd-paharpur-dancer",
+  "title": "帕哈尔普尔舞者陶板的束腰与展开衣褶",
+  "country": "孟加拉国",
+  "region": "南亚",
+  "bangladeshRegion": "拉杰沙希、朗布尔与北部",
+  "bangladeshPeriod": "早期聚落与古代孟加拉",
+  "date": 800,
+  "yearRange": [
+    775,
+    899
+  ],
+  "when": "约 8–9 世纪（遗址与图像文献断代）",
+  "indexPlace": "孟加拉国 · 瑙冈，帕哈尔普尔遗址",
+  "place": "图像研究把舞者陶板与帕哈尔普尔遗址联系起来。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古陶塑图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古陶塑图像",
+  "material": "陶板所示束腰下装，服装材质未知",
+  "short": "残存浮雕中，人物弯膝，腰束以下的外缘沿大腿向外展开。",
+  "background": "研究者将这件考古图像与瑙冈现代舞蹈资料并置观察。帕哈尔普尔遗存中保存多件人物陶板。",
+  "caveat": "只展示陶板上的衣褶与轮廓。具体身份、面具、颜色和历史舞蹈谱系不能仅靠外形确认。",
+  "sources": [
+    [
+      "《The Daily Star》· 帕哈尔普尔舞者图版",
+      "https://www.thedailystar.net/slow-reads/slow-reads-special/news/where-chamunda-still-dances-the-living-heritage-naogaon-4307826"
+    ],
+    [
+      "联合国教科文组织 · 帕哈尔普尔佛教遗址",
+      "https://whc.unesco.org/en/list/322/"
+    ],
+    [
+      "帕哈尔普尔陶板舞姿对比，图 7",
+      "https://www.academia.edu/figures/25483028/figure-7-terracotta-plaques-women-dancing-in-different"
+    ]
+  ],
+  "reference": null
+}

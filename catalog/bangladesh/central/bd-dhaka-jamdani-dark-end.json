@@ -1,0 +1,46 @@
+{
+  "id": "bd-dhaka-jamdani-dark-end",
+  "title": "达卡细棉织物的深色宽端幅",
+  "country": "孟加拉国",
+  "region": "南亚",
+  "bangladeshRegion": "达卡与中部河流平原",
+  "bangladeshPeriod": "东印度公司与英属时期",
+  "date": 1870,
+  "yearRange": [
+    1800,
+    1933
+  ],
+  "when": "19 世纪至 20 世纪初（博物馆断代）",
+  "indexPlace": "孟加拉国 · 达卡，织物文化归属",
+  "place": "大都会艺术博物馆将这件纱丽长度织物记为达卡。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纱丽长度织物实物"
+  ],
+  "evidence": true,
+  "evidenceType": "纱丽长度织物实物",
+  "material": "织入图案的细棉平纹 muslin",
+  "short": "两侧深边向端幅收束。端幅的深底花纹密集，前方两块弯叶纹隔开。",
+  "background": "织物的端幅与另两件达卡藏品形成宽度和密度对照。照片中的近端头是此条观察范围。",
+  "caveat": "主图按实物局部重建。馆方断代宽泛，原穿着者、织坊与披法未详。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 纱丽长度织物，2019.452.3",
+      "https://www.metmuseum.org/art/collection/search/810840"
+    ],
+    [
+      "联合国教科文组织 · 贾姆达尼织造技艺",
+      "https://ich.unesco.org/en/RL/traditional-skills-of-weaving-jamdani-00879"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/bd-dhaka-jamdani-dark-end-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "The Metropolitan Museum of Art，2019.452.3，Open Access CC0。馆藏照片缩放转 WebP。"
+}

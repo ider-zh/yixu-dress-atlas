@@ -1,0 +1,41 @@
+{
+  "id": "bd-dhaka-grain-woman-1953",
+  "title": "达卡筛粮照片中的肩披纱丽",
+  "country": "孟加拉国",
+  "region": "南亚",
+  "bangladeshRegion": "达卡与中部河流平原",
+  "bangladeshPeriod": "东孟加拉与东巴基斯坦",
+  "date": 1953,
+  "yearRange": [
+    1953,
+    1953
+  ],
+  "when": "1953 年（档案照片）",
+  "indexPlace": "孟加拉国 · 达卡",
+  "place": "档案照片地点著录为达卡一带。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "生活档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "生活档案照片",
+  "material": "照片所见肩披纱丽，纤维未详",
+  "short": "画面右边女子的浅色织物从肩背垂落，腰下可见叠起的布褶。",
+  "background": "Khaleq 的照片记录女子与儿童在盛粮容器旁活动，可见这位女子劳作时的衣装。",
+  "caveat": "取右前方女子，移去盛粮器。原照的头顶在画外，复原聚焦肩背和围裹轮廓，未推定原色。",
+  "sources": [
+    [
+      "威斯康星大学密尔沃基分校 · Khaleq 摄，Sorensen 档案 25620",
+      "https://collections.lib.uwm.edu/digital/collection/agsphoto/id/25620"
+    ],
+    [
+      "达卡筛粮照片",
+      "https://commons.wikimedia.org/wiki/File:Women_pouring_grains_from_baskets_on_ground_in_Dhaka%2C_Bangladesh.jpg"
+    ]
+  ],
+  "reference": null
+}

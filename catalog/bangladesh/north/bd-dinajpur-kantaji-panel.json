@@ -1,0 +1,44 @@
+{
+  "id": "bd-dinajpur-kantaji-panel",
+  "title": "迪纳杰布尔坎塔纳加尔神庙陶板中的头冠与腰线",
+  "country": "孟加拉国",
+  "region": "南亚",
+  "bangladeshRegion": "拉杰沙希、朗布尔与北部",
+  "bangladeshPeriod": "莫卧儿与纳瓦布时期",
+  "date": 1735,
+  "yearRange": [
+    1704,
+    1752
+  ],
+  "when": "18 世纪上半（神庙建筑年代）",
+  "indexPlace": "孟加拉国 · 迪纳杰布尔，坎塔纳加尔神庙",
+  "place": "壁面彩陶图像记录于坎塔纳加尔神庙。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "寺庙陶塑图像"
+  ],
+  "evidence": true,
+  "evidenceType": "寺庙陶塑图像",
+  "material": "陶塑所示头饰与衣褶，原服装纤维未详",
+  "short": "拱形龛内坐像保留突出的头部轮廓，腰腿部有多道浅凸线条。",
+  "background": "神庙始建于 18 世纪初，建筑研究指出完工年份有不同记载。条目依据现场照片中的单一坐像。",
+  "caveat": "年代使用建筑区间，陶板精确制成年、人物身份和织物颜色未详。主图重建陶塑外观。",
+  "sources": [
+    [
+      "现场图版 · 坎塔纳加尔神庙陶板",
+      "https://commons.wikimedia.org/wiki/File:Kan-terra-cota-18.jpg"
+    ],
+    [
+      "Banglapedia · 孟加拉陶塑艺术",
+      "https://en.banglapedia.org/index.php?lang=en&title=Terracotta_Art"
+    ],
+    [
+      "亚太文化中心 · 迪纳杰布尔神庙陶塑研究",
+      "https://www.nara.accu.or.jp/img/dissemination/19th.pdf#page=4"
+    ]
+  ],
+  "reference": null
+}
