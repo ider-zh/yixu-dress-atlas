@@ -1,0 +1,41 @@
+{
+  "id": "la-luang-namtha-akha-woman",
+  "title": "琅南塔阿卡女子的红头巾与彩边深色外衣",
+  "country": "老挝",
+  "region": "东亚与东南亚",
+  "laosRegion": "丰沙里、琅南塔与北部高地",
+  "laosPeriod": "老挝人民民主共和国",
+  "date": 2003,
+  "yearRange": [
+    2003,
+    2003
+  ],
+  "when": "2003 年刊图（摄年未详）",
+  "indexPlace": "老挝 · 琅南塔",
+  "place": "图注注明老挝琅南塔省，村名未列。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "田野彩照",
+  "material": "照片所见织物与额缘饰件，具体染料和饰材未详",
+  "tags": [
+    "田野彩照"
+  ],
+  "short": "红巾裹成圆帽形，下缘压过一排浅色饰件。深衣开襟，腕口有彩条，内层布和下身呈酒红。",
+  "background": "联合国教科文组织 2003 年出版的老挝少数族群图志图 4，记录一名琅南塔阿卡（Akha）女子的劳动场景。",
+  "caveat": "日期用于索引照片刊载。复原只显示原图清楚可见的头部、手腕与衣身，裙长、纤维和饰片材料未详。",
+  "sources": [
+    [
+      "联合国教科文组织 · 老挝少数族群遗产图志，图 4",
+      "https://data.laos.opendevelopmentmekong.net/dataset/3db3729b-35f2-4dee-9a93-068ccf534298/resource/8a13a2a1-768a-4280-a069-3ec98f77a919/download/laos-and-ethnic-minority-cultures.pdf#page=44"
+    ],
+    [
+      "老挝传统艺术与民族学中心 · 阿卡服饰",
+      "https://www.taeclaos.org/featured_item/akha/"
+    ]
+  ],
+  "reference": null
+}

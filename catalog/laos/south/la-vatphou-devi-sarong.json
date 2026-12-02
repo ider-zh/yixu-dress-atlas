@@ -1,0 +1,41 @@
+{
+  "id": "la-vatphou-devi-sarong",
+  "title": "瓦普寺前吴哥女神像的高腰围裙与三层侧褶",
+  "country": "老挝",
+  "region": "东亚与东南亚",
+  "laosRegion": "占巴塞与南部",
+  "laosPeriod": "史前聚落与早期政权",
+  "date": 670,
+  "yearRange": [
+    635,
+    700
+  ],
+  "when": "约公元 635–700 年（雕像风格参照）",
+  "indexPlace": "老挝 · 占巴塞瓦普寺",
+  "place": "占巴塞瓦普寺北蓄水池西坝出土，编号 VP I 485。",
+  "group": [
+    "未限定",
+    "礼仪"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "出土雕像图版",
+  "material": "细粒灰砂岩；图示裙料未详",
+  "tags": [
+    "出土雕像图版"
+  ],
+  "short": "平纹围裙束于较高腰位，腰带斜过身前，正中垂片向下，一侧结构有三道叠褶。",
+  "background": "Christine Hawixbrock 将出土砂岩女神像与前吴哥的波雷勉（Prei Khmeng）风格相比较；时间范围参照柬埔寨国家博物馆的风格年表。",
+  "caveat": "年代来自风格而非测年。复原仅示意腰裙结构和褶向，缺失的下缘、织物种类和颜色未详。神像服饰反映造像传统。",
+  "sources": [
+    [
+      "Christine Hawixbrock · 瓦普寺造像研究，图 19",
+      "https://www.vatphu-champasak-laos.com/pdfs/christine%20hawixbrock%20mep.2017.09.11-a.pdf#page=19"
+    ],
+    [
+      "柬埔寨国家博物馆 · 高棉艺术风格年表",
+      "https://www.cambodiamuseum.info/en_khmer_art_history/style_period.html"
+    ]
+  ],
+  "reference": null
+}

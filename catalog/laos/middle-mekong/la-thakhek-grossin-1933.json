@@ -1,0 +1,43 @@
+{
+  "id": "la-thakhek-grossin-1933",
+  "title": "甘蒙他曲女子的浅色斜披肩布和深筒裙",
+  "country": "老挝",
+  "region": "东亚与东南亚",
+  "laosRegion": "甘蒙、沙湾拿吉与湄公河中游",
+  "laosPeriod": "法国保护国至独立",
+  "date": 1933,
+  "yearRange": [
+    1933,
+    1933
+  ],
+  "when": "1933 年刊图（摄年未详）",
+  "indexPlace": "老挝 · 甘蒙他曲",
+  "place": "Pierre Grossin 著作图版 VI 上半场景注明他曲（Thakhek），今属老挝甘蒙省。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史照片的刊印图版",
+  "material": "单色图所见织物，原色和纤维未详",
+  "tags": [
+    "历史照片的刊印图版"
+  ],
+  "short": "上幅照片中从左数第三位女子穿浅调上衣，一幅较宽浅布斜披过胸，深调及踝裙下缘接浅带。",
+  "background": "图版题为《Laotiennes de Thakhek》，注明 Minh-Ky 摄，见 Pierre Grossin 1933 年关于甘蒙的著作。",
+  "caveat": "原片摄年和姓名未详。复原仅取第三位女子。袖长在原图中不够清晰，长袖、裙缘花纹和裙腰固定方法为推定。",
+  "sources": [
+    [
+      "蔚蓝海岸大学 · Pierre Grossin 图书与图像权利说明",
+      "https://humazur.univ-cotedazur.fr/s/humazur/item/28074"
+    ],
+    [
+      "蔚蓝海岸大学 · 甘蒙图版 VI，他曲女子",
+      "https://humazur.univ-cotedazur.fr/files/original/49fdf7fe0a99969844df063975c2aebd42c606cf.pdf#page=42"
+    ]
+  ],
+  "reference": "images/la-thakhek-grossin-1933-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Minh-Ky 摄，《Laotiennes de Thakhek》，Pierre Grossin 1933 年图版 VI。蔚蓝海岸大学标注公有领域，裁取他曲照片及其图题后转为 WebP。"
+}

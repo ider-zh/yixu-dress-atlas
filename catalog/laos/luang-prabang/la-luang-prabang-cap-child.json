@@ -1,0 +1,40 @@
+{
+  "id": "la-luang-prabang-cap-child",
+  "title": "琅勃拉邦儿童的绒球帽与斜搭布带",
+  "country": "老挝",
+  "region": "东亚与东南亚",
+  "laosRegion": "琅勃拉邦与湄公河上游",
+  "laosPeriod": "法国保护国至独立",
+  "date": 1930,
+  "yearRange": [
+    1929,
+    1931
+  ],
+  "when": "约 1930 年（档案估计）",
+  "indexPlace": "老挝 · 琅勃拉邦",
+  "place": "琅勃拉邦 Vat Suvannakhili 寺院旧藏。档案题为当地两名儿童，具体拍摄点未详。",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "寺院玻璃底片",
+  "material": "照片所见织物与颈饰；颜色、纤维未详",
+  "tags": [
+    "寺院玻璃底片"
+  ],
+  "short": "右侧儿童的贴头帽顶有小团饰，帽前一条布沿额角斜过。短袖衣袖口有明暗条，浅布带从胸前斜过。",
+  "background": "英国图书馆濒危档案计划 EAP326/21/1/4 约摄于 1930 年。同张底片的另一儿童穿成组横纹围布，佩双脚环。",
+  "caveat": "复原只取右侧儿童的头肩和上身，帽边、颈饰材料及衣物实际色泽未详。",
+  "sources": [
+    [
+      "英国图书馆 · 两名儿童的目录记录",
+      "https://searcharchives.bl.uk/catalog/041-002428556"
+    ],
+    [
+      "英国图书馆濒危档案计划 · EAP326/21/1/4",
+      "https://eap.bl.uk/item/EAP326-21-1-4"
+    ]
+  ],
+  "reference": null
+}

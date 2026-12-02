@@ -1,0 +1,43 @@
+{
+  "id": "la-champasak-boat-dancer",
+  "title": "占巴塞赛舟节版画中的面具舞者宽袖和束腰衣",
+  "country": "老挝",
+  "region": "东亚与东南亚",
+  "laosRegion": "占巴塞与南部",
+  "laosPeriod": "分立王国与暹罗宗主时期",
+  "date": 1866,
+  "yearRange": [
+    1866,
+    1866
+  ],
+  "when": "1866 年 10 月（考察记录）；1873 年刊图",
+  "indexPlace": "老挝 · 占巴塞（Bassac）",
+  "place": "法国考察队在今老挝占巴塞记录的赛舟节场面。",
+  "group": [
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史游记版画",
+  "material": "版画所见织物及面具，原料未详",
+  "tags": [
+    "历史游记版画"
+  ],
+  "short": "版画最右人物戴带毛缘的面具，浅调长袖外衣在臂旁形成宽褶，下衣于腰部束起，再在抬腿姿态中鼓出。",
+  "background": "考察队在占巴塞停留期间记录 1866 年 10 月赛舟节。E. Bocourt 据 Louis Delaporte 画稿重绘，图见 1873 年法国湄公河考察游记。",
+  "caveat": "复原只取最右舞者。图像保存了服装与表演姿态，面具材料、衣料颜色和领口细节未详。",
+  "sources": [
+    [
+      "美国国会图书馆 · Voyage d’exploration en Indo-Chine，赛舟服饰图",
+      "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/14/37/9/wdl_14379/wdl_14379.pdf#page=154"
+    ],
+    [
+      "Garnier 游记 · Séjour à Bassac",
+      "https://fr.wikisource.org/wiki/Voyage_d%E2%80%99exploration_en_Indo-Chine/S%C3%A9jour_%C3%A0_Bassac"
+    ]
+  ],
+  "reference": "images/la-champasak-boat-dancer-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《Costumes observés pendant les courses de Bassac》收入 1873 年版。此参考图裁自美国国会图书馆数字化的 1885 年版公有领域刊本，转为 WebP。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "la-plain-of-jars-bangle",
+  "title": "川圹石缸平原第一遗址的开口铜合金手镯",
+  "country": "老挝",
+  "region": "东亚与东南亚",
+  "laosRegion": "华潘、川圹与东北部",
+  "laosPeriod": "史前聚落与早期政权",
+  "date": 1020,
+  "yearRange": [
+    773,
+    1268
+  ],
+  "when": "约公元 8–13 世纪（出土区活动年代）",
+  "indexPlace": "老挝 · 川圹石缸平原",
+  "place": "出土于今老挝川圹省班纳奥石缸平原第 1 号遗址，第 4 发掘区。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "考古饰件图版",
+  "material": "铜合金，发掘报告注明含铅",
+  "tags": [
+    "考古饰件图版"
+  ],
+  "short": "宽平的金属圈留出缺口，端部截面较钝，表面保留褐色和青绿腐蚀斑。",
+  "background": "O’Reilly 等人的发掘报告图 11C 刊出实物；第 4 区的校正测年横跨公元 8 至 13 世纪。",
+  "caveat": "出土区活动并非手镯本身的测年，不能用更早的石缸造置年代为其断代。复原示意开口与上腕关系，表面色泽采用出土状态。",
+  "sources": [
+    [
+      "O’Reilly 等 · 石缸平原第 1 号遗址发掘报告",
+      "https://researchonline.jcu.edu.au/78213/1/s41826-023-00067-3.pdf#page=10"
+    ],
+    [
+      "Springer · 图 11C",
+      "https://link.springer.com/article/10.1007/s41826-023-00067-3/figures/11"
+    ],
+    [
+      "图片授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/la-plain-of-jars-bangle-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "O’Reilly 等，第 1 号遗址发掘报告（2023）图 11C，CC BY 4.0。裁出手镯和比例尺，转为 WebP。"
+}
