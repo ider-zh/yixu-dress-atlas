@@ -1,0 +1,37 @@
+{
+  "id": "sk-helpa-boys-after1920",
+  "title": "赫尔帕男孩的浅衣裤与深色背心",
+  "country": "斯洛伐克",
+  "region": "欧洲",
+  "slovakiaRegion": "中部山区与上赫龙河",
+  "slovakiaPeriod": "捷克斯洛伐克共和国初期",
+  "date": 1925,
+  "yearRange": [
+    1921,
+    1938
+  ],
+  "when": "1920 年后（民族志图注）",
+  "indexPlace": "斯洛伐克 · 赫尔帕，上赫龙河谷",
+  "place": "儿童服饰研究以 Heľpa 提示图中人物的服饰地点。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志档案照片",
+  "material": "衬衣、长裤、背心和帽，纤维未详",
+  "short": "队列中最右方男孩戴深色圆帽，浅色宽袖与浅裤之间可见有窄边的深色背心。",
+  "background": "同一张照片显示地方儿童如何组合浅色衣裤和深色帽、背心。",
+  "caveat": "取最右侧男孩可见服饰至小腿，照片中人均赤足。图中人物的准确年龄未录。",
+  "sources": [
+    [
+      "斯洛伐克科学院 · Viera Nosáľová，上赫龙河谷服饰研究，图 10",
+      "https://www.sav.sk/journals/uploads/08191616SN_1-2_1954%20B%20%5BPages%2030%20-%2052%5D.pdf#page=25"
+    ]
+  ],
+  "reference": null
+}

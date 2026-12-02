@@ -1,0 +1,37 @@
+{
+  "id": "sk-helpa-man-1933",
+  "title": "赫尔帕男子的宽松浅长衣",
+  "country": "斯洛伐克",
+  "region": "欧洲",
+  "slovakiaRegion": "中部山区与上赫龙河",
+  "slovakiaPeriod": "捷克斯洛伐克共和国初期",
+  "date": 1933,
+  "yearRange": [
+    1933,
+    1933
+  ],
+  "when": "1933 年（馆藏断代）",
+  "indexPlace": "斯洛伐克 · 赫尔帕，上赫龙河谷",
+  "place": "馆藏图题与签注记 Heľpa。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰绘图"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰绘图",
+  "material": "画中浅色织物和深色帽，纤维未详",
+  "short": "浅色长衣宽松，前缘有深线并露出少许红色细节，搭配近同色裤和深色低圆帽。",
+  "background": "中斯洛伐克美术馆 K 641 保存了 Vodrážka 的男装研究，可与前一年的当地女装素描对照。",
+  "caveat": "以图画轮廓和浅色调复原。具体长衣面料、裤缝和鞋面细节未获确认。",
+  "sources": [
+    [
+      "中斯洛伐克美术馆 · K 641",
+      "https://www.webumenia.sk/dielo/SVK:SGB.K_641"
+    ]
+  ],
+  "reference": null
+}

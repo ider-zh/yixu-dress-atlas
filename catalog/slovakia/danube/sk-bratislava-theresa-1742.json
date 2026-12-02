@@ -1,0 +1,42 @@
+{
+  "id": "sk-bratislava-theresa-1742",
+  "title": "布拉迪斯拉发订制的玛丽亚·特蕾西亚礼服像",
+  "country": "斯洛伐克",
+  "region": "欧洲",
+  "slovakiaRegion": "布拉迪斯拉发与多瑙河下游",
+  "slovakiaPeriod": "哈布斯堡时期与民族复兴",
+  "date": 1742,
+  "yearRange": [
+    1742,
+    1742
+  ],
+  "when": "1742 年（馆藏断代）",
+  "indexPlace": "斯洛伐克 · 布拉迪斯拉发，历史上的普雷斯堡",
+  "place": "馆方专题记载普雷斯堡市议会于 1742 年委托绘制该像。",
+  "group": [
+    "女性",
+    "成人",
+    "王室"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像",
+  "material": "画中金色纹样织物与红色披幅，实物材质未详",
+  "short": "贴身长胸衣与展开的长裙以深棕、金色相配，前胸露出浅色边缘，手臂附近有红色织物。",
+  "background": "丹尼尔·施密德利为城市委托绘制她作为匈牙利女王的肖像，画中服饰对应正式王室场合。",
+  "caveat": "地点指委托地，制作地未单独载明。复原取绘画可见衣装，纤维、尺寸和裙下支撑未详。",
+  "sources": [
+    [
+      "布拉迪斯拉发市美术馆 · A 133",
+      "https://www.webumenia.sk/dielo/SVK:GMB.A_133"
+    ],
+    [
+      "馆方专题 · 哈布斯堡家族肖像及 1742 年委托",
+      "https://www.webumenia.sk/en/kolekcia/42"
+    ]
+  ],
+  "reference": null
+}

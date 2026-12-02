@@ -1,0 +1,47 @@
+{
+  "id": "sk-budimir-man-c1900",
+  "title": "布迪米尔男子的浅色绣边短外衣与高靴",
+  "country": "斯洛伐克",
+  "region": "欧洲",
+  "slovakiaRegion": "斯皮什与沙里什",
+  "slovakiaPeriod": "哈布斯堡时期与民族复兴",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1900
+  ],
+  "when": "1900 年（图版出版）",
+  "indexPlace": "斯洛伐克 · 布迪米尔，历史上的沙里什",
+  "place": "图题将这两套衣服归于布迪米尔（Budamér）。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰插图"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰插图",
+  "material": "图中短外衣、头巾、裤和高靴，织物纤维未详",
+  "short": "男子的长袖浅外衣很短，前襟与下缘有深色装饰；裤前带刺绣样式，并穿深色高靴。",
+  "background": "Julius Hary 绘制的原版刊于 1900 年的《奥匈帝国图文志》匈牙利第 21 卷，沙里什一章作者为 Albert Berzeviczy。",
+  "caveat": "取原图右方男子，2001 年的论文翻印方向与原版相反。原图为灰度，实物颜色未详。",
+  "sources": [
+    [
+      "Julius Hary 绘 · 《Volkstracht von Budamer》，1900 年，第 359 页",
+      "https://austria-forum.org/af/Bilder_und_Videos/Kronprinzenwerk/21.dt/359"
+    ],
+    [
+      "斯洛伐克科学院 · 2001 年民族志论文，图 7",
+      "https://www.sav.sk/journals/uploads/11091232SN_1_2001%20%5B35%20Pages%5D.pdf#page=15"
+    ],
+    [
+      "参考图授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/sk-budimir-man-c1900-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Julius Hary《Volkstracht von Budamer》，1900 年，第 359 页。Austria-Forum 图版扫描，CC BY 4.0，全图缩放转 WebP。"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sk-mikusovce-bronze-brooch",
+  "title": "米库绍夫采 1 号墓的弓形青铜别针",
+  "country": "斯洛伐克",
+  "region": "欧洲",
+  "slovakiaRegion": "瓦赫河谷与西北部",
+  "slovakiaPeriod": "史前、凯尔特与罗马边疆",
+  "date": 25,
+  "yearRange": [
+    1,
+    50
+  ],
+  "when": "约公元 1 世纪上半（罗马时代早期 B1a 段）",
+  "indexPlace": "斯洛伐克 · 米库绍夫采考古遗址",
+  "place": "考古报告据米库绍夫采 1 号墓编号登记，出土物归特伦钦博物馆。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古服饰配件研究图"
+  ],
+  "evidence": true,
+  "evidenceType": "考古服饰配件研究图",
+  "material": "青铜",
+  "short": "约 9.9 厘米长，别针在靠近弹簧处形成球结，长弓下为带孔的承针板。",
+  "background": "Karol Pieta 记录成人头部两侧有别针，其中一件在锁骨附近。选择图 20 第 12 号侧视图。",
+  "caveat": "依据考古绘图重建形状。金属氧化色和纹理为示意，具体衣片、系法和搭配未能确定。",
+  "sources": [
+    [
+      "斯洛伐克科学院 · Karol Pieta，图 20 第 12 号",
+      "https://www.sav.sk/journals/uploads/0206083603_Pieta.pdf#page=21"
+    ],
+    [
+      "别针类型与服饰讨论",
+      "https://www.sav.sk/journals/uploads/0206083603_Pieta.pdf#page=31"
+    ]
+  ],
+  "reference": null
+}
