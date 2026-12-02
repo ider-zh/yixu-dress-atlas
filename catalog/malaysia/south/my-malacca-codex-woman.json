@@ -1,0 +1,47 @@
+{
+  "id": "my-malacca-codex-woman",
+  "title": "葡语手稿中的马六甲女子菱纹长裙",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "马六甲、柔佛与半岛南部",
+  "malaysiaPeriod": "马六甲苏丹国、海峡贸易与沿岸诸政权",
+  "date": 1540,
+  "yearRange": [
+    1530,
+    1550
+  ],
+  "when": "约 1540 年（手稿年代）",
+  "indexPlace": "马来西亚 · 马六甲王国，今马六甲一带",
+  "place": "葡语手稿题记将同页男女归于马六甲王国一带。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "历史手稿彩绘",
+  "material": "彩绘所示衣料，实际纤维未详",
+  "tags": [
+    "历史手稿彩绘"
+  ],
+  "short": "右侧女子的上衣为红袖，暗底菱纹长裙呼应斜披衣幅，头发束起。",
+  "background": "约 1540 年是现存手稿图页的大致年代。图页展示女性上衣、披幅与裹裙的多层关系。",
+  "caveat": "复原取原图右侧。织物原料、内搭和具体活动未录。",
+  "sources": [
+    [
+      "卡萨纳滕塞藏书 · Codice Casanatense 公有领域图版",
+      "https://commons.wikimedia.org/wiki/File:Malays_from_the_Malacca_Sultanate_Codice_Casanatense.jpg"
+    ],
+    [
+      "葡语手稿研究 · 成书背景",
+      "https://www.diva-portal.org/smash/get/diva2%3A1528700/FULLTEXT01.pdf#page=4"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/my-malacca-codex-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《卡萨纳滕塞手稿》马六甲男女图，公有领域，等比转为 WebP。"
+}

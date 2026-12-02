@@ -1,0 +1,48 @@
+{
+  "id": "my-penang-merchant",
+  "title": "槟城华人商人庆服的长袍与胸饰",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "吉打、槟城与半岛西北",
+  "malaysiaPeriod": "英属据点、半岛诸邦与北婆罗洲政权",
+  "date": 1880,
+  "yearRange": [
+    1861,
+    1880
+  ],
+  "when": "约 1861–1880 年（图版刊行区间）",
+  "indexPlace": "马来西亚 · 槟城",
+  "place": "Braun 与 Schneider 图册将左侧男像归于槟城，右侧女子归于澳门。",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史服装版画",
+  "material": "印刷所示衣料，纤维未详",
+  "tags": [
+    "历史服装版画"
+  ],
+  "short": "男子穿深紫宽袖长袍，胸前有矩形金色纹饰，头戴深色尖顶帽。",
+  "background": "美国南伊利诺伊大学爱德华兹维尔分校的图版档案将该图编为《服装史》122b，并标明左侧是槟城商人。",
+  "caveat": "人物身份以原图题为据。具体等级、衣料产地和商人姓名未详。",
+  "sources": [
+    [
+      "南伊利诺伊大学爱德华兹维尔分校 · 图版 122b",
+      "https://www.siue.edu/COSTUMES/PLATE122BX.HTML"
+    ],
+    [
+      "维基共享资源 · 槟城商人与澳门女子",
+      "https://commons.wikimedia.org/wiki/File:Merchant_from_Penang_in_Festive_Dress,_Woman_from_Macao.JPG"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/my-penang-merchant-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Braun 与 Schneider 图版 122b，公有领域。左为槟城商人，右为澳门女子。"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "my-terengganu-limar",
+  "title": "可能产于登嘉楼的紫红丝质 Limar 裹裙",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "吉兰丹、登嘉楼与半岛东岸",
+  "malaysiaPeriod": "英属据点、半岛诸邦与北婆罗洲政权",
+  "date": 1900,
+  "yearRange": [
+    1800,
+    1999
+  ],
+  "when": "19 至 20 世纪（馆藏宽断代）",
+  "indexPlace": "马来西亚 · 登嘉楼，产地待定",
+  "place": "马来西亚伊斯兰艺术博物馆标注可能来自半岛登嘉楼。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "馆藏染织",
+  "material": "丝",
+  "tags": [
+    "馆藏染织"
+  ],
+  "short": "紫红主体以花串作中心纹样，另有成对的竹笋形纹和花朵，主纹带横贯织幅。",
+  "background": "马来西亚伊斯兰艺术博物馆藏 1998.1.4084，108.5 × 105 厘米。馆方将其放入登嘉楼苏丹国染织背景。",
+  "caveat": "1900 年用于浏览索引，可能属于更早或更晚年代。图像以馆藏所示纹幅为限，穿法和配套服装未详。",
+  "sources": [
+    [
+      "马来西亚伊斯兰艺术博物馆 · Silk Limar Sarong，1998.1.4084",
+      "https://islamicart.museumwnf.org/database_item.php?id=object%3BEPM%3Bmy%3BMus21%3B48%3Ben"
+    ]
+  ],
+  "reference": null
+}

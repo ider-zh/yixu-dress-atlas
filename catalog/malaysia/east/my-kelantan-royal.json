@@ -1,0 +1,42 @@
+{
+  "id": "my-kelantan-royal",
+  "title": "吉兰丹王室女子礼服中的莲花纹 Songket",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "吉兰丹、登嘉楼与半岛东岸",
+  "malaysiaPeriod": "日占、战后自治与马来亚独立",
+  "date": 1955,
+  "yearRange": [
+    1950,
+    1959
+  ],
+  "when": "1950 年代（照片图注）",
+  "indexPlace": "马来西亚 · 吉兰丹，人物归属",
+  "place": "公开图注明示人物来自吉兰丹王室，摄影地点未载。",
+  "group": [
+    "女性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "图注所称 Songket 织物，纤维未详",
+  "tags": [
+    "历史影像"
+  ],
+  "short": "前景左侧女子穿长袖上衣和长裙，织纹疏密交错，裙幅下缘有显眼的边饰。",
+  "background": "公开图录将原照列为英国官方照片，注明来自剑桥大学考古及人类学博物馆，图注将前景左侧女子的宋吉织物记为莲花纹。",
+  "caveat": "1955 年是年代中值。复原保留原照片的明暗关系，细部纹样、服装原色和摄影地址未详。",
+  "sources": [
+    [
+      "维基共享资源 · 吉兰丹王室照片和原档来源",
+      "https://commons.wikimedia.org/wiki/File:Pakaian_Songket_Wanita_Kerabat_Diraja_Kelantan_1950an.jpg"
+    ],
+    [
+      "联合国教科文组织 · Songket",
+      "https://ich.unesco.org/en/RL/songket-01505"
+    ]
+  ],
+  "reference": null
+}

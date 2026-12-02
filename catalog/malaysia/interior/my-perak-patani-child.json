@@ -1,0 +1,40 @@
+{
+  "id": "my-perak-patani-child",
+  "title": "霹雳河上游 Patani Malay 儿童的深帽和格纹裹裙",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "半岛内陆",
+  "malaysiaPeriod": "英属据点、半岛诸邦与北婆罗洲政权",
+  "date": 1918,
+  "yearRange": [
+    1913,
+    1923
+  ],
+  "when": "约 1913–1923 年（档案估计）",
+  "indexPlace": "马来西亚 · 霹雳河上游",
+  "place": "馆方记录拍摄地在霹雳，摄影者以 Patani Malay 指居住于霹雳河上游的移居社群。",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见织物，纤维与原色未详",
+  "tags": [
+    "历史影像"
+  ],
+  "short": "合影中前排儿童戴深色高帽，浅色长袖上衣掖入裹裙，裙上可见分区格纹及打褶。",
+  "background": "与长者服装同见于 Evans 拍摄的剑桥藏档 LS.124131.TC1。馆方记录四位人物均着裹裙。",
+  "caveat": "复原取前排戴帽儿童，姓名、确切年龄、织物原色及鞋履材料未详。",
+  "sources": [
+    [
+      "剑桥大学考古及人类学博物馆 · Patani Malay 家庭，LS.124131.TC1",
+      "https://collections.maa.cam.ac.uk/photographs/417399/"
+    ],
+    [
+      "剑桥馆藏原图缩略副本",
+      "https://collections.maa.cam.ac.uk/media/library_images/thumbnail/729153_LS.124131.TC1.jpg"
+    ]
+  ],
+  "reference": null
+}

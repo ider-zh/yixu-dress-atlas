@@ -1,0 +1,38 @@
+{
+  "id": "my-sabah-lipatan-elder",
+  "title": "淡巴索杜顺长者 Lipatan 的 Batawi 礼服",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "沙巴",
+  "malaysiaPeriod": "英属据点、半岛诸邦与北婆罗洲政权",
+  "date": 1939,
+  "yearRange": [
+    1938,
+    1940
+  ],
+  "when": "1938–1940 年（档案日期）",
+  "indexPlace": "马来西亚 · 沙巴，淡巴索 Tombulion",
+  "place": "档案登记为低地杜顺聚居地 Tombulion，时属英属北婆罗洲。",
+  "group": [
+    "男性",
+    "年长者",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见深浅衣料及浅色饰带，纤维未详",
+  "tags": [
+    "历史影像"
+  ],
+  "short": "左侧长者的布头饰向上折起，深衣前有密排浅色装饰，腰下可见多层织幅。",
+  "background": "剑桥大学考古及人类学博物馆藏 LS.17485.EVN，由 Evans 拍摄。档案指名长者 Lipatan，与孙辈同穿 Batawi 礼服。",
+  "caveat": "馆方估计照片可能摄于一场婚礼。照片只取四分之三身，复原省去道具并简化腰间悬垂件，实际服装颜色未详。",
+  "sources": [
+    [
+      "剑桥大学考古及人类学博物馆 · Lipatan 与孙辈，LS.17485.EVN",
+      "https://collections.maa.cam.ac.uk/photographs/310757/"
+    ]
+  ],
+  "reference": null
+}

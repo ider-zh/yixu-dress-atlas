@@ -1,0 +1,47 @@
+{
+  "id": "my-malacca-qing-man",
+  "title": "《皇清职贡图》马六甲男子的缠头与长衣",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "马六甲、柔佛与半岛南部",
+  "malaysiaPeriod": "马六甲苏丹国、海峡贸易与沿岸诸政权",
+  "date": 1769,
+  "yearRange": [
+    1769,
+    1769
+  ],
+  "when": "1769 年（所用彩绘本年代）",
+  "indexPlace": "马来西亚 · 荷兰统治时期的马六甲",
+  "place": "清宫图册将人像题作马六甲男子，并说明当地当时由荷兰统治。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史绘本图像",
+  "material": "彩绘所示织物，实物纤维未详",
+  "tags": [
+    "历史绘本图像"
+  ],
+  "short": "图中男子以紫色布缠头，穿蓝灰长衣，腰系绿带，可见露出的小腿和红鞋。",
+  "background": "法国国家图书馆藏 1769 年彩绘本配有题文。题文中描述的缠头、长衣、短裤与曳履可与人像对照。",
+  "caveat": "复原依据清宫整理后的绘本形象。画者获知服饰的过程、实际布料与人物身份未详。",
+  "sources": [
+    [
+      "法国国家图书馆藏《皇清职贡图》 · 马六甲男女彩绘",
+      "https://commons.wikimedia.org/wiki/File:Huang_Qing_Zhigong_Tu_-_043.jpg"
+    ],
+    [
+      "《皇清职贡图》版本研究",
+      "https://fanhan.org/chapter-4/huangqing-zhigong-tu/"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/my-malacca-qing-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "法国国家图书馆藏 1769 年彩绘本，保留男女整页，公有领域。"
+}

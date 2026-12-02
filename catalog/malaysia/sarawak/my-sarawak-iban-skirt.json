@@ -1,0 +1,36 @@
+{
+  "id": "my-sarawak-iban-skirt",
+  "title": "砂拉越伊班女子锈褐经纱扎染裙幅",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "砂拉越",
+  "malaysiaPeriod": "英属据点、半岛诸邦与北婆罗洲政权",
+  "date": 1922,
+  "yearRange": [
+    1900,
+    1945
+  ],
+  "when": "1900–1945 年（馆藏断代）",
+  "indexPlace": "马来西亚 · 砂拉越",
+  "place": "Powerhouse 博物馆将裙幅归为砂拉越伊班女性所制，村落未录。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "馆藏染织",
+  "material": "棉，经纱扎染",
+  "tags": [
+    "馆藏染织"
+  ],
+  "short": "锈褐底布上分布浅色卷须与菱形纹，主纹沿纵轴对称，两条长边各有深色条带。",
+  "background": "澳大利亚 Powerhouse 藏 A7966-5。伊班人称此裙幅为 kain kebat，平纹以成对经纬构成，经纱预先扎染。",
+  "caveat": "区间跨越时间线上的 1941 年界线，按中值索引。平铺图示意纹样的布局，个别纹样、个人穿法与相配上衣未详。",
+  "sources": [
+    [
+      "Powerhouse 博物馆 · 伊班裙幅 A7966-5",
+      "https://collection.powerhouse.com.au/object/195136"
+    ]
+  ],
+  "reference": null
+}

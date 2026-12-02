@@ -1,0 +1,44 @@
+{
+  "id": "my-sarawak-temenggong-koh",
+  "title": "砂拉越长者 Temenggong Koh 的有袋立领制服",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "砂拉越",
+  "malaysiaPeriod": "日占、战后自治与马来亚独立",
+  "date": 1946,
+  "yearRange": [
+    1945,
+    1947
+  ],
+  "when": "约 1946 年（档案日期）",
+  "indexPlace": "马来西亚 · 砂拉越",
+  "place": "澳大利亚战争纪念馆将肖像地点登记为砂拉越，未列摄影棚地址。",
+  "group": [
+    "男性",
+    "年长者",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见制服织物和金属勋章，原色未详",
+  "tags": [
+    "历史影像"
+  ],
+  "short": "立领长袖上衣有两个带盖胸袋，左胸佩勋章，浅色头饰在观者右侧有深色羽饰。",
+  "background": "澳大利亚战争纪念馆藏 P02494.037。馆方将人物指认为 Temenggong Koh，肖像见于战后澳英褒奖调查相关档案。",
+  "caveat": "复原保留衣领、口袋与勋章位置，省去手中物件。画外下装和配色未详。",
+  "sources": [
+    [
+      "澳大利亚战争纪念馆 · Temenggong Koh，P02494.037",
+      "https://collection.awm.gov.au/C327306"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/my-sarawak-temenggong-koh-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "澳大利亚战争纪念馆 P02494.037，版权期满，保留原画幅。"
+}

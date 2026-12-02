@@ -1,0 +1,36 @@
+{
+  "id": "my-perak-gua-harimau",
+  "title": "霹雳 Gua Harimau 3 号墓的芋螺壳耳饰",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "霹雳、雪兰莪与半岛西部",
+  "malaysiaPeriod": "早期聚落与区域贸易",
+  "date": -1350,
+  "yearRange": [
+    -2950,
+    250
+  ],
+  "when": "早期墓葬群中的 3 号墓（耳饰未单独测年）",
+  "indexPlace": "马来西亚 · 霹雳，玲珑谷 Gua Harimau",
+  "place": "玲珑谷世界遗产申报档案将两件饰物归于 Gua Harimau 3 号墓。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "芋螺壳",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "short": "两件耳饰呈圆盘状，中心可见孔，壳纹由中心向外盘绕。",
+  "background": "玲珑谷世界遗产申报档案的照片 2.49 并列展示原贝壳和两件耳饰。墓群的合并断代提供年代背景。",
+  "caveat": "时间轴以墓群的宽范围归组。器物图只示意壳饰，佩戴角度及同墓服装未详。",
+  "sources": [
+    [
+      "玲珑谷世界遗产申报档案 · 3 号墓照片 2.49",
+      "https://whc.unesco.org/uploads/nominations/1396.pdf#page=102"
+    ]
+  ],
+  "reference": null
+}
