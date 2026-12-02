@@ -1,0 +1,42 @@
+{
+  "id": "ke-panga-conus",
+  "title": "潘加亚赛迪洞穴的穿孔芋螺壳尖珠",
+  "country": "肯尼亚",
+  "region": "东非",
+  "kenyaRegion": "印度洋沿海与岛屿",
+  "kenyaPeriod": "早期聚落、考古饰物与牧业传播",
+  "date": -63050,
+  "yearRange": [
+    -65050,
+    -61050
+  ],
+  "when": "距今约 6.7 万至 6.3 万年（第 16 层）",
+  "indexPlace": "肯尼亚 · 基利菲一带，潘加亚赛迪洞穴",
+  "place": "肯尼亚沿海低地与台地之间的潘加亚赛迪洞穴，发掘第 16 层。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "芋螺属贝壳",
+  "short": "壳尖呈不规则圆凸形，孔洞在近中心处。图版给出同一件饰物的三个视角。",
+  "background": "Shipton 等在 2018 年报道该遗址饰物序列，图 2h 展示第 16 层最早的一件。发掘标本由肯尼亚国家博物馆收藏。",
+  "caveat": "年代来自地层，时间轴把距今年数换算为约略的公元前年份。复原仅展示器物，无法判断穿戴部位、系绳或同套服装。",
+  "sources": [
+    [
+      "Shipton 等 · Nature Communications，图 2h",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5943315/#Fig2"
+    ],
+    [
+      "论文图版授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/ke-panga-conus-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Shipton 等，2018，图 2h。仅裁出珠体三视角，由论文 CC BY 4.0 图版转为 WebP。"
+}

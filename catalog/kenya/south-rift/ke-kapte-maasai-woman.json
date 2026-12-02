@@ -1,0 +1,47 @@
+{
+  "id": "ke-kapte-maasai-woman",
+  "title": "卡普特马赛女子的层披与珠圈",
+  "country": "肯尼亚",
+  "region": "东非",
+  "kenyaRegion": "南部裂谷与草原",
+  "kenyaPeriod": "港市争夺、区域交流与内陆诸社群",
+  "date": 1884,
+  "yearRange": [
+    1883,
+    1884
+  ],
+  "when": "1883–1884 年旅行记图版，所用版本 1887 年",
+  "indexPlace": "肯尼亚 · 卡普特，南部草原",
+  "place": "Thomson 旅行记将图版人物题作 Kapté 女子，具体地点未标。按今阿西至卡普蒂埃草原一带归组。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史旅行版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史旅行版画",
+  "material": "单色印刷所见披布与颈饰，实际纤维和颜色未详",
+  "short": "画面中间的女子有数层颈饰，肩上叠披，下装以中深布幅围裹至小腿一带。",
+  "background": "Joseph Thomson 的《Through Masai Land》新版印刷页 181 刊出五位马赛女子的图版，书名页将远行纪为 1883–1884 年。",
+  "caveat": "复原只取左起第三位。衣纹和轮廓依据原刻绘，颜色、穿戴者姓名及版画写生过程未详。",
+  "sources": [
+    [
+      "Joseph Thomson · Through Masai Land，1887 年版，印刷页 181",
+      "https://archive.org/details/throughmasailand01thomuoft/page/181/mode/1up"
+    ],
+    [
+      "Strang · 页 12 图版及版本比较",
+      "https://era.ed.ac.uk/bitstream/1842/30799/1/StrangFF_2004redux.pdf#page=26"
+    ],
+    [
+      "图版标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ke-kapte-maasai-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Joseph Thomson《Through Masai Land》1887 年公有领域刊本。裁出五人图版并等比转为 WebP。"
+}

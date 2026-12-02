@@ -1,0 +1,37 @@
+{
+  "id": "ke-kikuyu-ostrich-headdress",
+  "title": "阿吉库尤男子的鸵鸟羽皮圈头饰",
+  "country": "肯尼亚",
+  "region": "东非",
+  "kenyaRegion": "中部高地与内罗毕",
+  "kenyaPeriod": "英属东非保护国时期",
+  "date": 1906,
+  "yearRange": [
+    1906,
+    1906
+  ],
+  "when": "1906 年（馆藏入藏年份标识）",
+  "indexPlace": "肯尼亚 · 原英属东非保护国 Kenya Province",
+  "place": "剑桥馆藏归于保护国时期 Kenya Province 的 Agikuyu。具体制作村落未详。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏头饰"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏头饰",
+  "material": "皮革、鸵鸟羽毛",
+  "short": "椭圆皮圈外沿密缀鸵鸟羽，皮条穿过皮革上的孔作为系结。",
+  "background": "剑桥考古及人类学博物馆 E 1906.56。旧标签将其登记为 Kikuyu 男子鸵鸟羽头饰。",
+  "caveat": "1906 年用于馆藏索引，制作时间未详。复原根据皮圈和羽毛的实物外观示范，素色肩衣为展示用。",
+  "sources": [
+    [
+      "剑桥考古及人类学博物馆 · E 1906.56",
+      "https://collections.maa.cam.ac.uk/objects/527592/"
+    ]
+  ],
+  "reference": null
+}

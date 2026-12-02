@@ -1,0 +1,37 @@
+{
+  "id": "ke-turkana-apron",
+  "title": "图尔卡纳长皮围裙的红白黑珠纹和拱纹边",
+  "country": "肯尼亚",
+  "region": "东非",
+  "kenyaRegion": "北部裂谷与图尔卡纳",
+  "kenyaPeriod": "独立与共和国时期",
+  "date": 1985,
+  "yearRange": [
+    1970,
+    1999
+  ],
+  "when": "20 世纪后期（馆藏断代）",
+  "indexPlace": "肯尼亚 · 北部图尔卡纳社群，器物地点未详",
+  "place": "史密森将皮围裙归为肯尼亚图尔卡纳制作者，未列制作或采集村落。",
+  "group": [
+    "女性",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服装"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服装",
+  "material": "皮革、玻璃珠",
+  "short": "长皮围裙边缘横排红、白、黑珠段。裙尾外展，末端连成三道并列拱形珠纹。",
+  "background": "史密森国家非洲艺术博物馆藏 85-14-9，实物记录约 123.2 × 36.5 厘米。",
+  "caveat": "1985 年为便于浏览的年代索引。平铺图只呈围裙本身，不推断系挂高度和原佩戴者。",
+  "sources": [
+    [
+      "史密森国家非洲艺术博物馆 · Turkana Apron，85-14-9",
+      "https://africa.si.edu/collection/object/nmafa_85-14-9"
+    ]
+  ],
+  "reference": null
+}

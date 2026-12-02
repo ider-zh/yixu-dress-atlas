@@ -1,0 +1,42 @@
+{
+  "id": "ke-kikuyu-girl-apron",
+  "title": "阿吉库尤女孩的红棕软皮围裙",
+  "country": "肯尼亚",
+  "region": "东非",
+  "kenyaRegion": "中部高地与内罗毕",
+  "kenyaPeriod": "独立与共和国时期",
+  "date": 1981,
+  "yearRange": [
+    1981,
+    1981
+  ],
+  "when": "1981 年（馆藏编号索引），制作年未详",
+  "indexPlace": "肯尼亚 · 中部高地阿吉库尤社群，制作地未详",
+  "place": "霍尼曼博物馆将藏品归于肯尼亚 Kikuyu，未列制作地点。",
+  "group": [
+    "女性",
+    "青少年",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服装"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服装",
+  "material": "皮革",
+  "short": "红棕软皮摊开近四边形，侧缘不完全对称，表面浅线可见皮革接缝。",
+  "background": "霍尼曼博物馆 1981.446。社区研究者 Diana Chausiku Mwangi 将这类围裙放在女孩迈入成人阶段的习俗中理解。",
+  "caveat": "1981 年记录的是馆藏编号所用年份，实物制作年、具体穿者和缝线位置不能由图版完全复原。",
+  "sources": [
+    [
+      "霍尼曼博物馆 · Kikuyu female’s skirt，1981.446",
+      "https://www.horniman.ac.uk/object/1981.446/"
+    ],
+    [
+      "Diana Chausiku Mwangi · 社区考据",
+      "https://www.horniman.ac.uk/story/threads-of-becoming-a-kikuyu-girls-apron/"
+    ]
+  ],
+  "reference": null
+}
