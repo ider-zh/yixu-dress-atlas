@@ -1,0 +1,47 @@
+{
+  "id": "my-malacca-qing-woman",
+  "title": "《皇清职贡图》马六甲女子的短衣与格边长裙",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "马六甲、柔佛与半岛南部",
+  "malaysiaPeriod": "马六甲苏丹国、海峡贸易与沿岸诸政权",
+  "date": 1769,
+  "yearRange": [
+    1769,
+    1769
+  ],
+  "when": "1769 年（所用彩绘本年代）",
+  "indexPlace": "马来西亚 · 荷兰统治时期的马六甲",
+  "place": "清宫图册将这位女子和同页男子列为荷兰统治时期的马六甲人。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史绘本图像",
+  "material": "彩绘所示织物和珠饰，实物材质未详",
+  "tags": [
+    "历史绘本图像"
+  ],
+  "short": "女子穿深蓝开襟短衣，颈下有珠链，樱灰色长裙的边缘有细纹，头发束起，足部无鞋。",
+  "background": "1769 年彩绘本题文记有椎髻、项珠、短衣、长裙和跣足。绘图还展示上衣和裙幅的相对长度。",
+  "caveat": "复原取绘本中这个形象。人物姓名、织物原材及穿着场合未详。",
+  "sources": [
+    [
+      "法国国家图书馆藏《皇清职贡图》 · 马六甲男女彩绘",
+      "https://commons.wikimedia.org/wiki/File:Huang_Qing_Zhigong_Tu_-_043.jpg"
+    ],
+    [
+      "《皇清职贡图》版本研究",
+      "https://fanhan.org/chapter-4/huangqing-zhigong-tu/"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/my-malacca-qing-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "法国国家图书馆藏 1769 年彩绘本，保留男女整页，公有领域。"
+}

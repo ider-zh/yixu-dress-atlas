@@ -1,0 +1,40 @@
+{
+  "id": "my-kelantan-gua-cha",
+  "title": "吉兰丹 Gua Cha 洞穴的宽缘石镯",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "吉兰丹、登嘉楼与半岛东岸",
+  "malaysiaPeriod": "早期聚落与区域贸易",
+  "date": -500,
+  "yearRange": [
+    -1050,
+    950
+  ],
+  "when": "新石器时代（馆藏分期，未单独测年）",
+  "indexPlace": "马来西亚 · 吉兰丹，Gua Cha 洞穴",
+  "place": "出自吉兰丹 Gua Cha 洞穴 8 号墓，发掘时位于人骨右前臂。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "磨光石材，矿物成分未确定",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "short": "泛蓝白色的石镯中央有带环领的圆孔，四周为宽凸缘。一处缘角断落，断边另有取样痕迹。",
+  "background": "剑桥大学考古及人类学博物馆藏 1956.245 A，1954 年发掘。馆方曾疑为白色软玉，后有研究者提出异议。",
+  "caveat": "时间轴用文献中的遗址新石器时代大致范围归组。器物图仅示意形状，穿着者与衣服搭配未详。",
+  "sources": [
+    [
+      "剑桥大学考古及人类学博物馆 · 石镯 1956.245 A",
+      "https://collections.maa.cam.ac.uk/objects/436270/"
+    ],
+    [
+      "Adi Taha · 遗址复掘研究",
+      "https://openresearch-repository.anu.edu.au/items/7556024e-ff1b-495c-93bb-d503dd0d3ec9"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "my-perak-patani-elder",
+  "title": "霹雳河上游 Patani Malay 长者的宽上衣和格纹裹裙",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "半岛内陆",
+  "malaysiaPeriod": "英属据点、半岛诸邦与北婆罗洲政权",
+  "date": 1918,
+  "yearRange": [
+    1913,
+    1923
+  ],
+  "when": "约 1913–1923 年（档案估计）",
+  "indexPlace": "马来西亚 · 霹雳河上游",
+  "place": "馆方登记拍摄地在霹雳。摄影者以 Patani Malay 指霹雳河上游的移居社群，具体村落未载。",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见为织物，纤维与本色未详",
+  "tags": [
+    "历史影像"
+  ],
+  "short": "最右侧长者赤脚，身着宽松前开细条上衣，配大格纹长裹裙。",
+  "background": "剑桥大学考古及人类学博物馆 LS.124131.TC1。Evans 影像同框另外三名儿童，也能看到不同年龄的裹裙穿法。",
+  "caveat": "复原仅取右侧长者，依据黑白调子给出对比。实际织物颜色、纽扣和原衣固定方式未录。",
+  "sources": [
+    [
+      "剑桥大学考古及人类学博物馆 · Patani Malay 家庭，LS.124131.TC1",
+      "https://collections.maa.cam.ac.uk/photographs/417399/"
+    ],
+    [
+      "剑桥馆藏原图缩略副本",
+      "https://collections.maa.cam.ac.uk/media/library_images/thumbnail/729153_LS.124131.TC1.jpg"
+    ]
+  ],
+  "reference": null
+}

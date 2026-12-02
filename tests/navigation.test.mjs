@@ -2090,3 +2090,27 @@ test("Bolivia exposes seven periods and combines highland region and children's 
   assert.equal(child.node("#bolivia-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("boliviaRegion"), false);
 });
+
+test("Malaysia combines five periods, seven regions and documented age groups", () => {
+  const atlas = load("?view=time&country=马来西亚");
+  assert.equal(atlas.node("#heading").textContent, "马来西亚服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 5);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.malaysiaRegion)).size, 7);
+  for (const population of ["男性", "女性", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(population)), population);
+  }
+
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "马来西亚", malaysiaRegion: "沙巴",
+    period: "英属据点、半岛诸邦与北婆罗洲政权", who: "儿童",
+  }) + "#my-sabah-bajau-child");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#malaysia-region").value, "沙巴");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["my-sabah-bajau-child"]);
+  child.evaluate('setCountry("玻利维亚")');
+  assert.equal(child.node("#malaysia-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("malaysiaRegion"), false);
+});

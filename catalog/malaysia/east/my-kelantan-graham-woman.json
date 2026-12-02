@@ -1,0 +1,47 @@
+{
+  "id": "my-kelantan-graham-woman",
+  "title": "吉兰丹女子的覆头披布与长裹裙",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "吉兰丹、登嘉楼与半岛东岸",
+  "malaysiaPeriod": "英属据点、半岛诸邦与北婆罗洲政权",
+  "date": 1908,
+  "yearRange": [
+    1908,
+    1908
+  ],
+  "when": "1908 年（出版，拍摄年份未录）",
+  "indexPlace": "马来西亚 · 吉兰丹",
+  "place": "原图题为《Woman of Kelantan》，未注明拍摄的村镇。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见布幅，纤维与原色未详",
+  "tags": [
+    "历史影像"
+  ],
+  "short": "浅调披布罩在头上而露出脸，沿臂下垂至髋。长裹裙延至脚踝附近，露出细密重复纹和折边。",
+  "background": "W. A. Graham 于 1908 年刊出肖像。印刷页 24 相邻正文讨论及踝 sarong、内束 kembau 与 Kelumbong 的披法。",
+  "caveat": "复原取题为《Woman of Kelantan》的单幅肖像，内层裹法、个人姓名、原色和拍摄年份未详。",
+  "sources": [
+    [
+      "加州大学馆藏 · W. A. Graham《Kelantan》，相对印刷页 24 的图版",
+      "https://upload.wikimedia.org/wikipedia/commons/c/cd/Kelantan%3B_a_state_of_the_Malay_Peninsula%3B_a_handbook_of_information_%28IA_kelantanstateofm00grah%29.pdf#page=63"
+    ],
+    [
+      "原书衣着正文，印刷页 24",
+      "https://upload.wikimedia.org/wikipedia/commons/c/cd/Kelantan%3B_a_state_of_the_Malay_Peninsula%3B_a_handbook_of_information_%28IA_kelantanstateofm00grah%29.pdf#page=62"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/my-kelantan-graham-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "W. A. Graham 1908 年出版的图页，公有领域。保留图版题名并转为 WebP。"
+}

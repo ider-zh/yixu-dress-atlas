@@ -1,0 +1,38 @@
+{
+  "id": "my-melaka-chetti-groom",
+  "title": "马六甲 Chetti 新郎的羽饰头巾与肩带",
+  "country": "马来西亚",
+  "region": "东亚与东南亚",
+  "malaysiaRegion": "马六甲、柔佛与半岛南部",
+  "malaysiaPeriod": "日占、战后自治与马来亚独立",
+  "date": 1945,
+  "yearRange": [
+    1940,
+    1949
+  ],
+  "when": "1940 年代（展览图注）",
+  "indexPlace": "马来西亚 · 马六甲",
+  "place": "新加坡印度文化馆图注将婚照拍摄地记为马来西亚马六甲。",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见织物、羽饰和深浅饰带，原色未详",
+  "tags": [
+    "历史影像"
+  ],
+  "short": "左侧新郎头上有弯翘羽饰，衣身较长，饰带斜过肩胸，下装宽松。",
+  "background": "马六甲 Chetti 家庭婚照由家属提供，印度文化馆的展览手册将新郎记为 N Somasundram、新娘为 Meenatchi。",
+  "caveat": "1945 年为图册浏览索引。复原依据照片左侧新郎，省去手持物，实际织物成分、色泽与扣件结构未详。",
+  "sources": [
+    [
+      "新加坡国家文物局印度文化馆 · 《Chetti Melaka》婚照，PDF 第 5 页",
+      "https://www.roots.gov.sg/-/media/Roots/chetti-melaka/pdf-content/ihc_chettimelaka_brochure_fa_english_20180831.pdf#page=5"
+    ]
+  ],
+  "reference": null
+}
