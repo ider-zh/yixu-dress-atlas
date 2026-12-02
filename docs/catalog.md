@@ -52,7 +52,7 @@
 | `algeriaPeriod`、`algeriaRegion` | 阿尔及利亚七期服饰时间线与今地理分区。沿海城市、山地、撒哈拉北缘及南部绿洲分别以证据地点归组。 |
 | `madagascarPeriod`、`madagascarRegion` | 马达加斯加六期服饰时间线与今地理分区。高地、东部、南部、西部和北部按证据地点归组。 |
 | `boliviaPeriod`、`boliviaRegion` | 玻利维亚七期服饰时间线与今地理分区。高原、山谷、查科及东部和北部低地按证据地点归组。 |
-| `uruguayPeriod`、`uruguayRegion` | 乌拉圭六个历史分期和地区标签。分别注明制作、穿用、描绘、拍摄和文化归属地点。 |
+| `uruguayPeriod`、`uruguayRegion` | 乌拉圭七个历史分期和地区标签。分别注明制作、穿用、描绘、拍摄和文化归属地点。 |
 | `bhutanPeriod`、`bhutanRegion` | 不丹五个历史分期和地区标签。分别说明实物产地、档案拍摄地、藏品归属及地域传统。 |
 | `panamaPeriod`、`panamaRegion` | 巴拿马七个历史分期和八个地理区域。以证据所示地点归档，条目标明出土、制作、穿用、采集或拍摄地点，同时说明文化传统的归属。 |
 | `bangladeshPeriod`、`bangladeshRegion` | 孟加拉国七个分期及六个地理区域。历史孟加拉跨今国界，条目记录可证实的出土、制作、穿用、摄影地点及社群关联。 |

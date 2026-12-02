@@ -1,0 +1,37 @@
+{
+  "id": "uy-pernetty-cape-1791",
+  "title": "蒙得维的亚版画中宽帽男子的斜搭厚披",
+  "country": "乌拉圭",
+  "region": "美洲",
+  "uruguayPeriod": "殖民时期与河口城镇",
+  "uruguayRegion": "蒙得维的亚与首都圈",
+  "date": 1791,
+  "yearRange": [
+    1791,
+    1791
+  ],
+  "when": "1791 年版（图版著录）",
+  "indexPlace": "乌拉圭 · 蒙得维的亚，图版地点",
+  "place": "版画人物处于对蒙得维的亚衣着的同组示例。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰版画",
+  "material": "素纹长披、宽帽与交叉踝带，纤维未详",
+  "short": "从左数第二个人物戴较宽的帽，长披一侧折叠聚拢，衣下鞋面有交叉线。",
+  "background": "版画提供另一类较平整、体量集中在侧面的披衣造型。",
+  "caveat": "只依版画线条推定轮廓。服饰真实颜色、踝带结构和穿者社会地位未录。",
+  "sources": [
+    [
+      "乌拉圭国家公共教育管理局 · 殖民期蒙得维的亚图版",
+      "https://uruguayeduca.anep.edu.uy/sites/default/files/inline-files/Montevideo%20en%20la%20%C3%A9poca%20colonial%20y%20sus%20manifestaciones%20art%C3%ADsticas.pdf#page=6"
+    ]
+  ],
+  "reference": null
+}

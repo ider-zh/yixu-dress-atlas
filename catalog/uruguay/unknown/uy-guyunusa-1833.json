@@ -1,0 +1,41 @@
+{
+  "id": "uy-guyunusa-1833",
+  "title": "居尤努萨石版画上的蓝灰层衣与浅纹覆布",
+  "country": "乌拉圭",
+  "region": "美洲",
+  "uruguayPeriod": "共和国早期与牧业社会",
+  "uruguayRegion": "地点未详",
+  "date": 1833,
+  "yearRange": [
+    1833,
+    1833
+  ],
+  "when": "1833 年（巴黎印制）",
+  "indexPlace": "乌拉圭 · 乌拉圭人物；巴黎图版",
+  "place": "人物来自当时的乌拉圭境内。该彩色石版画在法国的强制展演背景下绘制。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史石版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史石版画",
+  "material": "蓝灰层衣、浅色衣缘、彩条覆布；纤维未详",
+  "short": "石版中的坐姿女子穿蓝灰上衣，领缘浅，腿上覆着浅底和彩条相间织物。",
+  "background": "Arthur Onslow 的群像记录被强行带往法国的查鲁亚原住民，画中为 Guyunusa。",
+  "caveat": "只还原巴黎图像中的衣物。压迫性展演造成的置装或摆姿须与乌拉圭境内的日常穿着区别。",
+  "sources": [
+    [
+      "乌拉圭国家总会计署遗产展 · 1833 年查鲁亚人图像",
+      "https://patrimonio.servicios.cgn.gub.uy/exhibits/show/los-charr--as-en-la-historia-u/los---ltimos-charr--as-y-su-tr"
+    ],
+    [
+      "共和国大学 · 原住民图像与叙述研究，Onslow 图版",
+      "https://anaforas.fic.edu.uy/jspui/bitstream/123456789/110661/1/Azpiroz.pdf#page=13"
+    ]
+  ],
+  "reference": null
+}

@@ -2329,3 +2329,27 @@ test("Bhutan exposes five periods and combines region, population and detail lin
   assert.equal(child.node("#bhutan-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("bhutanRegion"), false);
 });
+
+test("Uruguay exposes seven periods and combines region, age and detail links", () => {
+  const atlas = load("?view=time&country=乌拉圭");
+  assert.equal(atlas.node("#heading").textContent, "乌拉圭服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.uruguayRegion)).size, 7);
+  for (const role of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "乌拉圭", uruguayRegion: "中部内陆",
+    period: "民主恢复以来", who: "儿童",
+  }) + "#uy-durazno-drummer-2024");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#uruguay-region").value, "中部内陆");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["uy-durazno-drummer-2024"]);
+  child.evaluate('setCountry("不丹")');
+  assert.equal(child.node("#uruguay-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("uruguayRegion"), false);
+});

@@ -1,0 +1,37 @@
+{
+  "id": "uy-pernetty-poncho-1791",
+  "title": "殖民蒙得维的亚版画里的条纹潘乔斗篷",
+  "country": "乌拉圭",
+  "region": "美洲",
+  "uruguayPeriod": "殖民时期与河口城镇",
+  "uruguayRegion": "蒙得维的亚与首都圈",
+  "date": 1791,
+  "yearRange": [
+    1791,
+    1791
+  ],
+  "when": "1791 年版（图版著录）",
+  "indexPlace": "乌拉圭 · 蒙得维的亚，图版地点",
+  "place": "蒙得维的亚殖民服装图版；图题称最右者为穿 poncho 和 polvaines 的西班牙男子。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰版画",
+  "material": "条纹披毯、宽帽、腿部护层，原料未详",
+  "short": "图版最右站者戴宽帽，条纹披层垂到大腿，腿部轮廓露在披层下方。",
+  "background": "Poncho 是由头部开口套穿的披毯。图版同时绘出披毯和腿部的不同层次。",
+  "caveat": "人物识别来自图题，款式、用料和脚部细节未详。复原去掉手杖，使用灰阶。",
+  "sources": [
+    [
+      "乌拉圭国家公共教育管理局 · 殖民期蒙得维的亚图版",
+      "https://uruguayeduca.anep.edu.uy/sites/default/files/inline-files/Montevideo%20en%20la%20%C3%A9poca%20colonial%20y%20sus%20manifestaciones%20art%C3%ADsticas.pdf#page=6"
+    ]
+  ],
+  "reference": null
+}

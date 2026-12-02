@@ -1,0 +1,37 @@
+{
+  "id": "uy-pernetty-shawl-1791",
+  "title": "殖民版画中蒙得维的亚女子的披巾与褶裙",
+  "country": "乌拉圭",
+  "region": "美洲",
+  "uruguayPeriod": "殖民时期与河口城镇",
+  "uruguayRegion": "蒙得维的亚与首都圈",
+  "date": 1791,
+  "yearRange": [
+    1791,
+    1791
+  ],
+  "when": "1791 年版（图版著录）",
+  "indexPlace": "乌拉圭 · 蒙得维的亚，图版地点",
+  "place": "版画将服饰场景归于殖民时期的蒙得维的亚。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰版画",
+  "material": "披巾、头部遮盖与长裙，原料未详",
+  "short": "第四个服饰人物侧站，头上有浅色包覆，披巾自肩垂下，下层长裙有纵向褶线。",
+  "background": "教育档案转载 Pernety 旅行记的服饰图版，以不同人物示意河口城镇穿着。",
+  "caveat": "1791 是此版图像的出版著录，具体穿用日期、颜色与原料未录。复原沿用灰阶。",
+  "sources": [
+    [
+      "乌拉圭国家公共教育管理局 · 殖民期蒙得维的亚图版",
+      "https://uruguayeduca.anep.edu.uy/sites/default/files/inline-files/Montevideo%20en%20la%20%C3%A9poca%20colonial%20y%20sus%20manifestaciones%20art%C3%ADsticas.pdf#page=6"
+    ]
+  ],
+  "reference": null
+}
