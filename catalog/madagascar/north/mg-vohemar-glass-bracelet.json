@@ -1,0 +1,42 @@
+{
+  "id": "mg-vohemar-glass-bracelet",
+  "title": "沃赫马尔墓地串饰的彩珠与长管珠",
+  "country": "马达加斯加",
+  "region": "东非",
+  "madagascarRegion": "北部与沃赫马尔",
+  "madagascarPeriod": "沿海王国与印度洋交流",
+  "date": 1550,
+  "yearRange": [
+    1500,
+    1600
+  ],
+  "when": "约 16 世纪（组内部分珠型参照，整串年代未定）",
+  "indexPlace": "马达加斯加 · 沃赫马尔",
+  "place": "北部沃赫马尔（Vohémar）墓地所采珠饰，研究图版登记为尼姆博物馆 E1053。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "玻璃、石英类珠粒；不同单珠成分各异",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "short": "图版中的近圆串饰含绿色、深色和红白蓝相间的珠子，夹有尺寸较大的长形珠。",
+  "background": "Philippe Colomban 等用拉曼光谱分析 E1053 多色珠。墓地使用横跨较长时期，组内部分珠型有欧洲制作或贸易线索。",
+  "caveat": "16 世纪用于索引部分参照珠型。馆藏串法、最早使用的年代和原佩戴者无定论，腕部示意呈现珠型和比例。",
+  "sources": [
+    [
+      "Colomban 等 · 沃赫马尔墓地珠饰研究，图 1a′、1f 与图 2",
+      "https://doi.org/10.3390/heritage4010031"
+    ],
+    [
+      "参考图授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/mg-vohemar-glass-bracelet-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Colomban 等（2021）图 1，尼姆博物馆珠饰，CC BY 4.0。整幅图版等比转为 WebP。"
+}

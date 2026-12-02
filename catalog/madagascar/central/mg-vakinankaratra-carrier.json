@@ -1,0 +1,44 @@
+{
+  "id": "mg-vakinankaratra-carrier",
+  "title": "瓦基南卡拉特拉妇女的腰裹布与背婴搭布",
+  "country": "马达加斯加",
+  "region": "东非",
+  "madagascarRegion": "安塔那那利佛与中部高地",
+  "madagascarPeriod": "法国殖民与自治过渡",
+  "date": 1900,
+  "yearRange": [
+    1895,
+    1905
+  ],
+  "when": "约 1900 年（明信片估计）",
+  "indexPlace": "马达加斯加 · 瓦基南卡拉特拉",
+  "place": "明信片以瓦基南卡拉特拉为题，未记具体村镇与摄影地点。",
+  "group": [
+    "女性",
+    "成人",
+    "儿童"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "单色照片所见布料；原色及纤维未详",
+  "tags": [
+    "历史明信片"
+  ],
+  "short": "妇女侧立，腰间浅调裹布延到踝部。婴儿贴身背起，背上的布从侧面与腰裹布形成不同的斜向褶。",
+  "background": "明信片题为《瓦基南卡拉特拉妇女》。这一例与 Ellis 转刻图共同显示背婴布如何与日常穿着相配。",
+  "caveat": "图中只可见一侧。婴儿的衣着、两件布之间的系合方式与穿着者具体身份未详，复原以朴素内搭承托。",
+  "sources": [
+    [
+      "维基共享资源 · Femme du Vakinankaratra",
+      "https://commons.wikimedia.org/wiki/File:Madagascar-Femme_du_Vakinankaratra.jpg"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mg-vakinankaratra-carrier-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "约 1900 年瓦基南卡拉特拉历史明信片，维基共享资源标注公有领域。整幅缩放并转为 WebP。"
+}

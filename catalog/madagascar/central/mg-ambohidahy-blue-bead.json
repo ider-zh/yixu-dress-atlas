@@ -1,0 +1,40 @@
+{
+  "id": "mg-ambohidahy-blue-bead",
+  "title": "安布希达希遗址出土的蓝色玻璃管珠",
+  "country": "马达加斯加",
+  "region": "东非",
+  "madagascarRegion": "安塔那那利佛与中部高地",
+  "madagascarPeriod": "早期聚落与印度洋贸易港",
+  "date": 1450,
+  "yearRange": [
+    1401,
+    1499
+  ],
+  "when": "15 世纪（遗址活动背景）",
+  "indexPlace": "马达加斯加 · 安布希达希，中部高地",
+  "place": "马达加斯加中部高地安布希达希（Ambohidahy）遗址，玻璃珠照片来自考古项目。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "拉制玻璃，蓝色",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "short": "不规则的短管呈蓝色，近端有棕色风化痕，端孔和略隆起的曲面构成绳线穿过的形态。",
+  "background": "圣稻考古项目在若干探方中共发现四颗珠，分有蓝色拉制玻璃和黄色绕制玻璃。项目把遗址活动与 15 世纪高地聚落及印度洋交流联系起来。",
+  "caveat": "15 世纪指遗址活动背景，珠粒本身未直接测年。示意一颗珠穿线，原来是衣饰、串坠或其他用途未确定。",
+  "sources": [
+    [
+      "圣稻考古项目 · 安布希达希进口物料与蓝色玻璃珠",
+      "https://sacredriceproject.org/documents/artifacts/imports/"
+    ],
+    [
+      "圣稻考古项目 · 安布希达希早期十五世纪植物遗存",
+      "https://sacredriceproject.org/early-15th-century-legumes-from-ambohidahy/"
+    ]
+  ],
+  "reference": null
+}

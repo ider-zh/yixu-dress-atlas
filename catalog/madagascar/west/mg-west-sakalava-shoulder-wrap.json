@@ -1,0 +1,42 @@
+{
+  "id": "mg-west-sakalava-shoulder-wrap",
+  "title": "岛西萨卡拉瓦人物的横条 Lamba 披肩",
+  "country": "马达加斯加",
+  "region": "东非",
+  "madagascarRegion": "梅纳贝与西部",
+  "madagascarPeriod": "梅里纳王国扩张与诸地政权",
+  "date": 1890,
+  "yearRange": [
+    1890,
+    1890
+  ],
+  "when": "1890 年（刊本年份，原摄年未载）",
+  "indexPlace": "马达加斯加 · 岛西，具体地点未详",
+  "place": "图注将人物归为马达加斯加西部萨卡拉瓦，书中未列拍摄村镇。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史刊印照片",
+  "material": "单色照片所见纺织；纤维与染色未详",
+  "tags": [
+    "历史刊印照片"
+  ],
+  "short": "右栏头肩像中，粗细相间的浅深条带斜跨胸前，边缘窄条顺着外侧翻折；额前可见多股细辫。",
+  "background": "1890 年出版的《Madagascar, or Robert Drury’s Journal》在编辑增加的图版中列出两位身披 Lamba 的岛西人物。",
+  "caveat": "1890 年只索引刊本年代。复原取右栏头肩像，衣料颜色、织法及人物身份未详。",
+  "sources": [
+    [
+      "《Madagascar, or Robert Drury’s Journal》1890 年版 · 西部萨卡拉瓦图版",
+      "https://upload.wikimedia.org/wikipedia/commons/3/34/MADAGASCAR_OR_ROBERT_DRURY%27S_JOURNAL_%28IA_madagascarorrobe001543mbp%29.pdf#page=195"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mg-west-sakalava-shoulder-wrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1890 年刊图，Internet Archive 数字扫描，公有领域。调整图版方向并缩放转为 WebP。"
+}

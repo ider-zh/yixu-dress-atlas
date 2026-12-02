@@ -1,0 +1,48 @@
+{
+  "id": "mg-east-betsimisaraka-carrier",
+  "title": "贝齐米萨拉卡母亲的印花长袖与背婴披布",
+  "country": "马达加斯加",
+  "region": "东非",
+  "madagascarRegion": "东部沿海与森林地带",
+  "madagascarPeriod": "梅里纳王国扩张与诸地政权",
+  "date": 1854,
+  "yearRange": [
+    1853,
+    1856
+  ],
+  "when": "约 1854 年（章节记录），1858 年刊行",
+  "indexPlace": "马达加斯加 · 塔马塔夫（文中记述区域）",
+  "place": "William Ellis 在塔马塔夫（今图阿马西纳）一带的章节记这一场景；画版未列原照的具体拍摄点。",
+  "group": [
+    "女性",
+    "成人",
+    "儿童"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "旅行记摄影转刻图",
+  "material": "单色印刷所见织物；实际纤维与颜色未详",
+  "tags": [
+    "旅行记摄影转刻图"
+  ],
+  "short": "左边母亲穿小斑纹长袖衣，浅调宽布由背部包住婴儿并在身侧叠出多道横褶。",
+  "background": "Ellis 将图版注明为依据他的照片所作，书中记述妇女劳作后带着婴儿归来，并为肖像重新理好包布。",
+  "caveat": "复原取左边母子两人。图版经过转刻，无法确认布端在胸前如何系紧，也未记录人物姓名。",
+  "sources": [
+    [
+      "William Ellis · 《Three Visits to Madagascar》，印刷页 137 对页",
+      "https://rcin.org.pl/Content/68278/PDF/WA51_88358_PTG2796-r1858_Three-visits.pdf#page=176"
+    ],
+    [
+      "William Ellis · 版画所对应的拍摄记述",
+      "https://rcin.org.pl/Content/68278/PDF/WA51_88358_PTG2796-r1858_Three-visits.pdf#page=177"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mg-east-betsimisaraka-carrier-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Ellis 1858 年旅行记公有领域刊本，波兰数字图书馆扫描。保留图版及人物标签并转为 WebP。"
+}
