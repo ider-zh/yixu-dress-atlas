@@ -1,0 +1,43 @@
+{
+  "id": "ec-cacha-wrap",
+  "title": "卡查服饰的红披、灰帽与深色纹带",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "当代社会与服饰传承",
+  "ecuadorRegion": "科托帕希与中部高地",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年（拍摄）",
+  "indexPlace": "厄瓜多尔 · 卡查，服饰传统归属",
+  "place": "照片题为钦博拉索省卡查社群传统着装，未标相机所处地点。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方服饰摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "地方服饰摄影",
+  "material": "灰帽、红披、彩珠和深底彩纹布；材料未详",
+  "short": "灰色宽帽覆盖头部，红色衣幅绕肩，深底膝前布带有彩色边，数列珠饰交错。",
+  "background": "该条记录现行地方服饰摄影中明确标出的卡查衣物。",
+  "caveat": "主图取所见层次，披布如何固定与织物具体纤维未知。",
+  "sources": [
+    [
+      "图像档案 · Pablo Vega 97",
+      "https://commons.wikimedia.org/wiki/File:Elegance_in_the_Cacha_Community%27s_Traditional_Dress.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ec-cacha-wrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Pablo Vega 97 · CC BY-SA 4.0 · 缩放、转码"
+}

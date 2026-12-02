@@ -1,0 +1,51 @@
+{
+  "id": "ec-gualea-watercolor",
+  "title": "瓜莱阿男子水彩中的素衣侧披与浅裤",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "独立与大哥伦比亚",
+  "ecuadorRegion": "基多与皮钦查",
+  "date": 1820,
+  "yearRange": [
+    1815,
+    1825
+  ],
+  "when": "约 1820 年（画册编目）",
+  "indexPlace": "厄瓜多尔 · 瓜莱阿，画册题识",
+  "place": "所描服饰来自基多西北的瓜莱阿，具体原型不详。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "独立时期风俗水彩"
+  ],
+  "evidence": true,
+  "evidenceType": "独立时期风俗水彩",
+  "material": "浅衣幅、几何纹顶帽及浅裤；纤维未详",
+  "short": "男子浅色上衣向一侧垂下，浅长裤脚向上折，帽面有几何深浅纹。",
+  "background": "《基多习俗》手绘册第 4 幅，用单幅人物设色记录这一服饰轮廓。",
+  "caveat": "按图书馆约 1820 年编目，原型身份与准确作画时间未录。主图不补绘独立披幅的背面构造，也不据此推断衣料。",
+  "sources": [
+    [
+      "纽伯里图书馆 · Costumbres de Quito，Ayer MS 2176",
+      "https://www.newberry.org/uploads/files/ColonialSpanishSourcesforIndianEthnohistory.pdf#page=256"
+    ],
+    [
+      "纽伯里图书馆 · 数字资料使用说明",
+      "https://www.newberry.org/rights-and-reproductions"
+    ],
+    [
+      "Ayer MS 2176 · 第 4 幅 · 数字图像",
+      "https://picryl.com/media/costumbres-de-quito-art-original-albun-conteniendo-ocho-acuarelas-que-representan-73fe54-70501"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ec-gualea-watercolor-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "原绘者未署名／纽伯里图书馆 · Ayer MS 2176 · 第 4 幅 · 公共领域 · 缩放、转码"
+}

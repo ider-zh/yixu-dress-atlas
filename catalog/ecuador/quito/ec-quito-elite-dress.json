@@ -1,0 +1,51 @@
+{
+  "id": "ec-quito-elite-dress",
+  "title": "阿尔班《基多两位女子》中的贵妇蕾丝袖与花裙",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "西班牙殖民与基多审理院",
+  "ecuadorRegion": "基多与皮钦查",
+  "date": 1783,
+  "yearRange": [
+    1783,
+    1783
+  ],
+  "when": "1783 年（画作纪年）",
+  "indexPlace": "厄瓜多尔 · 基多，画作题识所指",
+  "place": "阿尔班系列记录基多殖民时期服饰类型。取指定画面人物。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "殖民时期风俗画"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民时期风俗画",
+  "material": "浅色蕾丝、红黑花纹裙、珍珠样饰与鞋扣；纤维未详",
+  "short": "取画面前景贵妇。宽袖口有浅色蕾丝，裙身呈红黑花色，饰边与鞋面有反光。",
+  "background": "馆藏将画中两位女性作为基多殖民社会中不同身份的一组图像。前景服饰用浅蕾丝和多层裙片刻画社会地位。",
+  "caveat": "本图只呈前景女性。纹饰照画面近似，无法确定原织物、扣件成分或其中样式的普及程度。",
+  "sources": [
+    [
+      "西班牙美洲博物馆 · 比森特·阿尔班的基多服饰系列",
+      "https://www.cultura.gob.es/museodeamerica/en/coleccion/america-virreinal/vicente-alb-n.html"
+    ],
+    [
+      "Smarthistory · 1783 年服饰画的委托与社会背景",
+      "https://smarthistory.org/vicente-alban-series/"
+    ],
+    [
+      "图像档案 · Vicente Albán／西班牙美洲博物馆 00073",
+      "https://commons.wikimedia.org/wiki/File:Retrato_de_una_se%C3%B1ora_principal_con_su_negra_esclava_por_Vicente_Alb%C3%A1n.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ec-quito-elite-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Vicente Albán／西班牙美洲博物馆 00073 · 公共领域 · 缩放、转码"
+}

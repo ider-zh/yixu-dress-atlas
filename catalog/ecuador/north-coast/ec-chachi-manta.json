@@ -1,0 +1,47 @@
+{
+  "id": "ec-chachi-manta",
+  "title": "查奇女子双层 Manta 的反向缠绕",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "自由主义革命至二十世纪中叶",
+  "ecuadorRegion": "埃斯梅拉达斯、北部海岸与西侧山麓",
+  "date": 1909,
+  "yearRange": [
+    1908,
+    1909
+  ],
+  "when": "1908–1909 年（田野摄影）",
+  "indexPlace": "厄瓜多尔 · 埃斯梅拉达斯，卡亚帕斯河流域",
+  "place": "巴雷特在埃斯梅拉达斯省的查奇社群田野调查。单张照片的村落位置未录。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史民族志摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史民族志摄影",
+  "material": "矩形围布、腰带；图中具体纤维未详",
+  "short": "长围幅近踝，下层与上层相反方向相包，前方露交叠线和腰带。",
+  "background": "巴雷特根据田野记录区分两层 Manta，描述外幅的角在前方塞入腰带。",
+  "caveat": "主图采用腰以下衣模。照片与文字能支持系裹方向，原染色及单件纤维未录。",
+  "sources": [
+    [
+      "史密森学会图书馆 · S. A. Barrett《The Cayapa Indians of Ecuador》",
+      "https://library.si.edu/digital-library/book/cayapaindiansofe01barr"
+    ],
+    [
+      "巴雷特田野照片 · 图版 XX",
+      "https://archive.org/download/cayapaindiansofe01barr/cayapaindiansofe01barr.pdf#page=110"
+    ],
+    [
+      "参考图版权标识 · 美国无版权",
+      "https://rightsstatements.org/page/NoC-US/1.0/"
+    ]
+  ],
+  "reference": "images/ec-chachi-manta-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "S. A. Barrett／史密森学会图书馆 · 图版 XX · 美国无版权 · 裁切、转码"
+}

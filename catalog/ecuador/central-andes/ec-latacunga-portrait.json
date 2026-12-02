@@ -1,0 +1,37 @@
+{
+  "id": "ec-latacunga-portrait",
+  "title": "拉塔昆加男子肖像的浅翻领与斜披",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "共和国初期",
+  "ecuadorRegion": "科托帕希与中部高地",
+  "date": 1872,
+  "yearRange": [
+    1870,
+    1875
+  ],
+  "when": "约 1870–1875 年（档案估年）",
+  "indexPlace": "厄瓜多尔 · 拉塔昆加，人物所属地",
+  "place": "档案把原住民男子与科托帕希省拉塔昆加联系。佩德罗·何塞·巴尔加斯的工作室照片，摄制城市未录。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案摄影",
+  "material": "浅翻领、深色纹理外层；纤维未详",
+  "short": "浅翻领露在颈部，深色宽幅沿胸前斜落。",
+  "background": "国家摄影档案记录的 19 世纪高地衣着。照片记录肩胸，适合对照独立时期水彩中的包覆结构。",
+  "caveat": "主图限可见上身，灰阶。具体穿着场合、原染料和更下部的搭配未详。",
+  "sources": [
+    [
+      "厄瓜多尔国家文化遗产研究所 · INPC 5220",
+      "https://fotografia.patrimoniocultural.gob.ec/web/es/galeria/element/5220"
+    ]
+  ],
+  "reference": null
+}

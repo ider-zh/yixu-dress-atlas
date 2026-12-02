@@ -1,0 +1,47 @@
+{
+  "id": "ec-chachi-boy",
+  "title": "查奇男孩节装的环纹上衣与多股饰串",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "自由主义革命至二十世纪中叶",
+  "ecuadorRegion": "埃斯梅拉达斯、北部海岸与西侧山麓",
+  "date": 1909,
+  "yearRange": [
+    1908,
+    1909
+  ],
+  "when": "1908–1909 年（田野摄影）",
+  "indexPlace": "厄瓜多尔 · 埃斯梅拉达斯，卡亚帕斯河流域",
+  "place": "巴雷特在埃斯梅拉达斯省的查奇社群田野调查。单张照片的村落位置未录。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史民族志摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史民族志摄影",
+  "material": "短袖衣、多股饰串、浅腕覆；纤维与串材未详",
+  "short": "男孩深色衣身有浅圆环，胸腹前垂多股环串；浅腕层与袖边不同。",
+  "background": "民族志图版注明男孩和节庆服饰，可与同书较平素的青年上衣并看。",
+  "caveat": "主图裁在腰部以上。版面灰阶，无法确认染料及串饰材质。",
+  "sources": [
+    [
+      "史密森学会图书馆 · S. A. Barrett《The Cayapa Indians of Ecuador》",
+      "https://library.si.edu/digital-library/book/cayapaindiansofe01barr"
+    ],
+    [
+      "巴雷特田野照片 · 图版 XXXI",
+      "https://archive.org/download/cayapaindiansofe01barr/cayapaindiansofe01barr.pdf#page=123"
+    ],
+    [
+      "参考图版权标识 · 美国无版权",
+      "https://rightsstatements.org/page/NoC-US/1.0/"
+    ]
+  ],
+  "reference": "images/ec-chachi-boy-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "S. A. Barrett／史密森学会图书馆 · 图版 XXXI · 美国无版权 · 裁切、转码"
+}

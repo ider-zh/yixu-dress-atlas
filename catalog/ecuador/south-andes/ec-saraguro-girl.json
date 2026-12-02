@@ -1,0 +1,43 @@
+{
+  "id": "ec-saraguro-girl",
+  "title": "萨拉古罗女孩的黑宽檐帽与彩珠叠串",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "当代社会与服饰传承",
+  "ecuadorRegion": "卡尼亚尔、阿苏艾与洛哈",
+  "date": 2007,
+  "yearRange": [
+    2007,
+    2007
+  ],
+  "when": "2007 年（拍摄）",
+  "indexPlace": "厄瓜多尔 · 萨拉古罗，人物所属地",
+  "place": "照片题识为洛哈省萨拉古罗原住民女孩，取头肩可辨衣物。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方服饰肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "地方服饰肖像",
+  "material": "深帽、浅上衣和彩色珠串；纤维和珠材未详",
+  "short": "宽帽在前额投影，白或乳白衣层上叠有多排细小彩珠。",
+  "background": "人物题识明确为女孩，图像呈现儿童可见的头饰和颈饰组合。",
+  "caveat": "主图限头肩，未补全裙层，也未从照片推定年龄数字、珠材或日常搭配。",
+  "sources": [
+    [
+      "图像档案 · Rinaldo Wurglitsch",
+      "https://commons.wikimedia.org/wiki/File:Indigenous_girl_from_Ecuador_in_her_traditional_clothes.png"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY 2.5",
+      "https://creativecommons.org/licenses/by/2.5/"
+    ]
+  ],
+  "reference": "images/ec-saraguro-girl-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Rinaldo Wurglitsch · CC BY 2.5 · 缩放、转码"
+}

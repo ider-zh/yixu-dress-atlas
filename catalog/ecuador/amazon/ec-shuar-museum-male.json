@@ -1,0 +1,43 @@
+{
+  "id": "ec-shuar-museum-male",
+  "title": "亚马孙家庭展陈中男子的细条围布与冠带",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "当代社会与服饰传承",
+  "ecuadorRegion": "亚马孙东部低地",
+  "date": 2008,
+  "yearRange": [
+    2008,
+    2008
+  ],
+  "when": "2008 年（拍摄）",
+  "indexPlace": "厄瓜多尔 · 东部亚马孙，展陈服饰归属；基多收藏展示",
+  "place": "基多阿比亚亚拉民族志博物馆的家庭衣模陈列，档案将其与舒阿尔、阿丘阿尔服饰传统联系。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰展陈"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰展陈",
+  "material": "条纹围布、羽样冠带、多股饰件；材料未详",
+  "short": "取最右衣模，膝附近结束的直条围布、胸前饰串和头部细羽结构可辨。",
+  "background": "以 2008 年的展陈照片为据。本地习俗、衣物制作时间和展示日期分别处理。",
+  "caveat": "分期采用摄影档案日期。服饰具体村落、使用时期及材料未详。主图保留展陈模型形态，省略周围展具。",
+  "sources": [
+    [
+      "图像档案 · Museo Etnográfico Abya-Yala",
+      "https://commons.wikimedia.org/wiki/File:Familia_Shuar.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ec-shuar-museum-male-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Museo Etnográfico Abya-Yala · CC BY-SA 4.0 · 缩放、转码"
+}

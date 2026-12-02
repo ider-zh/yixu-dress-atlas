@@ -1,0 +1,42 @@
+{
+  "id": "ec-silver-nose",
+  "title": "厄瓜多尔银鼻饰的圆孔与垂片",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "区域整合时期",
+  "ecuadorRegion": "地点未详",
+  "date": 1199,
+  "yearRange": [
+    900,
+    1499
+  ],
+  "when": "公元 10–15 世纪（馆藏断代）",
+  "indexPlace": "厄瓜多尔 · 厄瓜多尔，具体出土地不详",
+  "place": "大都会博物馆只标厄瓜多尔，遗址和文化未细分。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古服饰饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古服饰饰件",
+  "material": "银",
+  "short": "近椭圆薄片上方开圆孔，数条小圆片通过卷曲连接点悬在主体一面。",
+  "background": "馆藏将其编为鼻饰。主体孔径与悬垂部件可在照片中对照。",
+  "caveat": "公开断代跨 15 世纪末，按中段放入区域整合期。主图只示实物现状。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 2008.569.9",
+      "https://www.metmuseum.org/art/collection/search/320320"
+    ],
+    [
+      "参考图版权标识 · CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/ec-silver-nose-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 · 2008.569.9 · CC0 · 缩放、转码"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ec-montecristi-optimo",
+  "title": "蒙特克里斯蒂 Optimo 草帽的冠脊和弯檐",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "当代社会与服饰传承",
+  "ecuadorRegion": "马纳维与中部海岸",
+  "date": 2018,
+  "yearRange": [
+    2018,
+    2018
+  ],
+  "when": "2018 年（拍摄）",
+  "indexPlace": "厄瓜多尔 · 蒙特克里斯蒂，产品著录地",
+  "place": "作品图注明确称为马纳维省蒙特克里斯蒂手编 Optimo 帽。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方服饰实物摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "地方服饰实物摄影",
+  "material": "浅色托基亚草编与深蓝帽带",
+  "short": "帽冠圆起，中线微隆；帽檐前部略弯，在冠根有深色素带。",
+  "background": "托基亚草帽的编织传统已列入非物质文化遗产名录，本条著录图中可见的单件。",
+  "caveat": "照片日期用于索引，帽的制作年、工坊及佩戴人群不详。",
+  "sources": [
+    [
+      "联合国教科文组织 · 厄瓜多尔托基亚草帽编织",
+      "https://ich.unesco.org/en/RL/weaving-of-traditional-toquilla-straw-hats-of-ecuador-00729"
+    ],
+    [
+      "图像档案 · Lamarquezahats",
+      "https://commons.wikimedia.org/wiki/File:Optimo_Montecristi_Panama_Hat.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ec-montecristi-optimo-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Lamarquezahats · CC BY-SA 4.0 · 缩放、转码"
+}

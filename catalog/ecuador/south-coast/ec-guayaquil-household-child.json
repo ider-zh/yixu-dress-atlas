@@ -1,0 +1,42 @@
+{
+  "id": "ec-guayaquil-household-child",
+  "title": "瓜亚基尔家居立体照片中孩子的浅色上衣",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "自由主义革命至二十世纪中叶",
+  "ecuadorRegion": "圣埃莱娜半岛与瓜亚斯湾",
+  "date": 1900,
+  "yearRange": [
+    1898,
+    1903
+  ],
+  "when": "约 1900 年（立体照片估年）",
+  "indexPlace": "厄瓜多尔 · 瓜亚基尔，照片题识",
+  "place": "立体照片题为瓜亚基尔一户富裕人家的居家情景。取画面中央桌旁坐着的短发孩子。",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史立体摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史立体摄影",
+  "material": "浅色上身衣层；纤维未详",
+  "short": "桌边露出浅色宽松上衣和肩袖，腰以下有家具遮挡。",
+  "background": "立体照片随儿童题材套装出版。档案的家庭身份描述是当时出版商的说明。",
+  "caveat": "年龄取外观大类。服饰颜色、纤维与具体剪裁由黑白照片无法确认；场景具摆拍性质。",
+  "sources": [
+    [
+      "图像档案 · Underwood & Underwood／Real Children",
+      "https://commons.wikimedia.org/wiki/File:Ecuador_-_Home_life_in_the_family_of_a_cultivated_and_wealthy_Spanish_citizen%2C_Guayaquil%2C_Ecuador_%288171398397%29.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ec-guayaquil-household-child-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Underwood & Underwood／Real Children · 公共领域 · 缩放、转码"
+}

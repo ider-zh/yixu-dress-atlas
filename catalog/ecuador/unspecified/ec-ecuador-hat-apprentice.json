@@ -1,0 +1,43 @@
+{
+  "id": "ec-ecuador-hat-apprentice",
+  "title": "厄瓜多尔编帽工坊男孩的浅衬衣与深背心",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "自由主义革命至二十世纪中叶",
+  "ecuadorRegion": "地点未详",
+  "date": 1915,
+  "yearRange": [
+    1910,
+    1920
+  ],
+  "when": "约 1915 年（馆藏估年）",
+  "indexPlace": "厄瓜多尔 · 厄瓜多尔，具体城市未标",
+  "place": "南澳历史信托馆藏标为厄瓜多尔制帽工坊。由男孩所在的前景一侧选取服装。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史工坊摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史工坊摄影",
+  "material": "浅色衬衣与深背心；纤维未详",
+  "short": "前景男孩的衬衣有浅色衣领和长袖，胸前有深色叠层。",
+  "background": "原档案标题明确工坊中有成年男子和男孩，成品与工艺架在画面内提供工序背景。",
+  "caveat": "主图取男孩可见的上半身，服饰质地和颜色不明。",
+  "sources": [
+    [
+      "图像档案 · History Trust of South Australia · GN03496",
+      "https://commons.wikimedia.org/wiki/File:Hats_being_made_by_men_and_boys_at_Ecuador_millinery%28GN03496%29.jpg"
+    ],
+    [
+      "参考图版权标识 · CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/ec-ecuador-hat-apprentice-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "History Trust of South Australia · GN03496 · CC0 · 缩放、转码"
+}

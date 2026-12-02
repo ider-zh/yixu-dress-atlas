@@ -1,0 +1,51 @@
+{
+  "id": "ec-chagra-watercolor",
+  "title": "高地查格拉人物的绿条潘乔和高腿衣",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "独立与大哥伦比亚",
+  "ecuadorRegion": "科托帕希与中部高地",
+  "date": 1820,
+  "yearRange": [
+    1815,
+    1825
+  ],
+  "when": "约 1820 年（画册编目）",
+  "indexPlace": "厄瓜多尔 · 中部高地，高地服饰类型",
+  "place": "画册将人物标作查格拉（chagra），与高地庄园职业相关；画中未标具体村镇。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "独立时期风俗水彩"
+  ],
+  "evidence": true,
+  "evidenceType": "独立时期风俗水彩",
+  "material": "绿条潘乔、宽檐帽与深色腿衣；纤维未详",
+  "short": "宽平檐帽偏红褐，肩上覆绿条潘乔，浅色布位于颈部，膝下为深腿衣。",
+  "background": "《基多习俗》手绘册第 6 幅，用单幅人物设色记录这一服饰轮廓。",
+  "caveat": "按图书馆约 1820 年编目，原型身份与准确作画时间未录。地区标签按服饰类型归属，画作不能证实真实穿用地点和丝毛棉材质。",
+  "sources": [
+    [
+      "纽伯里图书馆 · Costumbres de Quito，Ayer MS 2176",
+      "https://www.newberry.org/uploads/files/ColonialSpanishSourcesforIndianEthnohistory.pdf#page=256"
+    ],
+    [
+      "纽伯里图书馆 · 数字资料使用说明",
+      "https://www.newberry.org/rights-and-reproductions"
+    ],
+    [
+      "Ayer MS 2176 · 第 6 幅 · 数字图像",
+      "https://picryl.com/media/costumbres-de-quito-art-original-albun-conteniendo-ocho-acuarelas-que-representan-d138d0-70503"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ec-chagra-watercolor-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "原绘者未署名／纽伯里图书馆 · Ayer MS 2176 · 第 6 幅 · 公共领域 · 缩放、转码"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ec-bahia-woman",
+  "title": "巴伊亚坐姿女陶像的纹样裙层",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "区域发展时期",
+  "ecuadorRegion": "马纳维与中部海岸",
+  "date": 450,
+  "yearRange": [
+    300,
+    699
+  ],
+  "when": "公元 4–7 世纪（馆藏断代）",
+  "indexPlace": "厄瓜多尔 · 厄瓜多尔中部海岸，文化分布",
+  "place": "馆方把陶像归入厄瓜多尔中部海岸的巴伊亚文化，未给出具体遗址。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古陶像服饰图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古陶像服饰图像",
+  "material": "陶器、烧后颜料；衣裙织物未详",
+  "short": "陶像成年女子下身覆有纹样裙，展陈的正面视角能观察坐姿下的裙部走势。",
+  "background": "馆方认为女子手中小像可能是婴儿，并记两像均有耳鼻装饰。本条只呈现成年人物的裙形。",
+  "caveat": "馆藏跨区域发展与整合两阶段，按可用叙事归入区域发展时期。颜色和边纹来自现存彩绘，针法未详。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 1991.436.6",
+      "https://www.metmuseum.org/art/collection/search/316448"
+    ],
+    [
+      "参考图版权标识 · CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/ec-bahia-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 · 1991.436.6 · CC0 · 缩放、转码"
+}

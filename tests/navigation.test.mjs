@@ -2457,3 +2457,32 @@ test("Albania shows eight periods and combines regional, age and detail navigati
   assert.equal(youth.node("#albania-region-filter").hidden, true);
   assert.equal(youth.writtenUrl().searchParams.has("albaniaRegion"), false);
 });
+
+test("Ecuador connects nine periods, regional and age filters, and detail links", () => {
+  const atlas = load("?view=time&country=厄瓜多尔");
+  assert.equal(atlas.node("#heading").textContent, "厄瓜多尔服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 9);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.ecuadorRegion)).size, 10);
+  for (const role of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+  for (const sex of ["男性", "女性"]) {
+    for (const age of ["儿童", "青少年", "年长者"]) {
+      assert(items.some(item => item.group.includes(sex) && item.group.includes(age)), `${sex} ${age}`);
+    }
+  }
+
+  const youth = load("?" + new URLSearchParams({
+    view: "time", country: "厄瓜多尔", ecuadorRegion: "埃斯梅拉达斯、北部海岸与西侧山麓",
+    period: "当代社会与服饰传承", who: "青少年",
+  }) + "#ec-esmeraldas-school");
+  assert.equal(youth.node("#detail").open, true);
+  assert.equal(youth.node("#ecuador-region").value, "埃斯梅拉达斯、北部海岸与西侧山麓");
+  assert.deepEqual(Array.from(youth.evaluate("getItems()"), item => item.id), ["ec-esmeraldas-school"]);
+  youth.evaluate('setCountry("阿尔巴尼亚")');
+  assert.equal(youth.node("#ecuador-region-filter").hidden, true);
+  assert.equal(youth.writtenUrl().searchParams.has("ecuadorRegion"), false);
+});

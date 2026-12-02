@@ -1,0 +1,50 @@
+{
+  "id": "ec-quinche-pilgrim",
+  "title": "埃尔金切朝圣者的浅条斗篷和红檐帽",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "独立与大哥伦比亚",
+  "ecuadorRegion": "基多与皮钦查",
+  "date": 1820,
+  "yearRange": [
+    1815,
+    1825
+  ],
+  "when": "约 1820 年（画册编目）",
+  "indexPlace": "厄瓜多尔 · 埃尔金切，所描目的地",
+  "place": "图册题名指向基多东侧的埃尔金切朝圣活动，地点是画中人物关联地。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "独立时期风俗水彩"
+  ],
+  "evidence": true,
+  "evidenceType": "独立时期风俗水彩",
+  "material": "浅条披布、浅面覆、红檐帽和深裙；纤维未详",
+  "short": "浅斗篷搭过肩，红帽浅檐围绕被覆布遮住的脸，深裙起细褶。",
+  "background": "《基多习俗》手绘册第 8 幅，用单幅人物设色记录这一服饰轮廓。",
+  "caveat": "按图书馆约 1820 年编目，原型身份与准确作画时间未录。图像保持面覆状态，不推定出身或织物成分。",
+  "sources": [
+    [
+      "纽伯里图书馆 · Costumbres de Quito，Ayer MS 2176",
+      "https://www.newberry.org/uploads/files/ColonialSpanishSourcesforIndianEthnohistory.pdf#page=256"
+    ],
+    [
+      "纽伯里图书馆 · 数字资料使用说明",
+      "https://www.newberry.org/rights-and-reproductions"
+    ],
+    [
+      "Ayer MS 2176 · 第 8 幅 · 数字图像",
+      "https://picryl.com/media/costumbres-de-quito-art-original-albun-conteniendo-ocho-acuarelas-que-representan-d3fe8a-70505"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ec-quinche-pilgrim-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "原绘者未署名／纽伯里图书馆 · Ayer MS 2176 · 第 8 幅 · 公共领域 · 缩放、转码"
+}

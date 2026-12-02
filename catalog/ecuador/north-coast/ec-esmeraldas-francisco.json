@@ -1,0 +1,52 @@
+{
+  "id": "ec-esmeraldas-francisco",
+  "title": "弗朗西斯科·德阿罗韦的赤褐披衣与白褶领",
+  "country": "厄瓜多尔",
+  "region": "美洲",
+  "ecuadorPeriod": "西班牙殖民与基多审理院",
+  "ecuadorRegion": "埃斯梅拉达斯、北部海岸与西侧山麓",
+  "date": 1599,
+  "yearRange": [
+    1599,
+    1599
+  ],
+  "when": "1599 年（画像题识）",
+  "indexPlace": "厄瓜多尔 · 埃斯梅拉达斯，人物归属；基多画作",
+  "place": "安德烈斯·桑切斯·加利克在基多描绘来自埃斯梅拉达斯的三位阿罗韦家族代表。本条取画面中央、56岁的弗朗西斯科。",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "殖民肖像中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民肖像中的服饰",
+  "material": "赤褐外披、白褶领及金色脸部与胸部饰物；纤维未详",
+  "short": "中央长者披衣以暖褐盖住肩，白褶领下露前胸折衣与明显的浅色圆环。",
+  "background": "画家绘下三位代表身穿的翻折衣幅、褶领和面部饰物。画内题识使三人的身份和年龄可核查。",
+  "caveat": "主图限于画作可读的头肩、衣襟和襟饰，省去所持物。具体织物与鞋未获证实。",
+  "sources": [
+    [
+      "西班牙美洲博物馆 · 00069",
+      "https://www.cultura.gob.es/museodeamerica/en/coleccion/america-virreinal/francisco-de-arobe-e-hijos.html"
+    ],
+    [
+      "《西班牙美洲博物馆年刊》 · 画中题识和服饰",
+      "https://www.cultura.gob.es/museodeamerica/ca/dam/jcr%3A3f46c7ac-ae9d-4167-8bfe-6a0dca179e76/anales-del-museo-de-america-xx-2012-7-min.pdf#page=2"
+    ],
+    [
+      "图像档案 · Andrés Sánchez Gallque／西班牙美洲博物馆",
+      "https://commons.wikimedia.org/wiki/File:Los_tres_mulatos_de_Esmeraldas_%28S%C3%A1nchez_Galque%29.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ec-esmeraldas-francisco-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Andrés Sánchez Gallque／西班牙美洲博物馆 · 公共领域 · 缩放、转码"
+}
