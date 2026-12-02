@@ -1,0 +1,52 @@
+{
+  "id": "la-luang-prabang-oun-kham",
+  "title": "琅勃拉邦老王温坎的高冠与扣襟礼服",
+  "country": "老挝",
+  "region": "东亚与东南亚",
+  "laosRegion": "琅勃拉邦与湄公河上游",
+  "laosPeriod": "分立王国与暹罗宗主时期",
+  "date": 1889,
+  "yearRange": [
+    1872,
+    1889
+  ],
+  "when": "19 世纪后期（同图有 1872 年与约 1889 年两种断代）",
+  "indexPlace": "老挝 · 琅勃拉邦",
+  "place": "温坎统治的琅勃拉邦；照片所示具体建筑未录。",
+  "group": [
+    "男性",
+    "年长者",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "单色照所见衣料与冠饰，原材未详",
+  "tags": [
+    "历史档案照片"
+  ],
+  "short": "温坎戴细高锥形礼冠，合身上衣前中排扣，前胸和肩面可见横向起伏。浅调下装在膝附近鼓出，收于小腿。",
+  "background": "康奈尔大学保存的 1919 年考察刊本收录这张肖像。老挝语史料同图标作 1872 年，维基共享资源另一裁本估为约 1889 年。",
+  "caveat": "复原以单色刊图中的温坎为对象。拍摄者和拍摄年尚未确认；冠服材料、颜色和系合方式未详。",
+  "sources": [
+    [
+      "康奈尔大学 · Pavie 湄公河考察图集，1888–1889 路线",
+      "https://digital.library.cornell.edu/catalog/sea129"
+    ],
+    [
+      "维基共享资源 · Cornell 数字馆藏的温坎肖像",
+      "https://commons.wikimedia.org/wiki/File:Ounkham.gif"
+    ],
+    [
+      "老挝语资料 · 同一肖像的 1872 年图注",
+      "https://lao-online.com/all_files/books/B00191.pdf#page=73"
+    ],
+    [
+      "维基共享资源 · 裁本与约 1889 年图注",
+      "https://commons.wikimedia.org/wiki/File:Ounkham_(cropped_1).gif"
+    ]
+  ],
+  "reference": "images/la-luang-prabang-oun-kham-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "温坎肖像的历史刊图，康奈尔大学扫描，维基共享资源标注美国公有领域。整幅转为 WebP。"
+}

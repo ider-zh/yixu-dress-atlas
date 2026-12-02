@@ -1,0 +1,47 @@
+{
+  "id": "la-champasak-chinese-farmer",
+  "title": "占巴塞华人老农的高尖宽檐编织帽",
+  "country": "老挝",
+  "region": "东亚与东南亚",
+  "laosRegion": "占巴塞与南部",
+  "laosPeriod": "分立王国与暹罗宗主时期",
+  "date": 1866,
+  "yearRange": [
+    1866,
+    1866
+  ],
+  "when": "1866 年（考察记录）；1873 年刊图",
+  "indexPlace": "老挝 · 占巴塞（Bassac）",
+  "place": "法国湄公河考察队在今老挝占巴塞遇见的华人农夫，姓名未载。",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史游记版画",
+  "material": "版画所见编织材料，具体种类未详",
+  "tags": [
+    "历史游记版画"
+  ],
+  "short": "帽顶上收为尖锥形，帽檐宽而外展，帽面可见沿斜向排列的编织纹。画中肩上另搭浅布。",
+  "background": "1873 年版图题称此人为占巴塞的华人耕作者，考察记述亦记录当地的华人农户。另一刊本也记录了考察队在占巴塞遇见的华人长者。",
+  "caveat": "复原聚焦头帽。图中人物的年龄数值未录；编织材料的原色和帽檐弧度为近似。",
+  "sources": [
+    [
+      "法国湄公河考察游记 · 占巴塞华人农户、耕作者图版",
+      "https://fr.wikisource.org/wiki/Voyage_d%E2%80%99exploration_en_Indo-Chine/Commerce_de_la_vall%C3%A9e_du_fleuve,_de_Bassac_%C3%A0_Pnom_Penh"
+    ],
+    [
+      "维基共享资源 · 1873 年版历史图版",
+      "https://commons.wikimedia.org/wiki/File:Voyage_d%27exploration_en_Indo-Chine_-_effectue_pendant_les_annees_1866_1867_et_1868_-_v_1_051.jpg"
+    ],
+    [
+      "美国国会图书馆 · 另一刊本的占巴塞华人长者图",
+      "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/14/37/9/wdl_14379/wdl_14379.pdf#page=152"
+    ]
+  ],
+  "reference": "images/la-champasak-chinese-farmer-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1873 年版《Un cultivateur chinois, à Bassac》原图，维基共享资源标注公有领域。整幅转为 WebP。"
+}

@@ -703,7 +703,7 @@ const chronologySources = {
     ["联合国教科文组织 · 瓦普寺与占巴塞文化景观", "https://whc.unesco.org/en/list/481/"],
     ["联合国教科文组织 · 琅勃拉邦古城", "https://whc.unesco.org/en/list/479/"],
     ["Martin Stuart-Fox · 《老挝史》年表", "https://assets.cambridge.org/97805215/92352/frontmatter/9780521592352_frontmatter.pdf#page=8"],
-    ["美国国务院档案 · 老挝历史概况", "https://2009-2017.state.gov/outofdate/bgn/laos/122448.htm"],
+    ["美国国会图书馆 · 老挝国别研究年表", "https://tile.loc.gov/storage-services/master/frd/frdcstdy/la/laoscountrystudy00sava_0/laoscountrystudy00sava_0.pdf#page=20"],
   ],
   "马里": [
     ["联合国教科文组织 · 杰内古城", "https://whc.unesco.org/en/list/116/"],

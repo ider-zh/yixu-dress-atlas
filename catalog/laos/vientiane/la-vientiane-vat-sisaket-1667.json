@@ -1,0 +1,41 @@
+{
+  "id": "la-vientiane-vat-sisaket-1667",
+  "title": "万象西萨格寺藏 1667 年坐佛像的斜披衣缘",
+  "country": "老挝",
+  "region": "东亚与东南亚",
+  "laosRegion": "万象及中部",
+  "laosPeriod": "澜沧王国",
+  "date": 1667,
+  "yearRange": [
+    1667,
+    1667
+  ],
+  "when": "1667 年（造像题记）",
+  "indexPlace": "老挝 · 万象西萨格寺",
+  "place": "现藏万象西萨格寺博物馆，原安置地点未明确。",
+  "group": [
+    "未限定",
+    "礼仪"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "有题记的造像图版",
+  "material": "造像所示披衣，原来所参照的衣料未详",
+  "tags": [
+    "有题记的造像图版"
+  ],
+  "short": "侧向披过身前的衣缘与长方形条布形成层次，坐姿腿上呈横向叠压的边缘。",
+  "background": "法国远东学院 Michel Lorrillard 在研究图 26 比较带题记的佛像，并将这件断为 1667 年。",
+  "caveat": "真人模特仅示意造像所见的披衣轮廓。人物外貌、颜色、衣长、布边厚度和实用着法均为示意。",
+  "sources": [
+    [
+      "法国远东学院 · Recherches nouvelles sur le Laos，收录研究",
+      "https://publications.efeo.fr/en/livres/422_recherches-nouvelles-sur-le-laos"
+    ],
+    [
+      "法国远东学院作者版 · Towards a historical geography of Buddhism in Laos",
+      "https://www.researchgate.net/publication/272168468_Etudes_thematiques_n18_Towards_a_historical_geography_of_Buddhism_in_Laos"
+    ]
+  ],
+  "reference": null
+}

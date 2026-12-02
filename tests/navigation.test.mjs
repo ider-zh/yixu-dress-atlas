@@ -1996,3 +1996,26 @@ test("Mali keeps the Tellem link and combines new period, regional and populatio
   assert.equal(legacy.node("#detail").open, true);
   assert.equal(legacy.evaluate('historicalItems.find(item => item.id === "pre-africa-3").maliPeriod'), "早期城镇与瓦加杜");
 });
+
+test("Laos combines six periods and regional filters with children's detail links", () => {
+  const atlas = load("?view=time&country=老挝");
+  assert.equal(atlas.node("#heading").textContent, "老挝服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 6);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.laosRegion)).size, 7);
+  for (const population of ["男性", "女性", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(population)), population);
+  }
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "老挝", laosRegion: "琅勃拉邦与湄公河上游", period: "法国保护国至独立", who: "儿童",
+  }) + "#la-luang-prabang-children-1930");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#laos-region").value, "琅勃拉邦与湄公河上游");
+  const childIds = Array.from(child.evaluate("getItems()"), item => item.id).sort();
+  assert.deepEqual(childIds, ["la-luang-prabang-cap-child", "la-luang-prabang-children-1930"]);
+  child.evaluate('setCountry("马里")');
+  assert.equal(child.node("#laos-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("laosRegion"), false);
+});

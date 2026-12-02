@@ -1,0 +1,45 @@
+{
+  "id": "la-vatthong-vishnu-dhoti",
+  "title": "占巴塞毗湿奴雕像的长裹布与正中垂片",
+  "country": "老挝",
+  "region": "东亚与东南亚",
+  "laosRegion": "占巴塞与南部",
+  "laosPeriod": "史前聚落与早期政权",
+  "date": 665,
+  "yearRange": [
+    575,
+    725
+  ],
+  "when": "约公元 6 世纪末至 8 世纪初（同组造像的年代范围）",
+  "indexPlace": "老挝 · 占巴塞，Vat Thong 旧藏",
+  "place": "原存于占巴塞 Vat Thong，研究未列确切发掘地点。",
+  "group": [
+    "未限定",
+    "礼仪"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "造像图版",
+  "material": "砂岩；所示原衣料未详",
+  "tags": [
+    "造像图版"
+  ],
+  "short": "厚直的长下裳包住双腿，前中部有整条纵向垂片，靠近下端有窄边。",
+  "background": "瓦普寺馆藏研究图 7 的 VTH I 526 为前吴哥四臂毗湿奴残像。作者对照当地同类造像，区分长下裳与有结的短围布，并指出两型曾并存。",
+  "caveat": "年代为地区同类框架下的宽估。复原展示可辨下裳，原色、纤维与系结方法未详，也没有证据说明它是日常穿着。",
+  "sources": [
+    [
+      "Christine Hawixbrock · 瓦普寺造像研究，图 7",
+      "https://www.vatphu-champasak-laos.com/pdfs/christine%20hawixbrock%20mep.2017.09.11-a.pdf#page=10"
+    ],
+    [
+      "Christine Hawixbrock · 同组前吴哥造像断代",
+      "https://www.vatphu-champasak-laos.com/pdfs/christine%20hawixbrock%20mep.2017.09.11-a.pdf#page=12"
+    ],
+    [
+      "联合国教科文组织 · 占巴塞瓦普寺文化景观",
+      "https://whc.unesco.org/en/list/481/"
+    ]
+  ],
+  "reference": null
+}
