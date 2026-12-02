@@ -1,0 +1,37 @@
+{
+  "id": "dz-biskra-man",
+  "title": "比斯克拉男子的浅披衣、圆头巾与深条纹内衣",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "奥雷斯、比斯克拉与撒哈拉北缘",
+  "algeriaPeriod": "法国征服与殖民统治",
+  "date": 1880,
+  "yearRange": [
+    1860,
+    1900
+  ],
+  "when": "约 1860–1900 年（国会图书馆断代）",
+  "indexPlace": "阿尔及利亚 · 比斯克拉",
+  "place": "美国国会图书馆题作比斯克拉，未列具体拍摄点。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "单色照片所见织物；纤维、实际色泽未详",
+  "tags": [
+    "历史档案照片"
+  ],
+  "short": "男子坐姿正视，绕头的浅调布带有斑纹，厚浅披衣从肩侧横斜过胸，露出深调条纹内衣。",
+  "background": "美国国会图书馆保存坐像 LC-DIG-ppmsca-04413。它与同地女子像分别保存了披衣和头部层次。",
+  "caveat": "照片未列姓名、精确年龄和场合。复原保留层次，实际颜色、固定方式和下身被遮部位不详。",
+  "sources": [
+    [
+      "美国国会图书馆 · Algeria, Biskra，ppmsca 04413",
+      "https://www.loc.gov/resource/ppmsca.04413/"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "dz-kabylie-farmer",
+  "title": "卡比利亚农人的宽圆帽与浅色披衣",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "卡比利亚",
+  "algeriaPeriod": "法国征服与殖民统治",
+  "date": 1929,
+  "yearRange": [
+    1929,
+    1929
+  ],
+  "when": "1929 年 7 月 9 日（档案摄日）",
+  "indexPlace": "阿尔及利亚 · 艾因哈马姆",
+  "place": "档案记录拍摄地为 Michelet，今艾因哈马姆，位于大卡比利亚山地。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "档案彩色玻璃片",
+  "material": "彩色底片所见织物与帽体；纤维和编织材质未详",
+  "tags": [
+    "档案彩色玻璃片"
+  ],
+  "short": "白布绕额，后方有宽圆帽缘，环状区呈红蓝相间的几何块。浅色披服垂在肩上，另一侧露出深调条纹长袖。",
+  "background": "Frédéric Gadmer 所摄 A61172S，阿尔贝·卡恩博物馆以《一位卡比利亚农人》为题收录。",
+  "caveat": "头部层次有遮挡，帽缘、头巾和披衣的固定方式无法精确判断。彩色复原参考玻璃片所见。",
+  "sources": [
+    [
+      "阿尔贝·卡恩博物馆 · Un paysan kabyle，A61172S",
+      "https://collections.albert-kahn.hauts-de-seine.fr/document/un-paysan-kabyle/617a7a3bcf8b8968b3349968"
+    ],
+    [
+      "维基共享资源 · A61172S",
+      "https://commons.wikimedia.org/wiki/File:Un_paysan_kabyle_-_A61172S.jpg"
+    ],
+    [
+      "参考图授权 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/dz-kabylie-farmer-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Frédéric Gadmer／上塞纳省阿尔贝·卡恩博物馆，A61172S，CC BY-SA 4.0。全图等比缩放并转为 WebP。"
+}

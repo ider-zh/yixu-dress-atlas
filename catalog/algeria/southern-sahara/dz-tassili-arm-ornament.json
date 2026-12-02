@@ -1,0 +1,40 @@
+{
+  "id": "dz-tassili-arm-ornament",
+  "title": "塔西利岩画《奔跑的有角女子》的上臂饰带",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "阿哈加尔、塔西利与撒哈拉南部",
+  "algeriaPeriod": "史前撒哈拉与沿岸聚落",
+  "date": -5000,
+  "yearRange": [
+    -6000,
+    -4000
+  ],
+  "when": "约公元前 6000–4000 年（图像归期）",
+  "indexPlace": "阿尔及利亚 · 塔西利－纳杰尔，阿乌安雷特",
+  "place": "岩画位于阿乌安雷特（Aouanrhet），今阿尔及利亚东南部塔西利－纳杰尔高原。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "岩画",
+  "material": "岩面颜料；图中饰带的原材未详",
+  "tags": [
+    "岩画"
+  ],
+  "short": "人物伸出的手臂上可辨成组细带，部分点线与身体轮廓叠合。研究者将它们解释为臂饰。",
+  "background": "Smarthistory 将这幅圆头时期岩画放在约公元前 6000 至 4000 年。人物常被称为《奔跑的有角女子》，形象的宗教含义仍有多种解释。",
+  "caveat": "复原只示意臂饰的位置，底衣为展示之用。岩画无法确定饰带材质、颜色或实际系法，断代也属归期。",
+  "sources": [
+    [
+      "Smarthistory · Running Horned Woman",
+      "https://smarthistory.org/running-horned-woman-tassili-najjer-algeria/"
+    ],
+    [
+      "联合国教科文组织 · 塔西利－纳杰尔",
+      "https://whc.unesco.org/en/list/179/"
+    ]
+  ],
+  "reference": null
+}

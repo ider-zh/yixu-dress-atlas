@@ -1,0 +1,38 @@
+{
+  "id": "dz-oran-bridal-gown",
+  "title": "奥兰新娘的金丝长裙与短广袖",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "特莱姆森、奥兰与西部",
+  "algeriaPeriod": "法国征服与殖民统治",
+  "date": 1890,
+  "yearRange": [
+    1875,
+    1900
+  ],
+  "when": "19 世纪末（馆藏断代）",
+  "indexPlace": "阿尔及利亚 · 奥兰",
+  "place": "展览将这件婚礼裙登记在奥兰，藏于凯布朗利－雅克·希拉克博物馆。",
+  "group": [
+    "女性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "馆藏礼服",
+  "material": "丝、扁平金色金属线及花边",
+  "tags": [
+    "馆藏礼服"
+  ],
+  "short": "金色长裙在腰线收起并向下放量，前襟有一列扣形细节，裙脚和短袖可见金属线装饰。",
+  "background": "凯布朗利博物馆在《Au fil de l’or》展览登记该裙为 74.1987.2.3，列原藏出自 Zelka Zohra 收藏。",
+  "caveat": "展示裙款为馆藏实物穿着示意。具体穿着者及原配的头饰、鞋履、内搭未列；复原只用简洁内层承托。",
+  "sources": [
+    [
+      "凯布朗利博物馆 · 《Au fil de l’or》，奥兰婚礼裙 74.1987.2.3",
+      "https://www.hbdd.fr/files/expos/Expo%20Au%20fil%20de%20l%27or_Mus%C3%A9e%20du%20Quai%20Branly.pdf#page=22"
+    ]
+  ],
+  "reference": null
+}

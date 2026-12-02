@@ -1,0 +1,37 @@
+{
+  "id": "dz-biskra-woman",
+  "title": "比斯克拉坐像女子的点纹袖与横额饰带",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "奥雷斯、比斯克拉与撒哈拉北缘",
+  "algeriaPeriod": "法国征服与殖民统治",
+  "date": 1880,
+  "yearRange": [
+    1860,
+    1900
+  ],
+  "when": "约 1860–1900 年（国会图书馆断代）",
+  "indexPlace": "阿尔及利亚 · 比斯克拉",
+  "place": "美国国会图书馆题作比斯克拉女子，具体拍摄点未列。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "单色照片所见织物和饰件；纤维、实际色泽未详",
+  "tags": [
+    "历史档案照片"
+  ],
+  "short": "头巾垂在脸旁，额上有窄横饰带，胸前叠着成排饰件。隐约呈点纹的浅袖在肘部鼓起，深色下装覆盖双膝。",
+  "background": "美国国会图书馆保存照片 LC-DIG-ppmsca-04411，画面记录一名坐在户外的女子。",
+  "caveat": "单色照片支持明暗、装饰位置和轮廓。未确认具体族属，额带、首饰材质及下装裁法均未详。",
+  "sources": [
+    [
+      "美国国会图书馆 · Algeria, Biskra woman，ppmsca 04411",
+      "https://www.loc.gov/pictures/item/2004670411/"
+    ]
+  ],
+  "reference": null
+}

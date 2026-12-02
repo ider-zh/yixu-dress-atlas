@@ -1,0 +1,42 @@
+{
+  "id": "dz-hoggar-tent",
+  "title": "阿哈加尔帐中人的层叠头布与披衣",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "阿哈加尔、塔西利与撒哈拉南部",
+  "algeriaPeriod": "独立战争",
+  "date": 1955,
+  "yearRange": [
+    1955,
+    1955
+  ],
+  "when": "1955 年（档案摄年）",
+  "indexPlace": "阿尔及利亚 · 阿哈加尔",
+  "place": "意大利旅行俱乐部档案登记为撒哈拉阿哈加尔地区的一顶图阿雷格帐篷，具体营地未注明。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "旅行档案照片",
+  "material": "单色照片所见织物；颜色和组成未详",
+  "tags": [
+    "旅行档案照片"
+  ],
+  "short": "靠近镜头的背向坐者在后脑可见绕叠头布，浅调披层越过肩背，背部形成连续宽褶。",
+  "background": "意大利旅行俱乐部图档 BAA 0270 记录帐篷内外群坐。这一场景说明围裹衣物在身后形成的层次。",
+  "caveat": "照片属于独立战争时段的日常场景。复原只呈现下方近景人物背影，年龄、性别及披布前襟均未确认。",
+  "sources": [
+    [
+      "意大利旅行俱乐部档案／维基共享资源 · 阿哈加尔帐篷，BAA 0270",
+      "https://commons.wikimedia.org/wiki/File:Photo_Algeria,_A_group_of_Tuaregs_in_their_tent_in_the_Saharan_Hoggar_area_1955_-_Touring_Club_Italiano_BAA_0270.jpg"
+    ],
+    [
+      "参考图授权 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/dz-hoggar-tent-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "意大利旅行俱乐部档案 BAA 0270，拍摄者未署名，CC BY-SA 4.0。全图等比缩放并转为 WebP。"
+}

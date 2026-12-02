@@ -1,0 +1,43 @@
+{
+  "id": "dz-touggourt-child",
+  "title": "图古尔特八岁女孩的深头披与横条袖",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "奥雷斯、比斯克拉与撒哈拉北缘",
+  "algeriaPeriod": "法国征服与殖民统治",
+  "date": 1921,
+  "yearRange": [
+    1918,
+    1925
+  ],
+  "when": "约 1918–1925 年（国会图书馆断代）",
+  "indexPlace": "阿尔及利亚 · 图古尔特",
+  "place": "红十字会历史照片说明称她来自图古尔特，未列出具体拍摄地址。",
+  "group": [
+    "儿童",
+    "女性"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "单色照片所见织物；纤维、染色未详",
+  "tags": [
+    "历史档案照片"
+  ],
+  "short": "深调头巾贴着额角，从下巴绕至肩部。宽衣袖上的数道浅色横条与深色底形成对比，腰前露出一道窄系布。",
+  "background": "Merl LaVoy 为美国红十字会拍摄照片。原始图注称八岁女孩参演面向美国学童的影片《The Children of the Sahara》。",
+  "caveat": "原图来自影片宣传，衣服的日常用途、颜色及姓名未见记载。复原保留可见的深浅对比和袖条。",
+  "sources": [
+    [
+      "美国国会图书馆 · Merl LaVoy，LCCN 2011648660",
+      "https://www.loc.gov/item/2011648660/"
+    ],
+    [
+      "维基共享资源 · 照片副本",
+      "https://commons.wikimedia.org/wiki/File:The_youngest_actor_A_movie_star_at_eight_years_of_age_is_the_record_of_this_little_Arabian_girl_of_Toggourt%2C_Algeria._She_was_one_of_the_actors_in_the_American_Red_Cross_film%2C_%22The_children_LCCN2011648660.jpg"
+    ]
+  ],
+  "reference": "images/dz-touggourt-child-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Merl LaVoy／美国红十字会，美国国会图书馆 LCCN 2011648660；维基共享资源标注美国公有领域。保留照片及印相卡版式后转为 WebP。"
+}

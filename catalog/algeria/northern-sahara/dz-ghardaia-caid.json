@@ -1,0 +1,47 @@
+{
+  "id": "dz-ghardaia-caid",
+  "title": "盖尔达耶地方长官的浅色披袍与深色圆帽",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "姆扎卜与撒哈拉北部绿洲",
+  "algeriaPeriod": "法国征服与殖民统治",
+  "date": 1929,
+  "yearRange": [
+    1929,
+    1929
+  ],
+  "when": "1929 年 7 月 27 日（档案摄日）",
+  "indexPlace": "阿尔及利亚 · 盖尔达耶，姆扎卜河谷",
+  "place": "彩色档案登记拍摄于盖尔达耶，今阿尔及利亚盖尔达耶省。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "档案彩色玻璃片",
+  "material": "照片所见织物；披布、帽料纤维未详",
+  "tags": [
+    "档案彩色玻璃片"
+  ],
+  "short": "头顶深调圆帽有水平环线，浅布由耳侧垂落至肩。大幅浅色披衣在胸前收拢，下部形成纵垂褶。",
+  "background": "Frédéric Gadmer 的彩色玻璃片 A61354S 题为《盖尔达耶地方长官肖像》，见阿尔贝·卡恩博物馆档案。",
+  "caveat": "原图证实其地方长官身份和拍摄地点。披衣的具体裁法、扣件和原材未详，复原沿用照片里的浅深关系。",
+  "sources": [
+    [
+      "阿尔贝·卡恩博物馆 · Portrait du caïd de Ghardaïa，A61354S",
+      "https://collections.albert-kahn.hauts-de-seine.fr/document/portrait-du-caid-de-ghardaia/617a7a3bcf8b8968b3349ece"
+    ],
+    [
+      "维基共享资源 · A61354S",
+      "https://commons.wikimedia.org/wiki/File:Portrait_du_Ca%C3%AFd_de_Gharda%C3%AFa_-_A61354S.jpg"
+    ],
+    [
+      "参考图授权 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/dz-ghardaia-caid-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Frédéric Gadmer／上塞纳省阿尔贝·卡恩博物馆，A61354S，CC BY-SA 4.0。全图等比缩放并转为 WebP。"
+}

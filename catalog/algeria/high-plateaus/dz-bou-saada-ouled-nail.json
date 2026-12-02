@@ -1,0 +1,48 @@
+{
+  "id": "dz-bou-saada-ouled-nail",
+  "title": "布萨达乌莱德纳伊勒舞者的粉红裙褶与层叠头饰",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "迈西拉与中部高原",
+  "algeriaPeriod": "法国征服与殖民统治",
+  "date": 1910,
+  "yearRange": [
+    1909,
+    1911
+  ],
+  "when": "约 1909–1911 年（档案范围）",
+  "indexPlace": "阿尔及利亚 · 布萨达",
+  "place": "博物馆现行编目地点为布萨达，原注写作比斯克拉。此处采用现行地点并保留分歧。",
+  "group": [
+    "女性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "档案彩色玻璃片",
+  "material": "照片所见彩色衣料与饰件；纤维、金属或染料未详",
+  "tags": [
+    "档案彩色玻璃片"
+  ],
+  "short": "前排右侧身着粉红裙的舞者，裙料在坐姿中聚出宽褶，配深色袖与立体头饰，颈前可见层叠饰带。",
+  "background": "阿尔贝·卡恩博物馆所收 Jules Gervais-Courtellemont 的 A83 玻璃彩照记录舞者和乐师，目录收录几个相邻年份。",
+  "caveat": "复原取前排粉红裙舞者，数字彩照的色偏、首饰材质和被坐姿遮蔽的裁剪无法确定。表演场合的装束具有专门用途。",
+  "sources": [
+    [
+      "阿尔贝·卡恩博物馆 · 乌莱德纳伊勒舞者和乐师，A83",
+      "https://collections.albert-kahn.hauts-de-seine.fr/document/danseuses-et-musiciens-de-la-tribu-des-ouled-nail/617a7a3bcf8b8968b33470ce"
+    ],
+    [
+      "维基共享资源 · A83",
+      "https://commons.wikimedia.org/wiki/File:Danseuses_et_musiciens_de_la_tribu_des_Ouled_Na%C3%AFl_-_A83.jpg"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/dz-bou-saada-ouled-nail-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Jules Gervais-Courtellemont／上塞纳省阿尔贝·卡恩博物馆 A83，维基共享资源标注 CC0 1.0。保留合影及人物位置并转为 WebP。"
+}
