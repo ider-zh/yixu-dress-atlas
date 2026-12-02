@@ -1,0 +1,36 @@
+{
+  "id": "py-rita-18c",
+  "title": "巴罗博物馆圣丽塔木板画的赭黄纹样裙缘",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "西班牙殖民与传教区",
+  "paraguayRegion": "地点未详",
+  "date": 1750,
+  "yearRange": [
+    1700,
+    1799
+  ],
+  "when": "18 世纪（馆藏断代）",
+  "indexPlace": "巴拉圭 · 巴拉圭，方济各会图像传统",
+  "place": "巴罗博物馆将作品归在巴拉圭 18 世纪和方济各会生产区域，未标明具体村镇。",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "殖民宗教绘画"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民宗教绘画",
+  "material": "原证据为木板画颜料；衣料未详",
+  "short": "画面中央人物的裙下部呈赭黄，有小纹和较深衣缘，图版两侧另有较小人物。",
+  "background": "馆藏将作品著录为巴拉圭民间宗教绘画中的少见木板画。",
+  "caveat": "只缩读中央角色可见裙段。画中服饰属于圣像表现，衣料、原色与日常穿着关系未确定。",
+  "sources": [
+    [
+      "巴罗博物馆 · 18 世纪《圣丽塔》",
+      "https://www.museodelbarro.org/exposicion/obra-del-mes-febrero-2021"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "py-alihuata-1932",
+  "title": "阿利瓦塔合影中男子的软檐帽和深上衣",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "查科战争与战后政局",
+  "paraguayRegion": "查科与巴拉圭河西岸",
+  "date": 1932,
+  "yearRange": [
+    1932,
+    1932
+  ],
+  "when": "1932 年（照片著录）",
+  "indexPlace": "巴拉圭 · 阿利瓦塔，前哨照片地点",
+  "place": "照片转录的题记把队列地点识为查科战争中的阿利瓦塔前哨。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "软檐帽、长袖衣与长裤；纤维未详",
+  "short": "队列左边近处男子戴有檐帽，胸腰衣层深，裤腿直下。",
+  "background": "阿根廷医生照片集的档案转录将它著录为 1932 年巴拉圭部队照片。",
+  "caveat": "只复原最靠左前景一人的衣服和帽。照片未给面料、军衔与原色，主图省略其他物件。",
+  "sources": [
+    [
+      "阿利瓦塔历史照片转录",
+      "https://commons.wikimedia.org/wiki/File:Paraguayos_en_alihuat%C3%A1.jpg"
+    ],
+    [
+      "巴拉圭公共工程和通信部 · 阿利瓦塔遗址位置",
+      "https://mopc.gov.py/uplmoo9eib8eefou3ooze4y/2025/06/PR-L1200-Ruta-Bioceanica.-Analisis-de-Alternativas-y-Area-de-Influencia-preliminar-mayo-2025.pdf#page=143"
+    ],
+    [
+      "参考图版权标识 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/py-alihuata-1932-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "阿根廷医生历史照片集，摄影者未录 · 公有领域 · 缩放、转码"
+}

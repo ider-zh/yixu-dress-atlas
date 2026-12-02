@@ -1,0 +1,41 @@
+{
+  "id": "py-ciera-man-1757",
+  "title": "谢拉水彩右幅男子的纵条披幅与深帽",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "西班牙殖民与传教区",
+  "paraguayRegion": "阿松森与中央省",
+  "date": 1754,
+  "yearRange": [
+    1754,
+    1758
+  ],
+  "when": "约 1754 年（图版研究）",
+  "indexPlace": "巴拉圭 · 阿松森，服饰研究指认",
+  "place": "制图画册把图右服饰题为巴拉圭男子，研究图注把这一对服饰放入阿松森脉络。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "殖民水彩画稿"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民水彩画稿",
+  "material": "纵条披幅、浅内层与深帽；纤维未详",
+  "short": "右幅男子的深帽向两侧展开，深浅相间的长披沿身体一侧垂下，里面露浅色。",
+  "background": "手稿同页的男女图可对照殖民时期衣层的画法。",
+  "caveat": "服饰人物原籍、披幅纤维和准确裁剪未详；颜色沿用水彩。整册馆藏定为 1758 年。",
+  "sources": [
+    [
+      "巴西国家图书馆数字馆藏 · Miguel Antônio Ciera 水彩地图册",
+      "https://bdlb.bn.gov.br/acervo/handle/20.500.12156.3/15217?locale-attribute=en"
+    ],
+    [
+      "Beatriz G. de Bosio · 阿松森服饰，水彩图版",
+      "https://www.corredordelasideas.org/docs/ppt/paisaje_fisico_politico_octubre.pdf#page=49"
+    ]
+  ],
+  "reference": null
+}

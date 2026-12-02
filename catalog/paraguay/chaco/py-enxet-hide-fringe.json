@@ -1,0 +1,36 @@
+{
+  "id": "py-enxet-hide-fringe",
+  "title": "恩赫特皮质裹裙的玻璃珠线和垂穗",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "三国同盟战争至战后重建",
+  "paraguayRegion": "查科与巴拉圭河西岸",
+  "date": 1919,
+  "yearRange": [
+    1905,
+    1919
+  ],
+  "when": "1905 年曾获，1919 年入馆",
+  "indexPlace": "巴拉圭 · 查科，藏品地区",
+  "place": "馆藏记作恩赫特，采集地区写查科。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰实物",
+  "material": "皮革、玻璃珠；约 78 × 26 厘米",
+  "short": "狭长皮面一缘开成长垂条，近边另有细珠缀饰。",
+  "background": "馆藏使用围裙或裹裙类名称。短边尺寸和悬垂皮条可从档案图像辨认。",
+  "caveat": "制作、使用及实际采集日期未明确；采用早期收藏与入馆纪年，主图仅示物。",
+  "sources": [
+    [
+      "史密森尼国家美洲印第安人博物馆 · 8/8908",
+      "https://americanindian.si.edu/collections-search/object/NMAI_95982"
+    ]
+  ],
+  "reference": null
+}

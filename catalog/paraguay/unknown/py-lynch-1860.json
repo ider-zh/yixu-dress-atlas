@@ -1,0 +1,41 @@
+{
+  "id": "py-lynch-1860",
+  "title": "埃莉萨·林奇肖像的宽领、纹样胸衣和串饰",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "独立与共和国早期",
+  "paraguayRegion": "地点未详",
+  "date": 1860,
+  "yearRange": [
+    1858,
+    1862
+  ],
+  "when": "约 1860 年（肖像转录）",
+  "indexPlace": "巴拉圭 · 关联巴拉圭，拍摄点未录",
+  "place": "照片人物与巴拉圭总统洛佩斯及其家族有关。转录中未著录城市。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史摄影肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史摄影肖像",
+  "material": "深色纹样衣身、宽领缘与多股颈饰；纤维未详",
+  "short": "胸衣领口宽，边缘明度较浅，胸前可见多股串饰和衣身花形对比。",
+  "background": "巴拉圭国家图书馆保存有关林奇的政府及战后文件；这张肖像作为同一时期的个人服装样本。",
+  "caveat": "采用照片转录的约 1860 年。肖像未显示完整裙装，主图裁在上身，未推定款式的普及范围。",
+  "sources": [
+    [
+      "历史照片转录 · 《Elisa Alicia Lynch Paraguay》",
+      "https://commons.wikimedia.org/wiki/File:Elisa_Alicia_Lynch_Paraguay.jpg"
+    ],
+    [
+      "巴拉圭国家图书馆 · 埃莉萨·林奇往来文件",
+      "https://bibliotecanacional.gov.py/bibliotecadigital/"
+    ]
+  ],
+  "reference": null
+}

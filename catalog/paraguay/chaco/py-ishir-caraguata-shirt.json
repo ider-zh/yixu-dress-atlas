@@ -1,0 +1,36 @@
+{
+  "id": "py-ishir-caraguata-shirt",
+  "title": "伊希尔馆藏未完成的卡拉瓜塔纤维衣",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "三国同盟战争至战后重建",
+  "paraguayRegion": "查科与巴拉圭河西岸",
+  "date": 1923,
+  "yearRange": [
+    1905,
+    1923
+  ],
+  "when": "1905–1923 年（采集档案范围）",
+  "indexPlace": "巴拉圭 · 北部查科，采集地域",
+  "place": "馆藏定为北部查科伊希尔族，旧目录作 Chamacoco。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰实物",
+  "material": "卡拉瓜塔植物纤维",
+  "short": "衣身由多行疏圈形成；实物边部有未完成的线束。",
+  "background": "藏品记录 1923 年入藏，给出采集区间。未完成的衣身让编圈的疏密可辨。",
+  "caveat": "年代按采集与收购信息归档。主图只示意存留形态，未知的领、袖与穿法不补绘。",
+  "sources": [
+    [
+      "史密森尼国家美洲印第安人博物馆 · 12/5947",
+      "https://americanindian.si.edu/collections-search/object/NMAI_135489"
+    ]
+  ],
+  "reference": null
+}

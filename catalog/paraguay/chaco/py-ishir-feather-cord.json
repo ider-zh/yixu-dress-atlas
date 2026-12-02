@@ -1,0 +1,36 @@
+{
+  "id": "py-ishir-feather-cord",
+  "title": "伊希尔馆藏羽饰长绳",
+  "country": "巴拉圭",
+  "region": "美洲",
+  "paraguayPeriod": "三国同盟战争至战后重建",
+  "paraguayRegion": "查科与巴拉圭河西岸",
+  "date": 1923,
+  "yearRange": [
+    1905,
+    1923
+  ],
+  "when": "1905–1923 年（采集档案范围）",
+  "indexPlace": "巴拉圭 · 北部查科，采集地域",
+  "place": "馆藏定为北部查科伊希尔族，旧目录作 Chamacoco。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰实物",
+  "material": "羽毛与绳",
+  "short": "细长绳沿缘附着成列深色羽毛，曲折处可见重复连接。",
+  "background": "这件实物档案分别给出物名、文化归属及收购信息。",
+  "caveat": "按馆藏陈列形态示意，羽毛具体物种及佩戴方式未在本条确认。",
+  "sources": [
+    [
+      "史密森尼国家美洲印第安人博物馆 · 12/5625",
+      "https://americanindian.si.edu/collections-search/object/NMAI_135115"
+    ]
+  ],
+  "reference": null
+}
