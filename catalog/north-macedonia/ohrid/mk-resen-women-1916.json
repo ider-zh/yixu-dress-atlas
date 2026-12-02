@@ -1,0 +1,43 @@
+{
+  "id": "mk-resen-women-1916",
+  "title": "雷森女子的浅色衣摆与深色前围",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "巴尔干战争、南斯拉夫王国与二战",
+  "macedoniaRegion": "奥赫里德、斯特鲁加与普雷斯帕",
+  "date": 1916,
+  "yearRange": [
+    1914,
+    1919
+  ],
+  "when": "约 1916 年；1919 年刊印",
+  "indexPlace": "北马其顿 · 雷森，人物与服饰归属",
+  "place": "普雷斯帕湖地区雷森，刊载于《马其顿图志》。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史民族志照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史民族志照片",
+  "material": "历史影像；未核实织物纤维",
+  "short": "并排人物身前较暗，与浅衣摆形成对照；局部袖口有层次。",
+  "background": "Lyubomir Miletich 图像由 1919 年图志刊印。",
+  "caveat": "取前排可辨形状。照片不能确认各人年龄、具体颜色或布种。",
+  "sources": [
+    [
+      "图像档案 · Lyubomir Miletich",
+      "https://commons.wikimedia.org/wiki/File:Folk_costumes_-_Resen.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-resen-women-1916-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Lyubomir Miletich · 公共领域 · 缩放、转码"
+}

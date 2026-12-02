@@ -1,0 +1,41 @@
+{
+  "id": "mk-veles-mijak-coat",
+  "title": "韦莱斯一带米亚克婚服的胸前与下缘红饰",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼末期与地方变迁",
+  "macedoniaRegion": "瓦尔达尔中游与蒂克韦什",
+  "date": 1895,
+  "yearRange": [
+    1880,
+    1910
+  ],
+  "when": "19 世纪末至 20 世纪初（馆藏断代）",
+  "indexPlace": "北马其顿 · 韦莱斯一带，服饰归属",
+  "place": "北马其顿共和国博物馆藏，韦莱斯一带，服饰归属。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰实物",
+  "material": "斜纹厚羊毛呢及绣饰",
+  "short": "膝附近衣缘与前胸以红刺绣或饰带加强，胸前开合清楚。",
+  "background": "馆藏 7285 号，婚礼外衣 Klashenik。",
+  "caveat": "主图保留馆藏可见的正面比例，背面花纹和实际穿衣叠层未写入。",
+  "sources": [
+    [
+      "北马其顿共和国博物馆 · Museum With No Frontiers 馆藏图录",
+      "https://sharinghistory.museumwnf.org/database_item.php?id=object%3BAWE%3Bmc%3B15%3Ben"
+    ],
+    [
+      "北马其顿共和国博物馆 · 民族志收藏",
+      "https://museum.org.mk/page/etnologija"
+    ]
+  ],
+  "reference": null
+}

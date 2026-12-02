@@ -1,0 +1,47 @@
+{
+  "id": "mk-kriva-palanka-festive",
+  "title": "克里瓦帕兰卡斯拉维什特节服的浅头巾与深菱纹围片",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "独立与当代",
+  "macedoniaRegion": "库马诺沃与克拉托沃东北",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年（馆藏展照）",
+  "indexPlace": "北马其顿 · 克里瓦帕兰卡斯拉维什特，服饰归属",
+  "place": "北马其顿共和国博物馆展照。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志展陈"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志展陈",
+  "material": "可见浅色布、深色对比前围和饰件",
+  "short": "披头浅布垂到胸肩，深色前围上有红色斜线组成菱形。",
+  "background": "馆藏合作图注将其标为斯拉维什特节日女装。",
+  "caveat": "年份仅指 2025 年摄影记录；馆藏织物初制与长期穿着日期未录。",
+  "sources": [
+    [
+      "北马其顿共和国博物馆 · 民族志收藏",
+      "https://museum.org.mk/page/etnologija"
+    ],
+    [
+      "图像档案 · Orce Wiki／北马其顿共和国博物馆",
+      "https://commons.wikimedia.org/wiki/File:Macedonian_national_costume_32.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/mk-kriva-palanka-festive-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Orce Wiki／北马其顿共和国博物馆 · CC BY-SA 4.0 · 缩放、转码"
+}

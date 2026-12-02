@@ -1,0 +1,41 @@
+{
+  "id": "mk-radovis-yoruk-mintan",
+  "title": "拉多维什一带尤鲁克新娘红 mintan 的金色绳边",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼末期与地方变迁",
+  "macedoniaRegion": "斯特鲁米察与东南谷地",
+  "date": 1895,
+  "yearRange": [
+    1880,
+    1910
+  ],
+  "when": "19 世纪末至 20 世纪初（馆藏断代）",
+  "indexPlace": "北马其顿 · 拉多维什一带，服饰归属",
+  "place": "北马其顿共和国博物馆藏，拉多维什一带，服饰归属。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰实物",
+  "material": "红衣面、金属色包线制绳饰",
+  "short": "短上衣前开，曲折金色饰绳沿袖口及前身引线。",
+  "background": "馆藏 13873 号，是尤鲁克婚礼衣装的一件外层，可与另存长衫同看。",
+  "caveat": "主图按馆藏展面示意，不以短衣长度倒推整体婚服轮廓。",
+  "sources": [
+    [
+      "北马其顿共和国博物馆 · Museum With No Frontiers 馆藏图录",
+      "https://sharinghistory.museumwnf.org/database_item.php?id=object%3BAWE%3Bmc%3B21%3Ben"
+    ],
+    [
+      "北马其顿共和国博物馆 · 民族志收藏",
+      "https://museum.org.mk/page/etnologija"
+    ]
+  ],
+  "reference": null
+}

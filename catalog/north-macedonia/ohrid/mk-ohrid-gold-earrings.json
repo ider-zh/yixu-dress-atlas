@@ -1,0 +1,36 @@
+{
+  "id": "mk-ohrid-gold-earrings",
+  "title": "奥赫里德上门遗址的深色头像金耳饰",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "史前、铁器时代与古代诸国",
+  "macedoniaRegion": "奥赫里德、斯特鲁加与普雷斯帕",
+  "date": -251,
+  "yearRange": [
+    -300,
+    -201
+  ],
+  "when": "公元前 3 世纪",
+  "indexPlace": "北马其顿 · 奥赫里德上城门（Gorna Porta），出土地",
+  "place": "奥赫里德上城门（Gorna Porta），出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土服饰证据"
+  ],
+  "evidence": true,
+  "evidenceType": "出土服饰证据",
+  "material": "金、深色头部附件",
+  "short": "一对细金环以深色小头像收端，环线相对简洁。",
+  "background": "由奥赫里德保护机构与博物馆收藏，北马其顿共和国博物馆图录第 60 页下方列该件。",
+  "caveat": "按出土件展示。耳饰材料的细部，以及与头发或配套衣装的关系未录。",
+  "sources": [
+    [
+      "北马其顿共和国博物馆 · 《非洲在马其顿》图录 p.60",
+      "https://museum.org.mk/codeframe/external/media/source/%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B7%D0%B8/Afrika%20vo%20Makedonija.pdf#page=60"
+    ]
+  ],
+  "reference": null
+}

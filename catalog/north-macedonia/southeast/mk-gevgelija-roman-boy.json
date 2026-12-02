@@ -1,0 +1,37 @@
+{
+  "id": "mk-gevgelija-roman-boy",
+  "title": "盖夫盖利亚一带罗马墓碑中男孩的肩披与衣折",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "罗马时期与晚期古代",
+  "macedoniaRegion": "斯特鲁米察与东南谷地",
+  "date": 127,
+  "yearRange": [
+    117,
+    138
+  ],
+  "when": "公元 117–138 年（哈德良时期）",
+  "indexPlace": "北马其顿 · 盖夫盖利亚或多伊兰一带，图录来源",
+  "place": "北马其顿考古博物馆 52 号，原地有两种记录。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "罗马墓碑中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "罗马墓碑中的服饰",
+  "material": "雕刻石材；衣料未确认",
+  "short": "下方中央的较小人物肩胸较浅，领和披层在报告所释截面可辨。",
+  "background": "德国考古研究院出版目录第 4 号将墓碑分为上下两列人物，所穿衫、披形态可比。",
+  "caveat": "仅示胸肩可读结构。纪念性图像和风化不支持确定原纤维、布色和衣长。",
+  "sources": [
+    [
+      "德国考古研究院 · 北马其顿罗马雕塑目录第 4 号",
+      "https://publications.dainst.org/journals/aa/article/download/1825/4823/5349#page=28"
+    ]
+  ],
+  "reference": null
+}

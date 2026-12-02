@@ -1,0 +1,43 @@
+{
+  "id": "mk-debar-men-1863",
+  "title": "代巴尔两名男子的头饰、短衣与腰间层次",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼时期",
+  "macedoniaRegion": "波洛格、代巴尔与西部山地",
+  "date": 1863,
+  "yearRange": [
+    1863,
+    1863
+  ],
+  "when": "1863 年",
+  "indexPlace": "北马其顿 · 代巴尔，影像题记",
+  "place": "Josef Székely 代巴尔照片，奥地利国家图书馆 VUES IV41080。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史民族志照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史民族志照片",
+  "material": "历史影像；未核实织物纤维",
+  "short": "档案照片中的头部包裹与领胸、腰带分层结合，深浅衣面和裤形可对照。",
+  "background": "档案题记将人物识为代巴尔的阿尔巴尼亚裔男子。",
+  "caveat": "以群照中近处男子的可见衣着为证。原衣色、个人年龄及布料未载。",
+  "sources": [
+    [
+      "图像档案 · Josef Székely／奥地利国家图书馆",
+      "https://commons.wikimedia.org/wiki/File:Albanians_Debar_1863.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-debar-men-1863-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Josef Székely／奥地利国家图书馆 · 公共领域 · 缩放、转码"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "mk-prilep-fibula",
+  "title": "普里莱普弯柄扣针的刻线和回弯针脚",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "中世纪早期与奥赫里德中心",
+  "macedoniaRegion": "佩拉戈尼亚与克鲁舍沃",
+  "date": 649,
+  "yearRange": [
+    600,
+    699
+  ],
+  "when": "约 7 世纪（研究断代）",
+  "indexPlace": "北马其顿 · 普里莱普，出土地",
+  "place": "普里莱普，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土服饰证据"
+  ],
+  "evidence": true,
+  "evidenceType": "出土服饰证据",
+  "material": "铜合金",
+  "short": "宽弓、V 线和回弯针脚组成扣件，末梢有小环状轮廓。",
+  "background": "Curta 图 3 的第 1 件辨作普里莱普扣针。当地存多件相近附件。",
+  "caveat": "主图仅示出版图中左上角一件。缺乏足够证据判定穿者或扣在衣襟、肩部等具体位置。",
+  "sources": [
+    [
+      "Florin Curta · Archaeologia Bulgarica XVII，图 3",
+      "https://www.archaeologia-bulgarica.com/en/wp-content/uploads/2016/01/PDF_website_Archelogia_Bulgarica_1_2013.pdf#page=10"
+    ]
+  ],
+  "reference": null
+}

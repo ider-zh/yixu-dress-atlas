@@ -1,0 +1,43 @@
+{
+  "id": "mk-skopje-albanian-girl",
+  "title": "斯科普里阿尔巴尼亚裔家庭照中女孩的竖纹裙",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼末期与地方变迁",
+  "macedoniaRegion": "斯科普里盆地与黑山",
+  "date": 1910,
+  "yearRange": [
+    1905,
+    1912
+  ],
+  "when": "约 1910 年（档案标注）",
+  "indexPlace": "北马其顿 · 斯科普里，家庭与画面关联地",
+  "place": "20 世纪初斯科普里家庭合影。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家庭历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "家庭历史照片",
+  "material": "历史影像；未核实织物纤维",
+  "short": "居中坐姿女孩的竖条纹下衣较醒目，头颈、袖和内外层有明暗差别。",
+  "background": "同一家庭合影留有儿童与两位成人并列。",
+  "caveat": "只取女孩衣装，照片未录确切岁数、颜色或裙背。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未署名",
+      "https://commons.wikimedia.org/wiki/File:Albanians_of_Skopje_%281910%29.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-skopje-albanian-girl-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未署名 · 公共领域 · 缩放、转码"
+}

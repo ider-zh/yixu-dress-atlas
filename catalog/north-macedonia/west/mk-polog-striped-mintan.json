@@ -1,0 +1,41 @@
+{
+  "id": "mk-polog-striped-mintan",
+  "title": "上波洛格男子 mintan 的条纹丝衣与滚绳",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼末期与地方变迁",
+  "macedoniaRegion": "波洛格、代巴尔与西部山地",
+  "date": 1895,
+  "yearRange": [
+    1880,
+    1910
+  ],
+  "when": "19 世纪末至 20 世纪初（馆藏断代）",
+  "indexPlace": "北马其顿 · 上波洛格，服饰归属",
+  "place": "北马其顿共和国博物馆藏，上波洛格，服饰归属。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰实物",
+  "material": "条纹丝料 aladza，丝饰绳",
+  "short": "细条纹沿衣身纵走，领襟与边缘有丝绳收束。",
+  "background": "馆藏 13305 号，男式 Mintan。展照同时有保存在同馆的长裤及袜件。",
+  "caveat": "仅示上衣本身，原始穿着时的其他衣层未单独推定。",
+  "sources": [
+    [
+      "北马其顿共和国博物馆 · Museum With No Frontiers 馆藏图录",
+      "https://sharinghistory.museumwnf.org/database_item.php?id=object%3BAWE%3Bmc%3B16%3Ben"
+    ],
+    [
+      "北马其顿共和国博物馆 · 民族志收藏",
+      "https://museum.org.mk/page/etnologija"
+    ]
+  ],
+  "reference": null
+}

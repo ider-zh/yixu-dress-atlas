@@ -1,0 +1,44 @@
+{
+  "id": "mk-vodovrati-older-man",
+  "title": "沃多夫拉蒂乡村照片中年长男子的包裹头饰",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "巴尔干战争、南斯拉夫王国与二战",
+  "macedoniaRegion": "瓦尔达尔中游与蒂克韦什",
+  "date": 1916,
+  "yearRange": [
+    1915,
+    1916
+  ],
+  "when": "约 1915–1916 年",
+  "indexPlace": "北马其顿 · 格拉茨科沃多夫拉蒂，照片题记",
+  "place": "瓦尔达尔中游沃多夫拉蒂明信片影像。",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "乡村历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "乡村历史照片",
+  "material": "历史影像；未核实织物纤维",
+  "short": "人群中近处一名外观年长的男子，头部包裹与敞开前襟呈明暗对比。",
+  "background": "现有转录的年代在 1915 和 1916 年之间。",
+  "caveat": "主图取近处人物可见的头肩与胸层。年龄段来自画面观察；身份和布料未录。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未署名",
+      "https://commons.wikimedia.org/wiki/File:Vodovrati_Peasants_1916.JPG"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-vodovrati-older-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未署名 · 公共领域 · 缩放、转码"
+}

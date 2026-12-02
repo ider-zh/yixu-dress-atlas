@@ -1,0 +1,43 @@
+{
+  "id": "mk-bitola-town-woman",
+  "title": "比托拉照相馆女装的宽檐帽与长裙",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼末期与地方变迁",
+  "macedoniaRegion": "佩拉戈尼亚与克鲁舍沃",
+  "date": 1904,
+  "yearRange": [
+    1904,
+    1904
+  ],
+  "when": "1904 年",
+  "indexPlace": "北马其顿 · 比托拉，摄制地",
+  "place": "比托拉马纳基兄弟照相馆。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "照相馆历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "照相馆历史照片",
+  "material": "历史影像；未核实织物纤维",
+  "short": "宽阔暗色帽檐向外张开，长裙前身有深浅对照的竖片和窄边。",
+  "background": "国家档案馆将此身服装著录为比托拉旧城镇装。",
+  "caveat": "棚拍服饰完整度较高，主图保留灰阶，照片无法确定原衣面料与色彩。",
+  "sources": [
+    [
+      "图像档案 · 马纳基兄弟／北马其顿国家档案馆比托拉分馆",
+      "https://commons.wikimedia.org/wiki/File:Bitolcanka_vo_starogradska_nosija.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-bitola-town-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "马纳基兄弟／北马其顿国家档案馆比托拉分馆 · 公共领域 · 缩放、转码"
+}

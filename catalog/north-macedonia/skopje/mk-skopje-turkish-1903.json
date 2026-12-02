@@ -1,0 +1,43 @@
+{
+  "id": "mk-skopje-turkish-1903",
+  "title": "斯科普里桥上土耳其女子的长覆层",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼末期与地方变迁",
+  "macedoniaRegion": "斯科普里盆地与黑山",
+  "date": 1903,
+  "yearRange": [
+    1903,
+    1903
+  ],
+  "when": "1903 年",
+  "indexPlace": "北马其顿 · 斯科普里，摄制地",
+  "place": "Franz Baron Nopcsa 摄于斯科普里桥上。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "街头历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "街头历史照片",
+  "material": "历史影像；未核实织物纤维",
+  "short": "浅色头面覆盖与近脚踝的深色垂布相接，双臂邻近外层边缘。",
+  "background": "按档案题记，这位穿着者是当地土耳其女子。",
+  "caveat": "远景看不到缝接与面料。主图按照片灰度示形，人物身份以外的细节未载。",
+  "sources": [
+    [
+      "图像档案 · Franz Baron Nopcsa",
+      "https://commons.wikimedia.org/wiki/File:Turkish_woman_in_Skopje_-1903.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-skopje-turkish-1903-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Franz Baron Nopcsa · 公共领域 · 缩放、转码"
+}

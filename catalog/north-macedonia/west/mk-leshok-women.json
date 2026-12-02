@@ -1,0 +1,43 @@
+{
+  "id": "mk-leshok-women",
+  "title": "莱绍克女子群像的宽袖和直纹前围",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼末期与地方变迁",
+  "macedoniaRegion": "波洛格、代巴尔与西部山地",
+  "date": 1890,
+  "yearRange": [
+    1890,
+    1890
+  ],
+  "when": "1890 年",
+  "indexPlace": "北马其顿 · 泰托沃附近莱绍克，服饰与图像关联地",
+  "place": "北马其顿国家档案馆典藏。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案历史照片",
+  "material": "历史影像；未核实织物纤维",
+  "short": "多人淡色袖口略鼓，几件前围近似长方，沿边和纵向分布对比纹。",
+  "background": "档案题记将合影定位到泰托沃附近莱绍克。",
+  "caveat": "主图取前排可辨衣形，未确认图中每位成人的年龄或装束场合。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未署名／北马其顿国家档案馆",
+      "https://commons.wikimedia.org/wiki/File:Narodna_nosija%2C_Lesok%2C_1890.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-leshok-women-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未署名／北马其顿国家档案馆 · 公共领域 · 缩放、转码"
+}

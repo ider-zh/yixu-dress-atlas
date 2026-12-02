@@ -1,0 +1,36 @@
+{
+  "id": "mk-neolithic-prilep-whorls",
+  "title": "普里莱普一带的陶与石纺轮",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "史前、铁器时代与古代诸国",
+  "macedoniaRegion": "佩拉戈尼亚与克鲁舍沃",
+  "date": -5750,
+  "yearRange": [
+    -6200,
+    -5300
+  ],
+  "when": "新石器时代早期至中期（两个地点）",
+  "indexPlace": "北马其顿 · 佩什特里察与弗尔比扬斯卡丘卡，出土地",
+  "place": "佩什特里察与弗尔比扬斯卡丘卡，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土服饰证据"
+  ],
+  "evidence": true,
+  "evidenceType": "出土服饰证据",
+  "material": "陶、石",
+  "short": "两处各出土有中央穿孔的圆片，一件为暗色陶，一件为浅色石。",
+  "background": "Blažeska 将其作为纺纱工具例刊于《马其顿新石器时代》。它们保存的是纺织生产的工具。",
+  "caveat": "两件属不同出土点和相对分期。图中不复原携带人、纱线和织成的衣物。",
+  "sources": [
+    [
+      "Zlata Blažeska · 纺织考古，第 200 页图 1–2",
+      "https://www.cip-cpr.org/downloads/Neolitot_vo_Makedonija.pdf#page=201"
+    ]
+  ],
+  "reference": null
+}

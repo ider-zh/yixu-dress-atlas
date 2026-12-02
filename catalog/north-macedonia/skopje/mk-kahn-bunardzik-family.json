@@ -1,0 +1,45 @@
+{
+  "id": "mk-kahn-bunardzik-family",
+  "title": "1913 年布纳尔季克家庭合影的图纹围片与裤腿包层",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "巴尔干战争、南斯拉夫王国与二战",
+  "macedoniaRegion": "斯科普里盆地与黑山",
+  "date": 1913,
+  "yearRange": [
+    1913,
+    1913
+  ],
+  "when": "1913 年 5 月",
+  "indexPlace": "北马其顿 · 斯科普里、布纳尔季克家庭，档案关联地",
+  "place": "馆方记录取景斯科普里，题名指布纳尔季克村一家。",
+  "group": [
+    "男性",
+    "女性",
+    "成人",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色玻璃正片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色玻璃正片",
+  "material": "Autochrome 影像可见配色；纤维未知",
+  "short": "左前一人抱婴儿，暖红大纹前围与浅袖对比。右侧男子有深色短层与淡色腿部包层。",
+  "background": "彩色玻璃板保有同框的成年男女及婴儿包裹，可研究家庭衣着差别。",
+  "caveat": "细纹按影像读到的色块示意。布种、婴儿包裹的精确做法、两成人年龄未录。",
+  "sources": [
+    [
+      "阿尔贝·卡恩博物馆 · A 1 855",
+      "https://opendata.hauts-de-seine.fr/api/explore/v2.1/catalog/datasets/archives-de-la-planete/records?where=identifiant_fakir%3D%27IF39571%27&limit=1"
+    ],
+    [
+      "参考图版权标识 · CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/mk-kahn-bunardzik-family-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Auguste Léon／Musée départemental Albert-Kahn A 1 855 · CC0 · 缩放、转码"
+}

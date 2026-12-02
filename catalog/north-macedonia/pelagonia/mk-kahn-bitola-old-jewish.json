@@ -1,0 +1,44 @@
+{
+  "id": "mk-kahn-bitola-old-jewish",
+  "title": "1913 年比托拉年长犹太男子的深蓝长外衣",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "巴尔干战争、南斯拉夫王国与二战",
+  "macedoniaRegion": "佩拉戈尼亚与克鲁舍沃",
+  "date": 1913,
+  "yearRange": [
+    1913,
+    1913
+  ],
+  "when": "1913 年 5 月",
+  "indexPlace": "北马其顿 · 比托拉，摄制地",
+  "place": "比托拉旧称莫纳斯提尔，阿尔贝·卡恩档案 A 2051。",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色玻璃正片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色玻璃正片",
+  "material": "Autochrome 影像可见配色；纤维未知",
+  "short": "正面老者在深色内层外穿近踝长蓝灰衣，配小帽和窄暗红腰层。",
+  "background": "馆方题名把此人记为当地犹太丧葬互助组织的年长主持者。",
+  "caveat": "取门边老者一人。色调随 Autochrome 工艺及保存状态变化，帽与纤维未确证。",
+  "sources": [
+    [
+      "阿尔贝·卡恩博物馆 · A 2 051",
+      "https://opendata.hauts-de-seine.fr/api/explore/v2.1/catalog/datasets/archives-de-la-planete/records?where=identifiant_fakir%3D%27IF39613%27&limit=1"
+    ],
+    [
+      "参考图版权标识 · CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/mk-kahn-bitola-old-jewish-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Auguste Léon／Musée départemental Albert-Kahn A 2 051 · CC0 · 缩放、转码"
+}

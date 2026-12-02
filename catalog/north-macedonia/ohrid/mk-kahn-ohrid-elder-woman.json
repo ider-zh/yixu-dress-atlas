@@ -1,0 +1,44 @@
+{
+  "id": "mk-kahn-ohrid-elder-woman",
+  "title": "1913 年奥赫里德年长女子的深帽与阔边短衣",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "巴尔干战争、南斯拉夫王国与二战",
+  "macedoniaRegion": "奥赫里德、斯特鲁加与普雷斯帕",
+  "date": 1913,
+  "yearRange": [
+    1913,
+    1913
+  ],
+  "when": "1913 年 5 月",
+  "indexPlace": "北马其顿 · 奥赫里德，摄制地",
+  "place": "奥赫里德，阿尔贝·卡恩档案 A 2108。",
+  "group": [
+    "女性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色玻璃正片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色玻璃正片",
+  "material": "Autochrome 影像可见配色；纤维未知",
+  "short": "右侧坐姿女士戴深色无檐小帽，有较宽棕色前缘的暗短衣，下身为长深裙。",
+  "background": "档案辨认她为奥赫里德市长的母亲。同框年轻女子站立，衣色和层次不同。",
+  "caveat": "主图只示右侧女士。短衣前缘看似厚绒，纤维无从确认。",
+  "sources": [
+    [
+      "阿尔贝·卡恩博物馆 · A 2 108",
+      "https://opendata.hauts-de-seine.fr/api/explore/v2.1/catalog/datasets/archives-de-la-planete/records?where=identifiant_fakir%3D%27IF39671%27&limit=1"
+    ],
+    [
+      "参考图版权标识 · CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/mk-kahn-ohrid-elder-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Auguste Léon／Musée départemental Albert-Kahn A 2 108 · CC0 · 缩放、转码"
+}

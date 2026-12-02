@@ -1,0 +1,48 @@
+{
+  "id": "mk-smilevo-family-1913",
+  "title": "1913 年比托拉彩照中的斯米莱沃女装与城市童装",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "巴尔干战争、南斯拉夫王国与二战",
+  "macedoniaRegion": "佩拉戈尼亚与克鲁舍沃",
+  "date": 1913,
+  "yearRange": [
+    1913,
+    1913
+  ],
+  "when": "1913 年",
+  "indexPlace": "北马其顿 · 斯米莱沃女装，比托拉摄制",
+  "place": "比托拉，Auguste Léon 1913 年的彩色玻璃正片。",
+  "group": [
+    "女性",
+    "成人",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色玻璃正片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色玻璃正片",
+  "material": "历史影像；未核实织物纤维",
+  "short": "前围呈深红，浅色包头和衣袖在色带边缘形成对照。图中女孩穿较城市化的暗色前层和红色饰边。",
+  "background": "博物馆把三个成年人注明为斯米莱沃女子，把女孩注明为本地住家孩子。",
+  "caveat": "取中央成人及较小人物。Autochrome 工艺和影像保管状态会影响可见颜色。",
+  "sources": [
+    [
+      "阿尔贝·卡恩博物馆 · A 2060",
+      "https://opendata.hauts-de-seine.fr/api/explore/v2.1/catalog/datasets/archives-de-la-planete/records?where=identifiant_fakir%3D%27IF39621%27&limit=1"
+    ],
+    [
+      "图像档案 · Auguste Léon／阿尔贝·卡恩影像档案",
+      "https://commons.wikimedia.org/wiki/File:Women_from_Smilevo%2C_1913.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-smilevo-family-1913-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Auguste Léon／阿尔贝·卡恩影像档案 · 公共领域 · 缩放、转码"
+}
