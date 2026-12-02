@@ -1,0 +1,43 @@
+{
+  "id": "lv-riga-street-girl",
+  "title": "里加德裔女孩的平帽与浅色长裙",
+  "country": "拉脱维亚",
+  "region": "欧洲",
+  "latviaRegion": "里加与道加瓦河口",
+  "latviaPeriod": "公国、波兰－立陶宛与瑞典诸辖区",
+  "date": 1785,
+  "yearRange": [
+    1769,
+    1794
+  ],
+  "when": "约 18 世纪后半（绘图估年）",
+  "indexPlace": "拉脱维亚 · 里加",
+  "place": "布罗策里加街头图第 9 号人物的图注为德裔中产女孩。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰绘图"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰绘图",
+  "material": "绘图所见织物，成衣纤维未详",
+  "short": "图中女孩的帽檐向外展开，长裙偏浅粉，腰部收拢。",
+  "background": "图谱用图版中的第 9 号人物呈现儿童衣装，与同页成人服饰比较。",
+  "caveat": "年龄组依据图版描述及画中比例，确切年龄和作画年份未详。",
+  "sources": [
+    [
+      "约翰·克里斯托夫·布罗策 · 里加街头人物，第 6–14 号",
+      "https://commons.wikimedia.org/wiki/File:People_in_streets_of_Riga_by_Brotze_6-14.jpg"
+    ],
+    [
+      "参考图授权 · 公有领域标记 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/lv-riga-street-girl-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "约翰·克里斯托夫·布罗策《里加街头人物》，第 9 号在上排最右。公有领域，整张图缩放转 WebP。"
+}

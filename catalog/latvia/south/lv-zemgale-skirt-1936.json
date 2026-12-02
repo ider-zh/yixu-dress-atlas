@@ -1,0 +1,36 @@
+{
+  "id": "lv-zemgale-skirt-1936",
+  "title": "1936 年泽姆加莱民族服饰竖条裙",
+  "country": "拉脱维亚",
+  "region": "欧洲",
+  "latviaRegion": "泽姆加莱与南部平原",
+  "latviaPeriod": "共和国初期",
+  "date": 1936,
+  "yearRange": [
+    1936,
+    1936
+  ],
+  "when": "1936 年（馆藏断代）",
+  "indexPlace": "拉脱维亚 · 泽姆加莱服饰；馆藏登记地点里加",
+  "place": "藏品标为泽姆加莱民族服饰的裙子，地点字段记里加。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏实物",
+  "material": "多色条纹织物，纤维未详",
+  "short": "裙腰收束并有连续褶裥。暖红、黄、褐与绿等细竖条在长裙摆展开。",
+  "background": "拉脱维亚民族志露天博物馆馆藏 BDM 30289:1 记录共和国初期以泽姆加莱为地域标识的民族服装。",
+  "caveat": "地域用于索引服饰传统，馆藏地点与地域标识同时保留。未据此推定制作者或搭配。",
+  "sources": [
+    [
+      "拉脱维亚民族志露天博物馆 · 纺织品馆藏",
+      "https://www.lebm.gov.lv/lv/galerija/tekstiliju-krajums"
+    ]
+  ],
+  "reference": null
+}

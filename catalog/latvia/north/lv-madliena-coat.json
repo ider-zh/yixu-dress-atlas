@@ -1,0 +1,37 @@
+{
+  "id": "lv-madliena-coat",
+  "title": "马德利耶纳乡民的宽檐帽与灰长衣",
+  "country": "拉脱维亚",
+  "region": "欧洲",
+  "latviaRegion": "维泽梅与北部",
+  "latviaPeriod": "俄罗斯帝国与民族复兴",
+  "date": 1796,
+  "yearRange": [
+    1796,
+    1796
+  ],
+  "when": "1796 年（图版标注）",
+  "indexPlace": "拉脱维亚 · 马德利耶纳",
+  "place": "布罗策画记指向今拉脱维亚中部的马德利耶纳。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰绘图"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰绘图",
+  "material": "绘图所示外衣、帽与袜，原纤维未详",
+  "short": "正面朝向观看者的男子戴深色宽檐帽，灰色长衣盖及膝下，露出浅色腿装与深色鞋。",
+  "background": "Ieva Pīgozne 的传统配色研究收录该幅乡村群像，为观察相邻人物不同的灰调外衣提供材料。",
+  "caveat": "取画面偏左、站在穿绿袖人物左方的正面男子。衣料、扣具形制及色值以图版可见信息为限。",
+  "sources": [
+    [
+      "拉脱维亚大学图书馆 · Ieva Pīgozne，1796 年马德利耶纳图版",
+      "https://www.biblioteka.lu.lv/fileadmin/user_upload/lu_portal/projekti/lu_biblioteka/Zinas/2018/portala_zinas/Ieva_Pigozne_Tradicionalais_krasu_salikums_un_ta_vesturiska_attistiba_Latvijas_teritorija.pdf#page=10"
+    ]
+  ],
+  "reference": null
+}

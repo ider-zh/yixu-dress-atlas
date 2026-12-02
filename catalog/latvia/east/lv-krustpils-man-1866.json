@@ -1,0 +1,37 @@
+{
+  "id": "lv-krustpils-man-1866",
+  "title": "克鲁斯特皮尔斯乡民的双层长衣",
+  "country": "拉脱维亚",
+  "region": "欧洲",
+  "latviaRegion": "拉特加莱与东部",
+  "latviaPeriod": "俄罗斯帝国与民族复兴",
+  "date": 1866,
+  "yearRange": [
+    1866,
+    1866
+  ],
+  "when": "1866 年（摄影年代）",
+  "indexPlace": "拉脱维亚 · 克鲁斯特皮尔斯，今叶卡布皮尔斯",
+  "place": "档案题名指克鲁斯特皮尔斯乡，研究将照片定位在当地城堡。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "羊毛外衣、织物腰带、皮靴",
+  "short": "男子穿浅灰长外衣，外层以钩扣在领口及胸前固定，下方散开，内层长衣腰间系织带。",
+  "background": "研究指照相者为米哈伊尔·库斯钦斯基。另有 1872 年图版沿用了这位男子的肖像。",
+  "caveat": "只按黑白照片和论文可观察的部位复原，内层衣服腰带的织法及衣料实际色值未详。",
+  "sources": [
+    [
+      "拉脱维亚大学期刊 · Ieva Pīgozne，图 5，维尔纽斯大学图书馆 VUB F46-777",
+      "https://journal.lu.lv/ae/article/download/404/2342/3150#page=8"
+    ]
+  ],
+  "reference": null
+}

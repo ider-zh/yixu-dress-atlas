@@ -1,0 +1,41 @@
+{
+  "id": "lv-zvejnieki-amber",
+  "title": "兹韦伊涅基 316 号墓的穿孔琥珀坠",
+  "country": "拉脱维亚",
+  "region": "欧洲",
+  "latviaRegion": "维泽梅与北部",
+  "latviaPeriod": "史前聚落与波罗的海早期社群",
+  "date": -4000,
+  "yearRange": [
+    -4100,
+    -3900
+  ],
+  "when": "约公元前 4000 年（双人墓测年）",
+  "indexPlace": "拉脱维亚 · 布尔特涅克斯湖畔，兹韦伊涅基墓地",
+  "place": "墓地位于今拉脱维亚北部布尔特涅克斯湖畔。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件与发掘图"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件与发掘图",
+  "material": "琥珀",
+  "short": "墓中下颌附近有琥珀环。另有至少 110 件琥珀坠从骨盆上方集中延至膝部。",
+  "background": "Lars Larsson 将北侧个体初步判定为约 35 至 40 岁的女性，图 7 记录 316 号墓所见的琥珀器。",
+  "caveat": "图示依考古绘图呈现坠饰形态，颜色和表面质感为示意。坠饰的固定方式、衣料及平日穿法未知，墓中排列不能直接视为日常搭配。",
+  "sources": [
+    [
+      "Archaeologia Baltica · 316–317 号双人墓，图 7",
+      "https://e-journals.ku.lt/journal/AB/article/1092/file/pdf#page=5"
+    ],
+    [
+      "研究结论及墓葬测年",
+      "https://e-journals.ku.lt/journal/AB/article/1092/file/pdf#page=10"
+    ]
+  ],
+  "reference": null
+}
