@@ -2114,3 +2114,26 @@ test("Malaysia combines five periods, seven regions and documented age groups", 
   assert.equal(child.node("#malaysia-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("malaysiaRegion"), false);
 });
+
+test("Kenya retains six timeline stages and combines region and children's detail links", () => {
+  const atlas = load("?view=time&country=肯尼亚");
+  assert.equal(atlas.node("#heading").textContent, "肯尼亚服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 6);
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.kenyaRegion)).size, 6);
+  for (const population of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(population)), population);
+  }
+
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "肯尼亚", kenyaRegion: "西部与维多利亚湖",
+    period: "独立与共和国时期", who: "儿童",
+  }) + "#ke-budalangi-school-child");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#kenya-region").value, "西部与维多利亚湖");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["ke-budalangi-school-child"]);
+  child.evaluate('setCountry("马来西亚")');
+  assert.equal(child.node("#kenya-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("kenyaRegion"), false);
+});

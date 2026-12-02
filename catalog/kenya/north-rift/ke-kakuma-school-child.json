@@ -1,0 +1,46 @@
+{
+  "id": "ke-kakuma-school-child",
+  "title": "卡库马课堂儿童的花纹长衣与浅色头巾",
+  "country": "肯尼亚",
+  "region": "东非",
+  "kenyaRegion": "北部裂谷与图尔卡纳",
+  "kenyaPeriod": "独立与共和国时期",
+  "date": 2010,
+  "yearRange": [
+    2010,
+    2010
+  ],
+  "when": "2010 年 7 月 1 日（摄影日期）",
+  "indexPlace": "肯尼亚 · 图尔卡纳西部，卡库马难民营",
+  "place": "教育报告将照片场景标为肯尼亚卡库马难民营的学校。肯尼亚难民事务部门将卡库马列在图尔卡纳西部。",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代彩色影像"
+  ],
+  "evidence": true,
+  "evidenceType": "当代彩色影像",
+  "material": "彩照所见印花布与浅色包巾",
+  "short": "前景儿童配浅色包巾和红色内巾，衣着可辨红、灰与深色花纹。",
+  "background": "D. Willetts 摄，联合国教科文组织《全民教育全球监测报告》资料照片。",
+  "caveat": "图录仅呈现场的个案，未推断学生原籍、族属和衣服分层。改绘按原照的 CC BY-SA 3.0 IGO 条款发布。",
+  "sources": [
+    [
+      "D. Willetts／联合国教科文组织 · Kakuma 课堂原照",
+      "https://commons.wikimedia.org/wiki/File:(2011_Education_for_All_Global_Monitoring_Report)_-School_children_in_Kakuma_refugee_camp,_Kenya_2.jpg"
+    ],
+    [
+      "肯尼亚难民事务部门 · 地点",
+      "https://refugee.go.ke/locations"
+    ],
+    [
+      "原照与改绘授权 · CC BY-SA 3.0 IGO",
+      "https://creativecommons.org/licenses/by-sa/3.0/igo/"
+    ]
+  ],
+  "reference": "images/ke-kakuma-school-child-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "D. Willetts／联合国教科文组织，2010，CC BY-SA 3.0 IGO。原构图等比转为 WebP。"
+}

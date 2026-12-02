@@ -1,0 +1,42 @@
+{
+  "id": "ke-panga-eggshell",
+  "title": "潘加亚赛迪洞穴的环形鸵鸟蛋壳珠",
+  "country": "肯尼亚",
+  "region": "东非",
+  "kenyaRegion": "印度洋沿海与岛屿",
+  "kenyaPeriod": "早期聚落、考古饰物与牧业传播",
+  "date": -23050,
+  "yearRange": [
+    -24050,
+    -22050
+  ],
+  "when": "距今约 2.5 万年（第 8 层）",
+  "indexPlace": "肯尼亚 · 基利菲一带，潘加亚赛迪洞穴",
+  "place": "样品发掘地为潘加亚赛迪洞穴第 8 层。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "鸵鸟蛋壳",
+  "short": "小珠整体扁圆，中间开孔，外缘保留磨圆与磨损痕迹。",
+  "background": "同一遗址第 8 层出现较多鸵鸟蛋壳珠。图 2g 列有一件珠体的两面视图，可与贝壳饰件比较。",
+  "caveat": "时间取地层的约年。复原仅显示单珠，整串的数量与使用方式未定。",
+  "sources": [
+    [
+      "Shipton 等 · Nature Communications，图 2g",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5943315/#Fig2"
+    ],
+    [
+      "论文图版授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/ke-panga-eggshell-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Shipton 等，2018，图 2g。裁出蛋壳珠两面，由论文 CC BY 4.0 图版转为 WebP。"
+}

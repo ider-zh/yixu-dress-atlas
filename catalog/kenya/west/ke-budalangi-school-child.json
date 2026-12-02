@@ -1,0 +1,42 @@
+{
+  "id": "ke-budalangi-school-child",
+  "title": "布达兰吉学校儿童的蓝衬衣与红色饰边",
+  "country": "肯尼亚",
+  "region": "东非",
+  "kenyaRegion": "西部与维多利亚湖",
+  "kenyaPeriod": "独立与共和国时期",
+  "date": 2009,
+  "yearRange": [
+    2009,
+    2009
+  ],
+  "when": "2009 年 5 月 13 日（摄影日期）",
+  "indexPlace": "肯尼亚 · 布西亚郡，布达兰吉",
+  "place": "摄影资料标注为肯尼亚布达兰吉的学校。",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代彩色影像"
+  ],
+  "evidence": true,
+  "evidenceType": "当代彩色影像",
+  "material": "彩照所见蓝色织物、红色织带或饰边",
+  "short": "前景右侧儿童着蓝上衣，红边修饰衣襟和胸袋一带，下身见较深短裤。",
+  "background": "SuSanA Secretariat 摄。影像记录布达兰吉学校的儿童穿着，光线下可对照不同学生的日常衣装。",
+  "caveat": "复原仅选右前儿童。原照未记姓名、校服制度以及面料成分，细暗处保留为不确定。",
+  "sources": [
+    [
+      "SuSanA Secretariat · Children at Budalangi school",
+      "https://commons.wikimedia.org/wiki/File:Children_at_Budalangi_school_(6394665975).jpg"
+    ],
+    [
+      "原照授权 · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "reference": "images/ke-budalangi-school-child-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "SuSanA Secretariat，2009，CC BY 2.0。原图构图等比转为 WebP。"
+}

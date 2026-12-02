@@ -1,0 +1,40 @@
+{
+  "id": "ke-wamumu-fez",
+  "title": "瓦穆穆学校青少年的无檐帽与有领衬衫",
+  "country": "肯尼亚",
+  "region": "东非",
+  "kenyaRegion": "中部高地与内罗毕",
+  "kenyaPeriod": "殖民地时期与独立运动",
+  "date": 1956,
+  "yearRange": [
+    1956,
+    1956
+  ],
+  "when": "1956 年（照片图注，确切月份有出入）",
+  "indexPlace": "肯尼亚 · 瓦穆穆学校",
+  "place": "档案据称由英方新闻机构在瓦穆穆学校拍摄，该校位于今基里尼亚加郡一带。",
+  "group": [
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见衣料，历史研究称制服为卡其色",
+  "short": "坐姿学生戴深色无檐圆帽，穿浅调短袖有领衬衫，胸前有深调方形细节。",
+  "background": "研究重刊英国国家档案馆 INFO 10/168 所存照片，并论述殖民感化学校配发的帽、衬衣与短裤。图注标 1956 年 3 月，另有研究将开办时间列在该年 6 月。",
+  "caveat": "复原只取桌上可见部分，帽与衬衣明暗以照片为准。学生姓名、确切年龄和照片月份未定。",
+  "sources": [
+    [
+      "《Journal of African Interdisciplinary Studies》 · 英国国家档案馆 INFO 10/168，图 1",
+      "https://cedred.or.ke/jais/images/issues/Volume%201_%20Number%203_%20December%202017%20Journal%20of%20African%20Interdisciplinary%20Studies-min.pdf#page=26"
+    ],
+    [
+      "Gender & History · 瓦穆穆学员及沿革",
+      "https://onlinelibrary.wiley.com/doi/10.1111/1468-0424.12520"
+    ]
+  ],
+  "reference": null
+}
