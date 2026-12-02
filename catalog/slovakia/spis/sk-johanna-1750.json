@@ -1,0 +1,47 @@
+{
+  "id": "sk-johanna-1750",
+  "title": "斯皮什霍尔瓦特家族约翰娜肖像中的浅袖与橙裙",
+  "country": "斯洛伐克",
+  "region": "欧洲",
+  "slovakiaRegion": "斯皮什与沙里什",
+  "slovakiaPeriod": "哈布斯堡时期与民族复兴",
+  "date": 1750,
+  "yearRange": [
+    1740,
+    1760
+  ],
+  "when": "约 1750 年（馆藏估年）",
+  "indexPlace": "斯洛伐克 · 斯皮什，人物与家族收藏背景",
+  "place": "斯特拉日基城堡的肖像展记载霍尔瓦特－斯坦西特家族和画家克拉默的联系。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像",
+  "material": "画中衣料、金色装饰、饰带，实际纤维未详",
+  "short": "画中浅色宽袖在肘侧收束，深边的金色胸衣下接橙红裙装，肩前饰有花状装饰。",
+  "background": "斯洛伐克国家美术馆著录画中人为 Johanna Zuzana Horvath-Stansithová，画家为 Ján Gottlieb Kramer。",
+  "caveat": "地点指家族及肖像收藏关联，人物居住和画作制作的具体地点未推定。颜色依据画面。",
+  "sources": [
+    [
+      "斯洛伐克国家美术馆 · O 4850",
+      "https://www.webumenia.sk/dielo/SVK:SNG.O_4850"
+    ],
+    [
+      "斯特拉日基城堡 · 斯皮什 17–19 世纪肖像展",
+      "https://2011.sng.sk/en/uvod/vysunute-pracoviska/strazky/stale-expozicie/portret-17-19-storocia-na-spisi"
+    ],
+    [
+      "参考图授权 · 公有领域标记 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/sk-johanna-1750-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Ján Gottlieb Kramer《Johanna Zuzana Horvath-Stansithová》，斯洛伐克国家美术馆 O 4850。公有领域，全图缩放转 WebP。"
+}

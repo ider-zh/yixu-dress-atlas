@@ -1,0 +1,37 @@
+{
+  "id": "sk-zavadka-kikla-after1920",
+  "title": "扎瓦德卡幼童的浅色长衣 kikľa",
+  "country": "斯洛伐克",
+  "region": "欧洲",
+  "slovakiaRegion": "中部山区与上赫龙河",
+  "slovakiaPeriod": "捷克斯洛伐克共和国初期",
+  "date": 1925,
+  "yearRange": [
+    1921,
+    1938
+  ],
+  "when": "1920 年后（民族志图注）",
+  "indexPlace": "斯洛伐克 · 扎瓦德卡，上赫龙河谷",
+  "place": "民族志将儿童服装归于上赫龙河畔扎瓦德卡（Závadka nad Hronom）。",
+  "group": [
+    "儿童",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志档案照片",
+  "material": "照片可见的织物长衣，纤维未详",
+  "short": "前景幼童穿浅色宽松长衣，下摆到小腿附近。衣身从领口以下渐宽。",
+  "background": "1954 年发表的民族志研究以照片记录这类儿童长衣，图中名称为 kikľa。",
+  "caveat": "原照只显示可辨轮廓，领部构造、实际颜色、准确年龄与拍摄年份未详。",
+  "sources": [
+    [
+      "斯洛伐克科学院 · Viera Nosáľová，上赫龙河谷服饰研究，图 9",
+      "https://www.sav.sk/journals/uploads/08191616SN_1-2_1954%20B%20%5BPages%2030%20-%2052%5D.pdf#page=24"
+    ]
+  ],
+  "reference": null
+}

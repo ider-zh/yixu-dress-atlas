@@ -1,0 +1,36 @@
+{
+  "id": "sk-nitra-palmette-button",
+  "title": "尼特拉米科夫德沃尔墓地的鎏金铜球形扣",
+  "country": "斯洛伐克",
+  "region": "欧洲",
+  "slovakiaRegion": "尼特拉与西部内陆",
+  "slovakiaPeriod": "大摩拉维亚及其后继社群",
+  "date": 900,
+  "yearRange": [
+    850,
+    999
+  ],
+  "when": "9–10 世纪（馆藏断代）",
+  "indexPlace": "斯洛伐克 · 尼特拉，米科夫德沃尔 14 号墓",
+  "place": "图录记为尼特拉 Mikov dvor 的 14 号墓出土。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古衣饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古衣饰实物",
+  "material": "鎏金青铜",
+  "short": "顶部带圆环，近球形的表面有成组棕榈叶饰。展览图录著录尺寸为 2.7 × 2.5 厘米。",
+  "background": "大摩拉维亚展览图录将 346 号实物列于带浮雕底纹的精英衣饰，照片编为第 302 件。",
+  "caveat": "只复现馆藏外观。材质据目录，原来与何种衣片相配、缝在何处未详。",
+  "sources": [
+    [
+      "捷克科学院考古研究所 · 大摩拉维亚展览图录，第 302 件",
+      "https://www.arub.cz/wp-content/uploads/Great_Moravia_and_the_Beginnings_of_Christianity_kompr.pdf#page=427"
+    ]
+  ],
+  "reference": null
+}

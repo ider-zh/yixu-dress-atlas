@@ -2208,3 +2208,27 @@ test("Latvia exposes all seven periods and preserves its region and youth deep l
   assert.equal(child.node("#latvia-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("latviaRegion"), false);
 });
+
+test("Slovakia exposes seven dress periods and supports regional age filters and deep links", () => {
+  const atlas = load("?view=time&country=斯洛伐克");
+  assert.equal(atlas.node("#heading").textContent, "斯洛伐克服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.slovakiaRegion)).size, 8);
+  for (const role of ["男性", "女性", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+
+  const elder = load("?" + new URLSearchParams({
+    view: "time", country: "斯洛伐克", slovakiaRegion: "利普托夫与北部",
+    period: "捷克斯洛伐克共和国初期", who: "年长者",
+  }) + "#sk-orava-elder-1928");
+  assert.equal(elder.node("#detail").open, true);
+  assert.equal(elder.node("#slovakia-region").value, "利普托夫与北部");
+  assert.deepEqual(Array.from(elder.evaluate("getItems()"), item => item.id), ["sk-orava-elder-1928"]);
+  elder.evaluate('setCountry("拉脱维亚")');
+  assert.equal(elder.node("#slovakia-region-filter").hidden, true);
+  assert.equal(elder.writtenUrl().searchParams.has("slovakiaRegion"), false);
+});

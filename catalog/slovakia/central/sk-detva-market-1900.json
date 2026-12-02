@@ -1,0 +1,43 @@
+{
+  "id": "sk-detva-market-1900",
+  "title": "代特瓦市集照片中的宽帽与肩披",
+  "country": "斯洛伐克",
+  "region": "欧洲",
+  "slovakiaRegion": "中部山区与上赫龙河",
+  "slovakiaPeriod": "哈布斯堡时期与民族复兴",
+  "date": 1900,
+  "yearRange": [
+    1895,
+    1913
+  ],
+  "when": "1895–1913 年（馆藏断代）",
+  "indexPlace": "斯洛伐克 · 代特瓦",
+  "place": "原件标题和馆藏标签关联代特瓦市集。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案摄影明信片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案摄影明信片",
+  "material": "帽与织物外层，纤维未详",
+  "short": "右侧前景戴帽男子的深色衣装与肩侧浅色垂布形成明暗对照。",
+  "background": "Pavol Socháň 的明信片记录了代特瓦乡民的市集活动，背面印有属于斯洛伐克服饰系列的信息。",
+  "caveat": "取画面最右前景男子。黑白照片只支持层次与明暗，长浅色件的具体用法和材质未能确认。",
+  "sources": [
+    [
+      "斯洛伐克国家美术馆 · UP-DK 2664",
+      "https://www.webumenia.sk/dielo/SVK:SNG.UP-DK_2664"
+    ],
+    [
+      "参考图授权 · 公有领域标记 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/sk-detva-market-1900-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Pavol Socháň《代特瓦的聚饮》，斯洛伐克国家美术馆 UP-DK 2664。公有领域，完整明信片缩放转 WebP。"
+}
