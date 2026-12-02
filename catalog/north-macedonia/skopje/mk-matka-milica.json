@@ -1,0 +1,41 @@
+{
+  "id": "mk-matka-milica",
+  "title": "马特卡米莉察像的浅色交结头巾",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼时期",
+  "macedoniaRegion": "斯科普里盆地与黑山",
+  "date": 1496,
+  "yearRange": [
+    1496,
+    1497
+  ],
+  "when": "1496–1497 年（壁画题记）",
+  "indexPlace": "北马其顿 · 马特卡峡谷，壁画所在地",
+  "place": "斯科普里以西马特卡圣母修道院，捐助者壁画。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "奥斯曼早期捐助者壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "奥斯曼早期捐助者壁画",
+  "material": "壁画颜料；实际衣料未确认",
+  "short": "左侧母亲头布前部交叠为近八字，末段垂向肩后。深外衣与较浅的领、袖层对比。",
+  "background": "题记和研究将两名捐助者辨作米莉察和儿子尼古拉。",
+  "caveat": "主图仅示研究照片可辨的衣层。头披侧面与受损处只能按表面所见示意。",
+  "sources": [
+    [
+      "Dimitrova 与 Zorova · 马特卡捐助者壁画，图 11",
+      "https://nisandbyzantium.org.rs/doc/zbornik22/PDF-XXII/12%20Elizabeta%20Dimitrova-22.pdf#page=13"
+    ],
+    [
+      "Tatjana Starodubcev · Zograf 48，图 3、13",
+      "https://doi.org/10.2298/ZOG2448209S"
+    ]
+  ],
+  "reference": null
+}

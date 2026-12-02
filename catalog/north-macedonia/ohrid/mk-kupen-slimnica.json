@@ -1,0 +1,47 @@
+{
+  "id": "mk-kupen-slimnica",
+  "title": "斯利姆尼察库彭像的开臂垂袖和胸前横饰",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼时期",
+  "macedoniaRegion": "奥赫里德、斯特鲁加与普雷斯帕",
+  "date": 1606,
+  "yearRange": [
+    1606,
+    1607
+  ],
+  "when": "1606–1607 年（纪念壁画）；卒年另录",
+  "indexPlace": "北马其顿 · 斯利姆尼察，壁画所在地",
+  "place": "雷森一带斯利姆尼察修道院。纪念比托拉捐助者家庭的儿子库彭。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂纪念壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂纪念壁画",
+  "material": "壁画颜料；实际织物与金属成分未知",
+  "short": "暗红圆帽、红褐外袍和浅色横饰在胸前叠置。长垂袖与灰蓝内层衣袖可辨。",
+  "background": "根据壁画题记，纪念画晚于库彭 1598–1599 年间去世的时间。",
+  "caveat": "按壁画年代索引。复原仅示正面及可辨垂袖位置，留存色与原衣面料、精确岁数未详。",
+  "sources": [
+    [
+      "Tatjana Starodubcev · Zograf 48，图 3、13",
+      "https://doi.org/10.2298/ZOG2448209S"
+    ],
+    [
+      "图像档案 · 斯利姆尼察修道院纪念壁画",
+      "https://commons.wikimedia.org/wiki/File:Slimnica_Monastery_Kupen%E2%80%99s_commemorative_portrait.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-kupen-slimnica-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "斯利姆尼察修道院纪念壁画 · 公共领域 · 缩放、转码"
+}
