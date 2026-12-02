@@ -1,0 +1,44 @@
+{
+  "id": "dz-hoggar-chief",
+  "title": "阿哈加尔图阿雷格首领穆萨的深色覆面头布与宽裤",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "阿哈加尔、塔西利与撒哈拉南部",
+  "algeriaPeriod": "法国征服与殖民统治",
+  "date": 1910,
+  "yearRange": [
+    1910,
+    1910
+  ],
+  "when": "1910 年（刊图所记事件）",
+  "indexPlace": "阿尔及利亚 · 阿哈加尔（人物所属），巴黎（刊图所绘）",
+  "place": "穆萨·阿格·阿马斯坦隶属阿哈加尔图阿雷格，刊图描绘他到达巴黎的场景。",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史彩色刊图",
+  "material": "纸上印色；所画服装纤维与染料未详",
+  "tags": [
+    "历史彩色刊图"
+  ],
+  "short": "前方人物以深色长头布包头覆口，肩侧叠有浅布，腿部可见蓬起的白色宽裤。",
+  "background": "同时代法国刊物刊图把到达巴黎的领队指为阿哈加尔首领穆萨·阿格·阿马斯坦。",
+  "caveat": "按图上最前的人物复原。衣料深色显示的是刊印色，染料、衣物连接方式和图工对色彩的调整未详。",
+  "sources": [
+    [
+      "维基共享资源 · 1910 年穆萨抵达巴黎的历史刊图",
+      "https://commons.wikimedia.org/wiki/File:MousaAgAmastane-Paris.jpg"
+    ],
+    [
+      "参考图权利标记 · Public Domain Mark 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/dz-hoggar-chief-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1910 年法国刊物图页，作者未署名，维基共享资源标注公有领域。保留刊图画框，缩放后转为 WebP。"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dz-djemila-hunter",
+  "title": "杰米拉狩猎马赛克中骑手的短束衣与披风",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "君士坦丁与东北部",
+  "algeriaPeriod": "努米底亚王国与古典时代",
+  "date": 350,
+  "yearRange": [
+    301,
+    400
+  ],
+  "when": "公元 4 世纪（论文断代）",
+  "indexPlace": "阿尔及利亚 · 杰米拉，古库伊库尔",
+  "place": "出自古库伊库尔罗马住宅，今属阿尔及利亚塞提夫省杰米拉一带。论文推测陈设空间或为宴餐厅。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "建筑马赛克",
+  "material": "马赛克镶嵌块；所示织物成分不明",
+  "tags": [
+    "建筑马赛克"
+  ],
+  "short": "图上部居中的骑手穿短束衣，臂后飞扬的披风与上衣轮廓分开。",
+  "background": "Anna Mech 的研究将图 7 断在公元 4 世纪，并讨论狩猎装束在罗马北非庄园画面中如何表示地位。",
+  "caveat": "依据色块和轮廓复原站立状态。肩部扣法和服饰背面未详；镶嵌图样也经过构图处理。",
+  "sources": [
+    [
+      "Anna Mech · 《罗马非洲马赛克中的社会关系》，图 7",
+      "https://bibliotekanauki.pl/articles/16225730.pdf#page=13"
+    ],
+    [
+      "联合国教科文组织 · 杰米拉",
+      "https://whc.unesco.org/en/list/191/"
+    ]
+  ],
+  "reference": null
+}

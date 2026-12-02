@@ -1,0 +1,37 @@
+{
+  "id": "dz-cherchell-juba-ribbon",
+  "title": "舍尔谢勒朱巴二世头像上的细带",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "阿尔及尔与中部沿海",
+  "algeriaPeriod": "努米底亚王国与古典时代",
+  "date": 1,
+  "yearRange": [
+    -15,
+    15
+  ],
+  "when": "约公元前 15 年至公元 15 年（馆藏不同断代意见）",
+  "indexPlace": "阿尔及利亚 · 舍尔谢勒",
+  "place": "卢浮宫档案列为舍尔谢勒制作并在当地发现，古城名为凯撒里亚（Caesarea Mauretaniae）。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "馆藏雕像残件",
+  "material": "雕像为大理石；发间细带原材未详",
+  "tags": [
+    "馆藏雕像残件"
+  ],
+  "short": "短卷发沿发际排列，额上有一条窄带绕过头部。残件仅能确认头部细节。",
+  "background": "卢浮宫藏 MND 261、Ma 3182，将人物认作毛里塔尼亚国王朱巴二世，并在服饰栏登记带饰。",
+  "caveat": "年代为馆藏断代范围。图中细带的浅色为示意；领缘、系带结与整套衣服均缺实物依据。",
+  "sources": [
+    [
+      "卢浮宫 · 朱巴二世头像 MND 261 / Ma 3182",
+      "https://collections.louvre.fr/ark:/53355/cl010276929"
+    ]
+  ],
+  "reference": null
+}

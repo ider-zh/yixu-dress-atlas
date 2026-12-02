@@ -1,0 +1,40 @@
+{
+  "id": "dz-qalaa-earrings",
+  "title": "贝尼哈马德堡的圆环镂丝银坠",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "迈西拉与中部高原",
+  "algeriaPeriod": "早期伊斯兰王朝与马格里布诸国",
+  "date": 1250,
+  "yearRange": [
+    1201,
+    1300
+  ],
+  "when": "约公元 13 世纪（据发掘组合推定）",
+  "indexPlace": "阿尔及利亚 · 迈西拉，贝尼哈马德堡",
+  "place": "1967 年出土于贝尼哈马德堡清真寺礼拜大厅西侧，今属迈西拉省，现藏塞提夫国立博物馆。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "出土饰件",
+  "material": "雕饰银；中空圆珠，两半焊合",
+  "tags": [
+    "出土饰件"
+  ],
+  "short": "弯曲银丝形成圆环，整件直径约 3 厘米，两端有小扣眼，可穿系线。环中套中空圆珠，珠面以隆起环线分隔细小的镂丝圈纹。",
+  "background": "塞提夫国立博物馆馆号 bjx.08、bjx.09。目录结合伴出钱币和一枚铭文饰件将它们倾向定在 13 世纪，保留较早的哈马德归属说。",
+  "caveat": "环端可另系在头巾耳侧，馆方也将其列为耳饰。复原采用头巾悬系的可能方式，复原图中的比例为示意。佩戴者年龄、性别和配布均无定论。",
+  "sources": [
+    [
+      "Museum With No Frontiers／塞提夫国立博物馆 · 银耳饰 bjx.08、bjx.09",
+      "https://islamicart.museumwnf.org/database_item.php?id=object%3BISL%3Bdz%3BMus01%3B43%3Bfr"
+    ],
+    [
+      "联合国教科文组织 · 贝尼哈马德堡",
+      "https://whc.unesco.org/en/list/102/"
+    ]
+  ],
+  "reference": null
+}

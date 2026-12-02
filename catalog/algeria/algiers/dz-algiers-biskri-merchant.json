@@ -1,0 +1,47 @@
+{
+  "id": "dz-algiers-biskri-merchant",
+  "title": "阿尔及尔图版中比斯克里商人的宽帽与束膝裤",
+  "country": "阿尔及利亚",
+  "region": "北非",
+  "algeriaRegion": "阿尔及尔与中部沿海",
+  "algeriaPeriod": "法国征服与殖民统治",
+  "date": 1846,
+  "yearRange": [
+    1846,
+    1846
+  ],
+  "when": "1846 年（刊本年份）",
+  "indexPlace": "阿尔及利亚 · 阿尔及尔",
+  "place": "历史刊图的总标题将场景置于阿尔及尔。人物标签中的 Biskri 来自历史图注。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史彩色刊图",
+  "material": "油墨与纸；所描绘衣料成分未详",
+  "tags": [
+    "历史彩色刊图"
+  ],
+  "short": "最右男子戴宽圆帽，帽下有紫调头巾，紫红上衣由带子在躯干束合，绿色膝裤下接浅色绑腿般的轮廓。",
+  "background": "Casimir Henricy 的 1846 年图集把阿尔及尔数类商人画在同一图版。此条按右侧人物编目。",
+  "caveat": "颜色取自彩色刊图，画家整理可能改变色泽和轮廓。详细绑扎、帽料及人物身份未获交叉证实。",
+  "sources": [
+    [
+      "法国国家图书馆 Gallica · 《Les mœurs et costumes》，阿尔及尔居民图板",
+      "https://gallica.bnf.fr/ark:/12148/bpt6k6546683q/f22.item"
+    ],
+    [
+      "维基共享资源 · Residents of Algiers 图板",
+      "https://commons.wikimedia.org/wiki/File:Les_moeurs_et_costumes_Habitans_Alger.jpg"
+    ],
+    [
+      "参考图权利标记 · Public Domain Mark 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/dz-algiers-biskri-merchant-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Henricy 1846 年彩色图板，Gallica 数字化，维基共享资源标注公有领域。保留整版人物位置并转为 WebP。"
+}
