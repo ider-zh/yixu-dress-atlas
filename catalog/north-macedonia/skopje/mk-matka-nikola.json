@@ -1,0 +1,40 @@
+{
+  "id": "mk-matka-nikola",
+  "title": "马特卡尼古拉像的红色衣身与前襟",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼时期",
+  "macedoniaRegion": "斯科普里盆地与黑山",
+  "date": 1496,
+  "yearRange": [
+    1496,
+    1497
+  ],
+  "when": "1496–1497 年（壁画题记）",
+  "indexPlace": "北马其顿 · 马特卡峡谷，壁画所在地",
+  "place": "斯科普里以西马特卡圣母修道院，捐助者壁画。",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "奥斯曼早期捐助者壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "奥斯曼早期捐助者壁画",
+  "material": "壁画颜料；实际衣料未确认",
+  "short": "右侧人物裸头，红衣有深色前开线和腰层。研究另辨出垂袖、宽带及一列饰边。",
+  "background": "题记和研究将两名捐助者辨作米莉察和儿子尼古拉。",
+  "caveat": "主图仅示研究照片可辨的衣层。主图只呈躯干的前襟关系，不给出完整袖形、人物年龄或衣料。",
+  "sources": [
+    [
+      "Dimitrova 与 Zorova · 马特卡捐助者壁画，图 11",
+      "https://nisandbyzantium.org.rs/doc/zbornik22/PDF-XXII/12%20Elizabeta%20Dimitrova-22.pdf#page=13"
+    ],
+    [
+      "Tatjana Starodubcev · Zograf 48，图 3、13",
+      "https://doi.org/10.2298/ZOG2448209S"
+    ]
+  ],
+  "reference": null
+}

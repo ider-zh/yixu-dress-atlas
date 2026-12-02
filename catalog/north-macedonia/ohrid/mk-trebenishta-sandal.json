@@ -1,0 +1,36 @@
+{
+  "id": "mk-trebenishta-sandal",
+  "title": "特雷贝尼什塔 7 号墓的凉鞋形葬片",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "史前、铁器时代与古代诸国",
+  "macedoniaRegion": "奥赫里德、斯特鲁加与普雷斯帕",
+  "date": -513,
+  "yearRange": [
+    -525,
+    -500
+  ],
+  "when": "约公元前 6 世纪末",
+  "indexPlace": "北马其顿 · 特雷贝尼什塔墓地，出土地",
+  "place": "特雷贝尼什塔墓地，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土服饰证据"
+  ],
+  "evidence": true,
+  "evidenceType": "出土服饰证据",
+  "material": "薄金属片，馆藏说明对底材用词有别",
+  "short": "薄片采用鞋底外轮廓，边缘和表面留细纹。",
+  "background": "索菲亚国家考古学院博物馆的图录将其连到第 7 号墓，并释为葬仪鞋形饰片。",
+  "caveat": "展示物是葬片。馆方资料对银与镀金、金箔的表述有别，主图只示形态。",
+  "sources": [
+    [
+      "保加利亚国家考古研究所及博物馆 · 特雷贝尼什塔馆藏",
+      "https://naim.bg/en/content/exhibits/17/"
+    ]
+  ],
+  "reference": null
+}

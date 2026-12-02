@@ -1,0 +1,36 @@
+{
+  "id": "mk-stobi-cameo-earrings",
+  "title": "斯托比 1009 号墓的金框浮雕耳饰",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "罗马时期与晚期古代",
+  "macedoniaRegion": "瓦尔达尔中游与蒂克韦什",
+  "date": 187,
+  "yearRange": [
+    175,
+    199
+  ],
+  "when": "公元 2 世纪末",
+  "indexPlace": "北马其顿 · 斯托比西墓地，出土地",
+  "place": "斯托比西墓地，出土地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土服饰证据"
+  ],
+  "evidence": true,
+  "evidenceType": "出土服饰证据",
+  "material": "金、浅深两色的半宝石浮雕",
+  "short": "椭圆镶件有女性头像浮雕，外沿为金编边；背后有 S 形金丝。",
+  "background": "论文将这类耳饰与 1009 号火葬墓伴随的女性服饰附件联系。火葬遗骸不足以估计年龄。",
+  "caveat": "主图仅示两件耳饰。另有琥珀坠件属于不同附件，不能用来补全整套衣服。",
+  "sources": [
+    [
+      "Dimitar Nikolovski · 斯托比墓地晚 2 世纪女性饰件",
+      "https://www.academia.edu/97795314/Roman_Jewelry_in_Funerary_Context_Female_Adornment_in_Late_2nd_Century_Stobi"
+    ]
+  ],
+  "reference": null
+}

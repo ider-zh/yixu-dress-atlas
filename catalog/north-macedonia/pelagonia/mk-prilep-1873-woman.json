@@ -1,0 +1,47 @@
+{
+  "id": "mk-prilep-1873-woman",
+  "title": "1873 年图版的普里莱普女子罩衣与浅帽",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼时期",
+  "macedoniaRegion": "佩拉戈尼亚与克鲁舍沃",
+  "date": 1873,
+  "yearRange": [
+    1873,
+    1873
+  ],
+  "when": "1873 年展览图录",
+  "indexPlace": "北马其顿 · 普里莱普，服饰题名",
+  "place": "为维也纳博览会所摄服饰图版。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "服饰博览会历史摆拍"
+  ],
+  "evidence": true,
+  "evidenceType": "服饰博览会历史摆拍",
+  "material": "图录说明厚白羊毛及多色绣饰",
+  "short": "照片中间女子头戴浅帽，肩胸轮廓有较暗的长垂带或穗；图录另载袖、胸、下摆的绣带。",
+  "background": "Pascal Sébah 图版 XXII 的第 3 人按当年出版文字称普里莱普的保加利亚女子。",
+  "caveat": "主图按照片灰阶，白羊毛和深红、白、黑、黄绣线来自出版说明。原始题记用于定位历史证据。",
+  "sources": [
+    [
+      "1873 年原刊图版 XXII",
+      "https://upload.wikimedia.org/wikipedia/commons/1/16/Lescostumespopul00osma.pdf#page=141"
+    ],
+    [
+      "图像档案 · Pascal Sébah／美国国会图书馆",
+      "https://www.loc.gov/pictures/item/2004666988/"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-prilep-1873-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Pascal Sébah／美国国会图书馆 · 公共领域 · 缩放、转码"
+}

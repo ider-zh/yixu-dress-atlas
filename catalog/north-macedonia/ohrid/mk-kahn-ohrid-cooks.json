@@ -1,0 +1,43 @@
+{
+  "id": "mk-kahn-ohrid-cooks",
+  "title": "1913 年奥赫里德至斯特鲁加途中劳作妇女的浅披头",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "巴尔干战争、南斯拉夫王国与二战",
+  "macedoniaRegion": "奥赫里德、斯特鲁加与普雷斯帕",
+  "date": 1913,
+  "yearRange": [
+    1913,
+    1913
+  ],
+  "when": "1913 年 5 月",
+  "indexPlace": "北马其顿 · 奥赫里德至斯特鲁加之间，摄制地",
+  "place": "摄于奥赫里德至斯特鲁加路间，阿尔贝·卡恩档案 A 2127。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色玻璃正片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色玻璃正片",
+  "material": "Autochrome 影像可见配色；纤维未知",
+  "short": "坐姿妇女浅色头肩布引出深衣身，手臂浅袖露在外。",
+  "background": "馆方把照片释为当地妇女准备早饭。取左部可见的人物衣层。",
+  "caveat": "主图只示常用活动姿态下的外观。图像色块与实际布料颜色可能有差异。",
+  "sources": [
+    [
+      "阿尔贝·卡恩博物馆 · A 2 127",
+      "https://opendata.hauts-de-seine.fr/api/explore/v2.1/catalog/datasets/archives-de-la-planete/records?where=identifiant_fakir%3D%27IF39691%27&limit=1"
+    ],
+    [
+      "参考图版权标识 · CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/mk-kahn-ohrid-cooks-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Auguste Léon／Musée départemental Albert-Kahn A 2 127 · CC0 · 缩放、转码"
+}

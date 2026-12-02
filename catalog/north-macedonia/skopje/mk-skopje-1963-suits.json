@@ -1,0 +1,43 @@
+{
+  "id": "mk-skopje-1963-suits",
+  "title": "斯科普里接待记录中成年男子的领口与翻襟",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "社会主义南斯拉夫时期",
+  "macedoniaRegion": "斯科普里盆地与黑山",
+  "date": 1963,
+  "yearRange": [
+    1963,
+    1963
+  ],
+  "when": "1963 年 8 月 14 日",
+  "indexPlace": "北马其顿 · 斯科普里，摄制地",
+  "place": "国家档案馆 1963 年斯科普里地震相关照片。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "活动纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "活动纪实照片",
+  "material": "灰阶照片，织物未详",
+  "short": "桌边成年男子外衣的翻领、衬衣领口与肩线形成明暗对照。",
+  "background": "档案记录市政代表与红十字会来访代表会面。",
+  "caveat": "主图仅取背景中较清楚的两种上衣轮廓。具体纤维与正面被遮处未录。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未署名／北马其顿国家档案馆",
+      "https://commons.wikimedia.org/wiki/File:Blagoj_Popov_i_Valdamor_Reriut.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-skopje-1963-suits-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未署名／北马其顿国家档案馆 · 公共领域 · 缩放、转码"
+}

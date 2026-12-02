@@ -1,0 +1,47 @@
+{
+  "id": "mk-prilep-girls-1920s",
+  "title": "普里莱普两名女孩的前围与长衫",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "巴尔干战争、南斯拉夫王国与二战",
+  "macedoniaRegion": "佩拉戈尼亚与克鲁舍沃",
+  "date": 1924,
+  "yearRange": [
+    1920,
+    1929
+  ],
+  "when": "1920 年代（底本目录）",
+  "indexPlace": "北马其顿 · 普里莱普，摄制关联地",
+  "place": "普里莱普儿童合影，原档案网站描述为 1920 年代。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "儿童历史肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "儿童历史肖像",
+  "material": "历史影像；未核实织物纤维",
+  "short": "两名女孩并排，一人的前围浅，另一人的深前围可见环纹。穿着层次与下摆在画面可辨。",
+  "background": "维基共享资源的文件名含 1916；原档案目录使用这一数字作图像文件号。",
+  "caveat": "断代按档案文字，岁数未知。黑白照片只能推读装束形状和图案对比。",
+  "sources": [
+    [
+      "Lost Bulgaria · 原档描述为 1920 年代",
+      "https://www.lostbulgaria.com/?p=1989"
+    ],
+    [
+      "图像档案 · 摄影者未署名／Lost Bulgaria",
+      "https://commons.wikimedia.org/wiki/File:Devoj%C4%8Dinja_od_Prilep_-_1916.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-prilep-girls-1920s-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未署名／Lost Bulgaria · 公共领域 · 缩放、转码"
+}

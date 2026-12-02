@@ -1,0 +1,43 @@
+{
+  "id": "mk-drachevo-woman",
+  "title": "德拉切沃合影中的女子几何纹前围",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "巴尔干战争、南斯拉夫王国与二战",
+  "macedoniaRegion": "斯科普里盆地与黑山",
+  "date": 1934,
+  "yearRange": [
+    1930,
+    1939
+  ],
+  "when": "1930 年代",
+  "indexPlace": "北马其顿 · 斯科普里德拉切沃，衣装归属",
+  "place": "国家档案馆德拉切沃服饰合影。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案历史照片",
+  "material": "历史影像；未核实织物纤维",
+  "short": "两侧女性的几何纹前围在腰至膝处对比度强，浅袖外露。",
+  "background": "这张群像还包括中央穿浅衫、深裤的成年男性。",
+  "caveat": "主图仅取女性示例；前围颜色、织法和精确村服分支未录。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未署名／北马其顿国家档案馆",
+      "https://commons.wikimedia.org/wiki/File:Narodna_nosija%2C_Drachevo%2C_1930ti.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-drachevo-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未署名／北马其顿国家档案馆 · 公共领域 · 缩放、转码"
+}

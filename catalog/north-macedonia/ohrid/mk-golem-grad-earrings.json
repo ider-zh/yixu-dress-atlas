@@ -1,0 +1,36 @@
+{
+  "id": "mk-golem-grad-earrings",
+  "title": "普雷斯帕湖戈莱姆格拉德四珠耳饰",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "中世纪早期与奥赫里德中心",
+  "macedoniaRegion": "奥赫里德、斯特鲁加与普雷斯帕",
+  "date": 949,
+  "yearRange": [
+    900,
+    999
+  ],
+  "when": "约 10 世纪（类型比较）",
+  "indexPlace": "北马其顿 · 普雷斯帕湖戈莱姆格拉德岛，斯滕耶一带，出土地",
+  "place": "普雷斯帕湖戈莱姆格拉德岛，斯滕耶一带，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土服饰证据"
+  ],
+  "evidence": true,
+  "evidenceType": "出土服饰证据",
+  "material": "银片制空心珠",
+  "short": "一枚耳饰可见四颗空心立珠，下珠较大，见颗粒纹和钩环。",
+  "background": "Ungerman 记录第 64 号墓两件饰物，并引述 Maneva 对本地类型与 10 世纪的联系。",
+  "caveat": "主图只呈研究图版所示的一枚。断代以类型比较为主，个人年龄和性别未详。",
+  "sources": [
+    [
+      "捷克科学院考古研究所 · Šimon Ungerman，图 61.1",
+      "https://www.arub.cz/wp-content/uploads/spisy_arub_69.pdf#page=112"
+    ]
+  ],
+  "reference": null
+}

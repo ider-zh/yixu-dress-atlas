@@ -1,0 +1,40 @@
+{
+  "id": "mk-ulanci-stele-tunic",
+  "title": "乌兰齐墓石刻像中的束腰衣与斜带",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "史前、铁器时代与古代诸国",
+  "macedoniaRegion": "瓦尔达尔中游与蒂克韦什",
+  "date": -3050,
+  "yearRange": [
+    -3400,
+    -2700
+  ],
+  "when": "约公元前 4 千纪末至 3 千纪初（刻造估计）",
+  "indexPlace": "北马其顿 · 格拉茨科乌兰齐迪莫夫墓地，出土地",
+  "place": "格拉茨科乌兰齐迪莫夫墓地，出土地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土服饰证据"
+  ],
+  "evidence": true,
+  "evidenceType": "出土服饰证据",
+  "material": "衣料未详；证据为刻石",
+  "short": "竖长衣身有腰间带线、弧线下缘及斜过胸部的细带。",
+  "background": "刻造日期有争议。研究将其刻造推至铜石并用时代末至青铜时代早期；青铜时代晚期 32 号墓再用作侧壁。",
+  "caveat": "主图以素衣展示考古馆所释形状。衣料、原色与斜带用途欠据。",
+  "sources": [
+    [
+      "Z. Videski · 迪莫夫墓地石刻图 3",
+      "https://amm.org.mk/wp-content/uploads/stela_dimov_grob.pdf#page=8"
+    ],
+    [
+      "北马其顿考古博物馆 · 乌兰齐墓石",
+      "https://amm.org.mk/en/grave-stele-necropolis-dimov-grob/"
+    ]
+  ],
+  "reference": null
+}

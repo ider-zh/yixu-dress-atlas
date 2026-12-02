@@ -1,0 +1,42 @@
+{
+  "id": "mk-skopje-child-fur",
+  "title": "斯科普里旧市集馆藏儿童皮毛短背心",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "社会主义南斯拉夫时期",
+  "macedoniaRegion": "斯科普里盆地与黑山",
+  "date": 1950,
+  "yearRange": [
+    1900,
+    1999
+  ],
+  "when": "20 世纪（馆藏断代）",
+  "indexPlace": "北马其顿 · 斯科普里旧市集，馆藏地",
+  "place": "斯科普里旧市集博物馆，衣装制地未录。",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏儿童外衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏儿童外衣",
+  "material": "浅色皮毛、彩色边饰与深穗",
+  "short": "短背心开襟，颜色较暗的流苏与环边细色带可见。",
+  "background": "馆藏摄影识作儿童短皮毛衣。",
+  "caveat": "照片摄于 2025 年；原件宽断代跨多个时期，按区间中段归档。不能推定乡村来源或儿童性别。",
+  "sources": [
+    [
+      "图像档案 · Orce Wiki／斯科普里旧市集博物馆",
+      "https://commons.wikimedia.org/wiki/File:Children%27s_fur_garment_-_Macedonian_national_costume.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/mk-skopje-child-fur-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Orce Wiki／斯科普里旧市集博物馆 · CC BY-SA 4.0 · 缩放、转码"
+}

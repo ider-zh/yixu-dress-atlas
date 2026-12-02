@@ -1,0 +1,41 @@
+{
+  "id": "mk-radovis-yoruk-gomlek",
+  "title": "拉多维什一带尤鲁克新娘的双竖绣带 gomlek",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼末期与地方变迁",
+  "macedoniaRegion": "斯特鲁米察与东南谷地",
+  "date": 1895,
+  "yearRange": [
+    1880,
+    1910
+  ],
+  "when": "19 世纪末至 20 世纪初（馆藏断代）",
+  "indexPlace": "北马其顿 · 拉多维什一带，服饰归属",
+  "place": "北马其顿共和国博物馆藏，拉多维什一带，服饰归属。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰实物",
+  "material": "白底织物及多色绣线",
+  "short": "白长衫下半部可辨两道绣带，两条竖向纹带在下摆上方终止。",
+  "background": "馆藏 13868 号。馆方将其连到拉多维什一带尤鲁克婚礼穿着。",
+  "caveat": "只展示该件白衫；袖料、隐蔽衣层和礼服穿用顺序按档案可见度处理。",
+  "sources": [
+    [
+      "北马其顿共和国博物馆 · Museum With No Frontiers 馆藏图录",
+      "https://sharinghistory.museumwnf.org/database_item.php?id=object%3BAWE%3Bmc%3B19%3Ben"
+    ],
+    [
+      "北马其顿共和国博物馆 · 民族志收藏",
+      "https://museum.org.mk/page/etnologija"
+    ]
+  ],
+  "reference": null
+}

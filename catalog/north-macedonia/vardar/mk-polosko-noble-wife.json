@@ -1,0 +1,47 @@
+{
+  "id": "mk-polosko-noble-wife",
+  "title": "波洛什科捐助者配偶像的窄袖带纹衣",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "中世纪诸政权与奥赫里德教区",
+  "macedoniaRegion": "瓦尔达尔中游与蒂克韦什",
+  "date": 1344,
+  "yearRange": [
+    1343,
+    1345
+  ],
+  "when": "1343–1345 年（壁画断代）",
+  "indexPlace": "北马其顿 · 卡瓦达尔齐一带波洛什科，壁画所在地",
+  "place": "波洛什科圣乔治教堂捐助者图像。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "捐助者壁画中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "捐助者壁画中的服饰",
+  "material": "颜料图像；衣料依据研究辨读",
+  "short": "女性衣袖较合体，前身层次较收；研究在浅内衫上辨出有环线的小花纹。",
+  "background": "同一捐助者组像有成人和较小人物，画面保存状况限制细节辨认。",
+  "caveat": "主图示壁画可确认的轮廓，隐蔽处和布料实际色彩无法核验。",
+  "sources": [
+    [
+      "Elizabeta Dimitrova · 波洛什科圣乔治教堂世俗人物服饰",
+      "https://www.ubnt.ni.ac.rs/legacy/images/pdf/nisivizantija/Nis%20i%20Vizantija%20-%2016_2017/013%20Elizabeta%20Dimitrova-16.pdf#page=7"
+    ],
+    [
+      "图像档案 · 波洛什科圣乔治教堂壁画",
+      "https://commons.wikimedia.org/wiki/File:IvaDragushin.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-polosko-noble-wife-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "波洛什科圣乔治教堂壁画 · 公共领域 · 缩放、转码"
+}

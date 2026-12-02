@@ -1,0 +1,36 @@
+{
+  "id": "mk-radolista-bracelet",
+  "title": "拉多利什塔青铜镯的搭接端与冲点纹",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "史前、铁器时代与古代诸国",
+  "macedoniaRegion": "奥赫里德、斯特鲁加与普雷斯帕",
+  "date": -601,
+  "yearRange": [
+    -700,
+    -501
+  ],
+  "when": "公元前 7–6 世纪（墓地断代）",
+  "indexPlace": "北马其顿 · 斯特鲁加拉多利什塔，出土地",
+  "place": "斯特鲁加拉多利什塔，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土服饰证据"
+  ],
+  "evidence": true,
+  "evidenceType": "出土服饰证据",
+  "material": "青铜",
+  "short": "镯体环形，端部搭接，有局部冲圈和细刻痕。",
+  "background": "Kuzman 报告的图版 I 将多件同地青铜镯分别绘出，主图对应左上图。",
+  "caveat": "主图示单件开口镯，个人身份、衣袖及实际佩戴方式未详。",
+  "sources": [
+    [
+      "Pasko Kuzman · 拉多利什塔考古报告，图版 I",
+      "https://www.paskokuzman.com/publications/prilog-radolishta-struga/"
+    ]
+  ],
+  "reference": null
+}

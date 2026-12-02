@@ -1,0 +1,41 @@
+{
+  "id": "mk-stobi-young-woman",
+  "title": "斯托比年轻女子像的肩扣与斜搭披层",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "罗马时期与晚期古代",
+  "macedoniaRegion": "瓦尔达尔中游与蒂克韦什",
+  "date": 200,
+  "yearRange": [
+    175,
+    225
+  ],
+  "when": "公元 2 世纪末至 3 世纪初",
+  "indexPlace": "北马其顿 · 斯托比，出土地",
+  "place": "斯托比伊西斯神庙出土的女性石像。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "罗马人物雕像中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "罗马人物雕像中的服饰",
+  "material": "大理石，原衣料已不存",
+  "short": "右肩见圆扣；披层由右腋斜过前胸、绕至左前臂，端部有下垂边。",
+  "background": "报告将其辨作独立年轻女性肖像，具体人名和身份未确定。",
+  "caveat": "主图取石刻可读的肩扣、内长衣和披层，用素色织物示褶。原衣用料、原色和全套配饰未确认。",
+  "sources": [
+    [
+      "Silvana Blaževska · 伊西斯神庙的两尊大理石像",
+      "https://www.academia.edu/88161573/Bla%C5%BEevska_Two_Marble_Statues_from_the_Temple_of_Isis_at_Stobi"
+    ],
+    [
+      "斯托比项目 · 正面与背面图 8",
+      "https://www.academia.edu/figures/6024353/figure-8-portrait-statue-of-young-woman-front-and-back-view"
+    ]
+  ],
+  "reference": null
+}

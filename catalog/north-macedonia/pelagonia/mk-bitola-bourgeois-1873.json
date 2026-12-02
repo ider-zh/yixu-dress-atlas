@@ -1,0 +1,47 @@
+{
+  "id": "mk-bitola-bourgeois-1873",
+  "title": "1873 年图版比托拉市民的条纹长罩衣",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼时期",
+  "macedoniaRegion": "佩拉戈尼亚与克鲁舍沃",
+  "date": 1873,
+  "yearRange": [
+    1873,
+    1873
+  ],
+  "when": "1873 年展览图录",
+  "indexPlace": "北马其顿 · 比托拉（莫纳斯提尔），人物标注",
+  "place": "图集以维也纳博览会为背景，照片中有按比托拉市民衣装着装的人物。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "服饰博览会历史摆拍"
+  ],
+  "evidence": true,
+  "evidenceType": "服饰博览会历史摆拍",
+  "material": "历史影像；未核实织物纤维",
+  "short": "中央男子的短帽较暗；条纹长衣外层持续到腿侧，前幅敞开。",
+  "background": "Pascal Sébah 图版 XXI 第 3 人题为 Bourgeois de Monastir，今比托拉。",
+  "caveat": "主图取照片中央人物；这是一套展览服饰摆拍，照片不提供具体衣色。",
+  "sources": [
+    [
+      "美国国会图书馆 · 1873 年服饰图版 XXI",
+      "https://www.loc.gov/item/2004666987/"
+    ],
+    [
+      "图像档案 · Pascal Sébah／美国国会图书馆",
+      "https://commons.wikimedia.org/wiki/File:Models_wearing_traditional_clothing_from_the_province_of_Selanik._1873._cph.3g11737.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-bitola-bourgeois-1873-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Pascal Sébah／美国国会图书馆 · 公共领域 · 缩放、转码"
+}

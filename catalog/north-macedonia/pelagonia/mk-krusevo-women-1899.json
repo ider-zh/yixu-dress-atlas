@@ -1,0 +1,43 @@
+{
+  "id": "mk-krusevo-women-1899",
+  "title": "克鲁舍沃妇女的包头、窄背心与垂穗前围",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "奥斯曼末期与地方变迁",
+  "macedoniaRegion": "佩拉戈尼亚与克鲁舍沃",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "1899 年刊载",
+  "indexPlace": "北马其顿 · 克鲁舍沃，影像题记",
+  "place": "《Nova Iskra》刊载照片，标为克鲁舍沃乡村妇女。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史民族志照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史民族志照片",
+  "material": "历史影像；未核实织物纤维",
+  "short": "浅色下摆围着深色有纹前围，部分前围下缘带穗。头布与短背心层次可见。",
+  "background": "多人合影提供同一地区衣层变化的样本。",
+  "caveat": "仅按照片可读明暗和件数示意。个别穿者的社群、纤维与服装用途未载。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未署名／Nova Iskra",
+      "https://commons.wikimedia.org/wiki/File:Seljanke_iz_Kruseva.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-krusevo-women-1899-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未署名／Nova Iskra · 公共领域 · 缩放、转码"
+}

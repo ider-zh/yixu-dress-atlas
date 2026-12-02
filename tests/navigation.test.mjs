@@ -2536,3 +2536,28 @@ test("Bosnia and Herzegovina combines nine periods, regional and age filters, an
   assert.equal(filtered.node("#bosnia-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("bosniaRegion"), false);
 });
+
+test("North Macedonia combines nine periods, regional and age filters, and linked evidence", () => {
+  const atlas = load("?view=time&country=北马其顿");
+  assert.equal(atlas.node("#heading").textContent, "北马其顿服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 9);
+  assert(stages.every(stage => !stage.disabled));
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.macedoniaRegion)).size, 9);
+  for (const group of ["男性", "女性", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const filtered = load("?" + new URLSearchParams({
+    view: "time", country: "北马其顿", macedoniaRegion: "斯特鲁米察与东南谷地",
+    period: "独立与当代", who: "儿童",
+  }) + "#mk-radovis-yoruk-girl");
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#macedonia-region").value, "斯特鲁米察与东南谷地");
+  assert.deepEqual(Array.from(filtered.evaluate("getItems()"), item => item.id), ["mk-radovis-yoruk-girl"]);
+
+  filtered.evaluate('setCountry("波斯尼亚和黑塞哥维那")');
+  assert.equal(filtered.node("#macedonia-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("macedoniaRegion"), false);
+});

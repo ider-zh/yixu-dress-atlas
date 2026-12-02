@@ -1,0 +1,36 @@
+{
+  "id": "mk-dulica-earring",
+  "title": "杜利察四珠银耳饰的均衡珠径",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "中世纪早期与奥赫里德中心",
+  "macedoniaRegion": "什蒂普与东部山地",
+  "date": 949,
+  "yearRange": [
+    900,
+    999
+  ],
+  "when": "约 10 世纪（类型比较）",
+  "indexPlace": "北马其顿 · 杜利察贝戈夫达布墓地，出土地",
+  "place": "杜利察贝戈夫达布墓地，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土服饰证据"
+  ],
+  "evidence": true,
+  "evidenceType": "出土服饰证据",
+  "material": "银片制空心珠",
+  "short": "低位空心珠与其余三枚大小相近，几枚位于耳环下弧上下。",
+  "background": "Ungerman 图 61 第 2 件指向杜利察 1 号墓。同期比较里，这组东部样本和普雷斯帕湖下珠明显偏大的样本有差异。",
+  "caveat": "主图按同图第 2 件示形。断代取本地类型约 10 世纪，墓主年龄、性别未确认。",
+  "sources": [
+    [
+      "捷克科学院考古研究所 · Šimon Ungerman，图 61.2",
+      "https://www.arub.cz/wp-content/uploads/spisy_arub_69.pdf#page=112"
+    ]
+  ],
+  "reference": null
+}

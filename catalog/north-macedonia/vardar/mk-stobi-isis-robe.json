@@ -1,0 +1,40 @@
+{
+  "id": "mk-stobi-isis-robe",
+  "title": "斯托比伊西斯像的胸结、短袖和覆肩披布",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "罗马时期与晚期古代",
+  "macedoniaRegion": "瓦尔达尔中游与蒂克韦什",
+  "date": 149,
+  "yearRange": [
+    100,
+    199
+  ],
+  "when": "公元 2 世纪",
+  "indexPlace": "北马其顿 · 斯托比，出土地",
+  "place": "斯托比伊西斯神庙出土的神像。",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "罗马神像中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "罗马神像中的服饰",
+  "material": "大理石，纺织品未留存",
+  "short": "半袖内衣上叠有双层披布，胸部有较对称结形，肩后还留垂覆。",
+  "background": "考古项目把这件超真人尺寸神像辨作伊西斯，可对照祭仪图像中的披布。",
+  "caveat": "主图只取雕像保留衣层。神像礼仪表现不能用于指定同时期普通人的日常服装。",
+  "sources": [
+    [
+      "Silvana Blaževska · 伊西斯神庙的两尊大理石像",
+      "https://www.academia.edu/88161573/Bla%C5%BEevska_Two_Marble_Statues_from_the_Temple_of_Isis_at_Stobi"
+    ],
+    [
+      "斯托比考古遗址 · 伊西斯神像发现",
+      "https://stobi.mk/en/great-archaeological-discovery-at-stobi/"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mk-debar-woman-1913",
+  "title": "代巴尔女装的肩部条纹和长前片",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "巴尔干战争、南斯拉夫王国与二战",
+  "macedoniaRegion": "波洛格、代巴尔与西部山地",
+  "date": 1913,
+  "yearRange": [
+    1912,
+    1915
+  ],
+  "when": "约 1913 年",
+  "indexPlace": "北马其顿 · 代巴尔，服饰归属",
+  "place": "《马其顿之声》刊载的服饰旧影。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史民族志照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史民族志照片",
+  "material": "历史影像；未核实织物纤维",
+  "short": "可辨肩侧条纹、深浅分开的短层和较长垂前片。",
+  "background": "出版题记将服饰连到代巴尔。",
+  "caveat": "图版印刷灰度有限，明暗块用来辨衣层；看不清原色和织纹。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未署名／《马其顿之声》",
+      "https://commons.wikimedia.org/wiki/File:Macedonian_woman_from_Debar%2C_c._1913.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-debar-woman-1913-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未署名／《马其顿之声》 · 公共领域 · 缩放、转码"
+}

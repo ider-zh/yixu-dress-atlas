@@ -1,0 +1,43 @@
+{
+  "id": "mk-kumanovo-ensemble",
+  "title": "库马诺沃地区舞台女装的红黑菱纹前围",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "独立与当代",
+  "macedoniaRegion": "库马诺沃与克拉托沃东北",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年（舞台服装照片）",
+  "indexPlace": "北马其顿 · 泽格利戈沃、斯雷多雷克与西斯拉维什特，衣饰所描传统",
+  "place": "大学团体 Macedonia 保存及展示的系列服装。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代团体服饰记录"
+  ],
+  "evidence": true,
+  "evidenceType": "当代团体服饰记录",
+  "material": "照片可见成套布件，具体纤维无记录",
+  "short": "浅袖与白下摆留边，中央红黑前围以成排菱形和折线分隔。",
+  "background": "照片题记将图中服饰与库马诺沃地区三个分区联系起来。",
+  "caveat": "按 2025 年影像归档。舞台实践采用该地区样式，当年服装的最初制作日期未录。",
+  "sources": [
+    [
+      "图像档案 · Orce Wiki",
+      "https://commons.wikimedia.org/wiki/File:Traditional_folk_costume_from_the_Kumanovo_region_-_Macedonian_national_costume.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/mk-kumanovo-ensemble-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Orce Wiki · CC BY-SA 4.0 · 缩放、转码"
+}

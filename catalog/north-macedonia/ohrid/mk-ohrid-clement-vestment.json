@@ -1,0 +1,47 @@
+{
+  "id": "mk-ohrid-clement-vestment",
+  "title": "奥赫里德圣克莱门特像的主教肩衣",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "中世纪诸政权与奥赫里德教区",
+  "macedoniaRegion": "奥赫里德、斯特鲁加与普雷斯帕",
+  "date": 1294,
+  "yearRange": [
+    1294,
+    1295
+  ],
+  "when": "1294–1295 年（壁画断代）",
+  "indexPlace": "北马其顿 · 奥赫里德，壁画所在地",
+  "place": "奥赫里德佩里夫莱普托斯圣母教堂。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画中的礼服"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画中的礼服",
+  "material": "颜料图像；原衣纤维未详",
+  "short": "肩颈浅色礼服层与深色十字纹形成对照，图像勾勒胸前垂层。",
+  "background": "壁画绘于中世纪，所描为较早的奥赫里德圣克莱门特。年代指壁画。",
+  "caveat": "主图只示胸肩可辨轮廓。礼服的实际材料、衣长及是否按原人物装束绘制无从确认。",
+  "sources": [
+    [
+      "Penn State Libraries · 1294/95 壁画",
+      "https://digital.libraries.psu.edu/digital/collection/arthist2/id/40536/"
+    ],
+    [
+      "图像档案 · 奥赫里德佩里夫莱普托斯教堂壁画",
+      "https://commons.wikimedia.org/wiki/File:Agios_Klemes_Ohrid_Peribleptos.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mk-ohrid-clement-vestment-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "奥赫里德佩里夫莱普托斯教堂壁画 · 公共领域 · 缩放、转码"
+}

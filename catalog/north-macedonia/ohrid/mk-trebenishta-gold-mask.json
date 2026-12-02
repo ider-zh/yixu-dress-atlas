@@ -1,0 +1,46 @@
+{
+  "id": "mk-trebenishta-gold-mask",
+  "title": "特雷贝尼什塔 1 号墓薄金葬面",
+  "country": "北马其顿",
+  "region": "欧洲",
+  "macedoniaPeriod": "史前、铁器时代与古代诸国",
+  "macedoniaRegion": "奥赫里德、斯特鲁加与普雷斯帕",
+  "date": -526,
+  "yearRange": [
+    -550,
+    -501
+  ],
+  "when": "公元前 6 世纪后半",
+  "indexPlace": "北马其顿 · 特雷贝尼什塔墓地，出土地",
+  "place": "奥赫里德湖以北近戈伦齐的墓地，1 号墓。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬薄片面饰"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬薄片面饰",
+  "material": "锤揲金片",
+  "short": "眼鼻的浅浮凸线与外沿孔及压痕可辨。",
+  "background": "墓地贵重薄片放入葬仪场景。它可用于研究墓葬面部覆盖和视觉形式。",
+  "caveat": "只展示薄片轮廓；馆藏照片所示金片不宜用来推断活人日常穿戴。",
+  "sources": [
+    [
+      "索菲亚国家考古博物馆 · 特雷贝尼什塔图录",
+      "https://catalogues.naim.bg/index.php/catalogues/issue/view/35"
+    ],
+    [
+      "图像档案 · Simin",
+      "https://commons.wikimedia.org/wiki/File:Trebenishta_mask_Grave_1.JPG"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/mk-trebenishta-gold-mask-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Simin · CC BY-SA 4.0 · 缩放、转码"
+}
