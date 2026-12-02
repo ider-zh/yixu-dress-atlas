@@ -1,0 +1,47 @@
+{
+  "id": "bd-bengal-casanatense-woman",
+  "title": "葡语手稿所绘孟加拉女子的红纹裙与覆头织幅",
+  "country": "孟加拉国",
+  "region": "南亚",
+  "bangladeshRegion": "地点未详",
+  "bangladeshPeriod": "苏丹国与区域诸政权",
+  "date": 1547,
+  "yearRange": [
+    1540,
+    1548
+  ],
+  "when": "16 世纪中叶（手稿研究估年）",
+  "indexPlace": "孟加拉国 · 历史孟加拉王国，具体地点未详",
+  "place": "手稿题识归于历史孟加拉王国，未指明女子村镇或画家记录地点。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史服饰水彩图"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰水彩图",
+  "material": "图中红色纹样织物与绿红披幅，原衣物材质未详",
+  "short": "图版右侧人物以红色纹布框住头侧，身前有斜向披幅，长裙保留浅色反复纹样。",
+  "background": "手稿以同页并绘方式记录男、女服装。图像研究将整部作品放在 16 世纪中叶的葡语亚洲风俗记录中。",
+  "caveat": "只按图中右方衣装的外形配色复原。早期绘者的视觉惯例与襟袖遮挡均限制了可证实细节。",
+  "sources": [
+    [
+      "卡萨纳滕塞图书馆 · 手稿 Ms. 1889 的研究与数字化说明",
+      "https://codex4d.it/collezione/ms-1889/"
+    ],
+    [
+      "《卡萨纳滕塞手稿》· 标注孟加拉王国的图版",
+      "https://commons.wikimedia.org/wiki/File:Codice_Casanatense_Bengalis.jpg"
+    ],
+    [
+      "参考图授权 · 公有领域标记 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/bd-bengal-casanatense-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《卡萨纳滕塞手稿》Ms. 1889，佚名，16 世纪中叶。公有领域，完整双人图版缩放转 WebP。"
+}

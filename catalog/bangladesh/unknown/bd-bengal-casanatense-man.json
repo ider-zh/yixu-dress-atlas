@@ -1,0 +1,47 @@
+{
+  "id": "bd-bengal-casanatense-man",
+  "title": "葡语手稿所绘孟加拉男子的浅长袍与红腰布",
+  "country": "孟加拉国",
+  "region": "南亚",
+  "bangladeshRegion": "地点未详",
+  "bangladeshPeriod": "苏丹国与区域诸政权",
+  "date": 1547,
+  "yearRange": [
+    1540,
+    1548
+  ],
+  "when": "16 世纪中叶（手稿研究估年）",
+  "indexPlace": "孟加拉国 · 历史孟加拉王国，具体地点未详",
+  "place": "葡语题识归于孟加拉王国。其疆域跨越当代国界，画页未标明两人所处地点。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史服饰水彩图"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰水彩图",
+  "material": "图中长袍及腰布，原衣物材质未详",
+  "short": "左侧人物着浅色长袍，腰间有小幅红布，阔衣身下垂到小腿附近。",
+  "background": "卡萨纳滕塞图书馆手稿 Ms. 1889 收录葡语说明的亚洲、非洲风俗画。数字化研究据手稿内证将成图约定在 1546–1548 年，另有约 1540 年的著录。",
+  "caveat": "用作苏丹国时期的跨区域图像。复原依据左方图绘可见服装，观察地点、实际剪裁及代表性无从确认。",
+  "sources": [
+    [
+      "卡萨纳滕塞图书馆 · 手稿 Ms. 1889 的研究与数字化说明",
+      "https://codex4d.it/collezione/ms-1889/"
+    ],
+    [
+      "《卡萨纳滕塞手稿》· 标注孟加拉王国的图版",
+      "https://commons.wikimedia.org/wiki/File:Codice_Casanatense_Bengalis.jpg"
+    ],
+    [
+      "参考图授权 · 公有领域标记 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/bd-bengal-casanatense-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《卡萨纳滕塞手稿》Ms. 1889，佚名，16 世纪中叶。公有领域，完整双人图版缩放转 WebP。"
+}

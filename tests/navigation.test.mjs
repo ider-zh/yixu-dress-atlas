@@ -2257,3 +2257,27 @@ test("Serbia combines its seven periods, regions and population filters", () => 
   assert.equal(child.node("#serbia-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("serbiaRegion"), false);
 });
+
+test("Bangladesh exposes seven periods and supports regional and age filters", () => {
+  const atlas = load("?view=time&country=孟加拉国");
+  assert.equal(atlas.node("#heading").textContent, "孟加拉国服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.bangladeshRegion)).size, 7);
+  for (const role of ["男性", "女性", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "孟加拉国", bangladeshRegion: "锡尔赫特与东北湿地",
+    period: "东印度公司与英属时期", who: "儿童",
+  }) + "#bd-sylhet-koreshi-1926");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#bangladesh-region").value, "锡尔赫特与东北湿地");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["bd-sylhet-koreshi-1926"]);
+  child.evaluate('setCountry("塞尔维亚")');
+  assert.equal(child.node("#bangladesh-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("bangladeshRegion"), false);
+});
