@@ -1,0 +1,42 @@
+{
+  "id": "al-shkoder-gold-coat",
+  "title": "斯库台藏品的金线无袖长衣",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "民族复兴至独立",
+  "albaniaRegion": "斯库台平原与莱什",
+  "date": 1887,
+  "yearRange": [
+    1876,
+    1899
+  ],
+  "when": "19 世纪最后四分之一",
+  "indexPlace": "阿尔巴尼亚 · 斯库台，制作地",
+  "place": "大都会艺术博物馆将长衣产地定为斯库台，城市位于今阿尔巴尼亚西北部。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰实物",
+  "material": "丝和金属线",
+  "short": "深色衣身密布金色线绣，曲线交叉，成组纹样之间保留深底负形。",
+  "background": "馆方指出长衣运用奥斯曼设计语汇；该实物可与本地摄影中出现的短背心区分。",
+  "caveat": "分期按馆藏范围中段索引。原穿着者、搭配及场合未录，主图只示长衣形态。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 2009.300.646",
+      "https://www.metmuseum.org/art/collection/search/159200"
+    ],
+    [
+      "馆藏开放图像 · CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/al-shkoder-gold-coat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆／布鲁克林博物馆服饰收藏 · CC0 · 缩放、转码"
+}

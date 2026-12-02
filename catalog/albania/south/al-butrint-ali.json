@@ -1,0 +1,47 @@
+{
+  "id": "al-butrint-ali",
+  "title": "布特林特湖图版中船尾随行者的浅衣与腰布",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "奥斯曼时期",
+  "albaniaRegion": "吉诺卡斯特与南部山区",
+  "date": 1819,
+  "yearRange": [
+    1819,
+    1819
+  ],
+  "when": "1819 年 3 月（所描活动）",
+  "indexPlace": "阿尔巴尼亚 · 布特林特湖，事件地点",
+  "place": "路易·迪普雷标注场景为今阿尔巴尼亚南部布特林特湖上。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "旅行图册石版画"
+  ],
+  "evidence": true,
+  "evidenceType": "旅行图册石版画",
+  "material": "浅色长袖上衣、外层与腰布；纤维未详",
+  "short": "取船尾最右端的未署名随行者，可见浅长袖、带缘外层和较醒目的腰部色带。他左边斜卧的白须人物才是阿里帕夏。",
+  "background": "石版画 1825 年出版，题名回记 1819 年 3 月在布特林特湖的活动。这一条观察随行者的衣层，记录奥斯曼上层出行场景中的另一位人物。",
+  "caveat": "按事件年编排。人物在图中很小，主图胸腰轮廓与配色为近似；深红小帽在复原中示为浅色裹布，形制属于推定，细部与纤维未确认。",
+  "sources": [
+    [
+      "图像档案 · Louis Dupré",
+      "https://commons.wikimedia.org/wiki/File:Louis_Dupr%C3%A9_-_Ali_Pacha_de_Janina_chassant_sur_le_lac_de_Butrinto_en_Mars_1819_-_Voyage_%C3%A0_Ath%C3%A8nes_et_%C3%A0_Constantinople_%28Paris%2C_1825%29.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ],
+    [
+      "Humanitas · 图版与阿里帕夏人物考证",
+      "https://humanitas.ro/assets/pdf/Luxury-Fashion-and-Other-Political-Bagatelles.pdf#page=205"
+    ]
+  ],
+  "reference": "images/al-butrint-ali-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Louis Dupré · 公共领域 · 缩放、转码"
+}

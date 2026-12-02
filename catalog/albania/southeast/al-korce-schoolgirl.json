@@ -1,0 +1,43 @@
+{
+  "id": "al-korce-schoolgirl",
+  "title": "科尔察女校前排学生的长衣与深短背心",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "民族复兴至独立",
+  "albaniaRegion": "科尔察与东南湖区",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1900
+  ],
+  "when": "1900 年（照片著录）",
+  "indexPlace": "阿尔巴尼亚 · 科尔察，学校所在地",
+  "place": "照片重刊记为科尔察女子学校合影，原始拍摄者未录。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史学校合影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史学校合影",
+  "material": "浅色长衣、深色短外层；纤维未详",
+  "short": "取前排左起第二位女孩，身前浅衣面积较大，外层与内衣明度分明。",
+  "background": "学校合影为科尔察女孩着装留档。照片只能直接支持选中学生的穿着。",
+  "caveat": "按档案年和图中前排年龄外观索引。复原维持灰阶，模糊的扣件及纹样以简面处理。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未录",
+      "https://commons.wikimedia.org/wiki/File:Shkolla_e_vashave_Kor%C3%A7%C3%AB.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/al-korce-schoolgirl-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未录 · 公共领域 · 缩放、转码"
+}

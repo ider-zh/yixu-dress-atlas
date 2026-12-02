@@ -1,0 +1,43 @@
+{
+  "id": "al-apollonia-matron",
+  "title": "阿波罗尼亚女子雕像的长衣与斜向披裹",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "罗马统治与晚期古代",
+  "albaniaRegion": "培拉特与西南沿海",
+  "date": 1,
+  "yearRange": [
+    -100,
+    99
+  ],
+  "when": "公元前 1 世纪至公元 1 世纪",
+  "indexPlace": "阿尔巴尼亚 · 阿波罗尼亚，发现地点",
+  "place": "图录照片指向出自阿波罗尼亚的女子雕像。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古人物雕像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古人物雕像",
+  "material": "原证据为雕像，织物与颜色未详",
+  "short": "内层长衣纵向起褶；大幅外衣围绕手臂，从左肩斜过胸腹。",
+  "background": "残雕保存上臂、腰际和衣摆，便于观察持布方式。",
+  "caveat": "主图只从肩到衣摆表现衣层；首部、饰物、真实纤维和原色未见。",
+  "sources": [
+    [
+      "图像档案 · Sailko",
+      "https://commons.wikimedia.org/wiki/File:Arte_romana%2C_statua_di_donna%2C_I_secolo_ac-_I_dc%2C_da_apollonia.JPG"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/al-apollonia-matron-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Sailko · CC BY-SA 4.0 · 缩放、转码"
+}

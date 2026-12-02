@@ -1,0 +1,43 @@
+{
+  "id": "al-van-coast-man",
+  "title": "范穆尔工作室的沿海男子条纹膨裤",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "奥斯曼时期",
+  "albaniaRegion": "地点未详",
+  "date": 1718,
+  "yearRange": [
+    1700,
+    1737
+  ],
+  "when": "1700–1737 年（画作纪年）",
+  "indexPlace": "阿尔巴尼亚 · 阿尔巴尼亚沿海，画作所描地域",
+  "place": "阿姆斯特丹国立博物馆将画作归于范穆尔工作室，制作地为伊斯坦布尔。画中原型的村镇未标注。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "奥斯曼时期服饰油画"
+  ],
+  "evidence": true,
+  "evidenceType": "奥斯曼时期服饰油画",
+  "material": "油画所见红、蓝与浅色衣层，纤维未录",
+  "short": "蓝衣在胸腰处收合，浅色袖从肘部外露；深红纵纹下装宽大，脚踝以上有浅色长袜。",
+  "background": "这幅画记录工作室对沿海成年男子的服饰分类。",
+  "caveat": "颜色取自油画。画家工作室的风俗人物类型图只支持相应层次与轮廓，具体衣料与穿着场合待考。",
+  "sources": [
+    [
+      "阿姆斯特丹国立博物馆 · SK-A-2049",
+      "https://www.rijksmuseum.nl/en/collection/object/Man-from-the-Albanian-Coast--b772be7c65103595a925122004299dd8"
+    ],
+    [
+      "馆藏图像版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/al-van-coast-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Jean Baptiste Vanmour 工作室／阿姆斯特丹国立博物馆 · 公共领域 · 缩放、转码"
+}

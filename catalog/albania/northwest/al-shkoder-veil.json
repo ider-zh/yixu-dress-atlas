@@ -1,0 +1,47 @@
+{
+  "id": "al-shkoder-veil",
+  "title": "斯库台女子侧影中的覆头长布与双层衣摆",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "民族复兴至独立",
+  "albaniaRegion": "斯库台平原与莱什",
+  "date": 1880,
+  "yearRange": [
+    1858,
+    1903
+  ],
+  "when": "约 1858–1903 年（摄影师活动期）",
+  "indexPlace": "阿尔巴尼亚 · 斯库台，题识所指地域",
+  "place": "公开重刊的画面题识指向斯库台，原底片拍摄地点未核实；题识可用来索引服饰地域。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史摄影或照片明信片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史摄影或照片明信片",
+  "material": "头覆布、深色外层和浅缘；纤维未详",
+  "short": "人物侧立，头部被深布包覆，宽大外层下摆下露浅色横缘。",
+  "background": "照片保留侧视角度，便于分辨头覆布遮盖范围和衣层间的长度差。",
+  "caveat": "以摄影师活动和去世年份为外限，按中段编入时间线。影像为灰阶重刊；面纱的确切系法与身份标记未在照片中确认。",
+  "sources": [
+    [
+      "马鲁比国家摄影博物馆 · 摄影档案",
+      "https://marubi.gov.al/archive"
+    ],
+    [
+      "图像档案 · Pjetër Marubi",
+      "https://commons.wikimedia.org/wiki/File:Marubi_photograph_veiled_Albanian_woman_from_Shkodra.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/al-shkoder-veil-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Pjetër Marubi · 公共领域 · 缩放、转码"
+}

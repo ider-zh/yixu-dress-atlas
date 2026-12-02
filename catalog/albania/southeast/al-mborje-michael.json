@@ -1,0 +1,42 @@
+{
+  "id": "al-mborje-michael",
+  "title": "姆博里耶圣像米迦勒的红披与饰边胸衣",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "中世纪与奥斯曼扩张",
+  "albaniaRegion": "科尔察与东南湖区",
+  "date": 1349,
+  "yearRange": [
+    1300,
+    1399
+  ],
+  "when": "14 世纪（馆照著录）",
+  "indexPlace": "阿尔巴尼亚 · 姆博里耶，作品来源",
+  "place": "图像来源标为科尔察近郊姆博里耶教堂。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "宗教图像中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "宗教图像中的服饰",
+  "material": "圣像颜料呈红、深绿和浅线；服饰材料未录",
+  "short": "米迦勒红色披层包覆双肩，深色胸衣中有横向饰线；衣物主体与背后的翼形可区分。",
+  "background": "用于观察中世纪圣像如何描绘礼仪性衣层。",
+  "caveat": "只取角色的上身衣层。圣像造型不能用来推定当地居民日常穿着。",
+  "sources": [
+    [
+      "图像档案 · Muzeumesjetar（Ervis Bostanxhi）",
+      "https://commons.wikimedia.org/wiki/File:Archangel_Michael_-_icon.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/al-mborje-michael-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Muzeumesjetar（Ervis Bostanxhi） · CC BY-SA 4.0 · 缩放、转码"
+}

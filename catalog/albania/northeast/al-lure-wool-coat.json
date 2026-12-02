@@ -1,0 +1,47 @@
+{
+  "id": "al-lure-wool-coat",
+  "title": "卢雷男子的长敞衣与小腿缠衣",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "民族复兴至独立",
+  "albaniaRegion": "东北部与迪勃拉",
+  "date": 1880,
+  "yearRange": [
+    1858,
+    1903
+  ],
+  "when": "约 1858–1903 年（摄影师活动期）",
+  "indexPlace": "阿尔巴尼亚 · 卢雷，题识所指地域",
+  "place": "公开重刊的画面题识指向卢雷，原底片拍摄地点未核实；题识可用来索引服饰地域。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史摄影或照片明信片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史摄影或照片明信片",
+  "material": "有缘饰的外衣、长内层和小腿衣；纤维未详",
+  "short": "长外衣面上有与边沿反差明显的线，内层下摆宽，向下可见相对紧窄的小腿衣。",
+  "background": "卢雷照与同一工作室刊出的马特照都留下男性全身像，可对读长外层和下装。",
+  "caveat": "以摄影师活动和去世年份为外限，按中段编入时间线。影像为灰阶重刊；选择全身衣形，删去影棚道具及所持物。",
+  "sources": [
+    [
+      "马鲁比国家摄影博物馆 · 摄影档案",
+      "https://marubi.gov.al/archive"
+    ],
+    [
+      "图像档案 · Pjetër Marubi",
+      "https://commons.wikimedia.org/wiki/File:Marubi_photograph_Albanian_man_from_Lurja.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/al-lure-wool-coat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Pjetër Marubi · 公共领域 · 缩放、转码"
+}

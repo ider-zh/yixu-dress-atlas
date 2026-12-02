@@ -1,0 +1,43 @@
+{
+  "id": "al-van-coast-woman",
+  "title": "范穆尔工作室的沿海女子蓝裙与浅幅围裙",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "奥斯曼时期",
+  "albaniaRegion": "地点未详",
+  "date": 1718,
+  "yearRange": [
+    1700,
+    1737
+  ],
+  "when": "1700–1737 年（画作纪年）",
+  "indexPlace": "阿尔巴尼亚 · 阿尔巴尼亚沿海，画作所描地域",
+  "place": "阿姆斯特丹国立博物馆将画作归于范穆尔工作室，制作地为伊斯坦布尔。画中原型的村镇未标注。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "奥斯曼时期服饰油画"
+  ],
+  "evidence": true,
+  "evidenceType": "奥斯曼时期服饰油画",
+  "material": "画中为蓝、浅灰和暖色衣层，纤维未录",
+  "short": "浅袖从贴身衣身两旁伸出；腰下是蓝色长裙和一幅浅色纵布。",
+  "background": "画背题识指向阿尔巴尼亚海岸。沿海男女两画可用于对照衣幅摆量与色彩。",
+  "caveat": "颜色取自油画。画家工作室的风俗人物类型图只支持相应层次与轮廓，具体衣料与穿着场合待考。",
+  "sources": [
+    [
+      "阿姆斯特丹国立博物馆 · SK-A-2050",
+      "https://www.rijksmuseum.nl/en/collection/object/Woman-from-the-Albanian-Coast--81858d3314c08a65d0cdeadd973c8f48"
+    ],
+    [
+      "馆藏图像版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/al-van-coast-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Jean Baptiste Vanmour 工作室／阿姆斯特丹国立博物馆 · 公共领域 · 缩放、转码"
+}

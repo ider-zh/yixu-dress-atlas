@@ -1,0 +1,51 @@
+{
+  "id": "al-shala-bride",
+  "title": "沙拉新娘的钟形裙与头巾",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "独立、王国与战时占领",
+  "albaniaRegion": "北部高地与德林河谷",
+  "date": 1914,
+  "yearRange": [
+    1910,
+    1918
+  ],
+  "when": "约 1910–1918 年（明信片估年）",
+  "indexPlace": "阿尔巴尼亚 · 沙拉河谷，题识所描地域",
+  "place": "采用明信片的服饰题识标注地区，摄影和印制地未据此推定。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片明信片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片明信片",
+  "material": "深色裙身、浅色头巾和有纹腿衣；纤维不详",
+  "short": "侧立新娘的裙腰收束，裙体由深色层向外扩，裙缘透出平行横带。",
+  "background": "原题识为沙拉新娘。教科文组织资料可供参照认识北部高地婚礼服中 Xhubleta 的用法。",
+  "caveat": "估年横跨独立前后，按中段归档。灰阶轮廓之外的色调和织物无法确认。",
+  "sources": [
+    [
+      "马鲁比国家摄影博物馆 · 摄影档案",
+      "https://marubi.gov.al/archive"
+    ],
+    [
+      "图像档案 · Kolë Idromeno",
+      "https://commons.wikimedia.org/wiki/File:Idromeno_-_Nuse_prej_Shalet.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ],
+    [
+      "联合国教科文组织 · Xhubleta 的手工制作和穿用",
+      "https://ich.unesco.org/en/USL/xhubleta-skills-craftsmanship-and-forms-of-usage-01880"
+    ]
+  ],
+  "reference": "images/al-shala-bride-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Kolë Idromeno · 公共领域 · 缩放、转码"
+}

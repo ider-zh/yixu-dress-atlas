@@ -1,0 +1,42 @@
+{
+  "id": "al-koman-torque",
+  "title": "科曼出土的绞绕颈环与小垂饰",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "中世纪与奥斯曼扩张",
+  "albaniaRegion": "北部高地与德林河谷",
+  "date": 699,
+  "yearRange": [
+    600,
+    799
+  ],
+  "when": "7–8 世纪",
+  "indexPlace": "阿尔巴尼亚 · 科曼，出土地点",
+  "place": "北部科曼（Koman）遗址出土，地拉那考古博物馆收藏。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件",
+  "material": "金属；合金成分以检测为准",
+  "short": "可见细股绞绕成环，两端靠近处留连接结构，环下系一件小垂饰。",
+  "background": "馆陈断在 7 至 8 世纪，保留环的结构及闭合附近的小件。",
+  "caveat": "只呈现馆陈状态，关联墓主人、穿用人群与原始表面色泽未详。",
+  "sources": [
+    [
+      "图像档案 · Zde",
+      "https://commons.wikimedia.org/wiki/File:Torque%2C_7th_-_8th_century%2C_Koman_-_Museum_of_Archeology%2C_Tirana.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ]
+  ],
+  "reference": "images/al-koman-torque-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Zde · CC BY-SA 3.0 · 缩放、转码"
+}
