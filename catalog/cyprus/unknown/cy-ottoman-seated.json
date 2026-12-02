@@ -1,0 +1,37 @@
+{
+  "id": "cy-ottoman-seated",
+  "title": "1793 年塞浦路斯版画坐者的桃色纹样下装",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "奥斯曼统治时期",
+  "cyprusRegion": "地点未详",
+  "date": 1793,
+  "yearRange": [
+    1793,
+    1793
+  ],
+  "when": "1793 年（版画出版）",
+  "indexPlace": "塞浦路斯 · 塞浦路斯，具体地点未录",
+  "place": "原版画归为塞浦路斯风俗题材，人物所在城镇未录。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史风俗版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史风俗版画",
+  "material": "桃色下装、短衣层和头部包布；纤维未详",
+  "short": "右边坐者的桃色下层堆褶，局部有深色花纹，头顶包布显示浅蓝与绿色。",
+  "background": "这组风俗图保留坐姿中的下装体量，以及着色版对布面纹理的概括。",
+  "caveat": "按版画保留坐姿。坐姿遮挡裁剪线，服装款名、颜色原物及人物社群未能逐一确定。",
+  "sources": [
+    [
+      "CVAR · 《Cypriots》，1793 年服饰版画",
+      "https://cvar.severis.org/en/collections/item/cypriots/5208/"
+    ]
+  ],
+  "reference": null
+}

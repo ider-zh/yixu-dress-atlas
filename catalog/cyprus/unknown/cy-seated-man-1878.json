@@ -1,0 +1,47 @@
+{
+  "id": "cy-seated-man-1878",
+  "title": "1878 年塞浦路斯坐姿男子的包头帽与缠腰布",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "英国管理与殖民时期",
+  "cyprusRegion": "地点未详",
+  "date": 1878,
+  "yearRange": [
+    1878,
+    1878
+  ],
+  "when": "1878 年（照片）",
+  "indexPlace": "塞浦路斯 · 塞浦路斯，照片地点未录",
+  "place": "Wellcome 收藏的塞浦路斯照片。馆题未确定村镇，底片档案编号 19776i。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "软包头帽、叠襟上衣、缠腰布；纤维未详",
+  "short": "头部包缠贴合，上衣胸前叠合，腰布多道横绕。",
+  "background": "John Thomson 的坐姿肖像提供正面衣层和腰布的近景。",
+  "caveat": "档案未录实龄。复原保留灰阶，参考照片缩放并转为 WebP。",
+  "sources": [
+    [
+      "John Thomson／Wellcome Collection · 底片 L0056181",
+      "https://commons.wikimedia.org/wiki/File:A_seated_Cypriot_man_by_John_Thomson_Wellcome_L0056181.jpg"
+    ],
+    [
+      "Ancient Cyprus · 玻璃底片 19776i",
+      "https://www.ancientcyprus.com/archive/thomson-19776i"
+    ],
+    [
+      "参考图授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/cy-seated-man-1878-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "John Thomson／Wellcome Collection · L0056181 · CC BY 4.0 · 缩放、转码"
+}

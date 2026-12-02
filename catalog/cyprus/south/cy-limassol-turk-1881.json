@@ -1,0 +1,41 @@
+{
+  "id": "cy-limassol-turk-1881",
+  "title": "利马索尔土耳其裔劳工的白宽裤与彩条袜",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "英国管理与殖民时期",
+  "cyprusRegion": "利马索尔与南岸",
+  "date": 1881,
+  "yearRange": [
+    1881,
+    1881
+  ],
+  "when": "1881 年（馆藏水彩）",
+  "indexPlace": "塞浦路斯 · 利马索尔，画作地点",
+  "place": "CVAR 将这张水彩归于利马索尔；画家的题字指称土耳其裔劳工。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史风俗水彩"
+  ],
+  "evidence": true,
+  "evidenceType": "历史风俗水彩",
+  "material": "蓝上衣、白宽裤、条纹袜、束腰和缠头布",
+  "short": "前景背向观者的劳工有蓝上衣、宽幅束腰、白色宽裤与醒目条纹袜。",
+  "background": "同一画家与年代的图像让宽腿下装的颜色及腰部搭配可以并列比较。",
+  "caveat": "这里只按画中前景背视男子复原。水彩颜色受画家选择影响，纤维与正面扣法未录。",
+  "sources": [
+    [
+      "CVAR · 利马索尔土耳其裔劳工，PNT-00162",
+      "https://cvar.severis.org/en/collections/item/a-turkish-cypriot-worker/12771/"
+    ],
+    [
+      "CVAR · 利马索尔希腊裔劳工，PNT-00161",
+      "https://cvar.severis.org/en/collections/item/a-greek-peasant-on-the-limassol-works/12770/"
+    ]
+  ],
+  "reference": null
+}

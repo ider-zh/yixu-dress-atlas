@@ -1,0 +1,41 @@
+{
+  "id": "cy-asinou-anastasia",
+  "title": "阿西努壁画捐赠者阿纳斯塔西娅的浅帽和红结",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "拜占庭、卢西尼昂与威尼斯时代",
+  "cyprusRegion": "特罗多斯山地",
+  "date": 1300,
+  "yearRange": [
+    1275,
+    1332
+  ],
+  "when": "约 13 世纪末至 14 世纪初（图像层估年）",
+  "indexPlace": "塞浦路斯 · 尼基塔里，阿西努教堂",
+  "place": "塞浦路斯理工大学数字馆藏记录于阿西努教堂。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画",
+  "material": "浅色平帽、长外衣、内层和红色系结；纤维未详",
+  "short": "左下方的小型捐赠者形象戴浅色平帽，胸前有红色系结，长衣层次可辨。",
+  "background": "Apsida 馆藏记录识别小像为阿纳斯塔西娅，所戴帽具有西方服饰特点。",
+  "caveat": "以壁画层的估年索引。馆藏指出捐赠者画法和服饰可能属于较晚层，单独落笔日期未确定。",
+  "sources": [
+    [
+      "Apsida · 阿西努阿纳斯塔西娅壁画",
+      "https://apsida.cut.ac.cy/items/show/45338"
+    ],
+    [
+      "塞浦路斯旅游部门 · 阿西努圣母教堂",
+      "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/panagia-asinou-church/"
+    ]
+  ],
+  "reference": null
+}

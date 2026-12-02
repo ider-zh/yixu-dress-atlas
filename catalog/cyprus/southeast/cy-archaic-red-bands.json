@@ -1,0 +1,47 @@
+{
+  "id": "cy-archaic-red-bands",
+  "title": "古风时期女性像的红边长衣",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "铁器时代与城邦",
+  "cyprusRegion": "拉纳卡与东南",
+  "date": -525,
+  "yearRange": [
+    -550,
+    -501
+  ],
+  "when": "约公元前 550–501 年",
+  "indexPlace": "塞浦路斯 · 戈尔戈伊，阿伊奥斯·福蒂奥斯",
+  "place": "馆藏图录第 190 号记为戈尔戈伊阿伊奥斯·福蒂奥斯神庙以西。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古雕像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕像",
+  "material": "原证据为石灰岩和彩绘残迹；衣料未详",
+  "short": "长衣无明显深褶，胸侧和衣身两侧可见红色残迹，领前配珠链及坠饰。",
+  "background": "石像的残留颜料补充了通常仅存石刻轮廓的服饰资料。",
+  "caveat": "主图采用克制的红色示意残迹所在处；原色的范围、纤维和接缝未详。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · 74.51.2521",
+      "https://www.metmuseum.org/art/collection/search/242072"
+    ],
+    [
+      "纽约大都会艺术博物馆 · 切斯诺拉石雕图录，第 190 号",
+      "https://www.metmuseum.org/met-publications/the-cesnola-collection-of-cypriot-stone-sculpture"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/cy-archaic-red-bands-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.2521 · CC0 · 缩放、转码"
+}

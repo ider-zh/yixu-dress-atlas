@@ -1,0 +1,36 @@
+{
+  "id": "cy-ottoman-standing",
+  "title": "1793 年塞浦路斯版画站者的黄绿叠衣",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "奥斯曼统治时期",
+  "cyprusRegion": "地点未详",
+  "date": 1793,
+  "yearRange": [
+    1793,
+    1793
+  ],
+  "when": "1793 年（版画出版）",
+  "indexPlace": "塞浦路斯 · 塞浦路斯，具体地点未录",
+  "place": "馆方将版画入藏为塞浦路斯风俗图，未给出城市或村落。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史风俗版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史风俗版画",
+  "material": "长外层、宽下装与包头衣层；纤维未详",
+  "short": "版画中间站者的绿色长外层敞开，显出明黄内层及较宽下装，头部层叠包裹。",
+  "background": "这张印刷风俗图通过三个人物并置呈现 18 世纪末旅行出版物对岛上衣着的描述。",
+  "caveat": "颜色据着色版画，属于画家和印刷信息。单个站者的年龄、社群与真实布料没有可靠标注。",
+  "sources": [
+    [
+      "CVAR · 《Cypriots》，1793 年服饰版画",
+      "https://cvar.severis.org/en/collections/item/cypriots/5208/"
+    ]
+  ],
+  "reference": null
+}

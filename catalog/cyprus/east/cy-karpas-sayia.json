@@ -1,0 +1,41 @@
+{
+  "id": "cy-karpas-sayia",
+  "title": "卡尔帕斯女性节服的赛亚外衣和刺绣裤脚",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "奥斯曼统治时期",
+  "cyprusRegion": "法马古斯塔与卡尔帕斯半岛",
+  "date": 1850,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪（馆藏估年）",
+  "indexPlace": "塞浦路斯 · 卡尔帕斯半岛，馆藏产地",
+  "place": "希腊国家历史博物馆把节服归于塞浦路斯岛东北端的卡尔帕斯半岛。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰实物",
+  "material": "棉内衫、直身开襟赛亚外衣、刺绣裤脚和印花头巾",
+  "short": "直身赛亚（sayia）敞开在内衫外，宽裤脚接缝另缀大片刺绣 provatzia。",
+  "background": "馆藏成套记录保存了节庆场合内外层和头巾的配搭。",
+  "caveat": "馆方只定为 19 世纪。年代跨度横跨 1878 年，页面按世纪中点索引；具体制成年和穿用者未录。",
+  "sources": [
+    [
+      "希腊国家历史博物馆 · 卡尔帕斯节服，编号 2292",
+      "https://nhmuseum.gr/en/departments/into-the-museum-s-collection/item/9220-festalcostumefromkarpasiacyprusitconsistsofthebreechesvratzinwithaddedfullyembroideredendsprovatziaatunicofcottonmaterialandastraightopencoat"
+    ],
+    [
+      "SearchCulture · 同一馆藏服饰照片",
+      "https://www.searchculture.gr/aggregator/edm/EIM/000042-355841"
+    ]
+  ],
+  "reference": null
+}

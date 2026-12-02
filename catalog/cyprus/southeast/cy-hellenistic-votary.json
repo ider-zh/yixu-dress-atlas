@@ -1,0 +1,47 @@
+{
+  "id": "cy-hellenistic-votary",
+  "title": "希腊化时期男性奉献像的褶披衣",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "希腊化与罗马时期",
+  "cyprusRegion": "拉纳卡与东南",
+  "date": -100,
+  "yearRange": [
+    -199,
+    -1
+  ],
+  "when": "约公元前 2–1 世纪",
+  "indexPlace": "塞浦路斯 · 戈尔戈伊，阿伊奥斯·福蒂奥斯",
+  "place": "馆藏图录第 164 号归于戈尔戈伊阿伊奥斯·福蒂奥斯圣所。",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古雕像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕像",
+  "material": "原证据为石灰岩和彩绘残迹；衣料未详",
+  "short": "上衣外的披层厚叠成褶，胸肩前垂；衣服与足部可见红色痕迹。",
+  "background": "馆藏网页称男性奉献者，详细图录将其识读为少年。",
+  "caveat": "主图示意可见衣层与残彩。纤维及整件披衣原色未详。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · 74.51.2769",
+      "https://www.metmuseum.org/art/collection/search/242320"
+    ],
+    [
+      "纽约大都会艺术博物馆 · 切斯诺拉石雕图录，第 164 号",
+      "https://www.metmuseum.org/met-publications/the-cesnola-collection-of-cypriot-stone-sculpture"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/cy-hellenistic-votary-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.2769 · CC0 · 缩放、转码"
+}

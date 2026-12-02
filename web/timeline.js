@@ -859,7 +859,8 @@ const chronologySources = {
     ["T. C. McCaskie · 登基拉与阿散蒂的兴起", "https://doi.org/10.1017/S0021853706002507"],
   ],
   "塞浦路斯": [
-    ["大都会艺术博物馆 · 塞浦路斯艺术与考古分期", "https://www.metmuseum.org/essays/the-art-of-cyprus"],
+    ["塞浦路斯政府 · 《塞浦路斯概览》历史年表", "https://publications.gov.cy/assets/user/publications/GAAG/CAAG_EN_2018/39/"],
+    ["大都会艺术博物馆 · 塞浦路斯几何与古风时期", "https://www.metmuseum.org/essays/geometric-and-archaic-cyprus"],
     ["联合国教科文组织 · 特罗多斯彩绘教堂群", "https://whc.unesco.org/en/list/351/"],
     ["塞浦路斯研究院 · 塞浦路斯服饰历史与文化档案", "https://folk-arts.cyi.ac.cy/?q=content/cypriot-dress"],
   ],

@@ -1,0 +1,41 @@
+{
+  "id": "cy-asinou-widow",
+  "title": "阿西努教堂寡妇捐赠者的黑色覆头长披",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "拜占庭、卢西尼昂与威尼斯时代",
+  "cyprusRegion": "特罗多斯山地",
+  "date": 1300,
+  "yearRange": [
+    1291,
+    1332
+  ],
+  "when": "约 1300 年（壁画研究估年）",
+  "indexPlace": "塞浦路斯 · 尼基塔里，阿西努教堂",
+  "place": "阿西努是特罗多斯山北麓的彩绘教堂，壁画地点可查。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画",
+  "material": "覆头深色长披；纤维未详",
+  "short": "壁画捐赠者着可罩头的深色长披，衣量自肩持续垂落，旁有较小人物。",
+  "background": "塞浦路斯理工大学数字馆藏将她解读为拉丁基督徒寡妇，讨论了与 1291 年阿卡撤离的可能联系。",
+  "caveat": "采用壁画研究区间索引。复原只隔离捐赠者，脚部、原布料和确切人物身份仍有不确定性。",
+  "sources": [
+    [
+      "Apsida · 阿西努教堂拉丁捐赠者壁画",
+      "https://apsida.cut.ac.cy/items/show/45307"
+    ],
+    [
+      "塞浦路斯旅游部门 · 阿西努圣母教堂",
+      "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/panagia-asinou-church/"
+    ]
+  ],
+  "reference": null
+}

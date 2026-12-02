@@ -1,0 +1,41 @@
+{
+  "id": "cy-limassol-greek-1881",
+  "title": "利马索尔希腊裔劳工的深色弗拉卡裤",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "英国管理与殖民时期",
+  "cyprusRegion": "利马索尔与南岸",
+  "date": 1881,
+  "yearRange": [
+    1881,
+    1881
+  ],
+  "when": "1881 年（馆藏水彩）",
+  "indexPlace": "塞浦路斯 · 利马索尔，画作地点",
+  "place": "CVAR 将这张 Donne 水彩归于利马索尔工程。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史风俗水彩"
+  ],
+  "evidence": true,
+  "evidenceType": "历史风俗水彩",
+  "material": "深色宽裤（vraka）、浅衫、深背心、红束腰、长靴与头部包布",
+  "short": "腰下深裤聚成大褶，束腰呈红，浅衫在深背心外露出。",
+  "background": "画家曾任当地官员，馆方根据作品题注和档案辨识为当地希腊裔劳工形象。",
+  "caveat": "颜色按水彩和画家题注示意。此个案可对照同一位画家的土耳其裔劳工图。",
+  "sources": [
+    [
+      "CVAR · 利马索尔希腊裔劳工，PNT-00161",
+      "https://cvar.severis.org/en/collections/item/a-greek-peasant-on-the-limassol-works/12770/"
+    ],
+    [
+      "CVAR · 利马索尔土耳其裔劳工，PNT-00162",
+      "https://cvar.severis.org/en/collections/item/a-turkish-cypriot-worker/12771/"
+    ]
+  ],
+  "reference": null
+}
