@@ -1,0 +1,47 @@
+{
+  "id": "bt-trongsa-lama-1905",
+  "title": "通萨档案中年长僧医的斜披僧衣",
+  "country": "不丹",
+  "region": "亚洲",
+  "bhutanPeriod": "杜阿尔战争至王国建立前",
+  "bhutanRegion": "通萨、布姆唐与中部",
+  "date": 1905,
+  "yearRange": [
+    1905,
+    1905
+  ],
+  "when": "1905 年（档案拍摄）",
+  "indexPlace": "不丹 · 通萨，推测拍摄地",
+  "place": "档案称其为来自拉萨一座寺院的僧医，推测摄于通萨。",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案肖像",
+  "material": "深色斜披和叠层僧衣；原纤维未详",
+  "short": "僧医的深色披层斜过上身，腰及下身有聚拢衣褶。",
+  "background": "英国图书馆 Photo 20(40) 将其记为通萨地方长官的医护侍从，怀特出版图注明确描述其年长。",
+  "caveat": "条目按拍摄地归档，主图移去仪式器物并用单色示意。原料及色彩未录。",
+  "sources": [
+    [
+      "英国图书馆 · 通萨僧医肖像，Photo 20(40)",
+      "https://searcharchives.bl.uk/catalog/040-003040768"
+    ],
+    [
+      "约翰·克劳德·怀特 · 《Castles in the Air》，1914 年，第 448 页",
+      "https://scholarworks.utep.edu/utep_add_items/1/"
+    ],
+    [
+      "参考图版权标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/bt-trongsa-lama-1905-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "John Claude White 摄，1914 年出版；扫描图缩放转 WebP。公有领域。"
+}

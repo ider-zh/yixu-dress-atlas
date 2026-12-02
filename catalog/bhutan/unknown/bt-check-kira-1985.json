@@ -1,0 +1,36 @@
+{
+  "id": "bt-check-kira-1985",
+  "title": "细格纹 Pangtsi 羊毛基拉",
+  "country": "不丹",
+  "region": "亚洲",
+  "bhutanPeriod": "制度改革与对外开放",
+  "bhutanRegion": "地点未详",
+  "date": 1985,
+  "yearRange": [
+    1960,
+    1990
+  ],
+  "when": "约 1960–1990 年（馆藏估年）",
+  "indexPlace": "不丹 · 不丹东部纹样，织造地点未详",
+  "place": "馆方将纹样源流归于不丹东部，所藏衣物的制作地点只标为不丹。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "material": "羊毛，九幅窄织片拼合",
+  "short": "细密深浅格纹重复，表面平整，下裹轮廓取自馆方所载基拉穿法。",
+  "background": "馆藏 1990.56 将白底红黑格称为 Pangtsi，说明纹样受到印度阿萨姆织物影响，二十世纪八十年代末再见于男女衣装。",
+  "caveat": "估年范围取馆藏。主图格纹色取馆方说明与照片的合参，扣件、腰带和内衫由穿法示意。",
+  "sources": [
+    [
+      "旧金山亚洲艺术博物馆 · 方格基拉 1990.56",
+      "https://searchcollection.asianart.org/objects/11329/womans-garment-in-checkered-pattern"
+    ]
+  ],
+  "reference": null
+}

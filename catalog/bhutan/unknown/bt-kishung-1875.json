@@ -1,0 +1,42 @@
+{
+  "id": "bt-kishung-1875",
+  "title": "十九世纪 Kishung 披衣的金褐底与窄纹边",
+  "country": "不丹",
+  "region": "亚洲",
+  "bhutanPeriod": "杜阿尔战争至王国建立前",
+  "bhutanRegion": "地点未详",
+  "date": 1875,
+  "yearRange": [
+    1850,
+    1900
+  ],
+  "when": "约 1850–1900 年（展品断代）",
+  "indexPlace": "不丹 · 不丹，产地未细分",
+  "place": "檀香山艺术博物馆展品照片提供不丹产地，具体地区未见于图注。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "material": "棉、韧皮纤维、丝、羊毛；平纹及连续和断续补纬",
+  "short": "浅金褐织物由较深的窄边框住，织面可见成列细纹和接缝。",
+  "background": "展品以 Kishung 登记，图注将它解释为披衣并列出多种原纤维与补纬技法。",
+  "caveat": "复原按馆藏正面织物示意披挂。穿者、背面穿法和内搭均未由这件展品确认。",
+  "sources": [
+    [
+      "檀香山艺术博物馆展品 · Kishung 披衣",
+      "https://commons.wikimedia.org/wiki/File:Kishung_from_Bhutan%2C_c._1850-1900%2C_Honolulu_Museum_of_Art_.JPG"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/bt-kishung-1875-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Hiart 摄，檀香山艺术博物馆藏展品，CC0 1.0，缩放转 WebP。"
+}

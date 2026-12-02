@@ -1,0 +1,42 @@
+{
+  "id": "bt-thimphu-davis-1783",
+  "title": "廷布宗堡近旁水彩里的橙红斜披长衣",
+  "country": "不丹",
+  "region": "亚洲",
+  "bhutanPeriod": "竹巴政权与宗堡时期",
+  "bhutanRegion": "帕罗、廷布与西部河谷",
+  "date": 1783,
+  "yearRange": [
+    1783,
+    1783
+  ],
+  "when": "1783 年（画作断代）",
+  "indexPlace": "不丹 · 廷布扎西却宗附近，画中地点",
+  "place": "馆藏题名说明画的是扎西却宗与步桥。",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史水彩人物细节"
+  ],
+  "evidence": true,
+  "evidenceType": "历史水彩人物细节",
+  "material": "画中橙红肩披与较深褶影；原料未详",
+  "short": "原画靠水一侧最左的站者让橙红衣幅自一侧肩部垂下，另一上臂可见，衣褶延伸近踝。",
+  "background": "这件 Samuel Davis 1783 年水彩将近景人物置于步桥和宗堡环境之中。",
+  "caveat": "主图依可见轮廓复原。作品尺度不足以确认人物身份、是否为僧侣、衣料或完整鞋履。",
+  "sources": [
+    [
+      "耶鲁英国艺术中心 · 扎西却宗与步桥，B1977.14.275",
+      "https://collections.britishart.yale.edu/catalog/tms:9103"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/bt-thimphu-davis-1783-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Samuel Davis，1783，耶鲁英国艺术中心 B1977.14.275。CC0 局部裁切，显示水边人物。"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bt-jongkhar-girl-2009",
+  "title": "东部 Jongkhar 女孩的红外衣与粉领",
+  "country": "不丹",
+  "region": "亚洲",
+  "bhutanPeriod": "宪政时期与当代",
+  "bhutanRegion": "塔希冈、梅拉克与萨克滕",
+  "date": 2009,
+  "yearRange": [
+    2009,
+    2009
+  ],
+  "when": "2009 年 5 月 6 日（照片日期）",
+  "indexPlace": "不丹 · Jongkhar，摄影说明中的东部地名",
+  "place": "摄影者称地点为不丹东部 Jongkhar，采用原拼写，具体行政归属未核实。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方生活彩色照片"
+  ],
+  "evidence": true,
+  "evidenceType": "地方生活彩色照片",
+  "material": "红外衣、彩线与粉色衣缘；纤维未详",
+  "short": "合影中左侧女孩的红外衣前有斜向彩线，领口衣层为对比鲜明的粉色。",
+  "background": "RadioFreeBarton 拍下两位衣色不同的女孩，为东部儿童服饰的一例。",
+  "caveat": "以照片可见的上半身为限。未据相机日期推定衣物制成年份，也未确定下装。",
+  "sources": [
+    [
+      "RadioFreeBarton 摄 · 不丹东部 Jongkhar 女孩合照",
+      "https://commons.wikimedia.org/wiki/File:Girl_kids_of_Bhutan.jpg"
+    ],
+    [
+      "参考图授权 · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "reference": "images/bt-jongkhar-girl-2009-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "RadioFreeBarton 摄，CC BY 2.0。参考图缩放转 WebP；主图重绘左侧女孩的衣装。"
+}
