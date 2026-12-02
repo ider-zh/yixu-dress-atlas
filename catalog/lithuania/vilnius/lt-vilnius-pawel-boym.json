@@ -1,0 +1,45 @@
+{
+  "id": "lt-vilnius-pawel-boym",
+  "title": "维尔纽斯市民波伊姆的黑外衣与宽蕾丝领",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "维尔纽斯及周边",
+  "lithuaniaPeriod": "波兰－立陶宛联邦与普鲁士边境",
+  "date": 1675,
+  "yearRange": [
+    1670,
+    1680
+  ],
+  "when": "约 1670 年代至 1680 年（肖像断代）",
+  "indexPlace": "立陶宛 · 维尔纽斯，人物身份",
+  "place": "肖像所示 Paweł Boym 是维尔纽斯市政长官。绘画地点未据此推定。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史油画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史油画",
+  "material": "肖像所示织物与蕾丝，原件材质未详",
+  "short": "深色外衣自领下密扣，宽大浅色蕾丝从颈部铺至肩胸，袖部露出浅织物。",
+  "background": "立陶宛大公宫博物馆的展览确认人物身份。维尔纽斯大学的大公国历史专题以这幅画说明当时城市服饰吸收的法式剪裁。",
+  "caveat": "复原只取原画所见上身。年代取各来源的概略范围，具体作者、纤维与衣服背面未获确认。",
+  "sources": [
+    [
+      "立陶宛大公宫博物馆 · 维尔纽斯历史展",
+      "https://www.valdovurumai.lt/en/exhibitions/item/7491/"
+    ],
+    [
+      "维尔纽斯大学 · Burghers' Clothing",
+      "https://www.ldkistorija.lt/burghers-clothing/"
+    ],
+    [
+      "肖像图像 · yulia.blonska 摄著录",
+      "https://flickr.com/photos/132111519@N07/17154760518"
+    ]
+  ],
+  "reference": null
+}

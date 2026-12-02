@@ -1,0 +1,47 @@
+{
+  "id": "lt-vilna-pauly-woman",
+  "title": "维尔纳省石印女子的浅头巾与深色裙",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "维尔纽斯及周边",
+  "lithuaniaPeriod": "帝国统治与民族复兴",
+  "date": 1862,
+  "yearRange": [
+    1862,
+    1862
+  ],
+  "when": "1862 年（印本出版）",
+  "indexPlace": "立陶宛 · 历史上的维尔纳省",
+  "place": "原版标为维尔纳省。旧行政区大于今日维尔纽斯市区，具体村落未载。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色石印"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色石印",
+  "material": "印刷所示织物，实际纤维未详",
+  "short": "女子的浅头巾向后垂下，浅色膨袖围住深色衣身，长裙为较深灰绿调。",
+  "background": "保利 1862 年图版并置男女，可对照两人帽和鞋的配色关系。",
+  "caveat": "只取右侧女像。图版没有记录衣料原色、身分和穿用场合。",
+  "sources": [
+    [
+      "德奥多尔·保利 · 1862 年俄罗斯帝国民族志图版",
+      "https://upload.wikimedia.org/wikipedia/commons/a/aa/Description_ethnographique_des_peuples_de_la_Russie.pdf#page=166"
+    ],
+    [
+      "图版研究与再版考证",
+      "https://res.mdpi.com/d_attachment/societies/societies-11-00017/article_deploy/societies-11-00017.pdf#page=5"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/lt-vilna-pauly-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "保利 1862 年公有领域刊本，裁出原版画，转为 WebP。"
+}

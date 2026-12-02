@@ -1,0 +1,41 @@
+{
+  "id": "lt-druskininkai-woman",
+  "title": "德鲁斯基宁凯附近女子的头巾和长裙",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "祖基亚与南部",
+  "lithuaniaPeriod": "帝国统治与民族复兴",
+  "date": 1848,
+  "yearRange": [
+    1848,
+    1848
+  ],
+  "when": "1848 年（印本出版）",
+  "indexPlace": "立陶宛 · 德鲁斯基宁凯周边",
+  "place": "图版题名将人物归于德鲁斯基宁凯周边，未列乡村。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服装石印"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服装石印",
+  "material": "石印所示布料，纤维和原色未详",
+  "short": "左侧人像的头部覆以包巾，腰下长裙向脚边展开，外层可辨浅深搭叠。",
+  "background": "Kraszewski 与 Wolfgang 的《Druskieniki》刊有三位周边女性，后来研究重印原版。",
+  "caveat": "复原以重刊图像左侧为准，省去篮子。出版年不等于人物实际活动年代。",
+  "sources": [
+    [
+      "维陶塔斯马格努斯大学 · 《德鲁斯基宁凯》图版研究，PDF 第 38 页",
+      "https://portalcris.vdu.lt/server/api/core/bitstreams/8860ed21-c863-4c6f-9abb-50a4202f153f/content#page=38"
+    ],
+    [
+      "Kraszewski 和 Wolfgang · 1848 年版书目",
+      "https://pl.wikisource.org/wiki/Druskieniki"
+    ]
+  ],
+  "reference": null
+}

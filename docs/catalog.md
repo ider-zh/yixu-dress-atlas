@@ -52,6 +52,7 @@
 | `algeriaPeriod`、`algeriaRegion` | 阿尔及利亚七期服饰时间线与今地理分区。沿海城市、山地、撒哈拉北缘及南部绿洲分别以证据地点归组。 |
 | `madagascarPeriod`、`madagascarRegion` | 马达加斯加六期服饰时间线与今地理分区。高地、东部、南部、西部和北部按证据地点归组。 |
 | `boliviaPeriod`、`boliviaRegion` | 玻利维亚七期服饰时间线与今地理分区。高原、山谷、查科及东部和北部低地按证据地点归组。 |
+| `lithuaniaPeriod`、`lithuaniaRegion` | 立陶宛七个历史阶段。按今地理地点或来源明确的五个民俗地区归组，维尔纽斯城及近郊另列。每条注明地名与物件、穿着者或图像的关系。 |
 | `estoniaPeriod`、`estoniaRegion` | 爱沙尼亚七个历史阶段和今地理分区。服饰所记教区、岛屿及社群的历史归属见各条。按出土、制作、穿用或摄影地点归组。 |
 | `kenyaPeriod`、`kenyaRegion` | 肯尼亚六个历史阶段与今地理分区。海岸包括拉穆群岛及蒙巴萨，北部裂谷包括图尔卡纳湖与周边，西部包含维多利亚湖流域。按各条的出土、制作、穿用或摄影地点归组。 |
 | `malaysiaPeriod`、`malaysiaRegion` | 马来西亚五期服饰时间线与今地理分区。半岛各区、砂拉越与沙巴按证据地点归组。 |

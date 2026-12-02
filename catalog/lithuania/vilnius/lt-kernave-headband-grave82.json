@@ -1,0 +1,36 @@
+{
+  "id": "lt-kernave-headband-grave82",
+  "title": "克尔纳韦 82 号墓头带的鎏金银饰牌",
+  "country": "立陶宛",
+  "region": "欧洲",
+  "lithuaniaRegion": "维尔纽斯及周边",
+  "lithuaniaPeriod": "王国与立陶宛大公国",
+  "date": 1340,
+  "yearRange": [
+    1275,
+    1390
+  ],
+  "when": "约 1275–1390 年（墓地使用范围）",
+  "indexPlace": "立陶宛 · 克尔纳韦",
+  "place": "出土于克尔纳韦墓地 82 号墓，墓地位于今希尔温托斯区。",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古头饰与研究图"
+  ],
+  "evidence": true,
+  "evidenceType": "考古头饰与研究图",
+  "material": "鎏金银饰牌、小珠，原绦带为织物或皮革",
+  "short": "饰牌分为拱顶的大件和较小的方形件，较小的牌上有四瓣花纹。组图还标出每件的排列。",
+  "background": "Gintautas Vėlius 将头带与同墓饰物记录于图 1。出土饰牌支持额前带状结构的复原。",
+  "caveat": "墓地总体断代用于索引。束带底材、正面卷曲与一部分饰牌的缺失细节未确认。",
+  "sources": [
+    [
+      "立陶宛历史学研究所 · Gintautas Vėlius，图 1，82 号墓",
+      "https://www.istorija.lt/data/public/uploads/2020/10/la_21_383-398.pdf#page=4"
+    ]
+  ],
+  "reference": null
+}
