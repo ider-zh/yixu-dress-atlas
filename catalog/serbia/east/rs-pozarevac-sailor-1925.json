@@ -1,0 +1,37 @@
+{
+  "id": "rs-pozarevac-sailor-1925",
+  "title": "波扎雷瓦茨男孩的宽檐帽与水手领",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "东部山地与蒂莫克河谷",
+  "serbiaPeriod": "南斯拉夫王国与战争",
+  "date": 1925,
+  "yearRange": [
+    1923,
+    1927
+  ],
+  "when": "约 1925 年（档案断代）",
+  "indexPlace": "塞尔维亚 · 波扎雷瓦茨",
+  "place": "地方历史档案展览刊登这一儿童肖像。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "城市档案肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "城市档案肖像",
+  "material": "帽、衬衣、领巾、短裤及袜，纤维未详",
+  "short": "深色上衣有带浅色条纹的宽翻领，胸前打有浅领巾，短裤下露浅袜和深鞋。",
+  "background": "档案馆在地方时装史图录登记 Vojislav Dragića Marinković 的照片和原档案号 Sloga 53/39。",
+  "caveat": "仅还原照片中可确认的明暗和穿法，领巾与织物的实际颜色未录。",
+  "sources": [
+    [
+      "波扎雷瓦茨历史档案馆 · 服饰图录，Sloga 53/39",
+      "https://arhivpozarevac.org.rs/Dokumenta/Moda%20u%20Pozarevcu%201880-1929_web.pdf#page=53"
+    ]
+  ],
+  "reference": null
+}

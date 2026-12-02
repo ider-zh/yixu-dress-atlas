@@ -1,0 +1,42 @@
+{
+  "id": "rs-sopocani-helen",
+  "title": "索波恰尼海伦王后的紫衣与金色饰带",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "西部山区与西南拉什卡",
+  "serbiaPeriod": "尼曼雅王朝与中世纪诸国",
+  "date": 1265,
+  "yearRange": [
+    1263,
+    1268
+  ],
+  "when": "1263–1268 年（研究断代）",
+  "indexPlace": "塞尔维亚 · 新帕扎尔附近，索波恰尼修道院",
+  "place": "研究定位于索波恰尼圣三一教堂前厅东南角。",
+  "group": [
+    "女性",
+    "成人",
+    "王室"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "修道院历史壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "修道院历史壁画",
+  "material": "画中紫色衣料、金色纹样和环冠，材质未详",
+  "short": "壁画中的成年人物头戴开式冠，紫红衣层有纵向金色装饰，侧部还能辨认圆形装饰。",
+  "background": "图 1 记录海伦王后与年轻的斯特凡·乌罗什二世。作者据此分析拜占庭王室衣饰对本地王后图像的影响。",
+  "caveat": "图面存在磨损，复原保留上身可辨轮廓和主色，具体织物结构和完整纹样未推定。",
+  "sources": [
+    [
+      "中世纪王室图像研究 · 海伦王后，图 1",
+      "https://mdpi-res.com/bookfiles/book/6324/Encyclopedia_of_Medieval_Royal_Iconography.pdf#page=54"
+    ],
+    [
+      "联合国教科文组织 · 斯塔里拉斯与索波恰尼",
+      "https://whc.unesco.org/en/list/96/"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": "rs-sopocani-prince",
+  "title": "索波恰尼少年王子像的深色衣层与浅饰缘",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "西部山区与西南拉什卡",
+  "serbiaPeriod": "尼曼雅王朝与中世纪诸国",
+  "date": 1265,
+  "yearRange": [
+    1263,
+    1268
+  ],
+  "when": "约 1263–1268 年（索波恰尼前厅画组）",
+  "indexPlace": "塞尔维亚 · 新帕扎尔附近，索波恰尼修道院",
+  "place": "原图题注将两位年轻王子的像定位于索波恰尼。",
+  "group": [
+    "男性",
+    "青少年",
+    "王室"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "修道院历史壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "修道院历史壁画",
+  "material": "画中衣料及饰缘，原纤维未详",
+  "short": "右侧少年上衣底色较深，肩和胸前残存浅色分段纹样。画面可辨头部和上身轮廓。",
+  "background": "历史壁画图库将两人说明为年轻的德拉古廷和米卢廷，约 1260 年代该修道院的赞助人画组也包含王室成员。",
+  "caveat": "只取右边人物的上半身；资料题注未逐一标注左右姓名，实际年龄和织物色泽未详。",
+  "sources": [
+    [
+      "塞尔维亚艺术文化档案 · 原图及双人题记",
+      "https://commons.wikimedia.org/wiki/File:Fresco_of_young_Stefan_Dragutin_and_Stefan_Milutin%2C_Sopo%C4%87ani.jpg"
+    ],
+    [
+      "索波恰尼前厅壁画断代研究",
+      "https://mdpi-res.com/bookfiles/book/6324/Encyclopedia_of_Medieval_Royal_Iconography.pdf#page=54"
+    ]
+  ],
+  "reference": null
+}

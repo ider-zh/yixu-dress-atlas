@@ -1,0 +1,42 @@
+{
+  "id": "rs-pancevo-roman-fibula",
+  "title": "潘切沃罗马时期的菱形珐琅别针",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "伏伊伏丁那与北部平原",
+  "serbiaPeriod": "史前、罗马与早期中世纪",
+  "date": 350,
+  "yearRange": [
+    200,
+    399
+  ],
+  "when": "公元 3–4 世纪（馆藏断代）",
+  "indexPlace": "塞尔维亚 · 潘切沃，Donjovaroška ciglana",
+  "place": "馆藏影像以潘切沃下城区砖厂遗址为出土地。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古衣饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古衣饰实物",
+  "material": "青铜、珐琅",
+  "short": "菱形主体中部呈红褐圆形，外围的浅绿装饰由深色铜框包围，两端各有小型凸出结构。",
+  "background": "潘切沃国家博物馆的影像将原件著录为罗马时期青铜珐琅别针。可据正面照片核对色块和外形。",
+  "caveat": "复原显示现存正面，针背、服装固定位置及穿者未据该照片推定。",
+  "sources": [
+    [
+      "潘切沃国家博物馆 · 青铜珐琅别针",
+      "https://commons.wikimedia.org/wiki/File:Pan%C4%8Devo-Donjovaro%C5%A1ka_ciglana%2C_Fibula%2C_bronzna%2C_emajl%2C_anti%C4%8Dki_period%2C_3-4._vek.jpg"
+    ],
+    [
+      "参考图及复原图许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/rs-pancevo-roman-fibula-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Vladimir Kajlovic 摄，潘切沃国家博物馆供图，CC BY-SA 4.0。原图缩放转 WebP，复原图沿用相同许可。"
+}

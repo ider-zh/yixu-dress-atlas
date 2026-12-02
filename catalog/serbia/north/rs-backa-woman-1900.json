@@ -1,0 +1,46 @@
+{
+  "id": "rs-backa-woman-1900",
+  "title": "巴奇卡女子服装的酒红前幅和白色泡袖",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "伏伊伏丁那与北部平原",
+  "serbiaPeriod": "起义、公国与王国",
+  "date": 1905,
+  "yearRange": [
+    1890,
+    1917
+  ],
+  "when": "19 世纪末至 20 世纪初（馆藏组合）",
+  "indexPlace": "塞尔维亚 · 巴奇卡；诺维萨德近郊与弗尔巴斯",
+  "place": "背心和围裙著录为诺维萨德近郊，白上衣著录为弗尔巴斯，裙定位巴奇卡。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志博物馆组合"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志博物馆组合",
+  "material": "馆藏上衣、背心、裙和前幅，纤维未详",
+  "short": "宽白袖与前襟浅织物形成体量，酒红色合身背心有浅饰边，暗酒红围裙覆盖浅色长裙。",
+  "background": "伏伊伏丁那博物馆记录上衣 930、背心 932、裙 947 与前幅 949，尺幅和色调可由全身陈列核对。",
+  "caveat": "按同一馆方展陈组合绘制，裙的确切年代未知。不同部件的制作地点各有著录。",
+  "sources": [
+    [
+      "伏伊伏丁那博物馆 · 巴奇卡塞尔维亚女装",
+      "https://commons.wikimedia.org/wiki/File:Serbian_folk_costume_Ba%C4%8Dka.jpg"
+    ],
+    [
+      "贝尔格莱德民族志博物馆 · 伏伊伏丁那服装收藏",
+      "https://etnografskimuzej.rs/en/zbirka/national-costumes-of-serbia-vojvodina/"
+    ],
+    [
+      "参考图及复原图许可 · CC BY-SA 3.0 塞尔维亚",
+      "https://creativecommons.org/licenses/by-sa/3.0/rs/"
+    ]
+  ],
+  "reference": "images/rs-backa-woman-1900-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "伏伊伏丁那博物馆捐赠影像，CC BY-SA 3.0 塞尔维亚。原图缩放转 WebP，图谱复原依相同许可提供。"
+}

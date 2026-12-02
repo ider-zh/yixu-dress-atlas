@@ -1,0 +1,42 @@
+{
+  "id": "rs-putnik-1782",
+  "title": "卡尔洛夫奇都主教普特尼克的红色肩幅",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "伏伊伏丁那与北部平原",
+  "serbiaPeriod": "奥斯曼与哈布斯堡诸辖区",
+  "date": 1782,
+  "yearRange": [
+    1782,
+    1785
+  ],
+  "when": "约 1782 年（肖像研究估年）",
+  "indexPlace": "塞尔维亚 · 斯雷姆斯基卡尔洛夫奇，人物职务",
+  "place": "人物任卡尔洛夫奇都主教，研究讨论的画像由维也纳委托，并存于贝尔格莱德宗教博物馆。",
+  "group": [
+    "男性",
+    "年长者",
+    "宗教人员"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像",
+  "material": "画中深红外层、肩幅及饰带，原纤维未详",
+  "short": "老年男子上身为暗红底色，较鲜艳的红色织物从颈部垂至胸前，配细带和悬饰。",
+  "background": "Aleksandra Čelovski 研究 1782 年接受勋章后的系列肖像，早期版本归于 Johann Donat 或其工作脉络。",
+  "caveat": "条目关注都主教着装，地点对应职务而非制作。仅复原画面可见上身，版本之间的细节有差别。",
+  "sources": [
+    [
+      "马蒂察塞尔维亚学会期刊 · 普特尼克肖像研究，图 4",
+      "https://www.maticasrpska.org.rs/stariSajt/casopisi/ZMSLU_50/10%20Celovski.pdf#page=8"
+    ],
+    [
+      "普特尼克肖像图像",
+      "https://commons.wikimedia.org/wiki/File:Mojsej_Putnik.jpg"
+    ]
+  ],
+  "reference": null
+}

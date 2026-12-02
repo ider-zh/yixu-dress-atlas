@@ -1,0 +1,42 @@
+{
+  "id": "rs-vranje-children-c1900",
+  "title": "弗拉涅明信片里的儿童宽松浅长衣",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "尼什与南部河谷",
+  "serbiaPeriod": "起义、公国与王国",
+  "date": 1900,
+  "yearRange": [
+    1890,
+    1910
+  ],
+  "when": "1890–1910 年（图书馆断代）",
+  "indexPlace": "塞尔维亚 · 弗拉涅，历史上的罗姆人街区",
+  "place": "弗拉涅公共图书馆将旧照地点著录为城内历史街区。",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案摄影明信片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案摄影明信片",
+  "material": "浅色长衣，纤维未详",
+  "short": "画面右侧儿童队列中，双手举起的小孩穿一件宽松浅长衣，衣身下摆展开。",
+  "background": "弗拉涅公共图书馆保存该明信片，街区居民与儿童共同入镜，给日常穿着提供了线索。",
+  "caveat": "仅还原可辨认的浅衣轮廓和明暗。个体性别、族群与衣料未据照片推定。",
+  "sources": [
+    [
+      "弗拉涅博拉·斯坦科维奇公共图书馆 · 明信片 005",
+      "https://commons.wikimedia.org/wiki/File:Old_postcard_of_Vranje_005.jpg"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/rs-vranje-children-c1900-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "弗拉涅博拉·斯坦科维奇公共图书馆的旧明信片 005，CC0 1.0，完整照片缩放转 WebP。"
+}

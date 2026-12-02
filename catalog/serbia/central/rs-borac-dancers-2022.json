@@ -1,0 +1,42 @@
+{
+  "id": "rs-borac-dancers-2022",
+  "title": "博拉奇儿童圆圈舞的深背心与彩织腰带",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "舒马迪亚与中部摩拉瓦河谷",
+  "serbiaPeriod": "塞尔维亚共和国与当代",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年 10 月 18 日（现场照片）",
+  "indexPlace": "塞尔维亚 · 博拉奇，舒马迪亚",
+  "place": "照片题注说明摄于博拉奇村，人物为圆圈舞组织的孩子。",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民俗活动现场照片"
+  ],
+  "evidence": true,
+  "evidenceType": "民俗活动现场照片",
+  "material": "舞衣袖、深背心与彩织腰带，纤维未详",
+  "short": "画面右下的人物层叠穿着宽浅袖与深背心，腰部有多个颜色组成的织带。",
+  "background": "照片从圆圈下方仰拍，记录同一活动中不同参与者的背心、衣袖、腰带及头部搭配。",
+  "caveat": "仅取右下方人物并保留可见上身。具体年龄、性别及表演服制作地未录。",
+  "sources": [
+    [
+      "Eg02kg 摄 · 博拉奇圆圈舞影像",
+      "https://commons.wikimedia.org/wiki/File:Serbian_Folklore.jpg"
+    ],
+    [
+      "参考图及复原图许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/rs-borac-dancers-2022-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Eg02kg 摄，CC BY-SA 4.0。原图缩放转 WebP，复原取画面右下服装并沿用相同许可。"
+}
