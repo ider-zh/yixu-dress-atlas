@@ -1,0 +1,38 @@
+{
+  "id": "bo-tinguipaya-ayarachi-cloak",
+  "title": "波托西廷吉帕亚 Ayarachi 图像中的宽檐羽帽与棕披衣",
+  "country": "玻利维亚",
+  "region": "南美洲",
+  "boliviaRegion": "波托西与南部高原",
+  "boliviaPeriod": "西班牙殖民时期",
+  "date": 1790,
+  "yearRange": [
+    1750,
+    1830
+  ],
+  "when": "约 1750–1830 年（馆藏断代）",
+  "indexPlace": "玻利维亚 · 廷吉帕亚，波托西",
+  "place": "索乌玛雅博物馆按画题把左侧穿着者归于廷吉帕亚。画作制作地点未据此推定。",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "馆藏历史绘画",
+  "material": "颜料所示织物、饰带及帽饰；实物材质未详",
+  "tags": [
+    "馆藏历史绘画"
+  ],
+  "short": "男乐者戴大宽檐浅帽，冠上有高而细的羽饰。棕色披衣带粉色窄边，肩背浅片上垂几道彩绳。",
+  "background": "索乌玛雅博物馆将这幅作品归给未署名的欧洲画家，断为 1750–1830 年。画中男性与右侧女性组成舞乐场景。",
+  "caveat": "画作宽断代横跨分期，按中值索引。复原只呈左侧乐者，帽饰、绑腿、披衣实物材料与演奏动作未作推定。",
+  "sources": [
+    [
+      "索乌玛雅博物馆／Google Arts & Culture · 廷吉帕亚人物服装",
+      "https://artsandculture.google.com/asset/traje-de-un-indio-del-pueblo-de-tinguipaya-bolivia-an%C3%B3nimo-europeo/3gGivmoXXbpdhA?hl=es"
+    ]
+  ],
+  "reference": null
+}
