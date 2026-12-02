@@ -1,0 +1,36 @@
+{
+  "id": "ee-tartu-buttonhole",
+  "title": "塔尔图蒙加街红棕毛织残片上的丝线扣眼",
+  "country": "爱沙尼亚",
+  "region": "欧洲",
+  "estoniaRegion": "南部与塔尔图",
+  "estoniaPeriod": "中世纪城镇与利沃尼亚",
+  "date": 1475,
+  "yearRange": [
+    1300,
+    1599
+  ],
+  "when": "14–16 世纪（塔尔图蒙加街遗存范围）",
+  "indexPlace": "爱沙尼亚 · 塔尔图，蒙加街 12 号",
+  "place": "图版编号 TM A-115:1029 来自塔尔图蒙加街 12 号的历史地层。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古衣料残片"
+  ],
+  "evidence": true,
+  "evidenceType": "考古衣料残片",
+  "material": "毛织物与丝缝线",
+  "short": "红棕织物上能看到三处窄扣眼。丝线沿孔缘排布，开口离布边不远。",
+  "background": "《Studia Vernacula》图 18:2 并列毛织物的正反面，并将其作为丝线扣眼的实例。",
+  "caveat": "图谱呈现图 18:2 的局部，按地层年代中值索引。原衣的款式、扣子和染料不明。",
+  "sources": [
+    [
+      "塔尔图大学《Studia Vernacula》 · 毛衣缝法研究，图 18:2",
+      "https://ojs.utlib.ee/index.php/SV/article/download/18404/13169#page=21"
+    ]
+  ],
+  "reference": null
+}

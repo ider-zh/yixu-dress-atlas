@@ -1,0 +1,36 @@
+{
+  "id": "ee-siksala-shawl",
+  "title": "锡克萨拉墓地肩披残角与铜合金饰边",
+  "country": "爱沙尼亚",
+  "region": "欧洲",
+  "estoniaRegion": "东南部与塞托",
+  "estoniaPeriod": "中世纪城镇与利沃尼亚",
+  "date": 1350,
+  "yearRange": [
+    1200,
+    1499
+  ],
+  "when": "13–15 世纪（图版所涉墓地年代）",
+  "indexPlace": "爱沙尼亚 · 沃鲁郡，锡克萨拉",
+  "place": "塔林大学考古藏品来自沃鲁郡锡克萨拉墓地。",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古衣料残片"
+  ],
+  "evidence": true,
+  "evidenceType": "考古衣料残片",
+  "material": "织物与铜合金扣饰",
+  "short": "图版左上为一角带深色残布的肩披，边缘密缀细小铜合金件，保存呈不规则折角。",
+  "background": "Heiki Valk 将残角放在锡克萨拉女性的披肩与饰件传统中讨论。原图同时展示多种墓地饰物。",
+  "caveat": "器物图只重现肩披残角。原披肩尺寸、中段纹路、织物初始配色与搭配的首饰不能由这块残片确认。",
+  "sources": [
+    [
+      "Heiki Valk · 《Eesti kunsti ajalugu》印刷页 82，墓葬图版",
+      "https://sisu.ut.ee/wp-content/uploads/sites/625/Eesti-kunsti-ajalugu-1-Ida-Eesti-mitte-eestlased-sisu_lk1-544-81-82-11.pdf#page=2"
+    ]
+  ],
+  "reference": null
+}

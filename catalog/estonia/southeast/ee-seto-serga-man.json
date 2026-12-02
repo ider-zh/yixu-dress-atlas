@@ -1,0 +1,47 @@
+{
+  "id": "ee-seto-serga-man",
+  "title": "塞尔加村塞托男子的浅长衣与深色束带",
+  "country": "爱沙尼亚",
+  "region": "欧洲",
+  "estoniaRegion": "东南部与塞托",
+  "estoniaPeriod": "战争、占领与苏联时期",
+  "date": 1952,
+  "yearRange": [
+    1952,
+    1952
+  ],
+  "when": "1952 年（档案拍摄日期）",
+  "indexPlace": "爱沙尼亚 · 今塞托马，塞尔加村",
+  "place": "博物馆记录拍于当时梅雷迈埃一带的塞尔加村。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见上衣与靴，衣料原色未详",
+  "short": "长外衣色调浅，衣襟和腰部收拢，帽、靴与腰部配件较深。",
+  "background": "Uudu Rips 摄，爱沙尼亚国家博物馆 ERM Fk 1216:57。记录称人物 Ivan Allapuu 穿姑姨辈亲属配偶的衣服。",
+  "caveat": "档案所记年份为本次民族志拍摄日期，衣服本身可能更早，不据此推定制作年。复原沿用照片明暗。",
+  "sources": [
+    [
+      "爱沙尼亚博物馆目录 MuIS · ERM Fk 1216:57",
+      "https://www.muis.ee/museaalview/708479"
+    ],
+    [
+      "Uudu Rips 摄影档案扫描",
+      "https://commons.wikimedia.org/wiki/File:Seto_man_in_traditional_costume_ERM_Fk_1216_57.jpg"
+    ],
+    [
+      "参考图授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/ee-seto-serga-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Uudu Rips，1952 年，爱沙尼亚国家博物馆 ERM Fk 1216:57。开放扫描 CC BY 4.0，等比转为 WebP。"
+}

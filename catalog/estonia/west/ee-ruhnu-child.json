@@ -1,0 +1,41 @@
+{
+  "id": "ee-ruhnu-child",
+  "title": "鲁赫努岛儿童的软檐帽与双排扣浅外衣",
+  "country": "爱沙尼亚",
+  "region": "欧洲",
+  "estoniaRegion": "西部沿海及岛屿",
+  "estoniaPeriod": "共和国初期",
+  "date": 1935,
+  "yearRange": [
+    1930,
+    1940
+  ],
+  "when": "约 1930–1940 年（档案估计）",
+  "indexPlace": "爱沙尼亚 · 鲁赫努岛",
+  "place": "档案题名把合照地点登记为鲁赫努岛，具体村落未载。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见帽面、外衣及深色钮扣",
+  "short": "前排近中央儿童戴软檐帽，浅外衣以两列深扣与翻领收合，袖口可见深浅条带。",
+  "background": "Nikolai Königsfest 摄，爱沙尼亚历史博物馆 AM F 31625。馆方备注前几排儿童着鲁赫努地方服装。",
+  "caveat": "复原取前排跪坐儿童，以档案区间中值索引。衣料的实际颜色、穿者姓名和确切年龄未录，脚部为画幅边缘。",
+  "sources": [
+    [
+      "爱沙尼亚历史博物馆 · AM F 31625",
+      "https://muis.ee/museaalview/396318"
+    ],
+    [
+      "Ajapaik · 鲁赫努居民合照",
+      "https://ajapaik.ee/photo/105817/grupipilt-ruhnu-saare-elanikud-esimestes-ridades/"
+    ]
+  ],
+  "reference": null
+}

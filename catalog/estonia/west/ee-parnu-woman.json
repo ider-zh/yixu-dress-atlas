@@ -1,0 +1,43 @@
+{
+  "id": "ee-parnu-woman",
+  "title": "派尔努女子的平宽头饰与浅纹围裙",
+  "country": "爱沙尼亚",
+  "region": "欧洲",
+  "estoniaRegion": "西部沿海及岛屿",
+  "estoniaPeriod": "俄罗斯帝国时期",
+  "date": 1778,
+  "yearRange": [
+    1778,
+    1778
+  ],
+  "when": "1778 年（绘图年代）",
+  "indexPlace": "爱沙尼亚 · 派尔努一带",
+  "place": "图录将服装归于派尔努一带。人物具体住处未录。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史水彩图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史水彩图像",
+  "material": "图画所示衣料和胸饰，实物材质未详",
+  "short": "左起第一个完整女子戴宽而平的帽，长外层较深，胸前有多条浅色饰线，腰前围浅色纵纹裙幅。",
+  "background": "Börger 1778 年图样由 Brotze 图册保存，画面把数位成年人与一位较小人物并列。",
+  "caveat": "复原依据图中左侧该女性。实际颜色、帽面材质和胸饰结构未详。",
+  "sources": [
+    [
+      "Börger 图样、Brotze 图册 · 1778 年派尔努民间服饰",
+      "https://commons.wikimedia.org/wiki/File:Tavaline_eestlaste_rõivastus_Pärnumaal,_18._saj.jpg"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ee-parnu-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1778 年水彩图，公有领域。保留整幅并转为 WebP。"
+}

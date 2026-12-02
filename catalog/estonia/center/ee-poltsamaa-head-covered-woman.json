@@ -1,0 +1,47 @@
+{
+  "id": "ee-poltsamaa-head-covered-woman",
+  "title": "波尔察马女子的浅头饰与胸前串饰",
+  "country": "爱沙尼亚",
+  "region": "欧洲",
+  "estoniaRegion": "中部与穆尔吉",
+  "estoniaPeriod": "俄罗斯帝国时期",
+  "date": 1777,
+  "yearRange": [
+    1777,
+    1777
+  ],
+  "when": "1777 年（画面题记）",
+  "indexPlace": "爱沙尼亚 · 波尔察马",
+  "place": "图画题记将人物置于波尔察马地区。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史水彩图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史水彩图像",
+  "material": "图像显示布幅、串饰与头饰",
+  "short": "标 a 的女子头戴浅色平顶头饰，两侧布幅伸向肩。胸前有多层浅调串饰，裙前与裙脚呈不同纹带。",
+  "background": "同图 a 和 b 提供一位女性服装的前后关系。博物馆研究据同期说明辨析披肩和其他人物的衣着。",
+  "caveat": "复原按标 a 的正面姿势。首饰材质、衣褶裁法和饰带配色未详。",
+  "sources": [
+    [
+      "Lilienfeldt 绘、Brotze 保存 · 波尔察马地方衣装图",
+      "https://commons.wikimedia.org/wiki/File:Põltsamaa_rahvariided,_Lilienfeldt.jpg"
+    ],
+    [
+      "维尔扬迪博物馆研究 · 该图各人物的辨识",
+      "https://muuseum.viljandimaa.ee/vana/aastaraamat/2008/jyrgen.pdf#page=35"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ee-poltsamaa-head-covered-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1777 年 Lilienfeldt 图，公有领域。保留整幅并转为 WebP。"
+}

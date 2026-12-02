@@ -1,0 +1,37 @@
+{
+  "id": "ee-sorve-elder-jakob",
+  "title": "瑟尔韦风笛手雅各布·乌斯的深帽与厚外衣",
+  "country": "爱沙尼亚",
+  "region": "欧洲",
+  "estoniaRegion": "西部沿海及岛屿",
+  "estoniaPeriod": "共和国初期",
+  "date": 1922,
+  "yearRange": [
+    1922,
+    1922
+  ],
+  "when": "1922 年 11 月（刊载），拍摄年未载",
+  "indexPlace": "爱沙尼亚 · 萨雷马岛，瑟尔韦，人物归属",
+  "place": "图注将人物登记为萨雷马岛瑟尔韦的风笛手；摄影地点未录。",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见织物，纤维未详",
+  "short": "长者戴沿短的平顶帽，穿深调外衣，领口叠见较浅的衬衣层。",
+  "background": "《Odamees》1922 年 11 月号印刷页 107，Jakob Uus 于图注标为 80 岁，照片署 Jakobson。",
+  "caveat": "复原取原刊右上照片，省去风笛。单色印刷未提供原色、衣长和精确面料。",
+  "sources": [
+    [
+      "爱沙尼亚国家图书馆 DIGAR · 《Odamees》印刷页 107",
+      "https://www.digar.ee/arhiiv/et/download/130198#page=13"
+    ]
+  ],
+  "reference": null
+}

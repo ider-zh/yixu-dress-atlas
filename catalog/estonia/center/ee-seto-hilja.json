@@ -1,0 +1,47 @@
+{
+  "id": "ee-seto-hilja",
+  "title": "希利娅·普拉克利自制的风格化塞托衣装",
+  "country": "爱沙尼亚",
+  "region": "欧洲",
+  "estoniaRegion": "中部与穆尔吉",
+  "estoniaPeriod": "战争、占领与苏联时期",
+  "date": 1948,
+  "yearRange": [
+    1948,
+    1949
+  ],
+  "when": "约 1948–1949 年（馆藏估计）",
+  "indexPlace": "爱沙尼亚 · 拉普拉县，迈尔亚马",
+  "place": "爱沙尼亚国家博物馆登记拍摄地点为拉普拉的迈尔亚马。衣装的文化来源为塞托。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "单色照片所见织物与剪裁",
+  "short": "坐姿肖像中浅衣覆盖双臂，下摆在腿前铺开，帽与衣缘有装饰对比。",
+  "background": "爱沙尼亚国家博物馆 ERM Fk 2992:91。Hilja Praakli 自制服装，曾在塔林学习刺绣，后在拉克韦雷和佩采里任教。",
+  "caveat": "复原仅取照片可见的衣形。该例用于呈现对塞托服装的再设计，原照片记录的是制作者对服装的改造，面料成分及前后穿着细节未详。",
+  "sources": [
+    [
+      "爱沙尼亚博物馆目录 MuIS · ERM Fk 2992:91",
+      "https://opendata.muis.ee/object/3122794"
+    ],
+    [
+      "馆藏开放扫描",
+      "https://commons.wikimedia.org/wiki/File:359038_ERM_Fk2992_91_359038_iscc.jpg"
+    ],
+    [
+      "参考图授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/ee-seto-hilja-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "爱沙尼亚国家博物馆 ERM Fk 2992:91，经 Finno-Ugric Dataspace 发布，CC BY 4.0，等比转为 WebP。"
+}
