@@ -1,0 +1,41 @@
+{
+  "id": "pa-panama-colonial-street-woman",
+  "title": "殖民时期巴拿马街装图的宽裙与横纹边",
+  "country": "巴拿马",
+  "region": "美洲",
+  "panamaRegion": "巴拿马城与运河中段",
+  "panamaPeriod": "西班牙殖民统治",
+  "date": 1790,
+  "yearRange": [
+    1789,
+    1794
+  ],
+  "when": "约 1790 年（考察图像分期）",
+  "indexPlace": "巴拿马 · 巴拿马城，图像题名关联",
+  "place": "西班牙馆方以巴拿马街装女子为题，服装身份不同于画作绘制地。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰绘图"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰绘图",
+  "material": "图绘披层、上衣与裙装，原纤维未详",
+  "short": "前方女子的宽裙上有浅色横纹，下身与收束的腰部形成对比。上身边缘描有数重细褶。",
+  "background": "巴拿马大学服饰论文图 5 把这组形象与马拉斯皮纳远征联系起来。美洲博物馆对相关街装画的作者归属仍保留疑问。",
+  "caveat": "以论文的画面灰阶重建。1790 是导览值，绘制地点、确切画家和衣物颜色未定。",
+  "sources": [
+    [
+      "巴拿马大学 · 波列拉研究，图 5",
+      "https://up-rid.up.ac.pa/9779/2/genesis_chavarria.pdf#page=32"
+    ],
+    [
+      "西班牙美洲博物馆 · 街装图 02224",
+      "https://ceres.mcu.es/pages/Main?inventary=02224&museum=50"
+    ]
+  ],
+  "reference": null
+}

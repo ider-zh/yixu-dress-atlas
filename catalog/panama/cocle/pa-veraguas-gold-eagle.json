@@ -1,0 +1,42 @@
+{
+  "id": "pa-veraguas-gold-eagle",
+  "title": "贝拉瓜斯展翅鹰形金坠",
+  "country": "巴拿马",
+  "region": "美洲",
+  "panamaRegion": "贝拉瓜斯与科克莱",
+  "panamaPeriod": "前殖民时期与地峡社群",
+  "date": 1100,
+  "yearRange": [
+    700,
+    1550
+  ],
+  "when": "公元 700–1550 年（馆藏断代，跨分期）",
+  "indexPlace": "巴拿马 · 贝拉瓜斯，文化归属",
+  "place": "馆方将制作者文化归于贝拉瓜斯，未载精确出土点。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "金",
+  "short": "鸟翼朝两侧展开，近中部有突出的头部轮廓，下方扁平部位向外延伸。",
+  "background": "大都会艺术博物馆说明贝拉瓜斯一带曾制作这种金质鸟形坠。此件目录号为 1979.206.491。",
+  "caveat": "断代跨越欧洲船队抵达的分期界标，按考古文化归入前殖民索引。未推定佩戴者、服饰位置或具体寓意。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 鹰形金坠 1979.206.491",
+      "https://www.metmuseum.org/art/collection/search/312701"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/pa-veraguas-gold-eagle-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "The Metropolitan Museum of Art，1979.206.491，Open Access CC0，照片缩放转 WebP。"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "pa-darien-shawl-1881",
+  "title": "雷克吕图册中达连坐者的深披幅与浅长裙",
+  "country": "巴拿马",
+  "region": "美洲",
+  "panamaRegion": "达连与东部雨林",
+  "panamaPeriod": "独立与哥伦比亚时期",
+  "date": 1881,
+  "yearRange": [
+    1881,
+    1881
+  ],
+  "when": "1881 年（图版出版）",
+  "indexPlace": "巴拿马 · 达连，图版所述地区",
+  "place": "同一版画以达连为地点归属，未指明村镇。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰版画",
+  "material": "图面披幅、长裙和帽，原纤维未详",
+  "short": "右侧坐者戴小宽檐帽，深披幅沿肩前斜过身侧，浅色长裙留有褶线。",
+  "background": "同一达连图版记录两种搭配，右侧坐姿可以看到深织幅披在衣裙之外。",
+  "caveat": "只取右侧衣装轮廓。原披幅用料、原色与系结方式未详。",
+  "sources": [
+    [
+      "哥伦比亚共和国银行文化馆 · 达连波列拉版画",
+      "https://www.banrepcultural.org/galeria-historica/932.htm"
+    ],
+    [
+      "塞万提斯虚拟图书馆 · 雷克吕 1881 年版",
+      "https://www.cervantesvirtual.com/portales/la_caida_de_constantinopla/obra/exploraciones-a-los-istmos-de-panama-y-de-darien-en-1876-1877-y-1878-880905/"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "pa-darien-pollera-1881",
+  "title": "雷克吕图册中达连女子的浅色荷叶领波列拉",
+  "country": "巴拿马",
+  "region": "美洲",
+  "panamaRegion": "达连与东部雨林",
+  "panamaPeriod": "独立与哥伦比亚时期",
+  "date": 1881,
+  "yearRange": [
+    1881,
+    1881
+  ],
+  "when": "1881 年（图版出版）",
+  "indexPlace": "巴拿马 · 达连，图版所述地区",
+  "place": "书中版画题名将两位穿波列拉的人物归到达连。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰版画",
+  "material": "图面裙装、宽檐帽和荷叶边，原纤维未详",
+  "short": "左侧女子头戴宽檐帽，浅色裙装的领肩有多层折边，裙下缘可辨透空状纹理。",
+  "background": "1881 年出版的雷克吕地峡考察图册以雕版呈现达连地方衣装。",
+  "caveat": "使用出版年代，实际记录时间与村镇未知。复原以灰阶保留图版造型。",
+  "sources": [
+    [
+      "哥伦比亚共和国银行文化馆 · 达连波列拉版画",
+      "https://www.banrepcultural.org/galeria-historica/932.htm"
+    ],
+    [
+      "塞万提斯虚拟图书馆 · 雷克吕 1881 年版",
+      "https://www.cervantesvirtual.com/portales/la_caida_de_constantinopla/obra/exploraciones-a-los-istmos-de-panama-y-de-darien-en-1876-1877-y-1878-880905/"
+    ]
+  ],
+  "reference": null
+}

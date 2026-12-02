@@ -1,0 +1,40 @@
+{
+  "id": "pa-las-tablas-pollera",
+  "title": "拉斯塔布拉斯曼努埃拉手制的浅色波列拉",
+  "country": "巴拿马",
+  "region": "美洲",
+  "panamaRegion": "阿苏埃罗半岛",
+  "panamaPeriod": "独立与哥伦比亚时期",
+  "date": 1856,
+  "yearRange": [
+    1850,
+    1862
+  ],
+  "when": "约 1856 年（文化部估年）",
+  "indexPlace": "巴拿马 · 拉斯塔布拉斯，制作者来源；瓜拉雷，展出地",
+  "place": "制作者 Manuela Díaz 来自拉斯塔布拉斯，现展出于瓜拉雷曼努埃尔·萨拉特博物馆。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服装实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服装实物",
+  "material": "细棉布 nansú、钩编蕾丝",
+  "short": "衣领和袖部有展开的浅色饰边，裙体为近素色长裙，衣边及裙段有可辨纹带。",
+  "background": "巴拿马文化部记录了手工制作者和捐赠脉络。这组波列拉在 2015 年起进入永久展示。",
+  "caveat": "年代采用文化部估年。复原依据馆藏展陈外形，未增加头饰或珠宝。",
+  "sources": [
+    [
+      "巴拿马文化部 · 萨拉特博物馆所藏早期波列拉",
+      "https://micultura.gob.pa/2025/07/21/antigua-pollera-se-mantiene-expuesta-en-el-museo-manuel-f-zarate/"
+    ],
+    [
+      "《Ellas》· 原件展陈照片",
+      "https://www.ellas.pa/estilo-de-vida/confeccionada-hace-160-anos-esta-es-una-de-las-polleras-mas-antiguas-de-panama/"
+    ]
+  ],
+  "reference": null
+}

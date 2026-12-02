@@ -1,0 +1,37 @@
+{
+  "id": "pa-canal-laundress-1910",
+  "title": "运河区洗衣工的高领浅衫与宽长裙",
+  "country": "巴拿马",
+  "region": "美洲",
+  "panamaRegion": "巴拿马城与运河中段",
+  "panamaPeriod": "共和国初期与运河建设",
+  "date": 1910,
+  "yearRange": [
+    1908,
+    1912
+  ],
+  "when": "约 1910 年（档案估年）",
+  "indexPlace": "巴拿马 · 巴拿马运河区，具体地段未详",
+  "place": "史密森尼展册将照片置于运河修建期间的加勒比劳工背景中。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "职业生活档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "职业生活档案照片",
+  "material": "浅长袖衫、宽长裙，纤维未详",
+  "short": "人物在搬运衣物时穿浅色长袖上衣，较深的宽长裙自身前垂到近踝。",
+  "background": "展册收录 W. A. Fishbaugh 运河摄影册作品，指出当时有女性赴运河区从事洗衣等工作。",
+  "caveat": "主图去掉篮筐和环境。衣料实色、穿者姓名及出身岛屿未由这张照片确定。",
+  "sources": [
+    [
+      "史密森尼学会 · Fishbaugh 运河图册洗衣工照片",
+      "https://learninglab.si.edu/cabinet/file/e1bb39e2-914b-4c90-8aa6-98d33dc2ebf4/Final_Panamanian_Passages_Exhibition_Brochure.pdf#page=1"
+    ]
+  ],
+  "reference": null
+}

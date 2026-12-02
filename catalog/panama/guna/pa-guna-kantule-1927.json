@@ -1,0 +1,43 @@
+{
+  "id": "pa-guna-kantule-1927",
+  "title": "古纳领袖内莱·坎图莱的有檐帽与斜纹领带",
+  "country": "巴拿马",
+  "region": "美洲",
+  "panamaRegion": "古纳亚拉与东部加勒比岸",
+  "panamaPeriod": "共和国初期与运河建设",
+  "date": 1927,
+  "yearRange": [
+    1927,
+    1927
+  ],
+  "when": "1927 年（档案照片）",
+  "indexPlace": "巴拿马 · 圣布拉斯群岛，今古纳亚拉",
+  "place": "瑞典世界文化博物馆将档案地点记为圣布拉斯，照片的人物为内莱·坎图莱。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志档案照片",
+  "material": "浅色上衣、有檐帽和斜纹领带，纤维未详",
+  "short": "中央前方坐者戴浅色有檐帽，配斜纹领带；浅色上衣的胸前可见口袋。",
+  "background": "档案 SMVK 004497 为具名的古纳领袖合照，表现与同一时代莫拉着装不同的衣形。",
+  "caveat": "证据局部聚焦中央坐者的帽和领带。上衣的完整剪裁与衣料原色未详。",
+  "sources": [
+    [
+      "瑞典世界文化博物馆 · Nele Kantule，SMVK 004497",
+      "https://commons.wikimedia.org/wiki/File:Sittande_Nele_de_Kantule%2C_kunaindianernas_%C3%B6verh%C3%B6vding_%28f%C3%B6r_st%C3%B6rre_delen_av_stammen%29_-_SMVK_-_004497.tif"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/pa-guna-kantule-1927-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "瑞典世界文化博物馆 SMVK 004497，摄影者未详，CC0 1.0。主图裁切中央坐者，参考图保留原始合照，均转 WebP。"
+}

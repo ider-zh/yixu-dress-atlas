@@ -1,0 +1,43 @@
+{
+  "id": "pa-guna-mola-1927",
+  "title": "古纳女子的莫拉上衣与鼻环",
+  "country": "巴拿马",
+  "region": "美洲",
+  "panamaRegion": "古纳亚拉与东部加勒比岸",
+  "panamaPeriod": "共和国初期与运河建设",
+  "date": 1927,
+  "yearRange": [
+    1927,
+    1927
+  ],
+  "when": "1927 年（档案照片）",
+  "indexPlace": "巴拿马 · 圣布拉斯海岸 Cueptí（馆藏旧拼写）",
+  "place": "馆方将拍摄地点著录为巴拿马圣布拉斯的 Cueptí。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志档案照片",
+  "material": "莫拉织物与馆方所称金质鼻环、耳饰",
+  "short": "女性上衣前有高对比的弯曲图纹，浅袖下方有短褶；鼻部和耳旁可辨金属饰件。",
+  "background": "瑞典世界文化博物馆的 SMVK 004449 附有古纳服饰和鼻饰说明。",
+  "caveat": "黑白影像只支持服装层次和纹样，主图未推定原衣料色值。",
+  "sources": [
+    [
+      "瑞典世界文化博物馆 · 1927 年古纳莫拉穿着照，SMVK 004449",
+      "https://commons.wikimedia.org/wiki/File:Kvinna_kl%C3%A4dd_i_mola_med_n%C3%A4sring_och_._%C3%B6rh%C3%A4ngen_av_guld._Se_E_-_SMVK_-_004449.tif"
+    ],
+    [
+      "参考图授权 · 公有领域标记 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/pa-guna-mola-1927-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Erland Nordenskiöld 摄，瑞典世界文化博物馆 SMVK 004449。公有领域，原图缩放转 WebP。"
+}

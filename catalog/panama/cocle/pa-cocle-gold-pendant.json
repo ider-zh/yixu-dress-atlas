@@ -1,0 +1,42 @@
+{
+  "id": "pa-cocle-gold-pendant",
+  "title": "科克莱的成对造型金坠",
+  "country": "巴拿马",
+  "region": "美洲",
+  "panamaRegion": "贝拉瓜斯与科克莱",
+  "panamaPeriod": "前殖民时期与地峡社群",
+  "date": 950,
+  "yearRange": [
+    700,
+    1099
+  ],
+  "when": "8–11 世纪（博物馆断代）",
+  "indexPlace": "巴拿马 · 科克莱省",
+  "place": "大都会艺术博物馆将器物的地理信息著录为巴拿马科克莱省。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "金",
+  "short": "两个人形构件并排抬臂，在靠近中线处相连。两侧长条形下部各有一列凸圆饰。",
+  "background": "馆藏 1979.206.731 将器物登记为坠饰。正面金属照片能核对开孔、轮廓和颜色。",
+  "caveat": "按正面实物图重建。穿者身份、原系带及在衣饰上的实际位置未录。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 坠饰 1979.206.731",
+      "https://www.metmuseum.org/art/collection/search/312918"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/pa-cocle-gold-pendant-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "The Metropolitan Museum of Art，1979.206.731，Open Access CC0，完整照片缩放转 WebP。"
+}
