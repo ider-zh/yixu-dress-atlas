@@ -1,0 +1,48 @@
+{
+  "id": "mg-imerina-rainilaiarivony",
+  "title": "年长首相赖尼莱亚里武尼的绣袖礼服与斜绶带",
+  "country": "马达加斯加",
+  "region": "东非",
+  "madagascarRegion": "安塔那那利佛与中部高地",
+  "madagascarPeriod": "梅里纳王国扩张与诸地政权",
+  "date": 1895,
+  "yearRange": [
+    1893,
+    1896
+  ],
+  "when": "约 1895 年（档案估计）",
+  "indexPlace": "马达加斯加 · 安塔那那利佛",
+  "place": "传教档案将这张全身肖像的拍摄地点记在安塔那那利佛。",
+  "group": [
+    "男性",
+    "年长者",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "单色照片中的织物与服饰金属件；具体材料未载",
+  "tags": [
+    "历史档案照片"
+  ],
+  "short": "深调立领长礼服收腰，袖口有环绘般的绣纹，绶带由右肩下斜至左髋。浅调长裤收进亮面高筒靴。",
+  "background": "南加州大学所编传教档案记录曾任首相的赖尼莱亚里武尼，人物生于 1828 年，拍照时约 67 岁。",
+  "caveat": "1895 年是档案估计值。复原保留勋饰的分布和制服明暗，单枚勋章及其颜色不细辨。",
+  "sources": [
+    [
+      "南加州大学 · 赖尼莱亚里武尼档案肖像",
+      "https://digitallibrary.usc.edu/search/controller/view/impa-m1519.html"
+    ],
+    [
+      "维基共享资源 · 数字复制",
+      "https://commons.wikimedia.org/wiki/File:Rainilaiarivony,_Expremierminister.jpg"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mg-imerina-rainilaiarivony-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "传教档案历史照片，维基共享资源标注公有领域。保留全身构图并转为 WebP。"
+}

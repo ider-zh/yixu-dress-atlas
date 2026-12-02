@@ -1,0 +1,42 @@
+{
+  "id": "mg-tsiranana-independence-suit",
+  "title": "独立纪念刊中齐拉纳纳的西式礼服",
+  "country": "马达加斯加",
+  "region": "东非",
+  "madagascarRegion": "地点未详",
+  "madagascarPeriod": "独立初期至第二共和国",
+  "date": 1960,
+  "yearRange": [
+    1960,
+    1960
+  ],
+  "when": "1960 年（纪念刊）",
+  "indexPlace": "马达加斯加 · 地点未详",
+  "place": "马达加斯加共和国独立纪念出版物刊载齐拉纳纳总统肖像，单幅照片未列确切地点。",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "独立纪念刊照片",
+  "material": "单色照片所见布料；具体纤维与实际色泽未详",
+  "tags": [
+    "独立纪念刊照片"
+  ],
+  "short": "深色西式上衣有宽翻领和胸前袋巾，内穿浅色翻领衬衣并系领带。",
+  "background": "1960 年刊行的《The Malagasy Republic; Hour of Independence》登载首任总统菲利贝尔·齐拉纳纳肖像。",
+  "caveat": "时间为刊行年。复原沿用照片所见正式套装，依据照片无法确认礼服面料、拍摄时间与精确场合。",
+  "sources": [
+    [
+      "《The Malagasy Republic; Hour of Independence》纪念刊",
+      "https://archive.org/details/TheMalagasyRepublicHourOfIndependence"
+    ],
+    [
+      "维基共享资源 · 纪念刊照片",
+      "https://commons.wikimedia.org/wiki/File:Philibert_Tsiranana,_1960.jpg"
+    ]
+  ],
+  "reference": null
+}

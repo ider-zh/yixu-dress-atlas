@@ -1,0 +1,42 @@
+{
+  "id": "mg-imerina-ranavalona-ii",
+  "title": "拉纳瓦卢娜二世追绘肖像中的宫廷礼服与纹样披袍",
+  "country": "马达加斯加",
+  "region": "东非",
+  "madagascarRegion": "安塔那那利佛与中部高地",
+  "madagascarPeriod": "法国殖民与自治过渡",
+  "date": 1905,
+  "yearRange": [
+    1905,
+    1905
+  ],
+  "when": "1905 年（追绘肖像的归年）",
+  "indexPlace": "马达加斯加 · 安塔那那利佛，梅里纳宫廷人物",
+  "place": "历史人物属于梅里纳宫廷，肖像原件在安塔那那利佛馆藏展示。",
+  "group": [
+    "女性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史绘画的档案复制",
+  "material": "图中服装见明暗和纹样；织物成分未详",
+  "tags": [
+    "历史绘画的档案复制"
+  ],
+  "short": "后世肖像描绘浅调裙面成片垂落，斜披的深调袍面有较密纹样和浅边，头上戴小冠。",
+  "background": "南加州大学馆藏收录画作复制件，维基共享资源按 Ramanankirahina 的原画将年代记为 1905 年。女王本人在位于 1868–1883 年。",
+  "caveat": "日期索引追绘成画而非服饰使用。复原依据追绘图的轮廓，原色、饰物材质和当时实际着法未详。",
+  "sources": [
+    [
+      "维基共享资源／南加州大学图书馆 · 拉纳瓦卢娜二世绘像复制",
+      "https://commons.wikimedia.org/wiki/File:Ranavalona_II_(USC).jpg"
+    ],
+    [
+      "维基共享资源 · 安塔那那利佛所藏原画的照片",
+      "https://commons.wikimedia.org/wiki/File:Ranavalona_II.jpg"
+    ]
+  ],
+  "reference": null
+}

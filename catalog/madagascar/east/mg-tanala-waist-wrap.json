@@ -1,0 +1,43 @@
+{
+  "id": "mg-tanala-waist-wrap",
+  "title": "塔纳拉男子的横条腰裹布",
+  "country": "马达加斯加",
+  "region": "东非",
+  "madagascarRegion": "东部沿海与森林地带",
+  "madagascarPeriod": "法国殖民与自治过渡",
+  "date": 1900,
+  "yearRange": [
+    1895,
+    1905
+  ],
+  "when": "约 1900 年（明信片估计）",
+  "indexPlace": "马达加斯加 · 东部森林带，摄地未详",
+  "place": "明信片用 Tanalas 指称人物。属地按社群活动地区作导览，未录具体摄地。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "单色照片所见纺织；具体织法和纤维未详",
+  "tags": [
+    "历史明信片"
+  ],
+  "short": "左前方男子的深浅横条裹布在腰前拢合，下部柔软下垂，较宽浅条交替排布。",
+  "background": "约 1900 年的历史明信片拍摄三人。复原取左边第一位男子的腰下布料。",
+  "caveat": "原图的腰布色泽与纤维未详。复原添加素色内层用于陈列，原图并无对应上衣。",
+  "sources": [
+    [
+      "维基共享资源 · Tanalas 三人历史明信片",
+      "https://commons.wikimedia.org/wiki/File:Madagascar-Tanalas.jpg"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mg-tanala-waist-wrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "约 1900 年《Tanalas》明信片，维基共享资源标注公有领域。整幅缩放并转为 WebP。"
+}

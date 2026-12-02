@@ -1,0 +1,37 @@
+{
+  "id": "mg-southwest-masikoro-dress",
+  "title": "弗拉库尔刻印图中马西科罗妇女的无袖长衣",
+  "country": "马达加斯加",
+  "region": "东非",
+  "madagascarRegion": "马哈法利、安坦德罗伊与南部",
+  "madagascarPeriod": "沿海王国与印度洋交流",
+  "date": 1661,
+  "yearRange": [
+    1661,
+    1661
+  ],
+  "when": "1661 年（刊本年份）",
+  "indexPlace": "马达加斯加 · 马西科罗社群，岛西南部",
+  "place": "图面把右半一家题为马西科罗（Masikoro），图未标具体村落。归组用社群所对应地区。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "evidence": true,
+  "evidenceType": "历史刻印图",
+  "material": "纸与油墨；图示衣料未详",
+  "tags": [
+    "历史刻印图"
+  ],
+  "short": "右侧成年妇女的圆领无袖长衣贴近上身，向小腿下段展开，垂褶在前面形成明暗交替。",
+  "background": "法国作者 Étienne de Flacourt 的马达加斯加著作 1661 年版刊出这张人物图，藏本由美国自然历史博物馆数字化。",
+  "caveat": "刊图经过欧洲出版者整理。复原只取右侧成年妇女，室内外穿用场合、颜色、接缝与闭合方式未详。",
+  "sources": [
+    [
+      "美国自然历史博物馆图书馆 · Flacourt 1661 年马西科罗一家图",
+      "https://lbry-web-007.amnh.org/digital/items/show/18614"
+    ]
+  ],
+  "reference": null
+}

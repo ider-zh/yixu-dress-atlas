@@ -1,0 +1,44 @@
+{
+  "id": "mg-imerina-mourning-lamba",
+  "title": "安塔那那利佛丧服明信片中的浅披布与散发",
+  "country": "马达加斯加",
+  "region": "东非",
+  "madagascarRegion": "安塔那那利佛与中部高地",
+  "madagascarPeriod": "法国殖民与自治过渡",
+  "date": 1900,
+  "yearRange": [
+    1895,
+    1905
+  ],
+  "when": "约 1900 年（明信片估计）",
+  "indexPlace": "马达加斯加 · 安塔那那利佛",
+  "place": "明信片题注 Tananarive，将场景归在今安塔那那利佛。",
+  "group": [
+    "女性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "照片所见织物；纤维和原色未详",
+  "tags": [
+    "历史明信片"
+  ],
+  "short": "人物正面头发在两侧散展成大片轮廓，浅调披布覆在双肩，颈前以折边相交。",
+  "background": "历史明信片题为 Femme en deuil（服丧妇女）。这种题名出自出版者，记录其所呈现的一位人物。",
+  "caveat": "明信片可能经过摆拍。复原只取头肩可见装束，不能确定丧期、具体家族习俗和原色。",
+  "sources": [
+    [
+      "维基共享资源 · Tananarive，Femme en deuil",
+      "https://commons.wikimedia.org/wiki/File:Madagascar-Tananarive-Femme_en_deuil_(2).jpg"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mg-imerina-mourning-lamba-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "约 1900 年《Femme en deuil》历史明信片，维基共享资源标注公有领域。等比缩放转为 WebP。"
+}

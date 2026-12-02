@@ -1,0 +1,43 @@
+{
+  "id": "mg-south-antandroy-hip-wrap",
+  "title": "安坦德罗伊合影左侧男子的浅色腰裹布与串饰",
+  "country": "马达加斯加",
+  "region": "东非",
+  "madagascarRegion": "马哈法利、安坦德罗伊与南部",
+  "madagascarPeriod": "法国殖民与自治过渡",
+  "date": 1900,
+  "yearRange": [
+    1899,
+    1901
+  ],
+  "when": "约 1899–1901 年（档案估计）",
+  "indexPlace": "马达加斯加 · 安坦德罗伊，岛南",
+  "place": "法国蔚蓝海岸大学档案把这组人物编为安坦德罗伊。摄地未精确到城村。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "照片所见布料与颈饰，纤维和饰珠材质未详",
+  "tags": [
+    "历史档案照片"
+  ],
+  "short": "最左站者在腰间围浅色布，折叠与垂边集中在正面和侧方，颈前可见一列浅色串饰。",
+  "background": "Humazur 档案照片约摄于 1900 年。图卡以当时法文题记识别安坦德罗伊人物。",
+  "caveat": "复原只取最左男子，场合细节、织物颜色和颈饰材质待考，胸前素色内层用于展示。",
+  "sources": [
+    [
+      "蔚蓝海岸大学 Humazur · 安坦德罗伊合影，25392",
+      "https://humazur.univ-cotedazur.fr/s/Humazur/item/25392"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/mg-south-antandroy-hip-wrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "蔚蓝海岸大学 Humazur 馆藏 25392，档案标为公有领域。保留完整合影并转为 WebP。"
+}

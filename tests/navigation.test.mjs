@@ -2041,3 +2041,27 @@ test("Algeria combines seven periods with regional and population filters", () =
   assert.equal(child.node("#algeria-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("algeriaRegion"), false);
 });
+
+test("Madagascar combines period, region and population with a carrier detail link", () => {
+  const atlas = load("?view=time&country=马达加斯加");
+  assert.equal(atlas.node("#heading").textContent, "马达加斯加服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 6);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.madagascarRegion)).size, 9);
+  for (const population of ["男性", "女性", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(population)), population);
+  }
+
+  const carrier = load("?" + new URLSearchParams({
+    view: "time", country: "马达加斯加", madagascarRegion: "东部沿海与森林地带",
+    period: "梅里纳王国扩张与诸地政权", who: "儿童",
+  }) + "#mg-east-betsimisaraka-carrier");
+  assert.equal(carrier.node("#detail").open, true);
+  assert.equal(carrier.node("#madagascar-region").value, "东部沿海与森林地带");
+  assert.deepEqual(Array.from(carrier.evaluate("getItems()"), item => item.id), ["mg-east-betsimisaraka-carrier"]);
+  carrier.evaluate('setCountry("阿尔及利亚")');
+  assert.equal(carrier.node("#madagascar-region-filter").hidden, true);
+  assert.equal(carrier.writtenUrl().searchParams.has("madagascarRegion"), false);
+});
