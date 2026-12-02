@@ -1,0 +1,48 @@
+{
+  "id": "al-shkoder-hamza",
+  "title": "卡扎齐肖像的浅色褶裙与深色长外衣",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "奥斯曼时期",
+  "albaniaRegion": "斯库台平原与莱什",
+  "date": 1858,
+  "yearRange": [
+    1858,
+    1858
+  ],
+  "when": "约 1858 年（照片通行题识）",
+  "indexPlace": "阿尔巴尼亚 · 斯库台，人物关联地",
+  "place": "哈姆扎·卡扎齐以斯库台为活动地。此照惯常归于当地马鲁比工作室，拍摄年代和地点仍有研究争议。",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史摄影肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史摄影肖像",
+  "material": "浅色褶裙、深外衣、深腿衣；纤维未详",
+  "short": "浅色褶裙在膝间展开，与胸肩较长的深色层形成鲜明对比。中央衣襟有浅线。",
+  "background": "照片保存年长者的男性着装。纽约现代艺术博物馆的图文并列了关于早期马鲁比肖像的不同断代意见。",
+  "caveat": "采用通行图注，不据此主张它是该国最早摄影。主图省去所持物；照片未证实染料和纤维。",
+  "sources": [
+    [
+      "纽约现代艺术博物馆 · 马鲁比档案与断代研究",
+      "https://post.moma.org/marubi-archive-changing-the-history-of-photography-in-albania/"
+    ],
+    [
+      "图像档案 · Pjetër Marubi／马鲁比国家摄影博物馆",
+      "https://commons.wikimedia.org/wiki/File:Hamza_Kazazi.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/al-shkoder-hamza-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Pjetër Marubi／马鲁比国家摄影博物馆 · 公共领域 · 缩放、转码"
+}

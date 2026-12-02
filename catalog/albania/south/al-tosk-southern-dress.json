@@ -1,0 +1,47 @@
+{
+  "id": "al-tosk-southern-dress",
+  "title": "达勒姆图版中的托斯克褶裙与饰边背心",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "民族复兴至独立",
+  "albaniaRegion": "吉诺卡斯特与南部山区",
+  "date": 1905,
+  "yearRange": [
+    1905,
+    1905
+  ],
+  "when": "1905 年（图版刊行）",
+  "indexPlace": "阿尔巴尼亚 · 阿尔巴尼亚南部，画中服饰归属",
+  "place": "图版题作南部阿尔巴尼亚托斯克服装，没有给出村镇。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "旅行民族志图版"
+  ],
+  "evidence": true,
+  "evidenceType": "旅行民族志图版",
+  "material": "浅色褶衣、腰间衣层、深色背心；纤维未详",
+  "short": "取左侧成年男子，腰间有宽带；浅色褶裙、窄小腿衣、深浅短衣层沿身分开。",
+  "background": "达勒姆的图版并列记录两名成年男子，以南部托斯克服装作为题名。",
+  "caveat": "源图为印本线画；轮廓可辨，光泽、染色与密小饰边只能近似。主图仅示左侧服装。",
+  "sources": [
+    [
+      "FolIA 研究文章 · 达勒姆的南部服饰图版",
+      "https://folia.ucg.ac.me/image/folia_25.pdf#page=190"
+    ],
+    [
+      "图像档案 · M. Edith Durham",
+      "https://commons.wikimedia.org/wiki/File:Tosk_Albanians.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/al-tosk-southern-dress-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "M. Edith Durham · 公共领域 · 缩放、转码"
+}

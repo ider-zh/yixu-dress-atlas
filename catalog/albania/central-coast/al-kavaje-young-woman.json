@@ -1,0 +1,47 @@
+{
+  "id": "al-kavaje-young-woman",
+  "title": "卡瓦耶年轻女子像的条纹宽裤",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "独立、王国与战时占领",
+  "albaniaRegion": "都拉斯与中部沿海",
+  "date": 1920,
+  "yearRange": [
+    1920,
+    1920
+  ],
+  "when": "1920 年（档案著录）",
+  "indexPlace": "阿尔巴尼亚 · 卡瓦耶，服饰题识",
+  "place": "马鲁比影像标为卡瓦耶传统着装的两位年轻女子，具体影棚未录。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史摄影肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史摄影肖像",
+  "material": "条纹裤装、浅袖和上层叠布；纤维未详",
+  "short": "取左边坐姿女子。宽大的条纹下装在腿侧弯折，浅袖明度较高，可见腰处层次。",
+  "background": "档案以年轻女子为主体；与马鲁比工作室所拍爱尔巴桑男女合影的宽裤可对读。",
+  "caveat": "保留坐姿和灰阶。具体年龄、靛染或花纹织法未录。",
+  "sources": [
+    [
+      "马鲁比国家摄影博物馆 · 摄影档案",
+      "https://marubi.gov.al/archive"
+    ],
+    [
+      "图像档案 · Kel Marubi",
+      "https://commons.wikimedia.org/wiki/File:Marubi_Kavaj%C3%AB.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/al-kavaje-young-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Kel Marubi · 公共领域 · 缩放、转码"
+}

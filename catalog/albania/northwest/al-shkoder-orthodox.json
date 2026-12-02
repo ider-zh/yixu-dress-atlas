@@ -1,0 +1,47 @@
+{
+  "id": "al-shkoder-orthodox",
+  "title": "斯库台东正教女子的花形长裙与对襟背心",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "独立、王国与战时占领",
+  "albaniaRegion": "斯库台平原与莱什",
+  "date": 1914,
+  "yearRange": [
+    1910,
+    1918
+  ],
+  "when": "约 1910–1918 年（明信片估年）",
+  "indexPlace": "阿尔巴尼亚 · 斯库台，题识所描地域",
+  "place": "采用明信片的服饰题识标注地区，摄影和印制地未据此推定。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片明信片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片明信片",
+  "material": "长裙、围片、短背心；纤维未详",
+  "short": "胸襟两侧有重复圆饰，浅边围片与下部的深浅花形纹样分层。",
+  "background": "重刊题识为斯库台东正教女子，能够与斯库台罩面街装分开对照。",
+  "caveat": "估年横跨独立前后，按中段归档。灰阶轮廓之外的色调和织物无法确认。",
+  "sources": [
+    [
+      "马鲁比国家摄影博物馆 · 摄影档案",
+      "https://marubi.gov.al/archive"
+    ],
+    [
+      "图像档案 · Kolë Idromeno",
+      "https://commons.wikimedia.org/wiki/File:Idromeno_-_Ortodokse_prej_Shkodres.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/al-shkoder-orthodox-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Kolë Idromeno · 公共领域 · 缩放、转码"
+}

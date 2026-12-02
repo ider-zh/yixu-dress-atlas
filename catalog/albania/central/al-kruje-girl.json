@@ -1,0 +1,46 @@
+{
+  "id": "al-kruje-girl",
+  "title": "克鲁亚女子图版中的覆头布与纵向围片",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "民族复兴至独立",
+  "albaniaRegion": "地拉那与中部内陆",
+  "date": 1893,
+  "yearRange": [
+    1893,
+    1893
+  ],
+  "when": "1893 年（图版刊行）",
+  "indexPlace": "阿尔巴尼亚 · 克鲁亚，图版题识",
+  "place": "波兰民族志著作的图版题作克鲁亚女孩，原型姓名和作画地不详。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "印本民族志服饰图"
+  ],
+  "evidence": true,
+  "evidenceType": "印本民族志服饰图",
+  "material": "浅覆头布、长上衣、深围片；纤维未详",
+  "short": "正面女子的头部覆布垂至肩侧，腰前深浅分幅，腿前一幅较深的直落围布。",
+  "background": "马尔钦·切尔明斯基 1893 年出版的阿尔巴尼亚民族志收录此图，印刷本现入波兰国家图书馆。",
+  "caveat": "图题以年轻女性称呼，确切岁数未录。衣片据黑白印本示意，不能确定原色或织物。",
+  "sources": [
+    [
+      "波兰国家图书馆 Polona · 1893 年版，第 51 页",
+      "https://polona.pl/item/albania-zarysy-etnograficzne-kulturalne-i-religijne,ODQ5MTIwODc/54/"
+    ],
+    [
+      "图像档案 · Marcin Czermiński 著作图版",
+      "https://commons.wikimedia.org/wiki/File:Albania_-_zarysy_etnograficzne%2C_kulturalne_i_religijne_1893_%2887456972%29.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/al-kruje-girl-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Marcin Czermiński 著作图版 · 公共领域 · 缩放、转码"
+}

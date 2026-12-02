@@ -1,0 +1,43 @@
+{
+  "id": "al-apollonia-magistrate",
+  "title": "阿波罗尼亚官员雕像的托加和长褶",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "罗马统治与晚期古代",
+  "albaniaRegion": "培拉特与西南沿海",
+  "date": 249,
+  "yearRange": [
+    200,
+    299
+  ],
+  "when": "公元 3 世纪",
+  "indexPlace": "阿尔巴尼亚 · 阿波罗尼亚，发现地点",
+  "place": "雕像出自菲耶尔附近的阿波罗尼亚。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古人物雕像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古人物雕像",
+  "material": "原证据为雕像，织物与颜色未详",
+  "short": "大幅素面披布斜过胸部，腰前落成深弧，一侧布层堆于弯臂。",
+  "background": "馆照题识为官员雕像，可观察长披的正式穿法。",
+  "caveat": "版型由石刻衣褶近似示意。浅色与羊毛质感仅作展示；其他身份细节没有推定。",
+  "sources": [
+    [
+      "图像档案 · Sailko",
+      "https://commons.wikimedia.org/wiki/File:Arte_romana%2C_statua_di_magistrato%2C_III_secolo%2C_da_apollonia.JPG"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/al-apollonia-magistrate-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Sailko · CC BY-SA 4.0 · 缩放、转码"
+}

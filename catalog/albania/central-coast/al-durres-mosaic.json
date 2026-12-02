@@ -1,0 +1,46 @@
+{
+  "id": "al-durres-mosaic",
+  "title": "都拉斯圆形剧场礼拜堂镶嵌画的珠饰衣幅",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "中世纪与奥斯曼扩张",
+  "albaniaRegion": "都拉斯与中部沿海",
+  "date": 649,
+  "yearRange": [
+    500,
+    799
+  ],
+  "when": "6–8 世纪（技术与风格断代）",
+  "indexPlace": "阿尔巴尼亚 · 都拉斯，镶嵌画所在地",
+  "place": "都拉斯圆形剧场小礼拜堂南壁镶嵌画。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "建筑镶嵌画服饰图像"
+  ],
+  "evidence": true,
+  "evidenceType": "建筑镶嵌画服饰图像",
+  "material": "镶嵌石料、玻璃等；图中衣物纤维未详",
+  "short": "南壁中央人物胸前残留规则排列的珠状色块和层叠衣缘。",
+  "background": "材料及风格研究支持 6 至 8 世纪范围。中央人物身份仍有不同解读。",
+  "caveat": "按区间中段放入时间线。图像是礼拜堂的宗教表现，只示胸前残存纹样，无法用来确认日常衣着。",
+  "sources": [
+    [
+      "Neri 等 · 都拉斯圆形剧场镶嵌画断代研究",
+      "https://flore.unifi.it/bitstream/2158/1297274/1/Dating_the_mosaics_of_the_Durres_amphitheatre.pdf#page=2"
+    ],
+    [
+      "图像档案 · Carole Raddato",
+      "https://commons.wikimedia.org/wiki/File:Mosaics_of_the_Basilica_in_the_Amphitheatre_of_Durr%C3%ABs_02.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ]
+  ],
+  "reference": "images/al-durres-mosaic-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Carole Raddato · CC BY-SA 2.0 · 缩放、转码"
+}

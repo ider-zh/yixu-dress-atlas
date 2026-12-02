@@ -1,0 +1,43 @@
+{
+  "id": "al-tepelena-ferry",
+  "title": "泰佩莱纳渡口男子的浅尖帽与长敞衣",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "民族复兴至独立",
+  "albaniaRegion": "吉诺卡斯特与南部山区",
+  "date": 1904,
+  "yearRange": [
+    1904,
+    1904
+  ],
+  "when": "1904 年（档案著录）",
+  "indexPlace": "阿尔巴尼亚 · 泰佩莱纳，照片地点",
+  "place": "达勒姆拍摄于泰佩莱纳附近的维约萨河渡口。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史旅行摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史旅行摄影",
+  "material": "浅帽、浅衣裤和深敞衣；纤维未详",
+  "short": "取图右主要人群边缘的成年男子。他戴浅色高帽，深色敞外衣落到髋下，腰部呈深浅分界。",
+  "background": "渡口群照是南部当地出行场景，可与同期达勒姆发表的托斯克类型图对读。",
+  "caveat": "灰阶示意。远景图不能验证鞋、纤维或帽式制作。",
+  "sources": [
+    [
+      "图像档案 · M. Edith Durham／Royal Anthropological Institute",
+      "https://commons.wikimedia.org/wiki/File:Durham_2526.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/al-tepelena-ferry-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "M. Edith Durham／Royal Anthropological Institute · 公共领域 · 缩放、转码"
+}

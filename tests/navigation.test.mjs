@@ -2431,3 +2431,29 @@ test("Paraguay exposes seven periods and combines region, age and detail links",
   assert.equal(youth.node("#paraguay-region-filter").hidden, true);
   assert.equal(youth.writtenUrl().searchParams.has("paraguayRegion"), false);
 });
+
+test("Albania shows eight periods and combines regional, age and detail navigation", () => {
+  const atlas = load("?view=time&country=阿尔巴尼亚");
+  assert.equal(atlas.node("#heading").textContent, "阿尔巴尼亚服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 8);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.albaniaRegion)).size, 9);
+  for (const role of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+  assert(items.some(item => item.group.includes("男性") && item.group.includes("年长者")));
+  assert(items.some(item => item.group.includes("女性") && item.group.includes("年长者")));
+
+  const youth = load("?" + new URLSearchParams({
+    view: "time", country: "阿尔巴尼亚", albaniaRegion: "东北部与迪勃拉",
+    period: "多党转型与工艺传承", who: "青少年",
+  }) + "#al-bicaj-schoolgirl");
+  assert.equal(youth.node("#detail").open, true);
+  assert.equal(youth.node("#albania-region").value, "东北部与迪勃拉");
+  assert.deepEqual(Array.from(youth.evaluate("getItems()"), item => item.id), ["al-bicaj-schoolgirl"]);
+  youth.evaluate('setCountry("马耳他")');
+  assert.equal(youth.node("#albania-region-filter").hidden, true);
+  assert.equal(youth.writtenUrl().searchParams.has("albaniaRegion"), false);
+});

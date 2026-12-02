@@ -1,0 +1,47 @@
+{
+  "id": "al-apollonia-stele",
+  "title": "阿波罗尼亚墓碑中的圆帽与交叠领口",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "史前、伊利里亚与希腊化时代",
+  "albaniaRegion": "培拉特与西南沿海",
+  "date": -151,
+  "yearRange": [
+    -200,
+    -101
+  ],
+  "when": "公元前 2 世纪",
+  "indexPlace": "阿尔巴尼亚 · 阿波罗尼亚，墓碑地点",
+  "place": "出自菲耶尔附近阿波罗尼亚墓葬石刻。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古墓碑服饰图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古墓碑服饰图像",
+  "material": "石刻，服饰面料未详",
+  "short": "半身浮雕的头部罩着圆帽或头巾，胸前有 V 形重叠褶面。",
+  "background": "遗址指南将这块墓碑归为公元前 2 世纪。石碑保留受损的希腊文铭刻。",
+  "caveat": "图像限石刻可见的头肩与胸口，颜色示意。该墓碑难以支持对族群、完整裙装与纤维的推定。",
+  "sources": [
+    [
+      "阿尔巴尼亚国家文物研究所 · 阿波罗尼亚遗址指南",
+      "https://iktk.gov.al/wp-content/uploads/2021/06/Broshura-Apolonia-permes-artit-dhe-teknologjise.pdf#page=14"
+    ],
+    [
+      "图像档案 · Carole Raddato",
+      "https://commons.wikimedia.org/wiki/File:Funerary_stele_depicting_a_woman_with_Illyrian_clothes%2C_2nd_century_BC%2C_Apollonia%2C_Albania.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ]
+  ],
+  "reference": "images/al-apollonia-stele-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Carole Raddato · CC BY-SA 2.0 · 缩放、转码"
+}

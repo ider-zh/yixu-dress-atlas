@@ -1,0 +1,42 @@
+{
+  "id": "al-shurdhah-glass",
+  "title": "舒尔达赫出土的多色珠串",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "中世纪与奥斯曼扩张",
+  "albaniaRegion": "北部高地与德林河谷",
+  "date": 699,
+  "yearRange": [
+    600,
+    799
+  ],
+  "when": "7–8 世纪",
+  "indexPlace": "阿尔巴尼亚 · 舒尔达赫，出土地点",
+  "place": "舒尔达赫岛遗址，位于斯库台附近德林河水系，地拉那考古博物馆收藏。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件",
+  "material": "玻璃珠，连接材料未录",
+  "short": "珠串以浅黄、白和绿色为主，散点蓝色，细小珠和加宽的长形珠相间。",
+  "background": "馆陈年代为 7 至 8 世纪，可与同阶段科曼金属颈环对读。",
+  "caveat": "串列依据博物馆的现行陈列。原绳、珠序及佩戴者未详。",
+  "sources": [
+    [
+      "图像档案 · Zde",
+      "https://commons.wikimedia.org/wiki/File:Glass_necklace%2C_7th_-_8th_century%2C_Shurdhah_-_Archeological_Museum_of_Tirana_%282%29.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ]
+  ],
+  "reference": "images/al-shurdhah-glass-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Zde · CC BY-SA 3.0 · 缩放、转码"
+}

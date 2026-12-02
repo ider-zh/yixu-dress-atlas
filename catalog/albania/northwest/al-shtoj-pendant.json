@@ -1,0 +1,46 @@
+{
+  "id": "al-shtoj-pendant",
+  "title": "什托伊女性墓葬的四垂件青铜带饰",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "史前、伊利里亚与希腊化时代",
+  "albaniaRegion": "斯库台平原与莱什",
+  "date": -550,
+  "yearRange": [
+    -600,
+    -500
+  ],
+  "when": "公元前 600–500 年",
+  "indexPlace": "阿尔巴尼亚 · 什托伊，出土地点",
+  "place": "出自斯库台附近什托伊（Shtoj）一座女性墓葬。发掘品现藏地拉那考古博物馆。",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古服饰附件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古服饰附件",
+  "material": "青铜",
+  "short": "顶部连接点下分出多股链，末端可见四组悬件。",
+  "background": "展览图录将其识别为带上垂件，馆藏编号 13449。墓葬性别为图录记录。",
+  "caveat": "图像只示现存的青铜附件。原配皮革或织物、完整腰带及具体悬挂高度未详。",
+  "sources": [
+    [
+      "First Kings of Europe 展览图录 · 第 76 项",
+      "https://escholarship.org/content/qt6kb7v336/qt6kb7v336_noSplash_a6075343e04f67f5a19cd0eb653aa691.pdf#page=127"
+    ],
+    [
+      "图像档案 · CryolophosaurusEllioti",
+      "https://commons.wikimedia.org/wiki/File:Bronze_pendant_-_Archaeological_Museum_in_Tirana_13449.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/al-shtoj-pendant-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "CryolophosaurusEllioti · CC BY 4.0 · 缩放、转码"
+}

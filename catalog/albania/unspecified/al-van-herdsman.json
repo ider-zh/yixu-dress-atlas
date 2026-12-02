@@ -1,0 +1,43 @@
+{
+  "id": "al-van-herdsman",
+  "title": "范穆尔工作室的牧人敞外衣与浅褶裙",
+  "country": "阿尔巴尼亚",
+  "region": "欧洲",
+  "albaniaPeriod": "奥斯曼时期",
+  "albaniaRegion": "地点未详",
+  "date": 1718,
+  "yearRange": [
+    1700,
+    1737
+  ],
+  "when": "1700–1737 年（画作纪年）",
+  "indexPlace": "阿尔巴尼亚 · 阿尔巴尼亚牧人，地点未详",
+  "place": "阿姆斯特丹国立博物馆将画作归于范穆尔工作室，制作地为伊斯坦布尔。画中原型的村镇未标注。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "奥斯曼时期服饰油画"
+  ],
+  "evidence": true,
+  "evidenceType": "奥斯曼时期服饰油画",
+  "material": "油画所见棕红、深色地与灰蓝衣层，纤维未录",
+  "short": "暖褐敞外衣两缘呈深线，腰下浅色褶衣及膝。头部围红褐布。",
+  "background": "画布背部题识将人物写作阿尔巴尼亚牧人。",
+  "caveat": "颜色取自油画。画家工作室的风俗人物类型图只支持相应层次与轮廓，具体衣料与穿着场合待考。",
+  "sources": [
+    [
+      "阿姆斯特丹国立博物馆 · SK-A-2040",
+      "https://www.rijksmuseum.nl/en/collection/object/Albanian-Herdsman--3629f0d25828b0238ee93e6b24d251d7"
+    ],
+    [
+      "馆藏图像版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/al-van-herdsman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Jean Baptiste Vanmour 工作室／阿姆斯特丹国立博物馆 · 公共领域 · 缩放、转码"
+}
