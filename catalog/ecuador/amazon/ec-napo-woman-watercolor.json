@@ -47,5 +47,9 @@
   ],
   "reference": "images/ec-napo-woman-watercolor-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "原绘者未署名／纽伯里图书馆 · Ayer MS 2176 · 第 2 幅 · 公共领域 · 缩放、转码"
+  "caption": "原绘者未署名／纽伯里图书馆 · Ayer MS 2176 · 第 2 幅 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "主图是无头半身人台与下装，未出现真人试穿"
+  }
 }

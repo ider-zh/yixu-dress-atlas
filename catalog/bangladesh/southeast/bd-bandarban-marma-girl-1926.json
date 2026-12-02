@@ -37,5 +37,9 @@
       "https://archive.org/download/j.-p.-mills-and-the-chittagong-hill-tracts/J.P._Mills_and_the_Chittagong_Hill_Tracts.pdf#page=270"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "仍采用原史料人物的黑白档案肖像式呈现，需独立真人复原"
+  }
 }

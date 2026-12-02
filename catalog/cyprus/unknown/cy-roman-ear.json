@@ -38,5 +38,9 @@
   ],
   "reference": "images/cy-roman-ear-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.3175 · CC0 · 缩放、转码"
+  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.3175 · CC0 · 缩放、转码",
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "主图只有孤立耳饰，没有真人佩戴"
+  }
 }

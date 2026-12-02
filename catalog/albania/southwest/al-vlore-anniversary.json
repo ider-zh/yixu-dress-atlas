@@ -34,5 +34,9 @@
       "https://aqshf.gov.al/en/motion_picture/motherland/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "黑白历史人物肖像式主图，不符合独立现代真人试穿摄影"
+  }
 }

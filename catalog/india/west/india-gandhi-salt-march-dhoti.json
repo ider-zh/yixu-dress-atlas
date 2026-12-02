@@ -41,5 +41,9 @@
       "https://www.vam.ac.uk/articles/indian-textiles"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "主图复刻具名历史人物及黑白老照片式画面，非独立虚拟模特试穿"
+  }
 }

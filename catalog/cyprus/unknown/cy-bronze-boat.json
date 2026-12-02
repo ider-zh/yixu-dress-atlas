@@ -38,5 +38,9 @@
   ],
   "reference": "images/cy-bronze-boat-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.3115 · CC0 · 缩放、转码"
+  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.3115 · CC0 · 缩放、转码",
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "主图只有孤立金饰，没有真人佩戴"
+  }
 }
