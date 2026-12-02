@@ -273,7 +273,12 @@ function wornPath(item) {
   return "assets/worn/" + item.id + ".webp";
 }
 function demonstrationLabel(item) {
-  return item.evidence ? "AI 真人穿着复原" : "AI 穿着演示";
+  // Only independently reviewed images may claim AI human try-on.
+  if (item.imageReview?.status === "verified") {
+    return item.evidence ? "AI 真人穿着复原" : "AI 穿着演示";
+  }
+  if (item.imageReview?.status === "needs-regeneration") return "待替换 · 非合格真人试穿";
+  return "穿着展示 · 待核验";
 }
 function demonstrationAlt(item) {
   if (item.id === "shoe") return "儿童皮鞋的脚部近照，展示鞋面和系带的位置";
@@ -855,9 +860,14 @@ function openDetail(id){
  wrap.append(make("span","eyebrow",(catalogPeriod(i) || i.era)+"　／　"+i.when),h);
  const generated = window.wornNotes?.[id] || {};
  const comparison = make("div", "image-comparison");
- const caption = i.evidence
-   ? "AI 生成的真人穿着复原。画面中超出文献与馆藏记录的细节属于演绎。"
-   : "AI 生成的穿着情境。具体断代与结构依据见参考图和资料说明。";
+ const caption = i.imageReview?.status === "verified"
+   ? (i.evidence
+     ? "AI 生成的真人穿着复原。画面中超出文献与馆藏记录的细节属于演绎。"
+     : "AI 生成的穿着情境。具体断代与结构依据见参考图和资料说明。")
+   : i.imageReview?.status === "needs-regeneration"
+     ? "此主图未通过 AI 真人试穿审核，等待重新生成。"
+       + (i.imageReview.reason ? "原因：" + i.imageReview.reason : "")
+     : "此主图尚未完成人工真实性核验，不能视作已确认的 AI 真人穿着复原。";
  comparison.append(detailFigure(demonstrationLabel(i), wornPath(i), demonstrationAlt(i),
    [i.when, i.indexPlace || i.place, caption].filter(Boolean).join(" · ")));
  const reference = i.evidence ? i.reference : "assets/" + i.img;

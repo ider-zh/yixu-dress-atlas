@@ -1,8 +1,7 @@
-name: One-time merged branch cleanup
+name: Prune merged PR branches
 on:
-  push:
-    paths:
-      - '.github/workflows/prune-merged-branches.yml'
+  pull_request:
+    types: [closed]
   workflow_dispatch:
 
 permissions:

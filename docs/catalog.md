@@ -95,6 +95,7 @@
 | `short`、`background` | 分别介绍可见服饰特征和历史背景。 |
 | `caveat` | 标明图像解释、地点和年代的不确定性，以及复原中推定的细节。 |
 | `sources` | `[[来源名称, URL], …]`。优先引用馆藏、发掘报告或档案原页，来源名称可含馆藏编号。 |
+| `imageReview` | 主图审核状态，`verified` 为人工确认的独立 AI 真人试穿，必须包含 `reviewer`、`generatedAt`、`method`、`promptSummary`；`needs-regeneration` 为不合格主图，需附 `reason`；缺失即未核验，不得宣称已完成 AI 真人试穿。 |
 | `reference` | 参考图路径或 `null`。有可发布图时填写条目相对路径 `images/<id>-reference.webp`。 |
 | `referenceKind` | 有参考图时，按内容填写「结构示意」或「证据参考图」。 |
 | `caption` | 参考图说明。证据图写明作品或实物、馆藏编号、授权依据和必要的裁切说明。 |

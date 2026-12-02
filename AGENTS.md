@@ -17,6 +17,9 @@ git worktree add -b catalog/japan-kinki-edo ../yixu-japan-kinki-edo origin/main
 ## 2. 史料与图片
 
 - 每条记录放在 `catalog/<country>/<region>/<id>.json`。按[图录格式](docs/catalog.md)登记年代、地点及其性质、历史背景与可核对的出处。多人物史料应指出图中使用的是哪位穿着者。文案与复原图都应区分史料可确认的细节和推定细节。
+- **真人穿着图必须为独立生成的写实 AI 真人穿着摄影**：画面须有自然面部、人体、完整的衣物穿着关系和可信的面料细节，且服饰结构可追溯至历史证据。不得将原史料的黑白照片裁切、上色、抠出人物、描摹历史人物面貌或原姿态、文物照片、无头人台及悬挂服装当作已完成的 AI 真人试穿图。
+- 每张主图必须由另一位审查者对照证据逐张实看后才能把 `imageReview.status` 标为 `verified`，并记录 `reviewer`、`generatedAt`、`method` 和 `promptSummary`。未核验状态不得标为 AI 真人；已发现不合格的设为 `needs-regeneration`，填写 `reason`，修复后重新审核。
+- 原始历史图像仅用于证据栏（`-reference.webp`）或保留外部史料链接，不允许当成已生成的真人复原主图。文件格式、文件存在性及构建测试通过不等于图像质量通过。
 - 真人穿搭复原图放在该地区的 `images/<id>.webp`。可发布的证据图或结构示意用 `images/<id>-reference.webp`，并在条目中注明来源、授权与裁切情况。所有入库图片须实际编码为 WebP。
 - 授权未确认的原图留在工作区，条目保留馆藏或档案链接。新增比较放在 `comparisons/`，引用稳定的条目 ID，并说明对照的时期、地点、角色或用途。
 - 共享界面沿用 Bootstrap 和现有组件。新增地区与服饰沿用同一个网站的国家、地区和时间线索引。修改源文件后，由 `npm run build` 生成 `dist/`。

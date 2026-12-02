@@ -39,5 +39,9 @@
   ],
   "reference": "images/pa-guna-kantule-1927-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "瑞典世界文化博物馆 SMVK 004497，摄影者未详，CC0 1.0。主图裁切中央坐者，参考图保留原始合照，均转 WebP。"
+  "caption": "瑞典世界文化博物馆 SMVK 004497，摄影者未详，CC0 1.0。主图裁切中央坐者，参考图保留原始合照，均转 WebP。",
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "主图直接裁切旧照片中的人物，并未独立生成真人穿着"
+  }
 }

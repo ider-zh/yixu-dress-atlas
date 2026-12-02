@@ -49,6 +49,13 @@ function load(query = "", catalogFixture) {
   return {node, evaluate: code => runInContext(code, context), writtenUrl: () => url};
 }
 
+test("AI human reconstruction labels require independent image verification", () => {
+  const {evaluate} = load();
+  assert.equal(evaluate('demonstrationLabel({evidence:true})'), "穿着展示 · 待核验");
+  assert.equal(evaluate('demonstrationLabel({evidence:true,imageReview:{status:"needs-regeneration"}})'), "待替换 · 非合格真人试穿");
+  assert.equal(evaluate('demonstrationLabel({evidence:true,imageReview:{status:"verified"}})'), "AI 真人穿着复原");
+});
+
 test("Period jump and adjacent navigation select stages without dragging the timeline", () => {
   const {node, evaluate, writtenUrl} = load("?view=time&country=西班牙&period=罗马时期");
   assert.equal(node("#period-jump").value, "罗马时期");

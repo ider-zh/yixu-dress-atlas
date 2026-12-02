@@ -36,5 +36,9 @@
       "https://amm.org.mk/en/grave-stele-necropolis-dimov-grob/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "仅展示无头服装，没有真人身体或面部"
+  }
 }

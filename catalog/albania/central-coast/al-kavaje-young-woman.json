@@ -43,5 +43,9 @@
   ],
   "reference": "images/al-kavaje-young-woman-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Kel Marubi · 公共领域 · 缩放、转码"
+  "caption": "Kel Marubi · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "复刻历史人物肖像及黑白档案照片风格，并非独立的真人试穿场景"
+  }
 }
