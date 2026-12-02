@@ -1,0 +1,48 @@
+{
+  "id": "rs-ljubostinja-milica",
+  "title": "柳博斯蒂尼亚米莉察像中的金纹朱红长衣",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "舒马迪亚与中部摩拉瓦河谷",
+  "serbiaPeriod": "尼曼雅王朝与中世纪诸国",
+  "date": 1405,
+  "yearRange": [
+    1402,
+    1405
+  ],
+  "when": "约 1402–1405 年（壁画研究断代）",
+  "indexPlace": "塞尔维亚 · 特尔斯泰尼克附近，柳博斯蒂尼亚修道院",
+  "place": "画作资料将拉扎尔与米莉察双人壁画定位在柳博斯蒂尼亚修道院。",
+  "group": [
+    "女性",
+    "成人",
+    "王室"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "修道院历史壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "修道院历史壁画",
+  "material": "画中长衣、头侧垂幅和金色纹样，原纤维未详",
+  "short": "右方人物穿红色长衣，正中下垂纹带有金色点缀，头部两侧垂下较浅织幅。",
+  "background": "约 1402–1405 年的双人画像保留衣装正面与冠饰的层次，条目取右侧米莉察。",
+  "caveat": "壁画是礼服图像，复原去掉光轮和背景。底层结构和有色织物的原材料未明。",
+  "sources": [
+    [
+      "柳博斯蒂尼亚修道院 · 拉扎尔与米莉察壁画",
+      "https://commons.wikimedia.org/wiki/File:Knez_Lazar_i_kneginja_Milica.jpg"
+    ],
+    [
+      "Kalina Atanasova · 宫廷礼服图像研究",
+      "https://www.nisandbyzantium.org.rs/doc/zbornik18/PDF-XVIII/17%20Kalina%20Atanasova-18.pdf#page=15"
+    ],
+    [
+      "参考图授权 · 公有领域标记 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/rs-ljubostinja-milica-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《拉扎尔与米莉察》，柳博斯蒂尼亚修道院，约 1405 年。公有领域，完整双人图缩放转 WebP。"
+}

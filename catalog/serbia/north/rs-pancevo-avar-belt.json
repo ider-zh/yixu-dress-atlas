@@ -1,0 +1,46 @@
+{
+  "id": "rs-pancevo-avar-belt",
+  "title": "潘切沃阿瓦尔晚期的狮鹫纹镂空带饰",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "伏伊伏丁那与北部平原",
+  "serbiaPeriod": "史前、罗马与早期中世纪",
+  "date": 750,
+  "yearRange": [
+    700,
+    799
+  ],
+  "when": "8 世纪（馆藏断代）",
+  "indexPlace": "塞尔维亚 · 潘切沃，Gornjovaroška ciglana",
+  "place": "馆藏照片题注指出潘切沃上城区砖厂遗址。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古衣饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古衣饰实物",
+  "material": "铸青铜",
+  "short": "上部矩形外框内为狮鹫，四周透空；下部悬有多孔装饰，中央短接合件清晰可见。",
+  "background": "潘切沃国家博物馆将它登记为阿瓦尔晚期带饰，图像可比较两段纹样与连接处。",
+  "caveat": "展示保存构件，原配带身、安装方向及穿者年龄未详。",
+  "sources": [
+    [
+      "潘切沃国家博物馆 · 8 世纪青铜带饰",
+      "https://commons.wikimedia.org/wiki/File:Pan%C4%8Devo-Gornjovaro%C5%A1ka_ciglana%2C_Okov_za_pojas_sa_predstavom_grifona%2C_bronza%2C_livenje%2C_Poznoavarski_period%2C_8._vek.jpg"
+    ],
+    [
+      "潘切沃国家博物馆 · 馆藏导览",
+      "https://artsandculture.google.com/story/national-museum-of-pancevo-museums-of-serbia/RQWxJzJeqYj_1w?hl=en"
+    ],
+    [
+      "参考图及复原图许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/rs-pancevo-avar-belt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Vladimir Kajlovic 摄，潘切沃国家博物馆供图，CC BY-SA 4.0。原图缩放转 WebP，复原图沿用相同许可。"
+}

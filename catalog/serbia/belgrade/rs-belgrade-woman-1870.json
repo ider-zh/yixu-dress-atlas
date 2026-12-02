@@ -1,0 +1,37 @@
+{
+  "id": "rs-belgrade-woman-1870",
+  "title": "贝尔格莱德照相馆女子的饰边短外衣与钱币项链",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "贝尔格莱德与萨瓦河、多瑙河交汇区",
+  "serbiaPeriod": "起义、公国与王国",
+  "date": 1870,
+  "yearRange": [
+    1860,
+    1880
+  ],
+  "when": "1860–1880 年（档案断代）",
+  "indexPlace": "塞尔维亚 · 摄于贝尔格莱德；人物来自克拉古耶瓦茨",
+  "place": "舒马迪亚国家博物馆注明拍于 Florian Gantenbein 的贝尔格莱德照相馆。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志档案照片",
+  "material": "金属线绣及毛皮饰边的 libade 短外衣、腰巾和钱币饰链",
+  "short": "深色外衣的袖口与前缘勾勒出亮边，胸前可见两排钱币，腰巾分隔外衣与长裙。",
+  "background": "EFD-1111 记录来自克拉古耶瓦茨的女子穿塞尔维亚城市服装，包括头饰 bareš、腰巾和怀表链。",
+  "caveat": "复原按档案灰阶保留上身衣装，背景物移除。真实织物色泽与人物姓名未录。",
+  "sources": [
+    [
+      "舒马迪亚国家博物馆 · 民族志摄影档案 EFD-1111",
+      "https://muzej.org.rs/etnoloska-fotodokumentacija/"
+    ]
+  ],
+  "reference": null
+}

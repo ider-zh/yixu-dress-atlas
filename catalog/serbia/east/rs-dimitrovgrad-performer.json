@@ -1,0 +1,42 @@
+{
+  "id": "rs-dimitrovgrad-performer",
+  "title": "季米特洛夫格勒男式舞装的白衣裤与红腰带",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "东部山地与蒂莫克河谷",
+  "serbiaPeriod": "塞尔维亚共和国与当代",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 3 月 25 日（摄影日期）",
+  "indexPlace": "塞尔维亚 · 季米特洛夫格勒，服装传统归属",
+  "place": "影像标题以季米特洛夫格勒标识地方舞装，档案标明照片拍摄于德国。",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民俗服饰彩色照片"
+  ],
+  "evidence": true,
+  "evidenceType": "民俗服饰彩色照片",
+  "material": "帽、浅色衣裤、深饰边和红色腰带，纤维未详",
+  "short": "高深色帽配宽浅袖，浅色裤腿和外层有深边，红腰带形成明确分界。",
+  "background": "摄影说明将衣装置于塞尔维亚与保加利亚交界文化中，图谱按服装题名的地方归属收录。",
+  "caveat": "依据 2023 年展示来复原现有搭配。衣装制作年代、材料和历史穿法未由此照推定。",
+  "sources": [
+    [
+      "SKCinstitutcija 摄 · 季米特洛夫格勒男装",
+      "https://commons.wikimedia.org/wiki/File:Folk_costume_of_Dimitrovgrad_-_Male.jpg"
+    ],
+    [
+      "参考图及复原图许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/rs-dimitrovgrad-performer-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "SKCinstitutcija 摄，CC BY-SA 4.0。原图缩放转 WebP，复原移除场地并沿用相同许可。"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "rs-mileseva-vladislav",
+  "title": "米莱舍瓦斯特凡·弗拉迪斯拉夫像中的红褐披衣",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "西部山区与西南拉什卡",
+  "serbiaPeriod": "尼曼雅王朝与中世纪诸国",
+  "date": 1235,
+  "yearRange": [
+    1230,
+    1240
+  ],
+  "when": "约 1235 年（壁画断代）",
+  "indexPlace": "塞尔维亚 · 普里耶波列附近，米莱舍瓦修道院",
+  "place": "历史壁画位于今塞尔维亚西南部的米莱舍瓦修道院。",
+  "group": [
+    "男性",
+    "成人",
+    "王室"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "修道院历史壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "修道院历史壁画",
+  "material": "画中红褐衣料与浅色饰边，原纤维未详",
+  "short": "人物上身保留暗红褐面料。肩胸可见不同明暗的宽窄边缘，中央有较浅的饰片。",
+  "background": "公有领域图版将壁画断为约 1235 年。塞尔维亚政府的壁画展览也介绍了米莱舍瓦修道院。",
+  "caveat": "按画面残存的上身复原。磨损处、织物实色、衣摆和背面未确认。",
+  "sources": [
+    [
+      "米莱舍瓦修道院壁画 · 弗拉迪斯拉夫",
+      "https://commons.wikimedia.org/wiki/File:Fresco_of_Stefan_Vladislav%2C_Mile%C5%A1eva.jpg"
+    ],
+    [
+      "塞尔维亚政府 · 壁画展览档案",
+      "https://www.srbija.gov.rs/vest/en/77783/serbia-a-land-of-frescoes-exhibition-in-vatican.php"
+    ],
+    [
+      "参考图授权 · 公有领域标记 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/rs-mileseva-vladislav-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "米莱舍瓦壁画，约 1235 年。The Yorck Project 单幅复制件，馆藏图版标为公有领域，缩放转 WebP。"
+}

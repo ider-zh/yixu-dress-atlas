@@ -2232,3 +2232,28 @@ test("Slovakia exposes seven dress periods and supports regional age filters and
   assert.equal(elder.node("#slovakia-region-filter").hidden, true);
   assert.equal(elder.writtenUrl().searchParams.has("slovakiaRegion"), false);
 });
+
+test("Serbia combines its seven periods, regions and population filters", () => {
+  const atlas = load("?view=time&country=塞尔维亚");
+  assert.equal(atlas.node("#heading").textContent, "塞尔维亚服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.serbiaRegion)).size, 7);
+  for (const role of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "塞尔维亚", serbiaRegion: "东部山地与蒂莫克河谷",
+    period: "南斯拉夫王国与战争", who: "儿童",
+  }) + "#rs-pozarevac-sailor-1925");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#serbia-region").value, "东部山地与蒂莫克河谷");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id).sort(),
+    ["rs-pozarevac-sailor-1925", "rs-pozarevac-shorts-1927"]);
+  child.evaluate('setCountry("斯洛伐克")');
+  assert.equal(child.node("#serbia-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("serbiaRegion"), false);
+});

@@ -1,0 +1,43 @@
+{
+  "id": "rs-pirot-runway-1968",
+  "title": "皮罗特成衣时装展的翻领上衣与及膝裙",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "尼什与南部河谷",
+  "serbiaPeriod": "社会主义南斯拉夫与联邦解体",
+  "date": 1968,
+  "yearRange": [
+    1968,
+    1968
+  ],
+  "when": "1968 年（档案照片）",
+  "indexPlace": "塞尔维亚 · 皮罗特",
+  "place": "皮罗特历史档案馆将照片题为 Prvi maj 服装厂 1968 年时装展。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "工业时装档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "工业时装档案照片",
+  "material": "成套衣裙，纤维未详",
+  "short": "台上前景女子穿翻领长袖上衣，腰部略收，下接近膝裙。原照的外衣和裙面可见细格纹。",
+  "background": "服装厂的展示影像为社会主义时期工业成衣提供了一例，与同阶段农村穿着并列。",
+  "caveat": "仅重建前景模特的衣裙及明暗。面料本身和原色未详，复原图简化了格纹，省去原场景。",
+  "sources": [
+    [
+      "皮罗特历史档案馆 · 1968 年 Prvi maj 时装展",
+      "https://commons.wikimedia.org/wiki/File:Modna_revija_Prvog_maja_1968.jpg"
+    ],
+    [
+      "参考图及复原图许可 · CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ]
+  ],
+  "reference": "images/rs-pirot-runway-1968-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "皮罗特历史档案馆捐赠，摄影者未详，CC BY-SA 3.0。原图缩放转 WebP，复原图同许可。"
+}

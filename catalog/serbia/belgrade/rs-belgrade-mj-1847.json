@@ -1,0 +1,43 @@
+{
+  "id": "rs-belgrade-mj-1847",
+  "title": "贝尔格莱德女子 M. J. 的深紫衣装与金色胸饰",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "贝尔格莱德与萨瓦河、多瑙河交汇区",
+  "serbiaPeriod": "起义、公国与王国",
+  "date": 1847,
+  "yearRange": [
+    1846,
+    1847
+  ],
+  "when": "1846–1847 年（馆藏断代）",
+  "indexPlace": "塞尔维亚 · 贝尔格莱德，画中人归属",
+  "place": "馆藏将画中人登记为贝尔格莱德女子 M. J.，绘制地点未另载。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像",
+  "material": "画中深紫衣料、珠饰与金色胸饰，原纤维未详",
+  "short": "深紫头饰下垂浅色珠串，饰有橙红小垂饰；深紫上衣前端搭配金色系饰与橙红下层。",
+  "background": "卡塔琳娜·伊万诺维奇绘制此肖像，塞尔维亚国家博物馆编为 1439/S 1413。",
+  "caveat": "按原画可见上半身复原。珠串和胸饰的真实材质及外层衣物背面未确认。",
+  "sources": [
+    [
+      "塞尔维亚国家博物馆 · 贝尔格莱德女子 M. J.，1439/S 1413",
+      "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Belgrade_woman_M._J.jpg"
+    ],
+    [
+      "参考图授权 · 公有领域标记 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/rs-belgrade-mj-1847-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "卡塔琳娜·伊万诺维奇《贝尔格莱德女子 M. J.》，1846–1847，塞尔维亚国家博物馆。公有领域，原图缩放转 WebP。"
+}

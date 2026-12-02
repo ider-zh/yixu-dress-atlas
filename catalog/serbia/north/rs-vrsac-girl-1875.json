@@ -1,0 +1,43 @@
+{
+  "id": "rs-vrsac-girl-1875",
+  "title": "弗尔沙茨照相馆女孩的收腰衣身与深长裙",
+  "country": "塞尔维亚",
+  "region": "欧洲",
+  "serbiaRegion": "伏伊伏丁那与北部平原",
+  "serbiaPeriod": "起义、公国与王国",
+  "date": 1875,
+  "yearRange": [
+    1850,
+    1899
+  ],
+  "when": "19 世纪后半（档案断代）",
+  "indexPlace": "塞尔维亚 · 弗尔沙茨，巴纳特",
+  "place": "图注登记为 J. Dajković 在弗尔沙茨照相馆拍摄。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "照相馆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "照相馆档案照片",
+  "material": "深色长袖衣与长裙，纤维未详",
+  "short": "左端女孩穿带腰线的长袖上衣与深色长裙。领口色泽较浅，肩袖略起。",
+  "background": "馆方将人物题为女孩与男孩。两者同场且同属 19 世纪后半，可比较裙装与裤装轮廓。",
+  "caveat": "依灰阶照复原女孩服装，身份、年龄及真实色泽未详。",
+  "sources": [
+    [
+      "博物馆捐赠影像 · 弗尔沙茨照相馆女孩与男孩",
+      "https://commons.wikimedia.org/wiki/File:Devoj%C4%8Dica_i_de%C4%8Dak.jpg"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/rs-vrsac-girl-1875-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "J. Dajković 照相馆，《女孩与男孩》，19 世纪后半，馆方捐赠影像 CC0 1.0。完整照片缩放转 WebP。"
+}
