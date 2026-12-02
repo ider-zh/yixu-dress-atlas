@@ -1,0 +1,37 @@
+{
+  "id": "ba-mirko-shroud",
+  "title": "科波希奇的紫色金属线织锦殓布残片",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "波斯尼亚领地与王国",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": 1450,
+  "yearRange": [
+    1400,
+    1499
+  ],
+  "when": "15 世纪",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 伊利亚什附近科波希奇，出土墓地",
+  "place": "伊利亚什附近科波希奇，出土墓地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏织物残片"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏织物残片",
+  "material": "紫色织锦、镀金银线",
+  "short": "馆方说明残存织物以紫色为底，带镀金银线。",
+  "background": "传统归于米尔科·拉多耶维奇贵族墓。馆藏网页展示另有按研究布置的展陈示意。",
+  "caveat": "15 世纪断代跨越站内 1463 年分界。主图仅示文字记载的用料与残片尺度，纹样和整衣轮廓无从确认。",
+  "sources": [
+    [
+      "波黑国家博物馆 · 米尔科殓布",
+      "https://zemaljskimuzej.ba/en/item/remains-of-knez-mirko-radojevics-funerary-shroud/"
+    ]
+  ],
+  "reference": null
+}

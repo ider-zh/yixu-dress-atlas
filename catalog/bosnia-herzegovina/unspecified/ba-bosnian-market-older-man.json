@@ -1,0 +1,48 @@
+{
+  "id": "ba-bosnian-market-older-man",
+  "title": "奥匈时期波斯尼亚乡村群照中的年长男子衣着",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥匈行政与帝国末期",
+  "bosniaRegion": "地点未详",
+  "date": 1895,
+  "yearRange": [
+    1890,
+    1900
+  ],
+  "when": "约 1890–1900 年",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 波斯尼亚，出版题名",
+  "place": "美国国会图书馆所藏彩色照相石印，未指出特定城镇。",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照相石印"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照相石印",
+  "material": "原证据为照相石印；纤维未知",
+  "short": "右前边缘坐姿年长男子戴浅色裹帽，肩胸可辨前开短衣及相叠的下层。",
+  "background": "照片同框还有儿童及成人，标题笼统归为波斯尼亚的乡村人群。",
+  "caveat": "年龄按画面外观标记；主图用灰阶呈衣形，照相石印的设色不能核定衣料原色。",
+  "sources": [
+    [
+      "美国国会图书馆 · LCCN 2002710706",
+      "https://www.loc.gov/pictures/item/2002710706/"
+    ],
+    [
+      "图像档案 · 美国国会图书馆照相石印馆藏",
+      "https://commons.wikimedia.org/wiki/File:A_group_of_peasants%2C_Bosnia%2C_Austro-Hungary-LCCN2002710706.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ba-bosnian-market-older-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "美国国会图书馆照相石印馆藏 · 公共领域 · 缩放、转码"
+}

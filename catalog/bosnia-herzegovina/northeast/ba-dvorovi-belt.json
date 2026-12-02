@@ -1,0 +1,36 @@
+{
+  "id": "ba-dvorovi-belt",
+  "title": "德沃罗维墓地的透孔带饰",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "史前、铁器时代与罗马扩张",
+  "bosniaRegion": "图兹拉与东北波斯尼亚",
+  "date": -463,
+  "yearRange": [
+    -525,
+    -401
+  ],
+  "when": "约公元前 6 世纪后期至 5 世纪",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 比耶利纳附近德沃罗维，出土墓地",
+  "place": "比耶利纳附近德沃罗维，出土墓地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬服饰附件"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬服饰附件",
+  "material": "青铜",
+  "short": "骨架细梁分隔多处透孔，组成腰带构件。",
+  "background": "Jašarević 汇总该墓地女性墓葬的带饰、珠饰和佩饰。",
+  "caveat": "主图展现单一金属件轮廓。图版未提供足以恢复整带皮革或系法的信息。",
+  "sources": [
+    [
+      "波黑国家博物馆考古年刊 · A. Jašarević，图 14",
+      "https://zemaljskimuzej.ba/app/uploads/glasnik/gzm-ns-a-56-2024.pdf#page=60"
+    ]
+  ],
+  "reference": null
+}

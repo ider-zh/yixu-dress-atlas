@@ -1,0 +1,43 @@
+{
+  "id": "ba-sarajevo-city-man",
+  "title": "两战之间萨拉热窝男子的饰边短衣与腰带",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "南斯拉夫王国与二战时期",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": 1928,
+  "yearRange": [
+    1918,
+    1939
+  ],
+  "when": "1918–1939 年（馆藏说明）",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 萨拉热窝，摄制地",
+  "place": "萨拉热窝城市博物馆收藏。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰肖像",
+  "material": "照片未注明纤维与原色",
+  "short": "坐姿男子的无檐帽、饰边短衣、摺叠腰布与下衣并置。",
+  "background": "萨拉热窝城市博物馆照片将其著录为穿城镇装的波什尼亚克男子。",
+  "caveat": "主图沿用老照片灰阶；腰带背部、帽材质和衣色未录。",
+  "sources": [
+    [
+      "图像档案 · Muradif Karahasanović／萨拉热窝城市博物馆",
+      "https://commons.wikimedia.org/wiki/File:Bo%C5%A1njak_u_gradskoj_no%C5%A1nji.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ba-sarajevo-city-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Muradif Karahasanović／萨拉热窝城市博物馆 · CC BY-SA 4.0 · 缩放、转码"
+}

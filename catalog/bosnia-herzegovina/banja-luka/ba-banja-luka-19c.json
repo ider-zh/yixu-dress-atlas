@@ -1,0 +1,43 @@
+{
+  "id": "ba-banja-luka-19c",
+  "title": "巴尼亚卢卡 19 世纪女装的胸衣与垂地裙",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥斯曼时期",
+  "bosniaRegion": "巴尼亚卢卡与弗尔巴斯河谷",
+  "date": 1850,
+  "yearRange": [
+    1830,
+    1870
+  ],
+  "when": "约 19 世纪中叶（展牌）",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 巴尼亚卢卡，传统归属",
+  "place": "现代展陈位于贝尔格莱德民族博物馆。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志展陈"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志展陈",
+  "material": "展陈织物；纤维未核验",
+  "short": "由左起第二具衣模可见长袖与胸前层次，裙部垂至近地面。",
+  "background": "展牌将此衣模标为巴尼亚卢卡 19 世纪中叶女装。",
+  "caveat": "主图展示衣模前身可见的配套；现代展陈拍摄时间为 2017 年。",
+  "sources": [
+    [
+      "图像档案 · Sdjurovic",
+      "https://commons.wikimedia.org/wiki/File:Ethnographic_Museum_Belgrade_IMG_4951.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ba-banja-luka-19c-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Sdjurovic · CC BY-SA 4.0 · 缩放、转码"
+}

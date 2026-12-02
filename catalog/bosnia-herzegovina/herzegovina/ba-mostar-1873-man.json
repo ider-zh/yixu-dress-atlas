@@ -1,0 +1,47 @@
+{
+  "id": "ba-mostar-1873-man",
+  "title": "1873 年图版中莫斯塔尔男子的覆头外衣与窄腿层",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥斯曼时期",
+  "bosniaRegion": "黑塞哥维那与内雷特瓦河谷",
+  "date": 1873,
+  "yearRange": [
+    1873,
+    1873
+  ],
+  "when": "1873 年出版",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 莫斯塔尔，人物标注",
+  "place": "维也纳博览会相关图集，拍摄地点未详。莫斯塔尔，人物标注。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰摆拍"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰摆拍",
+  "material": "照片留有明暗和褶裥，纤维与衣色未详",
+  "short": "右边立姿男子的外衣覆到头顶，后侧搭向肩，腿部包合线较窄。",
+  "background": "图版 XXIII 把右侧立者列为莫斯塔尔居民，与同图两位萨拉热窝服饰人物对照。",
+  "caveat": "主图以单个匿名衣模照呈现。灰阶沿用原影像；作品是展览摆拍；此数字版左右方向与有编号的版本相反。",
+  "sources": [
+    [
+      "美国国会图书馆 · 奥斯曼服饰图版 XXIII",
+      "https://www.loc.gov/item/2004666989/"
+    ],
+    [
+      "图像档案 · Pascal Sébah",
+      "https://commons.wikimedia.org/wiki/File:Les_costumes_populaires_de_la_Turquie_en_1873_-_Partie_1_-_Planche_023.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ba-mostar-1873-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Pascal Sébah · 公共领域 · 缩放、转码"
+}

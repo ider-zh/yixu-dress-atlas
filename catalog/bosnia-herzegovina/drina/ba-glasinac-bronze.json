@@ -1,0 +1,36 @@
+{
+  "id": "ba-glasinac-bronze",
+  "title": "格拉西纳茨高原的开口铜镯与琥珀珠",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "史前、铁器时代与罗马扩张",
+  "bosniaRegion": "东部波斯尼亚与德里纳河谷",
+  "date": -1400,
+  "yearRange": [
+    -1500,
+    -1300
+  ],
+  "when": "约公元前 1500–1300 年",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 伊万波列鲁迪内 I 号墓冢，出土地",
+  "place": "伊万波列鲁迪内 I 号墓冢，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬服饰附件"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬服饰附件",
+  "material": "青铜、琥珀",
+  "short": "开口镯两端扩宽，刻三角、点列和细带。另有扁双锥琥珀珠与三段螺旋铜丝。",
+  "background": "Cwaliński 与 Pravidur 在研究中归入格拉西纳茨 IIb 期，同时讨论墓地跨相的可能。",
+  "caveat": "按考古绘图示器物形状，出土记录未确定三段铜丝和琥珀原先如何串用。",
+  "sources": [
+    [
+      "波黑国家博物馆考古年刊 · 2023 年图 2",
+      "https://zemaljskimuzej.ba/app/uploads/glasnik/gzm-ns-a-55-2023.pdf#page=139"
+    ]
+  ],
+  "reference": null
+}

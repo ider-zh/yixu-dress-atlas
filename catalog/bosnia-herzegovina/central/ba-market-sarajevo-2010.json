@@ -1,0 +1,43 @@
+{
+  "id": "ba-market-sarajevo-2010",
+  "title": "萨拉热窝马尔卡莱市场的围巾与外衣",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "独立、战争年代与当代",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": 2010,
+  "yearRange": [
+    2010,
+    2010
+  ],
+  "when": "2010 年 3 月",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 萨拉热窝，摄制地",
+  "place": "马尔卡莱市场日常街照。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代日常纪实"
+  ],
+  "evidence": true,
+  "evidenceType": "当代日常纪实",
+  "material": "黑白影像；织物未详",
+  "short": "右前顾客头发露出，围巾沿外衣领口落到胸前。",
+  "background": "摄者以市场为题。前景衣着能与 1960 年代同城影像比较，活动语境有别。",
+  "caveat": "主图仅取右前衣装，忽略未见下装和个人身份。",
+  "sources": [
+    [
+      "图像档案 · Tomphotographe",
+      "https://commons.wikimedia.org/wiki/File:Mula_mustafe_baseskije_pijaca_markale.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ]
+  ],
+  "reference": "images/ba-market-sarajevo-2010-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Tomphotographe · CC BY 3.0 · 缩放、转码"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ba-gomjenica-woman",
+  "title": "戈姆耶尼察 24 号成人女性墓的扣钮耳件与指环",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "中世纪早期",
+  "bosniaRegion": "西北克拉伊纳与乌纳河谷",
+  "date": 1000,
+  "yearRange": [
+    950,
+    1050
+  ],
+  "when": "约 10 世纪后半至 11 世纪前半",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 普里耶多尔附近戈姆耶尼察，出土墓地",
+  "place": "普里耶多尔附近戈姆耶尼察，出土墓地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬服饰附件"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬服饰附件",
+  "material": "铜合金与青铜",
+  "short": "耳件有双锥扣钮，其中一件保留 S 形端；另出土三角截面的指环。",
+  "background": "同一墓地内的成人女性墓，记录指环在右手。",
+  "caveat": "主图示器件与观察角度，纺织品与佩戴后外观无从确认。",
+  "sources": [
+    [
+      "波黑国家博物馆考古年刊 · 24 号墓，图版 XXIX",
+      "https://zemaljskimuzej.ba/app/uploads/glasnik/gzm-ns-a-21-22-1966-67.pdf#page=256"
+    ]
+  ],
+  "reference": null
+}

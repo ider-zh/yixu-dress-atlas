@@ -1,0 +1,37 @@
+{
+  "id": "ba-herzegovina-1902-girl",
+  "title": "1902 年肖像中黑塞哥维那女孩的小毡帽",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥匈行政与帝国末期",
+  "bosniaRegion": "黑塞哥维那与内雷特瓦河谷",
+  "date": 1902,
+  "yearRange": [
+    1902,
+    1902
+  ],
+  "when": "1902 年",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 黑塞哥维那，服饰归属；照片摄于萨拉热窝",
+  "place": "黑塞哥维那，服饰归属；照片摄于萨拉热窝",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰照片",
+  "material": "馆藏说明为小毡帽（fezić）；其他面料未详",
+  "short": "坐姿女孩帽形较小，衣襟与袖部层次可辨。",
+  "background": "Topič 为国立博物馆拍摄的组像中，成人有城镇、乡村两种搭配；只取坐姿女孩。",
+  "caveat": "主图根据档案可见部分示形，无从确认衣色或后身。",
+  "sources": [
+    [
+      "波黑国家博物馆／格拉茨大学 · IV 469",
+      "https://gams.uni-graz.at/o:vase.2356"
+    ]
+  ],
+  "reference": null
+}

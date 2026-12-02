@@ -1,0 +1,36 @@
+{
+  "id": "ba-debelo-figure-eight",
+  "title": "德贝洛布尔多八字纹扣针",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "史前、铁器时代与罗马扩张",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": -226,
+  "yearRange": [
+    -250,
+    -201
+  ],
+  "when": "公元前 3 世纪后半",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 萨拉热窝德贝洛布尔多，出土地",
+  "place": "萨拉热窝德贝洛布尔多，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古扣针"
+  ],
+  "evidence": true,
+  "evidenceType": "考古扣针",
+  "material": "青铜",
+  "short": "拱身由连续八字形圈装饰，针脚有仿圈和小凸钮。",
+  "background": "国家博物馆将此扣针列入拉泰讷时期的装饰品。",
+  "caveat": "保存物能说明金属扣合构造。穿用者、衣襟与布料未详。",
+  "sources": [
+    [
+      "波黑国家博物馆 · 八字纹扣针",
+      "https://zemaljskimuzej.ba/predmet/fibula-s-osmicastim-ukrasom/"
+    ]
+  ],
+  "reference": null
+}

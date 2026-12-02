@@ -1,0 +1,37 @@
+{
+  "id": "ba-tuzla-1914-feredza",
+  "title": "图兹拉明信片中从头垂下的 feredža",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥匈行政与帝国末期",
+  "bosniaRegion": "图兹拉与东北波斯尼亚",
+  "date": 1914,
+  "yearRange": [
+    1914,
+    1914
+  ],
+  "when": "1914 年",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 摄于图兹拉；旧题名把人物写作来自黑塞哥维那",
+  "place": "摄于图兹拉；旧题名把人物写作来自黑塞哥维那",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰照片",
+  "material": "面料未详",
+  "short": "外衣覆住头部并自肩下垂，前层转折可见宽幅垂布。",
+  "background": "明信片摄于画布布景前。档案的服饰术语为 feredža，地名分别见于拍摄地和人物题名。",
+  "caveat": "主图独立示罩衣轮廓，照片无法证实颜色、里衣和个人确切来源。",
+  "sources": [
+    [
+      "萨拉热窝历史档案馆／格拉茨大学 · ZF-339",
+      "https://gams.uni-graz.at/o:vase.2016"
+    ]
+  ],
+  "reference": null
+}

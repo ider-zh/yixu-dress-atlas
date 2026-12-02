@@ -1,0 +1,43 @@
+{
+  "id": "ba-trebinje-1925-man",
+  "title": "特雷比涅男装画中的红腰布与收束腿层",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "南斯拉夫王国与二战时期",
+  "bosniaRegion": "黑塞哥维那与内雷特瓦河谷",
+  "date": 1925,
+  "yearRange": [
+    1925,
+    1925
+  ],
+  "when": "1925 年出版",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 特雷比涅，插图所描",
+  "place": "Max Tilke 的东欧服饰图集。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰图集"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰图集",
+  "material": "插图着色；纤维未录",
+  "short": "右侧男子的深色无檐帽、红腰布、宽裤和层束腿衣形成对照。",
+  "background": "同一图中女子在左；这条取男子并与有明确 1918 年归属的馆藏女装并读。",
+  "caveat": "主图用插图给出的用色；不能单凭绘画确认原物颜色与衣料。",
+  "sources": [
+    [
+      "图像档案 · Max Tilke",
+      "https://commons.wikimedia.org/wiki/File:Male_and_female_dress_from_Trebinje%2C_1925.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ba-trebinje-1925-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Max Tilke · 公共领域 · 缩放、转码"
+}

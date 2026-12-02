@@ -1,0 +1,41 @@
+{
+  "id": "ba-zenica-tunic",
+  "title": "泽尼察墓浮雕人物的宽袖束腰衣",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "罗马时期与晚期古代",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": 349,
+  "yearRange": [
+    300,
+    399
+  ],
+  "when": "公元 4 世纪（据 Wilkes）",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 泽尼察，发现地",
+  "place": "泽尼察，发现地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "石刻中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "石刻中的服饰",
+  "material": "石质图像；衣料未知",
+  "short": "多个人物身上可辨宽袖与束腰，腰下留垂线。",
+  "background": "Wilkes 强调宽袖和腰带，Karović 将墓碑分期放在 3 至 4 世纪，并对其中一位人物的性别有不同识读。",
+  "caveat": "只取可辨男性躯干的袖腰轮廓。主图布色用于辨认衣褶，原色无从确认。",
+  "sources": [
+    [
+      "John J. Wilkes · The Illyrians 图 26",
+      "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Adriatic/Illyrians-Wilkes1996.pdf#page=248"
+    ],
+    [
+      "萨拉热窝大学 · 罗马墓碑考古研究",
+      "https://www.ff.unsa.ba/files/zavDipl/19_20/arh/Danira-Karovic.pdf#page=14"
+    ]
+  ],
+  "reference": null
+}

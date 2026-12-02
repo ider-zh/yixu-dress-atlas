@@ -1,0 +1,41 @@
+{
+  "id": "ba-zmijanje-sleeves",
+  "title": "姆尔科尼奇格勒地区兹米亚涅刺绣女衫的红布带和深蓝枝纹",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "南斯拉夫王国与二战时期",
+  "bosniaRegion": "巴尼亚卢卡与弗尔巴斯河谷",
+  "date": 1924,
+  "yearRange": [
+    1900,
+    1949
+  ],
+  "when": "20 世纪上半叶（馆藏断代）",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 姆尔科尼奇格勒一带，馆藏地域",
+  "place": "姆尔科尼奇格勒一带，馆藏地域",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏缝纫与刺绣织物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏缝纫与刺绣织物",
+  "material": "棉麻混织底、蓝色羊毛绣线、红布带",
+  "short": "粗织浅地用深蓝双树纹、折线和短流苏分层，肩与缝线嵌红布带。",
+  "background": "馆藏将残存双袖和这一带塞尔维亚女子的传统衫式相连。兹米亚涅刺绣传统于 2014 年列入联合国教科文组织非遗名录。",
+  "caveat": "仅还原袖片。馆藏断代跨数个站内阶段，按范围中点归档。",
+  "sources": [
+    [
+      "波黑国家博物馆 · 兹米亚涅刺绣衫袖",
+      "https://zemaljskimuzej.ba/en/item/shirt-sleeves-zmijanje-embroidery/"
+    ],
+    [
+      "UNESCO · 兹米亚涅刺绣",
+      "https://ich.unesco.org/en/RL/zmijanje-embroidery-00990"
+    ]
+  ],
+  "reference": null
+}

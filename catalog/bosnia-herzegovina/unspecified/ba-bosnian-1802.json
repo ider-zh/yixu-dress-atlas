@@ -1,0 +1,47 @@
+{
+  "id": "ba-bosnian-1802",
+  "title": "1802 年版画中的高筒帽与扣披",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥斯曼时期",
+  "bosniaRegion": "地点未详",
+  "date": 1802,
+  "yearRange": [
+    1802,
+    1802
+  ],
+  "when": "1802 年出版",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 波斯尼亚，版画题名",
+  "place": "波斯尼亚，版画题名",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "旅行服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "旅行服饰版画",
+  "material": "原证据为手工上色铜版画；衣料未详",
+  "short": "高筒黑帽下为蓝披，颈胸可见扣件，宽粉色带、红褐腿衣与浅绿衣层形成分色。",
+  "background": "Dalvimart 图版 LIII 题作 A Bosniac。",
+  "caveat": "按印版所着颜色呈现，画家取材地点、原衣染色与穿着者身份未录。",
+  "sources": [
+    [
+      "Wellcome Collection · The Costume of Turkey",
+      "https://wellcomecollection.org/works/sd49rgn8"
+    ],
+    [
+      "手工上色版图 LIII",
+      "https://archive.org/details/b30459096/page/n223/mode/1up"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ba-bosnian-1802-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Octavien Dalvimart／Wellcome Collection · 公共领域 · 缩放、转码"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ba-trebinje-1918",
+  "title": "特雷比涅舒马女装的白衫、深色罩层与系结",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "南斯拉夫王国与二战时期",
+  "bosniaRegion": "黑塞哥维那与内雷特瓦河谷",
+  "date": 1918,
+  "yearRange": [
+    1918,
+    1918
+  ],
+  "when": "1918 年（展牌）",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 特雷比涅舒马，服饰归属",
+  "place": "黑塞哥维那博物馆民族志常设展。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方馆藏服饰展陈"
+  ],
+  "evidence": true,
+  "evidenceType": "地方馆藏服饰展陈",
+  "material": "布质与色泽依现代展照，纤维未确认",
+  "short": "白衫与外层形成明暗对照，前部有竖向片层及可见系结。",
+  "background": "民族志陈列将衣装关联到特雷比涅舒马地区和 1918 年。",
+  "caveat": "参考图拍摄于 2023 年；主图限于展照正面可见的布层和色泽。",
+  "sources": [
+    [
+      "图像档案 · BoMaric",
+      "https://commons.wikimedia.org/wiki/File:%C5%BDenska_no%C5%A1nja%2C_Trebinjska_%C5%A1uma%2C_1918._godina.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ba-trebinje-1918-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "BoMaric · CC BY-SA 4.0 · 缩放、转码"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ba-katarina-belt",
+  "title": "卡塔里娜王后墓像上的方格宽腰带",
+  "country": "波斯尼亚和黑塞哥维那",
+  "region": "欧洲",
+  "bosniaPeriod": "奥斯曼时期",
+  "bosniaRegion": "萨拉热窝与波斯尼亚中部",
+  "date": 1488,
+  "yearRange": [
+    1478,
+    1499
+  ],
+  "when": "1478 年去世；墓像属 15 世纪后期",
+  "indexPlace": "波斯尼亚和黑塞哥维那 · 波斯尼亚王后，人物归属",
+  "place": "墓像存于意大利罗马天坛圣母圣殿，纪念流亡当地的波斯尼亚王后。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓像中的服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "墓像中的服饰",
+  "material": "石上宽带和方格纹；实际织物未详",
+  "short": "墓像腰部有宽带，带面分为接连的方格装饰。",
+  "background": "波斯尼亚王国博物馆另记她遗嘱所列金织王室披风；所列披风与这条雕刻腰带是不同证据。",
+  "caveat": "王室服饰仅就墓像轮廓示意。不能由石刻确定衣染和金属构造。",
+  "sources": [
+    [
+      "波斯尼亚王国博物馆 · 卡塔里娜王后",
+      "https://muzejbosanskogkraljevstva.ba/en/katarina-bosnian-queen/"
+    ],
+    [
+      "图像档案 · Peter1936F",
+      "https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Aracoeli_Grabmal_der_K%C3%B6nigin_Katarina_von_Bosnien.JPG"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/ba-katarina-belt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Peter1936F · CC BY-SA 4.0 · 缩放、转码"
+}
