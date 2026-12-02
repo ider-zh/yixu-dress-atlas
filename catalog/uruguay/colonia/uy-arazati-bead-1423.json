@@ -1,0 +1,36 @@
+{
+  "id": "uy-arazati-bead-1423",
+  "title": "阿拉萨蒂考古层的扁圆穿孔贝珠",
+  "country": "乌拉圭",
+  "region": "美洲",
+  "uruguayPeriod": "殖民前的河岸社群",
+  "uruguayRegion": "科洛尼亚与西南岸",
+  "date": 1423,
+  "yearRange": [
+    1416,
+    1430
+  ],
+  "when": "约 1423 年（同组贝珠测年）",
+  "indexPlace": "乌拉圭 · 圣何塞省，阿拉萨蒂",
+  "place": "研究图版将这颗贝珠定位在拉普拉塔河岸的阿拉萨蒂考古遗址。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "贝壳，毫米级扁圆珠",
+  "short": "图 2b 的 4 号浅色扁圆珠有居中孔，边缘略不齐。",
+  "background": "报告将贝珠与两名儿童的埋葬相关联；同一组合的一颗贝珠测年为 1423±7 cal CE。",
+  "caveat": "图版未说明所示贝珠是否即测年样本。出土关系无法确定生前由谁佩戴、怎样穿线或所处身体位置。",
+  "sources": [
+    [
+      "Beovide、Lorenzo 与 Martínez · 阿拉萨蒂考古饰件，第 4–5 页",
+      "https://revistas.uam.es/arqexp/article/download/12595/14696#page=4"
+    ]
+  ],
+  "reference": null
+}

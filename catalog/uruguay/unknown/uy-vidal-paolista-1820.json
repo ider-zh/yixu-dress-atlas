@@ -1,0 +1,43 @@
+{
+  "id": "uy-vidal-paolista-1820",
+  "title": "东方岸士兵图中的青外衣、红袖缘与粉色束幅",
+  "country": "乌拉圭",
+  "region": "美洲",
+  "uruguayPeriod": "东方革命至共和国成立",
+  "uruguayRegion": "地点未详",
+  "date": 1820,
+  "yearRange": [
+    1820,
+    1820
+  ],
+  "when": "1820 年（图版出版）",
+  "indexPlace": "乌拉圭 · 拉普拉塔河东方岸，泛称",
+  "place": "题签称东方岸士兵，画中地点未指明城镇或驻地。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰版画",
+  "material": "青色上衣及下装、红袖缘和浅粉束幅；纤维未详",
+  "short": "左前方坐者的青色外衣与深青下装色调接近，袖口和领缘为红色，浅粉织幅横绕腰前。",
+  "background": "Emeric Essex Vidal 的拉普拉塔图册在 1820 年刊行。服饰版画和此前水彩的年代分别著录。",
+  "caveat": "按出版图的左前人物复原，省略携带物和轮廓不清的头部遮盖。用料、衣着是否为正式制式及具体驻地未录。",
+  "sources": [
+    [
+      "Vidal 1820 年图册 · 《东方岸士兵》原图",
+      "https://commons.wikimedia.org/wiki/File:Paolistas%2C_Soldiers_of_the_East_Bank_of_the_Plata_-_Emeric_Essex_Vidal_-_Picturesque_illustrations_of_Buenos_Ayres_and_Monte_Video_%281820%29.JPG"
+    ],
+    [
+      "原图版权标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/uy-vidal-paolista-1820-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Emeric Essex Vidal 画，1820 年版，公有领域。参考图保留原图，缩放转 WebP。"
+}

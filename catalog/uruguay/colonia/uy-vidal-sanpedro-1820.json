@@ -1,0 +1,47 @@
+{
+  "id": "uy-vidal-sanpedro-1820",
+  "title": "圣佩德罗溪牧场图中红头巾骑者的阔条潘乔",
+  "country": "乌拉圭",
+  "region": "美洲",
+  "uruguayPeriod": "东方革命至共和国成立",
+  "uruguayRegion": "科洛尼亚与西南岸",
+  "date": 1820,
+  "yearRange": [
+    1820,
+    1820
+  ],
+  "when": "1820 年（图版出版）",
+  "indexPlace": "乌拉圭 · 科洛尼亚以北，圣佩德罗溪",
+  "place": "维达尔图册正文把牧场定位于科洛尼亚以北的圣佩德罗溪。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史风俗版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史风俗版画",
+  "material": "深浅宽条纹披毯与红头巾；纤维未详",
+  "short": "靠近前景的骑者前额系红巾，深浅粗条纹披毯自两肩展开，图中一侧下边有深色穗缘。",
+  "background": "Vidal 在 1820 年出版图册，用牧场及骑者介绍东方岸的景物与牧业。配文给出牧场和科洛尼亚的相对位置。",
+  "caveat": "按图版出版日期。复原只展示清楚的头巾和披毯，手持物、骑具及被遮挡的下装省略。",
+  "sources": [
+    [
+      "维达尔 · 圣佩德罗溪牧场图版",
+      "https://commons.wikimedia.org/wiki/File:Estancia_%28ranch%29%2C_on_the_San_Pedro_river%2C_Uruguay%2C_c.1818.jpg"
+    ],
+    [
+      "1820 年版《Picturesque Illustrations》，正文第 71 页",
+      "https://upload.wikimedia.org/wikipedia/commons/2/25/Picturesque_illustrations_of_Buenos_Ayres_and_Monte_Video_%28IA_picturesqueillus00vida%29.pdf#page=137"
+    ],
+    [
+      "原图版权标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/uy-vidal-sanpedro-1820-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Emeric Essex Vidal，1820 年出版图版，公有领域。参考图保留全图并缩放转 WebP。"
+}
