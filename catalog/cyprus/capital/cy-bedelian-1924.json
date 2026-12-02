@@ -1,0 +1,41 @@
+{
+  "id": "cy-bedelian-1924",
+  "title": "尼科西亚贝德利安乐队照中的深西装和领带",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "英国管理与殖民时期",
+  "cyprusRegion": "尼科西亚与中部平原",
+  "date": 1924,
+  "yearRange": [
+    1924,
+    1924
+  ],
+  "when": "1924 年（照片）",
+  "indexPlace": "塞浦路斯 · 尼科西亚，照片地点",
+  "place": "尼科西亚老照片专辑将群像题为 1924 年贝德利安乐队。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "深西装、浅衬衫和深领带；纤维未详",
+  "short": "画面最左站者着深色西装，浅衫和深领带在前襟处可辨。",
+  "background": "Philenews 图注将后排左首标为小提琴家瓦汉·贝德利安。政府出版物将他列入亚美尼亚裔塞浦路斯音乐人物。",
+  "caveat": "复原取后排左首的贝德利安，省略乐器。服装原色与纤维未录。",
+  "sources": [
+    [
+      "Philenews · 贝德利安乐队照片",
+      "https://en.philenews.com/local/retro-shots-of-the-capital-from-yesteryears-of-nicosia-photos/"
+    ],
+    [
+      "塞浦路斯政府出版物 · 亚美尼亚裔塞浦路斯人物",
+      "https://publications.gov.cy/assets/user/publications/ARMENIANS/EN/17/"
+    ]
+  ],
+  "reference": null
+}

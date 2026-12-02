@@ -1,0 +1,42 @@
+{
+  "id": "cy-bronze-boat",
+  "title": "晚青铜时代的舟形金耳饰",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "青铜时代及以前",
+  "cyprusRegion": "地点未详",
+  "date": -1125,
+  "yearRange": [
+    -1200,
+    -1050
+  ],
+  "when": "约公元前 1200–1050 年",
+  "indexPlace": "塞浦路斯 · 塞浦路斯，出土地未录",
+  "place": "大都会艺术博物馆将藏品归为塞浦路斯。当前馆藏条目未给出具体出土地。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "黄金",
+  "short": "饰体如弯舟，两端收尖，一端接细长弯钩。",
+  "background": "馆方将舟形饰体与弯钩组合著录为耳饰。",
+  "caveat": "同类佩戴者的年龄、性别和完整衣着未从此件实物得知。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · 74.51.3115",
+      "https://www.metmuseum.org/art/collection/search/242549"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/cy-bronze-boat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.3115 · CC0 · 缩放、转码"
+}

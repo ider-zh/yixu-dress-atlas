@@ -1,0 +1,37 @@
+{
+  "id": "cy-nicosia-school-1923",
+  "title": "尼科西亚英式学校照片中的浅衣学生",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "英国管理与殖民时期",
+  "cyprusRegion": "尼科西亚与中部平原",
+  "date": 1923,
+  "yearRange": [
+    1923,
+    1924
+  ],
+  "when": "1923–1924 年（学年照片）",
+  "indexPlace": "塞浦路斯 · 尼科西亚，照片地点",
+  "place": "CVAR 收藏尼科西亚英式学校 1923–1924 学年师生照。",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "学校档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "学校档案照片",
+  "material": "浅短外套、及膝下装、长袜与深鞋；纤维未详",
+  "short": "画面最左站立学生的外套与下装偏浅，及膝处露出长袜，鞋色较深。",
+  "background": "档案群像记录殖民时期城市校园中的个人穿着。",
+  "caveat": "年龄按外观索引，学校未逐一著录身份。灰阶无法用于判定原色，也无证据表明这是全校统一服装。",
+  "sources": [
+    [
+      "CVAR · 英式学校师生合影，pht_ES_0032",
+      "https://cvar.severis.org/en/collections/item/group-photograph-2/42995/"
+    ]
+  ],
+  "reference": null
+}

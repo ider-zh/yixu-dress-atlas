@@ -1,0 +1,36 @@
+{
+  "id": "cy-gourri-alatzia",
+  "title": "古里织造的彩条阿拉齐亚女裙",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "英国管理与殖民时期",
+  "cyprusRegion": "特罗多斯山地",
+  "date": 1925,
+  "yearRange": [
+    1920,
+    1930
+  ],
+  "when": "1920–1930 年（面料织造）",
+  "indexPlace": "塞浦路斯 · 古里，面料织造地",
+  "place": "源文献记载此件条纹面料织于古里村，服装现藏耶罗斯基普民俗博物馆。",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰实物",
+  "material": "彩条阿拉齐亚（alatzia）；后身有缝纫机花饰",
+  "short": "织物彩条有规则地沿衣身排布，图录另见后身接缝及机缝花饰。",
+  "background": "馆藏 403。织造地与收藏地不同，文献用这件实物说明织布和裁缝的关系。",
+  "caveat": "日期指布料织造。成衣完成时间、穿用年龄和具体穿着场合未录。",
+  "sources": [
+    [
+      "《塞浦路斯研究中心期刊》 · 乡村女性服饰，图版",
+      "https://journals.openedition.org/cchyp/pdf/1827#page=31"
+    ]
+  ],
+  "reference": null
+}

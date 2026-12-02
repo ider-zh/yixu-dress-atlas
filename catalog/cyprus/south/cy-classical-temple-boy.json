@@ -1,0 +1,47 @@
+{
+  "id": "cy-classical-temple-boy",
+  "title": "古典时期男童祭祀像的短袖衣与斜饰带",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "铁器时代与城邦",
+  "cyprusRegion": "利马索尔与南岸",
+  "date": -388,
+  "yearRange": [
+    -400,
+    -375
+  ],
+  "when": "约公元前 400–375 年（馆藏网页估年）",
+  "indexPlace": "塞浦路斯 · 库里翁，阿波罗圣所",
+  "place": "馆藏图录第 252 号归于库里翁阿波罗·许拉泰斯圣所。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古雕像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕像",
+  "material": "原证据为石灰岩；衣料和饰件材质未详",
+  "short": "男童穿及肘短衣，戴耳饰、腕镯和踝镯，佩从左肩斜向右腋的链与坠饰。",
+  "background": "馆藏归入塞浦路斯古典时期的神庙男童像。",
+  "caveat": "馆藏网页定为公元前 4 世纪初，石雕图录编入公元前 5 世纪后半。主图省略旁侧物件。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · 74.51.2756",
+      "https://www.metmuseum.org/art/collection/search/242307"
+    ],
+    [
+      "纽约大都会艺术博物馆 · 切斯诺拉石雕图录，第 252 号",
+      "https://www.metmuseum.org/met-publications/the-cesnola-collection-of-cypriot-stone-sculpture"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/cy-classical-temple-boy-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.2756 · CC0 · 缩放、转码"
+}

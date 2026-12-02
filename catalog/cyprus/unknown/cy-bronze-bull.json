@@ -1,0 +1,42 @@
+{
+  "id": "cy-bronze-bull",
+  "title": "青铜时代的牛首金坠",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "青铜时代及以前",
+  "cyprusRegion": "地点未详",
+  "date": -1350,
+  "yearRange": [
+    -1600,
+    -1050
+  ],
+  "when": "约公元前 1600–1050 年",
+  "indexPlace": "塞浦路斯 · 塞浦路斯，出土地未录",
+  "place": "大都会艺术博物馆将藏品归为塞浦路斯。当前馆藏条目未给出具体出土地。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "黄金",
+  "short": "开口环的一端作牛首，另一端逐渐收细。",
+  "background": "馆藏将其归为塞浦路斯晚青铜时代饰件。",
+  "caveat": "主图据实物示意。原佩戴部位、悬挂方法与佩戴者未获确认。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · 74.51.3117",
+      "https://www.metmuseum.org/art/collection/search/242551"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/cy-bronze-bull-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.3117 · CC0 · 缩放、转码"
+}

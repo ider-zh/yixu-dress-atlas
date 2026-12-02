@@ -2353,3 +2353,28 @@ test("Uruguay exposes seven periods and combines region, age and detail links", 
   assert.equal(child.node("#uruguay-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("uruguayRegion"), false);
 });
+test("Cyprus exposes seven periods and combines region, age and detail links", () => {
+  const atlas = load("?view=time&country=塞浦路斯");
+  assert.equal(atlas.node("#heading").textContent, "塞浦路斯服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.cyprusRegion)).size, 8);
+  for (const role of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+
+  assert(items.some(item => item.group.includes("男性") && item.group.includes("年长者")));
+
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "塞浦路斯", cyprusRegion: "帕福斯与西部",
+    period: "英国管理与殖民时期", who: "儿童",
+  }) + "#cy-paphos-girl-1940s");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#cyprus-region").value, "帕福斯与西部");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["cy-paphos-girl-1940s"]);
+  child.evaluate('setCountry("不丹")');
+  assert.equal(child.node("#cyprus-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("cyprusRegion"), false);
+});

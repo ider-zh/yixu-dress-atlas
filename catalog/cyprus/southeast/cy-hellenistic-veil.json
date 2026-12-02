@@ -1,0 +1,47 @@
+{
+  "id": "cy-hellenistic-veil",
+  "title": "希腊化时期女性石像的覆头披衣",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "希腊化与罗马时期",
+  "cyprusRegion": "拉纳卡与东南",
+  "date": -50,
+  "yearRange": [
+    -100,
+    -1
+  ],
+  "when": "约公元前 1 世纪",
+  "indexPlace": "塞浦路斯 · 戈尔戈伊，旧出土记录",
+  "place": "馆藏图录第 208 号引用旧记录的戈尔戈伊遗址。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古雕像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕像",
+  "material": "原证据为石灰岩；衣料未详",
+  "short": "长衣外的披衣提到头顶，侧缘垂经肩前，与身前衣褶相叠。",
+  "background": "近真人尺度的奉献像记录披衣同时用于包裹头肩的形式。",
+  "caveat": "图录注明部分覆头衣缘经修复。主图据现状示意，布料厚薄、颜色及纤维未详。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · 74.51.2456",
+      "https://www.metmuseum.org/art/collection/search/242009"
+    ],
+    [
+      "纽约大都会艺术博物馆 · 切斯诺拉石雕图录，第 208 号",
+      "https://www.metmuseum.org/met-publications/the-cesnola-collection-of-cypriot-stone-sculpture"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/cy-hellenistic-veil-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.2456 · CC0 · 缩放、转码"
+}

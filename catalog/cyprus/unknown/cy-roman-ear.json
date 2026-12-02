@@ -1,0 +1,42 @@
+{
+  "id": "cy-roman-ear",
+  "title": "罗马时期塞浦路斯的金珠簇耳饰",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "希腊化与罗马时期",
+  "cyprusRegion": "地点未详",
+  "date": 225,
+  "yearRange": [
+    100,
+    299
+  ],
+  "when": "约公元 2–3 世纪",
+  "indexPlace": "塞浦路斯 · 塞浦路斯，出土地未录",
+  "place": "大都会艺术博物馆将藏品归为塞浦路斯。当前馆藏条目未给出具体出土地。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "黄金",
+  "short": "细金环底端缀有多颗中空金珠，珠簇与环相接处仿缠线外观。",
+  "background": "博物馆记载珠簇与细环轮廓，是罗马时期塞浦路斯饰件的一例。",
+  "caveat": "佩戴者、左右耳关系以及是否与另一件耳饰成对均未录。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · 74.51.3175",
+      "https://www.metmuseum.org/art/collection/search/242608"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/cy-roman-ear-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.3175 · CC0 · 缩放、转码"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cy-lefka-family-1878",
+  "title": "莱夫卡家庭照中立于门边的女子叠衣",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "英国管理与殖民时期",
+  "cyprusRegion": "帕福斯与西部",
+  "date": 1878,
+  "yearRange": [
+    1878,
+    1878
+  ],
+  "when": "1878 年（照片）",
+  "indexPlace": "塞浦路斯 · 莱夫卡，照片地点",
+  "place": "档案把这张 John Thomson 家庭照题为莱夫卡。该镇位于岛西北，本图录归入岛西部浏览分组。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "浅色宽袖衫、深色外层及垂布；纤维未详",
+  "short": "左侧门边站者宽袖明亮，外层有较深对比，长垂布覆盖身前一侧。",
+  "background": "同一历史照片中衣层可与坐姿人物对读。这里选取站者，避免把同一家庭群像误作独立来源。",
+  "caveat": "底片为灰阶，明暗无法反推出真实颜色。人物与衣层部分重叠。参考照片缩放并转为 WebP。",
+  "sources": [
+    [
+      "Wellcome Collection · 莱夫卡家庭照",
+      "https://wellcomecollection.org/works/pw38q2xm"
+    ],
+    [
+      "John Thomson／Wellcome Collection · 底片 L0056851",
+      "https://commons.wikimedia.org/wiki/File:Cyprian_family%2C_Lefka._Wellcome_L0056851.jpg"
+    ],
+    [
+      "参考图授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/cy-lefka-family-1878-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "John Thomson／Wellcome Collection · L0056851 · CC BY 4.0 · 缩放、转码"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cy-milia-man-1930",
+  "title": "米利亚家庭照左侧男子的长外衣与平顶便帽",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "英国管理与殖民时期",
+  "cyprusRegion": "法马古斯塔与卡尔帕斯半岛",
+  "date": 1929,
+  "yearRange": [
+    1927,
+    1931
+  ],
+  "when": "1927–1931 年（照片）",
+  "indexPlace": "塞浦路斯 · 米利亚，家庭所在地",
+  "place": "照片系列随瑞典塞浦路斯考察进入地中海博物馆，论文识别村名为米利亚。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "深色长外衣、平顶便帽；纤维未详",
+  "short": "左侧成人的外衣较长、色调深，头上戴深灰平顶便帽，帽檐短。",
+  "background": "该档案与同村女性和儿童衣着来自同一画面。",
+  "caveat": "选左侧男子。衣片、接缝和实物颜色缺乏可辨依据。",
+  "sources": [
+    [
+      "瑞典地中海博物馆 · 米利亚家庭照 C01116",
+      "https://collections.smvk.se/carlotta-mhm/web/object/3924330"
+    ],
+    [
+      "《塞浦路斯研究中心期刊》 · 乡村女性服饰，图版",
+      "https://journals.openedition.org/cchyp/pdf/1827#page=33"
+    ]
+  ],
+  "reference": null
+}

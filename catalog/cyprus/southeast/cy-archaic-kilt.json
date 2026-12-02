@@ -1,0 +1,47 @@
+{
+  "id": "cy-archaic-kilt",
+  "title": "古风时期男性像的短袖衣与埃及式腰裙",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "铁器时代与城邦",
+  "cyprusRegion": "拉纳卡与东南",
+  "date": -550,
+  "yearRange": [
+    -575,
+    -525
+  ],
+  "when": "约公元前 575–525 年",
+  "indexPlace": "塞浦路斯 · 戈尔戈伊，阿伊奥斯·福蒂奥斯",
+  "place": "馆藏图录第 58 号归于戈尔戈伊阿伊奥斯·福蒂奥斯圣所。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古雕像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕像",
+  "material": "原证据为石灰岩和少量红彩；衣料未详",
+  "short": "及肘上衣在腰腹处与下层叠合，腰裙轮廓带有折叠与收束。",
+  "background": "馆方以埃及式腰裙描述这件塞浦路斯男性雕像的下装。",
+  "caveat": "主图限于石雕可辨部分。馆藏图录指出头部可能来自另一件雕像，袖上有少量红彩；完整衣色、纤维与鞋履未获确认。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · 74.51.2552",
+      "https://www.metmuseum.org/art/collection/search/242103"
+    ],
+    [
+      "纽约大都会艺术博物馆 · 切斯诺拉石雕图录，第 58 号",
+      "https://www.metmuseum.org/met-publications/the-cesnola-collection-of-cypriot-stone-sculpture"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/cy-archaic-kilt-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.2552 · CC0 · 缩放、转码"
+}

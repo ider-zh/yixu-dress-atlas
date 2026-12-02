@@ -1,0 +1,41 @@
+{
+  "id": "cy-asinou-basileios",
+  "title": "阿西努教堂巴西莱奥斯的蓝长外衣与白帽",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "拜占庭、卢西尼昂与威尼斯时代",
+  "cyprusRegion": "特罗多斯山地",
+  "date": 1332,
+  "yearRange": [
+    1300,
+    1399
+  ],
+  "when": "约 14 世纪（前厅壁画）",
+  "indexPlace": "塞浦路斯 · 尼基塔里，阿西努教堂",
+  "place": "壁画位于阿西努教堂前厅南拱西侧。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画",
+  "material": "深蓝长衣、浅色内衣和白色贴头帽；纤维未详",
+  "short": "捐赠者着深蓝长外衣，头部白帽紧贴，手腕可见浅色内衣。",
+  "background": "Apsida 以题铭识别捐赠者为巴西莱奥斯·德拉科切雷斯，文物页同时说明了他的衣着。",
+  "caveat": "约 14 世纪按前厅壁画群索引；照片上传和拍摄年代与壁画不同，残损处的细小饰件未作补绘。",
+  "sources": [
+    [
+      "Apsida · 巴西莱奥斯·德拉科切雷斯壁画",
+      "https://apsida.cut.ac.cy/items/show/45305"
+    ],
+    [
+      "塞浦路斯旅游部门 · 阿西努圣母教堂",
+      "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/panagia-asinou-church/"
+    ]
+  ],
+  "reference": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cy-archaic-seated-red",
+  "title": "古风时期坐姿人物像的红缘长衣",
+  "country": "塞浦路斯",
+  "region": "欧洲",
+  "cyprusPeriod": "铁器时代与城邦",
+  "cyprusRegion": "利马索尔与南岸",
+  "date": -512,
+  "yearRange": [
+    -525,
+    -500
+  ],
+  "when": "约公元前 525–500 年",
+  "indexPlace": "塞浦路斯 · 阿马图斯，旧出土记录",
+  "place": "馆藏图录第 192 号引用旧记录的阿马图斯一处墓地。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古雕像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕像",
+  "material": "原证据为石灰岩和彩绘残迹；衣料未详",
+  "short": "坐像腰下的长衣铺过腿部，袖部和衣缘保留红色残迹。",
+  "background": "详细石雕图录认为坐像可能为女性，可与同期直立像对读。",
+  "caveat": "红色按雕塑残彩示意；完整原色和坐者使用服装的场合未详。",
+  "sources": [
+    [
+      "纽约大都会艺术博物馆 · 74.51.2564",
+      "https://www.metmuseum.org/art/collection/search/242115"
+    ],
+    [
+      "纽约大都会艺术博物馆 · 切斯诺拉石雕图录，第 192 号",
+      "https://www.metmuseum.org/met-publications/the-cesnola-collection-of-cypriot-stone-sculpture"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/cy-archaic-seated-red-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.2564 · CC0 · 缩放、转码"
+}
