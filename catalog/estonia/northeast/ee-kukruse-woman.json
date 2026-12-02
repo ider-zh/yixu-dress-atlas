@@ -1,0 +1,37 @@
+{
+  "id": "ee-kukruse-woman",
+  "title": "库克鲁塞 VI 号墓女性的斜纹衣与织边",
+  "country": "爱沙尼亚",
+  "region": "欧洲",
+  "estoniaRegion": "东北部与维鲁",
+  "estoniaPeriod": "早期聚落与铁器时代",
+  "date": 1185,
+  "yearRange": [
+    1175,
+    1199
+  ],
+  "when": "12 世纪末（库克鲁塞 VI 号墓）",
+  "indexPlace": "爱沙尼亚 · 东维鲁郡，库克鲁塞",
+  "place": "出土地点为爱沙尼亚东北部库克鲁塞墓地 VI 号墓。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古服饰研究与复原图"
+  ],
+  "evidence": true,
+  "evidenceType": "考古服饰研究与复原图",
+  "material": "墓葬出土纺织残片。学术复原使用羊毛织物及复配饰件。",
+  "short": "研究复原呈现多层织物、衣边纹带及墓内饰件的位置关系。条目复原以论文照片展示的服饰组合为依据。",
+  "background": "Astri Kaljus 的研究报告说明了服装面料和织边的重制过程。Jaana Ratas 拍摄的照片 1 记录考古及工艺团队的成套复原。",
+  "caveat": "实际纺织残片只保留局部。完整裁片、部分织法和染色依赖同地区考古材料及研究实验，图谱沿用论文复原的假设。",
+  "sources": [
+    [
+      "Astri Kaljus · 库克鲁塞女性服饰织物，照片 1",
+      "https://ojs.utlib.ee/index.php/SV/article/download/17122/11996#page=2"
+    ]
+  ],
+  "reference": null
+}

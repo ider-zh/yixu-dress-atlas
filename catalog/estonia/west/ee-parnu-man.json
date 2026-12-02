@@ -1,0 +1,43 @@
+{
+  "id": "ee-parnu-man",
+  "title": "派尔努男子的深色圆帽与长外衣",
+  "country": "爱沙尼亚",
+  "region": "欧洲",
+  "estoniaRegion": "西部沿海及岛屿",
+  "estoniaPeriod": "俄罗斯帝国时期",
+  "date": 1778,
+  "yearRange": [
+    1778,
+    1778
+  ],
+  "when": "1778 年（绘图年代）",
+  "indexPlace": "爱沙尼亚 · 派尔努一带",
+  "place": "图录将服装归于派尔努一带。图中男子的身份未载。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史水彩图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史水彩图像",
+  "material": "图画所示衣料与头饰，实物材质未详",
+  "short": "最右男子戴深调圆帽，长外衣以腰系带收拢，中部有条纹层。",
+  "background": "Brotze 图册保存 Börger 画出的派尔努服装。复原中省去手持物，观察上装下摆与裤腿的比例。",
+  "caveat": "实物色泽、帽面是否毛皮、系合方法和穿着者姓名未详。",
+  "sources": [
+    [
+      "Börger 图样、Brotze 图册 · 1778 年派尔努民间服饰",
+      "https://commons.wikimedia.org/wiki/File:Tavaline_eestlaste_rõivastus_Pärnumaal,_18._saj.jpg"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ee-parnu-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1778 年水彩图，公有领域。保留整幅并转为 WebP。"
+}

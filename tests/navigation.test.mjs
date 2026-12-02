@@ -2137,3 +2137,26 @@ test("Kenya retains six timeline stages and combines region and children's detai
   assert.equal(child.node("#kenya-region-filter").hidden, true);
   assert.equal(child.writtenUrl().searchParams.has("kenyaRegion"), false);
 });
+
+test("Estonia shows seven stages and combines island and children filters with detail links", () => {
+  const atlas = load("?view=time&country=爱沙尼亚");
+  assert.equal(atlas.node("#heading").textContent, "爱沙尼亚服饰时间线");
+  const stages = atlas.node("#period-rail").children.slice(1);
+  assert.equal(stages.length, 7);
+  assert(stages.every(stage => !stage.disabled));
+  const items = atlas.evaluate("getItems()");
+  assert.equal(new Set(items.map(item => item.estoniaRegion)).size, 7);
+  for (const role of ["男性", "女性", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(role)), role);
+  }
+
+  const child = load("?" + new URLSearchParams({
+    view: "time", country: "爱沙尼亚", estoniaRegion: "西部沿海及岛屿", period: "共和国初期", who: "儿童",
+  }) + "#ee-ruhnu-child");
+  assert.equal(child.node("#detail").open, true);
+  assert.equal(child.node("#estonia-region").value, "西部沿海及岛屿");
+  assert.deepEqual(Array.from(child.evaluate("getItems()"), item => item.id), ["ee-ruhnu-child"]);
+  child.evaluate('setCountry("肯尼亚")');
+  assert.equal(child.node("#estonia-region-filter").hidden, true);
+  assert.equal(child.writtenUrl().searchParams.has("estoniaRegion"), false);
+});

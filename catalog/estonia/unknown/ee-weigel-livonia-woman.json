@@ -1,0 +1,37 @@
+{
+  "id": "ee-weigel-livonia-woman",
+  "title": "利沃尼亚服装版画中女子的高领长斗篷",
+  "country": "爱沙尼亚",
+  "region": "欧洲",
+  "estoniaRegion": "地点未详",
+  "estoniaPeriod": "近世诸政权与瑞典统治",
+  "date": 1639,
+  "yearRange": [
+    1577,
+    1639
+  ],
+  "when": "1577 年图样，所据为 1639 年版",
+  "indexPlace": "爱沙尼亚 · 历史上的利沃尼亚，地点未详",
+  "place": "大英博物馆将全身女像编为 Estonian woman。图题写 Livonica Femina，无法定位至某一城市或教区。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史服装版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服装版画",
+  "material": "木刻所示毛皮饰边与布幅，实物材质未详",
+  "short": "版画女子穿高领长斗篷，内见毛皮饰边长衣，头上为三尖头饰，身前另有串珠。",
+  "background": "大英博物馆编号 1871,1209.3215，版画第 50 号。山墙状头饰和宽大斗篷可在所据 1639 年版中辨认。",
+  "caveat": "图谱依据历史服装书所画的具体人物。档案未有实物验证作者的用色、实际穿着地点或身份。",
+  "sources": [
+    [
+      "大英博物馆 · Livonica Femina，1871,1209.3215",
+      "https://www.britishmuseum.org/collection/object/P_1871-1209-3215"
+    ]
+  ],
+  "reference": null
+}

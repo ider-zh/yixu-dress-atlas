@@ -1,0 +1,47 @@
+{
+  "id": "ee-poltsamaa-dress-man",
+  "title": "波尔察马男子盛装的长外衣与窄腰部",
+  "country": "爱沙尼亚",
+  "region": "欧洲",
+  "estoniaRegion": "中部与穆尔吉",
+  "estoniaPeriod": "俄罗斯帝国时期",
+  "date": 1777,
+  "yearRange": [
+    1777,
+    1777
+  ],
+  "when": "1777 年（画面题记）",
+  "indexPlace": "爱沙尼亚 · 波尔察马",
+  "place": "Lilienfeldt 图画地点题为波尔察马，今爱沙尼亚中部。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史水彩图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史水彩图像",
+  "material": "图画所示深浅织物，纤维未详",
+  "short": "标 e 的男子穿深调长外衣，前身较贴合，腰部略收。及膝以下外衣垂直下落。",
+  "background": "图中以字母区分人物。维尔扬迪博物馆研究将 e 释为正式装束的男子。",
+  "caveat": "复原只取 e 人物。绘本颜料的深浅不能确定布料原色，人物身份及衣襟内部未详。",
+  "sources": [
+    [
+      "Lilienfeldt 绘、Brotze 保存 · 波尔察马地方衣装图",
+      "https://commons.wikimedia.org/wiki/File:Põltsamaa_rahvariided,_Lilienfeldt.jpg"
+    ],
+    [
+      "维尔扬迪博物馆研究 · 该图各人物的辨识",
+      "https://muuseum.viljandimaa.ee/vana/aastaraamat/2008/jyrgen.pdf#page=35"
+    ],
+    [
+      "参考图标记 · 公有领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ee-poltsamaa-dress-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "1777 年 Lilienfeldt 图，公有领域。保留整幅并转为 WebP。"
+}
