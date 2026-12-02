@@ -1,0 +1,37 @@
+{
+  "id": "me-risan-trousers",
+  "title": "里桑男子深蓝羊毛裤 čakšire",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "科托尔湾与西岸",
+  "date": 1861,
+  "yearRange": [
+    1852,
+    1870
+  ],
+  "when": "约 19 世纪中叶（馆藏断代）",
+  "indexPlace": "黑山 · 科托尔湾里桑，服饰归属",
+  "place": "科托尔湾里桑，服饰归属",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "深蓝羊毛",
+  "short": "裤身上部较宽，下腿渐收，裤面颜色深。",
+  "background": "馆藏 17416，里桑湾岸男子装束的一件。",
+  "caveat": "馆方给出相对宽的年代，按 19 世纪中叶归档；裤子单件无法推出外衣或鞋的颜色。",
+  "sources": [
+    [
+      "贝尔格莱德民族志博物馆 · 黑山服饰馆藏",
+      "https://etnografskimuzej.rs/en/zbirka/folk-costumes-from-montenegro/"
+    ]
+  ],
+  "reference": null
+}

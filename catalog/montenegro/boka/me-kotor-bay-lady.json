@@ -1,0 +1,47 @@
+{
+  "id": "me-kotor-bay-lady",
+  "title": "圣特里丰节的科托尔湾女子花纹前围",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "联邦转型与当代黑山",
+  "montenegroRegion": "科托尔湾与西岸",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年（照片）",
+  "indexPlace": "黑山 · 科托尔湾，照片主题与衣装归属",
+  "place": "科托尔湾，照片主题与衣装归属",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "节庆纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "节庆纪实照片",
+  "material": "照片可见彩色织物；纤维未详",
+  "short": "白色前胸衬在红袖之间，长花纹前围与深蓝、红色下摆形成层次。",
+  "background": "照片属于科托尔圣特里丰节同期记录。当地节庆包含海事社团和民众的传统礼仪。",
+  "caveat": "主图取本次节庆穿用组合；这套颜色没有外推到其他湾区社区。",
+  "sources": [
+    [
+      "联合国教科文组织 · 科托尔博卡水手会的文化实践",
+      "https://ich.unesco.org/en/RL/cultural-heritage-of-boka-navy-kotor-a-festive-representation-of-a-memory-and-cultural-identity-01727"
+    ],
+    [
+      "图像档案 · Ivan Petrović Poljak",
+      "https://commons.wikimedia.org/wiki/File:Lady_in_traditional_clothing_from_Bay_of_Kotor_%2801%29.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/me-kotor-bay-lady-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Ivan Petrović Poljak · CC BY-SA 4.0 · 缩放、转码"
+}

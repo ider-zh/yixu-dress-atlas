@@ -1,0 +1,43 @@
+{
+  "id": "me-woman-1980",
+  "title": "1980 年照片中女子的深上衣与蓝长裙",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "社会主义南斯拉夫时期",
+  "montenegroRegion": "地点未详",
+  "date": 1980,
+  "yearRange": [
+    1980,
+    1980
+  ],
+  "when": "1980 年（照片）",
+  "indexPlace": "黑山 · 黑山，档案未录具体镇村",
+  "place": "黑山，档案未录具体镇村",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色历史照片",
+  "material": "彩色照片；纤维未详",
+  "short": "前景一位站姿女子有深色上衣、蓝色长裙和头巾。",
+  "background": "拍摄者 Lidine Mia 将胶片照片标为黑山，保存了一种当时仍可见的衣装组合。",
+  "caveat": "取站立女子。照片的确切村镇和聚会性质未载。",
+  "sources": [
+    [
+      "图像档案 · Lidine Mia",
+      "https://commons.wikimedia.org/wiki/File:Costume_f%C3%A9minin_-_Montenegro.jpg"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/me-woman-1980-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Lidine Mia · CC BY-SA 4.0 · 缩放、转码"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "me-budva-hoops",
+  "title": "布德瓦古墓的兽首开口金环",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "史前与古代诸部族",
+  "montenegroRegion": "布德瓦、巴尔与乌尔齐尼",
+  "date": -234,
+  "yearRange": [
+    -300,
+    -168
+  ],
+  "when": "公元前 3–2 世纪（馆展断代）",
+  "indexPlace": "黑山 · 布德瓦古墓地，出土地",
+  "place": "布德瓦古墓地；馆藏于布德瓦考古博物馆。",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土金饰"
+  ],
+  "evidence": true,
+  "evidenceType": "出土金饰",
+  "material": "金",
+  "short": "环身由粗渐细，较粗一端收成小兽首，另一端接近开口。",
+  "background": "展签将这组金饰定为希腊化时期。",
+  "caveat": "条目用前 168 年作时间线归档界，馆展实际断代覆盖整个公元前 2 世纪。墓主年龄、性别与同套衣装未详。",
+  "sources": [
+    [
+      "图像档案 · Sailko",
+      "https://commons.wikimedia.org/wiki/File:Gioielli%2C_ellenistici%2C_dalla_necropoli_di_budva%2C_III-II_sec._03.JPG"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ]
+  ],
+  "reference": "images/me-budva-hoops-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Sailko · CC BY 3.0 · 缩放、转码"
+}

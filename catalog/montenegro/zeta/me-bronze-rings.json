@@ -1,0 +1,36 @@
+{
+  "id": "me-bronze-rings",
+  "title": "格鲁达·博列维恰墓的两枚金环",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "史前与古代诸部族",
+  "montenegroRegion": "波德戈里察与泽塔平原",
+  "date": -2200,
+  "yearRange": [
+    -2500,
+    -1900
+  ],
+  "when": "约公元前 3 千纪末至前 2 千纪初",
+  "indexPlace": "黑山 · 波德戈里察附近格鲁达·博列维恰，出土地",
+  "place": "波德戈里察附近格鲁达·博列维恰，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬饰件",
+  "material": "金",
+  "short": "墓中两枚环以粗金线成形，端部收细，外径约 1.3 和 1.9 厘米。",
+  "background": "随葬品见论文图 7。墓葬属于早期青铜时代。",
+  "caveat": "出土位置不足以确认它们戴在耳、手指或其他部位。",
+  "sources": [
+    [
+      "考古论文 · 《Gruda Boljevića》图 7–8",
+      "https://www.godisnjak.anubih.ba/index.php/godisnjak/en/article/download/234/233/262#page=6"
+    ]
+  ],
+  "reference": null
+}

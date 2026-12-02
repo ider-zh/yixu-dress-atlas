@@ -1,0 +1,44 @@
+{
+  "id": "me-piva-elder",
+  "title": "皮瓦拉扎尔·索契察的束腰衣与短帽",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "尼克希奇与中西部",
+  "date": 1892,
+  "yearRange": [
+    1885,
+    1900
+  ],
+  "when": "约 19 世纪末（1901 年以前）",
+  "indexPlace": "黑山 · 皮瓦，人物关联地；杂志照片",
+  "place": "皮瓦，人物关联地；杂志照片",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白图像；织物材质未详",
+  "short": "照片左侧人物戴平顶短帽，外衣开襟，腹腰束起。",
+  "background": "这张合照并列皮瓦的拉扎尔·索契察与库奇的马尔科·米利亚诺夫，后者于 1901 年去世。",
+  "caveat": "主图取左侧，年代为约估。人物籍贯与实际摄制地分开记录。",
+  "sources": [
+    [
+      "图像档案 · 摄影者未详",
+      "https://commons.wikimedia.org/wiki/File:Lazar_So%C4%8Dica_and_Marko_Miljanov.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/me-piva-elder-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未详 · 公共领域 · 缩放、转码"
+}

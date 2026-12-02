@@ -1,0 +1,42 @@
+{
+  "id": "me-geissler-girl",
+  "title": "盖斯勒绘黑山女子的条纹衣层",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "近世沿岸诸政权与黑山主教辖地",
+  "montenegroRegion": "地点未详",
+  "date": 1807,
+  "yearRange": [
+    1770,
+    1844
+  ],
+  "when": "1844 年以前（档案年代上限）",
+  "indexPlace": "黑山 · 题名指黑山，地点未详",
+  "place": "题名指黑山，地点未详",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰绘画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰绘画",
+  "material": "绘画所示织物；纤维未详",
+  "short": "人物衣身有浅底条纹，头袖与深色长层形成对照。",
+  "background": "法国国家图书馆图页题记使用黑山人物；Commons 文件名将之称作女孩。",
+  "caveat": "确切年龄、地点和创作年份未见，未按儿童或成年推定。",
+  "sources": [
+    [
+      "图像档案 · Christian Geißler／法国国家图书馆",
+      "https://commons.wikimedia.org/wiki/File:A_Montenegrin_girl%2C_Geissler.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/me-geissler-girl-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Christian Geißler／法国国家图书馆 · 公共领域 · 缩放、转码"
+}

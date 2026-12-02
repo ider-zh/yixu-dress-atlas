@@ -1,0 +1,43 @@
+{
+  "id": "me-cetinje-1853",
+  "title": "采蒂涅男子版画的外衣与腰层",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "采蒂涅、洛夫琴与旧黑山",
+  "date": 1853,
+  "yearRange": [
+    1853,
+    1853
+  ],
+  "when": "1853 年（原稿题年）",
+  "indexPlace": "黑山 · 采蒂涅，题记所指人物归属",
+  "place": "采蒂涅，题记所指人物归属",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰图版"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰图版",
+  "material": "图版；纤维未详",
+  "short": "上衣与腰带在腰间分层，裤腿与小腿束层颜色形成对照。",
+  "background": "图版原稿题为采蒂涅男子，后收入利珀海德服饰图录。",
+  "caveat": "以图版可见部分为准；原人物年龄和衣料无从确认。",
+  "sources": [
+    [
+      "图像档案 · Karl Friedrich Heinrich Werner／纽约公共图书馆",
+      "https://commons.wikimedia.org/wiki/File:Montenegrin_from_Cetinje%2C_Lipperheide%2C_1853.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/me-cetinje-1853-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Karl Friedrich Heinrich Werner／纽约公共图书馆 · 公共领域 · 缩放、转码"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "me-lijeva-rijeka-oblaja",
+  "title": "利耶瓦里耶卡女子礼衫 oblaia",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "近世沿岸诸政权与黑山主教辖地",
+  "montenegroRegion": "波德戈里察与泽塔平原",
+  "date": 1749,
+  "yearRange": [
+    1700,
+    1799
+  ],
+  "when": "18 世纪（馆藏断代）",
+  "indexPlace": "黑山 · 波德戈里察东北的利耶瓦里耶卡，服饰归属",
+  "place": "波德戈里察东北的利耶瓦里耶卡，服饰归属",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "浅色织物与刺绣",
+  "short": "浅色衣身与深红刺绣袖身形成对照，前襟和下缘也有装饰。",
+  "background": "馆藏 25952，服饰归于利耶瓦里耶卡。",
+  "caveat": "年代与衣装归属用馆档；主图只示该件长衫，未补画裙、腰带或头饰。",
+  "sources": [
+    [
+      "贝尔格莱德民族志博物馆 · 黑山服饰馆藏",
+      "https://etnografskimuzej.rs/en/zbirka/folk-costumes-from-montenegro/"
+    ]
+  ],
+  "reference": null
+}

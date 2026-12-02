@@ -1,0 +1,43 @@
+{
+  "id": "me-pljevlja-apron",
+  "title": "普列夫利亚女子纹织前围 oprežina",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "黑山公国与王国",
+  "montenegroRegion": "杜米托尔、塔拉河与普列夫利亚",
+  "date": 1875,
+  "yearRange": [
+    1852,
+    1899
+  ],
+  "when": "19 世纪（馆展断代）",
+  "indexPlace": "黑山 · 普列夫利亚附近，服饰归属",
+  "place": "普列夫利亚附近，服饰归属",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "多色织物",
+  "short": "长方形前围上分布横向色带，底边垂流苏。",
+  "background": "藏于采蒂涅民族志馆，展签注明来自普列夫利亚附近。",
+  "caveat": "馆展年代覆盖整个 19 世纪。主图只显示围裙，系法和穿用场合未载。",
+  "sources": [
+    [
+      "图像档案 · Sailko／黑山国家博物馆民族志馆",
+      "https://commons.wikimedia.org/wiki/File:Opre%C5%BEina%2C_parte_di_costume_femminile%2C_dai_dintorni_di_pljevalja%2C_xix_sec.JPG"
+    ],
+    [
+      "参考图与依据该图所作改编的许可 · CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ]
+  ],
+  "reference": "images/me-pljevlja-apron-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码"
+}

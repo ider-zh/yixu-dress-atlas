@@ -1,0 +1,36 @@
+{
+  "id": "me-bar-dove-pin",
+  "title": "旧巴尔 5 号墓的鸽形别针",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "中世纪早期",
+  "montenegroRegion": "布德瓦、巴尔与乌尔齐尼",
+  "date": 599,
+  "yearRange": [
+    550,
+    649
+  ],
+  "when": "约 6–7 世纪（考古断代）",
+  "indexPlace": "黑山 · 旧巴尔考古遗址，出土地",
+  "place": "旧巴尔考古遗址，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬金属饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬金属饰件",
+  "material": "铜合金",
+  "short": "别针主体为鸟形，头、喙、背和尾构成侧面轮廓。",
+  "background": "出自教堂前身的巴西利卡附近发掘的 5 号墓。原断代跨越晚期古代和中世纪早期。",
+  "caveat": "主图只示饰件轮廓。配套衣料、使用者性别和年龄未确认。",
+  "sources": [
+    [
+      "Guštin 等 · 旧巴尔大教堂遗址发掘图版",
+      "https://www.academia.edu/figures/1930508/figure-13-slika-fibula-from-centuries-fibula-vijeka"
+    ]
+  ],
+  "reference": null
+}

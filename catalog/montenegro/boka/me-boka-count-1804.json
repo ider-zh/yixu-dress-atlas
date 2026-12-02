@@ -1,0 +1,43 @@
+{
+  "id": "me-boka-count-1804",
+  "title": "科托尔辖区乡绅版画的束腰外衣",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "近世沿岸诸政权与黑山主教辖地",
+  "montenegroRegion": "科托尔湾与西岸",
+  "date": 1804,
+  "yearRange": [
+    1804,
+    1804
+  ],
+  "when": "1804 年（版画刊年）",
+  "indexPlace": "黑山 · 科托尔湾，出版物所指服饰归属",
+  "place": "科托尔湾，出版物所指服饰归属",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "服饰册版画"
+  ],
+  "evidence": true,
+  "evidenceType": "服饰册版画",
+  "material": "版画着色；织物未详",
+  "short": "彩版人物戴深色头服，腰间有水平束带，外褂下缘敞开。",
+  "background": "1804 年哈布斯堡辖地服饰册第 34 版。",
+  "caveat": "属于出版图像，颜色、比例与衣料经版画处理。",
+  "sources": [
+    [
+      "图像档案 · William Poole／Bertrand de Molleville",
+      "https://commons.wikimedia.org/wiki/File:A_Zouppanese_Count_of_the_Country_of_Cattaro_in_Dalmatia%2C_Bertrand_de_Molleville_%281804%29.png"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/me-boka-count-1804-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "William Poole／Bertrand de Molleville · 公共领域 · 缩放、转码"
+}

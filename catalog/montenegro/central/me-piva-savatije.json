@@ -1,0 +1,37 @@
+{
+  "id": "me-piva-savatije",
+  "title": "皮瓦修道院赞助人像的深色修道服",
+  "country": "黑山",
+  "region": "欧洲",
+  "montenegroPeriod": "近世沿岸诸政权与黑山主教辖地",
+  "montenegroRegion": "尼克希奇与中西部",
+  "date": 1604,
+  "yearRange": [
+    1604,
+    1605
+  ],
+  "when": "1604–1605 年（壁画断代）",
+  "indexPlace": "黑山 · 皮瓦修道院，靠近普卢日内，壁画原属地",
+  "place": "皮瓦修道院，靠近普卢日内，壁画原属地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画衣装",
+  "material": "壁画颜料；实际纤维未详",
+  "short": "深色头覆贴住头顶，肩披宽缘与内袍相叠，袖边可见。",
+  "background": "壁画研究将人物释为修士赞助人，传统称谓与具体身份存在争议。",
+  "caveat": "主图示画面尚可辨认的上半身衣装；褪色会影响对配色的判断。",
+  "sources": [
+    [
+      "Miljana M. Matić · 皮瓦修道院赞助人像，图 3",
+      "https://www.academia.edu/figures/12825584/figure-3-ktetor-composition-piva-monastery-photo-dragan"
+    ]
+  ],
+  "reference": null
+}
