@@ -1,0 +1,47 @@
+{
+  "id": "si-poljane-wedding",
+  "title": "波利亚内庆典人物的淡蓝长衣和高饰帽",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "十九世纪与帝国末期",
+  "sloveniaRegion": "下卡尼奥拉与东南丘陵",
+  "date": 1837,
+  "yearRange": [
+    1837,
+    1838
+  ],
+  "when": "1837–1838 年（原画纪年）",
+  "indexPlace": "斯洛文尼亚 · 下卡尼奥拉波利亚内，图版题识",
+  "place": "画师弗朗茨·库尔茨·楚姆·图尔恩·温德·戈尔登施泰因的设色地方服装图，题识归属下卡尼奥拉波利亚内。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "十九世纪地方风俗画"
+  ],
+  "evidence": true,
+  "evidenceType": "十九世纪地方风俗画",
+  "material": "淡蓝长衣、浅里层、窄深带及高头饰；纤维未详",
+  "short": "中央人物的淡蓝长衣沿身下垂，白色内层对比清晰，腰间有窄带，头饰直立。",
+  "background": "图版以三名人物同景绘服饰。中央一名衣层最长，单独收录用来对照南部婚礼装束。",
+  "caveat": "服装形色依据图版。个体姓名、准确着装频率、纤维和内层裁制未录。",
+  "sources": [
+    [
+      "斯洛文尼亚民族志博物馆 · 十九世纪前半叶衣着研究",
+      "https://www.etno-muzej.si/files/etnolog/pdf/0350-0330_50_51_makarovic_oblacilna.pdf#page=19"
+    ],
+    [
+      "图像档案 · Franz Kurz zum Thurn und Goldenstein",
+      "https://commons.wikimedia.org/wiki/File:Franz_Kurz_zum_Thurn_und_Goldenstein_-_Narodna_no%C5%A1a_Poljan_%28Dolenjska%29.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-poljane-wedding-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Franz Kurz zum Thurn und Goldenstein · 公共领域 · 缩放、转码"
+}

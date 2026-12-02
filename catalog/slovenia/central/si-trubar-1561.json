@@ -1,0 +1,51 @@
+{
+  "id": "si-trubar-1561",
+  "title": "特鲁巴尔刊行肖像的低帽与宽折襟",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "哈布斯堡与亚得里亚诸政权",
+  "sloveniaRegion": "卢布尔雅那、利蒂亚与中部",
+  "date": 1561,
+  "yearRange": [
+    1561,
+    1561
+  ],
+  "when": "1561 年（刊行肖像）",
+  "indexPlace": "斯洛文尼亚 · 拉希察与卢布尔雅那，人物关联",
+  "place": "普里莫日·特鲁巴尔生于今大拉什切附近拉希察，并在卢布尔雅那活动过。图像关联 1561 年格拉哥里文《新约》的刊行。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "印本木刻服饰肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "印本木刻服饰肖像",
+  "material": "帽和长衣；纤维未录",
+  "short": "浅冠帽檐略展，外衣有大块矩形折襟，前臂处见衣袖的褶纹。",
+  "background": "这张现存木刻是宗教改革时期的在世肖像。按刊印年代索引，有别于服装制作年代。",
+  "caveat": "现代扫描的偏色不用于定衣物色。主图以灰阶的头肩说明版画中可读剪影；画作和衣物制作地未确认。",
+  "sources": [
+    [
+      "斯洛文尼亚传记资料库 · Primož Trubar",
+      "https://www.slovenska-biografija.si/oseba/sbi729148/"
+    ],
+    [
+      "伯尔尼大学图书馆 · 宗教改革者肖像",
+      "https://www.ub.unibe.ch/services/exhibitions_and_events/exhibitions/bekenntniss_und_zwitracht/portraits_of_reformers/index_eng.html"
+    ],
+    [
+      "图像档案 · 《新约》刊行肖像图版",
+      "https://commons.wikimedia.org/wiki/File:Primo%C5%BE_Trubar.PNG"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-trubar-1561-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "《新约》刊行肖像图版 · 公共领域 · 缩放、转码"
+}

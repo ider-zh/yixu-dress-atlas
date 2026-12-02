@@ -1,0 +1,37 @@
+{
+  "id": "si-emona-girl-necklace",
+  "title": "埃莫纳女孩墓葬的细金链和三角扣片",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "罗马统治与晚期古代",
+  "sloveniaRegion": "卢布尔雅那、利蒂亚与中部",
+  "date": 349,
+  "yearRange": [
+    333,
+    366
+  ],
+  "when": "公元 4 世纪中段（墓葬断代）",
+  "indexPlace": "斯洛文尼亚 · 卢布尔雅那旧城，墓葬地点",
+  "place": "卢布尔雅那 Gosposvetska 街一具石棺的第 3189 号墓葬。城市博物馆将佩戴者定为约六岁女孩。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古服饰附件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古服饰附件",
+  "material": "金丝、金片",
+  "short": "数段细金丝结构借小环连接，扣环两旁有边缘呈锯齿的三角片。",
+  "background": "出土时女孩衣物配有金饰；此条取展出金项链，馆方另记录同墓有手镯和戒饰。",
+  "caveat": "主图只对照馆藏摄影示结构。墓中未保存可对应的面料，不补全佩戴套装。",
+  "sources": [
+    [
+      "卢布尔雅那城市博物馆 · 埃莫纳女孩金饰",
+      "https://mgml.si/en/city-museum/exhibitions/397/emonan-girls-golden-jewellery/"
+    ]
+  ],
+  "reference": null
+}

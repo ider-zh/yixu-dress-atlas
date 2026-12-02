@@ -1,0 +1,47 @@
+{
+  "id": "si-kozelj-boy",
+  "title": "科热利家族肖像中男孩的浅衫与蓝颈巾",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "两次大战之间与战时",
+  "sloveniaRegion": "卢布尔雅那、利蒂亚与中部",
+  "date": 1920,
+  "yearRange": [
+    1920,
+    1920
+  ],
+  "when": "1920 年（馆藏断代）",
+  "indexPlace": "斯洛文尼亚 · 卡姆尼克，人物与馆藏关联",
+  "place": "安东·科热利描绘一位穿民族服装的卡姆尼克女性和两个儿童。选画面中指定人物。",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "人物油画中的儿童服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "人物油画中的儿童服饰",
+  "material": "浅衫、蓝颈巾与背带；原材质未详",
+  "short": "左侧男孩浅衫聚褶，领下有深蓝窄布，胸前可见背带。",
+  "background": "馆方另记画中男童有皮裤等层。主图限上身，以保留最清楚的浅衫与颈布。",
+  "caveat": "画作所见颜色为依据。衣物具体制作地、全部内层和原织物尚不明确。",
+  "sources": [
+    [
+      "卡姆尼克跨市博物馆 · 1920 年女性与儿童肖像",
+      "https://www.muzej-kamnik-on.net/en/anton-kozelj-portrait-of-a-woman-with-children-in-slovene-national-costume-1920/"
+    ],
+    [
+      "图像档案 · Anton Koželj／卡姆尼克跨市博物馆",
+      "https://commons.wikimedia.org/wiki/File:Anton_Ko%C5%BEelj_-_Portret_%C5%BEene_z_otrokoma_v_narodni_no%C5%A1i.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-kozelj-boy-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Anton Koželj／卡姆尼克跨市博物馆 · 公共领域 · 缩放、转码"
+}

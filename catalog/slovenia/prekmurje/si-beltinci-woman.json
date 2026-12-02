@@ -1,0 +1,47 @@
+{
+  "id": "si-beltinci-woman",
+  "title": "贝尔廷齐老照片中女子的浅围布与深衣身",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "十九世纪与帝国末期",
+  "sloveniaRegion": "普雷克穆列与穆拉河平原",
+  "date": 1868,
+  "yearRange": [
+    1868,
+    1868
+  ],
+  "when": "1868 年（馆页题识）",
+  "indexPlace": "斯洛文尼亚 · 贝尔廷齐，馆藏图像题识",
+  "place": "巴亚博物馆把照片中的民俗服饰归于穆拉河平原的贝尔廷齐。主图选左侧第一位浅围片女子。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰摄影或印刷图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰摄影或印刷图像",
+  "material": "浅围布、浅袖与深长衣；纤维未详",
+  "short": "深衣身盖过袖根，浅围布从腰向下，裙面偏深。",
+  "background": "图片留存在贝洛希奇相关资料中，照片题识给出 1868 年。",
+  "caveat": "年代沿馆藏转录。实际拍摄人和个体身份未定，照片灰度也不能证实原色。",
+  "sources": [
+    [
+      "巴亚博物馆 · 贝尔廷齐地方服饰",
+      "https://www.bajaimuzeum.hu/hu/bellatinc-videki-nepviselet"
+    ],
+    [
+      "图像档案 · 巴亚博物馆数字图档／Bellosics 资料",
+      "https://commons.wikimedia.org/wiki/File:Bellatincz_vid%C3%A9ki_n%C3%A9pviselet_1868.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-beltinci-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "巴亚博物馆数字图档／Bellosics 资料 · 公共领域 · 缩放、转码"
+}

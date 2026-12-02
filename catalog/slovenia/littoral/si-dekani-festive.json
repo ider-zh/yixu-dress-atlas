@@ -1,0 +1,43 @@
+{
+  "id": "si-dekani-festive",
+  "title": "代卡尼教区节日中的深马甲与长袜",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "社会主义南斯拉夫时期",
+  "sloveniaRegion": "滨海地区、伊斯特拉与索查河谷",
+  "date": 1949,
+  "yearRange": [
+    1949,
+    1949
+  ],
+  "when": "1949 年（拍摄）",
+  "indexPlace": "斯洛文尼亚 · 代卡尼，拍摄地",
+  "place": "同一教区节庆照片中的男装群像。选从右数第二位成年男子。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰摄影或印刷图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰摄影或印刷图像",
+  "material": "浅衫、深马甲、膝裤与长袜；纤维未详",
+  "short": "与白衫形成对比的深背心包过胸部，膝下长袜接鞋。",
+  "background": "代卡尼的 Opasilo 图集记录的是地方节日，题识可核对日期和地点。",
+  "caveat": "黑白层次仅指照片明度；主图简化不可分辨的附件及帽饰，原色和纤维未详。",
+  "sources": [
+    [
+      "图像档案 · Boris Orel／SEM F0000003214",
+      "https://commons.wikimedia.org/wiki/File:Opasilo._Parterji_iz_Dekanov_1949.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-dekani-festive-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Boris Orel／SEM F0000003214 · 公共领域 · 缩放、转码"
+}

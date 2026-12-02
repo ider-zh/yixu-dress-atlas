@@ -1,0 +1,47 @@
+{
+  "id": "si-valvasor-brzanija",
+  "title": "瓦尔瓦索尔图版中布尔扎尼亚女子的聚褶裙",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "哈布斯堡与亚得里亚诸政权",
+  "sloveniaRegion": "滨海地区、伊斯特拉与索查河谷",
+  "date": 1689,
+  "yearRange": [
+    1689,
+    1689
+  ],
+  "when": "1689 年（版画刊行）",
+  "indexPlace": "斯洛文尼亚 · 布尔扎尼亚，图版所描",
+  "place": "瓦尔瓦索尔的《卡尼奥拉公国的荣耀》地方人物图。按图题索引服饰归属，原型姓名不详。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "近世地方服饰铜版画"
+  ],
+  "evidence": true,
+  "evidenceType": "近世地方服饰铜版画",
+  "material": "裹头层、有袖衣和聚褶裙；纤维不详",
+  "short": "正背两个方向展示面上的宽褶、衣袖和叠层头布。主图采用画面左侧、可读正面的站姿。",
+  "background": "铜版画把服装侧缘与褶皱绘作线纹，保存 17 世纪末地方人物衣着图像。",
+  "caveat": "主图用浅深灰阶模拟线画。图版不能确认精确颜色与面料，所描区域属今斯洛文尼亚滨海伊斯特拉。",
+  "sources": [
+    [
+      "瓦尔瓦索尔研究 · 《卡尼奥拉公国的荣耀》服饰图案",
+      "https://www.valvasor.eu/?p=616"
+    ],
+    [
+      "图像档案 · Johann Weikhard von Valvasor 图版",
+      "https://commons.wikimedia.org/wiki/File:%C5%BDenska_no%C5%A1a_na_Bregu-Valvasor.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-valvasor-brzanija-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Johann Weikhard von Valvasor 图版 · 公共领域 · 缩放、转码"
+}

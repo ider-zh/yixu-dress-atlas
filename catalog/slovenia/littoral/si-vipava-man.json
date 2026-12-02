@@ -1,0 +1,47 @@
+{
+  "id": "si-vipava-man",
+  "title": "维帕瓦图版男子的深宽帽与短夹衣",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "十九世纪与帝国末期",
+  "sloveniaRegion": "滨海地区、伊斯特拉与索查河谷",
+  "date": 1837,
+  "yearRange": [
+    1837,
+    1838
+  ],
+  "when": "1837–1838 年（原画纪年）",
+  "indexPlace": "斯洛文尼亚 · 维帕瓦，图版题识",
+  "place": "画师弗朗茨·库尔茨·楚姆·图尔恩·温德·戈尔登施泰因的设色地方服装图，题识归属维帕瓦。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "十九世纪地方风俗画"
+  ],
+  "evidence": true,
+  "evidenceType": "十九世纪地方风俗画",
+  "material": "深檐帽、棕夹衣、膝裤和蓝袜形腿衣；纤维未详",
+  "short": "右侧立姿男子帽檐较宽，棕色修身上衣露微蓝内层，深膝裤下为蓝色腿层。",
+  "background": "和瓦尔瓦索尔 1689 年维帕瓦图版分期对读，以具体衣形为比较依据。",
+  "caveat": "服装形色依据图版。个体姓名、准确着装频率、纤维和内层裁制未录。",
+  "sources": [
+    [
+      "斯洛文尼亚民族志博物馆 · 十九世纪前半叶衣着研究",
+      "https://www.etno-muzej.si/files/etnolog/pdf/0350-0330_50_51_makarovic_oblacilna.pdf#page=19"
+    ],
+    [
+      "图像档案 · Franz Kurz zum Thurn und Goldenstein",
+      "https://commons.wikimedia.org/wiki/File:Franz_Kurz_zum_Thurn_und_Goldenstein_-_Narodna_no%C5%A1a_v_Vipavi_in_okolici.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-vipava-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Franz Kurz zum Thurn und Goldenstein · 公共领域 · 缩放、转码"
+}

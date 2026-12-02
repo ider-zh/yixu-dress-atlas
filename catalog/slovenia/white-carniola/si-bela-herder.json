@@ -1,0 +1,43 @@
+{
+  "id": "si-bela-herder",
+  "title": "白卡尼奥拉牧人的毛面雨披与深檐帽",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "十九世纪与帝国末期",
+  "sloveniaRegion": "白卡尼奥拉与科尔帕河谷",
+  "date": 1908,
+  "yearRange": [
+    1908,
+    1908
+  ],
+  "when": "1908 年（印本纪年）",
+  "indexPlace": "斯洛文尼亚 · 白卡尼奥拉，图版题识",
+  "place": "斯洛文尼亚国家图书馆数字图版，来源标题标明白卡尼奥拉。按图版刊行年索引。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰摄影或印刷图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰摄影或印刷图像",
+  "material": "粗毛面雨披、浅衫裤和深帽；确切纤维未录",
+  "short": "牧人头戴宽帽，肩部深长披的外缘粗蓬，浅色下装垂直到脚上方。",
+  "background": "该画面以牧人着装作题，记录户外披层和遮覆范围。",
+  "caveat": "主图省去手持物和景物。灰阶可读，原毛料品种、颜色和服装制作日期未知。",
+  "sources": [
+    [
+      "图像档案 · 斯洛文尼亚数字图书馆图版",
+      "https://commons.wikimedia.org/wiki/File:Belokranjski_%C4%8Drednik_1908.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-bela-herder-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "斯洛文尼亚数字图书馆图版 · 公共领域 · 缩放、转码"
+}

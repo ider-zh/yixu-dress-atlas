@@ -1,0 +1,41 @@
+{
+  "id": "si-celje-leucimara",
+  "title": "采列家族墓碑中十岁女孩的颈饰线",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "罗马统治与晚期古代",
+  "sloveniaRegion": "下施蒂里亚与德拉瓦河谷",
+  "date": 100,
+  "yearRange": [
+    80,
+    125
+  ],
+  "when": "公元 1 世纪末至 2 世纪初（石刻研究）",
+  "indexPlace": "斯洛文尼亚 · 采列，发现地",
+  "place": "采列罗马时期一家人的墓碑，区域博物馆收藏。",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "罗马墓碑服饰图像"
+  ],
+  "evidence": true,
+  "evidenceType": "罗马墓碑服饰图像",
+  "material": "原证据为墓碑石刻，颈饰材质不明",
+  "short": "墓碑上方居中的小人物保存齐颌发形和颈前浅弧线，肩部只留下窄段。",
+  "background": "档案将此人识为十岁的莱乌基马拉。邻近人物有别，主图只呈选中人物的头肩显示范围。",
+  "caveat": "颈线按石刻所见作示意，具体是否由围披、项圈或衣襟组成尚不确定；肩下衣层为衣模展示所需的示意。",
+  "sources": [
+    [
+      "石刻档案 Ubi Erat Lupa · L 80，采列一家墓碑",
+      "https://lupa.at/3616"
+    ],
+    [
+      "Ursula Rothe · 《The Toga and Roman Identity》图 6.5",
+      "https://www.bloomsbury.com/uk/toga-and-roman-identity-9781472571540/"
+    ]
+  ],
+  "reference": null
+}

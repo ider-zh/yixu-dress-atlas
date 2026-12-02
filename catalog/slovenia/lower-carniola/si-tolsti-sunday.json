@@ -1,0 +1,44 @@
+{
+  "id": "si-tolsti-sunday",
+  "title": "托尔斯蒂弗尔赫七十八岁长者的浅袖与深背心",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "社会主义南斯拉夫时期",
+  "sloveniaRegion": "下卡尼奥拉与东南丘陵",
+  "date": 1952,
+  "yearRange": [
+    1952,
+    1952
+  ],
+  "when": "1952 年（拍摄）",
+  "indexPlace": "斯洛文尼亚 · 申特耶尔内附近托尔斯蒂弗尔赫，拍摄地",
+  "place": "馆藏在申特耶尔内调查组，题识为七十八岁的玛丽娅·扬查尔，穿当地星期日着装。",
+  "group": [
+    "女性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志礼服摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志礼服摄影",
+  "material": "浅头巾、浅袖、暗背心和长前层；纤维未详",
+  "short": "浅巾从头向下束合，浅袖在深背心两侧露出，围裙形长布覆盖前部。",
+  "background": "同为年长女性的照片，题签中的星期日服可与田间穿着对比。",
+  "caveat": "主图用灰阶，前幅被遮挡的折褶、纤维与原染料不详。",
+  "sources": [
+    [
+      "图像档案 · Boris Orel／SEM F0000009020",
+      "https://commons.wikimedia.org/wiki/File:Marija_Jan%C4%8Dar%2C_78_let%2C_Tolsti_Vrh_22%2C_v_svoji_doma%C4%8Di_nedeljski_no%C5%A1i_1952.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-tolsti-sunday-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Boris Orel／SEM F0000009020 · 公共领域 · 缩放、转码"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "si-valvasor-vipava",
+  "title": "瓦尔瓦索尔图版中维帕瓦人物的宽帽与短膝裤",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "哈布斯堡与亚得里亚诸政权",
+  "sloveniaRegion": "滨海地区、伊斯特拉与索查河谷",
+  "date": 1689,
+  "yearRange": [
+    1689,
+    1689
+  ],
+  "when": "1689 年（版画刊行）",
+  "indexPlace": "斯洛文尼亚 · 维帕瓦河谷，图版所描",
+  "place": "瓦尔瓦索尔的《卡尼奥拉公国的荣耀》地方人物图。按图题索引服饰归属，原型姓名不详。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "近世地方服饰铜版画"
+  ],
+  "evidence": true,
+  "evidenceType": "近世地方服饰铜版画",
+  "material": "檐帽、短衣、膝裤和腿衣；纤维不详",
+  "short": "选两名中央男子中偏左者。宽檐帽较平，外衣及髋，膝线下接长腿衣。",
+  "background": "铜版画把服装侧缘与褶皱绘作线纹，保存 17 世纪末地方人物衣着图像。",
+  "caveat": "主图用浅深灰阶模拟线画。无明确色料或最常穿场合。图版中的其他人物与配件在此省略。",
+  "sources": [
+    [
+      "瓦尔瓦索尔研究 · 《卡尼奥拉公国的荣耀》服饰图案",
+      "https://www.valvasor.eu/?p=616"
+    ],
+    [
+      "图像档案 · Johann Weikhard von Valvasor 图版",
+      "https://commons.wikimedia.org/wiki/File:Vipavci-Valvasor.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-valvasor-vipava-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Johann Weikhard von Valvasor 图版 · 公共领域 · 缩放、转码"
+}

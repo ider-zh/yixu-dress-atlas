@@ -1,0 +1,43 @@
+{
+  "id": "si-bela-bride",
+  "title": "白卡尼奥拉新娘的花冠、长缎带与层饰裙缘",
+  "country": "斯洛文尼亚",
+  "region": "欧洲",
+  "sloveniaPeriod": "十九世纪与帝国末期",
+  "sloveniaRegion": "白卡尼奥拉与科尔帕河谷",
+  "date": 1908,
+  "yearRange": [
+    1908,
+    1908
+  ],
+  "when": "1908 年（印本纪年）",
+  "indexPlace": "斯洛文尼亚 · 白卡尼奥拉，图版题识",
+  "place": "斯洛文尼亚国家图书馆数字图版，来源标题标明白卡尼奥拉。按图版刊行年索引。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰摄影或印刷图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰摄影或印刷图像",
+  "material": "高冠、浅袖、斜束幅与裙缘饰条；纤维未详",
+  "short": "合照左边的新娘头上的冠饱满，深带从头侧下垂；浅衣面斜束，裙缘有多个饰带。",
+  "background": "同一图版保留身旁新郎的带帽与马甲，对照可辨两个角色。",
+  "caveat": "主图保留可见仪式衣层，其他人物和用品省略。历史照片未保存原色。",
+  "sources": [
+    [
+      "图像档案 · 斯洛文尼亚数字图书馆图版",
+      "https://commons.wikimedia.org/wiki/File:Belokranjski_%C5%BEenin_in_nevesta_1908.jpg"
+    ],
+    [
+      "参考图版权标识 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/si-bela-bride-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "斯洛文尼亚数字图书馆图版 · 公共领域 · 缩放、转码"
+}
