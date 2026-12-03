@@ -26,12 +26,18 @@
   "material": "玻璃珠、纤维和金属件",
   "short": "细长带身密排浅色小珠，以深红窄段分隔。端部可见金属扣件。",
   "background": "史密森国家非洲艺术博物馆 79-26-1。馆方说明其类型用于日常装束，并据浅色金属扣推定为 1960 或 1970 年代。",
-  "caveat": "展示的是带身与珠纹，未推断原佩戴者或同套裙衣。",
+  "caveat": "试穿示意呈现白珠、深红分段和金属扣；模特、上衣与围裹裙搭配及具体系法为演示推定。",
   "sources": [
     [
       "史密森国家非洲艺术博物馆 · Kamba Belt，79-26-1",
       "https://africa.si.edu/collection/object/nmafa_79-26-1"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构成年模特全身摄影演示腰带实际环绕腰部，突出浅珠、红色珠段和金属扣。"
+  }
 }

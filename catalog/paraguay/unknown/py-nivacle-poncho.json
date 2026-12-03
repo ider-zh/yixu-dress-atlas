@@ -25,12 +25,19 @@
   "material": "羊毛，约 124 × 220 厘米",
   "short": "红褐色织面中有窄浅细条，外缘有短织穗。",
   "background": "织物实物展示尼瓦克莱潘乔的长方矩形和线色搭配。",
-  "caveat": "1929 年指馆藏购入，制作与准确穿用年未录。主图呈现展品状态。",
+  "caveat": "1929 年为馆藏购入年份，制作与穿用时间未录。披法与其余衣着属演示性推定。",
   "sources": [
     [
       "史密森尼国家美洲印第安人博物馆 · 16/6153",
       "https://americanindian.si.edu/collections-search/object/NMAI_178070"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿红褐色条纹尼瓦克莱斗篷，呈现窄浅细条、下缘短穗与垂坠。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

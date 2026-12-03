@@ -33,5 +33,12 @@
       "https://www.webumenia.sk/dielo/SVK:SNG.UP-DK_2001"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立年长模特展示宽檐帽、肩背深披幅、浅衣裤和高靴。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

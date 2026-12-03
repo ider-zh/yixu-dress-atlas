@@ -33,5 +33,12 @@
       "https://gams.uni-graz.at/o:vase.2360"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以馆方对萨拉热窝塞法迪衣装的描述为据，由独立模特试穿浅色衣层、短背心、小型 fezić 及钱币项饰。颜色与下装属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

@@ -26,7 +26,7 @@
   ],
   "short": "画面左侧女孩穿深蓝绿色长衣，肩部白布向两边展开，颈后浅领翘起。另见暗红头巾及前胸小垂件。",
   "background": "画中女孩与老妇同处一景。索罗利亚博物馆的谷地服饰资料可辅助辨认衣层和地方背景。",
-  "caveat": "图按坐姿表现白色肩层与裙的比例。画家调色、细部装饰、底层材质和完整背部形态未详。",
+  "caveat": "试穿示意依据画中左侧女孩的衣层。白肩衣的背面结构、底层材质与细部装饰未详。",
   "sources": [
     [
       "索罗利亚博物馆 · 安索谷地的地方套装",
@@ -37,5 +37,12 @@
       "https://artsandculture.google.com/asset/abuela-y-nieta-del-valle-de-ans%C3%B3-0005/KQF1GpBjiTcxUQ"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特站姿展示白色肩衣、翘起的浅领、深蓝绿长衣、暗红头巾及前胸小垂件。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

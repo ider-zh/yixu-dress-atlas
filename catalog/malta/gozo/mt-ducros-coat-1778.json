@@ -26,7 +26,7 @@
   "material": "深色外层、较窄下装、高帽；纤维未详",
   "short": "画面右侧站者侧向，戴较高的帽，前臂横拢，外层溢出明显褶量。",
   "background": "路易·迪克罗旅行画册的一页并列数人，可比较裤装、头饰和衣量。",
-  "caveat": "复原取画中右侧人物，保留画面侧视。原色、用料及精确裁剪未录。 参考图系同页画册缩放转码。",
+  "caveat": "依据水彩可辨的高帽外轮廓和衣身褶量。主图的面料、前身扣法、深浅颜色和鞋履为推定。",
   "sources": [
     [
       "荷兰国家博物馆 · 路易·迪克罗《戈佐服饰》18A",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/mt-ducros-coat-1778-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Louis Ducros／荷兰国家博物馆 · RP-T-00-494-18A · CC0 · 缩放、转码"
+  "caption": "Louis Ducros／荷兰国家博物馆 · RP-T-00-494-18A · CC0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特展示较高软帽、腰际收拢的赭褐外衣和收窄裤脚。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

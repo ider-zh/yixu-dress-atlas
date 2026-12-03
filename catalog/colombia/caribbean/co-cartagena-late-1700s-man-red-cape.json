@@ -46,5 +46,12 @@
   ],
   "referenceKind": "证据参考图",
   "caption": "弗朗西斯科·马蒂，《环球旅行者》所收《卡塔赫纳男子》，哥伦比亚共和国银行历史图像馆提供。该展注明图像属于公有领域，按原比例转为 WebP，未裁切。",
-  "reference": "images/co-cartagena-late-1700s-man-red-cape-reference.webp"
+  "reference": "images/co-cartagena-late-1700s-man-red-cape-reference.webp",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特用不同站姿试穿低顶宽檐帽、黄边红披风、浅色袜及深色鞋。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

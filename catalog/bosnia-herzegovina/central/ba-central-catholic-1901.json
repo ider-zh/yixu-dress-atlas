@@ -26,7 +26,7 @@
   "material": "插图未确认织物与衣色",
   "short": "上身由多层衣襟构成，可辨收口、腰间和向下扩宽的裤形。",
   "background": "图题把人物标为波斯尼亚中部的天主教男子。",
-  "caveat": "主图沿用插图可见廓形；一张图不足以概括各地同一社群的穿衣习惯。",
+  "caveat": "主图依据插图所见廓形，颜色、鞋履及未见的裤脚处理属推定。一张图不足以概括各地同一社群的穿衣习惯。",
   "sources": [
     [
       "图像档案 · Olahus",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ba-central-catholic-1901-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Olahus · 公共领域 · 缩放、转码"
+  "caption": "Olahus · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构文字说明独立构图",
+    "promptSummary": "以插图所见包头巾、宽袖、层叠短衣、叠缠腰带及宽腿裤形为依据，独立生成全身站姿。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

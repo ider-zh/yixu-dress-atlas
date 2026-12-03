@@ -26,12 +26,19 @@
   "material": "浅色短于长裙的衣层、较深腿部覆盖；纤维未详",
   "short": "中央年轻人物穿浅色、近膝衣层，腿部较深，轮廓比左侧长衣更紧凑。",
   "background": "同时间地点的三代人入镜，为观察近代日常衣长的代际差别提供影像。",
-  "caveat": "青少年按外观索引，年龄和人物姓名未录。部分腿部被轧棉工具遮挡。",
+  "caveat": "青少年按照片外观索引，年龄、姓名未录。轧棉工具遮住部分腿部，主图由独立模特示范浅近膝衣与深腿部的对比，完整衣长及鞋为推定。",
   "sources": [
     [
       "Cyprus Mail · 埃莱妮·帕帕季米特里乌田野照",
       "https://cyprus-mail.com/2025/03/03/this-is-the-cyprus-that-we-once-knew"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立青少年穿浅色近膝长袖衣与深色袜，采用新站姿。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

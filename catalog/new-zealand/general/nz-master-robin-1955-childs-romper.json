@@ -25,12 +25,19 @@
   ],
   "short": "浅绿布底散布小型多彩图案。上身有翻领、短袖与前扣，腰下布幅抽褶成宽松短裤。",
   "background": "Te Papa 记录它出自新西兰 Master Robin，衣身图案包括驴、帐篷和沙滩玩具；馆方估计可供约一岁儿童穿用。",
-  "caveat": "该件未被穿用。图按馆藏轮廓示意穿着时褶量，印花密度和每个图案的形状做了简化。",
+  "caveat": "馆藏衣物未被穿用。主图按馆藏形制示意穿着时褶量，印花密度和各图案形状做了简化。",
   "sources": [
     [
       "新西兰国家博物馆 Te Papa · Master Robin 连体童装 GH018016",
       "https://collections.tepapa.govt.nz/object/1520375"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成幼童模特试穿浅绿多彩印花连体童装，展示翻领、短袖、前扣和裤脚抽褶。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

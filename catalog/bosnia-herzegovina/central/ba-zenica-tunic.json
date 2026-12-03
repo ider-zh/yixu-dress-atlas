@@ -26,7 +26,7 @@
   "material": "石质图像；衣料未知",
   "short": "多个人物身上可辨宽袖与束腰，腰下留垂线。",
   "background": "Wilkes 强调宽袖和腰带，Karović 将墓碑分期放在 3 至 4 世纪，并对其中一位人物的性别有不同识读。",
-  "caveat": "只取可辨男性躯干的袖腰轮廓。主图布色用于辨认衣褶，原色无从确认。",
+  "caveat": "主图另用独立模特演示墓碑与研究所见的宽袖和束腰，具体袖长、织物、下摆长度、布色和鞋履为推定。",
   "sources": [
     [
       "John J. Wilkes · The Illyrians 图 26",
@@ -37,5 +37,12 @@
       "https://www.ff.unsa.ba/files/zavDipl/19_20/arh/Danira-Karovic.pdf#page=14"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特试穿圆领宽袖长衣，以窄带束腰，展示腰以下竖向落褶。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

@@ -25,7 +25,7 @@
   ],
   "short": "侧面女性的人像肩背后画有带环折的布条。现存胸肩衣饰带红与深蓝紫色，并留有条带纹。",
   "background": "伊拉克利翁考古博物馆把残片称作「巴黎女郎」，指出它来自描绘仪式场景的更大壁画，肩后布结在米诺斯礼仪图像中也出现。",
-  "caveat": "颜色依残片呈现。图聚焦胸肩局部，衣片后部、布结的实际系法与人物身份有待确证。",
+  "caveat": "主图色带参考残片，胸肩服饰与背结可辨。布片完整尺寸、结法、织物及人物身份未获确证。",
   "sources": [
     [
       "伊拉克利翁考古博物馆 · 「巴黎女郎」壁画",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/gr-knossos-parisienne-sacral-knot-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "《巴黎女郎》壁画，The Yorck Project 图像，维基共享资源标为公有领域。原图缩放并转为 WebP。"
+  "caption": "《巴黎女郎》壁画，The Yorck Project 图像，维基共享资源标为公有领域。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特回身，展示后领中央的深蓝紫色红边布结和沿背中线垂落的两道布尾。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

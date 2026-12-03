@@ -26,7 +26,7 @@
   "material": "颜料图像；衣料依据研究辨读",
   "short": "男性捐助者胸腹有衣带分区，外层图案大于内衫；研究辨出彩花、珠饰带与皮带。",
   "background": "同一捐助者组像有成人和较小人物，画面保存状况限制细节辨认。",
-  "caveat": "主图只还原可辨衣层。壁画涂色、图案褪变与原物实际用料有差别。",
+  "caveat": "依据壁画与研究所见的大小花纹、前身分区及珠饰与皮带。主图的面料、配色、裙长及不清晰处结构均属推定。",
   "sources": [
     [
       "Elizabeta Dimitrova · 波洛什科圣乔治教堂世俗人物服饰",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/mk-polosko-noble-man-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "波洛什科圣乔治教堂壁画 · 公共领域 · 缩放、转码"
+  "caption": "波洛什科圣乔治教堂壁画 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构资料独立生成写实模特",
+    "promptSummary": "独立模特站立展示彩花外衣、较细的内衫纹样、胸前珠饰与素皮带。",
+    "reason": "已替换为独立模特试穿图，待独立人工对照史料复核。"
+  }
 }

@@ -29,12 +29,19 @@
   ],
   "short": "希尼夫人将大格纹披肩绕在肩和上臂，边缘可见短流苏。下穿深色长袖衣和长裙，双手交叠并持浅色布片。",
   "background": "迪伦家族拍摄。馆方在这组照片中识别她为希尼夫人（Mrs Heany），并称她为年长女性，具体年龄未载。",
-  "caveat": "原照为黑白影像。复原按可见格纹、轮廓和明暗制作，配色、面料和披肩的固定方法未详。",
+  "caveat": "试穿示意依据单色史料，披肩配色、纤维、裙长和背面系裹为推定。",
   "sources": [
     [
       "爱尔兰国家图书馆 · 希尼夫人披肩肖像，CLON2101",
       "https://catalogue.nli.ie/Record/vtls000524227"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成年长模特展示绕过双肩和上臂的大格纹披肩、短流苏及深色衣层。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

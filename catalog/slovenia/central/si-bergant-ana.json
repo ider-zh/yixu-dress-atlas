@@ -26,7 +26,7 @@
   "material": "玫瑰色衣层、深蓝胸腹布与浅袖边；精确面料未详",
   "short": "玫瑰色外衣向中间敞开，露出深蓝层，浅袖缘呈多道皱边。画面前侧另有黄色布幅。",
   "background": "贵族委托肖像可以观察当时的穿着表现。与同画家所画男性礼服可对照。",
-  "caveat": "黄色画幅前景的布料用途未确认，主图限画面有凭的上身。纤维、原染料和裙摆未录。",
+  "caveat": "黄色画幅前景布料的具体用途未确认。主图的披法、裙摆结构、纤维与染色为推定。",
   "sources": [
     [
       "斯洛文尼亚国家美术馆 · NG S 7",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/si-bergant-ana-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Fortunat Bergant／斯洛文尼亚国家美术馆 · 公共领域 · 缩放、转码"
+  "caption": "Fortunat Bergant／斯洛文尼亚国家美术馆 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "站姿模特穿敞开的玫瑰色外衣、深蓝腰身内层和浅色多层袖褶，并披黄色布幅。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

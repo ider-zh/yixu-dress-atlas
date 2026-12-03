@@ -25,7 +25,7 @@
   ],
   "short": "照片中人物戴深色直筒帽，帽顶外缘略宽。深色长袍衣身宽松，袖子随着屈臂形成宽褶。",
   "background": "布瓦索纳在卡马里纳拍下东正教祭司尼古拉奥斯·纳斯图利斯（Nikolaos Nastoulis）。研究刊物也以此像记录其身份。",
-  "caveat": "复原用中性深色布示意长袍与帽形，照片下方被裁切，原袍的确切衣长、色泽和配衣未详。",
+  "caveat": "原照下方被裁切。主图依据可辨的黑长袍宽袖和稍外伸的筒帽边缘，原袍的完整衣长、色泽、配衣和鞋履为推定。",
   "sources": [
     [
       "布瓦索纳 · 卡马里纳祭司纳斯图利斯",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/gr-kamarina-nastoulis-clerical-robe-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Frédéric Boissonnas 摄，原照公有领域；Actia Nicopolis Foundation 数字化图 CC BY 4.0。原图缩放并转为 WebP。"
+  "caption": "Frédéric Boissonnas 摄，原照公有领域；Actia Nicopolis Foundation 数字化图 CC BY 4.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立站姿模特展示宽松黑长袍、宽袖褶与稍伸出的圆筒帽顶。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

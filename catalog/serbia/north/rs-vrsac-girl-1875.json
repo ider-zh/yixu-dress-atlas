@@ -39,5 +39,12 @@
   ],
   "reference": "images/rs-vrsac-girl-1875-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "J. Dajković 照相馆，《女孩与男孩》，19 世纪后半，馆方捐赠影像 CC0 1.0。完整照片缩放转 WebP。"
+  "caption": "J. Dajković 照相馆，《女孩与男孩》，19 世纪后半，馆方捐赠影像 CC0 1.0。完整照片缩放转 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立儿童模特展示浅领、略起的肩袖、收腰上衣与深色长裙。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

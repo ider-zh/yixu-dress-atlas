@@ -27,7 +27,7 @@
   ],
   "short": "取最靠左、可见正面白色面具的吹笛者。暗红色圆帽配红色罩布，白面具有尖鼻和夸张的眉眼，酒红宽袖袍沿门襟镶金色饰带。",
   "background": "原图是一支巴塞尔狂欢节小队（Clique）。这一庆典的服装、面具和音乐由参与社区制作和传承，联合国教科文组织于 2017 年将其列入人类非物质文化遗产代表作名录。",
-  "caveat": "面具遮住人物特征，性别和年龄均未详。照片也不足以判断面具、饰带的材质和袍下配衣。复原省去短笛，止于大腿。",
+  "caveat": "史料中面具遮住人物特征，原穿戴者年龄和性别未详。主图由独立模特短暂抬起面具、演示罩袍，短笛省略；面具材质、饰带材料及袍下配衣未获确认。",
   "sources": [
     [
       "Wikimedia Commons · Flups，2002 年巴塞尔狂欢节照片",
@@ -40,5 +40,12 @@
   ],
   "reference": "images/ch-basel-2002-fasnacht-masked-robe-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Flups 摄，Wikimedia Commons 明示由作者发布至公有领域。全图未裁切，转为 WebP。 https://commons.wikimedia.org/wiki/Template:PD-user-w"
+  "caption": "Flups 摄，Wikimedia Commons 明示由作者发布至公有领域。全图未裁切，转为 WebP。 https://commons.wikimedia.org/wiki/Template:PD-user-w",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立表演者穿酒红罩袍和垂罩布，略抬白尖鼻面具，让面部与佩戴方式同时可见。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

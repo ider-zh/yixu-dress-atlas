@@ -26,7 +26,7 @@
   ],
   "short": "层叠包缠的高布帽从脑后隆起，并包到下颏；肩颈处可见深色衣层。",
   "background": "伦勃朗曾以不同穿着蚀刻这位年长女子。图录选头巾固定在下颏周围的胸像。",
-  "caveat": "版画只显示胸像。织物质地、原配色与盖在肩上的衣层细部不可考，复原采用灰阶。",
+  "caveat": "版画只显示胸像。织物质地、原配色、帽布的具体缠法及肩后衣层细部未知。",
   "sources": [
     [
       "荷兰国立博物馆 · 《戴高布帽的女子》RP-P-OB-757",
@@ -35,5 +35,12 @@
   ],
   "reference": "images/nl-leiden-elder-high-headdress-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "伦勃朗蚀刻版画 RP-P-OB-757。荷兰国立博物馆标为公有领域。已缩放并转换为 WebP。"
+  "caption": "伦勃朗蚀刻版画 RP-P-OB-757。荷兰国立博物馆标为公有领域。已缩放并转换为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成年长模特展示头后隆起并绕至下颏的浅色布帽与深色肩颈衣层。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

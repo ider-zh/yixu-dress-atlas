@@ -33,5 +33,12 @@
       "https://www.palermo.edu/dyc/pgraduacion/archivos_bajada/mejores_pg/2008-2/MPG200802-FO-DeMesaGuiomar.pdf#page=25"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特用新面貌与站姿演示浅色帽、深浅粗细交替的披衣及长裤。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

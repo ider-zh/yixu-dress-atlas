@@ -26,12 +26,19 @@
   "material": "灰色宽檐帽、褐色衣裤与赭色肩幅；纤维未详",
   "short": "画页右侧站者戴灰色宽帽，衣裤呈棕褐，肩前有颜色更暖的布幅。",
   "background": "与同画册其他戈佐人像对照，可以观察不同帽形和衣层搭配。",
-  "caveat": "主图取右侧靠边人物，省略场景物件；颜色依水彩，纤维和肩幅原用途未录。",
+  "caveat": "主图参考水彩所见的宽檐帽、赭色肩幅和棕褐衣裤。原纤维、肩幅用途、准确色泽和鞋履未录。",
   "sources": [
     [
       "荷兰国家博物馆 · 路易·迪克罗《戈佐服饰》18C",
       "https://www.rijksmuseum.nl/en/collection/object/Klederdrachten-van-eiland-Gozo--2d29db5200dd62734c5d62117ba0279e"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特展示灰色宽檐帽、赭色肩幅和棕褐衣裤。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

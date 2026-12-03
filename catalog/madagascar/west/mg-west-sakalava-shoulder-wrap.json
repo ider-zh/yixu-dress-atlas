@@ -25,7 +25,7 @@
   ],
   "short": "右栏头肩像中，粗细相间的浅深条带斜跨胸前，边缘窄条顺着外侧翻折；额前可见多股细辫。",
   "background": "1890 年出版的《Madagascar, or Robert Drury’s Journal》在编辑增加的图版中列出两位身披 Lamba 的岛西人物。",
-  "caveat": "1890 年只索引刊本年代。复原取右栏头肩像，衣料颜色、织法及人物身份未详。",
+  "caveat": "1890 年为刊本年代。披衣参考右栏图像所见的深浅宽条与边缘窄条；原色、织法和其他衣物为演示性推定。",
   "sources": [
     [
       "《Madagascar, or Robert Drury’s Journal》1890 年版 · 西部萨卡拉瓦图版",
@@ -38,5 +38,11 @@
   ],
   "reference": "images/mg-west-sakalava-shoulder-wrap-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "1890 年刊图，Internet Archive 数字扫描，公有领域。调整图版方向并缩放转为 WebP。"
+  "caption": "1890 年刊图，Internet Archive 数字扫描，公有领域。调整图版方向并缩放转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构模特坐姿展示深浅横条披巾斜过胸部及翻折窄边。"
+  }
 }

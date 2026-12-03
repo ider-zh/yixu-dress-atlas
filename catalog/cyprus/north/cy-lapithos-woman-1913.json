@@ -26,7 +26,7 @@
   "material": "外套、头部包布及长裙；纤维未详",
   "short": "外套、长裙与身前深色织幅在灰阶图像中可辨；原照人物侧站托水罐。",
   "background": "论文借这一图像讨论北岸拉皮索斯的女性衣着。",
-  "caveat": "拍摄点按推测地点筛选。原色、面料和正面扣系无法由黑白照片确认。主图省略水罐。",
+  "caveat": "拍摄点按推测筛选。主图换独立模特，以原照可辨的长裙、外层和前织幅示穿法，灰阶无法确认衣料、原色与系扣。",
   "sources": [
     [
       "《塞浦路斯研究中心期刊》 · 乡村女性服饰，图版",
@@ -37,5 +37,12 @@
       "https://www.prm.ox.ac.uk/collections-online#/item/prm-object-331968"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年的深头巾与前织幅叠穿浅外衣及长裙，模特双臂自然放下。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

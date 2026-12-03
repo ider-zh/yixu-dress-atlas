@@ -26,12 +26,19 @@
   "material": "手工着色版画；原衣料未详",
   "short": "高帽向前张开，旁有布巾，绿上层、浅袖、红腰带和串状胸饰的着色层次醒目。",
   "background": "Jefferys 在 18 世纪依 Nicolay 的 16 世纪图像传统翻刻。条目按版画出版时间索引。",
-  "caveat": "只表示版画中的衣形和色彩。历史马其顿跨今国界，画中穿着者的城镇未知。",
+  "caveat": "以版画的高帽、绿衣、浅袖与红腰层为依据。主图的纤维、染料、胸饰和帽的固定方法均为推定。",
   "sources": [
     [
       "Aikaterini Laskaridis Foundation · Jefferys 马其顿女子版画",
       "https://www.eng.travelogues.gr/item.php?view=52431"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构资料独立生成写实模特",
+    "promptSummary": "独立模特穿绿色主体衣、浅袖和红腰带，佩戴饰有紫结与侧垂布的前张高帽及两道胸饰。",
+    "reason": "已替换为独立模特试穿图，待独立人工对照史料复核。"
+  }
 }

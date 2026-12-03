@@ -26,7 +26,7 @@
   "material": "深法尔代塔（faldetta）、浅头部内层、暖色胸前衣层；纤维未详",
   "short": "画面右侧近景女子的黑披形成抬高轮廓，前方露浅头部内层和暖色束身衣层。",
   "background": "Vincenzo Feneck 的水彩叠用不透明色，清楚保留深披与胸前衣层的对比。",
-  "caveat": "博物馆仅定为 19 世纪。「古装」是画题的一部分，图示服装的首次流行年代未录。",
+  "caveat": "依据画中近景女子的抬高黑披、浅色内层及暖色胸衣层。主图的结构支撑、实物颜色、衣长和纤维为推定。",
   "sources": [
     [
       "纽约大都会艺术博物馆 · Feneck 水彩 67.539.321",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/mt-feneck-faldetta-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Vincenzo Feneck／纽约大都会艺术博物馆 · 67.539.321 · CC0 · 缩放、转码"
+  "caption": "Vincenzo Feneck／纽约大都会艺术博物馆 · 67.539.321 · CC0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "依近景水彩所见的抬高黑披，重做斜向伸出、带浅色内里的不对称头罩，保留暖色束身衣与暗色长裙。独立成年模特自然站姿，全身摄影；支撑方式、面料与其余细节为推定。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

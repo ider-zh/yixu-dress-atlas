@@ -28,7 +28,7 @@
   ],
   "short": "深灰绿色宽袖外衣敞开，领缘和前襟有窄金色滚边，翻袖内侧有金色边条与深色花饰。花纹内衣露出一列小圆扣，腰际仍可见带纹装饰。",
   "background": "这幅肖像与帕拉斯卡肖像同属苏利马家族。乌克兰国家科学院出版物以家族画像传承为背景刊出这对作品，可并看两位穿者的各层礼服。",
-  "caveat": "复原只取原作可见的衣层；袖底、裤装和金色饰带具体工艺未详。图中省略人物周边的徽记和仪仗物件。",
+  "caveat": "试穿示意依据原作可见衣层，袖底、裤装、背面和金色饰带的具体工艺未详。",
   "sources": [
     [
       "乌克兰国家科学院历史研究所 · 谢缅·苏利马肖像，第 62 页",
@@ -48,5 +48,12 @@
   "country": "乌克兰",
   "region": "欧洲",
   "evidence": true,
-  "reference": "images/ua-pereiaslav-1750s-semen-sulyma-gold-edged-coat-reference.webp"
+  "reference": "images/ua-pereiaslav-1750s-semen-sulyma-gold-edged-coat-reference.webp",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特展示灰绿敞襟外衣、金色领襟与袖边、带小圆扣的内衣及有纹腰饰。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

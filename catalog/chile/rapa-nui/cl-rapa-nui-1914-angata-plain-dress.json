@@ -28,7 +28,7 @@
   ],
   "short": "安加塔坐在草地上，穿圆领宽松长衣。衣袖在腕部收拢，膝上垂落大片衣褶，颈间与手中有多股珠串。",
   "background": "1914 年玛丽亚·安加塔在拉帕努伊领导抗议牧羊公司的活动。劳特利奇的照片后来刊入 1919 年出版的考察记。澳大利亚博物馆进一步整理了人物在拉帕努伊社群中的地位和历史。",
-  "caveat": "照片只记录了坐姿，衣摆与腿脚交叠。复原沿用单色与坐姿，衣袖收口、衣摆边缘、足部及珠串细节为近似，未推定原布成分或具体衣式名称。",
+  "caveat": "照片记录安加塔坐姿，衣摆与腿脚交叠。独立试穿图用站姿演示服饰，面料、色彩、衣摆长短和足部细节为推定，珠串未重现。",
   "sources": [
     [
       "澳大利亚博物馆 · 玛丽亚·安加塔及 1914 年考察照片",
@@ -46,5 +46,12 @@
   "evidence": true,
   "reference": "images/cl-rapa-nui-1914-angata-plain-dress-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "凯瑟琳·劳特利奇考察照片，1914 年摄，1919 年刊于《The Mystery of Easter Island》。Wikimedia Commons 公有领域数字副本，完整画面转为 WebP。"
+  "caption": "凯瑟琳·劳特利奇考察照片，1914 年摄，1919 年刊于《The Mystery of Easter Island》。Wikimedia Commons 公有领域数字副本，完整画面转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，独立合成模特试穿",
+    "promptSummary": "以 1914 年照片可见的圆领、宽松长衣、收口长袖和大面积褶裥为依据，由不同面貌的成年拉帕努伊合成模特站立试穿。中性影棚全身摄影。",
+    "reason": "等待独立复核者对照史料检查穿着细节与独立构图。"
+  }
 }

@@ -27,12 +27,19 @@
   "material": "壁画颜料；纤维未详",
   "short": "年长人物带灰白胡须，深色头服在肩边垂落，长袍叠有肩布。",
   "background": "图中是捐助者格奥尔吉耶·波布拉查宁，研究随人物记录了肩披与头覆。",
-  "caveat": "年龄按壁画和研究描述。主图只示上半身，保留深色块与层次。",
+  "caveat": "研究图版支持年长形象、深色头覆及肩旁下垂的多层衣物。服装色泽、织物和扣合方式均为演示推定。",
   "sources": [
     [
       "Miljana M. Matić · 圣三一修道院捐助者图版",
       "https://www.academia.edu/figures/12825772/figure-15-drw-ktetor-composition-georgije-poblacanin-and"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构年长模特的独立坐姿演示深色垂肩头覆、宽披布与内袍。",
+    "reason": "已重新生成，等待独立对照史料复核。"
+  }
 }

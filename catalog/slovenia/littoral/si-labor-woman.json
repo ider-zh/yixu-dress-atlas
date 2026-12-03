@@ -26,7 +26,7 @@
   "material": "浅帽、浅肩层和深外衣；纤维未详",
   "short": "人物白头覆在头顶垂叠，胸前浅布与深衣面分开，肘部可见平行条纹。",
   "background": "1950 年田野记录拍的是展示旧式服装，年代以摄影为准。",
-  "caveat": "仅呈照片可辨的上身，原衣制作时间、纤维和具体色泽未录。",
+  "caveat": "试穿依据照片可辨的上身结构，颜色、纤维、裙摆和鞋履为推定。",
   "sources": [
     [
       "图像档案 · Boris Orel／SEM F0000004133",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/si-labor-woman-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Boris Orel／SEM F0000004133 · 公共领域 · 缩放、转码"
+  "caption": "Boris Orel／SEM F0000004133 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特演示浅头布、深衣、浅胸布与前臂细条。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

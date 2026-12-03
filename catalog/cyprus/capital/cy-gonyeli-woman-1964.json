@@ -26,12 +26,19 @@
   "material": "条纹上衣、条纹下装与头巾；纤维未详",
   "short": "图中第二位站者上衣条纹较多纵走，下装条纹沿斜向和横向展开。",
   "background": "工作场景记录衣料纹理在分件和垂褶时呈现的不同方向。",
-  "caveat": "保留照片的灰阶。图像记录单个劳动场景，布料质地和准确穿法未录。",
+  "caveat": "原片记载劳动场景，布料质地、实色和准确穿法未录。新图由独立模特用坐姿示条纹方向变化。",
   "sources": [
     [
       "Philenews 历史照片专辑 · 哥尼耶利收割者，1964",
       "https://en.philenews.com/local/retro-shots-of-the-capital-from-yesteryears-of-nicosia-photos/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特演示上衣纵条与下装斜向条纹形成的变化。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

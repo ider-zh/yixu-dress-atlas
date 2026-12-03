@@ -26,7 +26,7 @@
   "material": "带领短袖与近膝裤，纤维未详",
   "short": "画面前景中央男孩穿宽松浅色短袖带领衫，搭配偏青色膝上裤。",
   "background": "同一照片中的儿童及成人衣着各异，条目取人群前方衣物较清晰的男孩。",
-  "caveat": "地点、社群按图题记载，男孩个人身份和确切年龄未录。按照片重建上身和短裤。",
+  "caveat": "地点、社群按图题记载。原照男孩个人身份和确切年龄未录，图中的面料、衣服固定细节与鞋履为推定。",
   "sources": [
     [
       "威斯康星大学密尔沃基分校 · Forman，38993",
@@ -37,5 +37,12 @@
       "https://commons.wikimedia.org/wiki/File:Chakma_people_in_Chittagong%2C_Bangladesh.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成查克马儿童模特试穿浅色短袖翻领衫及偏青色膝上裤。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

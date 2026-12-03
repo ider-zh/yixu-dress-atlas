@@ -43,5 +43,12 @@
   ],
   "reference": "images/uy-canelones-mamavieja-2023-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Fcoriaph 摄，CC BY 4.0。参考图缩放，主图重绘衣装。"
+  "caption": "Fcoriaph 摄，CC BY 4.0。参考图缩放，主图重绘衣装。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿红色蓬袖、彩边深蓝胸片、红蓝头巾与红色宽裙，双臂自然下垂。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

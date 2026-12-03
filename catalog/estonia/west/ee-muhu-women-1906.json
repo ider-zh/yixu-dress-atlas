@@ -26,12 +26,19 @@
   "material": "单色照片所见织物，纤维未详",
   "short": "左侧成人有醒目的几何头饰和浅色披巾，深色裙幅上是多道几何边纹。",
   "background": "Teodor Werncke 摄于 1906 年。博物馆现版将前人服装图照与彩色传统纹样拼边并列。",
-  "caveat": "仅按单色照片的人物复原。页面右侧彩色装饰未用于推定 1906 年原服色泽。",
+  "caveat": "试穿示意依据网页左侧的单色照片。网页右侧彩色装饰未用于推定原服配色，饰纹精确走向、衣料和穿法为推定。",
   "sources": [
     [
       "爱沙尼亚国家博物馆 · Muhu women in folk costume",
       "https://www.erm.ee/en/shop/muhu-women-in-folk-costume/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特展示几何顶饰、浅披巾和深裙下部的多道几何边纹。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

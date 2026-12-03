@@ -25,7 +25,7 @@
   ],
   "short": "布幅横包躯干，前面重叠布层形成斜向褶裥，近腰部可见收束的布端。",
   "background": "维基共享资源所载照片来源为法国远东学院，作者栏为摄影家皮埃尔·迪厄勒菲斯。",
-  "caveat": "照片只显示上半身。图聚焦胸腰处绕布，布料和配色为推定。",
+  "caveat": "照片只显示上半身。主图用独立模特示范胸腰处绕布，布料、配色与下装为推定。",
   "sources": [
     [
       "皮埃尔·迪厄勒菲斯 · 金边柬埔寨女性肖像",
@@ -34,5 +34,12 @@
   ],
   "reference": "images/kh-phnom-penh-woman-overlap-wrap-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "金边柬埔寨女性肖像，皮埃尔·迪厄勒菲斯摄，公有领域。原图缩放并转为 WebP。"
+  "caption": "金边柬埔寨女性肖像，皮埃尔·迪厄勒菲斯摄，公有领域。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成柬埔寨成年模特试穿斜向褶裥、腰际收拢的横包布。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

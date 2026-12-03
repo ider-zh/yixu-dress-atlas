@@ -26,7 +26,7 @@
   "material": "红衣面、金属色包线制绳饰",
   "short": "短上衣前开，曲折金色饰绳沿袖口及前身引线。",
   "background": "馆藏 13873 号，是尤鲁克婚礼衣装的一件外层，可与另存长衫同看。",
-  "caveat": "主图按馆藏展面示意，不以短衣长度倒推整体婚服轮廓。",
+  "caveat": "馆藏成衣支持红地、金色绳饰与前开短身；内搭、纤维颜色与下身搭配为推定。",
   "sources": [
     [
       "北马其顿共和国博物馆 · Museum With No Frontiers 馆藏图录",
@@ -37,5 +37,12 @@
       "https://museum.org.mk/page/etnologija"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构资料独立生成写实模特",
+    "promptSummary": "独立模特试穿拉多维什深红开襟短衣，显示金绳边、袖纹带和小圆饰。",
+    "reason": "已替换为独立模特试穿图，待独立人工对照史料复核。"
+  }
 }

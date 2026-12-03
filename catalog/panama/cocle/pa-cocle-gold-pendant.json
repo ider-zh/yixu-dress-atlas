@@ -25,7 +25,7 @@
   "material": "金",
   "short": "两个人形构件并排抬臂，在靠近中线处相连。两侧长条形下部各有一列凸圆饰。",
   "background": "馆藏 1979.206.731 将器物登记为坠饰。正面金属照片能核对开孔、轮廓和颜色。",
-  "caveat": "按正面实物图重建。穿者身份、原系带及在衣饰上的实际位置未录。",
+  "caveat": "按正面实物图重建。佩戴位置、模特及系绳为演示性推定，原佩戴者与系挂方式未录。",
   "sources": [
     [
       "大都会艺术博物馆 · 坠饰 1979.206.731",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/pa-cocle-gold-pendant-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "The Metropolitan Museum of Art，1979.206.731，Open Access CC0，完整照片缩放转 WebP。"
+  "caption": "The Metropolitan Museum of Art，1979.206.731，Open Access CC0，完整照片缩放转 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试戴双人形金坠，展示连臂、两列凸圆饰与双尖轮廓，以馆藏尺寸控制比例。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

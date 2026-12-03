@@ -25,12 +25,19 @@
   "material": "彩条阿拉齐亚（alatzia）；后身有缝纫机花饰",
   "short": "织物彩条有规则地沿衣身排布，图录另见后身接缝及机缝花饰。",
   "background": "馆藏 403。织造地与收藏地不同，文献用这件实物说明织布和裁缝的关系。",
-  "caveat": "日期指布料织造。成衣完成时间、穿用年龄和具体穿着场合未录。",
+  "caveat": "日期指布料织造。成衣完成时间、穿用年龄和具体场合未录。主图的内搭、鞋履及部分缝边纹样为推定。",
   "sources": [
     [
       "《塞浦路斯研究中心期刊》 · 乡村女性服饰，图版",
       "https://journals.openedition.org/cchyp/pdf/1827#page=31"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构描述独立生成写实模特",
+    "promptSummary": "独立模特穿细彩竖条长裙，展示腰线聚褶、肩袖条纹方向变化和开口交合。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

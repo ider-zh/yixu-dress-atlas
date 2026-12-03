@@ -25,12 +25,19 @@
   "material": "原证据为木板画颜料；衣料未详",
   "short": "画面中央人物的裙下部呈赭黄，有小纹和较深衣缘，图版两侧另有较小人物。",
   "background": "馆藏将作品著录为巴拉圭民间宗教绘画中的少见木板画。",
-  "caveat": "只缩读中央角色可见裙段。画中服饰属于圣像表现，衣料、原色与日常穿着关系未确定。",
+  "caveat": "原画为圣像表现，试穿图仅演示中央角色下段衣纹，衣料、色彩及穿着方式属推定。",
   "sources": [
     [
       "巴罗博物馆 · 18 世纪《圣丽塔》",
       "https://www.museodelbarro.org/exposicion/obra-del-mes-febrero-2021"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示圣像画可见的赭黄色裙段、深色缘饰与分布的星形图案。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -26,7 +26,7 @@
   ],
   "short": "画面右侧的长者将宽大的深绿色布披过头肩，内部又露出深色贴头层。深色长裙从腰延至脚边。",
   "background": "索罗利亚博物馆以《安索谷地的祖母与孙女》为题收藏，说明画家在马德里刻画了来自该谷地的茶叶售卖者及其服装。",
-  "caveat": "图按画中长者衣装示意。绘画能观察布层，确切底料、暗部色泽和未露出的束系位置有待查证。",
+  "caveat": "试穿示意依据画中右侧长者的衣层。确切纤维、阴影下的原色、背面和束系位置未详。",
   "sources": [
     [
       "索罗利亚博物馆 · 安索谷地的地方套装",
@@ -37,5 +37,12 @@
       "https://artsandculture.google.com/asset/abuela-y-nieta-del-valle-de-ans%C3%B3-0005/KQF1GpBjiTcxUQ"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成年长模特站姿试穿从头部披到肩部的深绿色罩巾与深色长裙。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

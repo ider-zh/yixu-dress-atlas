@@ -26,12 +26,19 @@
   "material": "浅头巾、广袖、合身上衣和较深长裙；纤维未详",
   "short": "背视女子的浅巾覆盖头和上背，衣袖蓬起，裙身深而长。",
   "background": "论文刊载的一对服饰图像提供同一归属下男女服装、前背视角的比较。",
-  "caveat": "所用图版为灰阶。复原沿用背视及明暗，正面结构、年代细节与原色未能确认。",
+  "caveat": "依据灰阶图版的浅色头巾、深色长裙和袖量，主图采用可见侧背的独立姿态，正面裁片、原色与细部年代均未确认。",
   "sources": [
     [
       "马耳他大学 · Cassar-Pullicino《马耳他服饰史札记》",
       "https://www.um.edu.mt/library/oar/bitstream/123456789/124271/1/Notes_for_a_history_of_Maltese_costume.pdf#page=9"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特回身露出面部，展示浅头巾覆盖肩背、蓬袖及深色长裙。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

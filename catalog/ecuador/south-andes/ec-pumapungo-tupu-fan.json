@@ -25,12 +25,23 @@
   "material": "铜，约 12.5 × 7 厘米",
   "short": "扇形宽头，下接细长针杆。",
   "background": "安第斯地区的 Tupu 可用于固定围裹布或肩披。该收藏保留不同针头形制。",
-  "caveat": "区域按现收藏地点索引，制作地和佩戴者未详。日期跨图录分期边界，采用中段索引。主图表现正面氧化层和扇形轮廓，针尖原长及连接的衣幅未录。",
+  "caveat": "区域按现收藏地点索引，制作地和佩戴者未详。馆藏记录器形与尺寸，试穿固定参照安第斯同类围裹的肩部斜置别针；本件具体穿法、搭配和针尖原长未录。",
   "sources": [
     [
       "普马蓬戈考古博物馆 · C-7-7-94",
       "https://colecciones-ecuador.skin-web.org/es/documento/n-c/6a5774a35879bbf720e83675"
+    ],
+    [
+      "大都会艺术博物馆 · 64.228.702 · 安第斯同类别针的穿着说明",
+      "https://www.metmuseum.org/art/collection/search/309228"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示扇形铜别针固定肩部围裹，针杆斜向穿过织物，扇头外露。外形与尺度以普马蓬戈馆藏为依据。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

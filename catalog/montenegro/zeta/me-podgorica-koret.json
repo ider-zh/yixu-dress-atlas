@@ -26,12 +26,19 @@
   "material": "浅绿色织物；饰边",
   "short": "浅绿衣身与窄边形成对照，短上衣开襟可辨。",
   "background": "馆方记录 1907 年与德莱维奇家庭相关的购买史，藏品编号 25262。",
-  "caveat": "1907 指购买记录。主图只示上衣；原穿用年代可能略早。",
+  "caveat": "1907 指馆方所载购买年份，穿用年代可能略早。主图用独立模特演示浅绿无袖开襟衣，衫裙、开襟垂落方式、鞋和饰边精细纹理为推定。",
   "sources": [
     [
       "贝尔格莱德民族志博物馆 · 黑山服饰馆藏",
       "https://etnografskimuzej.rs/en/zbirka/folk-costumes-from-montenegro/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年模特穿浅绿无袖 koret，见通身敞开、肩部窄边与两侧轻垂。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

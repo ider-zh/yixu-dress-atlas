@@ -26,7 +26,7 @@
   "material": "深色长外衣、平顶便帽；纤维未详",
   "short": "左侧成人的外衣较长、色调深，头上戴深灰平顶便帽，帽檐短。",
   "background": "该档案与同村女性和儿童衣着来自同一画面。",
-  "caveat": "选左侧男子。衣片、接缝和实物颜色缺乏可辨依据。",
+  "caveat": "参考原照左侧人物的长外衣与低平帽。主图由独立模特以偏侧姿态展示，衣片、接缝和实物颜色未获确认。",
   "sources": [
     [
       "瑞典地中海博物馆 · 米利亚家庭照 C01116",
@@ -37,5 +37,12 @@
       "https://journals.openedition.org/cchyp/pdf/1827#page=33"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年模特穿深色长外衣和短檐低平帽，采用新姿态。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

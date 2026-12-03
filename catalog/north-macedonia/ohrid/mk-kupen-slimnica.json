@@ -43,5 +43,12 @@
   ],
   "reference": "images/mk-kupen-slimnica-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "斯利姆尼察修道院纪念壁画 · 公共领域 · 缩放、转码"
+  "caption": "斯利姆尼察修道院纪念壁画 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以修道院壁画所见的暗红圆帽、红褐外袍、浅色胸前横饰及灰蓝内袖为依据，独立生成全身试穿。垂片形态与未见细节属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

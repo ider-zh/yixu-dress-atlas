@@ -34,5 +34,12 @@
   "reference": "images/mx-mixtec-gold-bell-necklace-reference.webp",
   "caption": "米斯特克金项链，2017.675。馆藏主图由大都会艺术博物馆标记为 Public Domain，可按其 Open Access 政策使用。",
   "referenceKind": "证据参考图",
-  "material": "金"
+  "material": "金",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试戴多排金制臼齿形珠及小铃项链，保留馆藏弧形排列。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

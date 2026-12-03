@@ -26,7 +26,7 @@
   "material": "浅短袖裙、暗色腰层；纤维未详",
   "short": "衣身为浅色，上半身短袖着肩，腰间窄暗线，下摆宽并落过膝部。",
   "background": "博物馆以少女衣为题，照片既有可辨年龄，也把档案的展示场合与生活照区分。",
-  "caveat": "以摄影年月索引，照片不足以复原纤维、原色及暗腰层背后结构。",
+  "caveat": "以摄影年月索引。主图采用照片可见的短袖、窄腰线和宽下摆，衣色、纤维、腰带背部和鞋履为推定。",
   "sources": [
     [
       "斯洛文尼亚民族志博物馆 · 同组照片中的十七岁玛丽娅",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/si-soca-girls-dress-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Boris Orel · 公共领域 · 缩放、转码"
+  "caption": "Boris Orel · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立儿童模特展示浅色短袖衣身、窄深腰线及宽松过膝下摆。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

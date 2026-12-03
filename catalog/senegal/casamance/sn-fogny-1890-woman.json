@@ -26,7 +26,7 @@
   ],
   "short": "贴头窄布横过额上，两侧佩大环状耳饰。数层浅色环形或长珠形串饰绕颈，身前可见斜披的深色布。",
   "background": "法国国家图书馆保存 Georges Warenhorst 的卡萨芒斯影像，现存档案为 Molteni 制作的玻璃复制片。照片记录了沿海和北部史料较少涉及的卡萨芒斯装束。",
-  "caveat": "复原依据原图的头肩范围。原片为单色，衣料原色、珠饰材料、下装和确切年龄未详。",
+  "caveat": "档案照支持贴额窄带、环耳饰、浅调多层串珠与斜披布。材质、色彩及珠饰系法为演示推定。",
   "sources": [
     [
       "法国国家图书馆 Gallica · 福尼乔拉女子",
@@ -47,5 +47,12 @@
   ],
   "reference": "images/sn-fogny-1890-woman-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Georges Warenhorst 1890 年原摄，Molteni 制玻璃复制片，档案图 30。维基共享资源标注公有领域，保留档案图框并转为 WebP。"
+  "caption": "Georges Warenhorst 1890 年原摄，Molteni 制玻璃复制片，档案图 30。维基共享资源标注公有领域，保留档案图框并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "以虚构成年模特的侧转坐姿演示贴头发带、环形耳饰、多层串珠和深色斜披。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

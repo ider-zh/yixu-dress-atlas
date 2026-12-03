@@ -26,12 +26,19 @@
   "material": "单色档案所见珠饰、金属色臂饰，原色未详",
   "short": "肖像中颈前见数层短珠饰，上臂周围叠着多圈宽环。头顶还露出一小束细发。",
   "background": "Wilfred Thesiger 1961 年摄，Pitt Rivers Museum 2004.130.30279.1。馆方展册以图尔卡纳长者为题。",
-  "caveat": "复原聚焦头肩、颈珠与臂环，省去口前物件及头顶的小束细节。宽环实际材质、衣料下装和确切年龄未详。",
+  "caveat": "档案照支持颈前成层短珠、上臂多圈宽环和头顶小束发。演示搭配素色内衣，具体材质与配色为推定。",
   "sources": [
     [
       "牛津大学 Pitt Rivers Museum · Wilfred Thesiger in Africa，档案照 2004.130.30279.1",
       "https://www.prm.ox.ac.uk/files/Wilfred_Thesiger_in_Africa_booklet.pdf#page=10"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "以虚构长者的斜向坐姿展示层叠短珠领、环绕上臂的并排浅环及顶发。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

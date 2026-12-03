@@ -26,12 +26,19 @@
   "material": "赭橙色衣料，纤维未详",
   "short": "织机前坐着的女子上身有暖赭色织物，肩侧及胸前保留自然折线。",
   "background": "Mintu Deshwara 摄得曼尼普尔织工整理纱丽，背景亦有其他颜色的工作着装。",
-  "caveat": "织架上的布为工件。主图只取坐着的女子服饰，未据图确定衣料或裙装结构。",
+  "caveat": "织架上的布是工件。主图依据坐者身上可辨的暖赭披布与浅蓝下层演示，衣料和下装完整结构未据图确定。",
   "sources": [
     [
       "Mintu Deshwara 摄 · 锡尔赫特织工报道",
       "https://www.thedailystar.net/city/where-weaving-part-heritage-1590298"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成孟加拉成年模特示范暖赭色织物在肩侧及胸前的自然折线。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

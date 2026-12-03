@@ -25,14 +25,21 @@
   "evidence": true,
   "evidenceType": "墓室服装实物",
   "material": "浅色有纹丝绸，银色锦缎花边",
-  "short": "襟身与裙摆有浅色纹理及银色花边，裙身自腰部向下展开。",
+  "short": "馆方修复照可见宽低领口、沿肩下垂的宽袖、前襟银色饰边及由腰部展开的长裙。",
   "background": "博物馆将服装归于 Christine Sophie（1649–1650），并记录 Maruta Tālante 处理脆弱丝织物的修复工作。",
-  "caveat": "图中只依据修复后衣物。年龄来自档案记载的生卒年，条目只涉及一件贵族墓室服装。",
+  "caveat": "宽低领口和垂袖参考馆方修复照，模特年龄参照生卒年。内搭、丝纹完整分布、银边细纹、裙褶和鞋履为演示推定。",
   "sources": [
     [
       "伦达莱宫博物馆 · 库尔泽梅公爵墓室纺织品修复",
       "https://rundale.net/en/vault/restoration-and-preservation/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以独立幼儿模特演示浅色纹丝裙的宽低领口、宽垂袖、银边和由腰部展开的裙身。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

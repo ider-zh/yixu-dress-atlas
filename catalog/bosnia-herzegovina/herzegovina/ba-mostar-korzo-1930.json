@@ -26,7 +26,7 @@
   "material": "摄影灰阶；纤维未知",
   "short": "前景几位年轻女性可见长外衣、露出的小腿与低帮鞋。",
   "background": "图题将画面归于 1930 年代的城市漫步；馆外转录没有更细拍摄时地。",
-  "caveat": "主图选前景人物，保留外衣长度关系；不由影像测定她们的岁数。",
+  "caveat": "试穿以原照前景人物服装为依据，保留外衣长度关系，颜色与细节属推定；不由影像测定她们的岁数。",
   "sources": [
     [
       "图像档案 · 摄影者未署名／Bosančica by MK",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ba-mostar-korzo-1930-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "摄影者未署名／Bosančica by MK · 公共领域 · 缩放、转码"
+  "caption": "摄影者未署名／Bosančica by MK · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以档案前景女性的长外衣、露出的小腿和低帮鞋为依据，由多位独立模特在新构图中试穿。原色、细部和发式属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

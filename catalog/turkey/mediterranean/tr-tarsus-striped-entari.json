@@ -25,7 +25,7 @@
   ],
   "short": "纵条纹 entari 长衣、围腰披巾、高形帽和银耳饰。原册还描述同料宽裤与浅色袜。",
   "background": "原图以一位塔尔苏斯附近的女子与阿达纳附近、哈金两地男子并排，记录东部地中海沿岸及托罗斯山区的穿着差异。",
-  "caveat": "图册是为展览制作的摄影摆拍。图册说明记载红黄条纹，复原沿用黑白影像。鞋尖轮廓和条纹间细纹无法从版面完整核验。",
+  "caveat": "档案为展览图册摆拍，文字记载红黄条纹。主图用独立模特和新的姿势，颜色具体深浅、鞋尖、条纹细部与围腰系法为推定。",
   "sources": [
     [
       "盖蒂研究所藏本 · 第三部图版 XXVI 与说明",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/tr-tarsus-striped-entari-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "1873 年《Les costumes populaires de la Turquie》第三部图版 XXVI，以中央身穿条纹衣的女子为对象。Pascal Sébah 摄，盖蒂研究所藏本，公有领域。保留整张图版并缩放。"
+  "caption": "1873 年《Les costumes populaires de la Turquie》第三部图版 XXVI，以中央身穿条纹衣的女子为对象。Pascal Sébah 摄，盖蒂研究所藏本，公有领域。保留整张图版并缩放。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特试穿纵向条纹 entari 长衣、披巾腰层、高帽和浅色袜，采用新站姿。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

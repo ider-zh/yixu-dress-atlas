@@ -26,7 +26,7 @@
   "material": "红外衣、彩线与粉色衣缘；纤维未详",
   "short": "合影中左侧女孩的红外衣前有斜向彩线，领口衣层为对比鲜明的粉色。",
   "background": "RadioFreeBarton 拍下两位衣色不同的女孩，为东部儿童服饰的一例。",
-  "caveat": "以照片可见的上半身为限。未据相机日期推定衣物制成年份，也未确定下装。",
+  "caveat": "史料仅可靠记录上半身。主图采用独立模特并用素色下装示意，相机日期用于索引服饰见于影像的时间。",
   "sources": [
     [
       "RadioFreeBarton 摄 · 不丹东部 Jongkhar 女孩合照",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/bt-jongkhar-girl-2009-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "RadioFreeBarton 摄，CC BY 2.0。参考图缩放转 WebP；主图重绘左侧女孩的衣装。"
+  "caption": "RadioFreeBarton 摄，CC BY 2.0。参考图缩放转 WebP；主图重绘左侧女孩的衣装。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成不丹儿童模特试穿带斜向彩线的红外衣，展示亮粉色领口衣层。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

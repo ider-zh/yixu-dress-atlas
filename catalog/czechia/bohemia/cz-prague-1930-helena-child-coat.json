@@ -27,12 +27,19 @@
   "evidenceType": "家庭档案照片与穿者口述",
   "short": "照片中的女孩戴软圆帽与手套，穿有横向育克线的双排扣外套。领口和袖口有浅色绒状装饰，小腿上是护腿，脚穿深色圆头鞋。",
   "background": "海伦娜·科瓦尼佐娃（Helena Kovanicová）回忆，当时约五六岁，外套可能是母亲在布拉格 Hyrs 服装店买的。她提到当时用护腿，照片保留了具体的童装组合。",
-  "caveat": "黑白照片无法确认衣服的原色与纤维，复原沿用单色明暗，衣服背面为推定。穿者回忆中的具体取景地和购衣处均未确认。",
+  "caveat": "黑白照片无法确认原色与纤维，试穿图颜色、鞋履细节和未见结构属推定。原照的具体取景地和购衣处未确认。",
   "sources": [
     [
       "Centropa · 海伦娜·科瓦尼佐娃童年照片及本人说明",
       "https://www.centropa.org/en/photo/helena-kovanicova-little-girl"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立儿童模特演示软圆帽、横育克双排扣外套、浅色绒领袖口与护腿。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

@@ -25,7 +25,7 @@
   ],
   "short": "白色贴头帽内配金色耳箍（oorijzer）。侧身照还显示收腰上身、长裙和前片层次。",
   "background": "相片上的法文与荷兰文原题均明确写有吕伐登及金质耳箍。馆方将照片归为一组荷兰地方服饰图像。",
-  "caveat": "照片有手工着色，推定的帽布透明度和裙片分层不宜视为成衣的实物测量。",
+  "caveat": "史料照片经手工着色。试穿示意中的帽布透明度、耳箍精确结构和裙片分层未由实物确认。",
   "sources": [
     [
       "荷兰国立博物馆 · 吕伐登金质耳箍照片 RP-F-F01032-AL",
@@ -34,5 +34,12 @@
   ],
   "reference": "images/nl-leeuwarden-golden-oorijzer-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "吕伐登金质耳箍照片 RP-F-F01032-AL，可能为安德里斯·雅赫尔摄。荷兰国立博物馆标为公有领域。已缩放并转换为 WebP。"
+  "caption": "吕伐登金质耳箍照片 RP-F-F01032-AL，可能为安德里斯·雅赫尔摄。荷兰国立博物馆标为公有领域。已缩放并转换为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特展示白色贴头帽内的金色耳箍与收腰长裙。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

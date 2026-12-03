@@ -25,7 +25,7 @@
   "material": "镶嵌石料、玻璃等；图中衣物纤维未详",
   "short": "南壁中央人物胸前残留规则排列的珠状色块和层叠衣缘。",
   "background": "材料及风格研究支持 6 至 8 世纪范围。中央人物身份仍有不同解读。",
-  "caveat": "按区间中段放入时间线。原图保存胸前残纹，主图把色块示作珠饰，缺损处的走线和衣领为推定。宗教图像的装束没有用于推定日常衣着。",
+  "caveat": "按区间中段放入时间线。原图保存胸前残纹，试穿图把色块示作珠饰，其他未见衣层属推定，缺损处的走线和衣领为推定。宗教图像的装束没有用于推定日常衣着。",
   "sources": [
     [
       "Neri 等 · 都拉斯圆形剧场镶嵌画断代研究",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/al-durres-mosaic-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Carole Raddato · CC BY-SA 2.0 · 缩放、转码"
+  "caption": "Carole Raddato · CC BY-SA 2.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以马赛克胸前残留的珠状色块、层叠衣缘为据，由独立模特演示浅色衣层及珠饰。颜色分布、衣领及下装属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

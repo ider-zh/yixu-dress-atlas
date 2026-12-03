@@ -25,7 +25,7 @@
   "material": "黄金",
   "short": "两个立像背向相接，顶部以双环连在一起，手中分别有小型器形。",
   "background": "馆方识别两个神像为荷鲁斯和阿努比斯。小件体现马耳他腓尼基时期饰物上的埃及主题。",
-  "caveat": "馆藏条目只给时期，范围沿用本馆时间线。原系带和具体佩戴方式未录。",
+  "caveat": "馆藏条目只给时期，范围沿用本馆时间线。试戴示意中的系绳、悬挂位置、相对尺寸及衣装为推定。",
   "sources": [
     [
       "马耳他国家考古博物馆 · 942 号金饰",
@@ -36,5 +36,12 @@
       "https://heritagemalta.mt/news/open-day-at-the-national-museum-of-archaeology/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特佩戴双神像金坠，表现背向立像、顶部双环及手持小饰。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

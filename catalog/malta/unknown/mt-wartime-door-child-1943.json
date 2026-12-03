@@ -25,7 +25,7 @@
   "material": "浅格短衣、襟部纽扣；纤维未详",
   "short": "直立在门阶上方的孩子浅衣及膝上，正面有成排深色扣点及格纹。",
   "background": "Laurence Craddock Le Guay 同场拍下母亲、幼儿和较大孩子，保留不同年龄者的衣着尺度。",
-  "caveat": "条目取站在门内的儿童。服装原色、人物姓名及年龄未记。 原照由馆方标为公有领域，参考图缩放、转码。",
+  "caveat": "照片中只可见门阶儿童的部分衣面。主图展示浅格衣和前扣，鞋履、配色、格纹大小及背后衣片为推定。",
   "sources": [
     [
       "澳大利亚战争纪念馆 · MEC2277",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/mt-wartime-door-child-1943-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Laurence Craddock Le Guay／澳大利亚战争纪念馆 · MEC2277 · 公有领域 · 缩放、转码"
+  "caption": "Laurence Craddock Le Guay／澳大利亚战争纪念馆 · MEC2277 · 公有领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立儿童模特穿浅色及膝格纹衣，显示成排深色扣点。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

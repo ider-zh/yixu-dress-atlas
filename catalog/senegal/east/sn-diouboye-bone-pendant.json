@@ -25,7 +25,7 @@
   ],
   "short": "图 6C 的细长骨饰，一端有明显圆孔，器身有弧形刻凹，另一端可见尺寸较小的深色凹点。",
   "background": "考古学家 Cameron D. Gokee 的初步发掘报告刊出骨坠照片，后续博士论文把聚落主要占用期定在约公元 1000–1400 年。",
-  "caveat": "骨坠未经单件测年。复原用素绳示意穿过圆孔，佩戴部位、朝向、绳材及衣物均出于展示需要。",
+  "caveat": "骨坠未经单件测年。主图按发掘图中的比例尺制作现代复制件并以素绳穿过上端圆孔；原佩戴部位、朝向、绳材及搭配衣物均未获证实。",
   "sources": [
     [
       "Cameron D. Gokee · Nyame Akuma 第 74 期，图 6C",
@@ -36,5 +36,12 @@
       "https://deepblue.lib.umich.edu/bitstream/2027.42/93857/1/cdgokee_1.pdf#page=32"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，写实现代复制件试穿演示",
+    "promptSummary": "虚构模特佩戴约两厘米多长的细骨坠复制件，演示现代穿绳并展示弧刻与末端小凹点。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

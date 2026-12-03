@@ -42,5 +42,12 @@
   ],
   "reference": "images/pa-portobelo-congo-child-2023-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "JoaPérez22 摄，CC BY-SA 4.0。原图缩放转 WebP，复原取右侧儿童并用相同许可。"
+  "caption": "JoaPérez22 摄，CC BY-SA 4.0。原图缩放转 WebP，复原取右侧儿童并用相同许可。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特正面演示鬓边彩花、多股珠串、浅色袖缘与红蓝绿衣层。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

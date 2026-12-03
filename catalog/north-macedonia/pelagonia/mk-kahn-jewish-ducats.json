@@ -26,7 +26,7 @@
   "material": "Autochrome 影像可见配色；纤维未知",
   "short": "帽前有金色细片，蓝灰上衣的阔翻领靠深边显示形状。",
   "background": "档案明确将头上金币式头饰著录为 dukati。",
-  "caveat": "主图采用匿名衣模，局部按肖像可见范围示衣。金币的逐枚铭纹、内衬和下装未录。",
+  "caveat": "主图由独立模特试穿，帽与上衣按肖像可见范围演示，下装和鞋履属推定。金币的逐枚铭纹、内衬和下装未录。",
   "sources": [
     [
       "阿尔贝·卡恩博物馆 · A 2 062",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/mk-kahn-jewish-ducats-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Auguste Léon／Musée départemental Albert-Kahn A 2 062 · CC0 · 缩放、转码"
+  "caption": "Auguste Léon／Musée départemental Albert-Kahn A 2 062 · CC0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以档案肖像的帽前金色小饰片、蓝灰上衣与深边阔翻领为依据，由独立模特试穿。下装、鞋履与未见细节属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

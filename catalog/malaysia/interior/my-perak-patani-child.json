@@ -25,7 +25,7 @@
   ],
   "short": "合影中前排儿童戴深色高帽，浅色长袖上衣掖入裹裙，裙上可见分区格纹及打褶。",
   "background": "与长者服装同见于 Evans 拍摄的剑桥藏档 LS.124131.TC1。馆方记录四位人物均着裹裙。",
-  "caveat": "复原取前排戴帽儿童，姓名、确切年龄、织物原色及鞋履材料未详。",
+  "caveat": "服饰参照档案前排戴帽儿童。姓名、确切年龄、织物原色、鞋履材料及未见的固定细节未详。",
   "sources": [
     [
       "剑桥大学考古及人类学博物馆 · Patani Malay 家庭，LS.124131.TC1",
@@ -36,5 +36,12 @@
       "https://collections.maa.cam.ac.uk/media/library_images/thumbnail/729153_LS.124131.TC1.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特试戴深色高帽，试穿浅色长袖上衣与分区格纹裹裙。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

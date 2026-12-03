@@ -25,12 +25,19 @@
   "material": "针织袜，纤维待考",
   "short": "浅灰白针织纤维覆盖脚面与小腿，袜口近下方有玫红和深色相接的窄纹带。",
   "background": "博物馆著录为女子半长袜，拍照时两只袜子略为重叠，可比较脚跟和袜口的形状。",
-  "caveat": "仅重建袜子，未推定原配裙装、穿着者年龄或地方织法的完整分布。",
+  "caveat": "主图只演示袜子的穿着高度与袜口饰边，具体织法、穿着者年龄、配穿衣裙和颜色以参考记录为限。",
   "sources": [
     [
       "拉脱维亚民族志露天博物馆 · 纺织品馆藏",
       "https://www.lebm.gov.lv/lv/galerija/tekstiliju-krajums"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "独立坐姿模特穿浅灰白半长针织袜，露出玫红和深色相接的窄袜口纹带及包覆脚面的织料。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

@@ -36,5 +36,12 @@
       "https://collections.tepapa.govt.nz/topic/1999"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特佩戴深绿 hei tiki，展示斜首、圆眼、屈肢与原有穿孔。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

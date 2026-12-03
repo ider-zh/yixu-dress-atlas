@@ -25,7 +25,7 @@
   ],
   "short": "长裙从腰饰下垂至足踝上，正面中央叠出布褶；裙身贴近腿部，裙缘营造出层次。",
   "background": "女王宫保留有神女和守护者雕刻；此处取照片正中的立姿神女观察寺院艺术中的裙形。",
-  "caveat": "奉献年份用作定位，单幅浮雕未独立断代。石材带色，织物原本的颜色及后侧固定法未详。",
+  "caveat": "奉献年份用作定位，单幅浮雕未独立断代。石材带色，织物原本的颜色、后侧固定法和搭配的上衣未详。",
   "sources": [
     [
       "吴哥古迹保护管理局 · 女王宫",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/kh-banteay-srei-devata-skirt-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "女王宫神女，Jean-Pierre Dalbéra 摄，CC BY 2.0。原图缩放并转为 WebP。"
+  "caption": "女王宫神女，Jean-Pierre Dalbéra 摄，CC BY 2.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成模特试穿及踝贴腿长裙，展示腰饰和正面中央下垂的层叠布褶。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

@@ -25,7 +25,7 @@
   ],
   "short": "合影中靠近坐姿男子左边的站立儿童穿浅色长袖裙，宽领边呈波状，肩至胸口形成一层装饰，裙身在腰下展开。",
   "background": "萨塔昆塔博物馆把这张照片编为 1919 年乌纳亚家庭合影，画面记录同一家中儿童穿着的差异。",
-  "caveat": "复原取该儿童服装。原件为照片，衣料、设色、领缘做法及背部开合未详。",
+  "caveat": "主图由独立儿童模特试穿，示家庭照可辨的宽波浪领缘与长袖裙。照片未载衣料、颜色、领缘做法和后开合。",
   "sources": [
     [
       "萨塔昆塔博物馆 · 劳马乌纳亚家庭照 SNL77848",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/fi-rauma-unaja-child-ruffled-collar-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "萨塔昆塔博物馆照片收藏 SNL77848，CC BY 4.0。原图缩放并转为 WebP。"
+  "caption": "萨塔昆塔博物馆照片收藏 SNL77848，CC BY 4.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立儿童以新站姿穿浅色长袖裙，展示宽波状翻领及腰下展开的衣身。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

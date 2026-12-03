@@ -25,7 +25,7 @@
   "material": "大理石，纺织品未留存",
   "short": "半袖内衣上叠有双层披布，胸部有较对称结形，肩后还留垂覆。",
   "background": "考古项目把这件超真人尺寸神像辨作伊西斯，可对照祭仪图像中的披布。",
-  "caveat": "主图只取雕像保留衣层。神像礼仪表现不能用于指定同时期普通人的日常服装。",
+  "caveat": "主图按雕像保留衣层示意半袖内衣、胸前结形与外披。衣料、配色和披层完整穿法为推定，神像礼仪装束不能用于指定同时期日常穿着。",
   "sources": [
     [
       "Silvana Blaževska · 伊西斯神庙的两尊大理石像",
@@ -36,5 +36,12 @@
       "https://stobi.mk/en/great-archaeological-discovery-at-stobi/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人试穿半袖长衣和胸前固定的双层披布，展示胸结及衣层垂坠。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

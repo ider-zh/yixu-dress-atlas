@@ -25,7 +25,7 @@
   "material": "彩照所见印花布与浅色包巾",
   "short": "前景儿童配浅色包巾和红色内巾，衣着可辨红、灰与深色花纹。",
   "background": "D. Willetts 摄，联合国教科文组织《全民教育全球监测报告》资料照片。",
-  "caveat": "图录仅呈现场的个案，未推断学生原籍、族属和衣服分层。改绘按原照的 CC BY-SA 3.0 IGO 条款发布。",
+  "caveat": "照片仅记录现场个案，未证学生的原籍、族属或衣服分层。试穿只参考头巾配色和服装花纹的明暗关系，剪裁细节为推定。",
   "sources": [
     [
       "D. Willetts／联合国教科文组织 · Kakuma 课堂原照",
@@ -42,5 +42,11 @@
   ],
   "reference": "images/ke-kakuma-school-child-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "D. Willetts／联合国教科文组织，2010，CC BY-SA 3.0 IGO。原构图等比转为 WebP。"
+  "caption": "D. Willetts／联合国教科文组织，2010，CC BY-SA 3.0 IGO。原构图等比转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构儿童的斜向迈步姿态演示浅色外巾、红色内巾和红灰深色花纹。"
+  }
 }

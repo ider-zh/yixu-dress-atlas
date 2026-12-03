@@ -26,7 +26,7 @@
   ],
   "short": "平纹围裙束于较高腰位，腰带斜过身前，正中垂片向下，一侧结构有三道叠褶。",
   "background": "Christine Hawixbrock 将出土砂岩女神像与前吴哥的波雷勉（Prei Khmeng）风格相比较；时间范围参照柬埔寨国家博物馆的风格年表。",
-  "caveat": "年代来自风格而非测年。复原仅示意腰裙结构和褶向，缺失的下缘、织物种类和颜色未详。神像服饰反映造像传统。",
+  "caveat": "年代来自风格而非测年。围裙下缘的复原、织物种类、原色为推定，上衣和鞋履用于演示。神像服饰反映造像传统。",
   "sources": [
     [
       "Christine Hawixbrock · 瓦普寺造像研究，图 19",
@@ -37,5 +37,12 @@
       "https://www.cambodiamuseum.info/en_khmer_art_history/style_period.html"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成老挝模特试穿高腰素面围裙，展示斜过身前的腰带、中央垂片与侧褶。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

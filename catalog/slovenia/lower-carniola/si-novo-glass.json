@@ -25,12 +25,19 @@
   "material": "玻璃珠",
   "short": "大部分珠片呈深蓝黑色，中央较大的棕色珠有浅黄波线。",
   "background": "博物馆展示明确墓号和墓地，可和北部的金饰片对读。",
-  "caveat": "主图示现存珠列，重新装串方式、佩戴者和原有搭配未录。",
+  "caveat": "新图依据馆方珠列演示佩戴。原串线、复原串序与配穿衣物未录。",
   "sources": [
     [
       "下卡尼奥拉博物馆 · 考古展陈第 54 号墓",
       "https://www.dolenjskimuzej.si/en/exhibitions/the-archaeological-image-of-dolenjska/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立模特戴玻璃珠串，深蓝黑小珠衬托中央带浅黄波线的棕色大珠。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

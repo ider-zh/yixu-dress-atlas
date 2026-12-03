@@ -26,7 +26,7 @@
   "material": "单色照片所见上衣与靴，衣料原色未详",
   "short": "长外衣色调浅，衣襟和腰部收拢，帽、靴与腰部配件较深。",
   "background": "Uudu Rips 摄，爱沙尼亚国家博物馆 ERM Fk 1216:57。记录称人物 Ivan Allapuu 穿姑姨辈亲属配偶的衣服。",
-  "caveat": "档案所记年份为本次民族志拍摄日期，衣服本身可能更早，不据此推定制作年。复原沿用照片明暗。",
+  "caveat": "民族志档案所记年份是拍摄日期，衣服可能更早。试穿示意依照片明暗，具体配色、纤维与束法为推定。",
   "sources": [
     [
       "爱沙尼亚博物馆目录 MuIS · ERM Fk 1216:57",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/ee-seto-serga-man-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Uudu Rips，1952 年，爱沙尼亚国家博物馆 ERM Fk 1216:57。开放扫描 CC BY 4.0，等比转为 WebP。"
+  "caption": "Uudu Rips，1952 年，爱沙尼亚国家博物馆 ERM Fk 1216:57。开放扫描 CC BY 4.0，等比转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特展示浅色长外衣、深色衣襟边、束带、帽及靴。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

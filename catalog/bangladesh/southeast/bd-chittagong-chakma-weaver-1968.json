@@ -26,12 +26,19 @@
   "material": "浅色上衣及深色下层，纤维未详",
   "short": "织工坐着穿短袖浅蓝上衣，腰腿近处可见暗色织物。",
   "background": "照片记录查克马织工与当时正在织造的红色带纹布，衣着与织物生产同时入镜。",
-  "caveat": "前方红色布在织机上。复原只取人身上的可辨层次，腿部细节和具体村落未由图像确认。",
+  "caveat": "红色布是织机上的工件。原照片未确认腿部衣物细节及具体村落，主图的围布固定方式及下装全长为推定。",
   "sources": [
     [
       "威斯康星大学密尔沃基分校 · Forman，38771",
       "https://collections.lib.uwm.edu/digital/collection/agsphoto/id/38771"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成查克马成年模特以站姿试穿浅蓝短袖上衣，示意腰腿旁的深色织物。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

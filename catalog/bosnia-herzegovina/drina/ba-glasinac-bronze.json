@@ -25,12 +25,19 @@
   "material": "青铜、琥珀",
   "short": "开口镯两端扩宽，刻三角、点列和细带。另有扁双锥琥珀珠与三段螺旋铜丝。",
   "background": "Cwaliński 与 Pravidur 在研究中归入格拉西纳茨 IIb 期，同时讨论墓地跨相的可能。",
-  "caveat": "按考古绘图示器物形状，出土记录未确定三段铜丝和琥珀原先如何串用。",
+  "caveat": "图 2:2 支持开口青铜镯及扩宽端的形状。主图由独立模特示意佩戴，只复原腕镯。出土材料不足以确定三段铜丝与琥珀珠的原来组合。",
   "sources": [
     [
       "波黑国家博物馆考古年刊 · 2023 年图 2",
       "https://zemaljskimuzej.ba/app/uploads/glasnik/gzm-ns-a-55-2023.pdf#page=139"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特将有加宽端、刻三角与点线纹的开口青铜镯戴于腕上。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

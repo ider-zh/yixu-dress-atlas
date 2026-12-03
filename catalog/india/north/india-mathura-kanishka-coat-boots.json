@@ -25,7 +25,7 @@
   "evidenceType": "出土砂岩雕像",
   "short": "无首立像显示腰间束带、向下展开的长外衣与厚靴，外衣下仍可见衣层。",
   "background": "雕像出自贵霜王朝位于马特的神祠。铭文指明人物为迦腻色伽，长外衣和靴是该王室形象中可见的着装要素。",
-  "caveat": "石作无法确认衣物纤维、颜色和内层裁片。演示从颈部以下取景，以织物、靴筒和腰带重现可见轮廓。",
+  "caveat": "无首雕像可见腰间束带、向下张开的长外衣、内衣层和厚靴。主图采用独立模特展示衣层，人物面貌、领口、颜色、布料、带扣与靴底构造为推定。",
   "sources": [
     [
       "印度国家博物馆 · 钱币展厅资料与迦腻色伽立像",
@@ -46,5 +46,12 @@
   ],
   "reference": "images/india-mathura-kanishka-coat-boots-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "迦腻色伽无首立像。Biswarup Ganguly 摄，CC BY-SA 3.0。保留来源画面并转换为 WebP，以相同许可发布。"
+  "caption": "迦腻色伽无首立像。Biswarup Ganguly 摄，CC BY-SA 3.0。保留来源画面并转换为 WebP，以相同许可发布。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人模特以侧向站姿展示中长开襟外衣、腰带、内衣层及有横褶的高筒厚靴。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

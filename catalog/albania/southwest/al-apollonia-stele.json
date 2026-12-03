@@ -26,7 +26,7 @@
   "material": "石刻，服饰面料未详",
   "short": "半身浮雕的头部罩着圆帽或头巾，胸前有 V 形重叠褶面。",
   "background": "遗址指南将这块墓碑归为公元前 2 世纪。石碑保留受损的希腊文铭刻。",
-  "caveat": "图像限石刻可见的头肩与胸口，颜色示意。该墓碑难以支持对族群、完整裙装与纤维的推定。",
+  "caveat": "浮雕仅支持头肩与胸口的复原。完整下装、鞋履、颜色和纤维是试穿演示所需的推定，墓碑本身不支持族群判断。",
   "sources": [
     [
       "阿尔巴尼亚国家文物研究所 · 阿波罗尼亚遗址指南",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/al-apollonia-stele-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Carole Raddato · CC BY-SA 2.0 · 缩放、转码"
+  "caption": "Carole Raddato · CC BY-SA 2.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构文字说明独立构图",
+    "promptSummary": "以浮雕所见的贴头罩布及胸前交叠 V 形褶面为依据，由独立模特演示穿着关系。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

@@ -26,12 +26,19 @@
   "material": "深色高领衣、领针和双线长饰；纤维未详",
   "short": "后排中央女孩衣领较高，领口小饰与向下两条深线可辨。",
   "background": "档案文章列出一个女儿；条目以画面位置说明所取人物，年龄组按外观索引。",
-  "caveat": "梅利哈是家庭来源。下装被同伴遮挡，复原采用上半身。饰品材质和实际颜色未录。",
+  "caveat": "据护照附图中可辨的高领、前部深线与领饰示意穿着。领饰材质、具体衣色、背面及纤维为推定。",
   "sources": [
     [
       "《The Voice of the Maltese》 · 国家档案馆藏阿佐帕尔迪家庭护照照",
       "https://ozmalta.com/newsletters/NEWS445.pdf#page=20"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立女孩模特展示高领小饰及前身两道深色竖线。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

@@ -25,7 +25,7 @@
   "evidence": true,
   "short": "宽袖浅衫外穿红边深绿无袖上衣，胸前有花纹插片。深色长裙前覆暗紫布片。",
   "background": "挪威国家博物馆登记画中女子为来自维克尔的西内韦·拉斯达特。",
-  "caveat": "复原按油画的层次和颜色。人物年龄、实际纤维及身后结构未知。",
+  "caveat": "主图以独立成年模特呈现油画的着装层次与颜色，人物年龄、实际纤维与背身结构未详。",
   "sources": [
     [
       "挪威国家博物馆 · NG.M.00302-071",
@@ -46,5 +46,12 @@
   ],
   "reference": "images/no-vikor-syneve-green-bodice-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "阿道夫·蒂德曼作品 NG.M.00302-071，挪威国家博物馆影像，CC BY 4.0。原图缩放并转为 WebP。"
+  "caption": "阿道夫·蒂德曼作品 NG.M.00302-071，挪威国家博物馆影像，CC BY 4.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特示范浅宽袖衫、红边深绿无袖上衣、花纹胸片及深裙前的暗紫布片。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

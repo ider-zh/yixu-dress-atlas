@@ -27,7 +27,7 @@
   "material": "深头覆、长袖和深裙；纤维未详",
   "short": "站姿人物头部被布包覆，袖、腰和近脚长裙形成连续暗色层。",
   "background": "当时档案区分她的田间衣服与节庆服。衣物是具姓名的长者个案。",
-  "caveat": "原照为黑白，复原限于衣层和可见束系，纤维未录。",
+  "caveat": "原照为黑白，可见包头布、长袖及长裙的层次和束系。主图使用相应明暗，织物纤维与鞋履为推定。",
   "sources": [
     [
       "图像档案 · Fanči Šarf／SEM F0000012377",
@@ -40,5 +40,12 @@
   ],
   "reference": "images/si-ritomece-field-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Fanči Šarf／SEM F0000012377 · 公共领域 · 缩放、转码"
+  "caption": "Fanči Šarf／SEM F0000012377 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "侧转站姿模特展示完整包头布、深色长袖层和接近足部的深长裙。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

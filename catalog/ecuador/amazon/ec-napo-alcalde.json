@@ -47,5 +47,12 @@
   ],
   "reference": "images/ec-napo-alcalde-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "原绘者未署名／纽伯里图书馆 · Ayer MS 2176 · 第 3 幅 · 公共领域 · 缩放、转码"
+  "caption": "原绘者未署名／纽伯里图书馆 · Ayer MS 2176 · 第 3 幅 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示红束额带、棕色上衣、垂缘腰层及红褐长裤。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

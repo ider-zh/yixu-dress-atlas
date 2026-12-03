@@ -25,7 +25,7 @@
   "material": "彩色影像；衣料纤维未录",
   "short": "左前儿童的冬衣有醒目红帽与重复印花，近肩和袖的厚度可辨。",
   "background": "美军档案摄于 1997 年节日活动。这里只取前景外衣细节。",
-  "caveat": "主图用匿名衣模展示可见上衣，具体姓名、照片中的脸和遮挡的下装不进入复原。单个印花纹样和外衣遮挡处按可见色块示意。",
+  "caveat": "主图以独立儿童模特展示可见上衣，遮挡的下装和鞋履为推定。单个印花纹样和外衣遮挡处按可见色块示意。",
   "sources": [
     [
       "美国陆军 · Richard L. Branham",
@@ -36,5 +36,12 @@
       "https://creativecommons.org/publicdomain/mark/1.0/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "按原照描述的红帽及印花厚冬衣，由独立儿童模特展示。个别印花和原图遮住的下装属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

@@ -27,7 +27,7 @@
   "material": "深衣裤、长外套、马甲、浅领襟及链饰；纤维未详",
   "short": "长外套前襟敞开，里面有深色马甲，马甲前弧形链条可辨，衬衣领口较浅。",
   "background": "Richard Ellis 的名片照以影楼姿势记录用来拍正式肖像的衣着。",
-  "caveat": "人物身份、籍贯和确切实龄未录，依原照题识及外观标为长者。公开参考图缩放转码。",
+  "caveat": "人物身份、籍贯和确切实龄未录，依原照题识及外观标为长者。试穿示意中的衣料、配色、眼镜及胸饰细节为推定。",
   "sources": [
     [
       "Richard Ellis · 《Old man》，原照与档案标注",
@@ -44,5 +44,12 @@
   ],
   "reference": "images/mt-valletta-ellis-1900-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Richard Ellis · 公有领域 · 缩放、转码"
+  "caption": "Richard Ellis · 公有领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成长者模特展示敞襟长外套、深色马甲、清晰弧形表链与浅色衬衣。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

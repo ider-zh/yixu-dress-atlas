@@ -42,5 +42,12 @@
   ],
   "reference": "images/ec-montecristi-optimo-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Lamarquezahats · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Lamarquezahats · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成厄瓜多尔成年模特试戴细密浅色蒙特克里斯蒂草帽，展示微隆圆帽冠、略弯前帽檐与冠根深色素带。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

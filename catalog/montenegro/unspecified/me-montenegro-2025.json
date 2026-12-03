@@ -26,7 +26,7 @@
   "material": "彩色照片；织物纤维未详",
   "short": "平顶帽、深色外层、宽红腰层和浅色袜套有清楚的色差。",
   "background": "Commons 摄影者将服饰标为黑山传统服装。照片为当代使用的样本。",
-  "caveat": "照片未说明活动、地方分支或每件服饰实际制作年代。",
+  "caveat": "照片未说明活动、地方分支或各件服饰实际制作年代。主图另用独立模特表现平顶帽、深外层、宽红腰层与浅色袜套，饰纹细部为推定。",
   "sources": [
     [
       "图像档案 · Ivan.Petrović.Poljak.001",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/me-montenegro-2025-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Ivan.Petrović.Poljak.001 · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Ivan.Petrović.Poljak.001 · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年男子穿平顶帽、开襟深色外衣、宽红束腰、蓝色短裤和浅色袜套。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

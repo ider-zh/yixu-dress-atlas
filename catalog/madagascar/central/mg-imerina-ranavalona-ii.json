@@ -27,7 +27,7 @@
   ],
   "short": "后世肖像描绘浅调裙面成片垂落，斜披的深调袍面有较密纹样和浅边，头上戴小冠。",
   "background": "南加州大学馆藏收录画作复制件，维基共享资源按 Ramanankirahina 的原画将年代记为 1905 年。女王本人在位于 1868–1883 年。",
-  "caveat": "日期索引追绘成画而非服饰使用。复原依据追绘图的轮廓，原色、饰物材质和当时实际着法未详。",
+  "caveat": "日期索引追绘成画而非服饰使用。追绘肖像可辨浅礼裙、带纹深披袍及小冠；布料、染色、纹样与完整穿法为推定。",
   "sources": [
     [
       "维基共享资源／南加州大学图书馆 · 拉纳瓦卢娜二世绘像复制",
@@ -38,5 +38,12 @@
       "https://commons.wikimedia.org/wiki/File:Ranavalona_II.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "以虚构成年模特展示浅色垂褶礼裙、密纹有边披袍及小冠，改变朝向与站姿。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

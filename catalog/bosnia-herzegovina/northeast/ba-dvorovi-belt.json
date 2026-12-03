@@ -25,12 +25,19 @@
   "material": "青铜",
   "short": "骨架细梁分隔多处透孔，组成腰带构件。",
   "background": "Jašarević 汇总该墓地女性墓葬的带饰、珠饰和佩饰。",
-  "caveat": "主图展现单一金属件轮廓。图版未提供足以恢复整带皮革或系法的信息。",
+  "caveat": "论文描述库切里内三件矩形透雕带饰，并依同类实例推测相邻板间密排铜螺旋管。主图在独立模特腰间示意这一组合，基带材料、固定方式和内搭均为推定。",
   "sources": [
     [
       "波黑国家博物馆考古年刊 · A. Jašarević，图 14",
       "https://zemaljskimuzej.ba/app/uploads/glasnik/gzm-ns-a-56-2024.pdf#page=60"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年模特佩戴三块有三角透孔的青铜饰片和其间的成组螺旋管，示金属件与腰身的关系。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

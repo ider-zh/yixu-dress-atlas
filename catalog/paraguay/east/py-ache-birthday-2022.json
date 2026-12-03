@@ -26,12 +26,19 @@
   "material": "白礼裙、宽领口及蓬短袖；纤维未详",
   "short": "照片中十五岁寿星穿白裙，领口较宽，短袖蓬起，腰以下布幅展开。",
   "background": "报道记录阿切社群一名少女举办十五岁生日聚会所穿礼服。",
-  "caveat": "主图只取礼裙可见部分。这是具体家庭庆祝活动的着装，裙料和品牌未录。",
+  "caveat": "这是具体家庭庆祝活动的着装。裙料、品牌和未见的搭配未录，试穿图采用独立模特，未复刻照片人物。",
   "sources": [
     [
       "La Nación · 阿罗约班德拉十五岁生日纪实",
       "https://www.lanacion.com.py/lnpop/2022/02/04/emocionante-la-fiesta-de-15-anos-de-la-adolescente-ache-eli-wachai/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成青少年模特站立演示白色宽领生日礼裙的短泡袖、收腰及裙裥。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

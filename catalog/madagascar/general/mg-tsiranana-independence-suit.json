@@ -27,7 +27,7 @@
   ],
   "short": "深色西式上衣有宽翻领和胸前袋巾，内穿浅色翻领衬衣并系领带。",
   "background": "1960 年刊行的《The Malagasy Republic; Hour of Independence》登载首任总统菲利贝尔·齐拉纳纳肖像。",
-  "caveat": "时间为刊行年。复原沿用照片所见正式套装，依据照片无法确认礼服面料、拍摄时间与精确场合。",
+  "caveat": "时间为纪念刊刊行年。影像支持宽翻领、袋巾、浅衬衣及领带；面料、拍摄日期、精确场合未获确认。",
   "sources": [
     [
       "《The Malagasy Republic; Hour of Independence》纪念刊",
@@ -38,5 +38,12 @@
       "https://commons.wikimedia.org/wiki/File:Philibert_Tsiranana,_1960.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特在新坐姿中展示深色西式礼服、宽翻领及浅色袋巾。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

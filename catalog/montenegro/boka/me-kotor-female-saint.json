@@ -26,7 +26,7 @@
   "material": "壁画颜料；纤维未详",
   "short": "残存人物仍可辨冠形上缘和胸肩的色块分界。",
   "background": "研究将这位女圣辨为凯瑟琳，同画的另一位女圣身份有不同解释。",
-  "caveat": "复原限于残存画面，衣料、下摆和佩饰背面无法判断。",
+  "caveat": "壁画残片可见冠、垂饰与胸肩色块。主图另用独立模特演示冠衣搭配，纤维、图纹、下摆、配色鲜度及佩饰背面为推定。",
   "sources": [
     [
       "Hrčak · 科托尔圣路加教堂壁画研究",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/me-kotor-female-saint-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Wolfgang Sauber · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Wolfgang Sauber · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人展示上宽下收的冠、两侧珠垂、暗红袍和宽浅色 V 形胸肩纹带。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

@@ -25,7 +25,7 @@
   "material": "青铜、铜银合金、玻璃料",
   "short": "墓中颈边与耳旁记录有小吊件、线环和黄色玻璃料珠。",
   "background": "Nada Miletić 记录 125 号墓为儿童墓，图版注明耳旁的珠和耳件及其形状。",
-  "caveat": "依据发表图版示单件轮廓，墓主人性别与饰件原来的串联方式未知。",
+  "caveat": "报告记录颈圈有十四枚各约 4 至 4.3 厘米的两段式垂饰。主图聚焦颈饰结构，串线、顺序、衣物及佩戴者外貌属推定，耳侧饰件另见图版 XXII。",
   "sources": [
     [
       "波黑国家博物馆考古年刊 · 125 号墓，图版 XXI",
@@ -34,7 +34,18 @@
     [
       "波黑国家博物馆考古年刊 · 125 号墓，图版 XXII",
       "https://zemaljskimuzej.ba/app/uploads/glasnik/gzm-ns-a-21-22-1966-67.pdf#page=242"
+    ],
+    [
+      "Nada Miletić · 125 号墓记录，印刷第 97–98 页",
+      "https://zemaljskimuzej.ba/app/uploads/glasnik/gzm-ns-a-21-22-1966-67.pdf#page=141"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据原刊结构说明独立构图",
+    "promptSummary": "依据 Nada Miletić 第 125 号墓记录及图版 XXI，以独立模特演示颈部多枚两段式垂饰。",
+    "reason": "等待另一位审查者按原刊图文逐图复核。"
+  }
 }

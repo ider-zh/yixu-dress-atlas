@@ -26,7 +26,7 @@
   "material": "蓝上衣、白宽裤、条纹袜、束腰和缠头布",
   "short": "前景背向观者的劳工有蓝上衣、宽幅束腰、白色宽裤与醒目条纹袜。",
   "background": "同一画家与年代的图像让宽腿下装的颜色及腰部搭配可以并列比较。",
-  "caveat": "这里只按画中前景背视男子复原。水彩颜色受画家选择影响，纤维与正面扣法未录。",
+  "caveat": "水彩可辨背视男子的蓝条上衣、宽束腰、白宽裤及条袜。主图以独立模特换角度展示，实际衣色受水彩表现影响，纤维和前襟结构未获确认。",
   "sources": [
     [
       "CVAR · 利马索尔土耳其裔劳工，PNT-00162",
@@ -37,5 +37,12 @@
       "https://cvar.severis.org/en/collections/item/a-greek-peasant-on-the-limassol-works/12770/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人以新站姿展示蓝条上衣、宽束腰、白阔裤和横纹袜。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

@@ -44,5 +44,12 @@
   ],
   "reference": "images/mk-smilevo-family-1913-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Auguste Léon／阿尔贝·卡恩影像档案 · 公共领域 · 缩放、转码"
+  "caption": "Auguste Léon／阿尔贝·卡恩影像档案 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以史料前排成年人与较小人物的衣层为依据。独立模特展示浅头布、红色前围及儿童暗色前层。颜色、细部参考现存玻璃正片。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

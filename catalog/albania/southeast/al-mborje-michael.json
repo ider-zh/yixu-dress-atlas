@@ -25,7 +25,7 @@
   "material": "圣像颜料呈红、深绿和浅线；服饰材料未录",
   "short": "米迦勒红色披层包覆双肩，深色胸衣中有横向饰线；衣物主体与背后的翼形可区分。",
   "background": "用于观察中世纪圣像如何描绘礼仪性衣层。",
-  "caveat": "只取角色的上身衣层。圣像造型不能用来推定当地居民日常穿着。",
+  "caveat": "主图依据圣像可见的红色披层、甲片状胸衣和肩部装饰。甲片的金属质感、纹样细部、下装和纤维为推定。圣像无法用于推定当地居民日常穿着。",
   "sources": [
     [
       "图像档案 · Muzeumesjetar（Ervis Bostanxhi）",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/al-mborje-michael-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Muzeumesjetar（Ervis Bostanxhi） · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Muzeumesjetar（Ervis Bostanxhi） · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构文字说明独立构图",
+    "promptSummary": "独立模特试穿红色花点披层、低调金属外观的分层胸片和护肩，清楚展示披布与胸衣的穿着关系。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

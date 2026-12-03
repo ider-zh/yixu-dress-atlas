@@ -26,7 +26,7 @@
   "material": "图版；纤维未详",
   "short": "上衣与腰带在腰间分层，裤腿与小腿束层颜色形成对照。",
   "background": "图版原稿题为采蒂涅男子，后收入利珀海德服饰图录。",
-  "caveat": "以图版可见部分为准；原人物年龄和衣料无从确认。",
+  "caveat": "版画可辨外披、腰层、裤腿和小腿束层的色差。主图采用独立模特，具体纤维、衣片细分、鞋扣及配色程度为推定，原人物实龄未载。",
   "sources": [
     [
       "图像档案 · Karl Friedrich Heinrich Werner／纽约公共图书馆",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/me-cetinje-1853-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Karl Friedrich Heinrich Werner／纽约公共图书馆 · 公共领域 · 缩放、转码"
+  "caption": "Karl Friedrich Heinrich Werner／纽约公共图书馆 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年男子站姿，穿低头覆、深色披层、束腰长衣、膝下短裤和浅色护腿。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

@@ -37,5 +37,12 @@
       "https://natlib.govt.nz/records/22910464"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年毛利模特试穿棕羽与浅羽宽条组成的披衣，展示羽纹走向及交叠关系。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

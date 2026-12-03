@@ -26,7 +26,7 @@
   ],
   "short": "侧向披过身前的衣缘与长方形条布形成层次，坐姿腿上呈横向叠压的边缘。",
   "background": "法国远东学院 Michel Lorrillard 在研究图 26 比较带题记的佛像，并将这件断为 1667 年。",
-  "caveat": "真人模特仅示意造像所见的披衣轮廓。人物外貌、颜色、衣长、布边厚度和实用着法均为示意。",
+  "caveat": "主图示意造像所见的披衣轮廓。不可见的衣长、布边厚度、实用着法与颜色均为推定。",
   "sources": [
     [
       "法国远东学院 · Recherches nouvelles sur le Laos，收录研究",
@@ -37,5 +37,12 @@
       "https://www.researchgate.net/publication/272168468_Etudes_thematiques_n18_Towards_a_historical_geography_of_Buddhism_in_Laos"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成老挝模特以坐姿试穿斜披衣，展示胸前长方形边布与叠压于腿部的布缘。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

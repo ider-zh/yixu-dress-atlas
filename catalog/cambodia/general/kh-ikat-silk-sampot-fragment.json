@@ -25,7 +25,7 @@
   ],
   "short": "深红丝布中铺开细密的斜向菱格。端部和长边有不同的窄线和几何纹带。",
   "background": "克利夫兰艺术博物馆收藏的是一半 sampot 裙布，记录了平纹丝织与纬扎染，也将菱格纹放在东南亚织物背景中比较。",
-  "caveat": "馆方断代横跨 1863 年界线，这里按区间中段归组。复原用现存织幅示意绕腰效果，缺失部分、原先折叠和束系位置未详。",
+  "caveat": "馆方断代横跨 1863 年界线，这里按区间中段归组。上衣、缺失织幅、原先折叠和束系位置为演示性推定。",
   "sources": [
     [
       "克利夫兰艺术博物馆 · 半幅 sampot 裙布 1925.120",
@@ -34,5 +34,12 @@
   ],
   "reference": "images/kh-ikat-silk-sampot-fragment-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "克利夫兰艺术博物馆 1925.120，CC0。原图缩放并转为 WebP。"
+  "caption": "克利夫兰艺术博物馆 1925.120，CC0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成模特试穿深红丝质 sampot，展示细密斜向菱格、窄边纹带和髋部重叠。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

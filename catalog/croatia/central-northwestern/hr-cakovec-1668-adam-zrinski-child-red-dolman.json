@@ -27,7 +27,7 @@
   ],
   "short": "六岁的亚当身穿红色多尔曼上衣与同色紧裤，腰部系有宽幅、有纹样的金色织带，脚穿及踝靴。画中另有一件同色绳饰外衣放在地面。",
   "background": "肖像清理后发现的题记载有姓名、年龄和 1668 年。艺术史研究把这套衣服与匈牙利贵族装束相联系，画中人是曾居查科韦茨的克罗地亚贵族家族继承人。",
-  "caveat": "复原只呈现肖像里穿在身上的衣物，裁减了象征身份的画中道具。织带纹样、纽扣细节和靴面颜色据油画推定。",
+  "caveat": "试穿示意依据肖像中人物身穿的衣物。织带纹样、纽扣细节、靴面颜色和鞋履做法为推定。",
   "sources": [
     [
       "克罗地亚艺术史研究所期刊 · Júlia Tátrai，第 99–100 页，图 5–6、题记与衣着",
@@ -52,5 +52,12 @@
   "region": "欧洲",
   "era": "工业革命前",
   "evidence": true,
-  "reference": "images/hr-cakovec-1668-adam-zrinski-child-red-dolman-reference.webp"
+  "reference": "images/hr-cakovec-1668-adam-zrinski-child-red-dolman-reference.webp",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特试穿红色多尔曼上衣、紧裤、及踝靴和宽幅金纹织带。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

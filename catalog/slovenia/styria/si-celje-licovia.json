@@ -26,7 +26,7 @@
   "material": "石刻表现帽、短披和肩胸饰，真实纤维未详",
   "short": "左侧女子的帽形包住后脑，双肩上有短披与翼形扣件，胸颈处留层叠饰纹。",
   "background": "石刻题识记录莉科维娅·因格努娅 50 岁。她的衣形是由正面人物和铭文相互校核的个案。",
-  "caveat": "仅将石刻可读的头肩转为布面示意。佩饰金属、织物和色泽均无法由石刻确认。",
+  "caveat": "主图示意石刻可读的软帽、披衣与扣件。饰物金属、织物、颜色及层次细部均无法由石刻确认。",
   "sources": [
     [
       "石刻档案 Ubi Erat Lupa · L 80，采列一家墓碑",
@@ -37,5 +37,12 @@
       "https://www.bloomsbury.com/uk/toga-and-roman-identity-9781472571540/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立模特展示包住后脑的宽软帽、短披、翼形扣件与前胸层饰。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

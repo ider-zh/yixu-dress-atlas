@@ -25,7 +25,7 @@
   "material": "深色织物",
   "short": "衣身为较重的深色织物，线条由肩至下缘长垂。",
   "background": "采蒂涅民族志馆展品分类为牧人披衣。",
-  "caveat": "只展示披衣。馆签限于职业与地域，穿衣人性别和年龄不详。",
+  "caveat": "馆签注明职业与地域，未说明穿衣人性别和年龄。主图以独立模特示范披衣的落长及粗绒质感，帽兜穿法、内层和鞋裤为推定。",
   "sources": [
     [
       "图像档案 · Sailko／黑山国家博物馆民族志馆",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/me-pljevlja-shepherd-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码"
+  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人穿深色粗绒长披衣，放下帽兜以展示脸部，保留长垂和厚重外层。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

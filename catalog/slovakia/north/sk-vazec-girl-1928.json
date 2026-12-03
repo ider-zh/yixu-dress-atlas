@@ -32,5 +32,12 @@
       "https://www.webumenia.sk/dielo/SVK:SNG.UP-DK_1979"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立儿童模特试戴纹样头巾、浅色鼓袖和深层上的浅色前围。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

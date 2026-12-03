@@ -26,7 +26,7 @@
   "material": "头覆布、深色外层和浅缘；纤维未详",
   "short": "人物侧立，头部被深布包覆，宽大外层下摆下露浅色横缘。",
   "background": "照片保留侧视角度，便于分辨头覆布遮盖范围和衣层间的长度差。",
-  "caveat": "以摄影师活动和去世年份为外限，按中段编入时间线。影像为灰阶重刊；面纱的确切系法与身份标记未在照片中确认。",
+  "caveat": "以摄影师活动和去世年份为外限，按中段编入时间线。试穿图略打开面缘以展示穿着，面纱固定方式和穿着者身份标记未获证实。",
   "sources": [
     [
       "马鲁比国家摄影博物馆 · 摄影档案",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/al-shkoder-veil-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Pjetër Marubi · 公共领域 · 缩放、转码"
+  "caption": "Pjetër Marubi · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特演示覆头深布、宽大外层及露出的浅色横缘。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

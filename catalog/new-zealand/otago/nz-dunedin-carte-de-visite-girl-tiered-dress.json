@@ -26,7 +26,7 @@
   ],
   "short": "左侧坐着的女孩穿前面扣合的长袖高领裙。下摆有多层横褶，并配浅色长袜与深色短靴。",
   "background": "Te Papa 将这幅小像编为达尼丁 London Portrait Rooms 拍摄的《女孩与男孩》，可同时观察照片中两套儿童穿法。",
-  "caveat": "复原采用坐姿展示裙褶。照片的色调不能确定衣料、原色与背面结构，饰边依可见轮廓作简化。",
+  "caveat": "原照色调不能确定衣料、原色与背面结构。主图以独立模特的站姿展示衣裙层次，饰边和鞋袜细节按可见轮廓作简化。",
   "sources": [
     [
       "新西兰国家博物馆 Te Papa · 《女孩与男孩》O.004070",
@@ -35,5 +35,12 @@
   ],
   "reference": "images/nz-dunedin-carte-de-visite-girl-tiered-dress-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "London Portrait Rooms 摄，Te Papa O.004070，馆方标示无已知版权限制。原图缩放并转为 WebP。"
+  "caption": "London Portrait Rooms 摄，Te Papa O.004070，馆方标示无已知版权限制。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特以站姿试穿前扣高领长袖裙，展示多道横褶、浅袜和深色短靴。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

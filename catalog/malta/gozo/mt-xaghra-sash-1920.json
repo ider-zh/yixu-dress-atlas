@@ -26,12 +26,19 @@
   "material": "集褶深腰布、深马甲及浅衫裤；纤维未详",
   "short": "画面右半部的浅裤男子腰间横绕宽深布，肩胸有较深衣层。",
   "background": "同场影像保存了同一乡村劳动环境里的不同穿着。",
-  "caveat": "只复原可见腰布和衣裤层次，真实颜色与绕带扣法未录。",
+  "caveat": "依据原照可辨的深腰布、浅衫裤及较深肩胸层。腰布卷数、背心细节、原纤维和鞋履为推定。",
   "sources": [
     [
       "戈佐历史照片档案 · 舍拉采樱桃",
       "https://gozoalbum.gov.mt/album/photo/cherry-picking-in-xaghra/91a11545618e2f7"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立成年模特展示浅衫裤、较深背心以及多道横围的宽腰布。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

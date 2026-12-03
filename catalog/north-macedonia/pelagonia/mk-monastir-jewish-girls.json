@@ -26,12 +26,19 @@
   "material": "灰阶图像；原纤维与颜色未知",
   "short": "可见浅色衣层和深条纹围片，两个女孩的长度与层次略有差异。",
   "background": "馆方把衣装标注为当地传统马其顿服饰，这个例子有明确照片年份与人物背景。",
-  "caveat": "主图采用匿名衣模示衣层和条纹，转面及系带部分为位置示意。照片不据以确定衣料或两人的年龄数值。",
+  "caveat": "原图提供浅色衣层与深横条围片。主图改用独立儿童模特；原织物色泽、纤维、鞋履和未见的衣缝为推定。",
   "sources": [
     [
       "美国大屠杀纪念博物馆 · 1937 年比托拉两女孩的服饰",
       "https://encyclopedia.ushmm.org/content/en/photo/two-jewish-girls-dressed-in-traditional-macedonian-costume"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构资料独立生成写实模特",
+    "promptSummary": "两位独立儿童模特展示浅上衣、暗横条围片、浅下摆与不同裙长。",
+    "reason": "已替换为独立模特试穿图，待独立人工对照史料复核。"
+  }
 }

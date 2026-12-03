@@ -27,7 +27,7 @@
   ],
   "short": "左侧妇人头发盘起，身穿小圆领、长袖衣装，衣身遍布轮廓清晰的大幅有机花形纹样。",
   "background": "汉斯·格伯拍摄的这一场景留存了联邦投票前的宣传活动。瑞士女性于 1971 年 2 月 7 日获联邦层面的投票权及选举权。",
-  "caveat": "人物具体年龄、原始配色及纤维未详。照片没有清楚显示衣摆和鞋履，也无法判断上下装是否连成一件。复原的局部纹样据照片推估。",
+  "caveat": "原人物具体年龄、原始配色及纤维未详。下摆、鞋履及衣片是否连为一件未能确认，试穿示意依据照片的可见花纹与上身。",
   "sources": [
     [
       "ETH 图书馆图片档案 · Hans Gerber，妇女选举权活动",
@@ -44,5 +44,12 @@
   ],
   "reference": "images/ch-zurich-1970-suffrage-patterned-dress-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Hans Gerber，Comet Photo AG / ETH-Bibliothek，Com L19-0681-0003-0001，CC BY-SA 4.0。全图未裁切，缩放转为 WebP。 https://creativecommons.org/licenses/by-sa/4.0/"
+  "caption": "Hans Gerber，Comet Photo AG / ETH-Bibliothek，Com L19-0681-0003-0001，CC BY-SA 4.0。全图未裁切，缩放转为 WebP。 https://creativecommons.org/licenses/by-sa/4.0/",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特展示小圆领长袖与大幅有机花形纹样。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

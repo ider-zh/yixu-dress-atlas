@@ -25,12 +25,19 @@
   "material": "木、鹰羽、巨嘴鸟羽",
   "short": "环状底部固定向外展开的浅色羽束，底部局部色泽较深。",
   "background": "史密森尼登记此头冠为 Alpheus Hyatt Verrill 1925 年田野采集物。",
-  "caveat": "以采集年索引。确切制作年、穿者和佩戴场合未录，只重建馆藏形态。",
+  "caveat": "以采集年索引。确切制作年、穿者和佩戴场合未录，试穿图所用发式、搭配和固定位置为演示性推定。",
   "sources": [
     [
       "史密森尼美国印第安人国家博物馆 · NMAI 147948",
       "https://americanindian.si.edu/collections-search/object/NMAI_147948"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示浅色羽束从头部的窄环底部展开，保留局部深色与黄色构件的对比。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

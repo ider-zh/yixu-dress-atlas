@@ -26,7 +26,7 @@
   "material": "照片留有明暗和褶裥，纤维与衣色未详",
   "short": "居中坐姿女子以层叠头巾框出面部，深色上衣通向膝部垂布。",
   "background": "同组立者展示不同男装，居中女子有独立头肩轮廓。",
-  "caveat": "主图以单个匿名衣模照呈现。灰阶沿用原影像；作品是展览摆拍；此数字版左右方向与有编号的版本相反。",
+  "caveat": "以展览摆拍中居中人物的可见衣层为依据，衣色、后身与精确面料未知。此数字版左右方向与有编号的版本相反。",
   "sources": [
     [
       "美国国会图书馆 · 奥斯曼服饰图版 XXIII",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/ba-sarajevo-1873-woman-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Pascal Sébah · 公共领域 · 缩放、转码"
+  "caption": "Pascal Sébah · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特穿着叠层头巾、深色上衣与膝前垂布。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

@@ -27,12 +27,19 @@
   "material": "粉色与蓝色织物、金色垂饰，具体成分未载",
   "short": "中央新娘高头饰包覆粉色和亮蓝织物，额前多排金色垂片。胸口叠戴金色饰件，外露粉色衣袖。",
   "background": "Souad Anane Lesina 上传的有日期照片以 Jeloua 为图题，记录这一次婚礼仪式的环节。",
-  "caveat": "只复原照片所见的中央穿者头部与上身。金属成分、下装和佩戴顺序无图示依据。",
+  "caveat": "史料照片只支持中央新娘的高头饰与上身叠饰。金属成分、下装和佩戴顺序未获证实。",
   "sources": [
     [
       "Souad Anane Lesina · Cérémonie jeloua Djerba",
       "https://commons.wikimedia.org/wiki/File:Ceremonie_jeloua_Djerba.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "用虚构成年模特与新的朝向展示粉蓝高头饰、额前金色垂片、胸饰及粉袖。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

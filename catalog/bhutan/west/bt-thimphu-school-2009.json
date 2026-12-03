@@ -25,7 +25,7 @@
   "material": "蓝上衣与深色内层；纤维未详",
   "short": "画面前景右侧儿童穿鲜蓝长袖衣，襟缘由胸口斜向一侧，靠近领口见深蓝衣层。",
   "background": "LAI Ryanne 的照片记录同组多位儿童的上衣配色。",
-  "caveat": "所取人物只见上身，主图不延伸至下装。具体年龄和校服规范未录。",
+  "caveat": "原照用于核对前景右侧儿童的上衣层次。具体年龄、校服规范以及下装与鞋履未录。",
   "sources": [
     [
       "LAI Ryanne 摄 · 廷布卡旺学生照",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/bt-thimphu-school-2009-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "LAI Ryanne 摄，CC BY 2.0。参考图缩放转 WebP；主图重绘前景右侧儿童的蓝上衣。"
+  "caption": "LAI Ryanne 摄，CC BY 2.0。参考图缩放转 WebP；主图重绘前景右侧儿童的蓝上衣。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成不丹儿童模特试穿亮蓝长袖斜襟衣，展现靠近领口的深蓝内层。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

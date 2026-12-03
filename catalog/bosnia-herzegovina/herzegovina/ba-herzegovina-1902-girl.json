@@ -26,12 +26,19 @@
   "material": "馆藏说明为小毡帽（fezić）；其他面料未详",
   "short": "坐姿女孩帽形较小，衣襟与袖部层次可辨。",
   "background": "Topič 为国立博物馆拍摄的组像中，成人有城镇、乡村两种搭配；只取坐姿女孩。",
-  "caveat": "主图根据档案可见部分示形，无从确认衣色或后身。",
+  "caveat": "以档案可见帽形及上身层次为依据。试穿图的颜色、织物、下层和未见结构属推定。",
   "sources": [
     [
       "波黑国家博物馆／格拉茨大学 · IV 469",
       "https://gams.uni-graz.at/o:vase.2356"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立儿童模特展示小帽与所见衣襟和袖层。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

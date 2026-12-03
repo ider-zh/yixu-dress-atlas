@@ -42,5 +42,12 @@
   ],
   "reference": "images/la-plain-of-jars-bangle-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "O’Reilly 等，第 1 号遗址发掘报告（2023）图 11C，CC BY 4.0。裁出手镯和比例尺，转为 WebP。"
+  "caption": "O’Reilly 等，第 1 号遗址发掘报告（2023）图 11C，CC BY 4.0。裁出手镯和比例尺，转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成模特试戴有明显缺口、钝端与腐蚀斑的宽平金属手镯。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

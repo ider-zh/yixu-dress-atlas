@@ -41,5 +41,12 @@
       "https://restauraremnir.ro/laboratoare-mnir/laboratorul-de-restaurare-pictura/portret-de-sfant-cu-aureola-in-relief/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特演示饰金色圆盘的黑帽、金黄色圆扣与红色横襻衣。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

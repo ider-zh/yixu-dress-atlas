@@ -25,7 +25,7 @@
   "material": "彩照所见蓝色织物、红色织带或饰边",
   "short": "前景右侧儿童着蓝上衣，红边修饰衣襟和胸袋一带，下身见较深短裤。",
   "background": "SuSanA Secretariat 摄。影像记录布达兰吉学校的儿童穿着，光线下可对照不同学生的日常衣装。",
-  "caveat": "复原仅选右前儿童。原照未记姓名、校服制度以及面料成分，细暗处保留为不确定。",
+  "caveat": "服装结构取前景右侧儿童的蓝色上衣、红边、胸袋和深色短裤。鞋履及剪裁细部为演示推定，模特与姿势独立生成。",
   "sources": [
     [
       "SuSanA Secretariat · Children at Budalangi school",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/ke-budalangi-school-child-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "SuSanA Secretariat，2009，CC BY 2.0。原图构图等比转为 WebP。"
+  "caption": "SuSanA Secretariat，2009，CC BY 2.0。原图构图等比转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "以虚构学童的双脚站姿演示蓝色短袖衬衣、红边胸袋及深色膝上短裤。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

@@ -25,7 +25,7 @@
   "material": "织入图案的细棉平纹 muslin",
   "short": "浅底有密集细条，端部加宽成暖金色织带，与主体明度形成对比。",
   "background": "这件纱丽长度织物用织入纹样处理边缘。馆方将同组藏品与达卡贾姆达尼纺织传统联系起来。",
-  "caveat": "主图按实物局部重建。馆方断代宽泛，原穿着者、织坊与披法未详。",
+  "caveat": "馆方断代宽泛，原穿着者、织坊与披法未详。试穿示意参照馆藏织物的端纹和色调，围裹方式与内搭为推定。",
   "sources": [
     [
       "大都会艺术博物馆 · 纱丽长度织物，2019.452.2",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/bd-dhaka-jamdani-gold-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "The Metropolitan Museum of Art，2019.452.2，Open Access CC0。馆藏照片缩放转 WebP。"
+  "caption": "The Metropolitan Museum of Art，2019.452.2，Open Access CC0。馆藏照片缩放转 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成达卡成年模特，以纱丽式围裹展示浅底密集平行细条与单道宽金色端带。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

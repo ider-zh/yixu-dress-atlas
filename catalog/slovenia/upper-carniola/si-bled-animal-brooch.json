@@ -25,12 +25,19 @@
   "material": "青铜、珐琅",
   "short": "圆沿有一圈细纹，中央图形可辨四足动物，珐琅表面残缺。",
   "background": "馆藏图像保存另一种圆扣面构成，可和本地早期镀金铜扣并列。",
-  "caveat": "只示现存饰件，以不完整的色面表现。动物种类、配套衣物与主人未录。",
+  "caveat": "按馆藏 S 174 的直径和器面形态演示固定披衣。动物种类、珐琅原色、佩戴位置及配套衣物未录。",
   "sources": [
     [
       "斯洛文尼亚国家博物馆 · S 174",
       "https://www.nms.si/si/zbirke/digitalne-zbirke/arheologija/srednji-vek/12323-okrasne-zaponke"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立模特以约三厘米的圆形动物纹胸针压合披衣，保留细纹圆缘和暗绿珐琅。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

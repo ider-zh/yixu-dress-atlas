@@ -26,12 +26,19 @@
   "material": "单色照片所见织物，纤维与原色未详",
   "short": "女孩的格纹罩布覆过头顶、垂在两肩外侧，近边缘有数道不同宽窄的横条与短穗。",
   "background": "Roger-Viollet 的照片由 Granger 编目，图注标为 1965 年 2 月。人物面对一侧，内层衣装只露出很小区域。",
-  "caveat": "图注称人物为女孩，未载实际年龄。复原专注头肩的覆布，格纹色泽、内衣厚度和固定方式为推定。",
+  "caveat": "档案照片图注称穿者为女孩，确切年龄未载。格纹、横条和罩披方式可见，配色、下装材料与具体固定仍属演示推定。",
   "sources": [
     [
       "Roger-Viollet／Granger · Young Tunisian girl of the south，0876050",
       "https://www.granger.com/0876050-young-tunisian-girl-of-the-south-between-medenine-and-gabes-image.html"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构青少年模特的独立姿势演示格纹罩布在头肩的垂落及条纹穗边。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

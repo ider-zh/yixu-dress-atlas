@@ -2,7 +2,10 @@
   "id": "co-la-guajira-1989-wayuu-orange-manta",
   "title": "1989 年拉瓜希拉瓦尤女性的橙色曼塔裙",
   "date": 1989,
-  "yearRange": [1989, 1989],
+  "yearRange": [
+    1989,
+    1989
+  ],
   "when": "1989 年（档案照片）",
   "era": "近现代",
   "country": "哥伦比亚",
@@ -11,15 +14,33 @@
   "colombiaRegion": "加勒比地区",
   "indexPlace": "哥伦比亚 · 拉瓜希拉省",
   "place": "今拉瓜希拉省，一所瓦尤住宅入口（照片场景）。",
-  "group": ["女性", "青年"],
+  "group": [
+    "女性",
+    "青年"
+  ],
   "evidenceType": "彩色档案照片 · Brian Moser，DD0009，Wayuu_040",
   "evidence": true,
-  "tags": ["瓦尤", "曼塔裙", "头巾", "日常装"],
+  "tags": [
+    "瓦尤",
+    "曼塔裙",
+    "头巾",
+    "日常装"
+  ],
   "short": "画面左侧的瓦尤女性穿宽松曳地的橙色曼塔（manta），袖口宽，橙色印花头巾贴头包裹，裙下露出一只蓝绿色凉鞋。",
   "background": "布赖恩·莫泽赴拉瓜希拉走访时摄下这张带有门框的全身照。档案还列出瓦尤语中头巾与凉鞋的名称 equiyaala 和 co’usé。画面右侧另一人穿绿色曼塔，两件裙装的颜色明显不同。",
   "caveat": "原照只见左侧人物的部分侧身与一只凉鞋。复原据可见长度和垂坠补出正面与双鞋。衣料纤维、衣背结构及确切年龄未详。",
   "sources": [
-    ["哥伦比亚共和国银行虚拟图书馆 ·《走进屋内的瓦尤女性》", "https://cdm17054.contentdm.oclc.org/digital/collection/p17054coll35/id/187"]
+    [
+      "哥伦比亚共和国银行虚拟图书馆 ·《走进屋内的瓦尤女性》",
+      "https://cdm17054.contentdm.oclc.org/digital/collection/p17054coll35/id/187"
+    ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特正面试穿橙色曳地曼塔、贴头花布巾与蓝绿色凉鞋。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

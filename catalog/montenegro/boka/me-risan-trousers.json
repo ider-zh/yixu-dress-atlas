@@ -26,12 +26,19 @@
   "material": "深蓝羊毛",
   "short": "裤身上部较宽，下腿渐收，裤面颜色深。",
   "background": "馆藏 17416，里桑湾岸男子装束的一件。",
-  "caveat": "馆方给出相对宽的年代，按 19 世纪中叶归档；裤子单件无法推出外衣或鞋的颜色。",
+  "caveat": "馆方将该裤定于 19 世纪中叶。主图另用独立成人演示深蓝羊毛裤宽胯、收至膝下的穿着关系，主图的饰线有简化，衬衣、背心、袜靴与束法为推定。",
   "sources": [
     [
       "贝尔格莱德民族志博物馆 · 黑山服饰馆藏",
       "https://etnografskimuzej.rs/en/zbirka/folk-costumes-from-montenegro/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人试穿深蓝膝下 čakšire，展示聚褶宽胯、收口与饰线。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

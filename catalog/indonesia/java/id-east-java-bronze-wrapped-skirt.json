@@ -25,7 +25,7 @@
   ],
   "short": "腰线上有细边，整幅直身下裳密布浅刻的小型纹样，下摆接近脚踝。",
   "background": "大都会艺术博物馆将该立姿女性铜像归为东爪哇时期。",
-  "caveat": "复原限于腰部以下，纹样用来提示刻纹尺度，面料、颜色和实际固定方式未详。",
+  "caveat": "主图按雕像腰部以下的刻纹和轮廓演示围裳。纹样仅提示刻纹尺度，面料、颜色、固定方式和相配上衣未详。",
   "sources": [
     [
       "大都会艺术博物馆 · 东爪哇女性立像 1987.142.192",
@@ -34,5 +34,12 @@
   ],
   "reference": "images/id-east-java-bronze-wrapped-skirt-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "东爪哇女性立像 1987.142.192，大都会艺术博物馆 Open Access（CC0）。图像已缩放并转为 WebP。"
+  "caption": "东爪哇女性立像 1987.142.192，大都会艺术博物馆 Open Access（CC0）。图像已缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成东爪哇成年模特试穿带细腰边、小型纹样与近脚踝下摆的直身围裳。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

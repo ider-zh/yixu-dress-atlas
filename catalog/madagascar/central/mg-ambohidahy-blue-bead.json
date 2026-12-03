@@ -25,7 +25,7 @@
   ],
   "short": "不规则的短管呈蓝色，近端有棕色风化痕，端孔和略隆起的曲面构成绳线穿过的形态。",
   "background": "圣稻考古项目在若干探方中共发现四颗珠，分有蓝色拉制玻璃和黄色绕制玻璃。项目把遗址活动与 15 世纪高地聚落及印度洋交流联系起来。",
-  "caveat": "15 世纪指遗址活动背景，珠粒本身未直接测年。示意一颗珠穿线，原来是衣饰、串坠或其他用途未确定。",
+  "caveat": "15 世纪指遗址活动背景，珠粒未经直接测年。主图按考古照片中的毫米刻度用现代复制件示范短管穿绳，未知原来是衣饰、颈饰还是其他用品。",
   "sources": [
     [
       "圣稻考古项目 · 安布希达希进口物料与蓝色玻璃珠",
@@ -36,5 +36,12 @@
       "https://sacredriceproject.org/early-15th-century-legumes-from-ambohidahy/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，写实现代复制件试穿演示",
+    "promptSummary": "虚构模特佩戴毫米级蓝玻璃短管复制件，演示细绳贯穿短管与一端的风化缺口。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

@@ -26,7 +26,7 @@
   "material": "红头巾、无袖花纹衣与浅下层；纤维未详",
   "short": "原照左侧坐者用红布包住头发，露出无袖上层，浅色裙部有浅深纹理。",
   "background": "布兰奇将照片编入阿瓦瓜拉尼社区档案，色片保留 1970 年代日常着装色面。",
-  "caveat": "复原保留坐姿，省略同框儿童。照片中的姿势遮挡部分衣形。",
+  "caveat": "现场照片中的坐姿遮挡部分衣形。站立试穿图只依据可见色面及衣层，裙部剪裁与系法为演示推定。",
   "sources": [
     [
       "José María Blanch · 《原住民社群》，图片 34347",
@@ -37,5 +37,12 @@
       "https://www.ine.gov.py/Publicaciones/Biblioteca/Web%20Atlas%20Indigena/2%20Plantilla%20Ava%20Guarani%204.pdf#page=11"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示红头布、无袖深浅斑纹上层与浅色腰下围布。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -26,7 +26,7 @@
   "material": "浅头巾、深色外层、垂列亮饰；饰片材质未详",
   "short": "深衣在腰侧可见斜排小圆片；浅头巾沿脸侧下垂。",
   "background": "民族志摄影描述的是调查时期所见穿着，适合与同年代其他地区外层衣物比较。",
-  "caveat": "亮片外形近圆，未测材质与用途。主图采用灰阶，裙摆和鞋无完整记录。",
+  "caveat": "亮片只按原照片概括其排列和圆形，材质与用途未确认。试穿图的衣色、裙摆和鞋履属推定。",
   "sources": [
     [
       "图像档案 · Marija Makarovič／SEM F0000020626",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/si-hudinja-coins-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Marija Makarovič／SEM F0000020626 · 公共领域 · 缩放、转码"
+  "caption": "Marija Makarovič／SEM F0000020626 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特试穿头巾和深色衣层，展示腰侧斜列小圆片。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

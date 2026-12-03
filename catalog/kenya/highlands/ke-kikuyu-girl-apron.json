@@ -27,7 +27,7 @@
   "material": "皮革",
   "short": "红棕软皮摊开近四边形，侧缘不完全对称，表面浅线可见皮革接缝。",
   "background": "霍尼曼博物馆 1981.446。社区研究者 Diana Chausiku Mwangi 将这类围裙放在女孩迈入成人阶段的习俗中理解。",
-  "caveat": "1981 年记录的是馆藏编号所用年份，实物制作年、具体穿者和缝线位置不能由图版完全复原。",
+  "caveat": "1981 年为馆藏编号所用年份。演示按实物保留红棕软皮、不对称轮廓与可见接缝，系挂方式与内搭为推定。",
   "sources": [
     [
       "霍尼曼博物馆 · Kikuyu female’s skirt，1981.446",
@@ -38,5 +38,11 @@
       "https://www.horniman.ac.uk/story/threads-of-becoming-a-kikuyu-girls-apron/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构模特演示红棕软皮围裙实际系于腰间，展示略不对称的围裙片及皮革接缝。"
+  }
 }

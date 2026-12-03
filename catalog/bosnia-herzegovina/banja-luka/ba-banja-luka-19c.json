@@ -26,7 +26,7 @@
   "material": "展陈织物；纤维未核验",
   "short": "由左起第二具衣模可见长袖与胸前层次，裙部垂至近地面。",
   "background": "展牌将此衣模标为巴尼亚卢卡 19 世纪中叶女装。",
-  "caveat": "主图展示衣模前身可见的配套；现代展陈拍摄时间为 2017 年。",
+  "caveat": "试穿依据展陈衣模前身可见的配套，花纹和未见细节属推定；现代展陈拍摄时间为 2017 年。",
   "sources": [
     [
       "图像档案 · Sdjurovic",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ba-banja-luka-19c-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Sdjurovic · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Sdjurovic · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "由独立模特试穿现代展陈左起第二套19世纪服饰，展示白色长袖、黑色胸前叠层和长垂裙摆。配饰、纹样和未见细节属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

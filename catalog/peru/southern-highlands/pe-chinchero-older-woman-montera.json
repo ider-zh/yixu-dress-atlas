@@ -26,7 +26,7 @@
   ],
   "short": "坐姿长者戴宽而扁的深色圆帽，红色围帽带有浅点装饰。肩上是鲜红的包布，与深色长裙并置。",
   "background": "照片提供钦切罗一位老年妇女的具体着装个案。当地纺织传统由库斯科传统纺织中心的资料补充。",
-  "caveat": "复原用同一侧坐姿展示。帽上的具体纹样和背面、肩巾织料及裙背结构未详。",
+  "caveat": "帽上的具体纹样和背面、肩巾织料及裙背结构未详，试穿图只演示可见结构及近似配色。",
   "sources": [
     [
       "Jmillan325 · 钦切罗妇女档案照片",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/pe-chinchero-older-woman-montera-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "钦切罗妇女，Jmillan325 摄，CC BY-SA 4.0。原图缩放并转为 WebP。"
+  "caption": "钦切罗妇女，Jmillan325 摄，CC BY-SA 4.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成长者模特站立试穿扁圆红边帽、红色肩布和深色长裙，保留史料所见的层次。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

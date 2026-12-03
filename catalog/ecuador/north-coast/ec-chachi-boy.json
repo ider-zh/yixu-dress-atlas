@@ -43,5 +43,12 @@
   ],
   "reference": "images/ec-chachi-boy-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "S. A. Barrett／史密森学会图书馆 · 图版 XXXI · 美国无版权 · 裁切、转码"
+  "caption": "S. A. Barrett／史密森学会图书馆 · 图版 XXXI · 美国无版权 · 裁切、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特试穿带浅色环纹的深衣、多股胸前串饰和浅色腕层。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

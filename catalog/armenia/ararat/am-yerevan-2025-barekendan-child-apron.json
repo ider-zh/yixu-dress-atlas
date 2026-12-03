@@ -27,7 +27,7 @@
   ],
   "short": "画面左侧的儿童以浅色针织披巾包住头肩，前额围窄纹样带；深色绗缝冬衣外叠一片红、米白、深绿几何纹围饰。",
   "background": "巴雷肯丹是与亚美尼亚教会复活节历相联的节俗，常有舞蹈、游戏与装扮。照片记录节日配件叠穿于近年款冬季便装外的搭配。",
-  "caveat": "复原只取最左边头部有浅色披巾、身前覆织纹围饰的儿童，限于照片可见的膝上区域。人物性别、年龄、纹样名称与材料未见准确记录。",
+  "caveat": "照片可见披巾、额带、绗缝冬衣和织纹围饰。主图采用独立儿童模特，外套下部、鞋靴、纹样细部和原穿着者实龄均未获确认。",
   "sources": [
     [
       "Sergeyhai · 埃里温巴雷肯丹节儿童照片",
@@ -45,5 +45,12 @@
   "evidence": true,
   "reference": "images/am-yerevan-2025-barekendan-child-apron-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Children celebrating Barekendan festival in Yerevan 2.jpg，Sergeyhai 摄；Wikimedia Commons，CC BY-SA 4.0。保留完整画幅，缩放并转为同许可的 WebP。"
+  "caption": "Children celebrating Barekendan festival in Yerevan 2.jpg，Sergeyhai 摄；Wikimedia Commons，CC BY-SA 4.0。保留完整画幅，缩放并转为同许可的 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立儿童采用新站姿，穿浅针织头披和窄额带，深绗缝外衣前加红米绿几何围饰。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

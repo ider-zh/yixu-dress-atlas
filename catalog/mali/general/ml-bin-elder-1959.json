@@ -26,7 +26,7 @@
   ],
   "short": "后排长者头戴贴头浅帽，肩上的浅调布宽展，深开领沿边向胸前聚褶，领下露出颜色较深的一层。",
   "background": "史密森尼 Eliot Elisofon 摄影档案 EENG-XII-1, 32 明确将坐在后方的人题为长者。卡片据摄影师记录注明 1959 年 10 月。",
-  "caveat": "复原只取后方长者的头肩。档案未记录年龄数值、袖缝结构与领内的布料构造。",
+  "caveat": "档案只支持后方长者的帽、宽衣肩部及深开领。年龄数值、袖缝与领内构造未记录。",
   "sources": [
     [
       "史密森尼 · Child and old man, Bin village，EENG-XII-1, 32",
@@ -37,5 +37,12 @@
       "https://africa.si.edu/archives/object/sova-eepa-1973-001-ref32766"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构年长模特的独立站姿展示贴头浅帽、深开领、宽衣肩及深色内层。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

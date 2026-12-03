@@ -26,7 +26,7 @@
   "material": "旧照灰阶，布料未详",
   "short": "队列有浅衣和较暗的腰腿层，少量较深外层在并列人物中可辨。",
   "background": "学校合影有 1957/58 学年标注。学龄群像中的个别人岁数不明。",
-  "caveat": "主图是低清图中可读衣形示意；饰纹、染色和未见鞋款未复原。",
+  "caveat": "原照年代依档案说明，人物身份、颜色与具体制衣细节未由合影确定。主图用独立模特示范图中可辨明暗衣层，腰带、鞋履和纤维为推定。",
   "sources": [
     [
       "图像档案 · 摄影者未署名／Stojan Risteski 所著地方资料",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/mk-velgoshti-school-dance-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "摄影者未署名／Stojan Risteski 所著地方资料 · 公共领域 · 缩放、转码"
+  "caption": "摄影者未署名／Stojan Risteski 所著地方资料 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构资料独立生成写实模特",
+    "promptSummary": "独立青少年模特分别展示浅色主体衣层、对比腰束和较深腿层。",
+    "reason": "已替换为独立模特试穿图，待独立人工对照史料复核。"
+  }
 }

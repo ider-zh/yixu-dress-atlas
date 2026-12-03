@@ -25,12 +25,19 @@
   "material": "刻纹载体为石质葬瓮；衣料未知",
   "short": "葬礼队列的一类人物上身较收，裙轮廓外张，留少量纵向线纹。",
   "background": "Wilkes 将刻纹与乌纳河谷亚波德人的墓葬图像同读，并讨论葬瓮后期使用。",
-  "caveat": "刻线有不同读法。主图以中性色示轮廓，无从判断织物、身份和具体穿法。",
+  "caveat": "图 23 的刻线有不同读法。试穿图只演示一种轮廓读法，腰部穿法、材质、色彩、袖形和鞋履均为推定。",
   "sources": [
     [
       "John J. Wilkes · The Illyrians 图 23",
       "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Adriatic/Illyrians-Wilkes1996.pdf#page=219"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据原刊结构说明独立构图",
+    "promptSummary": "依据 Wilkes 图 23 下幅身形和纵纹，由独立合成模特展示较收的上身、微外张的裙线及纵向褶线。",
+    "reason": "等待另一位审查者按原刊图文逐图复核。"
+  }
 }

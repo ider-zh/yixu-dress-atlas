@@ -25,12 +25,18 @@
   ],
   "short": "近方形深调围布上，从一边到另一边交替排列浅色小十字与折线块，四周以数列纤细重复纹围边。",
   "background": "史密森尼国家非洲艺术博物馆藏 2012-9-1。作品由科洛卡尼的 Nakunte Diarra 创作，馆方把它放在贝莱杜古泥染传统中讨论。",
-  "caveat": "图录复原显示其作为围布上身时的尺寸关系，具体穿用者、年龄与场合未有记录。",
+  "caveat": "模特穿着只是演示织物和人体的尺度；腰间围法、搭配及实际穿用者均未见记录。",
   "sources": [
     [
       "史密森尼国家非洲艺术博物馆 · Cloth，2012-9-1",
       "https://africa.si.edu/collection/object/nmafa_2012-9-1"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "用虚构成年模特展示泥染织物围腰后的穿着关系，以及十字、折线与重复窄纹边带。"
+  }
 }

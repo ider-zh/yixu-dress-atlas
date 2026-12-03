@@ -26,7 +26,7 @@
   "material": "画中衣料、金色装饰、饰带，实际纤维未详",
   "short": "画中浅色宽袖在肘侧收束，深边的金色胸衣下接橙红裙装，肩前饰有花状装饰。",
   "background": "斯洛伐克国家美术馆著录画中人为 Johanna Zuzana Horvath-Stansithová，画家为 Ján Gottlieb Kramer。",
-  "caveat": "地点指家族及肖像收藏关联，人物居住和画作制作的具体地点未推定。颜色依据画面。",
+  "caveat": "地点指家族及肖像收藏关联，人物居住和画作制作的具体地点未推定。颜色依据画面，完整裙形、组织纹样和下装结构为推定。",
   "sources": [
     [
       "斯洛伐克国家美术馆 · O 4850",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/sk-johanna-1750-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Ján Gottlieb Kramer《Johanna Zuzana Horvath-Stansithová》，斯洛伐克国家美术馆 O 4850。公有领域，全图缩放转 WebP。"
+  "caption": "Ján Gottlieb Kramer《Johanna Zuzana Horvath-Stansithová》，斯洛伐克国家美术馆 O 4850。公有领域，全图缩放转 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿浅色宽袖、肘侧束带、深边金色胸衣、花饰和橙红裙。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

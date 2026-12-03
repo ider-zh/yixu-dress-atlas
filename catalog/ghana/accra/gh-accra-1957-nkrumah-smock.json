@@ -27,7 +27,7 @@
   "material": "照片所见条纹织物与衬衣，纤维未详",
   "short": "演说影像中的夸梅·恩克鲁玛外穿宽袖条纹罩衫，内搭浅色衬衣，可看到衬领与袖口，头戴浅色低帽。",
   "background": "独立庆典在 1957 年 3 月 5 至 6 日夜间举行。研究将演说中采用的北部风格罩衫与其他场合所用的肯特大披布区分记录。",
-  "caveat": "按庆典影像重建领口、条纹和层叠穿法，衣料手感和光照下的原色属于推定。",
+  "caveat": "庆典影像记录条纹罩衫、浅色衬衣与贴头帽。主图使用独立模特与新的坐姿，颜色和搭配细节属演示推定。",
   "sources": [
     [
       "联合国教科文组织 · 《非洲通史》第八卷，图版 5.3",
@@ -38,5 +38,12 @@
       "https://ir.knust.edu.gh/server/api/core/bitstreams/c5f8fbe2-ef22-47a5-9cc6-ae7f40d21c56/content#page=147"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "以虚构成年模特展示宽松条纹罩衫、浅色衬领和袖口及浅色低帽。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

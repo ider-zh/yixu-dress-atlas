@@ -28,7 +28,7 @@
   ],
   "short": "前排自左起第三位完整入镜的坐姿妇女穿炭灰色暗纹开衫和灰绿色裙，脚穿低口深色便鞋。",
   "background": "阿雷尼村的这组集体照片记录了长者的个人搭配。一些同坐者穿深色背心或包头巾，所选这一人以开衫和素色裙为主。",
-  "caveat": "复原取白发、双手交叠在裙上、左侧紧邻黑背心妇女的穿者。针织纹样近似重绘，原照受日光与成像影响。",
+  "caveat": "照片取前排相应白发坐姿穿着者。主图采用独立站姿模特，针织纹样细部及色调受档案光照影响，均为近似。",
   "sources": [
     [
       "Narek75 · 阿雷尼村长者合照",
@@ -42,5 +42,12 @@
   "evidence": true,
   "reference": "images/am-areni-2009-elder-knit-cardigan-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Old Women from Areni village.jpg，Narek75 摄；Wikimedia Commons，CC BY-SA 4.0。保留完整画幅，缩放并转为同许可的 WebP。"
+  "caption": "Old Women from Areni village.jpg，Narek75 摄；Wikimedia Commons，CC BY-SA 4.0。保留完整画幅，缩放并转为同许可的 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立年长模特试穿炭灰暗纹开衫、灰绿色裙及深低口便鞋。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

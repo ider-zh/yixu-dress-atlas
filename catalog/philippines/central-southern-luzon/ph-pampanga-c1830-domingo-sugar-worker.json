@@ -30,7 +30,7 @@
   ],
   "short": "男子赤足，白头巾绕额系结。蓝色开领上衣卷袖，单边肩头搭一条红蓝格布，下穿深蓝宽裤，裤脚有一道很细的红线。",
   "background": "图页属于达米安·多明戈受委托绘制的菲律宾服饰图册。原题中的 azucarero 指制糖者。画中的木桶是职业标识。",
-  "caveat": "颜色按水彩复原。肩布用途、袖口具体卷法、裤腰和后片结构未详，图中省略烟斗。",
+  "caveat": "颜色按水彩转译。肩布用途、具体披搭方向、袖口卷法、裤腰与背面结构未详。主图以独立站姿演示衣物层次。",
   "sources": [
     [
       "纽伯里图书馆／CARLI · 《马尼拉服饰图册》第 39 页，71003",
@@ -47,5 +47,12 @@
   ],
   "reference": "images/ph-pampanga-c1830-domingo-sugar-worker-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "达米安·多明戈风俗水彩，纽伯里图书馆 Edward E. Ayer 收藏，CARLI 71003。图册馆方权利状态为美国无版权；保留整页，缩放转为 WebP。"
+  "caption": "达米安·多明戈风俗水彩，纽伯里图书馆 Edward E. Ayer 收藏，CARLI 71003。图册馆方权利状态为美国无版权；保留整页，缩放转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特以直立站姿试穿白头巾、蓝色卷袖开领衫、单肩红蓝格布与裤脚红细边的深蓝宽裤。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

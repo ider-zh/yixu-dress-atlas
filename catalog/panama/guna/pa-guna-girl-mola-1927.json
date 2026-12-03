@@ -39,5 +39,12 @@
   ],
   "reference": "images/pa-guna-girl-mola-1927-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "瑞典世界文化博物馆 SMVK 004439，公有领域，原图缩放转 WebP。"
+  "caption": "瑞典世界文化博物馆 SMVK 004439，公有领域，原图缩放转 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成古纳儿童模特以不同面貌和站姿试穿深浅几何莫拉拼纹上衣与深色围裹下装。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

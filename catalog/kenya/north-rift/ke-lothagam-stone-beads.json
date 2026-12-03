@@ -25,7 +25,7 @@
   "material": "石材",
   "short": "墓地出土饰件包括蓝绿、浅褐及红褐的孔珠、小坠，轮廓可见扁圆、管状和不规则形。",
   "background": "Hildebrand 等在 2018 年发表墓地发掘。图 3F 并排展示石珠、坠与耳饰，表 1 给出墓地整体的使用区间。",
-  "caveat": "地层日期用于总体归组，个别珠坠未分别测年。平铺器物复原示意色泽与形态，出土组合、穿戴位置和个体身份未详。",
+  "caveat": "地层日期为墓地总体区间。发掘报告记录部分石珠见于颈、髋或踝周围；主图仅示范颈部串戴一种可能位置，配珠、顺序、系绳和模特均为演示推定。",
   "sources": [
     [
       "Hildebrand 等 · PNAS，图 3F 与表 1",
@@ -36,5 +36,11 @@
       "https://pure.mpg.de/rest/items/item_2634576_6/component/file_2634600/content#page=5"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "用虚构成年模特示范以细绳将少量穿孔矿石珠佩于颈部，取图 3F 所见小型蓝绿、红褐与浅褐珠的形态。"
+  }
 }

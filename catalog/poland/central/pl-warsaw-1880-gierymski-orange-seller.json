@@ -29,7 +29,7 @@
   ],
   "short": "年长的卖橙妇人用红褐色布料包住头发，红褐相间的披肩从肩部交叠到前胸，露出深蓝灰长袖。两只编篮挎在臂上，双手捏住一块浅布。",
   "background": "亚历山大·吉耶雷姆斯基（Aleksander Gierymski）在华沙生活期间描绘过当地市井人物。华沙国家博物馆所藏这件作品的波兰文原题是《卖橙子的犹太女人》（Żydówka z pomarańczami）。",
-  "caveat": "年龄为画中外貌所示，具体姓名和岁数未详。颜色与围裹关系以画作为据，织法和纤维为推定。画面未及小腿和鞋，复原也只展示画中可见的范围。",
+  "caveat": "年龄以画中外貌归类，姓名和实龄未详。肩披颜色和围裹参考原画，纤维、织法、裙长与鞋履为试穿示意。",
   "sources": [
     [
       "华沙国家博物馆 · 数字馆藏 MP 5526",
@@ -46,5 +46,12 @@
   ],
   "reference": "images/pl-warsaw-1880-gierymski-orange-seller-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "亚历山大·吉耶雷姆斯基《卖橙子的犹太女人》，华沙国家博物馆 MP 5526。图像来自 Google Art Project，经维基共享资源标注为公有领域，整图等比转换为 WebP，未裁切。"
+  "caption": "亚历山大·吉耶雷姆斯基《卖橙子的犹太女人》，华沙国家博物馆 MP 5526。图像来自 Google Art Project，经维基共享资源标注为公有领域，整图等比转换为 WebP，未裁切。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成年长模特展示红褐包头布、交叠披肩及深蓝灰色长袖。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

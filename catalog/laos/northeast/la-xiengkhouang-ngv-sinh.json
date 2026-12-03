@@ -25,12 +25,19 @@
   ],
   "short": "深底反复排布细菱纹，过渡到更亮的曲折饰带，之后接入连片的红色裙脚。",
   "background": "维多利亚国立美术馆藏 2006.277，泰老（Tai Lao）女裙。馆方将裙身的做法称为 mat mi，即在织造前对纬纱分段扎染。",
-  "caveat": "复原表现筒裙穿在腰腿时的比例；腰口折入方式、搭配的上衣、穿用者及场合未详。",
+  "caveat": "复原示范筒裙的穿着比例。腰口折入方式及相配上衣为演示性推定，原穿用者及场合未详。",
   "sources": [
     [
       "维多利亚国立美术馆 · Woman’s skirt（Sin），2006.277",
       "https://www.ngv.vic.gov.au/explore/collection/work/80035/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成老挝模特试穿深底小菱纹辛裙，展示亮色曲折过渡纹带及完整红色裙脚。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

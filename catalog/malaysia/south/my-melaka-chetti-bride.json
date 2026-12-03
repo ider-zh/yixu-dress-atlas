@@ -27,12 +27,19 @@
   ],
   "short": "右侧新娘头上可见装饰，下配层叠首饰，长纱丽以深浅相异的边饰在身前折叠。",
   "background": "新加坡印度文化馆《Chetti Melaka》展览手册刊载家庭保存的婚照，用于说明当地 Chetti 社群的婚礼。",
-  "caveat": "复原取照片右侧新娘，并保留单色衣装的层次。纱丽原色、冠饰材料及细部系结方式未详。",
+  "caveat": "服饰据图册右侧新娘可见衣层。纱丽原色、冠饰材料、系结方法和鞋履为推定。",
   "sources": [
     [
       "新加坡国家文物局印度文化馆 · 《Chetti Melaka》婚照，PDF 第 5 页",
       "https://www.roots.gov.sg/-/media/Roots/chetti-melaka/pdf-content/ihc_chettimelaka_brochure_fa_english_20180831.pdf#page=5"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特示范披肩层次、前部细褶以及织边对比明显的长纱丽，搭配分层项饰和小头饰。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

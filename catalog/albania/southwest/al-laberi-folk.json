@@ -27,7 +27,7 @@
   "material": "浅长层、带纹饰边的红围幅、浅色腿衣；纤维未详",
   "short": "就坐者膝上有大幅红布与重复浅色纹边，外侧浅长衣由细边收口，内襟为深色。",
   "background": "歌者出生于 1960 年，拍照时约 60 岁。原图呈现所选择的舞台和传承服饰。",
-  "caveat": "以照片年与服饰传统归属索引。主图保留可见的红白层次，织法与衣物制作年代未详。",
+  "caveat": "以照片年与服饰传统归属索引。主图保留可见的红白层次，纹边细节、织法与衣物制作年代未详。",
   "sources": [
     [
       "Tekste Shqip · 歌者出生与演出资料",
@@ -44,5 +44,12 @@
   ],
   "reference": "images/al-laberi-folk-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Tatjana Haskaj · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Tatjana Haskaj · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构文字说明独立构图",
+    "promptSummary": "以浅色长外衣、深色内襟、红围幅及其浅色饰边为依据，独立生成另一位年长模特的站姿。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

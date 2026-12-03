@@ -26,7 +26,7 @@
   "material": "贴头帽、图纹童裙和扣靴；纤维未详",
   "short": "前方幼女的裙上有深色菱形饰带，足上扣靴可见，头戴贴头帽。",
   "background": "同一家庭照中成年男女和幼童并列，可见世代之间尺幅、纹样与鞋履的差别。",
-  "caveat": "灰阶仅记录相对明暗。图案制作方法和年龄未录。",
+  "caveat": "黑白照片仅记录相对明暗，花纹的织造或装饰方法、原色和确切年龄未录。新主图由独立儿童试穿浅帽、菱纹裙和扣靴。",
   "sources": [
     [
       "瑞典地中海博物馆 · 米利亚家庭照 C01116",
@@ -37,5 +37,12 @@
       "https://journals.openedition.org/cchyp/pdf/1827#page=33"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立儿童以不同姿态试穿近头浅帽、深浅菱纹裙及短扣靴。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

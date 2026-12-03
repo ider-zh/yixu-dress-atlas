@@ -26,7 +26,7 @@
   "material": "银、银合金、细珠及饰石",
   "short": "细挂链与银网并排，中部由纤细金工围住红色饰石。",
   "background": "馆藏 5864 号，著录为新娘前围上的 Mangura。",
-  "caveat": "主图只示围片饰件的形态，完整围裙与绑法留待同套馆藏核对。",
+  "caveat": "馆藏将银构件归为新娘围裙饰件。主图所示的固定点、银链的松紧与其他婚服为推定。",
   "sources": [
     [
       "北马其顿共和国博物馆 · Museum With No Frontiers 馆藏图录",
@@ -37,5 +37,12 @@
       "https://museum.org.mk/page/etnologija"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构资料独立生成写实模特",
+    "promptSummary": "独立模特将银网挂链系于深色围裙，露出细银片、红饰石及中心坠。",
+    "reason": "已替换为独立模特试穿图，待独立人工对照史料复核。"
+  }
 }

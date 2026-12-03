@@ -26,12 +26,19 @@
   "material": "灰阶照片所见的浅色上衣，纤维未详",
   "short": "肖像的肩部织物与浅色背景接近，领口较宽。可辨肩缘与耳饰。",
   "background": "同一条档案记载她于 1940–1941 年及 1949–1951 年为巴拿马第一夫人，并将照片定为 1950 年。",
-  "caveat": "原件只拍得头肩，主图领缘褶纹为示意。人物身份不用于推定拍摄地。",
+  "caveat": "原件仅见头肩，领缘褶纹、具体面料及颜色均为演示性推定。人物身份不用于推定拍摄地。",
   "sources": [
     [
       "安娜·马蒂尔德·利纳雷斯肖像，1950",
       "https://commons.wikimedia.org/wiki/File:Ana_Matilde_Linares_de_Arias.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿宽领浅衫，展示肩颈褶层及小耳饰。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

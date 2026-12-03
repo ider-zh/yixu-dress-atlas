@@ -26,12 +26,19 @@
   ],
   "short": "照片里的阿莉穿浅色短外套、深色裙、袜和木鞋，头戴深色发结。外套缺一枚纽扣。",
   "background": "阿莉·范德马克在回顾其家庭战时经历时发表这张 1944 年照片。照片注释把短外套和缺纽扣与战时物资有限联系起来。",
-  "caveat": "单色影像支持轮廓和明暗。复原采用通用模特呈现衣物，配色、面料和木鞋形体的细节不能从照片准确还原。",
+  "caveat": "试穿示意依据文章附照。织物、原色、缺扣处的缝线颜色与木鞋细部未确认。",
   "sources": [
     [
       "Koninklijk Fries Genootschap · 《Fryslân》2013 年第 2 期，印刷第 21 页的家族照片",
       "https://koninklijkfriesgenootschap.nl/wp-content/uploads/2020/12/Fryslan_maart_april_2013_2.pdf#page=11"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特展示浅色短外衣、缺扣位置、深色裙袜、发结及木鞋。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

@@ -27,7 +27,7 @@
   ],
   "short": "妇女侧立，腰间浅调裹布延到踝部。婴儿贴身背起，背上的布从侧面与腰裹布形成不同的斜向褶。",
   "background": "明信片题为《瓦基南卡拉特拉妇女》。这一例与 Ellis 转刻图共同显示背婴布如何与日常穿着相配。",
-  "caveat": "图中只可见一侧。婴儿的衣着、两件布之间的系合方式与穿着者具体身份未详，复原以朴素内搭承托。",
+  "caveat": "明信片只记录侧面。浅调齐踝腰裹布与斜向背婴布有据；布色、纤维、内搭及两件布的系合方式为演示推定。",
   "sources": [
     [
       "维基共享资源 · Femme du Vakinankaratra",
@@ -40,5 +40,11 @@
   ],
   "reference": "images/mg-vakinankaratra-carrier-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "约 1900 年瓦基南卡拉特拉历史明信片，维基共享资源标注公有领域。整幅缩放并转为 WebP。"
+  "caption": "约 1900 年瓦基南卡拉特拉历史明信片，维基共享资源标注公有领域。整幅缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构成人与婴儿及新的正面斜角演示两件裹布的关系；手在身前，未沿用旧照片的侧立姿势。"
+  }
 }

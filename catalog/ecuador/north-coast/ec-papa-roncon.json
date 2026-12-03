@@ -27,7 +27,7 @@
   "material": "彩色印花短袖上衣；纤维未详",
   "short": "显色的重复纹样沿短袖与前胸连续铺开，可辨前部开合处。",
   "background": "该条是民族音乐家的当代着装实例，可与同省的学生舞装和查奇衣着交叉浏览。",
-  "caveat": "原图为活动记录。主图只示上身，具体场合、面料和图案来历未录。",
+  "caveat": "史料为活动记录。试穿图着重衣物的上身结构，具体纤维、图案细节及原使用范围未详。",
   "sources": [
     [
       "联合国教科文组织 · 埃斯梅拉达斯与哥伦比亚南太平洋马林巴音乐",
@@ -48,5 +48,12 @@
   ],
   "reference": "images/ec-papa-roncon-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Ministerio de Cultura y Patrimonio · 公共领域 · 缩放、转码"
+  "caption": "Ministerio de Cultura y Patrimonio · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成模特试穿埃斯梅拉达斯活动照片所示的短袖上衣，展示紫底、前中开合，以及胸前宽幅暖色连续纹样。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

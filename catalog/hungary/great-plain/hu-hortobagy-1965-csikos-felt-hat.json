@@ -45,5 +45,12 @@
   ],
   "reference": "images/hu-hortobagy-1965-csikos-felt-hat-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "FORTEPAN / Hunyady József，档案号 129741，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。按原图比例转为 WebP，未裁切。"
+  "caption": "FORTEPAN / Hunyady József，档案号 129741，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）。按原图比例转为 WebP，未裁切。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特试戴偏后的宽檐毡帽、帽绳及浅色卷袖开领衫，演示肩侧编带。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

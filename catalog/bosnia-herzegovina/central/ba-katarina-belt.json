@@ -26,7 +26,7 @@
   "material": "石上宽带和方格纹；实际织物未详",
   "short": "墓像腰部有宽带，带面分为接连的方格装饰。",
   "background": "波斯尼亚王国博物馆另记她遗嘱所列金织王室披风；所列披风与这条雕刻腰带是不同证据。",
-  "caveat": "王室服饰仅就墓像轮廓示意。不能由石刻确定衣染和金属构造。",
+  "caveat": "以墓像轮廓示意王室服饰及宽带，染色、材质、方格内部与金属构造均属推定。",
   "sources": [
     [
       "波斯尼亚王国博物馆 · 卡塔里娜王后",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/ba-katarina-belt-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Peter1936F · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Peter1936F · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构文字说明独立构图",
+    "promptSummary": "以墓像可见的宽腰带和连续方格为依据，独立生成衣装试穿，突出腰带排列。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

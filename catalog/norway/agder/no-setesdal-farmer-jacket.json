@@ -25,7 +25,7 @@
   "evidence": true,
   "short": "坐姿男子戴深色小檐帽，穿棕黑外衣和深色下装，领口露出很窄的白边。",
   "background": "挪威国家博物馆把奥拉夫·伊萨克森的作品登记为塞特斯达尔农人像。",
-  "caveat": "复原围绕画中坐姿和局部叠穿。织料、扣件及背面裁片为推定。",
+  "caveat": "主图用独立模特另作站姿，展示画中深色小檐帽、棕黑外衣和领口的窄浅边。面料、扣件与背部裁片为推定。",
   "sources": [
     [
       "挪威国家博物馆 · NG.M.01070",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/no-setesdal-farmer-jacket-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "奥拉夫·伊萨克森作品 NG.M.01070，挪威国家博物馆影像，CC BY 4.0。原图缩放并转为 WebP。"
+  "caption": "奥拉夫·伊萨克森作品 NG.M.01070，挪威国家博物馆影像，CC BY 4.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年男子试穿深色小檐帽、棕黑外衣和窄白领内层。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

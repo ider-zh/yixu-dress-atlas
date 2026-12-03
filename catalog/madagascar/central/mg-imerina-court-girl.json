@@ -25,12 +25,19 @@
   ],
   "short": "右侧坐姿儿童的浅裙向外张开，下端有一条较宽的深边；额前的浅色发带衬出短密发丝。",
   "background": "历史照片图注认中间为拉纳瓦卢娜二世，维基共享资源将原图置于她去世前。1868–1883 年为在位范围。",
-  "caveat": "照片未记录儿童身份、性别或年龄；在位范围是索引估计。裙面过曝，剪裁和布料只能按可见轮廓示意。",
+  "caveat": "在位范围仅为索引估计，照片未记录儿童身份、性别和年龄。过曝影像支持浅裙、宽深色下边与浅发带，裙量、袖长和色泽为演示推定。",
   "sources": [
     [
       "维基共享资源 · 拉纳瓦卢娜二世与两名儿童的历史合影",
       "https://commons.wikimedia.org/wiki/File:Ranavalona_II_with_two_children,_photograph.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "以虚构儿童的独立站姿展示浅色宽摆、深色宽裙边与浅发带。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

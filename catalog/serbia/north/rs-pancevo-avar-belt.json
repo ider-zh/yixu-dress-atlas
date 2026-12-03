@@ -25,7 +25,7 @@
   "material": "铸青铜",
   "short": "上部矩形外框内为狮鹫，四周透空；下部悬有多孔装饰，中央短接合件清晰可见。",
   "background": "潘切沃国家博物馆将它登记为阿瓦尔晚期带饰，图像可比较两段纹样与连接处。",
-  "caveat": "展示保存构件，原配带身、安装方向及穿者年龄未详。",
+  "caveat": "带饰主体和下部垂牌依据现存构件。原带身、安置方向、穿者与服装搭配未详，均为试戴示意。",
   "sources": [
     [
       "潘切沃国家博物馆 · 8 世纪青铜带饰",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/rs-pancevo-avar-belt-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Vladimir Kajlovic 摄，潘切沃国家博物馆供图，CC BY-SA 4.0。原图缩放转 WebP，复原图沿用相同许可。"
+  "caption": "Vladimir Kajlovic 摄，潘切沃国家博物馆供图，CC BY-SA 4.0。原图缩放转 WebP，复原图沿用相同许可。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特在腰带上试戴矩形狮鹫透雕带饰及其短铰链连接的镂空垂牌。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

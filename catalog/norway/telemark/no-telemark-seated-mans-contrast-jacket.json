@@ -25,7 +25,7 @@
   "evidence": true,
   "short": "照片右侧坐姿男子穿浅色短外衣，领口、袋口和袖口较深。纽扣排列成两列，及膝裤下搭紧密几何纹长袜。",
   "background": "摄影者阿克塞尔·林达尔在相片边缘标明泰勒马克。本条聚焦右侧坐姿男子，照片左侧另有女子。",
-  "caveat": "原照为单色。复原的服装具体颜色、纤维和人物实际年龄均未知。",
+  "caveat": "原照为单色，服装具体颜色、纤维和人物实际年龄均未知。主图用独立模特演示领口、袖口与袋边的色差、双排扣和几何长袜。",
   "sources": [
     [
       "挪威国家图书馆 · 阿克塞尔·林达尔 Bldsa AL0162",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/no-telemark-seated-mans-contrast-jacket-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "阿克塞尔·林达尔摄，挪威国家图书馆 Bldsa AL0162，公有领域。原图缩放并转为 WebP。"
+  "caption": "阿克塞尔·林达尔摄，挪威国家图书馆 Bldsa AL0162，公有领域。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人站立穿浅色双排扣外衣，深领袖及深袋边对照，配深色及膝裤与几何花纹长袜。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

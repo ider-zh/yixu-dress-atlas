@@ -30,7 +30,7 @@
   ],
   "short": "取原照木墙前右侧微笑的女子。她在浅色胸衣外穿敞襟的长袖格纹短上衣，下配深色裙装。腰间有细密地纹和一横列浅色菱形，数串细长项饰垂至腰际，头巾横过额头。",
   "background": "原照由圣言会提供给菲律宾国家博物馆。图录记录的是两位具体穿着者，馆方未给照片中的女性姓名。",
-  "caveat": "复原依黑白照片示意色阶。环腰织物的接缝及正面重叠方法未能确定，照片所见服饰不宜外推至所有芒扬社群。",
+  "caveat": "原照为黑白。环腰织物的接缝和正面重叠方法未确定，配色为演示性推定。所见搭配不宜外推至所有芒扬社群。",
   "sources": [
     [
       "菲律宾国家博物馆《Hibla ng Lahing Filipino》图 197，圣言会提供历史照片",
@@ -41,5 +41,12 @@
       "https://www.nationalmuseum.gov.ph/exhibitions/anthropology/hibla/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成芒扬成年模特展示浅胸衣、敞襟长袖格纹短衣、腰间浅菱纹与多串长颈饰。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

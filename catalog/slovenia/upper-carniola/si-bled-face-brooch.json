@@ -25,12 +25,19 @@
   "material": "镀金铜",
   "short": "圆片中心低起的人面外有反复的细点围环，表面金色保存并不均匀。",
   "background": "馆方将其编为九世纪装饰性圆胸针，可观察区域服饰上金属用来装饰与扣合。",
-  "caveat": "仅示正面造型，衣身装配位置、扣针背部和使用者未详。",
+  "caveat": "按馆藏 S 2140 的直径演示佩戴。器面点环和中心人面有据，披衣扣合位置、扣针背部及配穿为推定。",
   "sources": [
     [
       "斯洛文尼亚国家博物馆 · S 2140",
       "https://www.nms.si/en/collections/online-collections/archaeological-collection/middle-ages/11881-brooches"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立模特以圆形青铜胸针扣住披衣，针面保留点环和中央低浮雕人面。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

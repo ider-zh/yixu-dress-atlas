@@ -26,7 +26,7 @@
   "material": "大理石，原衣料已不存",
   "short": "右肩见圆扣；披层由右腋斜过前胸、绕至左前臂，端部有下垂边。",
   "background": "报告将其辨作独立年轻女性肖像，具体人名和身份未确定。",
-  "caveat": "主图取石刻可读的肩扣、内长衣和披层，用素色织物示褶。原衣用料、原色和全套配饰未确认。",
+  "caveat": "主图按石刻示意独立模特的肩扣、内长衣和斜披。原衣纤维、原色与全套配饰未确认，鞋型与衣层厚度为推定。",
   "sources": [
     [
       "Silvana Blaževska · 伊西斯神庙的两尊大理石像",
@@ -37,5 +37,12 @@
       "https://www.academia.edu/figures/6024353/figure-8-portrait-statue-of-young-woman-front-and-back-view"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特试穿右肩有圆扣的内长衣与斜过前胸的披层，披布绕左前臂后垂落。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

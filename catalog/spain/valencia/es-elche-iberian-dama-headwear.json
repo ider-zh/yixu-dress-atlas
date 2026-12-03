@@ -25,7 +25,7 @@
   ],
   "short": "额上有带饰，两鬓各见一件圆盘状装饰，耳侧另有垂件。上身胸前的饰件沿多层弧线排列。",
   "background": "西班牙国家考古博物馆记载石像于 1897 年在拉阿尔库迪亚发现。馆方辨出头冠、披巾及成组首饰。",
-  "caveat": "石像支持部件形状与位置。复原中的金属色、实际固定方式、完整上装及所表现人物的身份未详。",
+  "caveat": "石像支持部件形状与位置，图中发束、金属色、实际固定方式和所配上装均为推定，像主身份未详。",
   "sources": [
     [
       "西班牙国家考古博物馆 · 埃尔切女士像",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/es-elche-iberian-dama-headwear-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "José Carlos Díez 摄，CC BY 2.0。原图缩放并转为 WebP。"
+  "caption": "José Carlos Díez 摄，CC BY 2.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特展示额带、两鬓圆盘、耳旁垂饰及沿胸部排列的弧形串饰。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

@@ -29,12 +29,19 @@
   "era": "工业革命前",
   "short": "暗红天鹅绒上密布小金冠，每一枚都可辨出拱顶和冠圈。浅色毛皮从开襟边缘沿着长拖尾绕成一圈，毛皮上间杂深色斑点。",
   "background": "丹麦王室收藏将这件披袍的制作与 1671 年克里斯蒂安五世在城堡礼拜堂举行的受膏典礼联系起来。此后的王室葬仪也使用了同一件披袍，条目索引的是国王首次穿用的场合。",
-  "caveat": "馆页对金冠纹的数量有不同的约数，毛皮也列出两种可能，均保留未定。复原从背侧展示拖尾；内衣、头发、系结和披垂姿势为示意。",
+  "caveat": "馆页对金冠纹数量有不同约数，毛皮种类也未定。底层衣装、系结及拖尾铺展为试穿示意。",
   "sources": [
     [
       "丹麦王室收藏 · Christian V’s anointing robe，披袍实物及受膏礼穿用记录",
       "https://denkongeligesamling.dk/en/the-collection/objects/christian-v-s-anointing-robe/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特从背侧展示金冠纹暗红披袍、浅色斑点毛缘及长拖尾。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

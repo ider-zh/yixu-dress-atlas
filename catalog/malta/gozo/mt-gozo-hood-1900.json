@@ -26,12 +26,19 @@
   "material": "冈内拉（għonnella）包头披及长裙；纤维未详",
   "short": "照片右侧近景女子的大幅头披拱立于面部上方，深色披层连到肩背和长裙附近。",
   "background": "馆方将这一场景解读为身着礼拜日服装的男女聚集在城堡入口。",
-  "caveat": "复原只选右前一人并以原照灰阶示意。外披支撑方法、织物和准确剪裁未录。",
+  "caveat": "根据原照可辨的头披大弧和肩背连续轮廓做示意，支撑方式、材质、剪裁和原色仍未详。",
   "sources": [
     [
       "马耳他国家档案馆戈佐分馆 · 城堡入口节日衣装",
       "https://gozoalbum.gov.mt/album/photo/men-and-women-in-local-costumes/1a9b6dba6e0e271"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特展示黑色弧形头披从上方拱护、向肩胸垂落的轮廓。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

@@ -25,7 +25,7 @@
   ],
   "short": "人物伸出的手臂上可辨成组细带，部分点线与身体轮廓叠合。研究者将它们解释为臂饰。",
   "background": "Smarthistory 将这幅圆头时期岩画放在约公元前 6000 至 4000 年。人物常被称为《奔跑的有角女子》，形象的宗教含义仍有多种解释。",
-  "caveat": "复原只示意臂饰的位置，底衣为展示之用。岩画无法确定饰带材质、颜色或实际系法，断代也属归期。",
+  "caveat": "岩画可作为臂饰位置与分组的线索。饰带材质、配色、系法和演示内搭为推定；断代属归期。",
   "sources": [
     [
       "Smarthistory · Running Horned Woman",
@@ -36,5 +36,11 @@
       "https://whc.unesco.org/en/list/179/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构成年模特的半身照片展示上臂成组细带，使用朴素上衣辅助观察。"
+  }
 }

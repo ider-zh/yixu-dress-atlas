@@ -39,5 +39,12 @@
   ],
   "reference": "images/ba-posavina-girl-1910-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "摄影者未署名／贝尔格莱德城市图书馆期刊 · 公共领域 · 缩放、转码"
+  "caption": "摄影者未署名／贝尔格莱德城市图书馆期刊 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以鼓袖浅衫、饰边短背心和深底浅花围幅为依据，独立生成儿童模特试穿。实际年龄、色彩与细部属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

@@ -26,12 +26,19 @@
   "material": "照片所见深色头肩披幅，纤维未详",
   "short": "画面左中站立的母亲头部和肩背有深色垂布，近腰一带露出较浅衣层。",
   "background": "Anne de Henning 摄得母亲和孩子准备上车，属独立战争期间的平民生活记录。",
-  "caveat": "主图只取母亲衣装的可见层次，去掉其他人物及场地。颜色未知，头巾系法以原照可见部分为限。",
+  "caveat": "档案主要显示背侧与腰际。原色、头巾系法和未见衣层不详；主图换用独立站姿示范布层。",
   "sources": [
     [
       "Anne de Henning 摄 · 库马尔卡利母子候车，展览图录",
       "https://www.theguardian.com/world/gallery/2021/dec/10/freedom-in-the-making-bangladesh-by-anne-de-henning-in-pictures"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示头肩深色垂布与腰际露出的浅色衣层。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

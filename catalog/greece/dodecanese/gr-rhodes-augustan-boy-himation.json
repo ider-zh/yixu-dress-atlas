@@ -26,7 +26,7 @@
   ],
   "short": "少年像的披布从一只前臂绕向腰部，斜褶跨过身体，侧面又留出聚拢的布幅。",
   "background": "大都会艺术博物馆指出，这件罗马时代的少年像穿希腊式 himation，反映了罗得岛当时的服饰交流。",
-  "caveat": "图以腰至脚踝为重点。雕像为青铜，实际布料、配色及穿者身份未详。",
+  "caveat": "试穿示意依铜像复原披布绕前臂与腰部的位置关系。配色、布料、浅色内衣和模特年龄为推定，原穿者身份未详。",
   "sources": [
     [
       "大都会艺术博物馆 · 贵族少年铜像 14.130.1",
@@ -35,5 +35,12 @@
   ],
   "reference": "images/gr-rhodes-augustan-boy-himation-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "贵族少年铜像 14.130.1，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+  "caption": "贵族少年铜像 14.130.1，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成青年模特展示希腊式披布由前臂斜绕腰身，以及身侧的聚褶与垂幅。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

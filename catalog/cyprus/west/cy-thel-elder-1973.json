@@ -27,12 +27,19 @@
   "material": "深头巾、深长衣与深靴；纤维未详",
   "short": "左侧坐姿长者的深巾垂向肩前，长衣覆盖大部分腿部，脚下是深色靴形。",
   "background": "照相者记录了使用轧棉设备的庭院和当地织造生活；这里只选左侧女性的穿着。",
-  "caveat": "长者标签按照片中的代际关系和外观。设备挡住部分衣层，主图不据此补全裁片。",
+  "caveat": "长者年龄标签依据原照的代际关系及外观。工具遮住部分衣片，新主图仅演示独立模特穿深巾、长衣和深鞋的搭配。",
   "sources": [
     [
       "Cyprus Mail · 埃莱妮·帕帕季米特里乌田野照",
       "https://cyprus-mail.com/2025/03/03/this-is-the-cyprus-that-we-once-knew"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立年长模特以不同站姿试穿深色头巾和覆腿长衣。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

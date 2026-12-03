@@ -25,7 +25,7 @@
   ],
   "short": "照片前景的奥克尼·费奥多罗夫戴平顶高头饰，额前有一条浅带。窄腰花纹上衣下配浅围裙，裙摆附近横列两道深边。",
   "background": "挪威民俗博物馆登记摄影师阿斯比约恩·内斯海姆于 1959 年拍摄。萨米博物馆 Siida 的资料记录了斯科尔特萨米女帽与服饰的多种形态。",
-  "caveat": "黑白照片所示帽形和围裙边为复原重点。套装实际颜色、里层和穿者婚姻情况未详。",
+  "caveat": "主图以独立模特呈现黑白照片可辨的平顶高帽、额前浅带及下摆双深边围裙。颜色、花纹细部、衣服里层和穿者婚姻情况未详。",
   "sources": [
     [
       "挪威民俗博物馆 · 奥克尼·费奥多罗夫 NF.06209-009",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/fi-sevettijarvi-okni-feodoroff-apron-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Asbjørn Nesheim 摄，挪威民俗博物馆 NF.06209-009，CC BY-SA 4.0。原图缩放并转为 WebP。"
+  "caption": "Asbjørn Nesheim 摄，挪威民俗博物馆 NF.06209-009，CC BY-SA 4.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年模特试穿花纹束腰上衣、平顶高头饰及下摆带两道深色横边的浅围裙。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

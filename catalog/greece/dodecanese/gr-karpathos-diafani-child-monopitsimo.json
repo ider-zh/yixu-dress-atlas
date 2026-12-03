@@ -26,12 +26,19 @@
   ],
   "short": "短袖浅色上衣和裙口以窄纹带分层，裙前拼入彩色大纹块。另件三角巾以密集花纹饰边。",
   "background": "贝纳基博物馆登记它为玛丽亚·帕帕瓦西利（Maria Papavasili）的地方女孩服装，包括 monopitsimo 裙装和 tegremi 巾。",
-  "caveat": "图示为一种头巾披法。具体穿戴活动、女孩年龄、系法及部分绣纹的针法未详。",
+  "caveat": "图示为头巾的一种披法。女孩准确年龄、穿戴场合、系法、配衣和部分绣纹针法未详。",
   "sources": [
     [
       "贝纳基博物馆 · 女孩裙装与头巾 ΤΠΠ_2502、2597",
       "https://www.benaki.org/index.php?Itemid=&id=121678&lang=el&option=com_collectionitems&view=collectionitem"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立儿童模特穿白底饰边衣裙、紫绿绣片和有花纹缘的三角巾。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

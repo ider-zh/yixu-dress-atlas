@@ -26,12 +26,19 @@
   "material": "浅色织物与刺绣",
   "short": "浅色衣身与深红刺绣袖身形成对照，前襟和下缘也有装饰。",
   "background": "馆藏 25952，服饰归于利耶瓦里耶卡。",
-  "caveat": "年代与衣装归属用馆档；主图只示该件长衫，未补画裙、腰带或头饰。",
+  "caveat": "年代与衣装归属用馆档。主图以独立模特展示长礼衫并近似呈现深红绣袖、对称胸纹和下缘饰边，围片、鞋和下层搭配为示意。",
   "sources": [
     [
       "贝尔格莱德民族志博物馆 · 黑山服饰馆藏",
       "https://etnografskimuzej.rs/en/zbirka/folk-costumes-from-montenegro/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特试穿浅衣身、深红纹饰袖和下部横带的 oblaia 长礼衫。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

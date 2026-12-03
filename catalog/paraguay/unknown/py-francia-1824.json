@@ -27,7 +27,7 @@
   "material": "深色宽帽、闭合高襟外衣；纤维未详",
   "short": "左侧面人物戴帽檐翻起的宽帽，深色衣襟接近下颌，肩臂以明暗表现。",
   "background": "画稿著录为 1824 年的在世肖像。弗朗西亚生于 1766 年，作画时近 60 岁。",
-  "caveat": "主图保留画稿的侧视及灰阶。复原裁到图中有依据的位置，扣结、颜色与纤维未录。",
+  "caveat": "依据画稿的可见帽檐及衣襟轮廓。扣结、颜色和纤维未录，试穿图的配色、材质与下部细节为演示性推定。",
   "sources": [
     [
       "贝尔纳迪诺·比利亚马约尔 · 弗朗西亚肖像画稿",
@@ -40,5 +40,12 @@
   ],
   "reference": "images/py-francia-1824-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Bernardino Villamayor · 公有领域 · 缩放、转码"
+  "caption": "Bernardino Villamayor · 公有领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示画稿可见的翻檐宽帽、高领深外衣，采用不同面貌与方向。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

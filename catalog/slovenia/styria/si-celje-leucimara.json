@@ -26,7 +26,7 @@
   "material": "原证据为墓碑石刻，颈饰材质不明",
   "short": "墓碑上方居中的小人物保存齐颌发形和颈前浅弧线，肩部只留下窄段。",
   "background": "档案将此人识为十岁的莱乌基马拉。邻近人物有别，主图只呈选中人物的头肩显示范围。",
-  "caveat": "颈线按石刻所见作示意，具体是否由围披、项圈或衣襟组成尚不确定；肩下衣层为衣模展示所需的示意。",
+  "caveat": "颈前浅弧线可能来自围披、项圈或衣襟。主图仅示其中一种可能的浅弧衣领，织物、衣色及肩下衣层为推定。",
   "sources": [
     [
       "石刻档案 Ubi Erat Lupa · L 80，采列一家墓碑",
@@ -37,5 +37,12 @@
       "https://www.bloomsbury.com/uk/toga-and-roman-identity-9781472571540/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立儿童模特展示齐颌发形和一条浅弧织物领线。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

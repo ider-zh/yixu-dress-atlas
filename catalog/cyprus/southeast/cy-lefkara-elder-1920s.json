@@ -27,12 +27,19 @@
   "material": "系结头巾、深色上衣和宽裙；纤维未详",
   "short": "照片中坐着的年长者头巾贴头系结，深色领口开阔，裙身集中垂褶。",
   "background": "群像可用于观察同一家庭中不同年龄者的穿着，条目选坐在前方的年长女性。",
-  "caveat": "年龄据影像中的世代外观标记，实龄未录。主图沿用灰阶。",
+  "caveat": "年龄按影像外观，实岁未知。新主图由独立长者站立演示贴头巾、较开领口与下垂裙褶，材质、原色和具体裙长为推定。",
   "sources": [
     [
       "《塞浦路斯研究中心期刊》 · 乡村女性服饰，图版",
       "https://journals.openedition.org/cchyp/pdf/1827#page=32"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立年长模特展示贴头巾、开领与垂褶裙。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

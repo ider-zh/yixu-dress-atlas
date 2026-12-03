@@ -24,9 +24,9 @@
   "evidence": true,
   "evidenceType": "地方生活彩色照片",
   "material": "编织尖顶帽、深色上衣；材料未能从照片独立确认",
-  "short": "小锥形编帽顶部尖直，镂空编纹可辨。下颌附近见暗色系带和蓝色衣面。",
+  "short": "小锥形编帽带宽沿，帽顶收成短柄与小顶饰，帽身镂空编纹可辨。下颌附近见暗色系带，深色外衣下露出蓝色衣面。",
   "background": "Steve Evans 所摄照片呈现拉亚帽在实际佩戴时的位置，帽顶斜置于头部上方。",
-  "caveat": "原影像只清楚记录头肩，主图限定这一范围。具体衣长、织物纤维和原拍摄地点未获确认。",
+  "caveat": "原影像主要记录头肩。试穿示意中的衣长、下层与帽顶饰的精确尺寸为推定。织物纤维与原拍摄地点未获确认。",
   "sources": [
     [
       "Steve Evans 摄 · 拉亚女子",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/bt-laya-hat-2007-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Steve Evans 摄，CC BY 2.0。参考图缩放转 WebP，主图重绘头肩。"
+  "caption": "Steve Evans 摄，CC BY 2.0。参考图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成拉亚成年模特佩戴低锥形镂空编帽、短柄顶饰和可见的深色下颌系带，搭配蓝色内层与深色外衣。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

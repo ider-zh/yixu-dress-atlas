@@ -25,12 +25,19 @@
   ],
   "short": "紫红主体以花串作中心纹样，另有成对的竹笋形纹和花朵，主纹带横贯织幅。",
   "background": "马来西亚伊斯兰艺术博物馆藏 1998.1.4084，108.5 × 105 厘米。馆方将其放入登嘉楼苏丹国染织背景。",
-  "caveat": "1900 年用于浏览索引，可能属于更早或更晚年代。图像以馆藏所示纹幅为限，穿法和配套服装未详。",
+  "caveat": "1900 年用于浏览索引，织物可能属于更早或更晚年代。馆藏确认织物纹样；穿法、固定方式与配套服装为演示性推定。",
   "sources": [
     [
       "马来西亚伊斯兰艺术博物馆 · Silk Limar Sarong，1998.1.4084",
       "https://islamicart.museumwnf.org/database_item.php?id=object%3BEPM%3Bmy%3BMus21%3B48%3Ben"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成马来成年模特围穿紫红丝质 Limar 裹裙，展示相向竹笋纹、细小花朵及腰际重叠。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

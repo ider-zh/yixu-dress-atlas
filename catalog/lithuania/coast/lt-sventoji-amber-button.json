@@ -38,5 +38,9 @@
   ],
   "reference": "images/lt-sventoji-amber-button-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Gvidas Slah 摄，图 5，EM 2138:550，CC BY 4.0。保留完整显微图与 1 毫米标尺，转为 WebP。"
+  "caption": "Gvidas Slah 摄，图 5，EM 2138:550，CC BY 4.0。保留完整显微图与 1 毫米标尺，转为 WebP。",
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "主图展示琥珀坯件。研究图 5 指明 EM 2138:550 在钻孔时破裂，未完成加工；该件的实际穿戴或作扣使用无据。"
+  }
 }

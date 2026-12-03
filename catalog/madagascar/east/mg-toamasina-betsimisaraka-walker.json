@@ -26,12 +26,19 @@
   ],
   "short": "宽帽带较高的帽顶，浅袖上有横向间隔，斜过上身的布有下垂穗边，下配及地格纹裙。",
   "background": "史密森学会 Eliot Elisofon 摄影档案留存这张明信片，邮寄时间是辨认它的一个上限。",
-  "caveat": "邮戳为流转时间，摄日未注。复原保留帽裙轮廓，实际色泽、织物及披巾系法未详。",
+  "caveat": "邮戳为流转日期，摄日未注。饰边、帽体配色、裙布与披巾系法为演示推定。",
   "sources": [
     [
       "史密森学会非洲艺术馆 · 塔马塔夫人物明信片",
       "https://africa.si.edu/archives/object/sova-eepa-1985-014-ref5532"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特的独立站姿展示宽帽、横纹袖层、长穗斜披与及地格纹裙。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

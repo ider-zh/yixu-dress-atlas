@@ -26,12 +26,19 @@
   "material": "浅短外套、及膝下装、长袜与深鞋；纤维未详",
   "short": "画面最左站立学生的外套与下装偏浅，及膝处露出长袜，鞋色较深。",
   "background": "档案群像记录殖民时期城市校园中的个人穿着。",
-  "caveat": "年龄按外观索引，学校未逐一著录身份。灰阶无法用于判定原色，也无证据表明这是全校统一服装。",
+  "caveat": "身份与实龄未逐一著录，灰阶也无法确认原色。主图换用独立青少年演示浅衣和及膝下装，鞋袜、领带与色泽为推定。原照不足以确认全校制服。",
   "sources": [
     [
       "CVAR · 英式学校师生合影，pht_ES_0032",
       "https://cvar.severis.org/en/collections/item/group-photograph-2/42995/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立青少年以手臂自然下垂的新姿态穿浅上衣、及膝下装、浅袜与深鞋。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

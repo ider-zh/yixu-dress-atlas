@@ -25,7 +25,7 @@
   "material": "金",
   "short": "鸟翼朝两侧展开，近中部有突出的头部轮廓，下方扁平部位向外延伸。",
   "background": "大都会艺术博物馆说明贝拉瓜斯一带曾制作这种金质鸟形坠。此件目录号为 1979.206.491。",
-  "caveat": "断代跨越欧洲船队抵达的分期界标，按考古文化归入前殖民索引。未推定佩戴者、服饰位置或具体寓意。",
+  "caveat": "断代跨越欧洲船队抵达的分期界标，按考古文化归入前殖民索引。挂绳、佩戴位置与搭配服饰仅为演示性推定，史料未记录。",
   "sources": [
     [
       "大都会艺术博物馆 · 鹰形金坠 1979.206.491",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/pa-veraguas-gold-eagle-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "The Metropolitan Museum of Art，1979.206.491，Open Access CC0，照片缩放转 WebP。"
+  "caption": "The Metropolitan Museum of Art，1979.206.491，Open Access CC0，照片缩放转 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成巴拿马成年模特用细绳示范佩戴金鹰形坠饰，突出双侧展开的钩形翼、中央短横纹带与下方平滑轮廓。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

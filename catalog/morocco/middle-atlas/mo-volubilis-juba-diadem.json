@@ -27,7 +27,7 @@
   "material": "铜像所示王带，原用品材质未知",
   "short": "青年化王像以窄带束住浓密卷发。研究者指出铜像上仍可辨认王带，其中一小段缺损。",
   "background": "尤巴二世统治的古代毛里塔尼亚王国横跨今日北非多地。铜像出自瓦卢比利斯的维纳斯马赛克之家一带，现存于拉巴特。",
-  "caveat": "以藏馆公元 1 世纪的宽断代索引，铸造时间另有学术意见。复原聚焦头部，带子配色、材质及少量肩部衣料作示意。",
+  "caveat": "索引使用藏馆公元 1 世纪断代，铸造时间另有学术意见。铜像支持窄带束浓卷发；窄带材质、原色及配套披衣未获确认。",
   "sources": [
     [
       "摩洛哥国家博物馆基金会 · 瓦卢比利斯铜像，馆方图录第 20 页",
@@ -44,5 +44,12 @@
   ],
   "reference": "images/mo-volubilis-juba-diadem-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Aemazy 摄于拉巴特（2026 年），Wikimedia Commons，CC0 1.0。完整画幅缩小并转为 WebP。"
+  "caption": "Aemazy 摄于拉巴特（2026 年），Wikimedia Commons，CC0 1.0。完整画幅缩小并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "以虚构成年模特展示以窄带束卷发的王带位置及相对宽度。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

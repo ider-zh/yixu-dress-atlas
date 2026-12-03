@@ -26,7 +26,7 @@
   "material": "黑覆头披、黑长裙、浅胸衣与蓝布；纤维未详",
   "short": "黑披延伸到肩部，胸前浅色，裙装配金色饰边，手中持蓝布。",
   "background": "作品以粉彩表现 18 世纪衣层，是可查馆藏的马耳他服装个案。",
-  "caveat": "主图参考画色，蓝布用途、原料和人物姓名未定。参考图转码缩放。",
+  "caveat": "试穿示意参考画中色泽及衣层。蓝布用途、衣料和人物姓名未定，珠饰和金边的精确细节为推定。",
   "sources": [
     [
       "美国国家美术馆 · 里奥塔尔《穿马耳他服饰的年轻女子》",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/mt-liotard-1744-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Jean-Étienne Liotard／美国国家美术馆 · 125692 · 公有领域 · 缩放、转码"
+  "caption": "Jean-Étienne Liotard／美国国家美术馆 · 125692 · 公有领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成女性模特展示黑色头肩披、浅胸衣、金缘长裙和另持的蓝布。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

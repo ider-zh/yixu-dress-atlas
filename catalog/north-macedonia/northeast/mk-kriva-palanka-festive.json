@@ -43,5 +43,12 @@
   ],
   "reference": "images/mk-kriva-palanka-festive-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Orce Wiki／北马其顿共和国博物馆 · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Orce Wiki／北马其顿共和国博物馆 · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "由独立模特试穿展陈所见的浅披头布、圆饰胸片、宽腰饰及红色斜线菱纹深前围。细部与鞋履属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

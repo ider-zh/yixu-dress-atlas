@@ -25,12 +25,19 @@
   "material": "浅高领衣、前胸竖褶；纤维未详",
   "short": "左端小孩站在草地边，衣身前部有密排直褶，领口较高。",
   "background": "同场影像保存了同一乡村劳动环境里的不同穿着。",
-  "caveat": "依外观标为儿童。原始照片没有给出姓名、性别和精确年龄。",
+  "caveat": "原照用于辨认前片直褶和较高领口。主图的具体衣长、颜色、鞋履和布料为推定。",
   "sources": [
     [
       "戈佐历史照片档案 · 舍拉采樱桃",
       "https://gozoalbum.gov.mt/album/photo/cherry-picking-in-xaghra/91a11545618e2f7"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立儿童模特展示浅色高领衣身与前片密排直褶。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

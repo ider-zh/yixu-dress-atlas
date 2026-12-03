@@ -24,14 +24,21 @@
   "evidence": true,
   "evidenceType": "墓室服装实物",
   "material": "深褐色丝绒，丝质饰花及锥形扣",
-  "short": "长袖与向下展开的衣身共同构成宽衣摆，前缘和袖部饰有深色丝质装饰。",
+  "short": "宽衣摆向下展开，前襟及长垂袖上的深色丝质饰花纵向排列；修复照中的袖端接近衣摆。",
   "background": "服装来自公爵墓室。伦达莱宫博物馆记录 Daira Līdaka 于 1980–1983 年修复外衣。",
-  "caveat": "深褐色依馆藏说明，照片中接近黑色。墓室保存与现代修复都可能影响现貌，条目只展示外衣。",
+  "caveat": "深褐依馆方说明，修复照中近黑。主图袖身垂落长度以实物照为依据，伸臂方式、衣内搭配、鞋履及纹样细节为演示推定。",
   "sources": [
     [
       "伦达莱宫博物馆 · 库尔泽梅公爵墓室纺织品修复",
       "https://rundale.net/en/vault/restoration-and-preservation/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以独立成年模特展示深褐丝绒外衣的宽摆、近及衣摆的长垂袖和纵向丝质花饰。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

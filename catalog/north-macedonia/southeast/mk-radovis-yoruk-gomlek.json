@@ -26,7 +26,7 @@
   "material": "白底织物及多色绣线",
   "short": "白长衫下半部可辨两道绣带，两条竖向纹带在下摆上方终止。",
   "background": "馆藏 13868 号。馆方将其连到拉多维什一带尤鲁克婚礼穿着。",
-  "caveat": "只展示该件白衫；袖料、隐蔽衣层和礼服穿用顺序按档案可见度处理。",
+  "caveat": "馆藏成衣支持白色衣身与前下方两道纹带，织物纤维、纹样细节和原穿配为推定。",
   "sources": [
     [
       "北马其顿共和国博物馆 · Museum With No Frontiers 馆藏图录",
@@ -37,5 +37,12 @@
       "https://museum.org.mk/page/etnologija"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构资料独立生成写实模特",
+    "promptSummary": "独立模特穿白长衫，前下方完整显示两条收止于下摆上方的纵向绣带。",
+    "reason": "已替换为独立模特试穿图，待独立人工对照史料复核。"
+  }
 }

@@ -29,12 +29,19 @@
   ],
   "short": "取照片右前方吹横笛的男子。短袖衬衫有宽翻领，浅底上分布深浅相间的竖条纹，配深色下装。",
   "background": "摄影师吉尔·弗里德曼记录了凯里郡音乐节的室内合奏。乐手穿着各异，这一件衬衫提供地方节庆中日常衣着的实例。",
-  "caveat": "未见姓名、准确年龄及衬衫色彩资料。复原只展示照片确认的上身轮廓，布料细节与深浅色值作推定。",
+  "caveat": "试穿示意参照原照右前方男子可辨衣层。条纹色调、纤维及下装细节未详。",
   "sources": [
     [
       "国际摄影中心 · 吉尔·弗里德曼《Fleadh Cheoil, County Kerry》，46.1988",
       "https://www.icp.org/browse/archive/objects/fleadh-cheoil-county-kerry"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特站姿试穿浅底竖条短袖衬衫，展示宽翻领和深色下装。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

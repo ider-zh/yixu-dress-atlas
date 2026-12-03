@@ -26,7 +26,7 @@
   "material": "原证据为雕像，织物与颜色未详",
   "short": "内层长衣纵向起褶；大幅外衣围绕手臂，从左肩斜过胸腹。",
   "background": "残雕保存上臂、腰际和衣摆，便于观察持布方式。",
-  "caveat": "主图只从肩到衣摆表现衣层；首部、饰物、真实纤维和原色未见。",
+  "caveat": "雕像可见内外两层和垂褶。试穿图的头部、鞋履、织物、原色和未见的背部穿法均属推定。",
   "sources": [
     [
       "图像档案 · Sailko",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/al-apollonia-matron-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Sailko · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Sailko · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构文字说明独立构图",
+    "promptSummary": "以纵褶长内衣和斜过胸腹、分层垂下的大幅外衣为依据，独立生成成年模特的全身试穿。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

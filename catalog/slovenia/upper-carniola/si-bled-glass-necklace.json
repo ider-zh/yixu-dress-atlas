@@ -25,12 +25,19 @@
   "material": "玻璃，长约 40 厘米",
   "short": "较深盘状珠间有黄绿及圆柱形小件，局部色带比邻串珠更明。",
   "background": "馆方将项串列于 8 至 9 世纪早期中世纪饰件。用这件玻璃材料与同时期金属扣件比较。",
-  "caveat": "原绳、配套衣领与佩戴者不详，主图按已陈列珠列示意。",
+  "caveat": "按馆藏 S 2036 的珠列和串长示范佩戴，原绳、衣领、具体颜色和佩戴者未详。",
   "sources": [
     [
       "斯洛文尼亚国家博物馆 · S 2036",
       "https://www.nms.si/en/collections/online-collections/archaeological-collection/middle-ages/11882-jewellery"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立模特试戴深色玻璃盘珠，前缘露出黄绿色珠与较小的圆柱间珠。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

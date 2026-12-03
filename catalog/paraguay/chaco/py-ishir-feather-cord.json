@@ -25,12 +25,19 @@
   "material": "羽毛与绳",
   "short": "细长绳沿缘附着成列深色羽毛，曲折处可见重复连接。",
   "background": "这件实物档案分别给出物名、文化归属及收购信息。",
-  "caveat": "按馆藏陈列形态示意，羽毛具体物种及佩戴方式未在本条确认。",
+  "caveat": "史密森尼将实物归为头饰，并记载缠绕和绑系工艺。主图根据馆藏照片演示佩戴；羽种、原先的佩戴角度与系绳位置未确认。",
   "sources": [
     [
       "史密森尼国家美洲印第安人博物馆 · 12/5625",
       "https://americanindian.si.edu/collections-search/object/NMAI_135115"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，独立合成模特演示复制件穿戴",
+    "promptSummary": "独立合成成年模特演示史密森尼所列伊希尔头饰，采用重叠低平深色羽列及纤维绳系束。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -26,7 +26,7 @@
   ],
   "short": "左前方男子的深浅横条裹布在腰前拢合，下部柔软下垂，较宽浅条交替排布。",
   "background": "约 1900 年的历史明信片拍摄三人。复原取左边第一位男子的腰下布料。",
-  "caveat": "原图的腰布色泽与纤维未详。复原添加素色内层用于陈列，原图并无对应上衣。",
+  "caveat": "历史明信片支持宽横条与腰前收拢。色彩、质料、围法和用于演示的朴素上衣均为推定。",
   "sources": [
     [
       "维基共享资源 · Tanalas 三人历史明信片",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/mg-tanala-waist-wrap-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "约 1900 年《Tanalas》明信片，维基共享资源标注公有领域。整幅缩放并转为 WebP。"
+  "caption": "约 1900 年《Tanalas》明信片，维基共享资源标注公有领域。整幅缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "以虚构成年模特的独立斜角立姿展示腰前叠褶与深浅相间的横纹围布。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

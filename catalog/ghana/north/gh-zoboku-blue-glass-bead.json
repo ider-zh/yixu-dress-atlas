@@ -25,7 +25,7 @@
   "material": "蓝色玻璃",
   "short": "这枚小珠呈扁圆形，直径约 7 毫米，长约 4 毫米。蓝玻璃内见浅色丝状痕迹，一面有缺口。",
   "background": "Dartey 的发掘报告以图 105 至 106 记录标本 ZBK13-M1-GB1。作者据同遗址其他土丘的测年，推测它可能早于大西洋贸易时期。",
-  "caveat": "一号土丘及该珠没有直接测年，以上为低置信度的遗址推定。佩戴位置、穿绳及是否与其他珠子组合均未知，复原只示意单珠尺度。",
+  "caveat": "一号土丘与单珠未经直接测年，索引年代为低置信度推定。主图用现代复制件演示细绳穿过单珠孔；原佩戴位置、系绳及是否与其他珠子组合均未知。",
   "sources": [
     [
       "Joyce Ampofoa Dartey · University of East Anglia，图 105，蓝玻璃珠",
@@ -36,5 +36,12 @@
       "https://ueaeprints.uea.ac.uk/id/eprint/66871/1/Thesis_2018.pdf#page=271"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，写实现代复制件试穿演示",
+    "promptSummary": "虚构模特佩戴约 7 毫米宽、4 毫米厚的半透明蓝玻璃单珠复制件，以现代细线展示中心穿孔。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

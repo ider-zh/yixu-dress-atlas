@@ -30,7 +30,7 @@
   ],
   "short": "女子戴高耸后弯的白色冠帽（Krókfaldur），黑色短外衣以金色饰边装饰，佩长链和腰带，蓝裙前覆红围裙。",
   "background": "小约翰·克利夫利随约瑟夫·班克斯考察并绘下这套礼装。英国图书馆认为画中人物或为辖区长官奥拉维尔·斯特凡森的妻子西格丽泽·马格努斯多蒂尔。",
-  "caveat": "人物身份为馆方推测。水彩可见的色彩与织物层次用于复原，缠冠方法、面料与省略的背面细节未能核实。",
+  "caveat": "人物身份为馆方推测。试穿示意参考水彩的衣层配色，缠冠方法、面料和背面细节未能核实。",
   "sources": [
     [
       "英国图书馆 · 婚礼礼装水彩 f. 17",
@@ -51,5 +51,12 @@
   ],
   "referenceKind": "证据参考图",
   "caption": "约翰·克利夫利（John Cleveley the Younger），英国图书馆藏 Add MS 15512，f. 17。图书馆数字稿在 Wikimedia Commons 以 CC0 1.0 发布，原画面缩放转 WebP。",
-  "reference": "images/is-svidholt-1772-cleveley-bridal-faldbuningur-reference.webp"
+  "reference": "images/is-svidholt-1772-cleveley-bridal-faldbuningur-reference.webp",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿高耸后弯白冠、金边黑色短外衣、腰带、蓝裙及红围裙。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

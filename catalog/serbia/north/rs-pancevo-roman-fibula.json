@@ -25,7 +25,7 @@
   "material": "青铜、珐琅",
   "short": "菱形主体中部呈红褐圆形，外围的浅绿装饰由深色铜框包围，两端各有小型凸出结构。",
   "background": "潘切沃国家博物馆的影像将原件著录为罗马时期青铜珐琅别针。可据正面照片核对色块和外形。",
-  "caveat": "复原显示现存正面，针背、服装固定位置及穿者未据该照片推定。",
+  "caveat": "别针正面依据实物照片。针背细节、披衣、扣在肩部的穿法及原穿戴者未能由照片确定。",
   "sources": [
     [
       "潘切沃国家博物馆 · 青铜珐琅别针",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/rs-pancevo-roman-fibula-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Vladimir Kajlovic 摄，潘切沃国家博物馆供图，CC BY-SA 4.0。原图缩放转 WebP，复原图沿用相同许可。"
+  "caption": "Vladimir Kajlovic 摄，潘切沃国家博物馆供图，CC BY-SA 4.0。原图缩放转 WebP，复原图沿用相同许可。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特以青铜框菱形别针固定披衣，展示红褐圆心、绿色珐琅与两端小凸件。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

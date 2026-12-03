@@ -26,7 +26,7 @@
   "material": "织物",
   "short": "大幅织物展开放置，成组织纹与边缘相接。",
   "background": "采蒂涅民族志馆按贝拉内女子服饰著录。",
-  "caveat": "全 19 世纪可能范围较宽。馆照能辨形态，裹法和特定场合未确认。",
+  "caveat": "馆照能辨织物形态和纹带，断代为 19 世纪。主图披肩式裹法、内搭和使用场合未获史料证实。",
   "sources": [
     [
       "图像档案 · Sailko／黑山国家博物馆民族志馆",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/me-berane-iram-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码"
+  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特用一片深底、浅色菱格和流苏的 iram 织物作肩覆，使边纹和悬垂可见。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

@@ -42,5 +42,9 @@
   ],
   "reference": "images/mk-trebenishta-gold-mask-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Simin · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Simin · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "主图展示葬面实物。史料支持墓葬用途，目前缺少活人穿戴的依据。"
+  }
 }

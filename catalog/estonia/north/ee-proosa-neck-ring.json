@@ -25,7 +25,7 @@
   "material": "青铜",
   "short": "大环略呈椭圆，端部留开口。展照中，小号螺旋指环套在颈环一侧，表面有深浅不均的铜锈。",
   "background": "塔林城市博物馆将器物定在 3–5 世纪。普罗萨包含不同年代的石墓，个别条目以馆方的器物断代为准。",
-  "caveat": "复原还原展照的并置方式。两件饰物在生前是否同时配戴、原本颜色以及穿戴者身份未详。",
+  "caveat": "主图仅示大颈环的一种穿戴方式。展照上套于颈环的小号螺旋指环为另一件物品。两件生前是否同时配戴、原色及穿者身份未详。",
   "sources": [
     [
       "塔林城市博物馆 · Neck ring with a spiral finger ring",
@@ -36,5 +36,12 @@
       "https://artsandculture.google.com/story/GAVBF-QCtG_cLw"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人佩戴略呈椭圆的开口颈环，示环体与肩颈的关系，未模拟展照的并置。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

@@ -26,7 +26,7 @@
   "material": "深色纹样衣身、宽领缘与多股颈饰；纤维未详",
   "short": "胸衣领口宽，边缘明度较浅，胸前可见多股串饰和衣身花形对比。",
   "background": "巴拉圭国家图书馆保存有关林奇的政府及战后文件；这张肖像作为同一时期的个人服装样本。",
-  "caveat": "采用照片转录的约 1860 年。肖像未显示完整裙装，主图裁在上身，未推定款式的普及范围。",
+  "caveat": "采用照片转录的约 1860 年。肖像未显示完整裙装，主图仅演示上身，配色与织纹为近似，未推定款式的普及范围。",
   "sources": [
     [
       "历史照片转录 · 《Elisa Alicia Lynch Paraguay》",
@@ -37,5 +37,12 @@
       "https://bibliotecanacional.gov.py/bibliotecadigital/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示宽领、浅色领缘、浅色花饰与胸前多股串珠。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

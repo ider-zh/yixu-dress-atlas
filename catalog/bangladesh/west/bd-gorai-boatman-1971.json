@@ -26,12 +26,19 @@
   "material": "长袖衫与束腰下装，纤维未详",
   "short": "船工上衣带领，长袖卷起。浅色下装在腰前束起，工作时露出膝部。",
   "background": "Anne de Henning 在 1971 年的图组保留了船员工作服的轮廓。",
-  "caveat": "复原去掉撑船工具与环境。无证据区分完整下装版型及服装原本色值。",
+  "caveat": "原照可辨卷袖和腰前布褶，完整下装版型及服装原色未录，主图颜色与折裹方法为推定。",
   "sources": [
     [
       "Anne de Henning 摄 · 戈赖河船工，展览图录",
       "https://www.theguardian.com/world/gallery/2021/dec/10/freedom-in-the-making-bangladesh-by-anne-de-henning-in-pictures"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿浅色卷袖有领上衣和腰前束起的近膝裹布。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

@@ -26,7 +26,7 @@
   "material": "靛蓝叠襟上衣；纤维未详",
   "short": "右侧坐者的蓝衣从颈窝以下斜合，衣边随坐姿叠于前襟。左侧同伴有相近的蓝衣。",
   "background": "现场合照提供不丹东北部女学生上身服饰的图像证据。",
-  "caveat": "按右侧坐者取头肩和上身。校名、服制、下装和鞋未录。",
+  "caveat": "史料依据为合影中右侧坐者可见的衣层。校名、服制、下装和鞋未录，主图下装及鞋履为演示性搭配。",
   "sources": [
     [
       "塔希扬策附近女学生照片",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/bt-yangtse-school-2013-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Arian Zwegers 摄，CC BY 2.0。参考图缩放转 WebP；主图取右侧女学生上身。"
+  "caption": "Arian Zwegers 摄，CC BY 2.0。参考图缩放转 WebP；主图取右侧女学生上身。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成不丹儿童模特试穿蓝色斜襟衣，展示颈窝以下的衣片重叠。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

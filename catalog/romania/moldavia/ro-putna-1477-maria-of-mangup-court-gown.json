@@ -45,5 +45,12 @@
     ]
   ],
   "reference": null,
-  "material": "墓覆为丝织物、丝线、金属线刺绣"
+  "material": "墓覆为丝织物、丝线、金属线刺绣",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立成年模特展示织绣肖像的高冠及两侧垂饰、宽饰领和大曲纹长袍。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

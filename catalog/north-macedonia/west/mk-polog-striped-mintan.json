@@ -26,7 +26,7 @@
   "material": "条纹丝料 aladza，丝饰绳",
   "short": "细条纹沿衣身纵走，领襟与边缘有丝绳收束。",
   "background": "馆藏 13305 号，男式 Mintan。展照同时有保存在同馆的长裤及袜件。",
-  "caveat": "仅示上衣本身，原始穿着时的其他衣层未单独推定。",
+  "caveat": "馆藏套件支持纵向细条与丝绳收边。穿搭中的鞋履、具体色差和织物细节为推定。",
   "sources": [
     [
       "北马其顿共和国博物馆 · Museum With No Frontiers 馆藏图录",
@@ -37,5 +37,12 @@
       "https://museum.org.mk/page/etnologija"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构资料独立生成写实模特",
+    "promptSummary": "独立模特穿细竖条短上衣，展示领襟丝绳收边，并搭配浅色束脚裤。",
+    "reason": "已替换为独立模特试穿图，待独立人工对照史料复核。"
+  }
 }

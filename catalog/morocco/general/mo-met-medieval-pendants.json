@@ -25,7 +25,7 @@
   "material": "银",
   "short": "成对银垂饰各高约 5 厘米，上部窄而下部外扩，表面有成列小凸点，末端构成镂空笼形。",
   "background": "馆方用 Pendants 登记这组首饰，暂将其年代与地区归于 14 至 15 世纪的摩洛哥。",
-  "caveat": "年代和归属均属推定。原来的悬挂部位、配套物和佩戴人群未证实，图中以细线悬垂只示意其立体形态。",
+  "caveat": "年代和归属为馆方推定。主图只演示现代复制件如何借现有的笼形开口临时固定到衣面，原来的朝向、悬挂位置、装配和佩戴人群均未证实。",
   "sources": [
     [
       "大都会艺术博物馆 · Pendants，08.202.26a,b",
@@ -34,5 +34,12 @@
   ],
   "reference": "images/mo-met-medieval-pendants-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "大都会艺术博物馆藏 08.202.26a,b，馆方标注 Public Domain。完整图转为 WebP。"
+  "caption": "大都会艺术博物馆藏 08.202.26a,b，馆方标注 Public Domain。完整图转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，写实现代复制件试穿演示",
+    "promptSummary": "用虚构成年模特佩戴两件约 5 × 2 厘米的银饰复制件，分别将现代布环穿入笼形末端的相邻开口，使其保持条目所见的金属形态。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

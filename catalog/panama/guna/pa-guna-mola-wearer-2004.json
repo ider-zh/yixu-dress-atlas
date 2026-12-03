@@ -26,7 +26,7 @@
   "material": "裙布、头布与多行珠饰，纤维未详",
   "short": "人物可见深色头围、紫色底上近黄色星形图案的下层织物，以及多行缠绕的彩色臂带。",
   "background": "图像记录一名女子在展示莫拉织片时自己的穿着。展品上的图案和衣身可分别观察。",
-  "caveat": "手上的莫拉是展示品。受展品遮挡的上衣纹样与珠饰细部为示意。",
+  "caveat": "史料中手持的莫拉为展示品，主图按实际可辨衣层演示。被展示品遮挡的上衣纹样与珠饰细节为近似。",
   "sources": [
     [
       "Johantheghost 摄 · 古纳女子与莫拉，2004",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/pa-guna-mola-wearer-2004-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Johantheghost 摄，CC BY-SA 3.0。原图缩放转 WebP，复原移除展示用布片并用相同许可。"
+  "caption": "Johantheghost 摄，CC BY-SA 3.0。原图缩放转 WebP，复原移除展示用布片并用相同许可。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试戴深头围和多色臂带，演示服装层次与紫底暖色图案。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

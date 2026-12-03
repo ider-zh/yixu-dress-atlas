@@ -25,12 +25,27 @@
   "material": "卡拉瓜塔植物纤维",
   "short": "衣身由多行疏圈形成；实物边部有未完成的线束。",
   "background": "藏品记录 1923 年入藏，给出采集区间。未完成的衣身让编圈的疏密可辨。",
-  "caveat": "年代按采集与收购信息归档。主图只示意存留形态，未知的领、袖与穿法不补绘。",
+  "caveat": "年代按采集与收购信息归档。主图参考成衣比较样本演示一种可能的矩形无袖穿着关系。馆藏原件未完成，实际领、袖、系法与衣物用途未确认，内搭为演示用。",
   "sources": [
     [
       "史密森尼国家美洲印第安人博物馆 · 12/5947",
       "https://americanindian.si.edu/collections-search/object/NMAI_135489"
+    ],
+    [
+      "史密森尼国家美洲印第安人博物馆 · 同地区托马拉霍卡拉瓜塔纤维成衣 NMAI_134743",
+      "https://americanindian.si.edu/collections-search/object/edanmdm%3ANMAI_134743"
+    ],
+    [
+      "史密森尼国家美洲印第安人博物馆 · 同地区托马拉霍卡拉瓜塔纤维成衣 NMAI_134745",
+      "https://americanindian.si.edu/collections-search/object/edanmdm%3ANMAI_134745"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，独立合成模特演示复制件穿戴",
+    "promptSummary": "独立合成成年模特演示未完成的卡拉瓜塔纤维衣片。保留疏圈纹面及未完成线束，穿着轮廓参考同一采集者的同地区托马拉霍成衣。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

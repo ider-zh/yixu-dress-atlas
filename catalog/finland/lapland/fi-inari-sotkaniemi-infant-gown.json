@@ -25,7 +25,7 @@
   ],
   "short": "母亲抱着的婴儿穿浅色宽松长袖衣，手臂和衣下部分形成自然堆褶。",
   "background": "同一照片还保留了大人抱持时婴儿衣服的穿着形态，可与坐姿母亲的衣服对读。",
-  "caveat": "复原仅示意婴儿衣的宽度和褶裥。手足局部有遮挡，衣长、布料、真实颜色和脚部穿件均为推定。",
+  "caveat": "主图以独立模特示意婴儿长袖衣的宽度与褶裥，衣长、布料、实际颜色和脚部穿件因原照遮挡或为单色而未详。",
   "sources": [
     [
       "芬兰文化遗产局 · 伊纳里索特卡涅米母子 HK19731119:4572",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/fi-inari-sotkaniemi-infant-gown-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Otso Pietinen 摄，芬兰文化遗产局历史照片收藏 HK19731119:4572，CC BY 4.0。原图缩放并转为 WebP。"
+  "caption": "Otso Pietinen 摄，芬兰文化遗产局历史照片收藏 HK19731119:4572，CC BY 4.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立婴儿穿宽松浅色长袖衣，展示两袖及下缘落褶。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

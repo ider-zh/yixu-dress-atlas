@@ -27,7 +27,7 @@
   "material": "浅开领衫、深宽裤；纤维未详",
   "short": "坐姿老人胸前露浅色敞领，深色裤在膝上有宽松折面；近脚保留照中轮廓。",
   "background": "为有年龄记录的男性长者衣着个案；题签没有把所着服装称为表演礼服。",
-  "caveat": "使用原像黑白层次和坐姿，略去背景，面料和更细裤带不详。",
+  "caveat": "原像为黑白照片。主图换用独立站姿模特，展示敞领和膝上的宽松折面。面料、衣色、裤带和鞋履为推定。",
   "sources": [
     [
       "图像档案 · Boris Orel／SEM F0000004062",
@@ -40,5 +40,12 @@
   ],
   "reference": "images/si-lopar-singer-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Boris Orel／SEM F0000004062 · 公共领域 · 缩放、转码"
+  "caption": "Boris Orel／SEM F0000004062 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立站姿展现浅色敞领衣及膝部蓬松的深色宽裤。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

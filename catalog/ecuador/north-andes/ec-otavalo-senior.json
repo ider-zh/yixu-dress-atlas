@@ -27,7 +27,7 @@
   "material": "蓝头巾与肩幅、深色外层及小耳饰；材质未详",
   "short": "前景人物以深蓝布覆头，亮蓝大幅布在胸肩交叠，深色衣面向下延伸。",
   "background": "1985 年市场照片记录长者的肩部组合，能与同城后来的泡袖、深裙市场照对读。",
-  "caveat": "主图限于画面可见肩腰层，肩幅具体用途与腿足衣着未证实。",
+  "caveat": "复原着重史料可见的胸肩叠层。披幅具体用途及腿足衣着未证实。",
   "sources": [
     [
       "图像档案 · Chaccard",
@@ -40,5 +40,12 @@
   ],
   "reference": "images/ec-otavalo-senior-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Chaccard · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Chaccard · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成奥塔瓦洛成年模特试穿深蓝包头布、胸肩交叠的亮蓝披幅和深色内层。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

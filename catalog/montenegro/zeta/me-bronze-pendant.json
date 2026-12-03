@@ -23,14 +23,21 @@
   "evidence": true,
   "evidenceType": "墓葬饰件",
   "material": "红色斑岩",
-  "short": "磨光石件呈梯形，窄端附近有悬挂用穿孔。",
-  "background": "论文图 8 示出此件，与两枚金环同墓。",
-  "caveat": "主图只展示石件；系绳、佩戴位置与使用者年龄均未确认。",
+  "short": "红色磨光石件呈长梯形，长 7.5 厘米、厚 0.5 厘米，较窄端有一处圆形穿孔。",
+  "background": "论文图 7 第 1 项为红石坠，与两枚金环一同发现于原葬上方。",
+  "caveat": "主图使用现代复制件，以素绳穿过窄端已有的圆孔示范悬挂。原系绳、原佩戴位置和穿用者未获确认。",
   "sources": [
     [
       "考古论文 · 《Gruda Boljevića》图 7–8",
       "https://www.godisnjak.anubih.ba/index.php/godisnjak/en/article/download/234/233/262#page=6"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，写实现代复制件试穿演示",
+    "promptSummary": "以虚构模特实际佩戴长梯形红石坠的现代复制件，展示由窄端贯通圆孔穿绳的方式。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

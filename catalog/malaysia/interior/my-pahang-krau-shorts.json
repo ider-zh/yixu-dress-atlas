@@ -26,7 +26,7 @@
   ],
   "short": "原照片靠左的男子穿宽松短裤，裤脚至膝附近。腰缘有密集褶，裤身可见纵向垂折。",
   "background": "Evans 摄，剑桥大学考古及人类学博物馆 LS.124122.TC1，档案记为两位长者与一名幼童。背篓记录了携带方式。",
-  "caveat": "复原仅呈腰以下着装，未纳入背篓。原色、裤腰固定方式与摄影前后的用衣场合未详。",
+  "caveat": "服饰参考照片左侧人物可见的短裤。原色、裤腰固定方式、相配上衣、鞋履与穿着场合未详。",
   "sources": [
     [
       "剑桥大学考古及人类学博物馆 · Krau 河人物，LS.124122.TC1",
@@ -37,5 +37,12 @@
       "https://collections.maa.cam.ac.uk/media/library_images/thumbnail/729144_LS.124122.TC1.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成彭亨成年模特试穿宽松及膝短裤，展示腰缘密褶与裤身纵向垂折。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

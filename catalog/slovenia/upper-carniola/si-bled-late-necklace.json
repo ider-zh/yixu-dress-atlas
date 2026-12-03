@@ -25,12 +25,19 @@
   "material": "琥珀、玻璃，长约 51 厘米",
   "short": "串饰呈不规则深浅珠列，不同材质、颜色和珠径相间。",
   "background": "馆方将其放在六世纪本地罗马化人群的饰品脉络下。此条不以装饰推断个人族属。",
-  "caveat": "年代跨站内导览分界，采用区间中段。照片组合中相邻金属环另属其他器件。",
+  "caveat": "年代跨站内导览分界，采用区间中段。主图根据馆藏琥珀与玻璃串饰演示珠列，原串线、衣领和个别珠片色泽为推定。",
   "sources": [
     [
       "斯洛文尼亚国家博物馆 · S 514",
       "https://www.nms.si/en/collections/online-collections/archaeological-collection/11844-Jewellery-of-the-indigenous-Roman-population"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立模特佩戴串起的深浅不规则琥珀与玻璃珠，大小、材质和色泽相间。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

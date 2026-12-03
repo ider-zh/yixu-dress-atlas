@@ -26,12 +26,19 @@
   "material": "红色细条织物及带纹领巾，纤维未详",
   "short": "女子用双手将红色大布拉到头顶，深色细条顺布面竖落，红色颈巾另有浅色几何纹。",
   "background": "摄影者 Fawzi Demmane 将这幅 2019 年人像标为杰里德传统着装。图中显示布缘、领巾与头罩一起出现。",
-  "caveat": "照片所见为头肩与部分上身，复原保持同一裁幅。布料连接、色值和内层构造为近似。",
+  "caveat": "照片支持红色覆布、竖向细深条及颈巾浅几何纹。试穿使用独立模特和不同手势；精确色值、布料连接及内衣构造为推定。",
   "sources": [
     [
       "Fawzi Demmane · Portrait of a Tunisian Woman from Djerid",
       "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Tunisian_Woman_from_Djerid.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特展示自然落在头肩的红色细条披布与几何纹颈巾。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

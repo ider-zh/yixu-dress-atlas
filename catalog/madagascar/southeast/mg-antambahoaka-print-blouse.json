@@ -26,12 +26,19 @@
   ],
   "short": "侧像中上衣为高圆领，浅调长袖密布小深纹，腰侧露出深调叠布，细辫贴头集中在后方。",
   "background": "1908 年的明信片集收录这件《安坦巴胡阿卡妇女侧像》。题名保留历史社群用语。",
-  "caveat": "仅依据档案影像可见轮廓，衣纹是否由印染制成、实际颜色和腰层长度未详。",
+  "caveat": "档案图像支持高圆领、浅调密纹袖及腰侧叠布。图案工艺、原色、腰层具体长度未获确认。",
   "sources": [
     [
       "维基共享资源 · Femme Antambahoaka de profil",
       "https://commons.wikimedia.org/wiki/File:Femme_Antambahoaka_de_profil.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特正面斜角展示高圆领、密纹长袖及深色腰侧叠布。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

@@ -25,7 +25,7 @@
   ],
   "short": "棕红细条之间有两条深地浅纹带，几何纹由套叠菱线和旋折纹组成。",
   "background": "馆方将这件礼裙登记为托拉查人的 sora langi’，年代和两个可能地点均保留馆方判断。",
-  "caveat": "复原只示范裙布的着装体量。包裹方向、前后纹带在人体上的位置为推定。",
+  "caveat": "包裹方向、固定方法、前后纹带位置及素色上衣为推定。",
   "sources": [
     [
       "大都会艺术博物馆 · 托拉查女子礼裙 1999.47.182",
@@ -34,5 +34,12 @@
   ],
   "reference": "images/id-toraja-sora-langi-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "托拉查女子礼裙 1999.47.182，大都会艺术博物馆 Open Access（CC0）。图像已缩放并转为 WebP。"
+  "caption": "托拉查女子礼裙 1999.47.182，大都会艺术博物馆 Open Access（CC0）。图像已缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成托拉查成年模特围穿棕红细条裙布，展示深地浅纹带与裙幅重叠。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

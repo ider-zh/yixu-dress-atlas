@@ -25,7 +25,7 @@
   ],
   "short": "成对袜面以红、白、深色及蓝绿线构成几何图列，踝部有横条，足面有细边。",
   "background": "馆方将厚羊毛袜编为吉兰男装。研究中心于 1998 年 7 月从马苏莱集市购得此对袜子。",
-  "caveat": "图展示脚和踝在穿着状态的织纹伸展。脚型、袜口高度和搭配裤装为示意。",
+  "caveat": "主图用独立模特示意手织袜穿着时的立体织纹。袜口高度、脚形、织纹细部及卷裤搭配均为示意。",
   "sources": [
     [
       "莱顿纺织研究中心 · 吉兰男子手织羊毛袜 TRC 1998.0104",
@@ -36,5 +36,12 @@
       "https://trc-leiden.nl/trc-digital-exhibition/index.php/beyond-the-chador-regional-dress-from-iran/item/254-2-caspian-coast"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人坐姿穿吉兰几何纹羊毛袜，兼顾模特面部和袜面纹列。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

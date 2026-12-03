@@ -26,12 +26,19 @@
   "material": "再利用丝织物，短袖与黄色饰边",
   "short": "玫红裙身配黄色胸部饰面、袖口与腰部细线，下层在腰线聚褶。",
   "background": "乡村服饰研究将该件作为成年旧丝裙面料转用于童装的实例。",
-  "caveat": "按馆藏地筛选。年代为估计，复原只呈现展品外观。",
+  "caveat": "按馆藏地筛选，年代为估计。主图参考展品的玫红裙身、黄色胸饰与条纹，鞋履和衣裙穿着后的长度属推定。",
   "sources": [
     [
       "《塞浦路斯研究中心期刊》 · 乡村女性服饰，图版",
       "https://journals.openedition.org/cchyp/pdf/1827#page=13"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构描述独立生成写实模特",
+    "promptSummary": "独立儿童模特穿玫红色短袖褶裙，展示黄色胸饰、条纹袖口和聚褶腰线。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

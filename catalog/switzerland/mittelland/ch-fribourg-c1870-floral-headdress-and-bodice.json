@@ -29,12 +29,19 @@
   ],
   "short": "深色裙装上方有高高的圆筒形花冠。胸衣缀交错浅绳和圆形垂饰，深色长袖表面另有浅色纹带。",
   "background": "馆藏肖像用正视构图呈现服饰。高花冠、胸前的几何层次与深色衣身形成明暗对比，让黑白照片仍能保留下装饰的相对位置。",
-  "caveat": "照片只提供明暗关系。复原使用低饱和的深褐色衣料，花冠、布纹、垂饰材质和下摆全长仍未详。",
+  "caveat": "试穿示意依据单色照片的明暗关系。具体花材、衣料原色、下摆全长及垂饰材质不明。",
   "sources": [
     [
       "SWI swissinfo.ch · 瑞士国家博物馆藏弗里堡女性服饰肖像",
       "https://www.swissinfo.ch/eng/costume-then-and-now/8980350"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特展示圆筒花冠、深色衣着、胸前交错浅绳和圆形垂饰。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

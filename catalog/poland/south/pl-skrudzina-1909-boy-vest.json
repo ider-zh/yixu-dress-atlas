@@ -40,5 +40,12 @@
       "https://artsandculture.google.com/story/traditional-polish-folk-costumes-in-photography-the-state-ethnographic-museum-in-warsaw/yAXRn0pMXstMIQ?hl=en"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立儿童模特展示家族旧照中央儿童的浅衫、朴素深短马甲与长裤。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

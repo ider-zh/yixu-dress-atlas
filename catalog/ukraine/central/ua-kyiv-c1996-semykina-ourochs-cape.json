@@ -41,5 +41,12 @@
       "https://ukurier.gov.ua/uk/articles/lyudmila-semikina-zahar-berkut-zapochatkuvav-moyu-/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特穿着深灰黑宽披风、两侧灰带、中央铜色几何长幅与带铃状饰件的弧形头饰。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

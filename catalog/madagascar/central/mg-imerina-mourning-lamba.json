@@ -27,7 +27,7 @@
   ],
   "short": "人物正面头发在两侧散展成大片轮廓，浅调披布覆在双肩，颈前以折边相交。",
   "background": "历史明信片题为 Femme en deuil（服丧妇女）。这种题名出自出版者，记录其所呈现的一位人物。",
-  "caveat": "明信片可能经过摆拍。复原只取头肩可见装束，不能确定丧期、具体家族习俗和原色。",
+  "caveat": "明信片可能经过摆拍。试穿参考可见的浅调双肩披布与相交折边；原色、具体丧期与家族习俗未能确定。",
   "sources": [
     [
       "维基共享资源 · Tananarive，Femme en deuil",
@@ -40,5 +40,11 @@
   ],
   "reference": "images/mg-imerina-mourning-lamba-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "约 1900 年《Femme en deuil》历史明信片，维基共享资源标注公有领域。等比缩放转为 WebP。"
+  "caption": "约 1900 年《Femme en deuil》历史明信片，维基共享资源标注公有领域。等比缩放转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构模特的三分之二侧面构图演示两侧散发及双肩相交的披布折边。"
+  }
 }

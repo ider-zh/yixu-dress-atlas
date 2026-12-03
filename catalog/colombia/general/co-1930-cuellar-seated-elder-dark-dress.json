@@ -2,7 +2,10 @@
   "id": "co-1930-cuellar-seated-elder-dark-dress",
   "title": "约 1930 年乡村合影中年长女性的深色衣裙",
   "date": 1930,
-  "yearRange": [1930, 1930],
+  "yearRange": [
+    1930,
+    1930
+  ],
   "when": "约 1930 年（档案估计）",
   "era": "近现代",
   "country": "哥伦比亚",
@@ -11,16 +14,37 @@
   "colombiaRegion": "地点未详",
   "indexPlace": "哥伦比亚 · 地点未详",
   "place": "哥伦比亚一所乡村住宅外（照片场景），档案未注明省市。",
-  "group": ["女性", "年长者"],
+  "group": [
+    "女性",
+    "年长者"
+  ],
   "evidenceType": "黑白档案照片 · Gumersindo Cuéllar Jiménez，FT1414，rbbr3962_1967",
   "evidence": true,
-  "tags": ["乡村服饰", "老年服饰", "深色长裙", "合影"],
+  "tags": [
+    "乡村服饰",
+    "老年服饰",
+    "深色长裙",
+    "合影"
+  ],
   "short": "合影中央的年长女性端坐，穿高领深色衣裙。上衣肩胸可见较深的花纹带，腰线收紧，长裙垂至地面附近。",
   "background": "古梅尔辛多·奎利亚尔在一所乡村住宅外拍下一名男子、两名成年女性与一名幼儿。中央长者与站立的女性都穿深色衣裙，领口与裙长各异。",
   "caveat": "档案将拍摄年记为约 1930 年，图谱以该年排序。黑白照片中的色相、纤维、肩胸饰片材质和被裙摆遮住的鞋均未详；复原以近炭色面料和深色花纹呈现灰阶。",
   "sources": [
-    ["哥伦比亚共和国银行虚拟图书馆 ·《合影 24》", "https://cdm17054.contentdm.oclc.org/digital/collection/p17054coll19/id/1470"],
-    ["哥伦比亚共和国银行数字馆藏 · 目录元数据", "https://cdm17054.contentdm.oclc.org/digital/api/singleitem/collection/p17054coll19/id/1470"]
+    [
+      "哥伦比亚共和国银行虚拟图书馆 ·《合影 24》",
+      "https://cdm17054.contentdm.oclc.org/digital/collection/p17054coll19/id/1470"
+    ],
+    [
+      "哥伦比亚共和国银行数字馆藏 · 目录元数据",
+      "https://cdm17054.contentdm.oclc.org/digital/api/singleitem/collection/p17054coll19/id/1470"
+    ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特站立试穿高领深色长衣，保留肩胸同色饰带和收腰结构。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -26,12 +26,19 @@
   ],
   "short": "坐姿人物戴贴头帽，长衣下垂至足边，外布绕过大腿，在膝部叠出横向褶层。",
   "background": "卢浮宫把陶俑编为年长的保姆，并识别出 chiton 长衣和 himation 披衣。这一人物类型能补充古代年长者的图像记录。",
-  "caveat": "断代跨古典晚期和希腊化初期，按馆方分期归组。复原聚焦老年穿者，省略怀中婴孩；配色和料质为推定。",
+  "caveat": "断代跨古典晚期和希腊化初期，按馆方分期归组。主图用独立模特斜坐展示腿上披层，省略幼儿。配色、料质和鞋履为推定。",
   "sources": [
     [
       "卢浮宫 · 坐姿保姆陶俑 MNB 1003",
       "https://collections.louvre.fr/ark:/53355/cl010279925"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立长者模特斜坐，展示贴头帽、及足长衣与腿上横绕的披布。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

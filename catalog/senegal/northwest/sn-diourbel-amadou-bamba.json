@@ -26,7 +26,7 @@
   ],
   "short": "宽大的白衣从肩垂近地面，袖口层叠。浅白头布环绕头颈并遮过部分面容，袍边下露出一只着凉鞋的脚。",
   "background": "照片约摄于 1913 年，艾哈迈杜·班巴约六十岁。Paul Marty 1917 年的《Études sur l’Islam au Sénégal》刊载该影像。",
-  "caveat": "现有单色照片记录正面轮廓。复原的用布厚度、内着层数和鞋面细节为近似。",
+  "caveat": "照片可见白色长衣、层叠袖和环绕面颈的头布。用布厚度、内着层数与鞋履样式为演示性推定。",
   "sources": [
     [
       "大都会艺术博物馆 · 萨赫勒历史影像，久尔贝勒班巴像",
@@ -43,5 +43,11 @@
   ],
   "reference": "images/sn-diourbel-amadou-bamba-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "约 1913 年历史照片，大都会艺术博物馆标注为公有领域，整幅转为 WebP。"
+  "caption": "约 1913 年历史照片，大都会艺术博物馆标注为公有领域，整幅转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构模特的斜向迈步姿势演示白色长衣、层叠袖口及蒙面头布。"
+  }
 }

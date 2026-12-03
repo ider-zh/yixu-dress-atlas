@@ -26,12 +26,19 @@
   "material": "面料未详",
   "short": "肩线向外展，短上衣袖口宽开，胸前留垂直衣襟。",
   "background": "历史档案标注其为本地城镇装，拍摄者为 Justina Mlađenović。",
-  "caveat": "主图仅示肖像覆盖的可辨部位；档案断代跨 1918 年，取区间中段。",
+  "caveat": "照片主要可辨上身。主图以下装与鞋履示意搭配，颜色、纤维及未见构造属推定。档案断代跨 1918 年，取区间中段。",
   "sources": [
     [
       "萨拉热窝历史档案馆／格拉茨大学 · ZF-1022",
       "https://gams.uni-graz.at/o:vase.2167"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特演示开展肩线、宽口饰边袖和垂直衣襟。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

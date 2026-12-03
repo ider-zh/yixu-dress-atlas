@@ -25,7 +25,7 @@
   "material": "金",
   "short": "直径约 1.9 厘米。扁金片组成连续回环，焊接在上下两道扭绳纹环带之间。",
   "background": "戒指出自一处精英宅址。展览将其置于当地米德拉尔统治者推动城市发展、锡吉勒马萨参与跨撒哈拉贸易的背景下。",
-  "caveat": "该时期当地另有米德拉尔政权，国家时间线用于同步检索。复原手部只示意戒指的相对尺度，佩戴者及所戴手指未知。",
+  "caveat": "同期还有米德拉尔政权，国家时间线仅用于同步检索。演示显示金戒指的尺寸、连续回环与扭绳边；所戴手指及穿者未获确认。",
   "sources": [
     [
       "Northwestern University · Caravans of Gold，NP2006-1",
@@ -40,5 +40,11 @@
       "https://www.blockmuseum.northwestern.edu/images/exhibitions-images/2019/22-caravansofgold-ring.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构成年模特在手指上试戴戒指，展示上下扭绳纹边和居中的连续金带回环。"
+  }
 }

@@ -25,12 +25,19 @@
   "material": "银片制空心珠",
   "short": "一枚耳饰可见四颗空心立珠，下珠较大，见颗粒纹和钩环。",
   "background": "Ungerman 记录第 64 号墓两件饰物，并引述 Maneva 对本地类型与 10 世纪的联系。",
-  "caveat": "主图只呈研究图版所示的一枚。断代以类型比较为主，个人年龄和性别未详。",
+  "caveat": "主图以独立模特展示研究图版中的一枚。断代以类型比较为主，耳饰具体尺度、肤发与服饰搭配及墓主年龄和性别未详。",
   "sources": [
     [
       "捷克科学院考古研究所 · Šimon Ungerman，图 61.1",
       "https://www.arub.cz/wp-content/uploads/spisy_arub_69.pdf#page=112"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人试戴图 61.1 的四珠耳饰，突出弧中连接、成对侧珠和较大的下垂珠。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

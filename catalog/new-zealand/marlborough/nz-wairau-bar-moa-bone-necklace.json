@@ -40,5 +40,12 @@
       "https://marlboroughmuseum.org.nz/te-pokohiwi"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特佩戴成列骨片及中央弯折双尖骨坠，头部与项饰同框。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

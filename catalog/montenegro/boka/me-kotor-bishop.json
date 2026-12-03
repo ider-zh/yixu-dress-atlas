@@ -26,12 +26,19 @@
   "material": "壁画颜料；纤维未详",
   "short": "壁画中央有低锥形浅帽、装饰带与披在胸肩、带黑色十字的浅色礼仪衣层。",
   "background": "圣路加教堂建于 1195 年，现存早期壁画以基督教圣人为题。",
-  "caveat": "主图取壁画中可读的胸肩结构。关于人物身份的不同解读与衣料无涉。",
+  "caveat": "研究指出中央人物戴低锥帽，礼仪肩带绕颈而下，外披有花纹。人物身份仍有不同解读；织物、色泽和衣层固定方式为演示推定。",
   "sources": [
     [
       "Hrčak · 科托尔圣路加教堂壁画研究，图 2",
       "https://hrcak.srce.hr/file/284970"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特演示低锥帽、带十字的绕颈礼仪肩带和花纹外披。",
+    "reason": "已重新生成，等待独立对照史料复核。"
+  }
 }

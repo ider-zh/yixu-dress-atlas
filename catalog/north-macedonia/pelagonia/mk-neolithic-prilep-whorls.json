@@ -32,5 +32,9 @@
       "https://www.cip-cpr.org/downloads/Neolitot_vo_Makedonija.pdf#page=201"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "主图展示陶与石纺轮。它们是制纱工具，现有史料未指出制成了哪类衣物。"
+  }
 }

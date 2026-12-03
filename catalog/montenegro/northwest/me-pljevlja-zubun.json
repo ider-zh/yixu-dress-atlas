@@ -26,7 +26,7 @@
   "material": "织物；装饰边",
   "short": "无袖长身开襟，前缘饰条和边缘走线在光下可辨。",
   "background": "采蒂涅民族志馆收有普列夫利亚同地区外衣和围裙。",
-  "caveat": "展品为单件；与其他普列夫利亚馆藏共同展出无法确认原曾成套。",
+  "caveat": "展品为单件，不能据同展的其他衣物认定原曾成套。主图的衬衣、裙和鞋为示意搭配，外衣颜色、纹样细部和衣缘走线仅近似馆照。",
   "sources": [
     [
       "图像档案 · Sailko／黑山国家博物馆民族志馆",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/me-pljevlja-zubun-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码"
+  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人穿无袖长身外衣，展示窄开襟、胸前纵向纹带和衣缘走线。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

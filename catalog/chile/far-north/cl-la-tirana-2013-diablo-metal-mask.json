@@ -27,7 +27,7 @@
   ],
   "short": "画面中正视镜头的舞者戴一件彩绘金属面具。两侧饰浅绿色圆盘，面具上方有多层卷曲的彩色凸饰。深底胸片有亮银色卷纹和黄色点饰，肩袖呈亮蓝。",
   "background": "这张照片来自《圣地亚哥时报》的拉蒂拉纳节新闻摄影。该节庆汇聚多个宗教舞队，魔鬼形象是当地魔鬼舞的重要表演角色。",
-  "caveat": "原照截断面具的部分外缘及下装，不宜推定整体穿着。复原只展示面具和上身，顶角及外缘在原照中被裁切，复原根据可见的对称布局示意补全；可辨纹样和胸前小徽记均简化；档案未载穿着者年龄或性别。日期按档案与本月节庆一致使用 2013 年 7 月，不推定具体拍摄日。",
+  "caveat": "史料为活动照片。主图据照片演示面具和胸肩衣层，图中未见的下装与鞋履为展示搭配。",
   "sources": [
     [
       "Jared Lucky / The Santiago Times · 新闻摄影与授权核查",
@@ -49,5 +49,12 @@
   "evidence": true,
   "reference": "images/cl-la-tirana-2013-diablo-metal-mask-reference.webp",
   "caption": "Jared Lucky 摄，《A Diablo》，The Santiago Times / Wikimedia Commons，CC BY 2.0。保留原图水印，完整画面转为 WebP。",
-  "referenceKind": "证据参考图"
+  "referenceKind": "证据参考图",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成模特以全身侧转站姿试穿拉蒂拉纳彩绘金属面具及蓝袖深底胸衣，保留两侧圆盘与上方彩色卷曲结构。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -26,7 +26,7 @@
   "material": "带纹礼帽及层叠袍服；纤维未详",
   "short": "中央坐者戴帽顶上扬的礼帽，肩部与袍身有多重明暗纹理。",
   "background": "影像所摄为时任德布拉贾乔格列祖古（Chogley Tulku），提供王朝建立前的礼服图像。",
-  "caveat": "原件为低照度单色照片，主图仍用灰阶，仅示意可辨帽形和上身。图案、遮挡部分与实色未定。",
+  "caveat": "原件是低照度单色照片。帽色、纹样、衣料与下装遮挡部分不能直接确认，主图为服饰结构示意。",
   "sources": [
     [
       "约翰·克劳德·怀特 · 乔格列祖古影像",
@@ -37,5 +37,12 @@
       "https://searcharchives.bl.uk/catalog/040-003040744"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成不丹成年模特站立试戴侧翼上扬、有中央尖饰和圆纹的礼帽，试穿肩部交叠披袍。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

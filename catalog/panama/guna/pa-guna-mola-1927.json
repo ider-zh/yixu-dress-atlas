@@ -26,7 +26,7 @@
   "material": "莫拉织物与馆方所称金质鼻环、耳饰",
   "short": "女性上衣前有高对比的弯曲图纹，浅袖下方有短褶；鼻部和耳旁可辨金属饰件。",
   "background": "瑞典世界文化博物馆的 SMVK 004449 附有古纳服饰和鼻饰说明。",
-  "caveat": "黑白影像只支持服装层次和纹样，主图未推定原衣料色值。",
+  "caveat": "黑白史料提供服装层次与正面纹样的证据。试穿图采用演示性中性配色，具体色值与织纹细节属推定。",
   "sources": [
     [
       "瑞典世界文化博物馆 · 1927 年古纳莫拉穿着照，SMVK 004449",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/pa-guna-mola-1927-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Erland Nordenskiöld 摄，瑞典世界文化博物馆 SMVK 004449。公有领域，原图缩放转 WebP。"
+  "caption": "Erland Nordenskiöld 摄，瑞典世界文化博物馆 SMVK 004449。公有领域，原图缩放转 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成古纳成年模特试穿浅色褶袖衫，胸腹配深浅对比鲜明的弯纹莫拉拼片，配鼻饰与耳饰。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

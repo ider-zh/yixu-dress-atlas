@@ -26,12 +26,19 @@
   "material": "金丝、金片",
   "short": "数段细金丝结构借小环连接，扣环两旁有边缘呈锯齿的三角片。",
   "background": "出土时女孩衣物配有金饰；此条取展出金项链，馆方另记录同墓有手镯和戒饰。",
-  "caveat": "主图只对照馆藏摄影示结构。墓中未保存可对应的面料，不补全佩戴套装。",
+  "caveat": "主图以馆藏金链展示细线、小连接环和边缘带锯齿的三角扣片。墓中未保存可对应面料，衣色、配穿与扣片的佩戴朝向为推定。",
   "sources": [
     [
       "卢布尔雅那城市博物馆 · 埃莫纳女孩金饰",
       "https://mgml.si/en/city-museum/exhibitions/397/emonan-girls-golden-jewellery/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立儿童模特佩戴细小的金丝环接链，镜头可见颈胸与链身。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

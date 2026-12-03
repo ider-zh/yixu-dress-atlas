@@ -26,7 +26,7 @@
   "material": "有缘饰的外衣、长内层和小腿衣；纤维未详",
   "short": "长外衣面上有与边沿反差明显的线，内层下摆宽，向下可见相对紧窄的小腿衣。",
   "background": "卢雷照与同一工作室刊出的马特照都留下男性全身像，可对读长外层和下装。",
-  "caveat": "以摄影师活动和去世年份为外限，按中段编入时间线。影像为灰阶重刊；选择全身衣形，删去影棚道具及所持物。",
+  "caveat": "以摄影师活动和去世年份为外限，按中段编入时间线。试穿依据灰阶重刊所见的衣层和明暗。颜色、纤维、鞋履与未见的内层细节属推定。",
   "sources": [
     [
       "马鲁比国家摄影博物馆 · 摄影档案",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/al-lure-wool-coat-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Pjetër Marubi · 公共领域 · 缩放、转码"
+  "caption": "Pjetër Marubi · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，按档案服饰结构独立构图",
+    "promptSummary": "由另一位成年模特演示卢雷档案所见的饰边长外衣、宽内衣摆和收窄的小腿衣，采用独立步姿。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

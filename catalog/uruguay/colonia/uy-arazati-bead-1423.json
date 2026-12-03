@@ -25,12 +25,23 @@
   "material": "贝壳，毫米级扁圆珠",
   "short": "图 2b 的 4 号浅色扁圆珠有居中孔，边缘略不齐。",
   "background": "报告将贝珠与两名儿童的埋葬相关联；同一组合的一颗贝珠测年为 1423±7 cal CE。",
-  "caveat": "图版未说明所示贝珠是否即测年样本。出土关系无法确定生前由谁佩戴、怎样穿线或所处身体位置。",
+  "caveat": "未确认图示贝珠是否即测年样本或对应测量表中的编号。论文记录同组外径约 4–8 毫米、孔径约 1–2 毫米。演示图采用这一范围内的现代穿绳复制件；生前佩戴者、佩戴位置及原先穿线方式未确认。",
   "sources": [
     [
       "Beovide、Lorenzo 与 Martínez · 阿拉萨蒂考古饰件，第 4–5 页",
       "https://revistas.uam.es/arqexp/article/download/12595/14696#page=4"
+    ],
+    [
+      "Beovide、Lorenzo 与 Martínez · 阿拉萨蒂贝珠直径和孔径（图文第 61 页起）",
+      "https://revistas.uam.es/arqexp/article/download/12595/14696#page=11"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，独立合成模特演示复制件穿戴",
+    "promptSummary": "独立合成成年模特以细绳佩戴扁圆穿孔贝珠复制件。外形按图 2b 第 4 件，约 6 毫米外径与约 1.5 毫米孔径为依据同组测量选择的演示比例。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

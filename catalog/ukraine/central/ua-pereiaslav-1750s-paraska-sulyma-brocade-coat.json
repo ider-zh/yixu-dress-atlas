@@ -28,7 +28,7 @@
   ],
   "short": "画中的帕拉斯卡戴高耸深色头饰，浅色内衣胸前有纵向花饰与成排横带。外衣披在肩上，宽袖和前襟显露花叶装饰及深色绒毛状镶边。",
   "background": "国家美术馆识别她为谢缅·苏利马之妻。与夫妇共有的家族肖像背景相参，此画提供了哥萨克上层女性礼仪穿着的图像证据。乌克兰科学院出版物将此画标作 1753 年，馆方采用 18 世纪 50 年代。",
-  "caveat": "复原只画原作可见的上身和衣袖。帽体内部结构、绘饰与织纹的对应、翻边所用具体兽毛及画面缺失部位均未确证。",
+  "caveat": "原作只及上身。帽内部结构、织纹、翻边毛料和试穿图中未见的下装、鞋履属推定。",
   "sources": [
     [
       "乌克兰国家美术馆 · 帕拉斯卡·苏利马肖像",
@@ -52,5 +52,12 @@
   "country": "乌克兰",
   "region": "欧洲",
   "evidence": true,
-  "reference": "images/ua-pereiaslav-1750s-paraska-sulyma-brocade-coat-reference.webp"
+  "reference": "images/ua-pereiaslav-1750s-paraska-sulyma-brocade-coat-reference.webp",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特演示肖像中可辨的织锦外衣、叠层开襟和软帽。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

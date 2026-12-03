@@ -25,12 +25,19 @@
   ],
   "short": "锈褐底布上分布浅色卷须与菱形纹，主纹沿纵轴对称，两条长边各有深色条带。",
   "background": "澳大利亚 Powerhouse 藏 A7966-5。伊班人称此裙幅为 kain kebat，平纹以成对经纬构成，经纱预先扎染。",
-  "caveat": "区间跨越时间线上的 1941 年界线，按中值索引。平铺图示意纹样的布局，个别纹样、个人穿法与相配上衣未详。",
+  "caveat": "区间跨越时间线上的 1941 年界线，按中值索引。馆藏平铺图支持纹样和边带布局；个别纹样、围裹方式、固定方式和上衣为演示性推定。",
   "sources": [
     [
       "Powerhouse 博物馆 · 伊班裙幅 A7966-5",
       "https://collection.powerhouse.com.au/object/195136"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成伊班成年模特穿着锈褐棉质经纱扎染围裙，纵向展示浅色卷须、菱形纹及深色边带。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

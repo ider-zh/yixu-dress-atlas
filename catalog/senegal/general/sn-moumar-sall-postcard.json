@@ -26,7 +26,7 @@
   ],
   "short": "照片中的长者穿深色外套、马甲和长裤，配对比鲜明的浅领、领带和袖口，手持圆顶帽和手杖。",
   "background": "史密森尼档案 EEPA SG-20-26 保留明信片题注，题为译员 Moumar Sall。报道另对纸卡上的姓名和卒年提出异议。",
-  "caveat": "1907 为卡面所述卒年，该年未确认为拍摄日期。索引代表早期明信片年代；个人身份按原题标注，服装原色未知。",
+  "caveat": "1907 年为卡面所述卒年，拍摄日期未知；个人身份依据原题。主图采用虚构模特，衣料色值和手工细节为演示推定。",
   "sources": [
     [
       "史密森尼 Eliot Elisofon 摄影档案 · EEPA SG-20-26",
@@ -37,5 +37,12 @@
       "https://www.leral.net/Samba-Fal-ancien-interprete-rediffusion_a176993.html"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构年长模特站姿展示深色三件套、明亮衬领袖口及浅色领带。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

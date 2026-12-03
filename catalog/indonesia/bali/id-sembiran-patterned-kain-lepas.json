@@ -25,7 +25,7 @@
   ],
   "short": "织物大部分为深色素面，较窄的横带有毗邻的几何纹，可与大片底纹区分。",
   "background": "大都会艺术博物馆将这件巴厘织物登记为 kain lepas，即未缝成筒的围布。",
-  "caveat": "图以一幅围布示范包裹。围布织纹随折褶的位置、穿用者及配色以实物照片可证范围为限。",
+  "caveat": "围布原有纹带及底色见实物照片。纹带在人体上的落点、围裹方向与相配上衣为演示性推定。",
   "sources": [
     [
       "大都会艺术博物馆 · 瑟姆比兰围布 1988.104.26",
@@ -34,5 +34,12 @@
   ],
   "reference": "images/id-sembiran-patterned-kain-lepas-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "瑟姆比兰围布 1988.104.26，大都会艺术博物馆 Open Access（CC0）。图像已缩放并转为 WebP。"
+  "caption": "瑟姆比兰围布 1988.104.26，大都会艺术博物馆 Open Access（CC0）。图像已缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成巴厘成年模特试穿瑟姆比兰深色围布，展示大片素面及较窄横向几何纹带。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

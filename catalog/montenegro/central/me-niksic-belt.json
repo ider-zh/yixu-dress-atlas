@@ -26,12 +26,19 @@
   "material": "银",
   "short": "宽腰带由连续的金属饰片组成，可见连接方式与扣合处。",
   "background": "贝尔格莱德民族志博物馆收藏，编号 8609。",
-  "caveat": "早期 20 世纪的宽断代可能跨越 1918 年，条目按世纪初归档。",
+  "caveat": "馆方定为 20 世纪上半期。主图由独立模特演示五片银饰腰带、正面细工和垂链的着身关系。腰带与内衫、暗色衣料的搭配为推定。",
   "sources": [
     [
       "贝尔格莱德民族志博物馆 · 黑山服饰馆藏",
       "https://etnografskimuzej.rs/en/zbirka/folk-costumes-from-montenegro/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特将宽银腰带扣在身上，展示中央高起饰牌、两侧方片及中心垂链。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

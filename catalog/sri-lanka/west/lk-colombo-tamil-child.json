@@ -25,7 +25,7 @@
   ],
   "short": "儿童穿合体短袖衫，花纹长布自腰间斜上肩头，其边缘有多道纹带。颈前佩层叠饰件，双臂及腕部有环饰。",
   "background": "新西兰国立博物馆藏 O.021120，馆方登记为泰米尔儿童肖像。照片中儿童立在椅子上。",
-  "caveat": "穿者性别和具体年龄未载。复原移去椅子，按相片明暗表现织物和饰件，实际颜色及金属成分未知。",
+  "caveat": "穿者性别和具体年龄未载。主图使用独立合成儿童模特依档案衣层演示；纤维、配色、金属成分和未见的穿法均未确定。",
   "sources": [
     [
       "新西兰国立博物馆 Te Papa · Tamil child，O.021120",
@@ -34,5 +34,12 @@
   ],
   "reference": "images/lk-colombo-tamil-child-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "新西兰国立博物馆 Te Papa，O.021120（无已知版权限制），整幅缩放并转为 WebP。"
+  "caption": "新西兰国立博物馆 Te Papa，O.021120（无已知版权限制），整幅缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特以独立站姿演示短袖衣、由腰斜搭过肩的多边纹长布、颈前层饰及臂腕环饰。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

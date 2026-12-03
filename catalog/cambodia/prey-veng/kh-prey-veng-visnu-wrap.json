@@ -25,7 +25,7 @@
   ],
   "short": "窄布边沿髋部横过，腰腹中间聚起折叠布端，布幅在膝上收拢。",
   "background": "柬埔寨国家博物馆将布料描述为矩形围布，腹前打结，余幅从两腿间绕过，在后腰收住。",
-  "caveat": "采用馆方 6 世纪断代将条目纳入最早阶段；风格研究也把它与 7 世纪初的样式比较。图以研究附图的雕塑为准，服装面料、色泽和打结细节为推定。",
+  "caveat": "馆方断代为 6 世纪，风格研究也拿它与 7 世纪初样式比较。主图以研究附图的雕塑为据，面料、色泽、打结以及相配上衣为推定。",
   "sources": [
     [
       "柬埔寨国家博物馆 · 毗湿奴 B.343 / Ka.1597",
@@ -36,5 +36,12 @@
       "https://asset.ams.com.kh/khmercivilization/media/Vishnu-Tuol-Dai-Buon.pdf#page=5"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成柬埔寨模特试穿膝上短围布，展示窄髋边、腰腹中央折叠布端和双腿收束。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

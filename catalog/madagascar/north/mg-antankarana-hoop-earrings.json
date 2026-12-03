@@ -26,12 +26,19 @@
   ],
   "short": "发束沿头侧成团排列，耳边垂环，颈前还有短链一类的饰件。浅调布从胸前折过，可辨低对比纹线。",
   "background": "史密森学会所藏明信片按原注归入安坦卡拉纳妇女肖像，邮戳可帮助核对年代。",
-  "caveat": "邮戳标记流转日期，原相摄年不明。复原用素色内层承托披布，耳饰材质与披布原色未详。",
+  "caveat": "明信片邮戳为流转日期，摄年不明。发束与饰件位置参考照片，耳环材料、披布原色及所配上衣为演示推定。",
   "sources": [
     [
       "史密森学会非洲艺术馆 · Femme Antankarana",
       "https://africa.si.edu/archives/object/sova-eepa-1985-014-ref5528"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特的斜向视角展示头侧发束、环形耳饰、短项链与浅色胸披。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

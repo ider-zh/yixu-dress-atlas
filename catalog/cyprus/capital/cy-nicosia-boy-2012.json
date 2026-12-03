@@ -26,7 +26,7 @@
   "material": "金色镶边深背心、白衫、红宽腰带与黑宽裤",
   "short": "深背心边上的金色线条、白领口、宽红腰带及膝部宽裤在现代彩照中可辨。",
   "background": "同组儿童着装供演出。条目选正面深背心男童。",
-  "caveat": "服饰为 2012 年舞台穿着。参考照片裁切至该男童并转码。",
+  "caveat": "原照记录 2012 年舞台穿着。主图采用独立儿童和新站姿，鞋、纹线细节和衣物的具体制作未获确认。参考照裁切至该男童。",
   "sources": [
     [
       "Seksen iki yüz kırk beş · 2012 民俗表演原照",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/cy-nicosia-boy-2012-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Seksen iki yüz kırk beş · CC0 · 原照局部裁切、转码"
+  "caption": "Seksen iki yüz kırk beş · CC0 · 原照局部裁切、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立儿童试穿金饰深背心、浅衫、红束腰和膝部宽裤。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

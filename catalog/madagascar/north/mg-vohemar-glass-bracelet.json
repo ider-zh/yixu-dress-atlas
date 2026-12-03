@@ -25,7 +25,7 @@
   ],
   "short": "图版中的近圆串饰含绿色、深色和红白蓝相间的珠子，夹有尺寸较大的长形珠。",
   "background": "Philippe Colomban 等用拉曼光谱分析 E1053 多色珠。墓地使用横跨较长时期，组内部分珠型有欧洲制作或贸易线索。",
-  "caveat": "16 世纪用于索引部分参照珠型。馆藏串法、最早使用的年代和原佩戴者无定论，腕部示意呈现珠型和比例。",
+  "caveat": "16 世纪用于索引所参照的珠型。最早使用年代、串法和佩戴者未获确认；腕部佩戴仅用于展示珠粒的比例及对比。",
   "sources": [
     [
       "Colomban 等 · 沃赫马尔墓地珠饰研究，图 1a′、1f 与图 2",
@@ -38,5 +38,11 @@
   ],
   "reference": "images/mg-vohemar-glass-bracelet-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Colomban 等（2021）图 1，尼姆博物馆珠饰，CC BY 4.0。整幅图版等比转为 WebP。"
+  "caption": "Colomban 等（2021）图 1，尼姆博物馆珠饰，CC BY 4.0。整幅图版等比转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构成年模特实际佩戴串饰，展示红白蓝纹珠、绿色珠和较长的管珠。"
+  }
 }

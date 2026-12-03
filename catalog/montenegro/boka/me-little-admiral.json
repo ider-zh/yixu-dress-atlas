@@ -27,7 +27,7 @@
   "material": "彩色照片；织物纤维未详",
   "short": "小提督身着深色短帽、礼服上衣，颈部浅色，照片另可见手套。",
   "background": "科托尔市政府照片记录六年级学生马蒂亚·拉迪米里担任小提督，在阳台诵读赞辞。",
-  "caveat": "按当地报道的学级归入年龄筛选，主图限上半身。服饰属节庆角色。",
+  "caveat": "年龄分组参考当地报道的学级。服饰属于节庆角色，照片支持深色帽和礼服、颈部浅色层及手套；新图使用独立模特。",
   "sources": [
     [
       "科托尔市政府 · 赞辞与节庆照片",
@@ -38,5 +38,12 @@
       "https://radiokotor.info/clanak/drustvo/matija-radimiri-mali-admiral-bokeljske-mornarice/0"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构儿童和独立站姿演示水手会深色帽、红色窄边礼服、浅色衬衣与白手套。",
+    "reason": "已重新生成，等待独立对照史料复核。"
+  }
 }

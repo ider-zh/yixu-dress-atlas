@@ -52,5 +52,12 @@
   ],
   "caption": "博亚纳教堂 1259 年捐建者壁画，左为德西斯拉娃、右为卡洛扬。维基共享资源所载公有领域壁画复拍，原幅转为 WebP。",
   "reference": "images/bg-boyana-1259-desislava-brocade-reference.webp",
-  "referenceKind": "证据参考图"
+  "referenceKind": "证据参考图",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特展示低冠、红披和带相向动物状团纹的金赭色长衣。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }
