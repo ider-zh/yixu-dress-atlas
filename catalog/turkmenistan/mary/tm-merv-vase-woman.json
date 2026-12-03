@@ -1,0 +1,48 @@
+{
+  "id": "tm-merv-vase-woman",
+  "title": "古梅尔夫彩绘陶罐左侧女子的红袖与蓝衣层",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "穆尔加布河与马雷绿洲",
+  "turkmenistanPeriod": "萨珊与早期伊斯兰绿洲",
+  "date": 499,
+  "yearRange": [
+    400,
+    599
+  ],
+  "when": "公元 5–6 世纪（馆目与研究）",
+  "indexPlace": "土库曼斯坦 · 古梅尔夫吉奥尔卡拉，出土地",
+  "place": "古梅尔夫吉奥尔卡拉，出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古彩绘陶器"
+  ],
+  "evidence": true,
+  "evidenceType": "考古彩绘陶器",
+  "material": "陶面彩绘；衣物纤维未详",
+  "short": "取宴饮画左侧人物，深红长袖有浅缘，前片较白，膝处有一层蓝色，足部见红色鞋筒。",
+  "background": "这件古梅尔夫陶罐保留宴饮人物的不同领、袖和衣长轮廓。",
+  "caveat": "衣片的结构与织物推定。图像色层较小且受出土后保存状态影响。",
+  "sources": [
+    [
+      "主要图证 · 考古彩绘陶器",
+      "https://www.museum.gov.tm/sites/default/files/Albom_Kitap_Dowlet_Muzeyi-2021.pdf#page=50"
+    ],
+    [
+      "The Silk Road · 梅尔夫彩陶器研究",
+      "https://edspace.american.edu/silkroadjournal/wp-content/uploads/sites/984/2017/09/srjournal_v9-2011.pdf#page=27"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "取宴饮画左侧人物，深红长袖有浅缘，前片较白，膝处有一层蓝色，足部见红色鞋筒。 衣片的结构与织物推定。图像色层较小且受出土后保存状态影响。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "tm-dashoguz-dress",
+  "title": "库尼亚乌尔根奇女礼裙的绣领与黄色织边",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "达绍古兹与花剌子模",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1950,
+  "yearRange": [
+    1950,
+    1951
+  ],
+  "when": "1950–1951 年",
+  "indexPlace": "土库曼斯坦 · 达绍古兹州库尼亚乌尔根奇区，制作与采集地",
+  "place": "达绍古兹州库尼亚乌尔根奇区，制作与采集地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "keteni 绸与刺绣线",
+  "short": "深红直身长袖衣在领部施小尺度浅金几何绣，前身两条细黄线为保留的织边。",
+  "background": "俄罗斯民族志博物馆藏 РЭМ 6620-8，记录由 28 岁的约穆特女工 Turylanova Denge 缝绣。",
+  "caveat": "领绣与织边依据实物，搭配和穿者外貌为示意。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/214792"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "深红直身长袖衣在领部施小尺度浅金几何绣，前身两条细黄线为保留的织边。 领绣与织边依据实物，搭配和穿者外貌为示意。"
+  }
+}

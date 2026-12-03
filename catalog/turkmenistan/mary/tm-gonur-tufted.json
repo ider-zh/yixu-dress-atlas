@@ -1,0 +1,51 @@
+{
+  "id": "tm-gonur-tufted",
+  "title": "戈努尔石像上的簇状纹样与宽衣身",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "穆尔加布河与马雷绿洲",
+  "turkmenistanPeriod": "史前绿洲与帕提亚",
+  "date": -2001,
+  "yearRange": [
+    -3000,
+    -1001
+  ],
+  "when": "公元前第 3–2 千纪（国家博物馆断代）",
+  "indexPlace": "土库曼斯坦 · 穆尔加布河古三角洲戈努尔遗址，出土地",
+  "place": "穆尔加布河古三角洲戈努尔遗址，出土地",
+  "group": [
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土组合石像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土组合石像",
+  "material": "石质造像；原衣材质未详",
+  "short": "雕像上躯与展开的长下衣分开，表面分区饰有成束的凸起纹样。",
+  "background": "馆方藏品图显示马尔吉亚纳组合石像的凸纹与分层。柏林展览将同遗址类似衣形与 kaunakes 类型联系。",
+  "caveat": "按石像解释衣层；凸纹性质、织物、颜色和穿者性别不确定。",
+  "sources": [
+    [
+      "主要图证 · 考古出土组合石像",
+      "https://www.museum.gov.tm/sites/default/files/Albom_Kitap_Dowlet_Muzeyi-2021.pdf#page=27"
+    ],
+    [
+      "柏林史前及早期历史博物馆 · 同遗址相关类型",
+      "https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2018/04/MVF_180321_Margiana_Pressebilder.pdf#page=1"
+    ],
+    [
+      "马尔吉亚纳展览图录",
+      "https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2018/04/04_MVF_180424_Margiana_Katalogtexte.pdf#page=12"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "雕像上躯与展开的长下衣分开，表面分区饰有成束的凸起纹样。 按石像解释衣层；凸纹性质、织物、颜色和穿者性别不确定。"
+  }
+}

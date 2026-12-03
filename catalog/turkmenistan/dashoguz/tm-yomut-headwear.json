@@ -1,0 +1,44 @@
+{
+  "id": "tm-yomut-headwear",
+  "title": "花剌子模的约穆特与乔杜尔环绕高帽",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "达绍古兹与花剌子模",
+  "turkmenistanPeriod": "蒙古征服后与近世诸汗国",
+  "date": 1855,
+  "yearRange": [
+    1850,
+    1860
+  ],
+  "when": "1850–1860 年（馆方断代）",
+  "indexPlace": "土库曼斯坦 · 跨境花剌子模绿洲，馆藏地点",
+  "place": "跨境花剌子模绿洲，馆藏地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "丝、棉、絮层",
+  "short": "高筒轮廓由棕色织物多圈环绕，夹有浅米色横向带。",
+  "background": "俄罗斯民族志博物馆藏 РЭМ 8762-22556，与约穆特和乔杜尔女性着装相联系。",
+  "caveat": "花剌子模绿洲跨现代国界；馆目没有足够信息确定帽子制作于今达绍古兹省。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/118271"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "高筒轮廓由棕色织物多圈环绕，夹有浅米色横向带。 花剌子模绿洲跨现代国界；馆目没有足够信息确定帽子制作于今达绍古兹省。"
+  }
+}

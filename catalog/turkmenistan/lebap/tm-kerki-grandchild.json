@@ -1,0 +1,44 @@
+{
+  "id": "tm-kerki-grandchild",
+  "title": "克尔基家族中少女的浅头巾与碎花袍",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "列巴普与阿姆河谷",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年",
+  "indexPlace": "土库曼斯坦 · 列巴普州旧克尔基区哈塔布乡，档案地点",
+  "place": "列巴普州旧克尔基区哈塔布乡，档案地点",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白或褐调档案，纤维及原色未详",
+  "short": "取合照中间的孙女。头巾近面收拢，长衣呈密小碎花纹。",
+  "background": "克尔基祖孙三代照片同时记录年长者和下一代的服装。",
+  "caveat": "照片可证人物关系与衣装轮廓；精确年龄、原色、织物纤维为未详。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/51778"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "取合照中间的孙女。头巾近面收拢，长衣呈密小碎花纹。 照片可证人物关系与衣装轮廓；精确年龄、原色、织物纤维为未详。"
+  }
+}

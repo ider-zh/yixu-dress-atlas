@@ -1,0 +1,48 @@
+{
+  "id": "tm-odek-balbal",
+  "title": "厄德克男性石像近 V 形刻线的服饰解读",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "里海沿岸与巴尔坎",
+  "turkmenistanPeriod": "萨珊与早期伊斯兰绿洲",
+  "date": 749,
+  "yearRange": [
+    500,
+    999
+  ],
+  "when": "约 6–10 世纪（展览断代）",
+  "indexPlace": "土库曼斯坦 · 巴尔坎州厄德克村墓地，发现地",
+  "place": "巴尔坎州厄德克村墓地，发现地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古石雕人物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古石雕人物",
+  "material": "石雕；着装织物未详",
+  "short": "石像男子有胡须，上身可按浅 V 形轮廓辨读。复原只演示相应的领部和上身层次。",
+  "background": "大都会展览图录第 190 号 WS-AH 4849，记录 20 世纪 60 年代在厄德克发现，可能来自邻近里海地区。",
+  "caveat": "颜色、完整裁片、时人穿着搭配及具体制作地未详。",
+  "sources": [
+    [
+      "主要图证 · 考古石雕人物",
+      "https://www.museum.gov.tm/sites/default/files/Albom_Kitap_Dowlet_Muzeyi-2021.pdf#page=62"
+    ],
+    [
+      "大都会艺术博物馆 · Court and Cosmos 第 292 页",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Court_and_Cosmos.pdf#page=307"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "石像男子有胡须，上身可按浅 V 形轮廓辨读。复原只演示相应的领部和上身层次。 颜色、完整裁片、时人穿着搭配及具体制作地未详。"
+  }
+}

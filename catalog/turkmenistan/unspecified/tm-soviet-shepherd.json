@@ -1,0 +1,44 @@
+{
+  "id": "tm-soviet-shepherd",
+  "title": "土库曼牧人的圆毛帽与竖纹厚袍",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "地点未详",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1974,
+  "yearRange": [
+    1970,
+    1979
+  ],
+  "when": "1970 年代",
+  "indexPlace": "土库曼斯坦 · 土库曼苏维埃社会主义共和国，档案未标村镇",
+  "place": "土库曼苏维埃社会主义共和国，档案未标村镇",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白或褐调档案，纤维及原色未详",
+  "short": "牧人戴短卷厚毛宽帽，深袍有竖纹和门襟织缘，里层见较浅立领褶衣。",
+  "background": "苏维埃时期拍摄的牧人肖像保留劳动者的上装及头部穿着。",
+  "caveat": "照片不足以断定毛色和袍料。图按照片可辨细节复原。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://russiainphoto.ru/photos/115195/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "牧人戴短卷厚毛宽帽，深袍有竖纹和门襟织缘，里层见较浅立领褶衣。 照片不足以断定毛色和袍料。图按照片可辨细节复原。"
+  }
+}

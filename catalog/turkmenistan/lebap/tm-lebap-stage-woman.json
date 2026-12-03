@@ -1,0 +1,44 @@
+{
+  "id": "tm-lebap-stage-woman",
+  "title": "列巴普展演女装的深红长衣与金色襟边",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "列巴普与阿姆河谷",
+  "turkmenistanPeriod": "独立后与当代土库曼斯坦",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 3 月（报道日期）",
+  "indexPlace": "土库曼斯坦 · 列巴普州地方史博物馆，活动地点",
+  "place": "列巴普州地方史博物馆，活动地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片所见织物和饰线",
+  "short": "取左侧舞者旁的成年女性。红袍两襟有圆金饰，袍袖折出蓝色，配胸前大圆饰和低冠。",
+  "background": "博物馆女性主题活动的现场照片记载东部服装展演的一个实例。",
+  "caveat": "演员籍贯、服装制作地和身份未载。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://www.turkmenistan.gov.tm/en/post/81125/exhibition-woman-example-beauty"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "取左侧舞者旁的成年女性。红袍两襟有圆金饰，袍袖折出蓝色，配胸前大圆饰和低冠。 演员籍贯、服装制作地和身份未载。"
+  }
+}

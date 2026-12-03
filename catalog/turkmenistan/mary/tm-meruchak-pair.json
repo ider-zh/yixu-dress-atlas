@@ -1,0 +1,43 @@
+{
+  "id": "tm-meruchak-pair",
+  "title": "梅鲁恰克窖藏的一对粒饰金环",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "穆尔加布河与马雷绿洲",
+  "turkmenistanPeriod": "塞尔柱时期",
+  "date": 1074,
+  "yearRange": [
+    1050,
+    1099
+  ],
+  "when": "11 世纪下半叶",
+  "indexPlace": "土库曼斯坦 · 马雷州穆尔加布河上游梅鲁恰克附近，出土地",
+  "place": "马雷州穆尔加布河上游梅鲁恰克附近，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土金饰"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土金饰",
+  "material": "金及粒饰工艺",
+  "short": "成对弧形金环的两端有突出的半球形粒饰，直径约 8.6 厘米。",
+  "background": "《Court and Cosmos》编号 28，馆号 ÖWS-GZB 1614/1615。窖藏最晚钱币约为 1081–1082 年。",
+  "caveat": "馆方认为可能为腕或踝部配件。主图采用双腕佩戴示意，穿者及其余衣装未知。",
+  "sources": [
+    [
+      "主要图证 · 考古出土金饰",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Court_and_Cosmos.pdf#page=116"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "成对弧形金环的两端有突出的半球形粒饰，直径约 8.6 厘米。 馆方认为可能为腕或踝部配件。主图采用双腕佩戴示意，穿者及其余衣装未知。"
+  }
+}

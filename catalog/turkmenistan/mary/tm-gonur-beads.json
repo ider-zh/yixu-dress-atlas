@@ -1,0 +1,43 @@
+{
+  "id": "tm-gonur-beads",
+  "title": "戈努尔出土的青蓝短管珠与浅色隔珠",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "穆尔加布河与马雷绿洲",
+  "turkmenistanPeriod": "史前绿洲与帕提亚",
+  "date": -1501,
+  "yearRange": [
+    -2000,
+    -1001
+  ],
+  "when": "公元前第 2 千纪（馆藏图录）",
+  "indexPlace": "土库曼斯坦 · 戈努尔台地，出土地",
+  "place": "戈努尔台地，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土串珠"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土串珠",
+  "material": "青蓝、浅色珠料；矿物细类以藏目为准",
+  "short": "博物馆的串饰排列混用青绿、蓝色短管珠与小型浅隔珠，下方有短垂件。",
+  "background": "土库曼斯坦国家博物馆将这组珠饰登记为戈努尔考古材料。",
+  "caveat": "串法按馆陈，佩戴高度、着装及原使用者不详。",
+  "sources": [
+    [
+      "主要图证 · 考古出土串珠",
+      "https://www.museum.gov.tm/sites/default/files/Albom_Kitap_Dowlet_Muzeyi-2021.pdf#page=31"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "博物馆的串饰排列混用青绿、蓝色短管珠与小型浅隔珠，下方有短垂件。 串法按馆陈，佩戴高度、着装及原使用者不详。"
+  }
+}

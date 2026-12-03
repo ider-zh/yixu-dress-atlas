@@ -1,0 +1,44 @@
+{
+  "id": "tm-modern-school-apron",
+  "title": "学校市集的白围裙与绿校裙",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "地点未详",
+  "turkmenistanPeriod": "独立后与当代土库曼斯坦",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年（学校市集报道）",
+  "indexPlace": "土库曼斯坦 · 开学用品市集，单张照片未标城市",
+  "place": "开学用品市集，单张照片未标城市",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "图片可见白围裙与布褶，纤维未详",
+  "short": "白前胸整片下接束腰，肩带有荷叶褶。报道提到土库曼女生搭配绿色校裙。",
+  "background": "开学校服报道包含阿什哈巴德、阿尔卡达格及各地市场，图为市集衣架上的围裙。",
+  "caveat": "白围裙形制依照片，长袖绿底衣按报道搭配。具体市场及其穿者年级未标。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://turkmenistan.gov.tm/index.php/en/post/86176/school-fairs-opened-turkmenistan"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "白前胸整片下接束腰，肩带有荷叶褶。报道提到土库曼女生搭配绿色校裙。 白围裙形制依照片，长袖绿底衣按报道搭配。具体市场及其穿者年级未标。"
+  }
+}

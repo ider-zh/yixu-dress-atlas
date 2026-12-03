@@ -1,0 +1,44 @@
+{
+  "id": "tm-dashoguz-1948-hat",
+  "title": "库尼亚乌尔根奇为少女绣制的约穆特圆帽",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "达绍古兹与花剌子模",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1947,
+  "yearRange": [
+    1945,
+    1950
+  ],
+  "when": "1945–1950 年",
+  "indexPlace": "土库曼斯坦 · 达绍古兹州库尼亚乌尔根奇区，馆藏采集地",
+  "place": "达绍古兹州库尼亚乌尔根奇区，馆藏采集地",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "丝布与丝线刺绣",
+  "short": "帽顶红色轮盘，蓝白黄纹向周缘放射，深帽壁有浅色卷曲纹。馆目高约 13 厘米，直径约 18 厘米。",
+  "background": "俄罗斯民族志博物馆藏 РЭМ 6620-4。馆目记载此帽最初为一名 12 岁少女而绣。",
+  "caveat": "图按原拟使用者的年龄示单帽造型。馆方另记同式圆帽可作约穆特已婚女子头服的底层，其上再加覆布。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/214788"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "帽顶红色轮盘，蓝白黄纹向周缘放射，深帽壁有浅色卷曲纹。馆目高约 13 厘米，直径约 18 厘米。 图按原拟使用者的年龄示单帽造型。馆方另记同式圆帽可作约穆特已婚女子头服的底层，其上再加覆布。"
+  }
+}

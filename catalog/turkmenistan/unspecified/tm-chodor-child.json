@@ -1,0 +1,43 @@
+{
+  "id": "tm-chodor-child",
+  "title": "乔杜尔幼童的拼布绣领短衣",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "地点未详",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1940,
+  "yearRange": [
+    1935,
+    1945
+  ],
+  "when": "约 1940 年（以馆目制作年代为准）",
+  "indexPlace": "土库曼斯坦 · 乔杜尔制衣传统；具体制作地未详",
+  "place": "乔杜尔制衣传统；具体制作地未详",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "多种棉布及丝线刺绣",
+  "short": "暗红前背片、红色细纹侧接片以及深底花棉袖拼接，右肩侧开口周围施绣，以蓝白搓绳系合，下摆保留未收边。",
+  "background": "澳大利亚 Powerhouse 藏 99/94/2。馆方记录此衣由一名乔杜尔女性为幼童制作。",
+  "caveat": "馆目制作栏为约 1940 年，导言宽称 20 世纪早期。原穿者性别未详，配裤和发式按示意。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://collection.powerhouse.com.au/object/167963"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "暗红前背片、红色细纹侧接片以及深底花棉袖拼接，右肩侧开口周围施绣，以蓝白搓绳系合，下摆保留未收边。 馆目制作栏为约 1940 年，导言宽称 20 世纪早期。原穿者性别未详，配裤和发式按示意。"
+  }
+}

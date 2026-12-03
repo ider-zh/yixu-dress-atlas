@@ -1,0 +1,44 @@
+{
+  "id": "tm-goklen-scarf",
+  "title": "卡拉卡拉地区戈克连妇女的深底头布",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "里海沿岸与巴尔坎",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1969,
+  "yearRange": [
+    1960,
+    1978
+  ],
+  "when": "1960–1978 年（馆藏断代）",
+  "indexPlace": "土库曼斯坦 · 今巴尔坎州卡拉卡拉地区克孜勒伊玛目，馆藏地点",
+  "place": "今巴尔坎州卡拉卡拉地区克孜勒伊玛目，馆藏地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "馆藏印纹织物",
+  "short": "深紫近黑地布有连续红白细纹宽边，布面排列红色波特形花纹。",
+  "background": "俄罗斯民族志博物馆藏 РЭМ 9973-78/2，为当地戈克连妇女整套头服中的一片。",
+  "caveat": "原来与其他帽饰的叠放次序及年龄不详。主图采用单层佩戴以演示纹样。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/485308"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "深紫近黑地布有连续红白细纹宽边，布面排列红色波特形花纹。 原来与其他帽饰的叠放次序及年龄不详。主图采用单层佩戴以演示纹样。"
+  }
+}

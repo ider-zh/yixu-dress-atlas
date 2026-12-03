@@ -1,0 +1,44 @@
+{
+  "id": "tm-nokhur-cap-1978",
+  "title": "诺胡尔的男式卷毛圆帽",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "阿哈尔与科佩特山北麓",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1978,
+  "yearRange": [
+    1978,
+    1978
+  ],
+  "when": "1978 年（馆藏采集年）",
+  "indexPlace": "土库曼斯坦 · 阿哈尔州巴哈尔登区诺胡尔村，馆藏采集地",
+  "place": "阿哈尔州巴哈尔登区诺胡尔村，馆藏采集地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "羊皮、毡、棉",
+  "short": "帽体近圆筒，卷毛满覆外面。馆藏量得帽高约 17 厘米、直径约 19 厘米。",
+  "background": "俄罗斯民族志博物馆藏 РЭМ 9973-65，馆目记诺胡尔村与男性服装。",
+  "caveat": "采集年用于索引，实际制作年未详。其他衣物为便于观察帽形的朴素搭配。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/13072"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "帽体近圆筒，卷毛满覆外面。馆藏量得帽高约 17 厘米、直径约 19 厘米。 采集年用于索引，实际制作年未详。其他衣物为便于观察帽形的朴素搭配。"
+  }
+}

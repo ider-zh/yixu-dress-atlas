@@ -1,0 +1,48 @@
+{
+  "id": "tm-cheleken-elder",
+  "title": "切列肯年长男子的大毛帽与无带外袍",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "里海沿岸与巴尔坎",
+  "turkmenistanPeriod": "俄罗斯帝国扩张与政权过渡",
+  "date": 1899,
+  "yearRange": [
+    1890,
+    1908
+  ],
+  "when": "19 世纪末至 1908 年入藏（推定）",
+  "indexPlace": "土库曼斯坦 · 里海切列肯半岛，今巴尔坎州哈扎尔附近，档案地点",
+  "place": "里海切列肯半岛，今巴尔坎州哈扎尔附近，档案地点",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白或褐调档案，纤维及原色未详",
+  "short": "同照年长穿者戴大圆毛帽，深色细竖纹外袍交掩，不束腰。长袖覆近手背，下穿深裤软靴。",
+  "background": "俄科学院馆藏 И-1904-40。Glushkov 于 1908 年交馆；研究以切列肯 Ogurdjali 人物著录。",
+  "caveat": "入藏年界定最晚的拍摄时间。颜色、精确年龄与衣物纤维细类未记录。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://abashin.org/wp-content/uploads/2026/02/czentralnaya2.pdf#page=350"
+    ],
+    [
+      "俄科学院馆藏研究 · 图 13–14 与档案著录",
+      "https://abashin.org/wp-content/uploads/2025/12/prishhepova2.pdf#page=12"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "同照年长穿者戴大圆毛帽，深色细竖纹外袍交掩，不束腰。长袖覆近手背，下穿深裤软靴。 入藏年界定最晚的拍摄时间。颜色、精确年龄与衣物纤维细类未记录。"
+  }
+}

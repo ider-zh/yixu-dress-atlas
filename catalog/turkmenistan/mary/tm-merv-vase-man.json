@@ -1,0 +1,48 @@
+{
+  "id": "tm-merv-vase-man",
+  "title": "古梅尔夫彩绘陶罐右侧男子的浅衣与红缘",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "穆尔加布河与马雷绿洲",
+  "turkmenistanPeriod": "萨珊与早期伊斯兰绿洲",
+  "date": 499,
+  "yearRange": [
+    400,
+    599
+  ],
+  "when": "公元 5–6 世纪（馆目与研究）",
+  "indexPlace": "土库曼斯坦 · 古梅尔夫吉奥尔卡拉，出土地",
+  "place": "古梅尔夫吉奥尔卡拉，出土地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古彩绘陶器"
+  ],
+  "evidence": true,
+  "evidenceType": "考古彩绘陶器",
+  "material": "陶面彩绘；衣物纤维未详",
+  "short": "宴饮画右侧有须男子的长衣浅白，领缘、袖口与下侧见红，发际有浅色细环。",
+  "background": "土库曼斯坦国家博物馆图录与《丝绸之路》专题研究均刊出该梅尔夫彩陶器。",
+  "caveat": "取原器可辨色块，站姿中的服装全长、衣片拼接与具体面料为示意。",
+  "sources": [
+    [
+      "主要图证 · 考古彩绘陶器",
+      "https://www.museum.gov.tm/sites/default/files/Albom_Kitap_Dowlet_Muzeyi-2021.pdf#page=50"
+    ],
+    [
+      "The Silk Road · 梅尔夫彩陶器研究",
+      "https://edspace.american.edu/silkroadjournal/wp-content/uploads/sites/984/2017/09/srjournal_v9-2011.pdf#page=27"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "宴饮画右侧有须男子的长衣浅白，领缘、袖口与下侧见红，发际有浅色细环。 取原器可辨色块，站姿中的服装全长、衣片拼接与具体面料为示意。"
+  }
+}

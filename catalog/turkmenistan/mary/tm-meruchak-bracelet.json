@@ -1,0 +1,43 @@
+{
+  "id": "tm-meruchak-bracelet",
+  "title": "梅鲁恰克窖藏的扭丝粒饰腕环",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "穆尔加布河与马雷绿洲",
+  "turkmenistanPeriod": "塞尔柱时期",
+  "date": 1074,
+  "yearRange": [
+    1050,
+    1099
+  ],
+  "when": "11 世纪下半叶",
+  "indexPlace": "土库曼斯坦 · 马雷州穆尔加布河上游梅鲁恰克附近，出土地",
+  "place": "马雷州穆尔加布河上游梅鲁恰克附近，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土金饰"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土金饰",
+  "material": "扭丝金环及细金粒",
+  "short": "单件腕环直径约 7.3 厘米，几道金丝相绞，扣部由近半球的粒饰件组成。",
+  "background": "《Court and Cosmos》编号 29，馆号 ÖWS-GZB 1613，与同时代的另一对环件同属梅鲁恰克窖藏。",
+  "caveat": "佩戴者性别、套接精度及衣物层次未明。主图按单腕演示。",
+  "sources": [
+    [
+      "主要图证 · 考古出土金饰",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Court_and_Cosmos.pdf#page=116"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "单件腕环直径约 7.3 厘米，几道金丝相绞，扣部由近半球的粒饰件组成。 佩戴者性别、套接精度及衣物层次未明。主图按单腕演示。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "tm-ashgabat-stage-presenter",
+  "title": "阿什哈巴德展演女主持人的栗色绣领长袍",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "阿哈尔与科佩特山北麓",
+  "turkmenistanPeriod": "独立后与当代土库曼斯坦",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 7 月 3 日（报道日期）",
+  "indexPlace": "土库曼斯坦 · 阿什哈巴德国家博物馆，活动地点",
+  "place": "阿什哈巴德国家博物馆，活动地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "图片可见绒感布面和细绣边，纤维未详",
+  "short": "主持人穿栗黑色长袖袍，褐金绣领与中线短绣带相连，发际有细头围。",
+  "background": "服饰取自国家博物馆儿童主题展演活动中主持人的纪实画面。",
+  "caveat": "衣背、裤裙和纤维未见明确记录，按舞台可见形态示意。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://www.turkmenistan.gov.tm/index.php/en/post/108083/child-connection-between-generations"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "主持人穿栗黑色长袖袍，褐金绣领与中线短绣带相连，发际有细头围。 衣背、裤裙和纤维未见明确记录，按舞台可见形态示意。"
+  }
+}

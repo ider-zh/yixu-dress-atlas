@@ -1,0 +1,50 @@
+{
+  "id": "tm-tekke-yellow",
+  "title": "特克女披袍的密绣郁金香与垂穗",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "地点未详",
+  "turkmenistanPeriod": "俄罗斯帝国扩张与政权过渡",
+  "date": 1895,
+  "yearRange": [
+    1880,
+    1910
+  ],
+  "when": "19 世纪末至 20 世纪初",
+  "indexPlace": "土库曼斯坦 · 馆目归属土库曼斯坦的特克群体，制作村镇未详",
+  "place": "馆目归属土库曼斯坦的特克群体，制作村镇未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "丝质平纹地、丝线链绣、丝质织带及棉印花衬",
+  "short": "黄色丝地密绣深色植物纹，构成相连的区格，下缘见多色穗。袍搭于头顶与肩，假袖垂于背面。",
+  "background": "克利夫兰艺术博物馆藏 2010.192。馆方说明披袍的色彩与穿用年龄惯例。",
+  "caveat": "主图按博物馆所释的穿披方式重构。藏品时间跨越 1881 年，按约 1900 年索引。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://www.clevelandart.org/art/2010.192"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/tm-tekke-yellow-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "克利夫兰艺术博物馆 2010.192 · CC0 1.0 · 缩放并转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "黄色丝地密绣深色植物纹，构成相连的区格，下缘见多色穗。袍搭于头顶与肩，假袖垂于背面。 主图按博物馆所释的穿披方式重构。藏品时间跨越 1881 年，按约 1900 年索引。"
+  }
+}

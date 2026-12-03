@@ -1,0 +1,43 @@
+{
+  "id": "tm-dashoguz-school-cap",
+  "title": "达绍古兹制衣厂的学童几何纹圆帽",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "达绍古兹与花剌子模",
+  "turkmenistanPeriod": "独立后与当代土库曼斯坦",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年 6 月",
+  "indexPlace": "土库曼斯坦 · 达绍古兹 Çeper 制衣厂，报道地点",
+  "place": "达绍古兹 Çeper 制衣厂，报道地点",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "报道与照片所见帽布、绣线",
+  "short": "低圆帽为深色地，顶部多圈蓝白几何饰围绕黄橘四瓣图案。",
+  "background": "制衣厂上市前试制学校用品。报道刊出不同圆帽的帽顶纹样。",
+  "caveat": "报道未规定此帽的使用者性别。佩戴模特和常服上衣为示意。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://turkmenistan.gov.tm/en/post/64504/new-school-year"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "低圆帽为深色地，顶部多圈蓝白几何饰围绕黄橘四瓣图案。 报道未规定此帽的使用者性别。佩戴模特和常服上衣为示意。"
+  }
+}
