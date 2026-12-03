@@ -25,7 +25,7 @@
   "material": "黄金",
   "short": "饰体如弯舟，两端收尖，一端接细长弯钩。",
   "background": "馆方将舟形饰体与弯钩组合著录为耳饰。",
-  "caveat": "同类佩戴者的年龄、性别和完整衣着未从此件实物得知。",
+  "caveat": "同类佩戴者的年龄、性别和完整衣着未从此件实物得知。 新主图是合成真人模特试穿图，并非原史料人物或摄影；具体染色、附件和未获证实的配饰仍须复核。",
   "sources": [
     [
       "纽约大都会艺术博物馆 · 74.51.3115",
@@ -40,7 +40,10 @@
   "referenceKind": "证据参考图",
   "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.3115 · CC0 · 缩放、转码",
   "imageReview": {
-    "status": "needs-regeneration",
-    "reason": "主图只有孤立金饰，没有真人佩戴"
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI AI image generation; independently generated photorealistic synthetic model",
+    "promptSummary": "Photorealistic close portrait of distinct synthetic Mediterranean female model wearing an interpretive crescent-shaped ancient gold earring, not a loose ornament.",
+    "reason": "Synthetic human is now wearing the item; independent historical-source fidelity approval still required."
   }
 }

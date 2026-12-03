@@ -27,7 +27,7 @@
   "material": "圆软帽、深外套；纤维未详",
   "short": "该男子戴低沿软帽，前胸由深色厚外层覆盖。",
   "background": "影片 1958 年完成，档案介绍这一段为 1957 年 11 月 28 日的独立纪念活动。",
-  "caveat": "按活动年索引。男子身份未知，年龄据外观。主图限于头肩，不推定面料和社会身份。",
+  "caveat": "按活动年索引。男子身份未知，年龄据外观。主图限于头肩，不推定面料和社会身份。 新主图是合成真人模特试穿图，并非原史料人物或摄影；具体染色、附件和未获证实的配饰仍须复核。",
   "sources": [
     [
       "阿尔巴尼亚中央电影档案 · I/2-76 · 18:35",
@@ -36,7 +36,10 @@
   ],
   "reference": null,
   "imageReview": {
-    "status": "needs-regeneration",
-    "reason": "黑白历史人物肖像式主图，不符合独立现代真人试穿摄影"
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI AI image generation; independently generated photorealistic synthetic model",
+    "promptSummary": "Photorealistic distinct elderly Albanian male synthetic model in soft dark cap and full-length dark overcoat; different face from historic source.",
+    "reason": "Synthetic human is now wearing the item; independent historical-source fidelity approval still required."
   }
 }

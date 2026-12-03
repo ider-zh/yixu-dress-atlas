@@ -25,7 +25,7 @@
   "material": "衣料未详；证据为刻石",
   "short": "竖长衣身有腰间带线、弧线下缘及斜过胸部的细带。",
   "background": "刻造日期有争议。研究将其刻造推至铜石并用时代末至青铜时代早期；青铜时代晚期 32 号墓再用作侧壁。",
-  "caveat": "主图以素衣展示考古馆所释形状。衣料、原色与斜带用途欠据。",
+  "caveat": "主图以素衣展示考古馆所释形状。衣料、原色与斜带用途欠据。 新主图是合成真人模特试穿图，并非原史料人物或摄影；具体染色、附件和未获证实的配饰仍须复核。",
   "sources": [
     [
       "Z. Videski · 迪莫夫墓地石刻图 3",
@@ -38,7 +38,10 @@
   ],
   "reference": null,
   "imageReview": {
-    "status": "needs-regeneration",
-    "reason": "仅展示无头服装，没有真人身体或面部"
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI AI image generation; independently generated photorealistic synthetic model",
+    "promptSummary": "Photorealistic full-length modern synthetic male model wearing a reconstructed sleeveless ancient linen tunic, waist belt and diagonal chest strap; colors and materials are interpretive.",
+    "reason": "Synthetic human is now wearing the item; independent historical-source fidelity approval still required."
   }
 }

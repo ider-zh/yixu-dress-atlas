@@ -26,7 +26,7 @@
   "material": "围裹织物与饰链，纤维未详",
   "short": "原图右侧女孩用深色长布覆躯干，领胸处映出几道较浅的链状装饰。",
   "background": "Mey 编档案注释将她记为约 11 岁的查克马女孩。复原仅取可辨的右侧穿着。",
-  "caveat": "年龄来自档案估计。衣布颜色、链饰成分和固定方式均未据此推定。",
+  "caveat": "年龄来自档案估计。衣布颜色、链饰成分和固定方式均未据此推定。 新主图是合成真人模特试穿图，并非原史料人物或摄影；具体染色、附件和未获证实的配饰仍须复核。",
   "sources": [
     [
       "J. P. Mills 摄 · Wolfgang Mey 编，档案第 92 号，图版",
@@ -39,7 +39,10 @@
   ],
   "reference": null,
   "imageReview": {
-    "status": "needs-regeneration",
-    "reason": "仍以历史档案人物的黑白肖像式画面呈现，未满足独立写实真人试穿要求"
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI AI image generation; independently generated photorealistic synthetic model",
+    "promptSummary": "Photorealistic studio photograph of a distinct synthetic young Chakma model wearing wrapped dark textile and layered pale necklaces; color interpreted.",
+    "reason": "Synthetic human is now wearing the item; independent historical-source fidelity approval still required."
   }
 }

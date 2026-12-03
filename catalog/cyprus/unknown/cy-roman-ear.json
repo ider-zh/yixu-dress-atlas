@@ -25,7 +25,7 @@
   "material": "黄金",
   "short": "细金环底端缀有多颗中空金珠，珠簇与环相接处仿缠线外观。",
   "background": "博物馆记载珠簇与细环轮廓，是罗马时期塞浦路斯饰件的一例。",
-  "caveat": "佩戴者、左右耳关系以及是否与另一件耳饰成对均未录。",
+  "caveat": "佩戴者、左右耳关系以及是否与另一件耳饰成对均未录。 新主图是合成真人模特试穿图，并非原史料人物或摄影；具体染色、附件和未获证实的配饰仍须复核。",
   "sources": [
     [
       "纽约大都会艺术博物馆 · 74.51.3175",
@@ -40,7 +40,10 @@
   "referenceKind": "证据参考图",
   "caption": "纽约大都会艺术博物馆公开藏品图 · 74.51.3175 · CC0 · 缩放、转码",
   "imageReview": {
-    "status": "needs-regeneration",
-    "reason": "主图只有孤立耳饰，没有真人佩戴"
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI AI image generation; independently generated photorealistic synthetic model",
+    "promptSummary": "Photorealistic close portrait of distinct synthetic Mediterranean adult female model actually wearing a gold granulated clustered-bead earring; costume neutral and interpretive.",
+    "reason": "Synthetic human is now wearing the item; independent historical-source fidelity approval still required."
   }
 }

@@ -26,7 +26,7 @@
   "material": "条纹下装、浅袖和上层叠布；纤维未详",
   "short": "取左边坐姿女子。宽大的条纹下装在腿侧弯折，浅袖明度较高，可见腰处层次。",
   "background": "档案以年轻女子为主体；与马鲁比工作室所拍爱尔巴桑男女合影的宽裤可对读。",
-  "caveat": "保留坐姿和灰阶。坐姿遮挡裤腿分界及裁剪，主图采用可见宽幅轮廓。确切年龄、染料和织法未录。",
+  "caveat": "保留坐姿和灰阶。坐姿遮挡裤腿分界及裁剪，主图采用可见宽幅轮廓。确切年龄、染料和织法未录。 新主图是合成真人模特试穿图，并非原史料人物或摄影；具体染色、附件和未获证实的配饰仍须复核。",
   "sources": [
     [
       "马鲁比国家摄影博物馆 · 摄影档案",
@@ -45,7 +45,10 @@
   "referenceKind": "证据参考图",
   "caption": "Kel Marubi · 公共领域 · 缩放、转码",
   "imageReview": {
-    "status": "needs-regeneration",
-    "reason": "复刻历史人物肖像及黑白档案照片风格，并非独立的真人试穿场景"
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI AI image generation; independently generated photorealistic synthetic model",
+    "promptSummary": "Photorealistic full-body contemporary synthetic Albanian female model in striped voluminous lower garment and layered early twentieth century attire; color and embroidery inferred.",
+    "reason": "Synthetic human is now wearing the item; independent historical-source fidelity approval still required."
   }
 }

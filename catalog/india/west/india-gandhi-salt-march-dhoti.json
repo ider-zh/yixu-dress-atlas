@@ -26,7 +26,7 @@
   "evidenceType": "历史照片",
   "short": "照片中央行进中的甘地以白披巾裹肩，腰下为露小腿的白色 dhoti 围裤。他戴眼镜，手杖触地。",
   "background": "1930 年，甘地从萨巴尔马蒂出发步行至丹迪，以抗议英属印度的盐法。推广手纺手织布 khadi 是他倡导自给与抵抗的做法之一。",
-  "caveat": "照片可辨色值、叠穿关系和围裤轮廓。织物纤维、隐蔽处系结及演示所用鞋款属推定。演示用虚拟模特并保留单色效果。",
+  "caveat": "照片可辨色值、叠穿关系和围裤轮廓。织物纤维、隐蔽处系结及演示所用鞋款属推定。演示用虚拟模特并保留单色效果。 新主图是合成真人模特试穿图，并非原史料人物或摄影；具体染色、附件和未获证实的配饰仍须复核。",
   "sources": [
     [
       "甘地食盐进军照片 · 公开档案影印",
@@ -43,7 +43,10 @@
   ],
   "reference": null,
   "imageReview": {
-    "status": "needs-regeneration",
-    "reason": "主图复刻具名历史人物及黑白老照片式画面，非独立虚拟模特试穿"
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI AI image generation; independently generated photorealistic synthetic model",
+    "promptSummary": "Photorealistic full-body portrait of a distinct synthetic South Asian male model wearing white cotton dhoti and pale shoulder wrap without recreating Gandhi's face or pose.",
+    "reason": "Synthetic human is now wearing the item; independent historical-source fidelity approval still required."
   }
 }
