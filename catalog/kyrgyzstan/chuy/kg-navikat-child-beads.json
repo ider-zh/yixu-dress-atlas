@@ -1,0 +1,47 @@
+{
+  "id": "kg-navikat-child-beads",
+  "title": "纳维卡特儿童墓里的珠串和小型贝饰",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "楚河谷地与比什凯克",
+  "kyrgyzstanPeriod": "喀喇汗王朝与天山城镇",
+  "date": 1099,
+  "yearRange": [
+    1000,
+    1199
+  ],
+  "when": "11–12 世纪（发掘断代）",
+  "indexPlace": "吉尔吉斯斯坦 · 楚河谷地纳维卡特遗址，出土地",
+  "place": "楚河谷地纳维卡特遗址，出土地",
+  "group": [
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "珊瑚、玻璃质珠、珍珠母饰、贝壳及铜件",
+  "short": "报告记一座儿童墓出土多类大小和颜色不一的珠子、货贝和青铜垂饰。图 16 展示同遗址墓葬的小饰件形式。",
+  "background": "Bernshtam 在楚河谷地考古报告中记录具体的儿童墓，随葬含一枚被用作饰件的公元 932 年钱币。",
+  "caveat": "不把饰件图版的各件全部归给一人。主图未示钱币，选用相近轮廓表现材质组合；衣装、配色、组串和儿童外观均属推定。",
+  "sources": [
+    [
+      "Bernshtam · 纳维卡特发掘报告与图 16",
+      "https://cdn-1.aki.kg/st_bilimlib/9/c095f8d1b07b784bada588e58f972fdea0393013.pdf#page=129"
+    ],
+    [
+      "儿童墓记录",
+      "https://cdn-1.aki.kg/st_bilimlib/9/c095f8d1b07b784bada588e58f972fdea0393013.pdf#page=89"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。报告记一座儿童墓出土多类大小和颜色不一的珠子、货贝和青铜垂饰。图 16 展示同遗址墓葬的小饰件形式。 不把饰件图版的各件全部归给一人。主图未示钱币，选用相近轮廓表现材质组合；衣装、配色、组串和儿童外观均属推定。"
+  }
+}

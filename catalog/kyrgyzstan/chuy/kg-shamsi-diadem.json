@@ -1,0 +1,48 @@
+{
+  "id": "kg-shamsi-diadem",
+  "title": "沙姆西女性墓的镶红石额带与管状垂饰",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "楚河谷地与比什凯克",
+  "kyrgyzstanPeriod": "史前与古代天山",
+  "date": 399,
+  "yearRange": [
+    300,
+    499
+  ],
+  "when": "公元 4–5 世纪",
+  "indexPlace": "吉尔吉斯斯坦 · 楚河谷地沙姆西墓地，出土地",
+  "place": "楚河谷地沙姆西墓地，出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "金属薄片、红色镶件",
+  "short": "弧形额板有红色嵌件与纹面相间，下缘有一排直管垂饰。",
+  "background": "此件出自楚河谷地沙姆西女性墓，研究图像保留饰件的装配细节。",
+  "caveat": "额带的衬托与实际系法没有保存。底布、衣物、图中发形均为示意。",
+  "sources": [
+    [
+      "沙姆西墓葬出土金饰图录 · 额带照片",
+      "https://colorsandstones.eu/2023/09/10/jewelry-and-grave-goods-from-the-4th-5th-century-shamsi-burial-ground-in-chui-valley-kyrgyzstan/"
+    ],
+    [
+      "冬宫联合展览目录 · 第 140 号",
+      "https://archive.nyu.edu/bitstream/2451/43370/1/isawdca_000899.pdf#page=62"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。弧形额板有红色嵌件与纹面相间，下缘有一排直管垂饰。 额带的衬托与实际系法没有保存。底布、衣物、图中发形均为示意。"
+  }
+}

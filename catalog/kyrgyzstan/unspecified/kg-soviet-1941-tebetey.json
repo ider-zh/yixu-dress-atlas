@@ -1,0 +1,44 @@
+{
+  "id": "kg-soviet-1941-tebetey",
+  "title": "青少年照片里的 tebetey 宽毛边帽与长辫",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "地点未详",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1941,
+  "yearRange": [
+    1941,
+    1941
+  ],
+  "when": "1941 年 6 月",
+  "indexPlace": "吉尔吉斯斯坦 · 吉尔吉斯苏维埃社会主义共和国，照片地点未细录",
+  "place": "吉尔吉斯苏维埃社会主义共和国，照片地点未细录",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "取前景右侧女孩。宽毛边帽在额侧外扩，长辫垂于肩胸，外衣有明暗纹。",
+  "background": "Vdovenko 档案系列收录有帽饰名称的青少年近景。",
+  "caveat": "具体年龄、原始衣色及下部衣片在照片中不够明确。",
+  "sources": [
+    [
+      "Vdovenko／FOTO.KG · 1941 年 tebetey 青少年相片",
+      "https://foto.kg/galereya/828-nacionalnaya-kirgizskaya-odezhda-tebetey.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。取前景右侧女孩。宽毛边帽在额侧外扩，长辫垂于肩胸，外衣有明暗纹。 具体年龄、原始衣色及下部衣片在照片中不够明确。"
+  }
+}

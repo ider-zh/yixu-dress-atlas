@@ -1,0 +1,50 @@
+{
+  "id": "kg-alay-2015-boy",
+  "title": "阿赖民俗活动男童的绣帽与背心",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "奥什与阿赖山地",
+  "kyrgyzstanPeriod": "独立后与当代吉尔吉斯斯坦",
+  "date": 2015,
+  "yearRange": [
+    2015,
+    2015
+  ],
+  "when": "2015 年（活动摄影）",
+  "indexPlace": "吉尔吉斯斯坦 · 奥什州大阿赖山区列宁峰一带，活动地点",
+  "place": "奥什州大阿赖山区列宁峰一带，活动地点",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片所见衣料，具体纤维未详",
+  "short": "照片中间男童穿浅长袖，其上配刺绣背心，帽身的装饰在图中可辨。",
+  "background": "照片记录民俗接待活动。成人与男童在同一礼仪场景出现。",
+  "caveat": "服饰制作年代、穿着者常住地及未入镜衣层未详。",
+  "sources": [
+    [
+      "Theklan · 大阿赖民俗活动",
+      "https://commons.wikimedia.org/wiki/File:Kyrgyz_women_and_child_offering_bread_and_salt.jpg"
+    ],
+    [
+      "证据参考图授权 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/kg-alay-2015-boy-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Theklan · CC BY-SA 4.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。照片中间男童穿浅长袖，其上配刺绣背心，帽身的装饰在图中可辨。 服饰制作年代、穿着者常住地及未入镜衣层未详。"
+  }
+}

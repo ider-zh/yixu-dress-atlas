@@ -1,0 +1,48 @@
+{
+  "id": "kg-shamsi-medallion",
+  "title": "沙姆西女性墓的椭圆嵌像坠",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "楚河谷地与比什凯克",
+  "kyrgyzstanPeriod": "史前与古代天山",
+  "date": 399,
+  "yearRange": [
+    300,
+    499
+  ],
+  "when": "公元 4–5 世纪",
+  "indexPlace": "吉尔吉斯斯坦 · 楚河谷地沙姆西墓地，出土地",
+  "place": "楚河谷地沙姆西墓地，出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "金质托、深色雕嵌件与红色小嵌件",
+  "short": "约 3.7 × 3.2 厘米的椭圆中心有近正面的胸像，暗红小块分布在边框。",
+  "background": "同墓地记录有相连的叶状红色饰件。主图所见数片红色花叶附件沿用馆展示意。",
+  "caveat": "出土时只有一片叶状镶件与坠相连。主图中的多个径向附件展示馆展排布，原佩戴高度与搭配不详。",
+  "sources": [
+    [
+      "沙姆西墓葬出土金饰图录 · 嵌像坠",
+      "https://colorsandstones.eu/2023/09/10/jewelry-and-grave-goods-from-the-4th-5th-century-shamsi-burial-ground-in-chui-valley-kyrgyzstan/"
+    ],
+    [
+      "冬宫联合展览目录 · 第 144 号",
+      "https://archive.nyu.edu/bitstream/2451/43370/1/isawdca_000899.pdf#page=63"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。约 3.7 × 3.2 厘米的椭圆中心有近正面的胸像，暗红小块分布在边框。 出土时只有一片叶状镶件与坠相连。主图中的多个径向附件展示馆展排布，原佩戴高度与搭配不详。"
+  }
+}

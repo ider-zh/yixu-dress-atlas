@@ -1,0 +1,44 @@
+{
+  "id": "kg-alay-boy-striped-coat",
+  "title": "阿赖河谷男童的斜纹长外衣",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "奥什与阿赖山地",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1920,
+  "yearRange": [
+    1910,
+    1929
+  ],
+  "when": "约 1910–1920 年代（档案断代）",
+  "indexPlace": "吉尔吉斯斯坦 · 奥什州阿赖河谷，档案地点",
+  "place": "奥什州阿赖河谷，档案地点",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "照片最左侧儿童穿浅色长外衣，可辨斜向纹样与较低的软帽。",
+  "background": "俄罗斯民族志博物馆以阿赖河谷为档案地点，照片宽断代跨帝俄末年与苏维埃早期。",
+  "caveat": "服装原色、面料和遮挡部分未载，归入苏维埃过渡阶段浏览。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 5152-49",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/280257"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。照片最左侧儿童穿浅色长外衣，可辨斜向纹样与较低的软帽。 服装原色、面料和遮挡部分未载，归入苏维埃过渡阶段浏览。"
+  }
+}

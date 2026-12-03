@@ -1,0 +1,44 @@
+{
+  "id": "kg-talas-kindergarten-1930",
+  "title": "塔拉斯幼儿园教师的浅色日常长衣",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "塔拉斯河谷",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1930,
+  "yearRange": [
+    1930,
+    1930
+  ],
+  "when": "1930 年",
+  "indexPlace": "吉尔吉斯斯坦 · 塔拉斯地区，照片著录地点",
+  "place": "塔拉斯地区，照片著录地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "选取前排浅衣女子，长袖与过膝衣摆较朴素，腰线和领口可辨。",
+  "background": "档案标作塔拉斯区首批幼儿园教师的培训学员。",
+  "caveat": "主图为该日常衣形的示意。确切衣色、纤维和鞋细节未载。",
+  "sources": [
+    [
+      "FOTO.KG · 塔拉斯区首批幼儿园教师",
+      "https://foto.kg/ky/galereya/3948-pervye-vospitateli-detskih-sadov-talasskogo-rayona.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。选取前排浅衣女子，长袖与过膝衣摆较朴素，腰线和领口可辨。 主图为该日常衣形的示意。确切衣色、纤维和鞋细节未载。"
+  }
+}

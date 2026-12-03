@@ -1,0 +1,43 @@
+{
+  "id": "kg-tyup-child-feather",
+  "title": "秋普儿童帽的珊瑚串、钱币与高羽束",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "伊塞克湖与东部天山",
+  "kyrgyzstanPeriod": "俄罗斯帝国时期",
+  "date": 1916,
+  "yearRange": [
+    1915,
+    1917
+  ],
+  "when": "1915 年及以后（帽饰所用钱币下限）",
+  "indexPlace": "吉尔吉斯斯坦 · 伊塞克湖州秋普，馆藏注明采集地",
+  "place": "伊塞克湖州秋普，馆藏注明采集地",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "织物、珊瑚或玻璃串珠、钱币、羽毛",
+  "short": "柔软圆帽以多道浅色串珠围覆，顶部有高竖羽束，下缘留零钱装饰。",
+  "background": "俄罗斯民族志博物馆藏 4203-125。两枚装饰硬币铸于 1915 年。",
+  "caveat": "馆方整件宽断代为 19 世纪晚期至 20 世纪初，本条索引钱币下限。头帽以外衣装为搭配示意。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 4203-125 儿童帽",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/323392"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。柔软圆帽以多道浅色串珠围覆，顶部有高竖羽束，下缘留零钱装饰。 馆方整件宽断代为 19 世纪晚期至 20 世纪初，本条索引钱币下限。头帽以外衣装为搭配示意。"
+  }
+}

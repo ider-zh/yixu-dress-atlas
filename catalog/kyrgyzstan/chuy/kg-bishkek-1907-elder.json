@@ -1,0 +1,45 @@
+{
+  "id": "kg-bishkek-1907-elder",
+  "title": "皮什佩克年长男子的浅色包头与素外衣",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "楚河谷地与比什凯克",
+  "kyrgyzstanPeriod": "俄罗斯帝国时期",
+  "date": 1907,
+  "yearRange": [
+    1907,
+    1907
+  ],
+  "when": "1907 年",
+  "indexPlace": "吉尔吉斯斯坦 · 皮什佩克，今比什凯克，照片摄制地",
+  "place": "皮什佩克，今比什凯克，照片摄制地",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "人物穿宽松浅色外衣，并有白近色软包头和深裤。",
+  "background": "摄影资料将人物置于当时皮什佩克街景。帽布和素袍可观察日常层次。",
+  "caveat": "服装的确切纤维、色彩与人物族属无记录。",
+  "sources": [
+    [
+      "FOTO.KG · 1907 年皮什佩克肖像",
+      "https://foto.kg/galereya/1888-pishpek-nischiy-starik.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。人物穿宽松浅色外衣，并有白近色软包头和深裤。 服装的确切纤维、色彩与人物族属无记录。"
+  }
+}

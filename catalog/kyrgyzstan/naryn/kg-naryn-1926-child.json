@@ -1,0 +1,44 @@
+{
+  "id": "kg-naryn-1926-child",
+  "title": "纳伦节庆群像儿童的深软帽、背心与浅叠裙",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "纳伦与中部高原",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1926,
+  "yearRange": [
+    1926,
+    1926
+  ],
+  "when": "1926 年",
+  "indexPlace": "吉尔吉斯斯坦 · 纳伦地区，档案地点",
+  "place": "纳伦地区，档案地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "合照靠左的一名女孩戴深软帽，浅袖外叠深背心，浅长裙有分层。",
+  "background": "这张纳伦照片同框保留多个年龄人群的服装层次。",
+  "caveat": "儿童身份按群像外观索引，年龄、颜色和衣料无明确记载。",
+  "sources": [
+    [
+      "FOTO.KG · 纳伦 1926 年节庆合影",
+      "https://foto.kg/en/galereya/4210-gruppa-devushek-i-zhenschin-v-prazdnichnyh-narjadah-narynskaja-oblast.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。合照靠左的一名女孩戴深软帽，浅袖外叠深背心，浅长裙有分层。 儿童身份按群像外观索引，年龄、颜色和衣料无明确记载。"
+  }
+}

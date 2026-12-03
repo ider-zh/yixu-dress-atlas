@@ -1,0 +1,44 @@
+{
+  "id": "kg-osh-green-kalpak",
+  "title": "奥什男子白毡帽的上翻绿沿与绿垂穗",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "奥什与阿赖山地",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1990,
+  "yearRange": [
+    1987,
+    1993
+  ],
+  "when": "约 1980 年代末至 1990 年代初（馆藏宽断代）",
+  "indexPlace": "吉尔吉斯斯坦 · 奥什，馆档服饰归属",
+  "place": "奥什，馆档服饰归属",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "白毡、深绿帽沿、绣线",
+  "short": "四幅帽身的接缝见窄绿线，帽沿宽而向上扬，顶端绿垂穗。浅帽面有对称线纹。",
+  "background": "俄罗斯民族志博物馆同组奥什服饰采集于苏维埃末期前后。",
+  "caveat": "断代跨独立，归入苏维埃晚期用作浏览。主图着重帽体，底衣不作馆藏考证。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 奥什服饰",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/760089"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。四幅帽身的接缝见窄绿线，帽沿宽而向上扬，顶端绿垂穗。浅帽面有对称线纹。 断代跨独立，归入苏维埃晚期用作浏览。主图着重帽体，底衣不作馆藏考证。"
+  }
+}

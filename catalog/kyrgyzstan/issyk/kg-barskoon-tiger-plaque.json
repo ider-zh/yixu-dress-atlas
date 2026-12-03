@@ -1,0 +1,43 @@
+{
+  "id": "kg-barskoon-tiger-plaque",
+  "title": "巴尔斯孔带双侧短肋的虎面饰",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "伊塞克湖与东部天山",
+  "kyrgyzstanPeriod": "史前与古代天山",
+  "date": -401,
+  "yearRange": [
+    -500,
+    -301
+  ],
+  "when": "公元前 5–4 世纪",
+  "indexPlace": "吉尔吉斯斯坦 · 伊塞克湖巴尔斯孔，出土地",
+  "place": "伊塞克湖巴尔斯孔，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "青铜",
+  "short": "约 2 × 2.7 厘米的正面虎形饰，两侧保留短肋状延伸，压印出浮雕。",
+  "background": "1983 年图录将第 46 号图与巴尔斯孔发现联系，当时记为吉尔吉斯苏维埃社会主义共和国科学院历史研究所所藏。",
+  "caveat": "佩戴部位、底衣和模特年龄均为示意，饰件本体比例按图录。",
+  "sources": [
+    [
+      "冬宫联合展览目录 · 第 46 号",
+      "https://archive.nyu.edu/bitstream/2451/43370/1/isawdca_000899.pdf#page=31"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。约 2 × 2.7 厘米的正面虎形饰，两侧保留短肋状延伸，压印出浮雕。 佩戴部位、底衣和模特年龄均为示意，饰件本体比例按图录。"
+  }
+}

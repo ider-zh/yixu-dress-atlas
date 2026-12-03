@@ -1,0 +1,50 @@
+{
+  "id": "kg-issyk-1856-woman",
+  "title": "伊塞克湖手绘女子的方斜头覆与长袖",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "伊塞克湖与东部天山",
+  "kyrgyzstanPeriod": "浩罕汗国与区域政权",
+  "date": 1856,
+  "yearRange": [
+    1856,
+    1856
+  ],
+  "when": "1856 年（田野画稿）",
+  "indexPlace": "吉尔吉斯斯坦 · 伊塞克湖，绘者考察地",
+  "place": "伊塞克湖，绘者考察地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史田野素描"
+  ],
+  "evidence": true,
+  "evidenceType": "历史田野素描",
+  "material": "素描可见轮廓，衣料和原色未详",
+  "short": "右侧坐姿女子有短方斜头顶轮廓。面旁见细长垂线，袖较长，前襟折叠。",
+  "background": "乔坎·瓦里汉诺夫伊塞克湖考察手稿保存不同角度的当地女子头覆。",
+  "caveat": "垂线可能为发辫或饰缘，实物材质、色调与裹系细节均未证实。",
+  "sources": [
+    [
+      "乔坎·瓦里汉诺夫 · 伊塞克湖吉尔吉斯女子",
+      "https://commons.wikimedia.org/wiki/File:Women_of_the_Issyk-Kul_Kyrgyzs_%281856%29.jpg"
+    ],
+    [
+      "证据参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/kg-issyk-1856-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "乔坎·瓦里汉诺夫 · 公共领域 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。右侧坐姿女子有短方斜头顶轮廓。面旁见细长垂线，袖较长，前襟折叠。 垂线可能为发辫或饰缘，实物材质、色调与裹系细节均未证实。"
+  }
+}

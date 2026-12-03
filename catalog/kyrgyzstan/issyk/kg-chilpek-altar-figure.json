@@ -1,0 +1,44 @@
+{
+  "id": "kg-chilpek-altar-figure",
+  "title": "奇尔佩克铜祭台女子像的短袖上衣和长裙",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "伊塞克湖与东部天山",
+  "kyrgyzstanPeriod": "史前与古代天山",
+  "date": -351,
+  "yearRange": [
+    -500,
+    -201
+  ],
+  "when": "公元前 5–3 世纪",
+  "indexPlace": "吉尔吉斯斯坦 · 伊塞克湖南侧奇尔佩克，出土地",
+  "place": "伊塞克湖南侧奇尔佩克，出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "铜祭台人像"
+  ],
+  "evidence": true,
+  "evidenceType": "铜祭台人像",
+  "material": "证据为青铜，衣料未详",
+  "short": "左侧女像短袖上衣前有纵向人字纹，向下展开的裙身有向一侧偏移的褶。另可见细额带及双腕环。",
+  "background": "吉尔吉斯国家历史博物馆藏铜件 9/2。展览目录据铜像辨读衣装轮廓。",
+  "caveat": "图中的裁缝细节、纤维、原色和足部为示意。祭台造型不必对应日常衣装。",
+  "sources": [
+    [
+      "冬宫联合展览目录 · 38 号祭台人像",
+      "https://archive.nyu.edu/bitstream/2451/43370/1/isawdca_000899.pdf#page=30"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。左侧女像短袖上衣前有纵向人字纹，向下展开的裙身有向一侧偏移的褶。另可见细额带及双腕环。 图中的裁缝细节、纤维、原色和足部为示意。祭台造型不必对应日常衣装。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "kg-talas-1908-coat",
+  "title": "塔拉斯家庭影像的成年男子深长袍与毛帽",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "塔拉斯河谷",
+  "kyrgyzstanPeriod": "俄罗斯帝国时期",
+  "date": 1908,
+  "yearRange": [
+    1908,
+    1908
+  ],
+  "when": "1908 年",
+  "indexPlace": "吉尔吉斯斯坦 · 塔拉斯，档案旧称德米特里耶夫卡",
+  "place": "塔拉斯，档案旧称德米特里耶夫卡",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "图中左侧第二名成人戴厚帽，长袍外观深色而宽松。",
+  "background": "1908 年家庭合影记录毡房前的不同年龄穿着。旧名村落为今天的塔拉斯。",
+  "caveat": "衣料、原色及表面无法辨认的装饰以朴素穿着参考表现。",
+  "sources": [
+    [
+      "FOTO.KG · 德米特里耶夫卡家庭旧影",
+      "https://foto.kg/galereya/3374-kyrgyzskaya-semya-u-yurty-v-sele-dmitrievka-aulie-atinskogo-uezda-syrdarinskoy-oblasti.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。图中左侧第二名成人戴厚帽，长袍外观深色而宽松。 衣料、原色及表面无法辨认的装饰以朴素穿着参考表现。"
+  }
+}

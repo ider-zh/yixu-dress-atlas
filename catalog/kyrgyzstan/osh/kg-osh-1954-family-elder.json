@@ -1,0 +1,45 @@
+{
+  "id": "kg-osh-1954-family-elder",
+  "title": "奥什家庭照中年长者的深背心与浅衫",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "奥什与阿赖山地",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1954,
+  "yearRange": [
+    1954,
+    1954
+  ],
+  "when": "1954 年",
+  "indexPlace": "吉尔吉斯斯坦 · 奥什，家庭档案地点",
+  "place": "奥什，家庭档案地点",
+  "group": [
+    "女性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "照片左侧年长女子的浅长袖与深背心交叠，领口与袖部可辨。",
+  "background": "档案注明此为当地家庭合影，提供不同年龄人群的日常衣层。",
+  "caveat": "原色、鞋及全身裙裤长度未录。主图专取胸肩与袖层。",
+  "sources": [
+    [
+      "MAMM · 1954 年奥什家庭合影",
+      "https://russiainphoto.ru/photos/318944/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。照片左侧年长女子的浅长袖与深背心交叠，领口与袖部可辨。 原色、鞋及全身裙裤长度未录。主图专取胸肩与袖层。"
+  }
+}

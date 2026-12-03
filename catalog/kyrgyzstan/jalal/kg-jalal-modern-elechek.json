@@ -1,0 +1,54 @@
+{
+  "id": "kg-jalal-modern-elechek",
+  "title": "贾拉拉巴德 A 型 elechek 的圆纹额带与宽后尾",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "贾拉拉巴德与西部山地",
+  "kyrgyzstanPeriod": "独立后与当代吉尔吉斯斯坦",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年（论文发表；当代复原）",
+  "indexPlace": "吉尔吉斯斯坦 · 贾拉拉巴德地区，图版所示服饰归属",
+  "place": "贾拉拉巴德地区，图版所示服饰归属",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野服装复原图"
+  ],
+  "evidence": true,
+  "evidenceType": "田野服装复原图",
+  "material": "图示白色裹布和外围衣物，具体纤维未详",
+  "short": "取图 8 左组。白头裹偏圆筒，红调饰带、颌布可辨，后尾放宽至折角，外衣见玫瑰和赭褐条纹。",
+  "background": "论文刊出地区头饰形制的多角度复原图。条目年代为该视觉资料的发表时间。",
+  "caveat": "只有论文图版展示所据地区分型，鞋和后片细节仍属补足。",
+  "sources": [
+    [
+      "Asangulova 等 · 2022 年各地 elechek 类型图谱 · 图 8，p.722",
+      "https://doi.org/10.33619/2414-2948/78/88"
+    ],
+    [
+      "UNESCO · 女式裹头布 elechek 的技艺与礼仪",
+      "https://ich.unesco.org/en/Decisions/18.COM/8.b.38"
+    ],
+    [
+      "证据参考图授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/kg-jalal-modern-elechek-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "A. Asangulova、N. Tsybov、A. Sulaimanova · CC BY 4.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。取图 8 左组。白头裹偏圆筒，红调饰带、颌布可辨，后尾放宽至折角，外衣见玫瑰和赭褐条纹。 只有论文图版展示所据地区分型，鞋和后片细节仍属补足。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "kg-karabalta-hat-robe",
+  "title": "卡拉巴尔塔石像的圆筒帽与窄袖长衣",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "楚河谷地与比什凯克",
+  "kyrgyzstanPeriod": "突厥诸汗国与丝路聚落",
+  "date": 699,
+  "yearRange": [
+    600,
+    799
+  ],
+  "when": "7–8 世纪（展览图录）",
+  "indexPlace": "吉尔吉斯斯坦 · 楚河州卡拉巴尔塔，石像关联地",
+  "place": "楚河州卡拉巴尔塔，石像关联地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古石雕中的衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "考古石雕中的衣装",
+  "material": "石刻，帽和衣物的纤维未详",
+  "short": "石像有平顶圆筒帽、帽缘斜线、圆珠状耳坠和贴身窄长袖。手腕可辨圆片。",
+  "background": "吉尔吉斯国家历史博物馆藏 2618б。早期突厥石像的前面和侧面同见于学术图版。",
+  "caveat": "袍长、织物原色、石像所欠的背面剪裁及衣内层为示意。",
+  "sources": [
+    [
+      "冬宫联合展览目录 · 第 223 号",
+      "https://archive.nyu.edu/bitstream/2451/43370/1/isawdca_000899.pdf#page=70"
+    ],
+    [
+      "Sher · 石像 57 号的前面与侧面",
+      "https://archive.nyu.edu/bitstream/2451/39992/1/isawdca_000775.pdf#page=99"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。石像有平顶圆筒帽、帽缘斜线、圆珠状耳坠和贴身窄长袖。手腕可辨圆片。 袍长、织物原色、石像所欠的背面剪裁及衣内层为示意。"
+  }
+}

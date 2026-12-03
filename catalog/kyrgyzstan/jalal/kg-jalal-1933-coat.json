@@ -1,0 +1,44 @@
+{
+  "id": "kg-jalal-1933-coat",
+  "title": "贾拉拉巴德会议中的深色城镇外套与帽",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "贾拉拉巴德与西部山地",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1933,
+  "yearRange": [
+    1933,
+    1933
+  ],
+  "when": "1933 年 12 月",
+  "indexPlace": "吉尔吉斯斯坦 · 贾拉拉巴德，会议摄制地",
+  "place": "贾拉拉巴德，会议摄制地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "图中靠左、侧卧人物后方的男子戴深色扁檐帽，外套较暗，前面有叠合衣领。",
+  "background": "档案将合影与 12 月 3 至 8 日区消费合作社会议相连。",
+  "caveat": "出席者的族裔、衣料和原色未载。主图依据相片可读的局部衣形。",
+  "sources": [
+    [
+      "FOTO.KG · 1933 年贾拉拉巴德会议",
+      "https://foto.kg/galereya/2555-dzhalal-abad-chetvertyy-rayonnyy-sezd-potrebkooperacii.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。图中靠左、侧卧人物后方的男子戴深色扁檐帽，外套较暗，前面有叠合衣领。 出席者的族裔、衣料和原色未载。主图依据相片可读的局部衣形。"
+  }
+}

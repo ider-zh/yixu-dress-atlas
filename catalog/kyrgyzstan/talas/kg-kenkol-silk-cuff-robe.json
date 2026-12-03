@@ -1,0 +1,52 @@
+{
+  "id": "kg-kenkol-silk-cuff-robe",
+  "title": "肯科尔出土的红色织纹袖缘丝袍",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "塔拉斯河谷",
+  "kyrgyzstanPeriod": "史前与古代天山",
+  "date": 249,
+  "yearRange": [
+    100,
+    399
+  ],
+  "when": "公元 2–4 世纪",
+  "indexPlace": "吉尔吉斯斯坦 · 塔拉斯河谷肯科尔墓地，出土地",
+  "place": "塔拉斯河谷肯科尔墓地，出土地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土丝织衣物与复原图"
+  ],
+  "evidence": true,
+  "evidenceType": "出土丝织衣物与复原图",
+  "material": "黄丝、红丝；袖缘及领部资料对丝与染色羊毛的解释有别",
+  "short": "发掘记录直身偏襟、两侧开衩红边、宽红下缘和立领，配窄长袖及有纹袖口。馆藏登记长约 101.5 厘米、袖展约 198 厘米。",
+  "background": "肯科尔 9 号墓室成年男子原衣，冬宫 СА 9312。Bernshtam 发掘报告逐件记录衣物，展览目录第 137 号有馆藏尺寸与袖缘描述。",
+  "caveat": "复原布面和裁片连接为示意；红色领、袖材料在发掘和图录中记法有别，皮裤与软靴参考同墓描述。",
+  "sources": [
+    [
+      "冬宫联合展览目录 · 137 号",
+      "https://archive.nyu.edu/bitstream/2451/43370/1/isawdca_000899.pdf#page=60"
+    ],
+    [
+      "发掘图版 · 第 31 版 28 号",
+      "https://abashin.org/wp-content/uploads/2024/08/1stepi.pdf#page=216"
+    ],
+    [
+      "Bernshtam · 原发掘报告，第 9 至 10 页及图版 XXXI",
+      "https://marakandiy.uz/ru/book/kenkolskij-mogilnik-2919/read"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。发掘记录直身偏襟、两侧开衩红边、宽红下缘和立领，配窄长袖及有纹袖口。馆藏登记长约 101.5 厘米、袖展约 198 厘米。 复原布面和裁片连接为示意；红色领、袖材料在发掘和图录中记法有别，皮裤与软靴参考同墓描述。"
+  }
+}
