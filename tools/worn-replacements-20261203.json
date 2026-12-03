@@ -1,0 +1,56 @@
+[
+  {
+    "id": "mk-ulanci-stele-tunic",
+    "country": "north-macedonia",
+    "region": "vardar",
+    "prompt": "Photorealistic full-length modern synthetic male model wearing a reconstructed sleeveless ancient linen tunic, waist belt and diagonal chest strap; colors and materials are interpretive."
+  },
+  {
+    "id": "al-kavaje-young-woman",
+    "country": "albania",
+    "region": "central-coast",
+    "prompt": "Photorealistic full-body contemporary synthetic Albanian female model in striped voluminous lower garment and layered early twentieth century attire; color and embroidery inferred."
+  },
+  {
+    "id": "bd-mahalchari-chakma-girl-1926",
+    "country": "bangladesh",
+    "region": "southeast",
+    "prompt": "Photorealistic studio photograph of a distinct synthetic young Chakma model wearing wrapped dark textile and layered pale necklaces; color interpreted."
+  },
+  {
+    "id": "pa-guna-kantule-1927",
+    "country": "panama",
+    "region": "guna",
+    "prompt": "Photorealistic modern synthetic older Guna male model wearing a brimmed hat, striped tie, light shirt and period-inspired outerwear; no historic-person likeness intended."
+  },
+  {
+    "id": "al-vlore-anniversary",
+    "country": "albania",
+    "region": "southwest",
+    "prompt": "Photorealistic distinct elderly Albanian male synthetic model in soft dark cap and full-length dark overcoat; different face from historic source."
+  },
+  {
+    "id": "bd-bandarban-marma-girl-1926",
+    "country": "bangladesh",
+    "region": "southeast",
+    "prompt": "Photorealistic studio portrait of a distinct synthetic young Marma female model in light long-sleeved blouse, long dark wrap skirt, necklace and gathered hair."
+  },
+  {
+    "id": "cy-roman-ear",
+    "country": "cyprus",
+    "region": "unknown",
+    "prompt": "Photorealistic close portrait of distinct synthetic Mediterranean adult female model actually wearing a gold granulated clustered-bead earring; costume neutral and interpretive."
+  },
+  {
+    "id": "india-gandhi-salt-march-dhoti",
+    "country": "india",
+    "region": "west",
+    "prompt": "Photorealistic full-body portrait of a distinct synthetic South Asian male model wearing white cotton dhoti and pale shoulder wrap without recreating Gandhi's face or pose."
+  },
+  {
+    "id": "cy-bronze-boat",
+    "country": "cyprus",
+    "region": "unknown",
+    "prompt": "Photorealistic close portrait of distinct synthetic Mediterranean female model wearing an interpretive crescent-shaped ancient gold earring, not a loose ornament."
+  }
+]

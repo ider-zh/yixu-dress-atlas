@@ -26,7 +26,7 @@
   "material": "浅长袖上衣、深色裹裙与饰链，织物纤维未详",
   "short": "照片中的女孩穿浅色长袖衣和近踝深色裹裙，领下可见链饰，头发束起。",
   "background": "同一组档案也记录了成年人物的披布及丝质围裹，提供同地穿着对照。",
-  "caveat": "取所选女孩的全身服饰，衣料原色、准确年龄和装饰材质未确认。",
+  "caveat": "取所选女孩的全身服饰，衣料原色、准确年龄和装饰材质未确认。 新主图是合成真人模特试穿图，并非原史料人物或摄影；具体染色、附件和未获证实的配饰仍须复核。",
   "sources": [
     [
       "J. P. Mills 摄 · Wolfgang Mey 编，档案第 61 号，图版",
@@ -39,7 +39,10 @@
   ],
   "reference": null,
   "imageReview": {
-    "status": "needs-regeneration",
-    "reason": "仍采用原史料人物的黑白档案肖像式呈现，需独立真人复原"
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI AI image generation; independently generated photorealistic synthetic model",
+    "promptSummary": "Photorealistic studio portrait of a distinct synthetic young Marma female model in light long-sleeved blouse, long dark wrap skirt, necklace and gathered hair.",
+    "reason": "Synthetic human is now wearing the item; independent historical-source fidelity approval still required."
   }
 }

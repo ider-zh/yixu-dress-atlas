@@ -26,7 +26,7 @@
   "material": "浅色上衣、有檐帽和斜纹领带，纤维未详",
   "short": "中央前方坐者戴浅色有檐帽，配斜纹领带；浅色上衣的胸前可见口袋。",
   "background": "档案 SMVK 004497 为具名的古纳领袖合照，表现与同一时代莫拉着装不同的衣形。",
-  "caveat": "证据局部聚焦中央坐者的帽和领带。上衣的完整剪裁与衣料原色未详。",
+  "caveat": "证据局部聚焦中央坐者的帽和领带。上衣的完整剪裁与衣料原色未详。 新主图是合成真人模特试穿图，并非原史料人物或摄影；具体染色、附件和未获证实的配饰仍须复核。",
   "sources": [
     [
       "瑞典世界文化博物馆 · Nele Kantule，SMVK 004497",
@@ -41,7 +41,10 @@
   "referenceKind": "证据参考图",
   "caption": "瑞典世界文化博物馆 SMVK 004497，摄影者未详，CC0 1.0。主图裁切中央坐者，参考图保留原始合照，均转 WebP。",
   "imageReview": {
-    "status": "needs-regeneration",
-    "reason": "主图直接裁切旧照片中的人物，并未独立生成真人穿着"
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI AI image generation; independently generated photorealistic synthetic model",
+    "promptSummary": "Photorealistic modern synthetic older Guna male model wearing a brimmed hat, striped tie, light shirt and period-inspired outerwear; no historic-person likeness intended.",
+    "reason": "Synthetic human is now wearing the item; independent historical-source fidelity approval still required."
   }
 }
