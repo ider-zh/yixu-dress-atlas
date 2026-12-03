@@ -1,0 +1,49 @@
+{
+  "id": "kz-semei-child",
+  "title": "塞米巴拉金斯克家庭照中的儿童长衣",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "阿尔泰与额尔齐斯河",
+  "kazakhstanPeriod": "汗国末期与俄罗斯帝国扩张",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "1899 年",
+  "indexPlace": "哈萨克斯坦 · 旧塞米巴拉金斯克州，拍摄点未详",
+  "place": "旧塞米巴拉金斯克州，拍摄点未详",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "取家庭照右中较高的孩子，帽较低，外衣深而长，下方可见靴。",
+  "background": "Dudin 拍摄的家庭肖像同框保留成年女性与儿童的穿着差异。",
+  "caveat": "图目未说明孩子精确年龄、性别及衣料，主图只借衣服轮廓。",
+  "sources": [
+    [
+      "S. M. Dudin · 富裕女性与子女",
+      "https://commons.wikimedia.org/wiki/File:Kazakhs_19th_Century_7.jpg"
+    ],
+    [
+      "证据参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/kz-semei-child-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "S. M. Dudin · 公共领域 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。取家庭照右中较高的孩子，帽较低，外衣深而长，下方可见靴。 图目未说明孩子精确年龄、性别及衣料，主图只借衣服轮廓。"
+  }
+}

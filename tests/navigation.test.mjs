@@ -2663,3 +2663,38 @@ test("Kyrgyzstan links its historical periods, regions and ages to reviewed port
   assert.equal(filtered.node("#kyrgyzstan-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("kyrgyzstanRegion"), false);
 });
+
+test("Kazakhstan keeps seven historical stages available before dress records are loaded", () => {
+  const atlas = load("?view=time&country=哈萨克斯坦",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "哈萨克斯坦"))');
+  assert.equal(atlas.node("#heading").textContent, "哈萨克斯坦服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+  assert.equal(atlas.node("#kazakhstan-region-filter").hidden, true);
+});
+
+test("Kazakhstan combines place, period and age with reviewed catalogue detail links", () => {
+  const atlas = load("?view=time&country=哈萨克斯坦");
+  const records = atlas.evaluate("getItems()");
+  const namedRegions = records.map(item => item.kazakhstanRegion).filter(region => region !== "地点未详");
+  assert.equal(new Set(namedRegions).size, 7);
+  assert(atlas.node("#period-rail").children.slice(1).every(stage => !stage.disabled));
+  for (const group of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified" &&
+    item.imageReview.reviewer && item.imageReview.generatedAt &&
+    item.imageReview.method && item.imageReview.promptSummary));
+
+  const params = new URLSearchParams({view: "time", country: "哈萨克斯坦",
+    kazakhstanRegion: "突厥斯坦与南部绿洲", period: "独立后与当代哈萨克斯坦", who: "儿童"});
+  const filtered = load("?" + params + "#kz-shymkent-boy");
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#kazakhstan-region").value, "突厥斯坦与南部绿洲");
+  const results = filtered.evaluate("getItems()");
+  assert(results.some(item => item.id === "kz-shymkent-boy"));
+  assert(results.every(item => item.kazakhstanRegion === "突厥斯坦与南部绿洲" &&
+    item.kazakhstanPeriod === "独立后与当代哈萨克斯坦" && item.group.includes("儿童")));
+  filtered.evaluate('setCountry("吉尔吉斯斯坦")');
+  assert.equal(filtered.node("#kazakhstan-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("kazakhstanRegion"), false);
+});

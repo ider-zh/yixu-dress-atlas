@@ -1,0 +1,50 @@
+{
+  "id": "kz-pioneer-boy",
+  "title": "哈萨克苏维埃共和国少先队男孩的红领巾与短裤",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "地点未详",
+  "kazakhstanPeriod": "苏维埃时期",
+  "date": 1980,
+  "yearRange": [
+    1922,
+    1990
+  ],
+  "when": "1991 年以前（档案仅列上限）",
+  "indexPlace": "哈萨克斯坦 · 哈萨克苏维埃社会主义共和国少先队营地，镇名未载",
+  "place": "哈萨克苏维埃社会主义共和国少先队营地，镇名未载",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "照片所见白衣、红色领巾和深色下装，纤维未详",
+  "short": "男队员穿浅色衬衫，红巾在领口打结，下装为较深短裤。",
+  "background": "Peter Hübert 摄营地合影，照片的队员分前后排，着装细节有差异。",
+  "caveat": "图目只给 1991 年以前，年代下限按组织成立设索引。用途限营地活动。",
+  "sources": [
+    [
+      "Peter Hübert · 哈萨克共和国少先队营地",
+      "https://commons.wikimedia.org/wiki/File:Young_Pioneers_in_Kazakh_SSR.jpg"
+    ],
+    [
+      "证据参考图授权 · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "reference": "images/kz-pioneer-boy-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Peter Hübert · CC BY 2.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。男队员穿浅色衬衫，红巾在领口打结，下装为较深短裤。 图目只给 1991 年以前，年代下限按组织成立设索引。用途限营地活动。"
+  }
+}

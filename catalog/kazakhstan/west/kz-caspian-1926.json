@@ -1,0 +1,44 @@
+{
+  "id": "kz-caspian-1926",
+  "title": "里海哈萨克女子的头巾与波纹边长外衣",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "里海沿岸与西部草原",
+  "kazakhstanPeriod": "苏维埃时期",
+  "date": 1926,
+  "yearRange": [
+    1926,
+    1926
+  ],
+  "when": "1926 年",
+  "indexPlace": "哈萨克斯坦 · 里海沿岸，田野档案地",
+  "place": "里海沿岸，田野档案地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "档案照片显示长外衣廓形、较细的连续波纹服缘及在头、肩上叠覆的织物。",
+  "background": "Rudenko 在里海地区拍摄，后收入研究哈萨克地区服饰差异的论文，列入未婚女子的图组。",
+  "caveat": "档案未提供具体年龄和纤维。主图按相近成年体型演示，原色未详。",
+  "sources": [
+    [
+      "里海女性服装田野照片 · 图 2",
+      "https://bulletin-philospolit.kaznu.kz/index.php/1-pol/kk/article/download/461/443/876#page=6"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。档案照片显示长外衣廓形、较细的连续波纹服缘及在头、肩上叠覆的织物。 档案未提供具体年龄和纤维。主图按相近成年体型演示，原色未详。"
+  }
+}

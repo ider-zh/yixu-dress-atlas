@@ -1,0 +1,44 @@
+{
+  "id": "kz-kostanay-1959",
+  "title": "科斯塔奈收获季的男工帽与多袋工作衣",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "北部草原与伊希姆河",
+  "kazakhstanPeriod": "苏维埃时期",
+  "date": 1959,
+  "yearRange": [
+    1959,
+    1959
+  ],
+  "when": "1959 年 8 月 27 日",
+  "indexPlace": "哈萨克斯坦 · 科斯塔奈州红顿国营农场，拍摄地",
+  "place": "科斯塔奈州红顿国营农场，拍摄地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "穿者戴有软帽或带檐的工作帽，上身衣袋与翻领可辨。",
+  "background": "Valentin Khukhlaev 拍摄农场收获季影像，属于垦荒时期北方农业劳动服装资料。",
+  "caveat": "工作服受粉尘影响，色彩与纤维未详。",
+  "sources": [
+    [
+      "Lumière 档案 · 1959 科斯塔奈收获",
+      "https://russiainphoto.ru/photos/232340/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。穿者戴有软帽或带檐的工作帽，上身衣袋与翻领可辨。 工作服受粉尘影响，色彩与纤维未详。"
+  }
+}

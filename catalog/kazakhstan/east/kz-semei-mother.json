@@ -1,0 +1,50 @@
+{
+  "id": "kz-semei-mother",
+  "title": "塞米巴拉金斯克成年女性的浅色包头布",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "阿尔泰与额尔齐斯河",
+  "kazakhstanPeriod": "汗国末期与俄罗斯帝国扩张",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "1899 年",
+  "indexPlace": "哈萨克斯坦 · 旧塞米巴拉金斯克州，拍摄点未详",
+  "place": "旧塞米巴拉金斯克州，拍摄点未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "母亲面缘可见多道浅布褶，头覆向肩胸垂下，下穿长外层。",
+  "background": "Dudin 拍摄的家庭肖像，档案题为富裕女性与子女。行政区范围大于今塞梅市。",
+  "caveat": "衣装体量可参照照片，实际颜色、原料及垂布背面未详。",
+  "sources": [
+    [
+      "S. M. Dudin · 富裕女性与子女",
+      "https://commons.wikimedia.org/wiki/File:Kazakhs_19th_Century_7.jpg"
+    ],
+    [
+      "证据参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/kz-semei-mother-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "S. M. Dudin · 公共领域 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。母亲面缘可见多道浅布褶，头覆向肩胸垂下，下穿长外层。 衣装体量可参照照片，实际颜色、原料及垂布背面未详。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "kz-bozok-bokqa",
+  "title": "博佐克年长女性墓的珠饰高筒冠",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "北部草原与伊希姆河",
+  "kazakhstanPeriod": "蒙古征服后与金帐汗国",
+  "date": 1287,
+  "yearRange": [
+    1275,
+    1299
+  ],
+  "when": "13 世纪末",
+  "indexPlace": "哈萨克斯坦 · 阿斯塔纳附近伊希姆河左岸博佐克遗址，出土地",
+  "place": "阿斯塔纳附近伊希姆河左岸博佐克遗址，出土地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土器物与研究复原"
+  ],
+  "evidence": true,
+  "evidenceType": "出土器物与研究复原",
+  "material": "桦皮、薄毡、丝、珠粒与贝饰",
+  "short": "高筒冠戴在较贴合的底冠上，两侧珠饰排成菱纹。墓葬另见银耳饰与腕饰。",
+  "background": "发掘研究估计死者约 50 岁，记冠筒高约 15 厘米，图 15 展示研究复原。",
+  "caveat": "整帽色相、下方衣领及外衣为示意，珠饰组合比衣料保存得更好。",
+  "sources": [
+    [
+      "Maral Khabdulina · 博佐克报告第 41 页及图 15",
+      "https://bozok.kz/wp-content/uploads/2021/12/%D0%91%D0%BE%D0%B7%D0%BE%D0%BA-%D0%B2-%D0%BC%D0%BE%D0%B5%D0%BC-%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5-1.pdf#page=55"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。高筒冠戴在较贴合的底冠上，两侧珠饰排成菱纹。墓葬另见银耳饰与腕饰。 整帽色相、下方衣领及外衣为示意，珠饰组合比衣料保存得更好。"
+  }
+}

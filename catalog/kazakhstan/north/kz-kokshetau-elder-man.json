@@ -1,0 +1,50 @@
+{
+  "id": "kz-kokshetau-elder-man",
+  "title": "科克舍套年长男子的低帽与长夹袍",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "北部草原与伊希姆河",
+  "kazakhstanPeriod": "汗国末期与俄罗斯帝国扩张",
+  "date": 1896,
+  "yearRange": [
+    1896,
+    1896
+  ],
+  "when": "1896 年",
+  "indexPlace": "哈萨克斯坦 · 科克舍套，档案所记拍摄地",
+  "place": "科克舍套，档案所记拍摄地",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "照片中年长男子留长须，戴较低的帽，深色衣身呈垂直轮廓，前襟相叠。",
+  "background": "Konstantin de Lazari 摄于旧阿克莫林斯克州科克舍套，图目称年长的哈萨克夫妇。",
+  "caveat": "原照为全身站姿，主图改变人物姿态。衣物原色与纤维不详。",
+  "sources": [
+    [
+      "De Lazari · 科克舍套年长夫妇",
+      "https://commons.wikimedia.org/wiki/File:Kazakhs_19th_Century_5.jpg"
+    ],
+    [
+      "证据参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/kz-kokshetau-elder-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Konstantin de Lazari · 公共领域 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。照片中年长男子留长须，戴较低的帽，深色衣身呈垂直轮廓，前襟相叠。 原照为全身站姿，主图改变人物姿态。衣物原色与纤维不详。"
+  }
+}

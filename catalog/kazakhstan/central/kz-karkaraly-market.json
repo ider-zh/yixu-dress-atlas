@@ -1,0 +1,50 @@
+{
+  "id": "kz-karkaraly-market",
+  "title": "库扬德集市占卜者的外衣与头服",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "萨雷阿尔卡与中部高地",
+  "kazakhstanPeriod": "汗国末期与俄罗斯帝国扩张",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "1899 年",
+  "indexPlace": "哈萨克斯坦 · 卡尔卡拉雷附近库扬德集市，档案地",
+  "place": "卡尔卡拉雷附近库扬德集市，档案地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "单人服装可见使用过的长外衣、带围绕层次的头部和实用内搭。",
+  "background": "Dudin 拍摄的库扬德集市占卜者，记录的是特定个人的集市穿着。",
+  "caveat": "图中服装磨损与衣层可以辨认，具体纤维、帽上结法和色调未记录。",
+  "sources": [
+    [
+      "S. M. Dudin · 库扬德集市占卜者",
+      "https://commons.wikimedia.org/wiki/File:Kazakhs_19th_Century_8.jpg"
+    ],
+    [
+      "证据参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/kz-karkaraly-market-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "S. M. Dudin · 公共领域 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。单人服装可见使用过的长外衣、带围绕层次的头部和实用内搭。 图中服装磨损与衣层可以辨认，具体纤维、帽上结法和色调未记录。"
+  }
+}

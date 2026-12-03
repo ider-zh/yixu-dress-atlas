@@ -1,0 +1,44 @@
+{
+  "id": "kz-atyrau-1965",
+  "title": "古里耶夫铁路助手的带檐帽与短袖几何纹工装",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "里海沿岸与西部草原",
+  "kazakhstanPeriod": "苏维埃时期",
+  "date": 1965,
+  "yearRange": [
+    1965,
+    1965
+  ],
+  "when": "1965 年",
+  "indexPlace": "哈萨克斯坦 · 古里耶夫（今阿特劳），油运档案地点",
+  "place": "古里耶夫（今阿特劳），油运档案地点",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "机车助手穿布面布满细尺度几何纹的短袖上衣，衣摆收入素色宽直裤，另戴浅软帽。",
+  "background": "阿特劳炼油厂相册记录 1965 年乌津油第一次由铁路运往古里耶夫，并在图页列职务。",
+  "caveat": "末端脚部、织物、帽色与一般工种制服需以其他来源确认。",
+  "sources": [
+    [
+      "阿特劳炼油厂档案相册 · 第 50–51 页",
+      "https://www.anpz.kz/upload/medialibrary/a18/a18334fe021bcb7cac14c483d004c8d4.pdf#page=50"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。机车助手穿布面布满细尺度几何纹的短袖上衣，衣摆收入素色宽直裤，另戴浅软帽。 末端脚部、织物、帽色与一般工种制服需以其他来源确认。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "kz-perovsk-family",
+  "title": "佩罗夫斯克县家族合照中的儿童外衣",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "咸海与锡尔河下游",
+  "kazakhstanPeriod": "汗国末期与俄罗斯帝国扩张",
+  "date": 1893,
+  "yearRange": [
+    1870,
+    1917
+  ],
+  "when": "约 19 世纪末至 20 世纪初（档案研究范围）",
+  "indexPlace": "哈萨克斯坦 · 今克孜勒奥尔达附近佩罗夫斯克旧县，档案地",
+  "place": "今克孜勒奥尔达附近佩罗夫斯克旧县，档案地",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "取家族照中的儿童轮廓。外衣与成人的长层比例不同，头部有覆盖。",
+  "background": "研究引用俄罗斯馆藏佩罗夫斯克县家族合影，保留了年龄不同的穿者同框。",
+  "caveat": "该照片未给确切拍摄年，范围为研究背景估计。儿童身份、原色和遮挡部分未详。",
+  "sources": [
+    [
+      "阿拜哈萨克国立师范大学期刊 · 佩罗夫斯克家族档案照片",
+      "https://bulletin-interlife.kaznpu.kz/interlife/issue/download/18/9#page=22"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。取家族照中的儿童轮廓。外衣与成人的长层比例不同，头部有覆盖。 该照片未给确切拍摄年，范围为研究背景估计。儿童身份、原色和遮挡部分未详。"
+  }
+}

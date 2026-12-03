@@ -1,0 +1,50 @@
+{
+  "id": "kz-astana-elder-woman",
+  "title": "阿斯塔纳年长女性的浅灰头巾与蓝外套",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "北部草原与伊希姆河",
+  "kazakhstanPeriod": "独立后与当代哈萨克斯坦",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 9 月 14 日",
+  "indexPlace": "哈萨克斯坦 · 阿斯塔纳贝特列克塔前，拍摄地",
+  "place": "阿斯塔纳贝特列克塔前，拍摄地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片可见布面及饰纹，纤维未详",
+  "short": "浅灰头巾沿面部有细浅纹，内层为白领上衣，外套深蓝开襟，有可见小纹。",
+  "background": "Randy Piland 在贝特列克塔前取景，影像记录同一地点两位年长者的当代穿着。",
+  "caveat": "原照以坐姿人像为主，站立的下装、背面与质地按照片范围示意。",
+  "sources": [
+    [
+      "Randy Piland / ICPCNews · 阿斯塔纳肖像",
+      "https://www.flickr.com/photos/icpcnews/53998758936/"
+    ],
+    [
+      "证据参考图授权 · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "reference": "images/kz-astana-elder-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Randy Piland / ICPCNews · CC BY 2.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。浅灰头巾沿面部有细浅纹，内层为白领上衣，外套深蓝开襟，有可见小纹。 原照以坐姿人像为主，站立的下装、背面与质地按照片范围示意。"
+  }
+}

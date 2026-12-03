@@ -1,0 +1,54 @@
+{
+  "id": "kz-qing-common-man",
+  "title": "《皇清职贡图》哈萨克民人男子的外袍",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "地点未详",
+  "kazakhstanPeriod": "汗国末期与俄罗斯帝国扩张",
+  "date": 1770,
+  "yearRange": [
+    1751,
+    1790
+  ],
+  "when": "18 世纪下半叶（馆目断代）",
+  "indexPlace": "哈萨克斯坦 · 清宫所绘哈萨克人，具体地点未详",
+  "place": "清宫所绘哈萨克人，具体地点未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史彩绘人物"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩绘人物",
+  "material": "图绘布面、毛缘与帽、靴，纤维未详",
+  "short": "对照右侧男子的帽冠、交搭长外袍与长靴，可见服装轮廓从肩延伸至靴上。",
+  "background": "《皇清职贡图》绘本以清宫分类记录哈萨克民人夫妇。",
+  "caveat": "配色按这一摹本，具体社会身份、服饰制作地和颜色的保真程度未能另证。",
+  "sources": [
+    [
+      "《皇清职贡图》· 哈萨克民人与妻",
+      "https://commons.wikimedia.org/wiki/File:Huang_Qing_Zhigong_Tu%2C_1769%2C_Kazakh_commoner_with_his_wife.jpg"
+    ],
+    [
+      "法国国家图书馆 · 《皇清职贡图》绘本馆目",
+      "https://catalogue.bnf.fr/ark:/12148/cb444768402"
+    ],
+    [
+      "证据参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/kz-qing-common-man-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "法国国家图书馆 · Gallica · 公共领域 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。对照右侧男子的帽冠、交搭长外袍与长靴，可见服装轮廓从肩延伸至靴上。 配色按这一摹本，具体社会身份、服饰制作地和颜色的保真程度未能另证。"
+  }
+}

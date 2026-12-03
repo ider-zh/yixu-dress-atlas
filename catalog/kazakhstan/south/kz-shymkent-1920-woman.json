@@ -1,0 +1,44 @@
+{
+  "id": "kz-shymkent-1920-woman",
+  "title": "奇姆肯特一家合照中成年女子的白头覆",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "突厥斯坦与南部绿洲",
+  "kazakhstanPeriod": "苏维埃时期",
+  "date": 1924,
+  "yearRange": [
+    1920,
+    1929
+  ],
+  "when": "1920 年代",
+  "indexPlace": "哈萨克斯坦 · 奇姆肯特，档案地",
+  "place": "奇姆肯特，档案地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "门边站立的成年女子将浅布裹住头，布向肩部下垂。大面积浅色长衣越过膝部，下缘另露较暗一层。",
+  "background": "俄罗斯总统图书馆记录在毡房前拍摄的奇姆肯特家族照片，图目使用当时的民族称谓。",
+  "caveat": "外衣背面、合照遮挡处和配色均为示意。",
+  "sources": [
+    [
+      "俄罗斯总统图书馆 · 1920 年代奇姆肯特家族",
+      "https://www.prlib.ru/item/389776"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。门边站立的成年女子将浅布裹住头，布向肩部下垂。大面积浅色长衣越过膝部，下缘另露较暗一层。 外衣背面、合照遮挡处和配色均为示意。"
+  }
+}

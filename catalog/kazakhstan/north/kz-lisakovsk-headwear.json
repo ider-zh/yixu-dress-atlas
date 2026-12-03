@@ -1,0 +1,48 @@
+{
+  "id": "kz-lisakovsk-headwear",
+  "title": "利萨科夫斯克安德罗诺沃女子的低帽与辫后长饰带",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "北部草原与伊希姆河",
+  "kazakhstanPeriod": "史前与古代草原诸文化",
+  "date": -1750,
+  "yearRange": [
+    -2000,
+    -1500
+  ],
+  "when": "约公元前第 2 千纪前半段",
+  "indexPlace": "哈萨克斯坦 · 科斯塔奈州利萨科夫斯克、上托博尔河，出土地",
+  "place": "科斯塔奈州利萨科夫斯克、上托博尔河，出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土器物与研究复原"
+  ],
+  "evidence": true,
+  "evidenceType": "出土器物与研究复原",
+  "material": "织物残片、青铜饰件及研究复原织物",
+  "short": "发掘图中低紧帽后有窄长饰带，末端用小片青铜件作垂饰。",
+  "background": "当地安德罗诺沃墓地保存织物残片和服饰附件，学者将之用于复原衣装结构。",
+  "caveat": "完整罩衣、配色、帽型细节与坠饰串联均按研究者复原版，真人图的穿法另作现代示意。",
+  "sources": [
+    [
+      "Usmanova · 安德罗诺沃服饰研究图版",
+      "https://ibn.idsi.md/sites/default/files/imag_file/9_Usmanova_compressed.pdf"
+    ],
+    [
+      "利萨科夫斯克服饰展览介绍",
+      "https://arkona.kz/prezentaciya-andronovskogo-kostyuma-v-ekspozicii-muzeya/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。发掘图中低紧帽后有窄长饰带，末端用小片青铜件作垂饰。 完整罩衣、配色、帽型细节与坠饰串联均按研究者复原版，真人图的穿法另作现代示意。"
+  }
+}

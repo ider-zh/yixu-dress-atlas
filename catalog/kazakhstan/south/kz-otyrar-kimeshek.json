@@ -1,0 +1,44 @@
+{
+  "id": "kz-otyrar-kimeshek",
+  "title": "奥特拉尔巴尔塔科尔年长女子的白丝头巾",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "突厥斯坦与南部绿洲",
+  "kazakhstanPeriod": "苏维埃时期",
+  "date": 1950,
+  "yearRange": [
+    1900,
+    1990
+  ],
+  "when": "20 世纪（馆藏断代）",
+  "indexPlace": "哈萨克斯坦 · 突厥斯坦州奥特拉尔区巴尔塔科尔村，家传地",
+  "place": "突厥斯坦州奥特拉尔区巴尔塔科尔村，家传地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "白丝、浅黄及白色绣线",
+  "short": "白色 kimeshek 以浅绣勾勒面缘，前幅宽而长，可垂至腰下。馆方登记约 110 × 106 厘米。",
+  "background": "突厥斯坦阿兹列特苏丹保护博物馆的捐藏记录将它与巴尔塔科尔村杜里娅联系。",
+  "caveat": "该物宽断代为 20 世纪，借苏维埃时期条目索引。罩在其下的衣服与发式为示意。",
+  "sources": [
+    [
+      "阿兹列特苏丹保护博物馆 · Kimeshek",
+      "https://azretsultan.kz/kimeshek/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。白色 kimeshek 以浅绣勾勒面缘，前幅宽而长，可垂至腰下。馆方登记约 110 × 106 厘米。 该物宽断代为 20 世纪，借苏维埃时期条目索引。罩在其下的衣服与发式为示意。"
+  }
+}

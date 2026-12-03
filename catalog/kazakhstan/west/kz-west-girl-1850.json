@@ -1,0 +1,44 @@
+{
+  "id": "kz-west-girl-1850",
+  "title": "西部哈萨克少女的暖橘外衣与红头盖",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "里海沿岸与西部草原",
+  "kazakhstanPeriod": "汗国末期与俄罗斯帝国扩张",
+  "date": 1850,
+  "yearRange": [
+    1840,
+    1860
+  ],
+  "when": "约 19 世纪中叶",
+  "indexPlace": "哈萨克斯坦 · 奥伦堡哈萨克旧辖区，收藏地理称谓",
+  "place": "奥伦堡哈萨克旧辖区，收藏地理称谓",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "馆藏成套织物与靴",
+  "short": "较长的暖橘外衣罩于红内衣，头顶软覆布为暗红，足部有靴。",
+  "background": "俄罗斯民族志博物馆将条目标作少女套装。奥伦堡为当时行政称谓，条目按西部关联索引。",
+  "caveat": "图录未给某一村镇，经真人穿着的裁片垂坠按馆藏组装形态推定。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 少女套装 771362",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/771362"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。较长的暖橘外衣罩于红内衣，头顶软覆布为暗红，足部有靴。 图录未给某一村镇，经真人穿着的裁片垂坠按馆藏组装形态推定。"
+  }
+}

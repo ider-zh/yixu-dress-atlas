@@ -161,7 +161,7 @@ const coverIds = new Map([
   ["黑山", "me-kotor-bay-lady"],
   ["摩尔多瓦", "md-taraclia-bulgarian-dress"],
   ["吉尔吉斯斯坦", "kg-modern-kalpak"],
-  ["哈萨克斯坦", "kz-issyk-golden"],
+  ["哈萨克斯坦", "kz-shilikty-gold"],
   ["埃塞俄比亚", "ethiopia-terunesh-blue-kabba"],
   ["尼泊尔", "np-rara-1975-coin-necklace-and-waist-wrap"],
 ]);

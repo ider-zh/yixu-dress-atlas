@@ -1,0 +1,44 @@
+{
+  "id": "kz-kostanay-1959-child",
+  "title": "科斯塔奈农场男孩的竖细条纹上衣",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "北部草原与伊希姆河",
+  "kazakhstanPeriod": "苏维埃时期",
+  "date": 1959,
+  "yearRange": [
+    1959,
+    1959
+  ],
+  "when": "1959 年 8 月 25 日",
+  "indexPlace": "哈萨克斯坦 · 科斯塔奈州红顿国营农场，拍摄地",
+  "place": "科斯塔奈州红顿国营农场，拍摄地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "年长些的男孩穿长袖修身条纹上衣，领呈高圆形，近领处可见浅色纽扣，配宽松裤。",
+  "background": "Valentin Khukhlaev 在同一农场拍摄两名儿童，图中可对照婴幼儿和学龄儿童的上装结构。",
+  "caveat": "年龄按照片估读，衣料、色彩和背面剪裁未详。",
+  "sources": [
+    [
+      "Lumière 档案 · 红顿农场儿童",
+      "https://russiainphoto.ru/photos/232334/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。年长些的男孩穿长袖修身条纹上衣，领呈高圆形，近领处可见浅色纽扣，配宽松裤。 年龄按照片估读，衣料、色彩和背面剪裁未详。"
+  }
+}

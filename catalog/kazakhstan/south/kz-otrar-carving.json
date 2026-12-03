@@ -1,0 +1,47 @@
+{
+  "id": "kz-otrar-carving",
+  "title": "奥特拉尔绿洲木雕人物的贴头帽形与衣领",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "突厥斯坦与南部绿洲",
+  "kazakhstanPeriod": "突厥诸汗国与丝路城镇",
+  "date": 749,
+  "yearRange": [
+    600,
+    899
+  ],
+  "when": "约 7–9 世纪（馆藏断代）",
+  "indexPlace": "哈萨克斯坦 · 奥特拉尔绿洲奎鲁克托别遗址，出土地",
+  "place": "奥特拉尔绿洲奎鲁克托别遗址，出土地",
+  "group": [
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土木雕人物"
+  ],
+  "evidence": true,
+  "evidenceType": "出土木雕人物",
+  "material": "刻有服装线条的木板；衣料未详",
+  "short": "摹图中央相对而坐的两人中，右侧人物的低头带有小矩形饰，圆内领、斜叠外襟与腰间横层可以对照。",
+  "background": "国家博物馆藏 ҚРМ УК ТК2-735/1-9。来自奥特拉尔西南侧奎鲁克托别遗址。",
+  "caveat": "木板破损，整件衣长、织物、腰带宽度、配色和穿者性别均为示意或未详。",
+  "sources": [
+    [
+      "哈萨克斯坦考古研究所 · 木雕馆藏图版",
+      "https://archaeology.kz/static/books/e491a9cff98e6fab48d072113e36d2e8.pdf?91c550ccd84bb4451cf97e453612e620=#page=186"
+    ],
+    [
+      "Baipakov · 发掘研究图 9",
+      "https://abashin.org/wp-content/uploads/2025/07/bajpakov.pdf#page=53"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。摹图中央相对而坐的两人中，右侧人物的低头带有小矩形饰，圆内领、斜叠外襟与腰间横层可以对照。 木板破损，整件衣长、织物、腰带宽度、配色和穿者性别均为示意或未详。"
+  }
+}

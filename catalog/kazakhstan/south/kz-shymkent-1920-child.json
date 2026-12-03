@@ -1,0 +1,43 @@
+{
+  "id": "kz-shymkent-1920-child",
+  "title": "奇姆肯特一家合照中的儿童低帽与长衣",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "突厥斯坦与南部绿洲",
+  "kazakhstanPeriod": "苏维埃时期",
+  "date": 1924,
+  "yearRange": [
+    1920,
+    1929
+  ],
+  "when": "1920 年代",
+  "indexPlace": "哈萨克斯坦 · 奇姆肯特，档案地",
+  "place": "奇姆肯特，档案地",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "毡房前合影中身量较小的穿者有较低的帽及深色长上层。",
+  "background": "档案同框有成人和儿童，能对照衣长、帽形和层次。",
+  "caveat": "儿童年龄按照片估读，族属措辞沿用档案语境，衣色和鞋为示意。",
+  "sources": [
+    [
+      "俄罗斯总统图书馆 · 1920 年代奇姆肯特家族",
+      "https://www.prlib.ru/item/389776"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。毡房前合影中身量较小的穿者有较低的帽及深色长上层。 儿童年龄按照片估读，族属措辞沿用档案语境，衣色和鞋为示意。"
+  }
+}
