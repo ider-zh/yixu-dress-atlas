@@ -1,0 +1,44 @@
+{
+  "id": "kz-otyrar-shekpen",
+  "title": "奥特拉尔绍伊尔德尔的骆驼毛男袍",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "突厥斯坦与南部绿洲",
+  "kazakhstanPeriod": "苏维埃时期",
+  "date": 1930,
+  "yearRange": [
+    1900,
+    1950
+  ],
+  "when": "20 世纪上半叶",
+  "indexPlace": "哈萨克斯坦 · 突厥斯坦州奥特拉尔区绍伊尔德尔村，制作者所在地",
+  "place": "突厥斯坦州奥特拉尔区绍伊尔德尔村，制作者所在地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "浅棕骆驼毛及丝带",
+  "short": "宽松直身长衣下缘展开。门襟里面沿纵向有窄的多色丝衬，外层总体朴素。",
+  "background": "奥特拉尔国家考古保护博物馆藏 TK-1255，由 Nazdai Baqtiiarova 手织缝制。",
+  "caveat": "全套穿着的内搭与鞋靴为示意，断代按馆方研究的宽范围。",
+  "sources": [
+    [
+      "奥特拉尔博物馆馆员 · 南哈萨克传统服装图 4",
+      "https://www.kazmuseum.kz/eksponat-tarikhy/item/2437-kazakstanny-o-t-stik-o-iri-khalkyny-dast-rli-kiim-erekshelikteri"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。宽松直身长衣下缘展开。门襟里面沿纵向有窄的多色丝衬，外层总体朴素。 全套穿着的内搭与鞋靴为示意，断代按馆方研究的宽范围。"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "kz-strunnikov-headwrap",
+  "title": "苏维埃早期哈萨克女子的宽白头覆",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "地点未详",
+  "kazakhstanPeriod": "苏维埃时期",
+  "date": 1934,
+  "yearRange": [
+    1930,
+    1939
+  ],
+  "when": "1930 年代",
+  "indexPlace": "哈萨克斯坦 · 哈萨克斯坦，档案未记地点",
+  "place": "哈萨克斯坦，档案未记地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "眉缘有向侧叠折的亮色布，布面环绕头部并向颈肩展开。",
+  "background": "俄罗斯国家文学艺术档案馆藏 Strunnikov 肖像。原题名反映当时拼写。",
+  "caveat": "原照框幅有限。头覆以外衣层颜色和裁片未经核实。",
+  "sources": [
+    [
+      "俄罗斯国家文学艺术档案馆 · 女子肖像",
+      "http://www.rgali.ru/object/234235602"
+    ],
+    [
+      "档案图扫描",
+      "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D1%88%D0%BA%D0%B0.jpg"
+    ],
+    [
+      "证据参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/kz-strunnikov-headwrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Nikolai Strunnikov · 公共领域 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。眉缘有向侧叠折的亮色布，布面环绕头部并向颈肩展开。 原照框幅有限。头覆以外衣层颜色和裁片未经核实。"
+  }
+}

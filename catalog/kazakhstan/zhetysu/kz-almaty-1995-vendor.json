@@ -1,0 +1,50 @@
+{
+  "id": "kz-almaty-1995-vendor",
+  "title": "1995 年阿拉木图市集女摊主的白工作袍",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "七河地区与伊犁河谷",
+  "kazakhstanPeriod": "独立后与当代哈萨克斯坦",
+  "date": 1995,
+  "yearRange": [
+    1995,
+    1995
+  ],
+  "when": "1995 年 9 月 23 日",
+  "indexPlace": "哈萨克斯坦 · 阿拉木图市集，拍摄地",
+  "place": "阿拉木图市集，拍摄地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片可辨布装面料和层次，具体纤维未详",
+  "short": "摊主穿宽翻领白工作外衣，有抬起折结的白色头布。",
+  "background": "Carl Malamud 拍摄在独立初期的日常买卖场景。",
+  "caveat": "市场人像部分为侧面，背面和遮挡部分示意。年龄据形貌估读。",
+  "sources": [
+    [
+      "Carl Malamud · 1995 年阿拉木图市场",
+      "https://commons.wikimedia.org/wiki/File:Market_stand_(Almaty,_1995).jpg"
+    ],
+    [
+      "证据参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/kz-almaty-1995-vendor-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Carl Malamud · CC0 1.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。摊主穿宽翻领白工作外衣，有抬起折结的白色头布。 市场人像部分为侧面，背面和遮挡部分示意。年龄据形貌估读。"
+  }
+}

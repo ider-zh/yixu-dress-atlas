@@ -1,0 +1,54 @@
+{
+  "id": "kz-zhetysu-bride",
+  "title": "列普辛斯克新娘的萨乌克列婚冠",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "七河地区与伊犁河谷",
+  "kazakhstanPeriod": "汗国末期与俄罗斯帝国扩张",
+  "date": 1898,
+  "yearRange": [
+    1898,
+    1898
+  ],
+  "when": "1898 年",
+  "indexPlace": "哈萨克斯坦 · 旧七河州列普辛斯克县，档案地",
+  "place": "旧七河州列普辛斯克县，档案地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "中央长婚冠呈高锥形，面侧有珠串下垂，长衣与侧旁女子的便服有别。",
+  "background": "档案明确记有穿婚装并戴 saukele 的姑娘与其他妇女。",
+  "caveat": "馆照黑白，主图的颜色、衣背和被人遮挡的部分为示意。",
+  "sources": [
+    [
+      "七河州列普辛斯克婚装合影",
+      "https://commons.wikimedia.org/wiki/File:Kazakhs_19th_Century_10.jpg"
+    ],
+    [
+      "俄罗斯民族学人类学博物馆 · МАЭ 418-3",
+      "https://collection.kunstkamera.ru/entity/OBJECT/75078"
+    ],
+    [
+      "证据参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/kz-zhetysu-bride-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "康斯坦丁·德·拉扎里 · 公共领域 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。中央长婚冠呈高锥形，面侧有珠串下垂，长衣与侧旁女子的便服有别。 馆照黑白，主图的颜色、衣背和被人遮挡的部分为示意。"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "kz-qing-common-woman",
+  "title": "《皇清职贡图》哈萨克民人妻的头覆与长衣",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "地点未详",
+  "kazakhstanPeriod": "汗国末期与俄罗斯帝国扩张",
+  "date": 1770,
+  "yearRange": [
+    1751,
+    1790
+  ],
+  "when": "18 世纪下半叶（馆目断代）",
+  "indexPlace": "哈萨克斯坦 · 清宫所绘哈萨克人，具体地点未详",
+  "place": "清宫所绘哈萨克人，具体地点未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史彩绘人物"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩绘人物",
+  "material": "图绘布层，纤维未详",
+  "short": "左侧妇人的头覆、长衣和外层襟部均可辨。其搭配与同册首领妻的头服有别。",
+  "background": "绘本题签把她列在民人一组，可与头目一组按图比较。",
+  "caveat": "长衣背面、纤维和当时使用范围未详，配色沿用画册。",
+  "sources": [
+    [
+      "《皇清职贡图》· 哈萨克民人与妻",
+      "https://commons.wikimedia.org/wiki/File:Huang_Qing_Zhigong_Tu%2C_1769%2C_Kazakh_commoner_with_his_wife.jpg"
+    ],
+    [
+      "法国国家图书馆 · 《皇清职贡图》绘本馆目",
+      "https://catalogue.bnf.fr/ark:/12148/cb444768402"
+    ],
+    [
+      "证据参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/kz-qing-common-woman-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "法国国家图书馆 · Gallica · 公共领域 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。左侧妇人的头覆、长衣和外层襟部均可辨。其搭配与同册首领妻的头服有别。 长衣背面、纤维和当时使用范围未详，配色沿用画册。"
+  }
+}

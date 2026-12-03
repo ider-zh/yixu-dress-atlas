@@ -1,0 +1,48 @@
+{
+  "id": "kz-eleke-qaghan",
+  "title": "埃列克萨泽金牌上的突厥冠饰与腰带",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "阿尔泰与额尔齐斯河",
+  "kazakhstanPeriod": "突厥诸汗国与丝路城镇",
+  "date": 650,
+  "yearRange": [
+    600,
+    700
+  ],
+  "when": "约 600–700 年",
+  "indexPlace": "哈萨克斯坦 · 塔尔巴哈台埃列克萨泽突厥祭祀建筑群，出土地",
+  "place": "塔尔巴哈台埃列克萨泽突厥祭祀建筑群，出土地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古金牌人物图"
+  ],
+  "evidence": true,
+  "evidenceType": "考古金牌人物图",
+  "material": "有金质造像，衣料未详",
+  "short": "金片中央人物有冠状轮廓、腰间束带及长衣，左右分列侍者。",
+  "background": "研究将金牌解释为突厥首领与随从，展签推定为 7 世纪前后。",
+  "caveat": "色彩、布面、窄下衣及靴形为穿着示意，小件图像不足以辨明织纹。",
+  "sources": [
+    [
+      "发掘研究 · 图 9 中央人物",
+      "https://www.otan.history.iie.kz/main/article/download/960/622#page=18"
+    ],
+    [
+      "菲茨威廉博物馆 · 展览展签",
+      "https://steppe-gold.fitzmuseum.cam.ac.uk/resources/labels"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。金片中央人物有冠状轮廓、腰间束带及长衣，左右分列侍者。 色彩、布面、窄下衣及靴形为穿着示意，小件图像不足以辨明织纹。"
+  }
+}

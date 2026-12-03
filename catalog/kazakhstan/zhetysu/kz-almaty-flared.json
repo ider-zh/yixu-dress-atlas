@@ -1,0 +1,44 @@
+{
+  "id": "kz-almaty-flared",
+  "title": "阿尔马阿塔时装之家门前的喇叭裤",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "七河地区与伊犁河谷",
+  "kazakhstanPeriod": "苏维埃时期",
+  "date": 1974,
+  "yearRange": [
+    1974,
+    1975
+  ],
+  "when": "1974–1975 年",
+  "indexPlace": "哈萨克斯坦 · 阿拉木图（时称阿尔马阿塔），拍摄地",
+  "place": "阿拉木图（时称阿尔马阿塔），拍摄地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片，衣料细类与原色未详",
+  "short": "前景着裤者的裤脚向下展开，腰臀合体，上衣较简洁。",
+  "background": "Yuri Rybchinsky 拍摄时装之家入口，画面保留城市日常穿着。",
+  "caveat": "照片只记录拍摄时的一组过路人。布料和颜色以示意处理。",
+  "sources": [
+    [
+      "MAMM-MDF · 时装之家入口",
+      "https://russiainphoto.ru/photos/328677/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。前景着裤者的裤脚向下展开，腰臀合体，上衣较简洁。 照片只记录拍摄时的一组过路人。布料和颜色以示意处理。"
+  }
+}

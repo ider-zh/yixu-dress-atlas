@@ -1,0 +1,48 @@
+{
+  "id": "kz-shilikty-gold",
+  "title": "希利克特复原中的披式长衣和列状金片",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "阿尔泰与额尔齐斯河",
+  "kazakhstanPeriod": "史前与古代草原诸文化",
+  "date": -751,
+  "yearRange": [
+    -800,
+    -701
+  ],
+  "when": "约公元前 8 世纪",
+  "indexPlace": "哈萨克斯坦 · 东哈萨克斯坦州希利克特谷，出土地",
+  "place": "东哈萨克斯坦州希利克特谷，出土地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土器物与研究复原"
+  ],
+  "evidence": true,
+  "evidenceType": "出土器物与研究复原",
+  "material": "金、毛织残片，展陈示意包括丝质衬层",
+  "short": "考古研究图把多列细金片布于肩、衣缘及下摆，短开袖外袍披宽，内衣较短。帽作分层锥状，腰部有成对金饰。",
+  "background": "研究对墓中残片作了显微分析，并将酒红及深蓝残迹用于解释若干部位。",
+  "caveat": "图中的整袍、浅黄衬层、靴面颜色与装配方式采用论文方案。",
+  "sources": [
+    [
+      "考古研究论文 · Shilikty 复原图 6",
+      "https://rupkatha.com/V12/n6/v12n621.pdf#page=13"
+    ],
+    [
+      "哈萨克斯坦电子博物馆 · Shilikty 展品",
+      "https://e-museum.kz/en/exhibit/68da7c250d15d93fe-en/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。考古研究图把多列细金片布于肩、衣缘及下摆，短开袖外袍披宽，内衣较短。帽作分层锥状，腰部有成对金饰。 图中的整袍、浅黄衬层、靴面颜色与装配方式采用论文方案。"
+  }
+}

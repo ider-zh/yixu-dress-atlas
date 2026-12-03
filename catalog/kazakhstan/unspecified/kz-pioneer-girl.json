@@ -1,0 +1,50 @@
+{
+  "id": "kz-pioneer-girl",
+  "title": "哈萨克苏维埃共和国少先队女孩的红领巾与深裙",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "地点未详",
+  "kazakhstanPeriod": "苏维埃时期",
+  "date": 1980,
+  "yearRange": [
+    1922,
+    1990
+  ],
+  "when": "1991 年以前（档案仅列上限）",
+  "indexPlace": "哈萨克斯坦 · 哈萨克苏维埃社会主义共和国少先队营地，镇名未载",
+  "place": "哈萨克苏维埃社会主义共和国少先队营地，镇名未载",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "照片所见白衣、红色领巾和深色下装，纤维未详",
+  "short": "合影后排女队员戴红领巾，白上衣配深色裙，装束与前排印花衣裙并存。",
+  "background": "Peter Hübert 记录的营地照片可用于比较组织制服与便服。",
+  "caveat": "档案未记女孩精确年龄及营地。主图采用较年长的学龄模特，衣料未详。",
+  "sources": [
+    [
+      "Peter Hübert · 哈萨克共和国少先队营地",
+      "https://commons.wikimedia.org/wiki/File:Young_Pioneers_in_Kazakh_SSR.jpg"
+    ],
+    [
+      "证据参考图授权 · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "reference": "images/kz-pioneer-girl-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Peter Hübert · CC BY 2.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。合影后排女队员戴红领巾，白上衣配深色裙，装束与前排印花衣裙并存。 档案未记女孩精确年龄及营地。主图采用较年长的学龄模特，衣料未详。"
+  }
+}

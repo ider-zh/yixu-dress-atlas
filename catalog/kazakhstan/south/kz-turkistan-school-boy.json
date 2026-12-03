@@ -1,0 +1,44 @@
+{
+  "id": "kz-turkistan-school-boy",
+  "title": "突厥斯坦第 24 学校男孩的蓝背心与圆帽",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "突厥斯坦与南部绿洲",
+  "kazakhstanPeriod": "独立后与当代哈萨克斯坦",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 2 月",
+  "indexPlace": "哈萨克斯坦 · 突厥斯坦市第 24 学校，报道地点",
+  "place": "突厥斯坦市第 24 学校，报道地点",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片所见绒面、机织物和饰线，纤维未详",
+  "short": "照片男生戴金纹饰边蓝圆帽、蓝色领结，白衬衣外是蓝绒背心并配深裤。",
+  "background": "媒体报道学校学生每周一自愿穿民族风格校服，照片由家长提供。",
+  "caveat": "主图示图中一个具体搭配，实际学生年级未明确，各班并无统一佩戴所有配件。",
+  "sources": [
+    [
+      "Informburo · 突厥斯坦第 24 学校校服报道",
+      "https://informburo.kz/novosti/uceniki-peresli-na-formu-v-nacionalnom-stile-v-odnoi-iz-skol-turkestana"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。照片男生戴金纹饰边蓝圆帽、蓝色领结，白衬衣外是蓝绒背心并配深裤。 主图示图中一个具体搭配，实际学生年级未明确，各班并无统一佩戴所有配件。"
+  }
+}

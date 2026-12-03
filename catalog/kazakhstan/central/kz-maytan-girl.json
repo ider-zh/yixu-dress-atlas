@@ -1,0 +1,52 @@
+{
+  "id": "kz-maytan-girl",
+  "title": "迈坦幼童墓的贝壳、管珠与犬齿领饰",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "萨雷阿尔卡与中部高地",
+  "kazakhstanPeriod": "史前与古代草原诸文化",
+  "date": -1730,
+  "yearRange": [
+    -1770,
+    -1690
+  ],
+  "when": "约公元前 1770–1690 年（墓地整体测年）",
+  "indexPlace": "哈萨克斯坦 · 卡拉干达州布哈尔日劳区迈坦墓地 15B 围栏，出土地",
+  "place": "卡拉干达州布哈尔日劳区迈坦墓地 15B 围栏，出土地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "化石贝、犬科动物齿及珠类",
+  "short": "研究图 4 中，胸领中央一点贝饰，左右分布齿形挂件、小珠与管珠，发辫位置另有两件齿饰。",
+  "background": "研究团队结合墓中分布复原饰件，墓中女孩经估计为约 2–3 岁。",
+  "caveat": "墓地整体 AMS 测年未单列该个体。上衣、辫式位置和饰件连接方式为研究示意。",
+  "sources": [
+    [
+      "青铜时代饰件研究 · 第 38 页图 4",
+      "https://pdfs.semanticscholar.org/33fe/80605f422a25e35b13e5b7768b3fda852754.pdf#page=4"
+    ],
+    [
+      "期刊官网 · 研究摘要",
+      "https://archaeology.nsc.ru/izdatelstvo/jr-aeae-ru/18-46-2/annot-04/"
+    ],
+    [
+      "迈坦墓地 AMS 测年",
+      "https://www.ipdn.ru/_private/a57/128-144.pdf#page=14"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。研究图 4 中，胸领中央一点贝饰，左右分布齿形挂件、小珠与管珠，发辫位置另有两件齿饰。 墓地整体 AMS 测年未单列该个体。上衣、辫式位置和饰件连接方式为研究示意。"
+  }
+}

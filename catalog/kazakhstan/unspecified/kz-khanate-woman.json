@@ -1,0 +1,44 @@
+{
+  "id": "kz-khanate-woman",
+  "title": "格列利克图中汗国早期女子的蓝覆头与敞襟袍",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "地点未详",
+  "kazakhstanPeriod": "哈萨克汗国",
+  "date": 1482,
+  "yearRange": [
+    1465,
+    1499
+  ],
+  "when": "15 世纪后半叶（按汗国成立后索引）",
+  "indexPlace": "哈萨克斯坦 · 哈萨克汗国范围，现代地点未详",
+  "place": "哈萨克汗国范围，现代地点未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "服饰史学术复原图"
+  ],
+  "evidence": true,
+  "evidenceType": "服饰史学术复原图",
+  "material": "图示布、饰带，实际纤维未详",
+  "short": "蓝覆头较贴头面，前缘横过赭色细带。开放的深蓝外层覆于条纹长衣上，另见腰带。",
+  "background": "与同图男性的毛边帽和袍式可对照。著者为考古学者 Mikhail Gorelik。",
+  "caveat": "衣装来自现代复原图。图版未写明具体采集或发现地点，也未认定衣着阶层。",
+  "sources": [
+    [
+      "M. Gorelik · 第 67 页女子复原图",
+      "https://www.muftiyat.kz/media/muftyat/book_6350.pdf#page=67"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。蓝覆头较贴头面，前缘横过赭色细带。开放的深蓝外层覆于条纹长衣上，另见腰带。 衣装来自现代复原图。图版未写明具体采集或发现地点，也未认定衣着阶层。"
+  }
+}

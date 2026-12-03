@@ -1,0 +1,44 @@
+{
+  "id": "kz-shymkent-boy",
+  "title": "奇姆肯特节日观众男孩的几何纹拉链外套",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "突厥斯坦与南部绿洲",
+  "kazakhstanPeriod": "独立后与当代哈萨克斯坦",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年纳乌鲁斯节（市府 4 月 1 日报道）",
+  "indexPlace": "哈萨克斯坦 · 奇姆肯特阿斯塔纳广场，活动地",
+  "place": "奇姆肯特阿斯塔纳广场，活动地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片所见拉链和织面，纤维未详",
+  "short": "短发男孩外衣为深底白灰几何纹，前中有拉链，轮廓为当代街装。",
+  "background": "奇姆肯特市文化、语言发展和档案局发布纳乌鲁斯活动照片，保留台下观众衣着。",
+  "caveat": "大致为学龄左右，拉链外衣可辨，裤和鞋被人群部分遮住。",
+  "sources": [
+    [
+      "奇姆肯特市政府 · 纳乌鲁斯活动（观众图）",
+      "https://www.gov.kz/org/shymkent-til/press/events/details/36310?lang=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。短发男孩外衣为深底白灰几何纹，前中有拉链，轮廓为当代街装。 大致为学龄左右，拉链外衣可辨，裤和鞋被人群部分遮住。"
+  }
+}

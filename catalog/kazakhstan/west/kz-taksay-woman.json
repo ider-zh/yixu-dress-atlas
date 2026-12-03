@@ -1,0 +1,44 @@
+{
+  "id": "kz-taksay-woman",
+  "title": "塔克赛墓葬贵族女子的锥形冠与金饰",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "里海沿岸与西部草原",
+  "kazakhstanPeriod": "史前与古代草原诸文化",
+  "date": -488,
+  "yearRange": [
+    -525,
+    -451
+  ],
+  "when": "公元前 6 世纪末至前 5 世纪中叶",
+  "indexPlace": "哈萨克斯坦 · 西哈萨克斯坦州塔克赛墓群，出土地",
+  "place": "西哈萨克斯坦州塔克赛墓群，出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土器物与研究复原"
+  ],
+  "evidence": true,
+  "evidenceType": "出土器物与研究复原",
+  "material": "出土金饰与馆方复原织物",
+  "short": "高锥形红冠与项饰醒目，深红和深蓝衣层在浅色下层之外，衣底有较窄的彩纹。",
+  "background": "塔克赛一号墓群的早期游牧墓随葬金饰。服装参照哈方联合展人台。",
+  "caveat": "配色、毛缘、衣层长度与饰件位置采自现代展陈方案。",
+  "sources": [
+    [
+      "中国国家博物馆联合展 · 塔克赛墓金饰与复原",
+      "https://www.chnmuseum.cn/portals/0/web/zt/202009gmdc/en/ins15-dc.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。高锥形红冠与项饰醒目，深红和深蓝衣层在浅色下层之外，衣底有较窄的彩纹。 配色、毛缘、衣层长度与饰件位置采自现代展陈方案。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "kz-nauryz-2024",
+  "title": "纳乌鲁斯节的浅蓝刺绣礼服与羽饰圆帽",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "地点未详",
+  "kazakhstanPeriod": "独立后与当代哈萨克斯坦",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 3 月 21 日",
+  "indexPlace": "哈萨克斯坦 · 哈萨克斯坦，活动城市未载",
+  "place": "哈萨克斯坦，活动城市未载",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片所见刺绣、浅色毛缘和羽饰，纤维未详",
+  "short": "可见浅蓝灰高颈长袖、锈红与金调中线刺绣、浅毛翻襟和矮圆帽上的竖羽。",
+  "background": "Igor Ulitin 将照片题为节上穿传统风格造型的女子。",
+  "caveat": "此例有确切节庆年份，制作年代、族群归属细分和节庆城市未载。",
+  "sources": [
+    [
+      "Igor Ulitin · 2024 纳乌鲁斯节衣装",
+      "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%B0%D1%8F_%D0%B4%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0_%D0%B2%D0%BE_%D0%B2%D1%80%D0%B5%D0%BC%D1%8F_%D0%9D%D0%B0%D1%83%D1%80%D1%8B%D0%B7%D0%B0.jpg"
+    ],
+    [
+      "证据参考图授权 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/kz-nauryz-2024-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Igor Ulitin · CC BY-SA 4.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。可见浅蓝灰高颈长袖、锈红与金调中线刺绣、浅毛翻襟和矮圆帽上的竖羽。 此例有确切节庆年份，制作年代、族群归属细分和节庆城市未载。"
+  }
+}

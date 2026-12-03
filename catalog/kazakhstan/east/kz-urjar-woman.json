@@ -1,0 +1,44 @@
+{
+  "id": "kz-urjar-woman",
+  "title": "乌尔扎尔女墓的金饰高帽与红外衣",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "阿尔泰与额尔齐斯河",
+  "kazakhstanPeriod": "史前与古代草原诸文化",
+  "date": -301,
+  "yearRange": [
+    -400,
+    -201
+  ],
+  "when": "公元前 4–3 世纪",
+  "indexPlace": "哈萨克斯坦 · 今阿拜州乌尔扎尔区塔萨雷克附近，出土地",
+  "place": "今阿拜州乌尔扎尔区塔萨雷克附近，出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土器物与研究复原"
+  ],
+  "evidence": true,
+  "evidenceType": "出土器物与研究复原",
+  "material": "出土金属饰件与研究者复原织物",
+  "short": "高头饰上有细小、立起的金质饰件，下接红色垂布。长红外层叠在浅色下层之上。",
+  "background": "K. Altynbekov 依女墓出土金饰制作展览复原。",
+  "caveat": "帽形、红色长衣、底裙颜色和穿法采用该复原的解释。",
+  "sources": [
+    [
+      "中国国家博物馆联合展 · 乌尔扎尔女性服饰复原",
+      "https://www.chnmuseum.cn/portals/0/web/zt/202009gmdc/en/ins15-dc.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。高头饰上有细小、立起的金质饰件，下接红色垂布。长红外层叠在浅色下层之上。 帽形、红色长衣、底裙颜色和穿法采用该复原的解释。"
+  }
+}

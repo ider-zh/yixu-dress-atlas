@@ -1,0 +1,49 @@
+{
+  "id": "kz-qazybek-robe",
+  "title": "归于卡兹别克比的折襟厚长袍",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "萨雷阿尔卡与中部高地",
+  "kazakhstanPeriod": "哈萨克汗国",
+  "date": 1710,
+  "yearRange": [
+    1690,
+    1764
+  ],
+  "when": "约 17 世纪末至 18 世纪中叶（归属年代）",
+  "indexPlace": "哈萨克斯坦 · 与中玉兹萨雷阿尔卡相关，具体制作地未详",
+  "place": "与中玉兹萨雷阿尔卡相关，具体制作地未详",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "有金银色金属线的植物纹织锦",
+  "short": "褐金大尺度植物纹遍布袍身与袖面，交叠领呈 V 形，襟向侧面闭合，袖口保持同一织锦。",
+  "background": "哈萨克斯坦国家博物馆将该长袍归于卡兹别克比。吉美国立亚洲艺术博物馆访展资料展示这件实物。",
+  "caveat": "制作年份未详，归属跨越 1731 年，按其主要活动时期列入汗国。内搭及帽靴均为示意。",
+  "sources": [
+    [
+      "吉美博物馆 · Kazakhstan 展资料第 6 页",
+      "https://www.guimet.fr/sites/default/files/2024-11/cp-kazakhstan-anglais.pdf#page=6"
+    ],
+    [
+      "历史研究 · 归属与服饰讨论",
+      "https://tsj.enu.kz/index.php/new/article/download/643/255/3362#page=16"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。褐金大尺度植物纹遍布袍身与袖面，交叠领呈 V 形，襟向侧面闭合，袖口保持同一织锦。 制作年份未详，归属跨越 1731 年，按其主要活动时期列入汗国。内搭及帽靴均为示意。"
+  }
+}

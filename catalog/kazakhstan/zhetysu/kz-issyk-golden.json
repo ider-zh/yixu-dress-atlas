@@ -1,0 +1,48 @@
+{
+  "id": "kz-issyk-golden",
+  "title": "伊塞克墓年轻人密缀金饰的红衣与高帽",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "七河地区与伊犁河谷",
+  "kazakhstanPeriod": "史前与古代草原诸文化",
+  "date": -301,
+  "yearRange": [
+    -400,
+    -201
+  ],
+  "when": "公元前 4–3 世纪",
+  "indexPlace": "哈萨克斯坦 · 阿拉木图州伊塞克墓冢，出土地",
+  "place": "阿拉木图州伊塞克墓冢，出土地",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土器物与研究复原"
+  ],
+  "evidence": true,
+  "evidenceType": "出土器物与研究复原",
+  "material": "金饰片与多种材料，基布以展陈复原为据",
+  "short": "馆方复原以红色衣裤衬出密集的小型金片。高尖帽亦有竖向金饰，躯干和袖部饰片密度有别。",
+  "background": "伊塞克墓出土数千件金饰。哈萨克斯坦科学院考古博物馆将穿者年龄估计约 17–18 岁。",
+  "caveat": "金饰为考古证据，衣料红色、金片在衣上的完整装配及帽冠轮廓参照馆陈重建。",
+  "sources": [
+    [
+      "中国国家博物馆联合展 · 伊塞克金人",
+      "https://www.chnmuseum.cn/portals/0/web/zt/202009gmdc/en/ins15-dc.html"
+    ],
+    [
+      "哈萨克斯坦科学院考古博物馆 · 常设展",
+      "https://gylymordasy.gov.kz/en/museum/muzey-arkheologii/exhibition-and-display-activities/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。馆方复原以红色衣裤衬出密集的小型金片。高尖帽亦有竖向金饰，躯干和袖部饰片密度有别。 金饰为考古证据，衣料红色、金片在衣上的完整装配及帽冠轮廓参照馆陈重建。"
+  }
+}

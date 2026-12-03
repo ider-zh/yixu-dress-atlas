@@ -1,0 +1,48 @@
+{
+  "id": "kz-khanate-man",
+  "title": "格列利克图中汗国早期男子的毛边帽与宽外袍",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "地点未详",
+  "kazakhstanPeriod": "哈萨克汗国",
+  "date": 1482,
+  "yearRange": [
+    1465,
+    1499
+  ],
+  "when": "15 世纪后半叶（按汗国成立后索引）",
+  "indexPlace": "哈萨克斯坦 · 哈萨克汗国范围，现代地点未详",
+  "place": "哈萨克汗国范围，现代地点未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "服饰史学术复原图"
+  ],
+  "evidence": true,
+  "evidenceType": "服饰史学术复原图",
+  "material": "图示毛缘及花纹长衣，实际纤维未详",
+  "short": "红色低圆帽带浅毛缘，绿色纹样袍斜襟束腰，外层较宽，边领有深色毛。",
+  "background": "Mikhail Gorelik 以历史资料绘制哈萨克服饰复原。16 世纪行旅记载可作为皮衣背景互证。",
+  "caveat": "所据图版为现代学者复原，颜色、覆肩纹饰和穿法不能推广到各地居民。",
+  "sources": [
+    [
+      "M. Gorelik · 第 67 页男子复原图",
+      "https://www.muftiyat.kz/media/muftyat/book_6350.pdf#page=67"
+    ],
+    [
+      "中亚服饰研究 · 16 世纪行旅与贸易记载",
+      "https://centralasiaprogram.org/wp-content/uploads/2019/09/Arts-of-the-peoples-of-CA_eng_web.pdf#page=56"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。红色低圆帽带浅毛缘，绿色纹样袍斜襟束腰，外层较宽，边领有深色毛。 所据图版为现代学者复原，颜色、覆肩纹饰和穿法不能推广到各地居民。"
+  }
+}

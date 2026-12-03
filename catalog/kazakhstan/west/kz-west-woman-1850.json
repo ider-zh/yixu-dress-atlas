@@ -1,0 +1,44 @@
+{
+  "id": "kz-west-woman-1850",
+  "title": "西部哈萨克成年女子的柱式高冠与栗红外衣",
+  "country": "哈萨克斯坦",
+  "region": "亚洲",
+  "kazakhstanRegion": "里海沿岸与西部草原",
+  "kazakhstanPeriod": "汗国末期与俄罗斯帝国扩张",
+  "date": 1850,
+  "yearRange": [
+    1840,
+    1860
+  ],
+  "when": "约 19 世纪中叶",
+  "indexPlace": "哈萨克斯坦 · 奥伦堡哈萨克旧辖区，收藏地理称谓",
+  "place": "奥伦堡哈萨克旧辖区，收藏地理称谓",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "馆藏织物与靴",
+  "short": "极高的柱式冠立于头顶，栗红长衣有光泽，足部配靴。",
+  "background": "俄罗斯民族志博物馆同区编有成年女性和少女的不同套装。",
+  "caveat": "按馆藏陈列组合复原穿着，着装场合及服装制作村镇未详。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 女子套装 771357",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/771357"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kz_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。极高的柱式冠立于头顶，栗红长衣有光泽，足部配靴。 按馆藏陈列组合复原穿着，着装场合及服装制作村镇未详。"
+  }
+}
