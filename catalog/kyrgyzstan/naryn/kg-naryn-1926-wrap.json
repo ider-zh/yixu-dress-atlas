@@ -1,0 +1,44 @@
+{
+  "id": "kg-naryn-1926-wrap",
+  "title": "纳伦节庆合影女子的高白裹头与叠穿衣",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "纳伦与中部高原",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1926,
+  "yearRange": [
+    1926,
+    1926
+  ],
+  "when": "1926 年",
+  "indexPlace": "吉尔吉斯斯坦 · 纳伦州纳伦区，照片著录地点",
+  "place": "纳伦州纳伦区，照片著录地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "取合影中白色头罩较高的站姿成年女子，头裹体积与垂直衣层可辨。",
+  "background": "吉尔吉斯影像档案以节庆服装著录纳伦这张群像。",
+  "caveat": "照片未给单套衣料或准确色相。照片未显示的裹头尾端与低饱和配色为示意。",
+  "sources": [
+    [
+      "FOTO.KG · 纳伦 1926 年节庆合影",
+      "https://foto.kg/en/galereya/4210-gruppa-devushek-i-zhenschin-v-prazdnichnyh-narjadah-narynskaja-oblast.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。取合影中白色头罩较高的站姿成年女子，头裹体积与垂直衣层可辨。 照片未给单套衣料或准确色相。照片未显示的裹头尾端与低饱和配色为示意。"
+  }
+}

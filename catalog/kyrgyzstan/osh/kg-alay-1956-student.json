@@ -1,0 +1,44 @@
+{
+  "id": "kg-alay-1956-student",
+  "title": "阿赖学生的花纹小帽与便服夹克",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "奥什与阿赖山地",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1956,
+  "yearRange": [
+    1956,
+    1956
+  ],
+  "when": "1956 年",
+  "indexPlace": "吉尔吉斯斯坦 · 奥什州阿赖河谷，档案摄制地",
+  "place": "奥什州阿赖河谷，档案摄制地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "左侧男孩佩织纹小帽，浅色领衫外有深色长外衣和浅腰束。",
+  "background": "Viktor Ruykovich 拍摄的 1956 年阿赖学生照片。",
+  "caveat": "衣装色相、布质、后片剪裁和背面帽纹未见照片证实。",
+  "sources": [
+    [
+      "MAMM · Viktor Ruykovich 阿赖学生",
+      "https://russiainphoto.ru/photos/61878/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。左侧男孩佩织纹小帽，浅色领衫外有深色长外衣和浅腰束。 衣装色相、布质、后片剪裁和背面帽纹未见照片证实。"
+  }
+}

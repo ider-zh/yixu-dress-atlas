@@ -1,0 +1,52 @@
+{
+  "id": "kg-batken-1907-winter-coat",
+  "title": "苏卢克塔矿区驮运行列的男子冬衣",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "巴特肯与费尔干纳谷地西缘",
+  "kyrgyzstanPeriod": "俄罗斯帝国时期",
+  "date": 1910,
+  "yearRange": [
+    1905,
+    1915
+  ],
+  "when": "约 1905–1915 年，地方档案标 1907 年",
+  "indexPlace": "吉尔吉斯斯坦 · 苏卢克塔矿区，今巴特肯州，地方档案归属",
+  "place": "苏卢克塔矿区，今巴特肯州，地方档案归属",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色摄影",
+  "material": "照片色调可辨；衣料与染料未详",
+  "short": "焦点男子的长外衣多层，外表呈土褐色。帽深色，裤腿颜色较深。",
+  "background": "地方图档将普罗库金－戈尔斯基摄影的矿区辨认为苏卢克塔。旧题还带有撒马尔罕附近地理说明。",
+  "caveat": "地点按地方档案，配色取历史影像的表现，不核定原料；主图省略劳动道具。",
+  "sources": [
+    [
+      "FOTO.KG · 苏卢克塔矿区人物原照",
+      "https://foto.kg/galereya/87-turkestanskiy-kray-na-salyuktinskiy-kopyah.html"
+    ],
+    [
+      "美国国会图书馆收藏影像 · LOT 10338 no.167",
+      "https://www.loc.gov/pictures/item/2018680264/"
+    ],
+    [
+      "俄罗斯艺术博物馆 · 苏卢克图矿区",
+      "https://tmora.org/online-exhibitions/photographer-to-the-tsar-revealing-the-silk-road/khiva-merv-and-tian-shan-khan-of-khiva-isfandiyar-jurji-bahadur/at-the-sulyukta-mines/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。焦点男子的长外衣多层，外表呈土褐色。帽深色，裤腿颜色较深。 地点按地方档案，配色取历史影像的表现，不核定原料；主图省略劳动道具。"
+  }
+}

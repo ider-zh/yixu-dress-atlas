@@ -1,0 +1,55 @@
+{
+  "id": "kg-modern-kalpak",
+  "title": "乌兹根年长男子的黑缘白毡帽 ak-kalpak",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "奥什与阿赖山地",
+  "kyrgyzstanPeriod": "独立后与当代吉尔吉斯斯坦",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年 8 月 24 日（照片）",
+  "indexPlace": "吉尔吉斯斯坦 · 奥什州乌兹根，照片摄制地",
+  "place": "奥什州乌兹根，照片摄制地",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "白毡、深色包边，外套纤维未详",
+  "short": "浅高毡帽有深色缝线、上扬帽边及前部旋纹，照片见深色条纹外套。",
+  "background": "当地街头摄影见白毡帽的当代日常穿用。UNESCO 资料记载其制毡、拼缝和绣饰工艺。",
+  "caveat": "衣着归属按地点和图片。穿用者年龄依画面，未从帽上推断具体身份。",
+  "sources": [
+    [
+      "Petar Milošević · 乌兹根白毡帽照片",
+      "https://commons.wikimedia.org/wiki/File:Kyrgyz_man_with_ak-kalpak_hat_%28%D0%B0%D0%BA-%D0%BA%D0%B0%D0%BB%D0%BF%D0%B0%D0%BA_%D1%88%D0%B0%D0%BF%D0%BAa%29.jpg"
+    ],
+    [
+      "UNESCO · 吉尔吉斯男式白毡帽 ak-kalpak 工艺",
+      "https://ich.unesco.org/en/RL/ak-kalpak-craftsmanship-traditional-knowledge-and-skills-in-making-and-wearing-kyrgyz-men-s-headwear-01496"
+    ],
+    [
+      "证据参考图授权 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/kg-modern-kalpak-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Petar Milošević · CC BY-SA 4.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。浅高毡帽有深色缝线、上扬帽边及前部旋纹，照片见深色条纹外套。 衣着归属按地点和图片。穿用者年龄依画面，未从帽上推断具体身份。"
+  }
+}

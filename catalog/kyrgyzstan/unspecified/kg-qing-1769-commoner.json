@@ -1,0 +1,54 @@
+{
+  "id": "kg-qing-1769-commoner",
+  "title": "《皇清职贡图》布鲁特民人的毛缘长袍与花腰巾",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "地点未详",
+  "kyrgyzstanPeriod": "浩罕汗国与区域政权",
+  "date": 1770,
+  "yearRange": [
+    1751,
+    1790
+  ],
+  "when": "18 世纪下半叶（法国国家图书馆断代）",
+  "indexPlace": "吉尔吉斯斯坦 · 天山地区，图中具体出身地未详",
+  "place": "天山地区，图中具体出身地未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "清代彩绘人物衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "清代彩绘人物衣装",
+  "material": "画中可辨毛缘、长衣和条纹腰巾；纤维未核实",
+  "short": "右侧成年男子的斜襟外衣色深，袖缘有宽毛层，红帽冠配灰褐缘，条纹腰巾在侧腰打结。",
+  "background": "清代职贡绘本以当时名称「布鲁特」编绘此组人物，右侧题为民人。图绘所用身份为文献分类。",
+  "caveat": "配色用图绘，不据之推断现代区划、服料纤维或所有日常穿着。",
+  "sources": [
+    [
+      "法国国家图书馆藏《皇清职贡图》· 布鲁特民人和妇",
+      "https://commons.wikimedia.org/wiki/File:Huang_Qing_Zhigong_Tu%2C_1769%2C_Kyrgyz_%28%E5%B8%83%E9%B2%81%E7%89%B9%29_commoner_and_his_wife.jpg"
+    ],
+    [
+      "法国国家图书馆 · 该册馆目",
+      "https://catalogue.bnf.fr/ark:/12148/cb444768402"
+    ],
+    [
+      "证据参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/kg-qing-1769-commoner-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "法国国家图书馆 · Gallica · 公共领域 · 裁切自整板、缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。右侧成年男子的斜襟外衣色深，袖缘有宽毛层，红帽冠配灰褐缘，条纹腰巾在侧腰打结。 配色用图绘，不据之推断现代区划、服料纤维或所有日常穿着。"
+  }
+}

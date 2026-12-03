@@ -1,0 +1,44 @@
+{
+  "id": "kg-osh-1954-silk-dress",
+  "title": "奥什缫丝工厂节日相片的印花连衣裙",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "奥什与阿赖山地",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1955,
+  "yearRange": [
+    1955,
+    1955
+  ],
+  "when": "1955 年 5 月 1 日（单张档案断代）",
+  "indexPlace": "吉尔吉斯斯坦 · 奥什，照相档案地点",
+  "place": "奥什，照相档案地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "档案称丝质，具体织法与色彩未证",
+  "short": "后排偏右女子穿深底浅花连衣裙，腰合体，短袖稍鼓。",
+  "background": "奥什相关家庭影像收录工厂女工在五一节的穿着。",
+  "caveat": "照片原色不详。具体花纹和材质的细部以该像可以辨认的范围为准。",
+  "sources": [
+    [
+      "MAMM · 奥什丝厂节庆照片",
+      "https://russiainphoto.ru/photos/318943/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。后排偏右女子穿深底浅花连衣裙，腰合体，短袖稍鼓。 照片原色不详。具体花纹和材质的细部以该像可以辨认的范围为准。"
+  }
+}

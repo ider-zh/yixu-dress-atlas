@@ -1,0 +1,47 @@
+{
+  "id": "kg-japasaldy-bronze-cuffs",
+  "title": "贾帕萨尔迪青铜开口腕饰的双角端",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "贾拉拉巴德与西部山地",
+  "kyrgyzstanPeriod": "史前与古代天山",
+  "date": -1501,
+  "yearRange": [
+    -2000,
+    -1001
+  ],
+  "when": "公元前 2 千纪（馆藏断代）",
+  "indexPlace": "吉尔吉斯斯坦 · 贾拉拉巴德州阿拉布卡区贾帕萨尔迪，出土地",
+  "place": "贾拉拉巴德州阿拉布卡区贾帕萨尔迪，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "青铜",
+  "short": "直径约 7 厘米，带身宽约 1.6 厘米。开口两端向外立起成锥角，上有环线和刻痕。",
+  "background": "奥什地区博物馆藏 841a，馆藏图录第 16、17 号。",
+  "caveat": "主图展示腕饰形状和比例，佩戴者、衣料及配套方式缺少直接证据。",
+  "sources": [
+    [
+      "冬宫联合展览目录 · 第 16、17 号",
+      "https://archive.nyu.edu/bitstream/2451/43370/1/isawdca_000899.pdf#page=23"
+    ],
+    [
+      "图录说明",
+      "https://archive.nyu.edu/bitstream/2451/43370/1/isawdca_000899.pdf#page=24"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。直径约 7 厘米，带身宽约 1.6 厘米。开口两端向外立起成锥角，上有环线和刻痕。 主图展示腕饰形状和比例，佩戴者、衣料及配套方式缺少直接证据。"
+  }
+}

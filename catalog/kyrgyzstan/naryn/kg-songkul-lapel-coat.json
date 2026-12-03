@@ -1,0 +1,44 @@
+{
+  "id": "kg-songkul-lapel-coat",
+  "title": "松库尔湖石像的尖翻领与交叠衣襟",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "纳伦与中部高原",
+  "kyrgyzstanPeriod": "突厥诸汗国与丝路聚落",
+  "date": 750,
+  "yearRange": [
+    550,
+    899
+  ],
+  "when": "约 6–9 世纪（早期突厥石像类型）",
+  "indexPlace": "吉尔吉斯斯坦 · 纳伦松库尔湖畔乌兹别克赛，发现地",
+  "place": "纳伦松库尔湖畔乌兹别克赛，发现地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古石雕中的衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "考古石雕中的衣装",
+  "material": "石刻，织物未详",
+  "short": "可见圆颈之间的双三角翻领、圆形小饰、右片压左片及细长耳坠。",
+  "background": "苏联时期石像调查把该地作品编为 63 号，图版 XV 有正、侧两向。",
+  "caveat": "类型学断代跨 840 年。实际束带、下摆和配色为示意。",
+  "sources": [
+    [
+      "Sher · 石像调查图版 XV 第 63 号",
+      "https://archive.nyu.edu/bitstream/2451/39992/1/isawdca_000775.pdf#page=101"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。可见圆颈之间的双三角翻领、圆形小饰、右片压左片及细长耳坠。 类型学断代跨 840 年。实际束带、下摆和配色为示意。"
+  }
+}

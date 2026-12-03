@@ -1,0 +1,47 @@
+{
+  "id": "kg-akbeshim-silver-cuff",
+  "title": "阿克别希姆银饰窖藏的四瓣花纹开口腕饰",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "楚河谷地与比什凯克",
+  "kyrgyzstanPeriod": "蒙古诸汗国与近世地方政权",
+  "date": 1374,
+  "yearRange": [
+    1350,
+    1399
+  ],
+  "when": "14 世纪中叶或稍晚（窖藏下限）",
+  "indexPlace": "吉尔吉斯斯坦 · 楚河谷地阿克别希姆，窖藏出土地",
+  "place": "楚河谷地阿克别希姆，窖藏出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "银",
+  "short": "椭圆开口腕饰约 6.2 × 4.7 厘米，中央四瓣花，两端可见抽象纹与点线带。",
+  "background": "Bashkova 论文正文和图 II 的左下手镯。正文将腕饰编作 9，图签作 14。窖藏钱币支持 14 世纪中叶或稍晚的埋藏下限。",
+  "caveat": "制成年代、原佩戴人、搭配及确切花纹深浅仍属推定。主图展示腕部佩戴。",
+  "sources": [
+    [
+      "Bashkova · 阿克别希姆银器论文图 II",
+      "https://rockart-studies.ru/pdf/miak-4_2009.pdf#page=49"
+    ],
+    [
+      "图录正文",
+      "https://rockart-studies.ru/pdf/miak-4_2009.pdf#page=50"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。椭圆开口腕饰约 6.2 × 4.7 厘米，中央四瓣花，两端可见抽象纹与点线带。 制成年代、原佩戴人、搭配及确切花纹深浅仍属推定。主图展示腕部佩戴。"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "kg-bishkek-2023-elechek",
+  "title": "比什凯克当代展示的白色 elechek 与额前饰缘",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "楚河谷地与比什凯克",
+  "kyrgyzstanPeriod": "独立后与当代吉尔吉斯斯坦",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年（照片）",
+  "indexPlace": "吉尔吉斯斯坦 · 比什凯克，当代摄制地；服饰演示",
+  "place": "比什凯克，当代摄制地；服饰演示",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片所见衣料，具体纤维未详",
+  "short": "白布向上多层裹叠并包及下颌，与额前银色细饰、绛色袖和深外层形成对照。",
+  "background": "照片记录当地研究者的头饰演示。UNESCO 资料记录不同地区、年龄与婚礼礼仪的裹法。",
+  "caveat": "按当代演示日期收录。鞋、未见内层与额饰材料细部未核。",
+  "sources": [
+    [
+      "Islamic Satarov · 比什凯克 2023 年照片",
+      "https://commons.wikimedia.org/wiki/File:%D0%90%D1%81%D0%B5%D0%BB%D1%8C_%D0%9A%D0%B0%D0%BB%D0%BA%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0.jpg"
+    ],
+    [
+      "UNESCO · 女式裹头布 elechek 的技艺与礼仪",
+      "https://ich.unesco.org/en/Decisions/18.COM/8.b.38"
+    ],
+    [
+      "证据参考图授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/kg-bishkek-2023-elechek-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Islamic Satarov · CC BY 4.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。白布向上多层裹叠并包及下颌，与额前银色细饰、绛色袖和深外层形成对照。 按当代演示日期收录。鞋、未见内层与额饰材料细部未核。"
+  }
+}

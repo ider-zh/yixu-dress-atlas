@@ -1,0 +1,44 @@
+{
+  "id": "kg-soviet-pioneer-1975",
+  "title": "苏维埃少先队员男童的浅衫、领巾与船形帽",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "地点未详",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1975,
+  "yearRange": [
+    1975,
+    1976
+  ],
+  "when": "约 1975–1976 年（档案照片）",
+  "indexPlace": "吉尔吉斯斯坦 · 吉尔吉斯苏维埃社会主义共和国，档案无城镇",
+  "place": "吉尔吉斯苏维埃社会主义共和国，档案无城镇",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "画面前方儿童以浅衬衣搭配小领巾与有标记的船形帽。",
+  "background": "Georgy Zelma 的摄影纳入 MAMM 摄影档案，记录学校集体场景。",
+  "caveat": "帽与领巾颜色仅作当时样式示意，服饰依据照片可见部分。",
+  "sources": [
+    [
+      "MAMM · Georgy Zelma 少先队员档案",
+      "https://russiainphoto.ru/photos/10601/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。画面前方儿童以浅衬衣搭配小领巾与有标记的船形帽。 帽与领巾颜色仅作当时样式示意，服饰依据照片可见部分。"
+  }
+}

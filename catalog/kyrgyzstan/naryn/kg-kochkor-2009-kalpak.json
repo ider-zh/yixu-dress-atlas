@@ -1,0 +1,55 @@
+{
+  "id": "kg-kochkor-2009-kalpak",
+  "title": "科奇科尔年长男子的黑阔帽沿与绛色套衫",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "纳伦与中部高原",
+  "kyrgyzstanPeriod": "独立后与当代吉尔吉斯斯坦",
+  "date": 2009,
+  "yearRange": [
+    2009,
+    2009
+  ],
+  "when": "2009 年（照片）",
+  "indexPlace": "吉尔吉斯斯坦 · 纳伦州科奇科尔，照片摄制地",
+  "place": "纳伦州科奇科尔，照片摄制地",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "浅毡、黑缘，套衫纤维未详",
+  "short": "浅色帽分幅竖线明显，黑色帽沿较宽并上翻；帽下为绛色套衫。",
+  "background": "摄影者将照片定位科奇科尔，为白毡帽与当代普通针织层搭配的一例。",
+  "caveat": "年龄依照片外观，衣物制作年和具体工艺未载。",
+  "sources": [
+    [
+      "Ceyhun Kavakci · 科奇科尔年长者",
+      "https://commons.wikimedia.org/wiki/File:Old_Bearded_Man_With_Kalpak_Hat%2C_Kochkor%2C_Kyrgyzstan._%2814986645247%29.jpg"
+    ],
+    [
+      "UNESCO · 吉尔吉斯男式白毡帽 ak-kalpak 工艺",
+      "https://ich.unesco.org/en/RL/ak-kalpak-craftsmanship-traditional-knowledge-and-skills-in-making-and-wearing-kyrgyz-men-s-headwear-01496"
+    ],
+    [
+      "证据参考图授权 · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ]
+  ],
+  "reference": "images/kg-kochkor-2009-kalpak-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Ceyhun Kavakci · CC BY-SA 2.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。浅色帽分幅竖线明显，黑色帽沿较宽并上翻；帽下为绛色套衫。 年龄依照片外观，衣物制作年和具体工艺未载。"
+  }
+}

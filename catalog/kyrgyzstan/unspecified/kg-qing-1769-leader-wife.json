@@ -1,0 +1,54 @@
+{
+  "id": "kg-qing-1769-leader-wife",
+  "title": "《皇清职贡图》布鲁特头目妇的翘边高帽",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "地点未详",
+  "kyrgyzstanPeriod": "浩罕汗国与区域政权",
+  "date": 1770,
+  "yearRange": [
+    1751,
+    1790
+  ],
+  "when": "18 世纪下半叶（法国国家图书馆断代）",
+  "indexPlace": "吉尔吉斯斯坦 · 天山地区，图中具体出身地未详",
+  "place": "天山地区，图中具体出身地未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "清代彩绘人物衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "清代彩绘人物衣装",
+  "material": "绘本所见布面与金色窄缘，纤维未核实",
+  "short": "左侧女子戴浅色高帽，深紫褐翘边清楚。红褐斜襟长衣在袖口和裙端有金色饰缘。",
+  "background": "题签以「布鲁特头目妇」列图。图中高帽与民人妇另一式红帽相比，帽冠及边沿有别。",
+  "caveat": "据绘本配色重绘，图中衣装背面、具体地域与织造材料未录。",
+  "sources": [
+    [
+      "法国国家图书馆藏《皇清职贡图》· 布鲁特头目及妇",
+      "https://commons.wikimedia.org/wiki/File:Huang_Qing_Zhigong_Tu%2C_1769%2C_Kyrgyz_%28%E5%B8%83%E9%B2%81%E7%89%B9%29_leader_and_his_wife.jpg"
+    ],
+    [
+      "法国国家图书馆 · 该册馆目",
+      "https://catalogue.bnf.fr/ark:/12148/cb444768402"
+    ],
+    [
+      "证据参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/kg-qing-1769-leader-wife-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "法国国家图书馆 · Gallica · 公共领域 · 裁切自整板、缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。左侧女子戴浅色高帽，深紫褐翘边清楚。红褐斜襟长衣在袖口和裙端有金色饰缘。 据绘本配色重绘，图中衣装背面、具体地域与织造材料未录。"
+  }
+}

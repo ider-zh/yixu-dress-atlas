@@ -2631,3 +2631,35 @@ test("Moldova combines regional, historical and age filters with a verified deta
   assert.equal(filtered.node("#moldova-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("moldovaRegion"), false);
 });
+
+test("Kyrgyzstan exposes all eight periods before any clothing records are loaded", () => {
+  const atlas = load("?view=time&country=吉尔吉斯斯坦",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "吉尔吉斯斯坦"))');
+  assert.equal(atlas.node("#heading").textContent, "吉尔吉斯斯坦服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 8);
+  assert.equal(atlas.node("#kyrgyzstan-region-filter").hidden, true);
+});
+
+test("Kyrgyzstan links its historical periods, regions and ages to reviewed portraits", () => {
+  const atlas = load("?view=time&country=吉尔吉斯斯坦");
+  const records = atlas.evaluate("getItems()");
+  const namedRegions = records.map(item => item.kyrgyzstanRegion).filter(region => region !== "地点未详");
+  assert.equal(new Set(namedRegions).size, 7);
+  assert(atlas.node("#period-rail").children.slice(1).every(stage => !stage.disabled));
+  for (const group of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified" &&
+    item.imageReview.reviewer && item.imageReview.generatedAt &&
+    item.imageReview.method && item.imageReview.promptSummary));
+
+  const params = new URLSearchParams({view: "time", country: "吉尔吉斯斯坦",
+    kyrgyzstanRegion: "巴特肯与费尔干纳谷地西缘", period: "苏维埃时期", who: "儿童"});
+  const filtered = load("?" + params + "#kg-batken-1952-kindergarten");
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#kyrgyzstan-region").value, "巴特肯与费尔干纳谷地西缘");
+  assert.deepEqual(Array.from(filtered.evaluate("getItems()"), item => item.id), ["kg-batken-1952-kindergarten"]);
+  filtered.evaluate('setCountry("摩尔多瓦")');
+  assert.equal(filtered.node("#kyrgyzstan-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("kyrgyzstanRegion"), false);
+});

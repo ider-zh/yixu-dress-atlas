@@ -1,0 +1,44 @@
+{
+  "id": "kg-kenkol-female-silk",
+  "title": "肯科尔女墓的浅丝袍、红缘与皮裤",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "塔拉斯河谷",
+  "kyrgyzstanPeriod": "史前与古代天山",
+  "date": 249,
+  "yearRange": [
+    100,
+    399
+  ],
+  "when": "公元 2–4 世纪（墓地与图录断代）",
+  "indexPlace": "吉尔吉斯斯坦 · 塔拉斯肯科尔墓地 9 号墓室，出土地",
+  "place": "塔拉斯肯科尔墓地 9 号墓室，出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土衣物与发掘图版"
+  ],
+  "evidence": true,
+  "evidenceType": "出土衣物与发掘图版",
+  "material": "浅黄色丝、红边丝、皮革裤靴",
+  "short": "出土丝衣在腋下以楔片放宽，下摆近弧，侧缝和袖端可辨。发掘报告记有窄红边和穿入软靴的收腿皮裤。",
+  "background": "Bernshtam 研究第 XXXI、XXXII 图版提供衣形线图及实物复原照片。",
+  "caveat": "表面颜色和下层只按考古描述近似展示。衣袍出土为反面，主图以正面示意穿着；其软鞋造型只作轮廓，出土者穿的是无跟软靴。",
+  "sources": [
+    [
+      "Bernshtam 1940 年肯科尔发掘报告 · 图版 XXXII",
+      "https://marakandiy.uz/ru/book/kenkolskij-mogilnik-2919/read"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。出土丝衣在腋下以楔片放宽，下摆近弧，侧缝和袖端可辨。发掘报告记有窄红边和穿入软靴的收腿皮裤。 表面颜色和下层只按考古描述近似展示。衣袍出土为反面，主图以正面示意穿着；其软鞋造型只作轮廓，出土者穿的是无跟软靴。"
+  }
+}

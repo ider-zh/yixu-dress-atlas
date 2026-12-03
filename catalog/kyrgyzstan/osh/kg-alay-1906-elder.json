@@ -1,0 +1,49 @@
+{
+  "id": "kg-alay-1906-elder",
+  "title": "阿赖年长女子照片中包覆两颊的白头布",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "奥什与阿赖山地",
+  "kyrgyzstanPeriod": "俄罗斯帝国时期",
+  "date": 1906,
+  "yearRange": [
+    1906,
+    1906
+  ],
+  "when": "1906 年 8 月 13 日",
+  "indexPlace": "吉尔吉斯斯坦 · 朗加尔至古尔恰路段（照片归属）",
+  "place": "朗加尔至古尔恰路段（照片归属）",
+  "group": [
+    "女性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "圆头罩裹在头顶并包到两颊与下颌，浅色罩头的外轮廓可辨。",
+  "background": "照片中的库尔曼江·达特卡为年长阿赖女性，馆档记为 1906 年。主图以虚构模特展示服饰。",
+  "caveat": "照片从骑乘角度记录衣装。站姿、主图素外衣及扣法均为搭配示意。",
+  "sources": [
+    [
+      "法国吉美博物馆考察照片 · 第 74 号",
+      "https://guimet-photo-pelliot.fr/notice/notice.php?id=74"
+    ],
+    [
+      "芬兰博物馆藏 · VKK269:87",
+      "https://www.finna.fi/Record/museovirasto.5685DE2283661EF6FE064D4C029B6167"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。圆头罩裹在头顶并包到两颊与下颌，浅色罩头的外轮廓可辨。 照片从骑乘角度记录衣装。站姿、主图素外衣及扣法均为搭配示意。"
+  }
+}

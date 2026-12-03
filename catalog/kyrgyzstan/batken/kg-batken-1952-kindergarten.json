@@ -1,0 +1,48 @@
+{
+  "id": "kg-batken-1952-kindergarten",
+  "title": "克孜勒基亚幼儿照片里的花纹短袖与蝴蝶结",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "巴特肯与费尔干纳谷地西缘",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1952,
+  "yearRange": [
+    1952,
+    1952
+  ],
+  "when": "1952 年（档案照片）",
+  "indexPlace": "吉尔吉斯斯坦 · 巴特肯州克孜勒基亚，照片记为当地幼儿园",
+  "place": "巴特肯州克孜勒基亚，照片记为当地幼儿园",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "取桌旁右侧女孩，戴浅色大发结，浅上衣为短袖且散布深色小花纹。",
+  "background": "吉尔吉斯国家档案馆照片经 UNICEF 数字整理，转载页说明时间和地点。",
+  "caveat": "年龄为学龄前范围，实际年岁与族裔未载；下摆、鞋和被桌遮住的部位未重绘。",
+  "sources": [
+    [
+      "吉尔吉斯国家档案馆／UNICEF · 1952 年克孜勒基亚",
+      "https://knews.kg/2017/01/20/deti-kyrgyzstana-kak-vospityvalis-nashi-babushki-i-dedushki-foto/"
+    ],
+    [
+      "转载页中的具体照片",
+      "https://knews.kg/wp-content/uploads/2017/01/15977177_726607350829938_1581666993245297070_n.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。取桌旁右侧女孩，戴浅色大发结，浅上衣为短袖且散布深色小花纹。 年龄为学龄前范围，实际年岁与族裔未载；下摆、鞋和被桌遮住的部位未重绘。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "kg-osh-1954-child-suspenders",
+  "title": "奥什节日合影儿童的尖领衫与背带短裤",
+  "country": "吉尔吉斯斯坦",
+  "region": "亚洲",
+  "kyrgyzstanRegion": "奥什与阿赖山地",
+  "kyrgyzstanPeriod": "苏维埃时期",
+  "date": 1955,
+  "yearRange": [
+    1955,
+    1955
+  ],
+  "when": "1955 年 5 月 1 日（单张档案断代）",
+  "indexPlace": "吉尔吉斯斯坦 · 奥什，照相档案地点",
+  "place": "奥什，照相档案地点",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白影像；衣料和原色未详",
+  "short": "前排男童以浅尖领衫与深色细背带、短裤搭配。",
+  "background": "五一节合影为地方丝厂和家庭社交衣装的视觉记录。",
+  "caveat": "男童年龄和布料未详。主图所示肤色、鞋袜细节和部分裤色为配搭示意。",
+  "sources": [
+    [
+      "MAMM · 1955 年奥什五月节照片",
+      "https://russiainphoto.ru/photos/318943/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "kg_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装生成新的写实虚拟模特、姿势与摄影背景。",
+    "promptSummary": "用原创虚拟模特展示证据所见的衣装。前排男童以浅尖领衫与深色细背带、短裤搭配。 男童年龄和布料未详。主图所示肤色、鞋袜细节和部分裤色为配搭示意。"
+  }
+}
