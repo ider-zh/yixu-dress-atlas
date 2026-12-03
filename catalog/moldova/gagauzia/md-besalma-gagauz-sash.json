@@ -1,0 +1,44 @@
+{
+  "id": "md-besalma-gagauz-sash",
+  "title": "贝沙尔马加告兹男子礼服的深紫织腰带",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "加告兹与塔拉克利亚",
+  "moldovaPeriod": "比萨拉比亚与帝国时期",
+  "date": 1898,
+  "yearRange": [
+    1880,
+    1917
+  ],
+  "when": "约 19 世纪末至 20 世纪初（图录断代）",
+  "indexPlace": "摩尔多瓦 · 贝沙尔马，地方历史民族志博物馆馆藏",
+  "place": "贝沙尔马，地方历史民族志博物馆馆藏",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "纤维未详；外观以图像为准",
+  "short": "展图中间一套为深色帽、前襟浅色内衫和深外衣，条纹束带沿腰下垂。",
+  "background": "研究记录贝沙尔马德米特里·卡拉乔班博物馆藏加告兹男女礼仪服。",
+  "caveat": "主图只取中间男装；深色外衣和裤料的确切纤维未核实。",
+  "sources": [
+    [
+      "Olga Radova-Karanastas · 贝沙尔马馆藏图 3",
+      "https://ibn.idsi.md/sites/default/files/imag_file/416-421_2.pdf#page=6"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ethno",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。展图中间一套为深色帽、前襟浅色内衫和深外衣，条纹束带沿腰下垂。 主图只取中间男装；深色外衣和裤料的确切纤维未核实。"
+  }
+}

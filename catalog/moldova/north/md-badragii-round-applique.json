@@ -1,0 +1,43 @@
+{
+  "id": "md-badragii-round-applique",
+  "title": "巴德拉吉韦基出土的双铆钉圆饰片",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "北部普鲁特河与索罗卡",
+  "moldovaPeriod": "铁器时代与古典古代",
+  "date": -200,
+  "yearRange": [
+    -300,
+    -100
+  ],
+  "when": "约公元前 300–100 年",
+  "indexPlace": "摩尔多瓦 · 埃迪内茨区巴德拉吉韦基，16 号墓丘出土地",
+  "place": "埃迪内茨区巴德拉吉韦基，16 号墓丘出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "登记图示金属饰片",
+  "short": "圆片直径约 34 毫米，两枚铆钉相对。",
+  "background": "登记将其列为衣装附件，归于当地墓丘发现。",
+  "caveat": "铆线提示固定方式。主图的安装位置与底衣为演示。",
+  "sources": [
+    [
+      "摩尔多瓦可移动文化遗产登记 · F-2422/1",
+      "https://secbcm.gov.md/eng/accesorii-vestimentare/accesorie-f-2422-1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ancient",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。圆片直径约 34 毫米，两枚铆钉相对。 铆线提示固定方式。主图的安装位置与底衣为演示。"
+  }
+}

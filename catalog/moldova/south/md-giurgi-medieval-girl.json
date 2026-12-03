@@ -1,0 +1,44 @@
+{
+  "id": "md-giurgi-medieval-girl",
+  "title": "久尔久列什蒂女孩墓的银粒球饰与珠链",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "南部普鲁特河与卡胡尔",
+  "moldovaPeriod": "晚期古代至中世纪早期",
+  "date": 985,
+  "yearRange": [
+    945,
+    1025
+  ],
+  "when": "约 10 世纪中叶至 11 世纪初",
+  "indexPlace": "摩尔多瓦 · 卡胡尔区久尔久列什蒂，6 号墓出土地",
+  "place": "卡胡尔区久尔久列什蒂，6 号墓出土地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "银、玻璃、红玉髓、水晶、贝壳",
+  "short": "一名约六七岁女孩墓中有多种珠子及三枚贝壳，在大腿处还发现四枚银质粒饰。",
+  "background": "研究者考虑将银饰理解为短罩衣下端的装饰扣，也给出它们可能为垂饰的解释。",
+  "caveat": "主图采用论文的一种穿法假设。衣长、织物颜色及项串形态为示意。",
+  "sources": [
+    [
+      "Levițki 等 · 儿童墓图 2",
+      "https://www.e-anthropology.com/DownloadFreeFile.aspx?DwID=338#page=4"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ancient",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。一名约六七岁女孩墓中有多种珠子及三枚贝壳，在大腿处还发现四枚银质粒饰。 主图采用论文的一种穿法假设。衣长、织物颜色及项串形态为示意。"
+  }
+}

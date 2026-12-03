@@ -1,0 +1,49 @@
+{
+  "id": "md-chisinau-child-winter",
+  "title": "基希讷乌儿童的针织帽、长围巾与冬大衣",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "基希讷乌都会区",
+  "moldovaPeriod": "苏维埃摩尔达维亚时期",
+  "date": 1976,
+  "yearRange": [
+    1976,
+    1976
+  ],
+  "when": "1976 年（原摄年份）",
+  "indexPlace": "摩尔多瓦 · 基希讷乌特兰达菲里洛尔街，照片摄制地",
+  "place": "基希讷乌特兰达菲里洛尔街，照片摄制地",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片；布料未详",
+  "short": "背面人物戴浅色带深圈的针织帽，长围巾有垂穗，深色大衣配浅长裤与深色踝靴。",
+  "background": "摄影者将此像定位到 1976 年市区街道，记录冬季儿童日常衣装。",
+  "caveat": "照片只见背面。主图前领、性别表现和色调为示意，衣物长度与层次参考影像。",
+  "sources": [
+    [
+      "Ion Chibzii · 1976 年特兰达菲里洛尔街",
+      "https://commons.wikimedia.org/wiki/File:On_the_str._Trandafirilor_%281976%29._%2833508539676%29.jpg"
+    ],
+    [
+      "证据参考图授权 · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ]
+  ],
+  "reference": "images/md-chisinau-child-winter-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Ion Chibzii · CC BY-SA 2.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。背面人物戴浅色带深圈的针织帽，长围巾有垂穗，深色大衣配浅长裤与深色踝靴。 照片只见背面。主图前领、性别表现和色调为示意，衣物长度与层次参考影像。"
+  }
+}

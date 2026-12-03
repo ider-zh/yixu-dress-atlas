@@ -1,0 +1,51 @@
+{
+  "id": "md-bender-elderly-1980",
+  "title": "宾杰里年长女子的花纹头巾与长裙",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "德涅斯特河中下游与左岸",
+  "moldovaPeriod": "苏维埃摩尔达维亚时期",
+  "date": 1988,
+  "yearRange": [
+    1987,
+    1989
+  ],
+  "when": "20 世纪 80 年代末（摄影者注明）",
+  "indexPlace": "摩尔多瓦 · 宾杰里（蒂吉纳），照片摄制地",
+  "place": "宾杰里（蒂吉纳），照片摄制地",
+  "group": [
+    "女性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片；布料未详",
+  "short": "浅暗花纹头巾覆住头部，开襟外衣深色，下方是带浅纹的长衣层。",
+  "background": "摄影者文件名保留了拍摄地及 80 年代末的原摄时间。",
+  "caveat": "无法从黑白照片辨确原色。原图的手持物与门边场景未纳入。",
+  "sources": [
+    [
+      "Ion Chibzii · 宾杰里年长女性",
+      "https://commons.wikimedia.org/wiki/File:Old_woman_in_Bender_%28end_of_the_80-ies%29._%285942556922%29.jpg"
+    ],
+    [
+      "证据参考图授权 · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ]
+  ],
+  "reference": "images/md-bender-elderly-1980-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Ion Chibzii · CC BY-SA 2.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。浅暗花纹头巾覆住头部，开襟外衣深色，下方是带浅纹的长衣层。 无法从黑白照片辨确原色。原图的手持物与门边场景未纳入。"
+  }
+}

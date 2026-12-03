@@ -1,0 +1,43 @@
+{
+  "id": "md-orhei-bronze-button",
+  "title": "旧奥尔海伊出土的球形铜扣",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "中部科德鲁与奥尔海伊",
+  "moldovaPeriod": "摩尔达维亚公国与近世边境",
+  "date": 1349,
+  "yearRange": [
+    1300,
+    1399
+  ],
+  "when": "14 世纪（馆藏断代）",
+  "indexPlace": "摩尔多瓦 · 特雷布杰尼附近旧奥尔海伊遗址，出土地",
+  "place": "特雷布杰尼附近旧奥尔海伊遗址，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "青铜",
+  "short": "球径约 6 毫米，带整体铸造环，表面有线刻纹。",
+  "background": "档案将其归于金帐汗国时期旧奥尔海伊的城市遗址。",
+  "caveat": "馆藏断代为整个 14 世纪，与时间线分界交叠。主图领口配法与服装材质为示意。",
+  "sources": [
+    [
+      "摩尔多瓦可移动文化遗产登记 · 旧奥尔海伊球扣",
+      "https://secbcm.gov.md/eng/arheologie/nasture-10"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ancient",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。球径约 6 毫米，带整体铸造环，表面有线刻纹。 馆藏断代为整个 14 世纪，与时间线分界交叠。主图领口配法与服装材质为示意。"
+  }
+}

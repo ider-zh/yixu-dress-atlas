@@ -1,0 +1,48 @@
+{
+  "id": "md-danceni-bow-fibulae",
+  "title": "登切尼 280 号墓女子的成对弓形扣针",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "中部科德鲁与奥尔海伊",
+  "moldovaPeriod": "晚期古代至中世纪早期",
+  "date": 600,
+  "yearRange": [
+    575,
+    625
+  ],
+  "when": "约 6 世纪末至 7 世纪初",
+  "indexPlace": "摩尔多瓦 · 亚洛韦尼区登切尼，280 号墓出土地",
+  "place": "亚洛韦尼区登切尼，280 号墓出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "青铜扣针、玻璃珠",
+  "short": "成对的辐射指状弓形扣针出于肩部与锁骨附近，手臂发掘有铜镯，颈部另见珠饰。",
+  "background": "Florin Curta 对这对扣针及其他同类器作比较，考古图版清楚标出轮廓。",
+  "caveat": "主图表现锁骨附近的一对针，扣针下的衣片、织纹和颜色为示意；并不从扣针推断族裔。",
+  "sources": [
+    [
+      "Florin Curta · 论文图 1",
+      "https://ibn.idsi.md/sites/default/files/imag_file/Jenscina%20iz%20Danceni%20ili%20k%20voprosu%20o%20fibulah%20tip%20II%20C%20po%20Verneru.pdf#page=1"
+    ],
+    [
+      "摩尔多瓦国家历史博物馆 · 论文摘要",
+      "https://www.nationalmuseum.md/en/press_releases/journal_tyragetia/a_woman_from_danceni_or_bow_fibulae_of_werner_s_class_ii_c/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ancient",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。成对的辐射指状弓形扣针出于肩部与锁骨附近，手臂发掘有铜镯，颈部另见珠饰。 主图表现锁骨附近的一对针，扣针下的衣片、织纹和颜色为示意；并不从扣针推断族裔。"
+  }
+}

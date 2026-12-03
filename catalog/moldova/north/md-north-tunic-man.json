@@ -1,0 +1,44 @@
+{
+  "id": "md-north-tunic-man",
+  "title": "摩尔多瓦北部男子的红边长衫与窄脚裤",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "北部普鲁特河与索罗卡",
+  "moldovaPeriod": "比萨拉比亚与帝国时期",
+  "date": 1898,
+  "yearRange": [
+    1880,
+    1917
+  ],
+  "when": "约 19 世纪末至 20 世纪初（图录断代）",
+  "indexPlace": "摩尔多瓦 · 摩尔多瓦北部，图录未具体到村",
+  "place": "摩尔多瓦北部，图录未具体到村",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰图版"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰图版",
+  "material": "纤维未详；外观以图像为准",
+  "short": "至膝白衫在前襟、袖口和下边有红饰，两色窄边围住深背心；浅裤腿呈收束褶。",
+  "background": "Bîzgu 图录按北部风格并列一套男子和女子衣装。",
+  "caveat": "主图按图版复现颜色与叠穿。确切长衫纤维、村镇及年龄未录。",
+  "sources": [
+    [
+      "Bîzgu 民族志图录 · 北部男女服装 A5.26(b)",
+      "https://www.anacec.md/files/Bizgu-teza.pdf#page=312"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ethno",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。至膝白衫在前襟、袖口和下边有红饰，两色窄边围住深背心；浅裤腿呈收束褶。 主图按图版复现颜色与叠穿。确切长衫纤维、村镇及年龄未录。"
+  }
+}
