@@ -1,0 +1,44 @@
+{
+  "id": "tj-leninabad-boy",
+  "title": "1982 年苦盏男童的浅蓝衬衣",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "苦盏与费尔干纳西缘",
+  "tajikistanPeriod": "苏维埃时期",
+  "date": 1982,
+  "yearRange": [
+    1982,
+    1982
+  ],
+  "when": "1982 年",
+  "indexPlace": "塔吉克斯坦 · 苦盏，旧称列宁纳巴德，拍摄地",
+  "place": "苦盏，旧称列宁纳巴德，拍摄地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "彩色档案可见机织布面",
+  "short": "原照最右学龄男孩着浅蓝短袖翻领衬衣、深灰直裤与棕鞋。",
+  "background": "摄影档案记录列宁纳巴德街头便装。",
+  "caveat": "纤维及衣料制作地未载，儿童年龄据照片估计。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://russiainphoto.ru/photos/249973/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "原照最右学龄男孩着浅蓝短袖翻领衬衣、深灰直裤与棕鞋。 纤维及衣料制作地未载，儿童年龄据照片估计。"
+  }
+}

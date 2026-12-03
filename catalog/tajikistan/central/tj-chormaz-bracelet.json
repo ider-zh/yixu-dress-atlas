@@ -1,0 +1,51 @@
+{
+  "id": "tj-chormaz-bracelet",
+  "title": "乔尔马格兹台地窖藏的双蛇首开口银镯",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "杜尚别、希萨尔与拉什特",
+  "tajikistanPeriod": "蒙古征服后与近世诸政权",
+  "date": 1235,
+  "yearRange": [
+    1220,
+    1250
+  ],
+  "when": "约 13 世纪前半",
+  "indexPlace": "塔吉克斯坦 · 杜尚别乔尔马格兹台地，窖藏出土地",
+  "place": "杜尚别乔尔马格兹台地，窖藏出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土银器"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土银器",
+  "material": "银",
+  "short": "图版右上为细开口银镯，两端蛇首相向，局部有小点状鳞。",
+  "background": "发掘报告将银饰窖藏与 13 世纪前半的地区变动联系，推测曾为富裕女性所用。",
+  "caveat": "埋藏年及原佩戴人不确知。主图只示饰件佩戴，底衣、配色和年龄为示意。",
+  "sources": [
+    [
+      "主要图证 · 考古出土银器",
+      "https://abashin.org/wp-content/uploads/2025/08/ranov.pdf#page=140"
+    ],
+    [
+      "研究正文 · 年代",
+      "https://abashin.org/wp-content/uploads/2025/08/ranov.pdf#page=141"
+    ],
+    [
+      "研究正文 · 银饰",
+      "https://abashin.org/wp-content/uploads/2025/08/ranov.pdf#page=143"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_early",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "图版右上为细开口银镯，两端蛇首相向，局部有小点状鳞。 埋藏年及原佩戴人不确知。主图只示饰件佩戴，底衣、配色和年龄为示意。"
+  }
+}

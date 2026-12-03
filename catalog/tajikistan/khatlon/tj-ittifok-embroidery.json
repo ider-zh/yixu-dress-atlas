@@ -1,0 +1,47 @@
+{
+  "id": "tj-ittifok-embroidery",
+  "title": "伊提福克墓出土的鸟纹绣片",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "哈特隆与瓦赫什河谷",
+  "tajikistanPeriod": "史前聚落与古代巴克特里亚",
+  "date": 199,
+  "yearRange": [
+    100,
+    299
+  ],
+  "when": "约公元 2–3 世纪",
+  "indexPlace": "塔吉克斯坦 · 哈特隆州法尔霍尔伊提福克墓地，出土地",
+  "place": "哈特隆州法尔霍尔伊提福克墓地，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土绣片"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土绣片",
+  "material": "棉布、紫丝线与黄铜丝",
+  "short": "绣片及图解显示成对鸟、云状线和植物轮廓。所用衣边位置按研究的整理方案。",
+  "background": "考古服饰研究图 1.2.1 同时展示出土片及现代修复解释。",
+  "caveat": "原布色、图样完整顺序、全衣裁剪和佩用身份皆未确认。服装浅底和下摆位置为示意。",
+  "sources": [
+    [
+      "主要图证 · 考古出土绣片",
+      "https://institute-history.tj/sites/default/files/2022/Document-RU/Kobiloba_Mastona/Disertatsia_QM.pdf#page=159"
+    ],
+    [
+      "中亚研究项目 · 服饰史访谈",
+      "https://centralasiaprogram.org/uncategorized/the-history-of-the-tajik-costume-an-interview-with-guzel-maitdinova/?amp=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_early",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "绣片及图解显示成对鸟、云状线和植物轮廓。所用衣边位置按研究的整理方案。 原布色、图样完整顺序、全衣裁剪和佩用身份皆未确认。服装浅底和下摆位置为示意。"
+  }
+}

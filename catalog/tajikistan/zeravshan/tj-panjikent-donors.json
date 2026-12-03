@@ -1,0 +1,49 @@
+{
+  "id": "tj-panjikent-donors",
+  "title": "片治肯特供养人壁画的赭衣与浅窄袖缘",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "泽拉夫尚河谷与雅格诺布",
+  "tajikistanPeriod": "粟特城邦与吐火罗诸地",
+  "date": 500,
+  "yearRange": [
+    490,
+    510
+  ],
+  "when": "约公元 500 年（图录断代）",
+  "indexPlace": "塔吉克斯坦 · 古片治肯特第 II 号神庙，出土地",
+  "place": "古片治肯特第 II 号神庙，出土地",
+  "group": [
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "考古壁画",
+  "material": "壁画颜料，织物未详",
+  "short": "左侧存留人物上衣较浅，领口有深窄线，袖端两细横饰，腰部有弯弧色边。",
+  "background": "第 II 号庙供养人壁画可用于观察衣片与边缘的组合。",
+  "caveat": "断代跨 500 年节点，按约 500 年索引。衣背、鞋、下段和穿者性别未详。",
+  "sources": [
+    [
+      "主要图证 · 考古壁画",
+      "https://commons.wikimedia.org/wiki/File:Panjikent_donors,_Temple_II,_circa_500_CE.jpg"
+    ],
+    [
+      "参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/tj-panjikent-donors-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "片治肯特第 II 号庙壁画 · 公共领域 · 缩放并转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_early",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "左侧存留人物上衣较浅，领口有深窄线，袖端两细横饰，腰部有弯弧色边。 断代跨 500 年节点，按约 500 年索引。衣背、鞋、下段和穿者性别未详。"
+  }
+}

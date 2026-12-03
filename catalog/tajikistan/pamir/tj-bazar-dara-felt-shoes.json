@@ -1,0 +1,43 @@
+{
+  "id": "tj-bazar-dara-felt-shoes",
+  "title": "东帕米尔巴扎尔达拉矿镇出土毛毡鞋",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "帕米尔与达尔瓦兹",
+  "tajikistanPeriod": "早期伊斯兰诸王朝与河中地区",
+  "date": 1049,
+  "yearRange": [
+    1000,
+    1099
+  ],
+  "when": "11 世纪（遗址断代）",
+  "indexPlace": "塔吉克斯坦 · 东帕米尔巴扎尔达拉银矿聚落，出土地",
+  "place": "东帕米尔巴扎尔达拉银矿聚落，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土鞋"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土鞋",
+  "material": "羊毛毡、绞线",
+  "short": "浅褐毡鞋的中缝由微翘鞋尖向脚背延续，以粗绞线缝合。考古图显示一只鞋及另件鞋衬。",
+  "background": "M. A. Bubnova《帕米尔古矿工》图 16，列低鞋与毡衬，并记录同遗址多样鞋形。",
+  "caveat": "主图示鞋穿着方式。穿者身份、底衣、裤装及鞋色的精确色相未详。",
+  "sources": [
+    [
+      "主要图证 · 考古出土鞋",
+      "https://institute-history.tj/sites/default/files/book-12.pdf#page=173"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "浅褐毡鞋的中缝由微翘鞋尖向脚背延续，以粗绞线缝合。考古图显示一只鞋及另件鞋衬。 主图示鞋穿着方式。穿者身份、底衣、裤装及鞋色的精确色相未详。"
+  }
+}

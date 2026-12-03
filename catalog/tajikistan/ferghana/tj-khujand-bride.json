@@ -1,0 +1,44 @@
+{
+  "id": "tj-khujand-bride",
+  "title": "苦盏新娘锦袍的深包襟与细团花",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "苦盏与费尔干纳西缘",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1900
+  ],
+  "when": "1900 年（图 4 著录）",
+  "indexPlace": "塔吉克斯坦 · 苦盏，馆藏归属",
+  "place": "苦盏，馆藏归属",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "馆方列锦缎；证据图为黑白",
+  "short": "袍前宽深边包出 V 形开襟，袍面密布细密连续卷草，长袖，袍下略外扩。",
+  "background": "研究图 4 列藏品号 338-34，明确为苦盏新娘 joma。",
+  "caveat": "馆照色彩不可由灰阶还原，底衣、配色与鞋以示意。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://institute-history.tj/sites/default/files/book-20.pdf#page=482"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "袍前宽深边包出 V 形开襟，袍面密布细密连续卷草，长袖，袍下略外扩。 馆照色彩不可由灰阶还原，底衣、配色与鞋以示意。"
+  }
+}

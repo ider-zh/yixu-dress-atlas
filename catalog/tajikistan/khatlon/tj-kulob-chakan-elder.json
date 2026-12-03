@@ -1,0 +1,44 @@
+{
+  "id": "tj-kulob-chakan-elder",
+  "title": "库洛布年长女性的红底恰坎长衫",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "哈特隆与瓦赫什河谷",
+  "tajikistanPeriod": "独立后与当代塔吉克斯坦",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 4 月",
+  "indexPlace": "塔吉克斯坦 · 哈特隆州库洛布，比赛地点",
+  "place": "哈特隆州库洛布，比赛地点",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片显示织面及多色绣饰",
+  "short": "前中成年女性穿深红宽袖长衣，胸前有两列浅圆纹，袖及下半身的大、小团花互见。",
+  "background": "Khovar 记录当地「百色恰坎」比赛现场。",
+  "caveat": "作为这次展演的穿着实例。纤维、制作地点及年龄细类未明。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://khovar.tj/rus/2024/04/pervyj-tur-respublikanskogo-konkursa-sad-rangi-chakan-startoval-v-kulyabe/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "前中成年女性穿深红宽袖长衣，胸前有两列浅圆纹，袖及下半身的大、小团花互见。 作为这次展演的穿着实例。纤维、制作地点及年龄细类未明。"
+  }
+}

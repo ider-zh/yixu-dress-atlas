@@ -1,0 +1,44 @@
+{
+  "id": "tj-wakhan-man",
+  "title": "瓦罕档案男子的浅条肩布与高内领",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "地点未详",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1898,
+  "yearRange": [
+    1898,
+    1899
+  ],
+  "when": "1898–1899 年",
+  "indexPlace": "塔吉克斯坦 · 跨境瓦罕谷，精确村镇未详",
+  "place": "跨境瓦罕谷，精确村镇未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "深色低软帽、高白内领、浅条织布交搭在深色长袖之外。",
+  "background": "Ole Olufsen 第二次丹麦帕米尔考察图 3，以瓦罕男子归档。",
+  "caveat": "瓦罕跨境，图录未能确切记录拍摄于哪一侧。色彩及衣背为示意。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://iling-ran.ru/conferences/2018_lashkarbekov_collection.pdf#page=406"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "深色低软帽、高白内领、浅条织布交搭在深色长袖之外。 瓦罕跨境，图录未能确切记录拍摄于哪一侧。色彩及衣背为示意。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "tj-ishkashim-boy",
+  "title": "伊什科希姆男童的深色运动衫与牛仔裤",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "帕米尔与达尔瓦兹",
+  "tajikistanPeriod": "独立后与当代塔吉克斯坦",
+  "date": 2016,
+  "yearRange": [
+    2016,
+    2016
+  ],
+  "when": "2016 年 9 月 29 日",
+  "indexPlace": "塔吉克斯坦 · 帕米尔伊什科希姆，活动拍摄地",
+  "place": "帕米尔伊什科希姆，活动拍摄地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片所见针织物、印花或机织布",
+  "short": "合照左侧男童穿深色图案运动衫、蓝丹宁裤，面料厚度依图。",
+  "background": "Hans Birger Nilsen 的当地纪实照片记录日常穿着。",
+  "caveat": "主图展示衣装及叠层，具体年龄、纤维成分和制作地未详。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://commons.wikimedia.org/wiki/File:Ishkashim_kids_(32271817835).jpg"
+    ],
+    [
+      "参考图授权 · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ]
+  ],
+  "reference": "images/tj-ishkashim-boy-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Hans Birger Nilsen · CC BY-SA 2.0 · 缩放并转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "合照左侧男童穿深色图案运动衫、蓝丹宁裤，面料厚度依图。 主图展示衣装及叠层，具体年龄、纤维成分和制作地未详。"
+  }
+}

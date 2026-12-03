@@ -1,0 +1,44 @@
+{
+  "id": "tj-khujand-singer",
+  "title": "苦盏年长歌手的白叠头巾与条纹袍",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "苦盏与费尔干纳西缘",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1868,
+  "yearRange": [
+    1865,
+    1872
+  ],
+  "when": "约 1865–1872 年（档案断代）",
+  "indexPlace": "塔吉克斯坦 · 苦盏，档案地",
+  "place": "苦盏，档案地",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "合照中间年长歌手戴白色多层高头巾，袍有纵纹、腰间束带，下露裤和低鞋。",
+  "background": "美国国会图书馆藏《突厥斯坦相册》职业档案记录苦盏服饰。",
+  "caveat": "原照具体年份、纤维和色相未详；主图保留照片形制，使用独立人物。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://www.loc.gov/pictures/item/2007680571/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "合照中间年长歌手戴白色多层高头巾，袍有纵纹、腰间束带，下露裤和低鞋。 原照具体年份、纤维和色相未详；主图保留照片形制，使用独立人物。"
+  }
+}

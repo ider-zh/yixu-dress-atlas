@@ -1,0 +1,44 @@
+{
+  "id": "tj-kulob-1961",
+  "title": "库洛布朱红恰坎的长绣领与菱纹下摆",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "哈特隆与瓦赫什河谷",
+  "tajikistanPeriod": "苏维埃时期",
+  "date": 1961,
+  "yearRange": [
+    1961,
+    1961
+  ],
+  "when": "1961 年（图录断代）",
+  "indexPlace": "塔吉克斯坦 · 哈特隆州库洛布，图录归属",
+  "place": "哈特隆州库洛布，图录归属",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "图录所见织物及绣线",
+  "short": "朱红长衣有方末端的长黑白领饰，袖及下摆饰宽纹带，衣腹有白色弯钩纹，裙边菱纹相接。",
+  "background": "亚洲艺术图录图 110 收录当地 1961 年成衣。",
+  "caveat": "主图人形和衣内层为示意，纹样及其分区依据实物图。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://centralasiaprogram.org/wp-content/uploads/2019/02/Iskusstvo-narodov-Azii-reduced.pdf#page=57"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "朱红长衣有方末端的长黑白领饰，袖及下摆饰宽纹带，衣腹有白色弯钩纹，裙边菱纹相接。 主图人形和衣内层为示意，纹样及其分区依据实物图。"
+  }
+}

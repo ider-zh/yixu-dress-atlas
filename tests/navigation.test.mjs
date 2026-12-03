@@ -2730,3 +2730,38 @@ test("Turkmenistan combines place, era and age with verified clothing details", 
   assert.equal(result.node("#turkmenistan-region-filter").hidden, true);
   assert.equal(result.writtenUrl().searchParams.has("turkmenistanRegion"), false);
 });
+
+test("Tajikistan retains seven historical stages even before records are loaded", () => {
+  const atlas = load("?view=time&country=塔吉克斯坦",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "塔吉克斯坦"))');
+  assert.equal(atlas.node("#heading").textContent, "塔吉克斯坦服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+  assert.equal(atlas.node("#tajikistan-region-filter").hidden, true);
+});
+
+test("Tajikistan combines era, region and age with reviewed catalogue detail links", () => {
+  const atlas = load("?view=time&country=塔吉克斯坦");
+  const records = atlas.evaluate("getItems()");
+  const named = records.map(item => item.tajikistanRegion).filter(region => region !== "地点未详");
+  assert.equal(new Set(named).size, 5);
+  assert(atlas.node("#period-rail").children.slice(1).every(stage => !stage.disabled));
+  for (const group of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified" &&
+    item.imageReview.reviewer && item.imageReview.generatedAt &&
+    item.imageReview.method && item.imageReview.promptSummary));
+
+  const params = new URLSearchParams({view: "time", country: "塔吉克斯坦",
+    tajikistanRegion: "帕米尔与达尔瓦兹", period: "苏维埃时期", who: "儿童"});
+  const filtered = load("?" + params + "#tj-khorog-children-boy");
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#tajikistan-region").value, "帕米尔与达尔瓦兹");
+  const matches = filtered.evaluate("getItems()");
+  assert(matches.some(item => item.id === "tj-khorog-children-boy"));
+  assert(matches.every(item => item.tajikistanRegion === "帕米尔与达尔瓦兹" &&
+    item.tajikistanPeriod === "苏维埃时期" && item.group.includes("儿童")));
+  filtered.evaluate('setCountry("土库曼斯坦")');
+  assert.equal(filtered.node("#tajikistan-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("tajikistanRegion"), false);
+});

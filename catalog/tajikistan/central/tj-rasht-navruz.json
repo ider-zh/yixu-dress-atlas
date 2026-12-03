@@ -1,0 +1,44 @@
+{
+  "id": "tj-rasht-navruz",
+  "title": "拉什特纳乌鲁兹长袍的斜向彩纹",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "杜尚别、希萨尔与拉什特",
+  "tajikistanPeriod": "独立后与当代塔吉克斯坦",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年（报道日期）",
+  "indexPlace": "塔吉克斯坦 · 拉什特区中央广场，活动地",
+  "place": "拉什特区中央广场，活动地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "可见多色织纹与布饰",
+  "short": "队列前段女服以紫、棕、黄斜箭状纹为主，衣肩有小花，垂下长袖收口搭黑鞋。",
+  "background": "地区纳乌鲁兹嘉年华现场报道可核该套穿着。",
+  "caveat": "纹样制作工艺、鞋皮及穿者籍贯未载。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://khovar.tj/rus/2026/04/v-rashtskom-rajone-proshyol-karnaval-navruza/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "队列前段女服以紫、棕、黄斜箭状纹为主，衣肩有小花，垂下长袖收口搭黑鞋。 纹样制作工艺、鞋皮及穿者籍贯未载。"
+  }
+}

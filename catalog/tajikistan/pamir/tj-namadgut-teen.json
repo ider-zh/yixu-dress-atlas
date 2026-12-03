@@ -1,0 +1,44 @@
+{
+  "id": "tj-namadgut-teen",
+  "title": "纳马德古特少年的贴头帽与无袖交襟层",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "帕米尔与达尔瓦兹",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1898,
+  "yearRange": [
+    1898,
+    1899
+  ],
+  "when": "1898–1899 年",
+  "indexPlace": "塔吉克斯坦 · 戈尔诺-巴达赫尚帕米尔瓦罕谷纳马德古特，档案地",
+  "place": "戈尔诺-巴达赫尚帕米尔瓦罕谷纳马德古特，档案地",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "法官之子戴带深口缘的浅圆帽，上着浅色长袖，外叠深无袖交襟层，配细腰系和宽浅裤。",
+  "background": "Ole Olufsen 第二次丹麦帕米尔考察图 5，档案标有在地的家庭关系。",
+  "caveat": "年龄按档案描述及形貌估读，纤维和鞋不详。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://iling-ran.ru/conferences/2018_lashkarbekov_collection.pdf#page=409"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "法官之子戴带深口缘的浅圆帽，上着浅色长袖，外叠深无袖交襟层，配细腰系和宽浅裤。 年龄按档案描述及形貌估读，纤维和鞋不详。"
+  }
+}

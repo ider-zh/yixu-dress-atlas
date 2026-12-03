@@ -1,0 +1,44 @@
+{
+  "id": "tj-kharkush-red-beads",
+  "title": "哈尔库什少女墓额部的红玉髓与铜片",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "杜尚别、希萨尔与拉什特",
+  "tajikistanPeriod": "粟特城邦与吐火罗诸地",
+  "date": 650,
+  "yearRange": [
+    500,
+    799
+  ],
+  "when": "约 6–8 世纪（论文断代）",
+  "indexPlace": "塔吉克斯坦 · 图尔孙扎德区哈尔库什墓地，出土地",
+  "place": "图尔孙扎德区哈尔库什墓地，出土地",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土头饰"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土头饰",
+  "material": "红玉髓、铜",
+  "short": "第 28 号墓颅部饰件包括三粒红色玉髓和半圆小铜片。",
+  "background": "发掘报告估计墓中少女约 14–17 岁，图 1-1 绘出饰件。",
+  "caveat": "现存件不含完整额带。额带基材、配色、串缀与衣料均为示意。断代跨时间线节点。",
+  "sources": [
+    [
+      "主要图证 · 考古出土头饰",
+      "https://istorik.tarena.tj/sites/default/files/Book-Istorik/2025/Muarrikh_%E2%84%962%2842%29_2025.pdf#page=149"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_early",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "第 28 号墓颅部饰件包括三粒红色玉髓和半圆小铜片。 现存件不含完整额带。额带基材、配色、串缀与衣料均为示意。断代跨时间线节点。"
+  }
+}

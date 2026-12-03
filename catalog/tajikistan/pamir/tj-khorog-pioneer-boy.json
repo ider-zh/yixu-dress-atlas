@@ -1,0 +1,44 @@
+{
+  "id": "tj-khorog-pioneer-boy",
+  "title": "霍罗格少年学童的浅帽与三角领巾",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "帕米尔与达尔瓦兹",
+  "tajikistanPeriod": "苏维埃时期",
+  "date": 1934,
+  "yearRange": [
+    1930,
+    1939
+  ],
+  "when": "1930 年代",
+  "indexPlace": "塔吉克斯坦 · 霍罗格，馆藏档案地",
+  "place": "霍罗格，馆藏档案地",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "左侧少年浅短袖上装领部似水手领，饰三角领巾及浅圆帽。",
+  "background": "俄罗斯民族志博物馆记录霍罗格的儿童及少年群像。",
+  "caveat": "按图估计年龄，黑白影像无法确证衣料、原色和衣背。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/83306"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "左侧少年浅短袖上装领部似水手领，饰三角领巾及浅圆帽。 按图估计年龄，黑白影像无法确证衣料、原色和衣背。"
+  }
+}

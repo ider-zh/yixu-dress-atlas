@@ -1,0 +1,44 @@
+{
+  "id": "tj-pamir-early-elder",
+  "title": "帕米尔长者的白色开领与低帽",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "帕米尔与达尔瓦兹",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1907,
+  "yearRange": [
+    1900,
+    1914
+  ],
+  "when": "20 世纪初（档案宽断代）",
+  "indexPlace": "塔吉克斯坦 · 帕米尔山区，档案地；村镇不详",
+  "place": "帕米尔山区，档案地；村镇不详",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "群像右前长者的浅色宽松上衣在胸前形成 V 形开口，配深裤与低圆软帽。",
+  "background": "民族志研究第 106 页图 2 以帕米尔山区日常服饰为题刊出群像。",
+  "caveat": "衣料和精确村镇未列，主图改变人物姿态，衣装背面为推定。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://ravshanfikr.tj/ma-alla.raw?fid=521&task=download#page=106"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "群像右前长者的浅色宽松上衣在胸前形成 V 形开口，配深裤与低圆软帽。 衣料和精确村镇未列，主图改变人物姿态，衣装背面为推定。"
+  }
+}

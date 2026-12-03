@@ -1,0 +1,44 @@
+{
+  "id": "tj-kulob-shoulder-pendants",
+  "title": "库洛布的银珊瑚链式肩坠",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "哈特隆与瓦赫什河谷",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1887,
+  "yearRange": [
+    1875,
+    1899
+  ],
+  "when": "19 世纪末（馆藏断代）",
+  "indexPlace": "塔吉克斯坦 · 哈特隆库洛布，馆藏归属",
+  "place": "哈特隆库洛布，馆藏归属",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "银、珊瑚、局部鎏金",
+  "short": "肩坠从小上环接三道珠链，横置六边形银板，下挂细链与小圆坠。",
+  "background": "塔吉克科学院民族志博物馆藏 1405-3，图版左上为成对挂件。",
+  "caveat": "两件如何实际固定、服装底料与穿着者年龄未详。复原显示左右肩的近似比例。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://institute-history.tj/sites/default/files/book-20.pdf#page=320"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "肩坠从小上环接三道珠链，横置六边形银板，下挂细链与小圆坠。 两件如何实际固定、服装底料与穿着者年龄未详。复原显示左右肩的近似比例。"
+  }
+}

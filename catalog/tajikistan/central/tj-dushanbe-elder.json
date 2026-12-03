@@ -1,0 +1,50 @@
+{
+  "id": "tj-dushanbe-elder",
+  "title": "杜尚别长者的白绣黑方帽",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "杜尚别、希萨尔与拉什特",
+  "tajikistanPeriod": "独立后与当代塔吉克斯坦",
+  "date": 2005,
+  "yearRange": [
+    2005,
+    2005
+  ],
+  "when": "2005 年 10 月 26 日",
+  "indexPlace": "塔吉克斯坦 · 杜尚别市集，拍摄地",
+  "place": "杜尚别市集，拍摄地",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片可见布面与绣饰",
+  "short": "左前老者戴黑色低方帽，帽围有一列横向浅椭圆纹，外衣较深。",
+  "background": "Steve Evans 的当天市集纪实在同幅记录两种黑白帽边。",
+  "caveat": "具体原料、岁数和藏帽来历未详。主图为重新摆姿的虚构穿者。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://commons.wikimedia.org/wiki/File:Old_men_of_Tajikistan_(1).jpg"
+    ],
+    [
+      "参考图授权 · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "reference": "images/tj-dushanbe-elder-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Steve Evans · CC BY 2.0 · 缩放并转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "左前老者戴黑色低方帽，帽围有一列横向浅椭圆纹，外衣较深。 具体原料、岁数和藏帽来历未详。主图为重新摆姿的虚构穿者。"
+  }
+}
