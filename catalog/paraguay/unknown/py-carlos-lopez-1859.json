@@ -27,7 +27,7 @@
   "material": "深礼服、高领、浅色花纹与披垂肩穗；纤维未详",
   "short": "肖像胸前和领部可见浅色花饰，肩两侧的肩章以垂线收边。",
   "background": "该照片记录巴拉圭共和国早期的正式军政礼服。穿者生于 1792 年。",
-  "caveat": "主图限肖像所见上半身，以灰阶示意。织物及实际金属色未录。",
+  "caveat": "主图重点演示肖像所见制服上身。史料为灰阶影像，配色、织物和实际金属色未录，试穿图用色为推定。",
   "sources": [
     [
       "巴拉圭文化档案转录 · 《CarlosALopez》",
@@ -40,5 +40,12 @@
   ],
   "reference": "images/py-carlos-lopez-1859-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "摄影者未录／巴拉圭文化档案 · 公有领域 · 缩放、转码"
+  "caption": "摄影者未录／巴拉圭文化档案 · 公有领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿深色立领制服，展示领胸浅色花饰和两侧流苏肩章。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

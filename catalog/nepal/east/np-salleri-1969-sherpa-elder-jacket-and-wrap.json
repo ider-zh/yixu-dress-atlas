@@ -31,11 +31,18 @@
   ],
   "short": "照片中的坐姿老人敞穿翻领外套。宽布从画面左侧肩头斜过胸前，里面露出浅灰阶的高领上衣，腿上可见深色布料。",
   "background": "Alan Fairbank 在影像说明中将穿着者记为萨莱里周六集市上的一位夏尔巴老人。萨莱里位于尼泊尔东部喜马拉雅山地。",
-  "caveat": "复原采用黑白与照片中的坐姿可见范围。衣物原色、披布系结方式及足部穿着均无法从这一画面确认。",
+  "caveat": "档案为黑白坐姿照片。颜色、披布固定、下装全貌和鞋履未确认，主图用独立站姿演示衣层。",
   "sources": [
     [
       "Nepal Peace Corps Photo History Project · Alan Fairbank，AF037",
       "https://roundsimaging.com/galleries/nepal-peace-corp-photos/individual-contributors/alan-fairbank/AF037-single.php"
     ]
-  ]
+  ],
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成夏尔巴长者模特试穿敞襟翻领外套、浅色高领内层与斜过胸前的宽披布。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

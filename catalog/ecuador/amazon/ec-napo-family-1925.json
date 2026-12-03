@@ -26,12 +26,19 @@
   "material": "斜过胸口的浅带、深色纹理长袖等；纤维未详",
   "short": "坐姿母亲的浅幅宽带斜过胸口。深袖在肘处形成纹理，怀中包裹在主图中省略。",
   "background": "20 世纪初的亚马孙基丘亚日常记录可和纽伯里手绘册所描纳波服装对读。",
-  "caveat": "灰阶仅提示明度，带的功能、配色和衣物完整裁剪未知。",
+  "caveat": "档案为灰阶图像，带的功能与衣物完整裁剪未详。试穿图仅演示斜带的位置及上衣层次，色彩和未见细节为推定。",
   "sources": [
     [
       "厄瓜多尔国家文化遗产研究所 · INPC 16755",
       "https://fotografia.patrimoniocultural.gob.ec/web/es/galeria/element/16755"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示浅色宽幅斜过胸口和深色长袖衣的搭配。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

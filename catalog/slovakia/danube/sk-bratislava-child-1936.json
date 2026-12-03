@@ -32,5 +32,12 @@
       "https://www.sav.sk/journals/uploads/11051001SN_2-3_1987%20B%20reduced%20%5B12%20Pages%5D.pdf#page=11"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立儿童模特演示敞开深背心、浅纹装饰及宽袖衬衣。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

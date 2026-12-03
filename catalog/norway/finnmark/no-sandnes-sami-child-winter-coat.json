@@ -25,7 +25,7 @@
   "evidence": true,
   "short": "左端儿童穿深色宽松长衣，领口有浅边，脚穿宽厚短靴，帽贴近头部。",
   "background": "挪威民俗博物馆编目照片为 1903 年桑内斯雪地里的五位萨米儿童。",
-  "caveat": "服装复原以左端儿童为据。照片未标性别，衣料、靴皮种类和配色未详。",
+  "caveat": "试穿示意依据照片左端儿童的衣着，原穿者性别、衣料、靴面材料及配色未详。",
   "sources": [
     [
       "挪威民俗博物馆 · 五位萨米儿童 NF.06725-017",
@@ -34,5 +34,12 @@
   ],
   "reference": "images/no-sandnes-sami-child-winter-coat-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "埃利西夫·韦塞尔摄，挪威民俗博物馆 NF.06725-017，公有领域。原图缩放并转为 WebP。"
+  "caption": "埃利西夫·韦塞尔摄，挪威民俗博物馆 NF.06725-017，公有领域。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特展示贴头帽、深色宽长衣、浅色领边与宽厚短靴。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

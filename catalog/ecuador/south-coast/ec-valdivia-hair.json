@@ -38,5 +38,12 @@
   ],
   "reference": "images/ec-valdivia-hair-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "大都会艺术博物馆 · 1980.83.12 · CC0 · 缩放、转码"
+  "caption": "大都会艺术博物馆 · 1980.83.12 · CC0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示瓦尔迪维亚陶像所见较平发顶、厚重垂发与竖向发纹。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

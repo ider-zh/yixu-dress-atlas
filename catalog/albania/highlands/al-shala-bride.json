@@ -47,5 +47,12 @@
   ],
   "reference": "images/al-shala-bride-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Kolë Idromeno · 公共领域 · 缩放、转码"
+  "caption": "Kolë Idromeno · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特演示收腰外张深裙、近裙缘的浅色平行带及浅色内层。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

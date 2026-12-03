@@ -25,12 +25,19 @@
   ],
   "short": "照片左起第二位儿童穿带宽翻领的浅色长袖上衣和及膝短裤。前襟呈双排扣轮廓，膝下可见深袜与靴。",
   "background": "奥博学术大学档案记载维伊诺·索尔斯特兰德在 1920 年 8 月 30 日拍下这张四名儿童合影。大翻领是该人物与其他穿者显著的不同之处。",
-  "caveat": "原件为黑白照片，面料、衣服的实际配色、鞋袜的分界以及领后形状未详。",
+  "caveat": "原件为黑白照片。主图以独立儿童模特展示浅色宽翻领、双排扣和及膝短裤，面料、实际配色、鞋袜分界与领后形状为推定。",
   "sources": [
     [
       "奥博学术大学 Cultura 档案 · 阿斯特霍尔马四名儿童 B52469",
       "https://www.finna.fi/Record/kulturarkiven_cultura_etnologiska.KIVA%2BBild_B52469"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立儿童侧向站立，穿宽翻领的浅色长袖双排扣上衣、同色及膝短裤及深色袜靴。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

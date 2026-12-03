@@ -26,7 +26,7 @@
   "evidence": true,
   "short": "坐姿长者戴深色帽，浅色长袖衣配褶量较大的裙和前围裙，裙边有深浅分带。",
   "background": "摄影师伊丽莎白·迈耶在塞特斯达尔拍摄这张室内肖像。普雷乌斯博物馆档案将人物描述为一位年长妇女。",
-  "caveat": "黑白照片只支持明暗、坐姿和外轮廓。帽、围裙的纤维、色彩与内层结构为推定。",
+  "caveat": "原照为黑白坐姿。试穿示意依据外轮廓与明暗关系，衣料、配色、站姿下的裙长和内层结构为推定。",
   "sources": [
     [
       "普雷乌斯博物馆 · 伊丽莎白·迈耶照片 NMFF.002574-1",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/no-rotum-setesdal-older-womans-apron-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "伊丽莎白·迈耶摄，普雷乌斯博物馆 NMFF.002574-1，档案标注无已知版权限制。原图缩放并转为 WebP。"
+  "caption": "伊丽莎白·迈耶摄，普雷乌斯博物馆 NMFF.002574-1，档案标注无已知版权限制。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成年长模特站姿展示深帽、浅长袖衣、褶裙、浅围裙与深浅裙缘。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

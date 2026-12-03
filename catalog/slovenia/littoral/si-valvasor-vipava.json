@@ -26,7 +26,7 @@
   "material": "檐帽、短衣、膝裤和腿衣；纤维不详",
   "short": "选两名中央男子中偏左者。宽檐帽较平，外衣及髋，膝线下接长腿衣。",
   "background": "铜版画把服装侧缘与褶皱绘作线纹，保存 17 世纪末地方人物衣着图像。",
-  "caveat": "主图用浅深灰阶模拟线画。无明确色料或最常穿场合。图版中的其他人物与配件在此省略。",
+  "caveat": "以原线图可辨剪影为依据试穿。材质、颜色、鞋履及配件属推定。",
   "sources": [
     [
       "瓦尔瓦索尔研究 · 《卡尼奥拉公国的荣耀》服饰图案",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/si-valvasor-vipava-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Johann Weikhard von Valvasor 图版 · 公共领域 · 缩放、转码"
+  "caption": "Johann Weikhard von Valvasor 图版 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特展示平宽檐帽、及髋外衣及膝下腿衣。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

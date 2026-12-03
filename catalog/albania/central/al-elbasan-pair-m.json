@@ -43,5 +43,12 @@
   ],
   "reference": "images/al-elbasan-pair-m-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Pjetër Marubi · 公共领域 · 缩放、转码"
+  "caption": "Pjetër Marubi · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特演示合影右侧男子的浅色密褶膝裙、敞襟短衣和深色腿部衣层。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

@@ -37,5 +37,12 @@
       "https://www.cervantesvirtual.com/portales/la_caida_de_constantinopla/obra/exploraciones-a-los-istmos-de-panama-y-de-darien-en-1876-1877-y-1878-880905/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特站立演示小宽檐帽、肩前斜过身侧的深披幅及浅色褶裙。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

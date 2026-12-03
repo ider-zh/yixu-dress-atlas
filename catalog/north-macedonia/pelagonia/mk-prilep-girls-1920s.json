@@ -26,7 +26,7 @@
   "material": "历史影像；未核实织物纤维",
   "short": "两名女孩并排，一人的前围浅，另一人的深前围可见环纹。穿着层次与下摆在画面可辨。",
   "background": "维基共享资源的文件名含 1916；原档案目录使用这一数字作图像文件号。",
-  "caveat": "断代按档案文字，岁数未知。黑白照片只能推读装束形状和图案对比。",
+  "caveat": "断代按档案文字，具体岁数未知。黑白照片只支持服装形状和图案对比，色调和细部织纹属推定。",
   "sources": [
     [
       "Lost Bulgaria · 原档描述为 1920 年代",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/mk-prilep-girls-1920s-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "摄影者未署名／Lost Bulgaria · 公共领域 · 缩放、转码"
+  "caption": "摄影者未署名／Lost Bulgaria · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构文字说明独立构图",
+    "promptSummary": "以档案中一浅一深的前围为依据，由两名独立模特作错开站姿，展示浅色围幅与深底环纹围幅。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

@@ -26,7 +26,7 @@
   ],
   "short": "侧像中女子的头发编成贴头细股，发后有数处浅色小饰。披衣沿垂褶形成斜条，颈前利落地垂着两枚深浅有别的饰件。",
   "background": "François-Edmond Fortier 的明信片把人物登记为当地口传艺人（griot）的妻子；个人姓名未见。",
-  "caveat": "档案图卡只涵盖上身。复原省去原卡手写字，少量饰物和衣褶按单色图近似。",
+  "caveat": "档案图卡只涵盖上身。贴头细辫、细条披衣与双坠可见；色彩、材质、坠饰尺寸及挂绳方式为演示推定。",
   "sources": [
     [
       "François-Edmond Fortier · Cayor，Femme de griot",
@@ -39,5 +39,11 @@
   ],
   "reference": "images/sn-cayor-griot-wife-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "François-Edmond Fortier 明信片数字图，维基共享资源标注公有领域，整幅转为 WebP。"
+  "caption": "François-Edmond Fortier 明信片数字图，维基共享资源标注公有领域，整幅转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构成年模特的独立正面构图展示细条披衣、贴头发辫及一浅一深的双坠。"
+  }
 }

@@ -25,12 +25,19 @@
   "material": "镀金银",
   "short": "端片正面有交错斜线装饰，长片边缘和窄端可辨。",
   "background": "馆方将它识为女性鞋带端片。埋藏于晚期古代至中世纪分界附近，按断代中段归档。",
-  "caveat": "只呈留存端片，未复原整个皮鞋、两端连接或脚上系法。",
+  "caveat": "馆方将 S 669 辨作鞋履用镀金银带端，长约 4 厘米；具体原鞋外形、连接及系法未获确认。主图展示一种系挂示意。",
   "sources": [
     [
       "斯洛文尼亚国家博物馆 · S 669",
       "https://www.nms.si/si/zbirke/digitalne-zbirke/arheologija/srednji-vek/11877-Nakit-in-deli-nose"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立模特穿皮鞋，脚踝可见细皮带末端的小型镀金银端片与交错线。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

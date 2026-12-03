@@ -26,7 +26,7 @@
   "material": "矩形围布、腰带；图中具体纤维未详",
   "short": "长围幅近踝，下层与上层相反方向相包，前方露交叠线和腰带。",
   "background": "巴雷特根据田野记录区分两层 Manta，描述外幅的角在前方塞入腰带。",
-  "caveat": "主图采用腰以下衣模。照片与文字能支持系裹方向，原染色及单件纤维未录。",
+  "caveat": "史料照片与文字支持围幅的系裹方向。具体染色、纤维和模特搭配上衣属演示性推定。",
   "sources": [
     [
       "史密森学会图书馆 · S. A. Barrett《The Cayapa Indians of Ecuador》",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/ec-chachi-manta-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "S. A. Barrett／史密森学会图书馆 · 图版 XX · 美国无版权 · 裁切、转码"
+  "caption": "S. A. Barrett／史密森学会图书馆 · 图版 XX · 美国无版权 · 裁切、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成查奇成年模特试穿近踝双层围幅，展示腰系和朝相反方向交叠的织物。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

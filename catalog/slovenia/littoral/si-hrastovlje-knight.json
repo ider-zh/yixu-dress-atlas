@@ -26,7 +26,7 @@
   "material": "据壁画可见的衣层和色块，面料未详",
   "short": "取片段中央的骑士。贴身红色上衣在腰间束合，膝上下腿衣有红蓝区块，帽近红色。",
   "background": "同段行列中这件上衣长度较短，通过红色与相邻长外衣分开。",
-  "caveat": "宗教行列图所画的是社会角色类型。复原只借可见衣片、帽形与色块，原染色、实际衣料及本地日常穿法未确定。",
+  "caveat": "宗教行列图所画的是社会角色类型。复原只借可见衣片、帽形与色块，原染色、实际衣料及本地日常穿法未确定。 主图中的具体配色和全身搭配为演示选择。",
   "sources": [
     [
       "科佩尔旅游局 · 赫拉斯托夫列 1490 年壁画",
@@ -47,5 +47,12 @@
   ],
   "reference": "images/si-hrastovlje-knight-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Janez iz Kastva 壁画／Ivo Frbezar 图版 · 公共领域 · 缩放、转码"
+  "caption": "Janez iz Kastva 壁画／Ivo Frbezar 图版 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立站姿展示贴身束腰红短衣、红蓝分区腿衣和红色软帽。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

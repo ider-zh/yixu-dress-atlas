@@ -25,7 +25,7 @@
   ],
   "short": "展柜中央的儿童小人台有白色底层、短袖深蓝上衣及深色纹样前裙，头上有深色帽。",
   "background": "希腊国家历史博物馆陈列的服饰标为鲁姆卢基儿童地方服装。照片同时显示相邻成人尺度的地方服装。",
-  "caveat": "复原只取展柜中间服装，保留衣层与主色，面料、穿用场合、年龄及性别未详。",
+  "caveat": "试穿示意参考展柜中央的儿童服饰，保留可辨衣层与主色。面料、穿用场合与原穿者的年龄、性别未详，饰件的精确排布为推定。",
   "sources": [
     [
       "Catlemur · 鲁姆卢基儿童服装展品照片",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/gr-roumlouki-child-layered-folk-dress-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "希腊国家历史博物馆陈列，Catlemur 摄，CC BY-SA 4.0。原图缩放并转为 WebP。"
+  "caption": "希腊国家历史博物馆陈列，Catlemur 摄，CC BY-SA 4.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特试穿展柜中央服饰，展示白底衣、红领缘蓝短衣、深色绣纹前裙、链饰和深色帽。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

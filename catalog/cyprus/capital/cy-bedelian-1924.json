@@ -26,7 +26,7 @@
   "material": "深西装、浅衬衫和深领带；纤维未详",
   "short": "画面最左站者着深色西装，浅衫和深领带在前襟处可辨。",
   "background": "Philenews 图注将后排左首标为小提琴家瓦汉·贝德利安。政府出版物将他列入亚美尼亚裔塞浦路斯音乐人物。",
-  "caveat": "复原取后排左首的贝德利安，省略乐器。服装原色与纤维未录。",
+  "caveat": "参考合照后排左首人物的西装、浅衫和深领带。新图由独立模特示意，服装原色、织物与细部裁片未录。",
   "sources": [
     [
       "Philenews · 贝德利安乐队照片",
@@ -37,5 +37,12 @@
       "https://publications.gov.cy/assets/user/publications/ARMENIANS/EN/17/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年模特以侧坐姿展示深西装、浅色衬衫及深领带。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

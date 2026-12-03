@@ -25,7 +25,7 @@
   ],
   "short": "女子头戴垂至肩侧的深色巾，浅色胸衣外有收身短上衣，下穿带细纵纹和宽深色下缘的长裙。",
   "background": "SALT 研究档案保存印有斯法基亚女性服饰题名的明信片，同一图像也见于公开明信片档案。该照片保留全长的衣裙组合。",
-  "caveat": "照片只支持深浅与衣层轮廓。发行及拍摄年份未细定，复原的配色、面料和穿者身份未详。",
+  "caveat": "旧照提供衣层轮廓与明暗依据。发行及拍摄年份未细定，主图中的织物、原色、鞋履和具体裁片为推定。",
   "sources": [
     [
       "SALT Research · 克里特岛斯法基亚女装明信片",
@@ -36,5 +36,12 @@
       "https://commons.wikimedia.org/wiki/File:Crete_Sfakia.JPG"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特展示深色长巾、收身短衣和有细纵纹及宽深边的长裙。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

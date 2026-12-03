@@ -26,12 +26,19 @@
   "material": "雕刻石材；衣料未确认",
   "short": "下方中央的较小人物肩胸较浅，领和披层在报告所释截面可辨。",
   "background": "德国考古研究院出版目录第 4 号将墓碑分为上下两列人物，所穿衫、披形态可比。",
-  "caveat": "仅示胸肩可读结构。纪念性图像和风化不支持确定原纤维、布色和衣长。",
+  "caveat": "研究将下排中央小人物胸肩衣层释为希顿和披衣。主图由独立儿童模特示意二者搭配，风化胸像的原纤维、布色和衣长未详。",
   "sources": [
     [
       "德国考古研究院 · 北马其顿罗马雕塑目录第 4 号",
       "https://publications.dainst.org/journals/aa/article/download/1825/4823/5349#page=28"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立儿童模特试穿圆领浅内衣与斜覆肩胸的披衣，以不同站姿展示两层关系。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

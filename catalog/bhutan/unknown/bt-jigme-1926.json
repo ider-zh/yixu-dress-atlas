@@ -26,12 +26,19 @@
   "material": "纹帽、竖条长衣与胸前章饰；原纤维未详",
   "short": "浅色纹帽上见密集深折纹，条纹衣面与领部较深的斜叠开口形成对比，胸前可见两处章饰。",
   "background": "肖像标注吉格梅·旺楚克。可和馆方推测属于他的条纹丝袍参照两种证据的差别。",
-  "caveat": "照片不提供衣摆、鞋履与服装原色。章饰只按可见轮廓，具体等级和所指机构未论证。",
+  "caveat": "照片不提供衣摆、鞋履与服装原色。主图只按章饰可见轮廓示意，章饰等级和所指机构未论证。",
   "sources": [
     [
       "吉格梅·旺楚克肖像，1926 年",
       "https://commons.wikimedia.org/wiki/File:Bhutan-Jigme-Wangchuck.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成不丹成年模特试穿浅底密纹圆帽、细条交襟袍、中央垂章饰及一侧花形章饰。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

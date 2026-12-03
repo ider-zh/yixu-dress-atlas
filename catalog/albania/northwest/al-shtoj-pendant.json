@@ -25,7 +25,7 @@
   "material": "青铜",
   "short": "顶部连接点下分出多股链，末端可见四组悬件。",
   "background": "展览图录将其识别为带上垂件，馆藏编号 13449。墓葬性别为图录记录。",
-  "caveat": "图像只示现存的青铜附件。原配皮革或织物、完整腰带及具体悬挂高度未详。",
+  "caveat": "图录记载同墓出土一对复合腰垂饰，推测通过青铜珠链挂在腰带上。试穿图演示其中一件，原腰带材料、佩戴侧别、具体高度及与另一件的布局均属推定。",
   "sources": [
     [
       "First Kings of Europe 展览图录 · 第 76 项",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/al-shtoj-pendant-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "CryolophosaurusEllioti · CC BY 4.0 · 缩放、转码"
+  "caption": "CryolophosaurusEllioti · CC BY 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据展览图录说明独立构图",
+    "promptSummary": "以《First Kings of Europe》第 76 项所载的 22.5 厘米复合腰垂饰为依据，由独立模特演示四组垂件与腰间固定位置。",
+    "reason": "等待另一位审查者按图录逐图复核。"
+  }
 }

@@ -25,12 +25,19 @@
   "material": "兜帽、长披与及踝下装，原料未详",
   "short": "最左人物背向画面，戴连体兜帽，长披侧翼以斜角落于膝前后，近踝处可见下层。",
   "background": "Pernety 图版保存少见的背视服装轮廓，与同一张版画的侧视披巾互补。",
-  "caveat": "版画未给出人物身份；主图仅复原背面可见层次，材质、正面扣法与原色未确定。",
+  "caveat": "版画原人物背向画面，身份未录。主图重点演示披衣背侧的连帽叠层，开口、正面扣法、材料和颜色未确定。",
   "sources": [
     [
       "乌拉圭国家公共教育管理局 · 殖民期蒙得维的亚图版",
       "https://uruguayeduca.anep.edu.uy/sites/default/files/inline-files/Montevideo%20en%20la%20%C3%A9poca%20colonial%20y%20sus%20manifestaciones%20art%C3%ADsticas.pdf#page=6"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特从侧后角度演示连体兜帽、长披斜落侧翼和近踝下层，保留可见侧脸。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -31,7 +31,7 @@
   ],
   "short": "前排居中坐着的文蓬（Boonpong Sirivejchapan）戴细框圆眼镜。浅色短袖衬衫扣至尖领，左右胸袋均带有尖端翻盖与扣子，肩部可见襻，浅色长裤宽松。",
   "background": "照片记录一位泰国商人与战后调查北碧一带泰缅铁路的澳大利亚人员合影。澳大利亚战争纪念馆说明，文蓬在战争期间曾给战俘提供物资和帮助。",
-  "caveat": "以原图中唯一坐着的人为准。衬衫结构和衣裤的明暗可辨，面料、具体颜色及鞋履未详。画面和复原未呈现完整裤脚或鞋子。",
+  "caveat": "衬衫结构和衣裤明暗取自档案中的坐者。原照未涵盖完整裤脚及鞋履，面料、颜色及鞋履为推定。",
   "sources": [
     [
       "澳大利亚战争纪念馆 · Jack Holder Leemon，P02310.017",
@@ -40,5 +40,12 @@
   ],
   "reference": "images/th-kanchanaburi-1945-boonpong-pocket-shirt-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "澳大利亚战争纪念馆，Jack Holder Leemon 摄，P02310.017。馆方标注版权到期、属公有领域。保留原图及档案标识，转为 WebP。"
+  "caption": "澳大利亚战争纪念馆，Jack Holder Leemon 摄，P02310.017。馆方标注版权到期、属公有领域。保留原图及档案标识，转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成泰国模特以站姿试穿浅色尖领短袖衬衫、双尖盖胸袋与肩襻，搭配浅色长裤和细框圆眼镜。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

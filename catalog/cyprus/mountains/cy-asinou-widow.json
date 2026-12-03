@@ -26,7 +26,7 @@
   "material": "覆头深色长披；纤维未详",
   "short": "壁画捐赠者着可罩头的深色长披，衣量自肩持续垂落，旁有较小人物。",
   "background": "塞浦路斯理工大学数字馆藏将她解读为拉丁基督徒寡妇，讨论了与 1291 年阿卡撤离的可能联系。",
-  "caveat": "采用壁画研究区间索引。复原只隔离捐赠者，脚部、原布料和确切人物身份仍有不确定性。",
+  "caveat": "年代沿用壁画研究区间。新主图用独立模特换姿势演示从头肩垂下的深披，脚部和原布料无法确定。",
   "sources": [
     [
       "Apsida · 阿西努教堂拉丁捐赠者壁画",
@@ -37,5 +37,12 @@
       "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/panagia-asinou-church/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年模特站立，双手分开，展示主体深色头披及肩下的长垂衣层。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

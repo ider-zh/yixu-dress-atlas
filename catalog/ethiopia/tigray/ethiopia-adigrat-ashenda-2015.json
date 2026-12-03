@@ -28,7 +28,7 @@
   "material": "带花纹的布料，纤维未详",
   "short": "街头合照右前方击鼓的女孩穿有浅色袖边的花纹衣，戴细编额带与多层项饰，发辫沿中分向两侧展开。",
   "background": "Ashenda 是埃塞俄比亚北部的节庆，女孩与年轻女性是主要参与者。阿迪格拉特这个照片个案记录了结队演奏时的穿着。",
-  "caveat": "此条按照片所示的花纹、短袖边和首饰复原。原照片为黑白，原色、织物纤维与女孩的具体年龄未载。",
+  "caveat": "原照为黑白，支持浅色袖边、花纹、额带及戴在颈前的多层饰件；服饰色泽、纤维及女孩的确切年龄为推定。",
   "sources": [
     [
       "Rod Waddington · Ashenda Group, Adigrat, Ethiopia",
@@ -45,5 +45,11 @@
   ],
   "reference": "images/ethiopia-adigrat-ashenda-2015-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Rod Waddington 摄，2015 年，Wikimedia Commons，CC BY-SA 2.0。完整画幅缩小转为 WebP，复原依据右前方击鼓的穿者。"
+  "caption": "Rod Waddington 摄，2015 年，Wikimedia Commons，CC BY-SA 2.0。完整画幅缩小转为 WebP，复原依据右前方击鼓的穿者。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构青少年和独立站姿演示短袖边、细编额带、发辫及多层项饰。"
+  }
 }

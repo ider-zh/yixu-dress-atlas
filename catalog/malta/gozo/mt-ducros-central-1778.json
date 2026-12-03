@@ -25,7 +25,7 @@
   "material": "赭色裤、浅色袖与腰部衣层；纤维未详",
   "short": "中央背向人物裤腿有集褶，下脚收窄，腰部上方与浅袖相接。",
   "background": "路易·迪克罗旅行画册的一页并列数人，可比较裤装、头饰和衣量。",
-  "caveat": "复原隔离中央人物可见的胸下衣层并省略负载。画册无个人身份及布料记录。 参考图系同页画册缩放转码。",
+  "caveat": "主图取水彩中央人物可辨的腰线、裤褶、收脚和浅袖。画册没有个人身份及布料记录，前身衣层、鞋履和系法为推定。参考图系同页画册缩放转码。",
   "sources": [
     [
       "荷兰国家博物馆 · 路易·迪克罗《戈佐服饰》18A",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/mt-ducros-central-1778-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Louis Ducros／荷兰国家博物馆 · RP-T-00-494-18A · CC0 · 缩放、转码"
+  "caption": "Louis Ducros／荷兰国家博物馆 · RP-T-00-494-18A · CC0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特显示赭色集褶裤、小腿收束、贴身腰部及浅色袖层。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

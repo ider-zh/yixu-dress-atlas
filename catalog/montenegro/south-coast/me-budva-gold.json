@@ -25,7 +25,7 @@
   "material": "金",
   "short": "圆盘下悬人物形金饰，盘面可辨环绕圆心的纹样。",
   "background": "展签将这组金饰定为希腊化时期。",
-  "caveat": "条目用前 168 年作时间线归档界，馆展实际断代覆盖整个公元前 2 世纪。墓主年龄、性别与同套衣装未详。",
+  "caveat": "条目用前 168 年作时间线归档界，馆展实际断代覆盖整个公元前 2 世纪。主图近摄演示圆盘人物垂坠耳饰的一种佩戴效果；模特、佩戴尺度和衣装搭配为推定。",
   "sources": [
     [
       "图像档案 · Sailko",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/me-budva-gold-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Sailko · CC BY 3.0 · 缩放、转码"
+  "caption": "Sailko · CC BY 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特在耳垂戴细钩圆盘金耳饰，圆盘下悬有翼的人形垂坠。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

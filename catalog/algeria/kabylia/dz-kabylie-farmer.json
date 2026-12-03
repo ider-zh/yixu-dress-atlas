@@ -26,7 +26,7 @@
   ],
   "short": "白布绕额，后方有宽圆帽缘，环状区呈红蓝相间的几何块。浅色披服垂在肩上，另一侧露出深调条纹长袖。",
   "background": "Frédéric Gadmer 所摄 A61172S，阿尔贝·卡恩博物馆以《一位卡比利亚农人》为题收录。",
-  "caveat": "头部层次有遮挡，帽缘、头巾和披衣的固定方式无法精确判断。彩色复原参考玻璃片所见。",
+  "caveat": "玻璃片可辨白布、红蓝宽帽缘、浅色披衣与深色条纹袖；帽巾固定法、纤维和未拍到的下装为演示推定。",
   "sources": [
     [
       "阿尔贝·卡恩博物馆 · Un paysan kabyle，A61172S",
@@ -43,5 +43,11 @@
   ],
   "reference": "images/dz-kabylie-farmer-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Frédéric Gadmer／上塞纳省阿尔贝·卡恩博物馆，A61172S，CC BY-SA 4.0。全图等比缩放并转为 WebP。"
+  "caption": "Frédéric Gadmer／上塞纳省阿尔贝·卡恩博物馆，A61172S，CC BY-SA 4.0。全图等比缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "虚构成年模特用不同视线、手势和全身构图展示宽圆帽、白色绕额布及披衣叠穿。"
+  }
 }

@@ -26,7 +26,7 @@
   "material": "橙衣、白蕾丝头巾与浅围裙；纤维未详",
   "short": "侧向站立女童的橙衣与白头巾对比强烈，前方可见浅色围裙。",
   "background": "同场男童、女童的头饰与下装方式可以对照。",
-  "caveat": "服饰为 2012 年表演使用。照片未完整呈现下摆，参考图选取该女童局部。",
+  "caveat": "服饰为 2012 年表演使用。参考图选取女童局部，未完整呈现下摆；主图的衣裙长度、围裙完整形状和鞋履为推定。",
   "sources": [
     [
       "Seksen iki yüz kırk beş · 2012 民俗表演原照",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/cy-nicosia-girl-2012-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Seksen iki yüz kırk beş · CC0 · 原照局部裁切、转码"
+  "caption": "Seksen iki yüz kırk beş · CC0 · 原照局部裁切、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构描述独立生成写实模特",
+    "promptSummary": "儿童模特面朝镜头站立，穿橙色长袖衣、白蕾丝头巾及浅色围裙。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

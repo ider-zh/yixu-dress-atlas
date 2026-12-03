@@ -26,7 +26,7 @@
   "material": "历史影像；未核实织物纤维",
   "short": "并排人物身前较暗，与浅衣摆形成对照；局部袖口有层次。",
   "background": "Lyubomir Miletich 图像由 1919 年图志刊印。",
-  "caveat": "取前排可辨形状。照片不能确认各人年龄、具体颜色或布种。",
+  "caveat": "以照片前排可读的服饰形态为依据。颜色、纹理与未见细节属推定，照片不能确认各人年龄或具体布种。",
   "sources": [
     [
       "图像档案 · Lyubomir Miletich",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/mk-resen-women-1916-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Lyubomir Miletich · 公共领域 · 缩放、转码"
+  "caption": "Lyubomir Miletich · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构文字说明独立构图",
+    "promptSummary": "按档案可见的深色上衣、浅色方前围和分层袖口，由两位独立模特错开试穿。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

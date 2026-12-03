@@ -26,7 +26,7 @@
   ],
   "short": "深调头巾贴着额角，从下巴绕至肩部。宽衣袖上的数道浅色横条与深色底形成对比，腰前露出一道窄系布。",
   "background": "Merl LaVoy 为美国红十字会拍摄照片。原始图注称八岁女孩参演面向美国学童的影片《The Children of the Sahara》。",
-  "caveat": "原图来自影片宣传，衣服的日常用途、颜色及姓名未见记载。复原保留可见的深浅对比和袖条。",
+  "caveat": "原图来自影片宣传，未说明衣物的日常用途、颜色及姓名。演示保留深浅对比、宽袖横条和腰系布；配色、下装与鞋履为推定。",
   "sources": [
     [
       "美国国会图书馆 · Merl LaVoy，LCCN 2011648660",
@@ -39,5 +39,11 @@
   ],
   "reference": "images/dz-touggourt-child-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Merl LaVoy／美国红十字会，美国国会图书馆 LCCN 2011648660；维基共享资源标注美国公有领域。保留照片及印相卡版式后转为 WebP。"
+  "caption": "Merl LaVoy／美国红十字会，美国国会图书馆 LCCN 2011648660；维基共享资源标注美国公有领域。保留照片及印相卡版式后转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "用虚构儿童的全身站姿展示绕过下巴和肩膀的头披、浅色横条宽袖及腰前窄系布。"
+  }
 }

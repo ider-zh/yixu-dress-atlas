@@ -26,12 +26,19 @@
   "material": "中檐帽、深马甲与深裤、浅衫；纤维未详",
   "short": "图左近处背向观者的男子着浅袖、深背心与长裤，帽檐宽度适中。",
   "background": "同一拍摄条件下的光线让男女礼拜日穿着的衣量可互相比对。",
-  "caveat": "主图仅示意背面。正面扣系、鞋料及真实颜色未录。",
+  "caveat": "原照为背视。主图以独立模特斜侧回身展示帽、浅色袖和深背心；正面扣系、鞋料及真实颜色未录。",
   "sources": [
     [
       "马耳他国家档案馆戈佐分馆 · 城堡入口节日衣装",
       "https://gozoalbum.gov.mt/album/photo/men-and-women-in-local-costumes/1a9b6dba6e0e271"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特斜侧回身，展示中檐帽、深色背心、浅长袖和长裤。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

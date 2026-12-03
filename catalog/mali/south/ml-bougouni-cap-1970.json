@@ -26,12 +26,19 @@
   ],
   "short": "低圆帽贴额，帽面由浅底上的多列深色斜折纹组成，帽口有深色细边；宽领深衣下面露出浅色内层。",
   "background": "Eliot Elisofon 摄影档案将这张肖像定在 1970 年 7 月，人物归为班马纳人。",
-  "caveat": "照片只覆盖头肩，复原沿用同样范围。帽面的织法、纤维、原色和下装未详。",
+  "caveat": "档案照只覆盖头肩。头帽几何折纹和帽口可辨，织法、纤维、原色及下装未获确认。",
   "sources": [
     [
       "史密森尼 Eliot Elisofon 摄影档案 · 布古尼肖像",
       "https://africa.si.edu/archives/object/sova-eepa-1973-001-ref27097"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特的斜侧半身构图展示贴额低圆帽、浅底折纹与深色帽沿。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

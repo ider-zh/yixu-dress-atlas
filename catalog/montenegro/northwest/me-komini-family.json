@@ -26,12 +26,19 @@
   "material": "石刻；织物未详",
   "short": "成年男子半身像的外层覆盖肩头，胸前可辨衣褶。",
   "background": "墓碑从左至右见男性、女性与较小人物。",
-  "caveat": "主图仅示成人男子的胸肩装束；墓碑未保存服饰原色，具体断代以地区墓碑研究作参考。",
+  "caveat": "馆档将左侧人物释为穿披衣的成年男子。肩头和胸前褶形有据；原色、下装与具体系法未知。",
   "sources": [
     [
       "Ubi Erat Lupa · 墓碑 29965",
       "https://lupa.at/29965"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特演示外层覆盖双肩且褶线斜过胸前的关系。",
+    "reason": "已重新生成，等待独立对照史料复核。"
+  }
 }

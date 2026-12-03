@@ -27,7 +27,7 @@
   "material": "披布与串珠，具体纤维及珠材未证实",
   "short": "照相馆肖像中，七岁的阿莱马耶胡坐在斯皮迪腿上，浅色长袖内衣外斜披较深色织物，胸前可见大颗串珠项饰。",
   "background": "英国军队围攻马克达拉后，阿莱马耶胡被带往英国。同一摄影师也为他拍摄过穿英式套装的另一张照片。",
-  "caveat": "服饰依据埃塞俄比亚穿着版本，由照片判读明暗和斜披方式。实际配色与被遮住的衣片未知，复原图只演示儿童服饰。",
+  "caveat": "照片提供浅色长袖、深色斜披及大珠项饰的依据。实际配色、被遮住的衣片与下装未获确认；新图使用虚构儿童。",
   "sources": [
     [
       "圣安德鲁斯大学 · Jabez Hughes 肖像，EPM-CJH-2",
@@ -38,5 +38,12 @@
       "https://www.npg.org.uk/collections/search/portrait/mw124680/Prince-Dejatch-Alamayou-of-Abyssinia-Prince-Alemayehu-Tewodros-of-Ethiopia-Tristram-Charles-Sawyer-Speedy"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构儿童的独立站姿展示浅色长袖、深色斜披与大颗串珠。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

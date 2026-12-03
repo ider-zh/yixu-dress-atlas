@@ -27,12 +27,19 @@
   "material": "深色西装、浅衬衫和深领带，纤维未详",
   "short": "画面左侧男子穿深色翻驳领西装，浅衬衫领尖外留有深色细领带。",
   "background": "同一张照片同时记录纱丽和西式礼服在婚礼的搭配，条目选择左侧新郎。",
-  "caveat": "只复原照片可辨的西装上半身，实色、织物成分和鞋履未录。",
+  "caveat": "原照说明西装上半身的穿着。实色、纤维成分、长裤版型与鞋履为演示性推定。",
   "sources": [
     [
       "1966 年达卡沙赫巴格酒店婚礼影像 · 费尔道西·拉赫曼",
       "https://commons.wikimedia.org/wiki/File:Ferdausi_Rahman_Wedding_1966_Dhaka.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿深色翻驳领西装，展示浅色尖领衫与深色窄领带。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

@@ -26,7 +26,7 @@
   "material": "深色正式外衣、暖金纹边、浅颈布；纤维未详",
   "short": "深外衣和袖端边线有密集暖金画纹，内层偏橄榄深色，领口和袖端为浅色。",
   "background": "与安娜·玛丽亚肖像同属埃尔贝格家族样本，画面留下在正式场合使用的叠衣和袖层。",
-  "caveat": "本条采用画作可见上身及明暗，不把颜料色直接当作织物成分，也不补画画外裤型。",
+  "caveat": "以画作所见上身的明暗和服饰层次为依据。主图的金边纹饰、纤维及画外裤装和鞋履为推定。",
   "sources": [
     [
       "斯洛文尼亚国家美术馆 · NG S 6",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/si-bergant-erberg-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Fortunat Bergant／斯洛文尼亚国家美术馆 · 公共领域 · 缩放、转码"
+  "caption": "Fortunat Bergant／斯洛文尼亚国家美术馆 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立站姿呈现深色金边外衣、深橄榄内层、浅领和浅色多层袖口。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

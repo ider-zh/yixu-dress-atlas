@@ -25,12 +25,19 @@
   "material": "多色条纹织物，纤维未详",
   "short": "裙腰收束并有连续褶裥。暖红、黄、褐与绿等细竖条在长裙摆展开。",
   "background": "拉脱维亚民族志露天博物馆馆藏 BDM 30289:1 记录共和国初期以泽姆加莱为地域标识的民族服装。",
-  "caveat": "地域用于索引服饰传统，馆藏地点与地域标识同时保留。未据此推定制作者或搭配。",
+  "caveat": "地域用于索引服饰传统，馆藏地点与地域标识同时保留。主图的腰褶、配穿上衣和鞋履按展示需要演绎，制作者与原搭配未录。",
   "sources": [
     [
       "拉脱维亚民族志露天博物馆 · 纺织品馆藏",
       "https://www.lebm.gov.lv/lv/galerija/tekstiliju-krajums"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "独立模特穿收束裙腰和连续褶裥的长裙，暖红、黄褐、绿等细竖条在裙摆展开。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

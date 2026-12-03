@@ -29,7 +29,7 @@
   ],
   "short": "两人相向托举教堂模型，身着宽松长袍。画面左侧的古尔根头戴有纵槽、宽帽箍的尖顶头饰；右侧的斯姆巴特戴有斜交纹的厚实圆头巾，前臂袖缘呈纵向刻线。",
   "background": "联合国教科文组织确认两位人物为斯姆巴特与古尔根。艺术史家卡里莱将二人的不同头饰与各自王权身份相联系，并与同一对兄弟在萨纳欣教堂更早的造像相比较。",
-  "caveat": "复原取东立面两人，按原来方向站立，省略教堂模型并调整手势。头饰的织裹方式、衣袍和袖缘的结构、鞋的做法与近单色配色为推定，组织形态没有由同一场景的实物验证。",
+  "caveat": "新主图以独立模特并排、面向镜头展示两种头饰及长袍。衣料、鞋、闭合与袖缘细部没有同场实物验证。",
   "sources": [
     [
       "联合国教科文组织世界遗产中心 · 哈格帕特和萨纳欣修道院及东立面双王像",
@@ -47,5 +47,12 @@
   "evidence": true,
   "reference": "images/am-haghpat-c985-bagratid-donor-robes-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Yerevantsi 摄，哈格帕特东立面两位国王浮雕。Wikimedia Commons，CC BY-SA 4.0，完整图像缩放并转成 WebP，转码文件沿用同一许可。"
+  "caption": "Yerevantsi 摄，哈格帕特东立面两位国王浮雕。Wikimedia Commons，CC BY-SA 4.0，完整图像缩放并转成 WebP，转码文件沿用同一许可。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "两位独立模特并排示尖顶纵槽帽与斜纹圆头巾，穿宽长袍。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

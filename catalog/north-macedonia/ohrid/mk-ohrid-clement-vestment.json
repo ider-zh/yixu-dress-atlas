@@ -26,7 +26,7 @@
   "material": "颜料图像；原衣纤维未详",
   "short": "肩颈浅色礼服层与深色十字纹形成对照，图像勾勒胸前垂层。",
   "background": "壁画绘于中世纪，所描为较早的奥赫里德圣克莱门特。年代指壁画。",
-  "caveat": "主图只示胸肩可辨轮廓。礼服的实际材料、衣长及是否按原人物装束绘制无从确认。",
+  "caveat": "主图按壁画可见的浅色十字披层与胸前垂衣制作示意，原色调、织物纹样、系扣和鞋履为推定。",
   "sources": [
     [
       "Penn State Libraries · 1294/95 壁画",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/mk-ohrid-clement-vestment-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "奥赫里德佩里夫莱普托斯教堂壁画 · 公共领域 · 缩放、转码"
+  "caption": "奥赫里德佩里夫莱普托斯教堂壁画 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构资料独立生成写实模特",
+    "promptSummary": "独立模特展示浅色肩颈礼服层、深色十字纹、紫灰长袍和胸前垂层。",
+    "reason": "已替换为独立模特试穿图，待独立人工对照史料复核。"
+  }
 }

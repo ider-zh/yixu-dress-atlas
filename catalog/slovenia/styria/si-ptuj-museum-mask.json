@@ -25,7 +25,7 @@
   "material": "浅毛、深色面具与红色眼饰；具体材质未录",
   "short": "展品侧向露出伸长的暗鼻吻部，眼缘红，周边覆有浅长毛。",
   "background": "结构图像可和游行者的成套衣物对照。按有纪年的博物馆展品照归档。",
-  "caveat": "制作年份、帽顶未入镜部分及具体用料不详，主图仅呈现可见局部结构。",
+  "caveat": "原展品图仅展示面具的可见侧面，制作年份和具体用料不详。试穿图上掀面具以同时展示佩戴关系和模特脸部，固定方式及未见服装细节属推定。",
   "sources": [
     [
       "联合国教科文组织 · 库伦特逐户巡访传统",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/si-ptuj-museum-mask-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Clemens Stockner · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Clemens Stockner · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特将普图伊面具上掀试戴，展示其暗色长吻、红眼缘和浅色长毛。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

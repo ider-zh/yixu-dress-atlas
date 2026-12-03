@@ -29,7 +29,7 @@
   "evidenceType": "布面油画",
   "short": "黑色包头布与遮面巾 strude 将头脸裹住，只在眼前留一道开口；头顶和颈间分别露出红色布饰。深蓝色长袖上衣有两列圆扣，腰间系浅色打褶围裙。画面右侧，女子扶着一把木耙。",
   "background": "尤利乌斯·埃克斯纳在《穿收获服并戴遮面巾的法诺姑娘》中描绘了这套组合。瓦登海当地教育资料解释，岛上妇女下田时用 strude 遮挡飞沙和日晒。",
-  "caveat": "复原保留原作从头顶到腰际的取景、木耙和腰侧的篮子。遮面布背后的系法、衣料纤维与下身装束无从判断。",
+  "caveat": "试穿示意依据原作的遮面构造与衣层。遮面布背后的系法、衣料纤维及下身细节未能确认。",
   "sources": [
     [
       "Julius Exner · Fanøpige med høstdragt og strude，1899 年原画图版与出处",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/dk-regional-fano-strude-reference.webp",
   "caption": "尤利乌斯·埃克斯纳，1899 年，《Fanøpige med høstdragt og strude》。Wikimedia Commons 标记为公有领域（PD-Art）；此处缩小并转为 WebP，保留完整构图。",
-  "referenceKind": "证据参考图"
+  "referenceKind": "证据参考图",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特实际佩戴仅露双眼的 strude，展示头颈红布、蓝衣双排扣与浅色打褶围裙。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

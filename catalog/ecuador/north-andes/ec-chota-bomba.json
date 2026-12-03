@@ -25,7 +25,7 @@
   "material": "红色褶边上装、白底红缘裙；布料未详",
   "short": "红衣的翻折荷叶边在肩上打开，白裙在坐姿中铺展，缘部显红。",
   "background": "乔塔河谷的 Bomba 舞在照片中使用不同颜色组合；本条只记录所选舞者。",
-  "caveat": "人物年龄没有由档案确认。主图采服饰色形，具体织物与演出团体未录。",
+  "caveat": "人物年龄、具体织物和演出团体没有由档案确认。主图用成年模特示范照片可见的服饰色形与穿着关系。",
   "sources": [
     [
       "图像档案 · TupakAmaruIshkay",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/ec-chota-bomba-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "TupakAmaruIshkay · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "TupakAmaruIshkay · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特站立演示肩部红荷叶边与红缘白裙。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

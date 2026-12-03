@@ -27,7 +27,7 @@
   "material": "画中红褐衣料与浅色饰边，原纤维未详",
   "short": "人物上身保留暗红褐面料。肩胸可见不同明暗的宽窄边缘，中央有较浅的饰片。",
   "background": "公有领域图版将壁画断为约 1235 年。塞尔维亚政府的壁画展览也介绍了米莱舍瓦修道院。",
-  "caveat": "按画面残存的上身复原。磨损处、织物实色、衣摆和背面未确认。",
+  "caveat": "试穿示意依据画面残存的上身衣层。磨损处、织物实色、衣摆、饰片细节和背面未确认。",
   "sources": [
     [
       "米莱舍瓦修道院壁画 · 弗拉迪斯拉夫",
@@ -44,5 +44,12 @@
   ],
   "reference": "images/rs-mileseva-vladislav-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "米莱舍瓦壁画，约 1235 年。The Yorck Project 单幅复制件，馆藏图版标为公有领域，缩放转 WebP。"
+  "caption": "米莱舍瓦壁画，约 1235 年。The Yorck Project 单幅复制件，馆藏图版标为公有领域，缩放转 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特展示红褐披衣、肩胸宽窄饰边和中央浅色饰片。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

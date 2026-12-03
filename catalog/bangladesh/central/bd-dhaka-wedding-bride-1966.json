@@ -27,12 +27,19 @@
   "material": "带光泽的浅色纱丽，纤维未详",
   "short": "画面右侧女子的浅色织物斜过胸前，从肩侧及臂旁垂落；上衣与纱丽保持相近灰阶。",
   "background": "照片为费尔道西·拉赫曼及丈夫的婚礼双人照。条目取右侧新娘服饰。",
-  "caveat": "只据灰阶复原衣料的折线和光泽。纤维、实色、饰物材质与完整下装细节未录。",
+  "caveat": "黑白照片可辨衣料折线与光泽，纤维、实色、饰物材质及完整下装细节未详。主图的衣色与材质为推定。",
   "sources": [
     [
       "1966 年达卡沙赫巴格酒店婚礼影像 · 费尔道西·拉赫曼",
       "https://commons.wikimedia.org/wiki/File:Ferdausi_Rahman_Wedding_1966_Dhaka.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成孟加拉成年模特试穿浅色短袖衫及斜跨胸前、沿肩臂下垂的同色纱丽。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

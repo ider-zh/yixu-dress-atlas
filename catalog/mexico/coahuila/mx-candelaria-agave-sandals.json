@@ -42,5 +42,12 @@
   ],
   "reference": null,
   "caption": null,
-  "material": "细叶龙舌兰纤维（Agave lechuguilla）"
+  "material": "细叶龙舌兰纤维（Agave lechuguilla）",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特全身试穿植物纤维编织凉鞋，展示低平细编鞋底和穿过足面的窄绳。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

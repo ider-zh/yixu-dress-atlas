@@ -26,12 +26,19 @@
   ],
   "short": "照片最左侧女子将大幅深调披布从头顶绕过双肩，手处聚出垂褶，披布延到脚踝附近；头口边缘有一线浅色。",
   "background": "史密森尼 Eliot Elisofon 档案 EEPA ML-20-05 保存了包括多位穿披布妇女的卡伊照片。明信片使用当时法文分类称谓。",
-  "caveat": "复原单取最左边一名成年女子。原图经单色印刷，披布颜色、内穿层数和个人姓名均未详。",
+  "caveat": "照片最左侧人物提供罩头披布的形态依据；单色印刷无法确认配色、内穿层数和个人姓名。",
   "sources": [
     [
       "史密森尼 Eliot Elisofon 摄影档案 · 卡伊女性，EEPA ML-20-05",
       "https://collections.si.edu/search/detail/ead_component:sova-eepa-1985-014-ref6025"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特的斜身迈步姿态展示及踝罩头披布及脸口浅边。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

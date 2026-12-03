@@ -33,5 +33,12 @@
       "https://gams.uni-graz.at/o:vase.2016"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以档案描述所见的覆头宽幅罩衣、肩部及前缘垂布为据，由独立模特试穿。颜色、纤维、未见的里衣和鞋履属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

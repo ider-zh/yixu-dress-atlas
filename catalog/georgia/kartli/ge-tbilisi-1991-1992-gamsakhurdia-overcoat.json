@@ -28,7 +28,7 @@
   ],
   "short": "复原选取照片左侧门内的时任总统兹维亚德·加姆萨胡尔季阿。深色外套翻领下露出浅色细条纹衬衫与领带，深色内层在胸前形成 V 形。",
   "background": "独立第一年的年末，第比利斯议会大楼遭到围困。照片记录加姆萨胡尔季阿在这段时期走进掩体时的正式着装。",
-  "caveat": "同框人物遮挡了外套下部，复原只表现上身。衣领以下的层次可辨，内层是否为针织物及具体颜色属推定。",
+  "caveat": "原照在外套下部有遮挡。主图换用独立模特演示翻领、细条衬衫、领带及 V 形内层。内层织法和具体颜色为推定。",
   "sources": [
     [
       "AlexandreAssatiani ·《掩体中的加姆萨胡尔季阿》",
@@ -39,5 +39,12 @@
       "https://zviadgamsakhurdia.com/Politics/dissent-and-politics.html"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年模特穿大翻领外套、浅细条衬衫、领带和 V 形内层，以新的坐姿演示。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

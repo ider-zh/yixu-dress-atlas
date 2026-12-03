@@ -26,12 +26,19 @@
   "material": "浅高领褶衫、深长裙；纤维未详",
   "short": "从左数第二位女子的浅褶衣颈部较高，腰以下颜色加深。",
   "background": "同场影像保存了同一乡村劳动环境里的不同穿着。",
-  "caveat": "复原只选左侧成人。照片影调无法用于核定原色。",
+  "caveat": "原照可辨高颈浅褶衣及腰下深层。主图的原色、织物、背面和鞋履为推定。",
   "sources": [
     [
       "戈佐历史照片档案 · 舍拉采樱桃",
       "https://gozoalbum.gov.mt/album/photo/cherry-picking-in-xaghra/91a11545618e2f7"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特展示浅色颈高褶衣与腰下深色长裙的明暗分层。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

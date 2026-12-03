@@ -26,7 +26,7 @@
   "material": "琥珀",
   "short": "墓中下颌附近有琥珀环。另有至少 110 件琥珀坠从骨盆上方集中延至膝部。",
   "background": "Lars Larsson 将北侧个体初步判定为约 35 至 40 岁的女性，图 7 记录 316 号墓所见的琥珀器。",
-  "caveat": "图示依考古绘图呈现坠饰形态，颜色和表面质感为示意。坠饰的固定方式、衣料及平日穿法未知，墓中排列不能直接视为日常搭配。",
+  "caveat": "图示采用墓葬图版中的琥珀环与穿孔坠形，以少量饰片示范可行的固定方法。实际数量、佩戴位置、固定方式及衣料为演示选择，墓中排列不能直接视为日常搭配。",
   "sources": [
     [
       "Archaeologia Baltica · 316–317 号双人墓，图 7",
@@ -37,5 +37,12 @@
       "https://e-journals.ku.lt/journal/AB/article/1092/file/pdf#page=10"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "独立成人模特佩戴带分节外观的琥珀环和少量以细绳固定的穿孔圆坠。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

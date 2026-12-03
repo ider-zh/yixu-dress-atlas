@@ -27,7 +27,7 @@
   "material": "深色冈内拉罩头披、眼镜；纤维未详",
   "short": "画面中央戴眼镜的长者被深蓝黑色冈内拉头披包裹，披面覆肩伸至胸前。",
   "background": "戈佐档案将琴莎·韦拉列为较晚仍采用这一服饰的当地穿者，可与城堡早期群像对照。",
-  "caveat": "主图取可见的头部至上身。精确实龄、织物结构和下装被遮挡的部分未录。",
+  "caveat": "依据原照的深蓝黑冈内拉及覆肩轮廓。主图由独立模特展示，头披支撑、布料及内搭为推定。",
   "sources": [
     [
       "戈佐历史照片档案 · Patrick Fenech 摄，Ċensa Vella 在伊托克市场",
@@ -38,5 +38,12 @@
       "https://nag.gov.mt/wp-content/uploads/2024/03/Historic-Photos-Catalogue.pdf#page=228"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立长者模特展示深蓝黑冈内拉头披从上方拱护、向肩胸垂落的轮廓。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

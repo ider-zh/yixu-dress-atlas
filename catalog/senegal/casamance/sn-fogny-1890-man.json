@@ -26,7 +26,7 @@
   ],
   "short": "男子佩窄头带，深调织物搭过一侧肩头；腰围叠成数层，较浅的一幅布垂至膝上，踝部可见细带。",
   "background": "法国国家图书馆保存 Georges Warenhorst 的卡萨芒斯影像，现存档案为 Molteni 制作的玻璃复制片。同批照片另有福尼乔拉女子的头肩像。",
-  "caveat": "深浅仅据单色图。复原显示围裹外形，腰间的固定方式和织物纤维未详。",
+  "caveat": "档案图是单色，支持单肩斜披、腰间多层围布与踝带。色泽、固定方式、搭配与织物纤维未获确认。",
   "sources": [
     [
       "法国国家图书馆 Gallica · 福尼乔拉男子",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/sn-fogny-1890-man-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Georges Warenhorst 1890 年原摄，Molteni 制玻璃复制片，档案图 26。维基共享资源标注公有领域，保留档案图框并转为 WebP。"
+  "caption": "Georges Warenhorst 1890 年原摄，Molteni 制玻璃复制片，档案图 26。维基共享资源标注公有领域，保留档案图框并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特的斜向迈步立姿展示单肩披布、褶叠围布、浅色垂幅及踝带。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

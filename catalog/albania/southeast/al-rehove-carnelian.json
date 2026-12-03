@@ -25,12 +25,19 @@
   "material": "红玉髓",
   "short": "展览图录拍摄十七颗近圆或不规则圆珠，橙红色深浅相间，可辨珠孔。",
   "background": "图录将这类珠子与女性墓葬相连，原出土组合共一百零三颗。展示只取其中十七颗。",
-  "caveat": "主图呈现展陈中见到的珠数和形态。整套排列、系绳与穿戴位置未证实。",
+  "caveat": "图录所示十七颗珠子出自原有一百零三颗珠的项链。试穿图以图录所示珠子演示颈部佩戴，原珠序、系绳、整套排列和垂落高度未证实。",
   "sources": [
     [
       "First Kings of Europe 展览图录 · 第 57 项",
       "https://escholarship.org/content/qt6kb7v336/qt6kb7v336_noSplash_a6075343e04f67f5a19cd0eb653aa691.pdf#page=104"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据展览图录说明独立构图",
+    "promptSummary": "以《First Kings of Europe》第 57 项所载的红玉髓珠和项链用途为依据，由独立模特演示图录所示珠子的颜色、尺度与颈部佩戴。",
+    "reason": "等待另一位审查者按图录逐图复核。"
+  }
 }

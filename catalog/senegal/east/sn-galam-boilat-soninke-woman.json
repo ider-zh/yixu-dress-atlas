@@ -26,7 +26,7 @@
   ],
   "short": "长蓝裙外罩一幅深蓝细条大披巾，布幅自头顶隆起后垂向肩背和一侧前臂；脸侧垂下金色串饰，脚穿低底凉鞋。",
   "background": "塞内加尔作者 David Boilat 的《Esquisses sénégalaises》彩图集第 22 版把人物称为 Sarakollé，是该时期对索宁克人的外名。",
-  "caveat": "复原依照图版保留侧身、蓝调和披巾轮廓。图版着色无法确认染材、布料纤维和饰件金属。",
+  "caveat": "图版所见的深蓝长衣、带细条的罩头披巾及脸侧串饰为复原依据。染材、纤维、系法与饰件金属仍不确定。",
   "sources": [
     [
       "史密森尼图书馆 · David Boilat《Esquisses sénégalaises》",
@@ -47,5 +47,11 @@
   ],
   "reference": "images/sn-galam-boilat-soninke-woman-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "David Boilat 1853 年出版的第 22 幅图版，维基共享资源标注公有领域，整幅转为 WebP。"
+  "caption": "David Boilat 1853 年出版的第 22 幅图版，维基共享资源标注公有领域，整幅转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "用虚构成年模特的独立站姿展示深蓝长裙、细条罩头披巾和脸侧串饰。"
+  }
 }

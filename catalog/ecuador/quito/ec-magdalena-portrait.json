@@ -26,12 +26,19 @@
   "material": "垂头布、胸前系披、浅内衣与细颈串；纤维未详",
   "short": "头顶可见卷起的布，侧边布幅下垂。外层在胸前束合，颈侧露出多列细串。",
   "background": "照片与同一摄影师的拉塔昆加男子记录估于相近年代，可以区分各自的胸肩包覆。",
-  "caveat": "主图限肖像所见的头肩与上身。棕灰层次随照片处理，原衣染料与纤维未录。",
+  "caveat": "仅据肖像复原头肩与上身层次。原衣染料与纤维未录，图中采用近似色和中性搭配。",
   "sources": [
     [
       "厄瓜多尔国家文化遗产研究所 · INPC 5204",
       "https://fotografia.patrimoniocultural.gob.ec/web/es/galeria/element/5204"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示帽顶卷布、侧垂布幅、胸前束合肩层及颈侧细串。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

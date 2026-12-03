@@ -25,12 +25,19 @@
   "material": "原证据为黏土；真实裙料未详",
   "short": "小立像裙段有密排纵纹，轮廓近直筒，腰际略收束。",
   "background": "展览目录用「祭司或女祭司」作为暂定题名，另明确描述为穿裙立像，馆藏编号 9529。",
-  "caveat": "复原只示意可辨裙段，身份或性别未定，褶纹的具体制作方法未录。",
+  "caveat": "试穿示意只依据雕像可辨的裙段。人物身份与性别、上衣、颜色、纤维和褶纹制作方法未录。",
   "sources": [
     [
       "纽约大学古代世界研究所 · 塔尔欣穿裙立像",
       "https://isaw.nyu.edu/exhibitions/malta/highlight-2"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿近直筒裙，展示收束腰际与顶部呈弧形的连续纵纹。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

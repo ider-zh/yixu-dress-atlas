@@ -25,12 +25,19 @@
   "material": "织物、缝线，纤维未详",
   "short": "赭红布面上浅侧线形成回折和分叉，边沿保留不规则形状。",
   "background": "馆藏 19/8415 为女子上衣上的一片莫拉，1938 年从 William W. Andrew 手中购入。",
-  "caveat": "1938 年只用于收藏节点索引，作品制作年及采集者归属未完全确认。原图比例尺未收入复原。",
+  "caveat": "1938 年只用于收藏节点索引，制作年及采集者归属未完全确认。拼片在衣身的位置和其余搭配为演示性推定。",
   "sources": [
     [
       "史密森尼美国印第安人国家博物馆 · 纳尔加纳莫拉 19/8415",
       "https://americanindian.si.edu/collections-search/object/NMAI_211927"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿带纳尔加纳莫拉拼片的示范上衣，复现赭红布面上的回折与分叉结构。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

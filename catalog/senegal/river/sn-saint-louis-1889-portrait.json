@@ -25,7 +25,7 @@
   ],
   "short": "坐者头发紧贴编束，颈部戴窄饰。双肩覆细条纹布，浅布横叠在腿前，下方长裙有密排斜格纹。",
   "background": "1889 年《Le Tour du monde》刊载《Le Sénégal》。纽约公共图书馆收录这张圣路易女性的单色插图。",
-  "caveat": "史料只称年轻女子，实际年龄未知。复原保留坐姿和纹样分布，织物色泽、褶边与纤维为推定。",
+  "caveat": "史料只称年轻女子，实际年龄未知。演示依据刊图保留细条披布、浅布与斜格裙纹；配色、布料和站立时的垂褶为推定。",
   "sources": [
     [
       "纽约公共图书馆 · Jeune fille wolof de Saint-Louis",
@@ -38,5 +38,11 @@
   ],
   "reference": "images/sn-saint-louis-1889-portrait-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "1889 年刊印图版，维基共享资源公有领域扫描，整幅转为 WebP。"
+  "caption": "1889 年刊印图版，维基共享资源公有领域扫描，整幅转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "用虚构成年模特的独立站姿展示细条披布、浅色前幅和细密斜格长裙。"
+  }
 }

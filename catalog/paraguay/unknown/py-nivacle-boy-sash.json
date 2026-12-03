@@ -26,12 +26,19 @@
   "material": "编织羊毛，约 7 × 214 厘米",
   "short": "细窄长带的纵向有浅条，带端伸出明显的长穗。",
   "background": "藏品标题记录使用者为男童，构成有年龄信息的实物样本。",
-  "caveat": "只示意腰带整件形态，绕腰圈数及系法未录。1929 年为购入，制作年份未定。",
+  "caveat": "1929 年为购入，制作年份未定。腰带的绕腰圈数及系法未录，搭配及系法为演示性推定。",
   "sources": [
     [
       "史密森尼国家美洲印第安人博物馆 · 16/6162",
       "https://americanindian.si.edu/collections-search/object/NMAI_178079"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成模特演示佩戴浅色纵线的细长尼瓦克莱腰带，展示垂下的多股长穗。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -25,12 +25,19 @@
   "material": "金、浅深两色的半宝石浮雕",
   "short": "椭圆镶件有女性头像浮雕，外沿为金编边；背后有 S 形金丝。",
   "background": "论文将这类耳饰与 1009 号火葬墓伴随的女性服饰附件联系。火葬遗骸不足以估计年龄。",
-  "caveat": "主图仅示两件耳饰。另有琥珀坠件属于不同附件，不能用来补全整套衣服。",
+  "caveat": "主图以独立模特示意佩戴图 7 的椭圆浮雕耳饰，耳饰尺寸及领口是推定。另见琥珀坠件属于不同附件。",
   "sources": [
     [
       "Dimitar Nikolovski · 斯托比墓地晚 2 世纪女性饰件",
       "https://www.academia.edu/97795314/Roman_Jewelry_in_Funerary_Context_Female_Adornment_in_Late_2nd_Century_Stobi"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特试戴浅色椭圆头像浮雕耳饰，展示金编边与细金丝。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

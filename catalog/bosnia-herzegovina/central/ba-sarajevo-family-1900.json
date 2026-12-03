@@ -41,5 +41,12 @@
   ],
   "reference": "images/ba-sarajevo-family-1900-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Anton Schädler／档案合成文件 · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Anton Schädler／档案合成文件 · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由不同人物和站姿展示档案左幅成人的硬领、扣衣及婴儿裹衣。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

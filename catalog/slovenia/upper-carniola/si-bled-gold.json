@@ -25,12 +25,19 @@
   "material": "金质薄片",
   "short": "两片略弯，边缘分布小孔，片面有成排冲点和浅纹。",
   "background": "馆方认为可能缀在织物上，头部装饰是可能用法之一。",
-  "caveat": "主图仅呈现现存薄片。孔边支持可能的缀缝，但不能判定整件原服装位置。",
+  "caveat": "孔边支持缝缀，馆方将头饰列为可能用途之一。主图的衬布、两薄片的相对位置及具体缝法均属推定。",
   "sources": [
     [
       "斯洛文尼亚国家博物馆 · 两件金饰片",
       "https://www.nms.si/en/collections/highlights/417-Two-appliques"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立模特在织物头带上佩戴两件略弯的薄金饰片，保留孔边和成排冲点。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

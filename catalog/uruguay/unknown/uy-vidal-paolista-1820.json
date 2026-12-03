@@ -39,5 +39,12 @@
   ],
   "reference": "images/uy-vidal-paolista-1820-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Emeric Essex Vidal 画，1820 年版，公有领域。参考图保留原图，缩放转 WebP。"
+  "caption": "Emeric Essex Vidal 画，1820 年版，公有领域。参考图保留原图，缩放转 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特站立试穿青色衣裤与红领袖缘，展示绕腰的浅粉织幅和浅褶下层。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

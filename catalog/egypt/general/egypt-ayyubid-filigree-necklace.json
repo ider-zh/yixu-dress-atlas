@@ -25,7 +25,7 @@
   "evidenceType": "馆藏首饰实物",
   "short": "两道金链串接椭圆形金丝饰件，部分饰件下垂小花与珍珠。中央倒月形坠下悬红玉髓圆饰，两侧另有小坠。",
   "background": "开罗伊斯兰艺术博物馆根据缠枝纹的风格及坠饰上的铭文，将 13749 号项链归入阿尤布时期。",
-  "caveat": "馆方推测佩戴者可能是王室女性，身份与原配衣装未证实。图中只示意项链的佩戴尺度，坠饰数量、排列和服装为复原近似。",
+  "caveat": "馆方推测佩戴者可能是王室女性。演示显示金丝、花饰和红玉髓主坠的佩戴关系，实际衣物和小坠排列未获证实。",
   "sources": [
     [
       "开罗伊斯兰艺术博物馆 · 13749",
@@ -36,5 +36,11 @@
       "https://icom.museum/en/object/gold-necklace-ayyubid-dynasty-ah-549-628-ad-1171-1250-24-cm/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "用虚构成年模特演示两道金链、椭圆金丝饰件、花形小坠与带红玉髓的倒月形主坠。"
+  }
 }

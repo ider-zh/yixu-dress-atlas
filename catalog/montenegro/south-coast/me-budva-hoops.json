@@ -25,7 +25,7 @@
   "material": "金",
   "short": "环身由粗渐细，较粗一端收成小兽首，另一端接近开口。",
   "background": "展签将这组金饰定为希腊化时期。",
-  "caveat": "条目用前 168 年作时间线归档界，馆展实际断代覆盖整个公元前 2 世纪。墓主年龄、性别与同套衣装未详。",
+  "caveat": "条目用前 168 年作时间线归档界，馆展实际断代覆盖整个公元前 2 世纪。主图将小金环作为耳饰佩戴是一种示意，尺寸、佩戴位置、墓主及成套衣装未能据图确认。",
   "sources": [
     [
       "图像档案 · Sailko",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/me-budva-hoops-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Sailko · CC BY 3.0 · 缩放、转码"
+  "caption": "Sailko · CC BY 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特示意将有兽首与不等粗细的开口金环佩在耳垂。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

@@ -25,12 +25,19 @@
   "material": "鎏金青铜",
   "short": "顶部带圆环，近球形的表面有成组棕榈叶饰。展览图录著录尺寸为 2.7 × 2.5 厘米。",
   "background": "大摩拉维亚展览图录将 346 号实物列于带浮雕底纹的精英衣饰，照片编为第 302 件。",
-  "caveat": "只复现馆藏外观。材质据目录，原来与何种衣片相配、缝在何处未详。",
+  "caveat": "材质及大小参考展览图录。原来所配衣料和缝缀位置未详，图中固定方法为推定。",
   "sources": [
     [
       "捷克科学院考古研究所 · 大摩拉维亚展览图录，第 302 件",
       "https://www.arub.cz/wp-content/uploads/Great_Moravia_and_the_Beginnings_of_Christianity_kompr.pdf#page=427"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试戴带顶部穿环和棕榈叶纹的鎏金铜球形扣，展示实际佩戴比例。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

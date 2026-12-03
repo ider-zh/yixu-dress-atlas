@@ -26,7 +26,7 @@
   "material": "布质与色泽依现代展照，纤维未确认",
   "short": "白衫与外层形成明暗对照，前部有竖向片层及可见系结。",
   "background": "民族志陈列将衣装关联到特雷比涅舒马地区和 1918 年。",
-  "caveat": "参考图拍摄于 2023 年；主图限于展照正面可见的布层和色泽。",
+  "caveat": "参考图拍摄于 2023 年。主图依据展照正面可见的布层和色泽，系结方式、纹样细节与鞋履属推定。",
   "sources": [
     [
       "图像档案 · BoMaric",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ba-trebinje-1918-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "BoMaric · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "BoMaric · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构文字说明独立构图",
+    "promptSummary": "以展照所见浅蕾丝披巾、白衫、深色描边外层及窄竖幅为依据，独立生成全身试穿。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

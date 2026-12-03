@@ -26,7 +26,7 @@
   ],
   "short": "高叠头巾为浅色，宽幅花纹织物从前胸穿过，在人物左侧垂落，内穿深色长袖上衣。",
   "background": "达尼埃尔·戴维德·费特在苏门答腊考察期间拍摄这张老年女子肖像。",
-  "caveat": "复原限于原照所及的上半身。黑白照片支持明暗和纹样布局，织物、染色与腰部以下未详。",
+  "caveat": "黑白照片支持头巾和披布的明暗布局，织物、染色及腰部以下服饰为推定。",
   "sources": [
     [
       "热带博物馆档案与参考图 TM 60002692",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/id-alahan-panjang-older-woman-wrap-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "达尼埃尔·戴维德·费特摄，热带博物馆 TM 60002692，CC BY-SA 3.0。原图缩放并转为 WebP。"
+  "caption": "达尼埃尔·戴维德·费特摄，热带博物馆 TM 60002692，CC BY-SA 3.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成米南加保长者试穿浅色高叠头巾、深色长袖衣和斜过胸前的宽幅纹样披布。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

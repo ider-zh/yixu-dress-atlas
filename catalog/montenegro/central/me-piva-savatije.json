@@ -26,12 +26,19 @@
   "material": "壁画颜料；实际纤维未详",
   "short": "深色头覆贴住头顶，肩披宽缘与内袍相叠，袖边可见。",
   "background": "壁画研究将人物释为修士赞助人，传统称谓与具体身份存在争议。",
-  "caveat": "主图示画面尚可辨认的上半身衣装；褪色会影响对配色的判断。",
+  "caveat": "褪色壁画支持贴头覆层、宽缘外披与其下深色衣层。面料、染色、下装和具体穿法为演示推定。",
   "sources": [
     [
       "Miljana M. Matić · 皮瓦修道院赞助人像，图 3",
       "https://www.academia.edu/figures/12825584/figure-3-ktetor-composition-piva-monastery-photo-dragan"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特展示贴头深色覆层，宽缘外披及可见的深色袍袖。",
+    "reason": "已重新生成，等待独立对照史料复核。"
+  }
 }

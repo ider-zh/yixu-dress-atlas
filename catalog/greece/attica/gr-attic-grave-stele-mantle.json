@@ -25,7 +25,7 @@
   ],
   "short": "碑面右方较高的女性抬着肩披的一端，长衣沿腰腿垂下，胸与下摆的叠层形成多道斜褶和直褶。",
   "background": "大都会艺术博物馆指出，墓碑中右侧青年女性的肩披手势可与古希腊新娘图像比较。",
-  "caveat": "图只取右侧较高者，依石刻示意夹层和布量。材质、配色、肩披固定位置和人物真实身份未详。",
+  "caveat": "试穿示意参考石刻右侧较高者的衣层和布量。颜色、纤维、肩披的系固方式与人物真实身份未详。",
   "sources": [
     [
       "大都会艺术博物馆 · 青年女性与侍者墓碑 36.11.1",
@@ -34,5 +34,12 @@
   ],
   "reference": "images/gr-attic-grave-stele-mantle-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "青年女性与侍者墓碑 36.11.1，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+  "caption": "青年女性与侍者墓碑 36.11.1，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特展示肩头披布、由胸腰交错的斜褶和垂至地面的带直褶长衣。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

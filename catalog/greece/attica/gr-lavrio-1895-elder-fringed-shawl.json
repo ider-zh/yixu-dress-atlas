@@ -26,7 +26,7 @@
   ],
   "short": "照片右侧坐姿长者的披巾由头顶罩到肩前，宽条交错成大格，末端成束垂须。下方为深色长裙。",
   "background": "希腊文学与历史档案把这张照相馆照片编为披巾老妇与一名青年，摄影者登记为阿波斯托洛斯·比利奥斯。",
-  "caveat": "图只复原坐姿长者的衣装。单色照片上的原有布色、具体材质、后部披法均有推定。",
+  "caveat": "单色照片支持大格交叠与成束流苏。主图由独立模特站立展示，原色、织物、背披和鞋履均为推定。",
   "sources": [
     [
       "希腊文学与历史档案 ELIA／MIET · 拉夫里奥两人肖像 22_431207",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/gr-lavrio-1895-elder-fringed-shawl-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Apostolos Bilios 摄，希腊文学与历史档案 ELIA／MIET 22_431207，CC BY 4.0。原图缩放并转为 WebP。"
+  "caption": "Apostolos Bilios 摄，希腊文学与历史档案 ELIA／MIET 22_431207，CC BY 4.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立长者模特站立展示从头顶到肩胸的大格披巾、成束流苏及深长裙。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

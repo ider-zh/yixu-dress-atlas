@@ -26,7 +26,7 @@
   "material": "浅色宽袖衫、深色外层及垂布；纤维未详",
   "short": "左侧门边站者宽袖明亮，外层有较深对比，长垂布覆盖身前一侧。",
   "background": "同一历史照片中衣层可与坐姿人物对读。这里选取站者，避免把同一家庭群像误作独立来源。",
-  "caveat": "底片为灰阶，明暗无法反推出真实颜色。人物与衣层部分重叠。参考照片缩放并转为 WebP。",
+  "caveat": "底片记录相对明暗，原色和部分交叠衣层不可确定。主图独立演示明亮宽袖、深外层与身前一侧垂布；衣料与下摆为推定。",
   "sources": [
     [
       "Wellcome Collection · 莱夫卡家庭照",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/cy-lefka-family-1878-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "John Thomson／Wellcome Collection · L0056851 · CC BY 4.0 · 缩放、转码"
+  "caption": "John Thomson／Wellcome Collection · L0056851 · CC BY 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特松开双手展示亮宽袖、深外衣和一侧前垂布。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

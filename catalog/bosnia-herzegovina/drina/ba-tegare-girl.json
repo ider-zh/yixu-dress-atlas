@@ -26,12 +26,19 @@
   "material": "石刻；纤维未详",
   "short": "上层刻出成年女子与女孩同着长袖衣，肩部留有披层。",
   "background": "Lozić 目录第 178 号，波黑国家博物馆编号 266。只取上排女性之间可辨的女童。",
-  "caveat": "主图用素色衣模呈可见的长袖与肩披。纤维、颜色与完整下摆未详。",
+  "caveat": "墓碑浮雕只支持长袖衣和肩披。试穿图的颜色、纤维、披法细节、完整下摆和鞋履为推定。",
   "sources": [
     [
       "Edisa Lozić · 罗马达尔马提亚内陆墓碑 178 号",
       "https://omp.zrc-sazu.si/zalozba/catalog/download/1950/8063/1433?inline=1#page=189"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据原刊结构说明独立构图",
+    "promptSummary": "依据 Lozić 图录第 178 号墓碑第 189 页，独立合成模特试穿长袖衣和肩披。",
+    "reason": "等待另一位审查者按原刊图文逐图复核。"
+  }
 }

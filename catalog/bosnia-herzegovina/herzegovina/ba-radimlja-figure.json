@@ -46,5 +46,12 @@
   ],
   "reference": "images/ba-radimlja-figure-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Prof saxx · CC BY 4.0 · 缩放、转码"
+  "caption": "Prof saxx · CC BY 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以墓碑刻线所示的躯干与腰部横向分区为据，由独立模特试穿素色宽带衣形。腰带、衣色和看不清的衣物细节均属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

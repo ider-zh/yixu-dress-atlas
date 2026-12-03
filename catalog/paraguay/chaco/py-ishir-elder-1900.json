@@ -27,7 +27,7 @@
   "material": "浅色裹腰布；纤维未详",
   "short": "侧姿男子腰间的浅布折叠多层，形成横向叠带与纵褶。",
   "background": "博贾尼的照片保存围裹外形，标题识作年长男子。时间采用该张照片的馆藏转录范围。",
-  "caveat": "年龄依档案题识和外观。主图只示可见腰部衣物，原染色、纤维与完整系法未录。",
+  "caveat": "年龄依档案题识和外观。原染色、纤维与完整系法未录。试穿图着重展示可见腰布结构，素色上衣为演示搭配。",
   "sources": [
     [
       "Guido Boggiani · 五月十四日港照片转录",
@@ -38,5 +38,12 @@
       "https://sova.si.edu/record/naa.photolot.8"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成伊希尔成年模特演示浅色长布的围腰穿着，展示腰部横向多层布带与斜纵褶纹。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

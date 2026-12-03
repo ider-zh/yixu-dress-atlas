@@ -36,5 +36,12 @@
       "https://ich.unesco.org/en/01324?call=slideshow&id=01992&include=slideshow_inc.php&mode=scroll&width=620"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成巴拉圭成年模特试穿黑白细纵条纹斗篷，呈现领口织边、外围对比织带及成排流苏的穿着关系。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

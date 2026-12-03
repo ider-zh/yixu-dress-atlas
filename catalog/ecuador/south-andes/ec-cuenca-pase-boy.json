@@ -26,7 +26,7 @@
   "material": "浅檐帽、红帽带、浅蓝衫与深蓝装饰层；材质未详",
   "short": "浅帽用红带绕冠，胸前蓝衣层有可见纹面，腿部还有深浅叠穿。",
   "background": "照片后来数字化。儿童穿着与具体节庆有关，图注给出实际事件年代。",
-  "caveat": "主图保留节庆衣服和坐姿。纤维与腿部完整细节没有确定。",
+  "caveat": "根据活动照片所见衣着做站姿演示。纤维与腿部完整细节没有确定，未见部分按演示需要推定。",
   "sources": [
     [
       "图像档案 · Maurizio Costanzo",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ec-cuenca-pase-boy-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Maurizio Costanzo · CC BY 2.0 · 缩放、转码"
+  "caption": "Maurizio Costanzo · CC BY 2.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特站立试穿节庆衣着，展示红带浅帽、浅蓝内衣和带花纹的蓝紫外层。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -25,12 +25,23 @@
   "material": "铜合金",
   "short": "别针主体为鸟形，头、喙、背和尾构成侧面轮廓。",
   "background": "出自教堂前身的巴西利卡附近发掘的 5 号墓。原断代跨越晚期古代和中世纪早期。",
-  "caveat": "主图只示饰件轮廓。配套衣料、使用者性别和年龄未确认。",
+  "caveat": "正视图支持鸽形轮廓，原件尺寸、背面针座和配穿衣料未录。主图按外形制作复制品，以馆藏同时期鸟形别针的约三厘米尺度作示意，使用现代可拆背扣固定在披布上。",
   "sources": [
     [
       "Guštin 等 · 旧巴尔大教堂遗址发掘图版",
       "https://www.academia.edu/figures/1930508/figure-13-slika-fibula-from-centuries-fibula-vijeka"
+    ],
+    [
+      "大都会艺术博物馆 · 同时期鸟形别针 17.191.41，约三厘米尺度比较",
+      "https://www.metmuseum.org/art/collection/search/465088"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照发掘图版正面制作鸽形复制品的独立模特现代试戴示意",
+    "promptSummary": "独立模特在交叠披布的肩头佩戴约三厘米宽的鸽形别针复制品，以现代可拆背扣固定。正面露出弯颈、分尾和体下圆孔。",
+    "reason": "已用独立模特现代试戴图替换未佩戴的器物主图，待独立人工复核。"
+  }
 }

@@ -26,7 +26,7 @@
   "material": "彩照；纤维和工艺未核",
   "short": "红底衣面上有黄红花与绿叶，窄红亮边连到领口及袖边；包头为蓝底红边。",
   "background": "摄者按照片标为当地尤鲁克儿童服装，有明确取景地。",
-  "caveat": "主图用匿名衣模，未复现个人容貌。照片能看见的图案只按颜色与形状概括。",
+  "caveat": "主图用独立儿童模特试穿，下层和鞋履属推定。照片能看见的图案只按颜色与形状概括。",
   "sources": [
     [
       "图像档案 · Tosi Trajcev",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/mk-radovis-yoruk-girl-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Tosi Trajcev · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Tosi Trajcev · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "由独立儿童模特试穿档案可见的蓝底红边头巾及红底花叶衣面。下层、鞋履与纹样细节属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

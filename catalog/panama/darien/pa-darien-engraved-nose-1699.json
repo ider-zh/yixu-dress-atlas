@@ -25,12 +25,19 @@
   "material": "版画呈现环状饰件，实物材质未详",
   "short": "局部图版可见鼻部下方的环形线条。铜版笔线同时表现面部和发丝。",
   "background": "史密森尼《巴拿马通道》展册摘录这件 1699 年出版的图刻，原件由约翰·卡特·布朗图书馆提供。",
-  "caveat": "主图为鼻饰局部线描复原。观看地点、材质、制作者与穿戴者年龄未录。",
+  "caveat": "版画支持面部下侧的环形轮廓。鼻环的尺寸、颜色、材质及固定方式未录，图中呈现属演示性推定。",
   "sources": [
     [
       "史密森尼学会 · 《巴拿马通道》展册，1699 年版画",
       "https://learninglab.si.edu/cabinet/file/e1bb39e2-914b-4c90-8aa6-98d33dc2ebf4/Final_Panamanian_Passages_Exhibition_Brochure.pdf#page=1"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示达连版画可见的近圆形简素鼻环，保留佩戴位置与可见轮廓。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

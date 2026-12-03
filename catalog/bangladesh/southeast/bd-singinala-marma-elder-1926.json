@@ -26,7 +26,7 @@
   "material": "条纹围裹织物、银色饰链与手镯",
   "short": "上部织幅围覆胸部，与条纹长裙形成两段，胸前多道饰链下垂，接在两侧小饰件上。",
   "background": "档案注释把她识别为马尔马年长者，记录饰链三道及三角形固定件。",
-  "caveat": "只按档案所见穿法复原。织物实色、银饰成色和确切年龄未录。",
+  "caveat": "服饰仅据档案可辨穿法。实际原色、饰链成色、织物和原穿着者确切年龄未录。",
   "sources": [
     [
       "J. P. Mills 摄 · Wolfgang Mey 编，档案第 72 号，图版",
@@ -37,5 +37,12 @@
       "https://archive.org/download/j.-p.-mills-and-the-chittagong-hill-tracts/J.P._Mills_and_the_Chittagong_Hill_Tracts.pdf#page=272"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成马尔马长者模特试穿胸部围幅、独立条纹长裙及两侧固定的层叠饰链。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

@@ -43,5 +43,12 @@
   ],
   "reference": "images/sk-budimir-woman-c1900-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Julius Hary《Volkstracht von Budamer》，1900 年，第 359 页。Austria-Forum 图版扫描，CC BY 4.0，全图缩放转 WebP。"
+  "caption": "Julius Hary《Volkstracht von Budamer》，1900 年，第 359 页。Austria-Forum 图版扫描，CC BY 4.0，全图缩放转 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特演示图左女子的浅色鼓袖、合体上衣和深色褶裙。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

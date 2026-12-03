@@ -39,5 +39,12 @@
   ],
   "reference": "images/mk-tetovo-late-ottoman-woman-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Vassia Atanassova – Spiritia · CC BY-SA 3.0 · 缩放、转码"
+  "caption": "Vassia Atanassova – Spiritia · CC BY-SA 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以展陈所见的浅袖、深色饰边、红底细竖条双层前围及头巾为依据，独立生成全身试穿。纤维与未见细节属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

@@ -25,12 +25,19 @@
   "material": "条纹织物，纤维未详",
   "short": "窄红腰下开始起褶。裙面以暖橙、红、绿和浅褐色的竖条为主，条间散布浅色小纹。",
   "background": "拉脱维亚民族志露天博物馆馆藏 BDM 38151:1 保存了 1955 年有明确地区归属的塞利亚服饰一例。",
-  "caveat": "按博物馆照片复原单件裙装。织物具体纤维、配穿上衣和制作者未录。",
+  "caveat": "依据馆藏记录展示红腰、多色细条与聚褶，织物纤维、鞋履、配穿上衣和具体制作者未录。",
   "sources": [
     [
       "拉脱维亚民族志露天博物馆 · 纺织品馆藏",
       "https://www.lebm.gov.lv/lv/galerija/tekstiliju-krajums"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "独立模特穿窄红腰和暖橙红、绿、淡褐多色细竖条的长裙。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

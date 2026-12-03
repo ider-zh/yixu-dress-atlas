@@ -52,5 +52,12 @@
   ],
   "reference": "images/co-caqueta-1857-miguel-mosquera-tunic-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "曼努埃尔·马里亚·帕斯绘，《卡克塔领地》，1857 年，哥伦比亚国家图书馆地理调查委员会档案 3038。维基共享资源图版标注为公有领域，按原比例转为 WebP，未裁切；复原参考右侧莫斯克拉。"
+  "caption": "曼努埃尔·马里亚·帕斯绘，《卡克塔领地》，1857 年，哥伦比亚国家图书馆地理调查委员会档案 3038。维基共享资源图版标注为公有领域，按原比例转为 WebP，未裁切；复原参考右侧莫斯克拉。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示赭红小领长衫的窄前襟、细珠十字坠及浅蓝直筒裤。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -25,7 +25,7 @@
   "material": "玻璃珠，连接材料未录",
   "short": "珠串以浅黄、白和绿色为主，散点蓝色，细小珠和加宽的长形珠相间。",
   "background": "馆陈年代为 7 至 8 世纪，可与同阶段科曼金属颈环对读。",
-  "caveat": "串列依据博物馆的现行陈列。原绳、珠序及佩戴者未详。",
+  "caveat": "试穿图按博物馆现行陈列推示佩戴。原绳、珠序及佩戴者未详。",
   "sources": [
     [
       "图像档案 · Zde",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/al-shurdhah-glass-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Zde · CC BY-SA 3.0 · 缩放、转码"
+  "caption": "Zde · CC BY-SA 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以展陈的浅黄色、白色、绿色及零星蓝色玻璃珠为据，演示细珠与加宽长形珠相间的佩戴关系。原绳、珠序、佩戴高度及内搭属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

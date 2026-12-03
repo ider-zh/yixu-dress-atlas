@@ -26,7 +26,7 @@
   "material": "软包头帽、叠襟上衣、缠腰布；纤维未详",
   "short": "头部包缠贴合，上衣胸前叠合，腰布多道横绕。",
   "background": "John Thomson 的坐姿肖像提供正面衣层和腰布的近景。",
-  "caveat": "档案未录实龄。复原保留灰阶，参考照片缩放并转为 WebP。",
+  "caveat": "档案未录实龄。包头帽、胸前叠合与多道围腰可见于原照片；主图所示色调、裤装与鞋履属于推定。参考照片缩放并转为 WebP。",
   "sources": [
     [
       "John Thomson／Wellcome Collection · 底片 L0056181",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/cy-seated-man-1878-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "John Thomson／Wellcome Collection · L0056181 · CC BY 4.0 · 缩放、转码"
+  "caption": "John Thomson／Wellcome Collection · L0056181 · CC BY 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构描述独立生成写实模特",
+    "promptSummary": "独立站姿，展示贴合的包头帽、斜叠的长袖外衣及多道横缠的宽腰布。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

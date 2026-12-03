@@ -32,5 +32,9 @@
       "https://naim.bg/en/content/exhibits/17/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "主图展示鞋形葬片。片状葬品只保留鞋底轮廓，实际鞋履构造和活人穿法未能确定。"
+  }
 }

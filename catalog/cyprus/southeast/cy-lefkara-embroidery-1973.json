@@ -27,7 +27,7 @@
   "material": "花纹头巾与纹样上衣；纤维未详",
   "short": "画面右侧成年女性罩头巾，衣袖与胸前有细密纹样，两手在膝间刺绣。",
   "background": "当地图样刺绣称 lefkaritika，照片记录工作时的个人穿着。",
-  "caveat": "膝上工作用布与所穿衣服分开判断。原色和人物实龄未录。",
+  "caveat": "照片中工作用布与所穿衣服分开判断。主图由独立模特展示头巾和衣上细纹，原色、身份与实龄均未载。",
   "sources": [
     [
       "Cyprus Mail · 埃莱妮·帕帕季米特里乌田野照",
@@ -38,5 +38,12 @@
       "https://ich.unesco.org/en/RL/lefkara-laces-or-lefkaritika-00255"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特站立穿细纹上衣和深头巾，无刺绣动作或工具。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

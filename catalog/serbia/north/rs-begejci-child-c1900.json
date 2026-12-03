@@ -25,12 +25,19 @@
   "material": "带多色装饰的织物，纤维未详",
   "short": "折叠的衣物边缘能看到黄、蓝和红色菱形及连续窄纹，宽纹带以浅底衬托。",
   "background": "馆藏将对象登记为儿童服装的上部，体现巴纳特地区罗马尼亚社群的一件礼服。",
-  "caveat": "仅重建照片可见局部。穿者性别、完整裁片、穿用年龄和具体礼仪未详。",
+  "caveat": "试穿示意依据现存上衣和可辨刺绣。组合方式、下装、具体使用场合及原穿者的性别和年龄未详。",
   "sources": [
     [
       "兹雷尼亚宁国家博物馆 · 贝盖伊齐儿童服装上部",
       "https://commons.wikimedia.org/wiki/File:Rumunska_decija_nosnja_Begejci_pocetak_XX_veka_gornji_deo.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特试穿浅底刺绣衣片，展示红黄菱纹、蓝色卷纹边、连续窄带和小扣。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

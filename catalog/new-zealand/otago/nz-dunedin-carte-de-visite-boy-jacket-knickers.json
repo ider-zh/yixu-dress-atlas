@@ -35,5 +35,12 @@
   ],
   "reference": "images/nz-dunedin-carte-de-visite-boy-jacket-knickers-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "London Portrait Rooms 摄，Te Papa O.004070，馆方标示无已知版权限制。原图缩放并转为 WebP。"
+  "caption": "London Portrait Rooms 摄，Te Papa O.004070，馆方标示无已知版权限制。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成男孩以全身站姿演示浅色领缘、合身短上衣、及膝束口裤与深色靴子。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

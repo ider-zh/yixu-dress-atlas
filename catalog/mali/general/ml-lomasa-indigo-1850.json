@@ -25,7 +25,7 @@
   ],
   "short": "深色衣料上有绕成大螺旋的连续线条，交叉的长刺形轮廓与小菱形交错，裁片图显示袖身横、竖条幅拼接。",
   "background": "巴塞尔文化博物馆的 Bernhard Gardi 将这件 Lomasa 估为约 1850 年，并在图 1、图 4 刊出裁片和刺绣。另有 1894 年杰内男子穿同类袍的图像。",
-  "caveat": "实物与 1894 年照片是两件衣物。复原以所藏实物的刺绣和裁片图为依据，绣线精确色调、整衣穿法及穿者未详。",
+  "caveat": "实物与 1894 年照片是两件衣物。图据实物示意盘线刺绣与宽袍衣片；绣线色泽、整衣穿法和下装属推定。",
   "sources": [
     [
       "Bernhard Gardi · 巴塞尔文化博物馆，III 26’552，图注",
@@ -44,5 +44,11 @@
       "https://www.panafprehistory.org/images/uploads/LES_BOUBOUS_MALIENS-_UNE_TRADITION_MILLENAIRE_Bernhard_Gardi.pdf#page=12"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构成年模特全身摄影展示深靛蓝宽袍、盘线螺旋、刺形及小菱形纹。"
+  }
 }

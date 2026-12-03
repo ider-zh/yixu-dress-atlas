@@ -27,12 +27,19 @@
   ],
   "short": "近处男子穿浅色立领前襟衣，臀腿位置的深调布料膨出，在膝下收拢，再接浅袜和深色鞋。",
   "background": "摄影者 Francis Gray 认出队列近处男子是苗族政治人物 Touby Lyfoung（杜比·利丰），图注定为 1970 年。",
-  "caveat": "图录按原照辨识明暗层次。裹裤实际系结与用料未详，复原省去手持物和其他与会者。",
+  "caveat": "史料可辨衣裤明暗与衣片结构。裹裤实际系结、用料、具体配色及其他细节均为推定。",
   "sources": [
     [
       "Francis Gray · That Luang Fair，Touby Lyfoung in the procession",
       "https://francisgray.com/that-luang-fair/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成老挝成年模特试穿浅色立领衣、膝下收束的深调裹裤、浅袜及深色鞋。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

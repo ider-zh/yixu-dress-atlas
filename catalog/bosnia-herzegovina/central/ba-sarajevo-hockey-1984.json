@@ -39,5 +39,12 @@
   ],
   "reference": "images/ba-sarajevo-hockey-1984-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Alex Sirac／洛桑奥林匹克博物馆 · CC BY 4.0 · 缩放、转码"
+  "caption": "Alex Sirac／洛桑奥林匹克博物馆 · CC BY 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以展陈的4号浅色网眼冰球衣为据，由独立合成模特穿戴，演示宽袖宽肩、红蓝条带与红星。裤、护具及后身未见细部属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

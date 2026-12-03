@@ -26,7 +26,7 @@
   "evidenceType": "砂岩雕像",
   "short": "立佛左手捏住衣缘，袍服贴合躯干，以薄衣轮廓和少量衣缘线显出身体形态。",
   "background": "印度博物馆将贴体薄衣列为笈多时期鹿野苑造像的特点。它可与安得拉深褶石像比较佛衣在雕刻中的两种表现方式。",
-  "caveat": "石雕只能表现视觉效果。复原以不透肤织物表现贴体轮廓，衣色、材质与隐蔽处的叠层均为演示选择。",
+  "caveat": "石雕提供贴体衣袍及衣缘线，无法确定材质。主图用独立模特和不透肤衣料展示平整垂覆，袖、裤、鞋、色和叠层为示意。",
   "sources": [
     [
       "加尔各答印度博物馆 · S/14",
@@ -47,5 +47,12 @@
   ],
   "reference": "images/india-sarnath-gupta-buddha-robe-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "加尔各答印度博物馆藏鹿野苑立佛。Biswarup Ganguly 摄，CC BY 3.0，保留来源画面并转换为 WebP。"
+  "caption": "加尔各答印度博物馆藏鹿野苑立佛。Biswarup Ganguly 摄，CC BY 3.0，保留来源画面并转换为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特放下双手，示贴体素面袍和少量衣缘褶线。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

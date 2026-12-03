@@ -25,7 +25,7 @@
   "evidence": true,
   "short": "腰盘约 14 厘米宽，中央为锥状凸钮，外环排列凹点、凸粒、刻线和其他几何纹。",
   "background": "卑尔根大学博物馆登记此件出自 1872 年发现的墓室。墓内同时有火化骨和一件胸针的残片。",
-  "caveat": "复原只演示腰盘的尺度和位置，皮带或织带、穿用者及固定方法均未保存。铜色为对腐蚀前外观的推定。",
+  "caveat": "试戴示意参考腰盘比例与纹饰，皮带或织带、穿用者及固定方法未保存。图中铜面色泽参照馆藏现状。",
   "sources": [
     [
       "卑尔根大学博物馆 · 青铜腰盘 B2844",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/no-klepp-bronze-belt-plate-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "卑尔根大学博物馆 B2844，Svein Skare 摄，CC BY-SA 4.0。原图缩放并转为 WebP。"
+  "caption": "卑尔根大学博物馆 B2844，Svein Skare 摄，CC BY-SA 4.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试戴圆形青铜腰盘，展示中部锥钮及外环同心点粒纹。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

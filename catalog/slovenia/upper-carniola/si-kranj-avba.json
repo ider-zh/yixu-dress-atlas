@@ -26,7 +26,7 @@
   "material": "深底金纹前额带、浅帽层及红衣；纤维未详",
   "short": "女性眉上有较宽的深底暖金纹带，后方浅色帽体起褶，肩处露红衣层。",
   "background": "现代民俗团照片展示地方服饰头部细节，可和十九世纪图版对照。",
-  "caveat": "只借档案明示的头胸轮廓，省略随身花束。未从此图推定历史原色或帽子年代。",
+  "caveat": "借档案图展示额带、帽体与肩部衣层，省略随身花束。头饰年代和材料未由图确认。",
   "sources": [
     [
       "图像档案 · Naturpuur",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/si-kranj-avba-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Naturpuur · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Naturpuur · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立模特实际佩戴深底暖金纹宽额带和浅色起褶帽体，肩部露红衣层。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

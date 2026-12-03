@@ -26,12 +26,19 @@
   ],
   "short": "约 3.4 米长的色布以深红为底，窄条边围着低对比图纹。随腰腿围裹时可形成宽深垂褶。",
   "background": "维多利亚国立美术馆藏 2006.279，记录为泰老文化礼仪裹布。馆方注明主纹用扎染纬纱变色，中间带还有补充纬线。",
-  "caveat": "19 世纪末的宽断代跨越图谱分期。复原示意常见的裹穿轮廓，原持有者、穿着性别和确切系法未详。",
+  "caveat": "19 世纪末的宽断代跨越图谱分期。主图展示一种可能的裹穿轮廓，原持有者、穿着性别、确切系法和相配上衣未详。",
   "sources": [
     [
       "维多利亚国立美术馆 · Ceremonial wrap（Chong kaben），2006.279",
       "https://www.ngv.vic.gov.au/explore/collection/work/80037/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成老挝模特试穿深红 Chong kaben，演示腹前交叠、腿间收束、裤脚窄边及厚褶。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

@@ -26,12 +26,19 @@
   ],
   "short": "右边较小的儿童发侧有细束，穿整片浅调宽身长衣，胸上边缘较平直，肩部有浅色布层，脚未着鞋。",
   "background": "据 Images & Mémoires 第 34 期所刊《Jeunes Filles》明信片。纸卡手写题记作 1906 年 7 月 14 日。",
-  "caveat": "题记给出纸卡年代的线索，拍摄年月、女孩确切年龄及衣料原色都未录。复原取右边小孩。",
+  "caveat": "题记提供纸卡年代线索，拍摄月份、确切年龄与衣料原色未载。右侧儿童的长衣轮廓是演示依据。",
   "sources": [
     [
       "Images & Mémoires · 第 34 期，廷巴克图 Jeunes Filles 图版",
       "https://www.imagesetmemoires.com/doc/Bulletins/bulletin-34-2012.pdf#page=33"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构儿童展示及踝浅长衣、较平直的胸口边缘与垂落的肩布。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

@@ -26,12 +26,19 @@
   "material": "石刻；织物未详",
   "short": "女像头覆贴近两侧脸颊，在肩旁落下，儿童位于两位女子之间。",
   "background": "研究将此碑置于三世纪后半科米尼一带的墓石传统，细部见图 1。",
-  "caveat": "主图按石刻可读形态使用灰阶，衣身长度、原色和材料未详。",
+  "caveat": "发掘论文确认妇女浮雕有覆发的面纱。主图以虚构模特示意贴颊垂布，衣身长度、原色和面料未详。",
   "sources": [
     [
       "塞尔维亚考古学会 · 格拉达茨图版及断代",
       "https://arheologija.rs/wp-content/uploads/2023/08/GSAD_25_2009.pdf#page=160"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特展示披布覆盖发顶、贴近脸颊并落至肩侧。",
+    "reason": "已重新生成，等待独立对照史料复核。"
+  }
 }

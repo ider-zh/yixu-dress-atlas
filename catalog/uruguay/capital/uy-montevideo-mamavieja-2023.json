@@ -26,7 +26,7 @@
   "material": "粉色头巾、浅色蓬袖及串珠样饰物，纤维未详",
   "short": "图中前景表演者头巾偏粉，侧边一簇浅羽，颈肩有浅桃色褶披和亮色小饰物。",
   "background": "Mama Vieja 是坎东贝角色名。此条按照片外观归为年长者，角色名称本身不作为年龄证明。",
-  "caveat": "原图范围为上身特写，所用织物与实际年龄未记录。主图保留可见部分。",
+  "caveat": "原图为上身特写，所用织物与实际年龄未记录。试穿图着重头肩可见层次，织物和细饰为近似。",
   "sources": [
     [
       "Manzanita2203 摄 · Mama Vieja 特写",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/uy-montevideo-mamavieja-2023-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Manzanita2203 摄，CC BY-SA 4.0，参考图缩放；复原沿用相同许可。"
+  "caption": "Manzanita2203 摄，CC BY-SA 4.0，参考图缩放；复原沿用相同许可。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特示范亮饰、带浅色羽束的粉色头巾及桃色肩前褶披。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

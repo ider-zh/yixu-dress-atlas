@@ -26,7 +26,7 @@
   ],
   "short": "石像下部有横带和连续刻纹。蒂瓦纳科遗址管理机构把该处释为裙形服饰，带有人面猫科动物图纹。",
   "background": "John W. Janusek 将巴尔瓦多石像纳入晚期形成阶段，研究图 8C 展示正侧两个视角。",
-  "caveat": "复原只示意可辨的下部纹带。刻纹的织法、色彩、服饰的实用裁法及穿着者身份均未确定。",
+  "caveat": "石像提供裙形轮廓及下部刻纹的证据。色彩、纤维、裁法和实际穿着者均未确定，试穿图仅演示一种可能的穿着关系。",
   "sources": [
     [
       "蒂瓦纳科考古管理机构 · Monolito Barbado",
@@ -37,5 +37,12 @@
       "https://biblioteca.munimollendo.gob.pe/wp-content/uploads/2021/10/PATIOS-HUNDIDOS-ENCUENTROS-RITUALES-Y-EL-AUGE-DE-TIWANAKU-COMO-CENTRO-RELIGIOSO-PANREGIONAL.pdf#page=16"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示蒂瓦纳科石像所见裙形服饰及下缘人面猫科动物纹带。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

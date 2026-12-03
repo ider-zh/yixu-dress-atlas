@@ -26,12 +26,19 @@
   "material": "黑白照片；纤维未详",
   "short": "前排人物头部有宽窄不一的浅暗覆盖，外衣肩部下垂。",
   "background": "史料回顾将这幅人群照片与普拉夫宗教建筑启用相关联。",
-  "caveat": "人物并排又有遮挡，主图只展示照片中可辨的上半身。",
+  "caveat": "旧照中多人并排并有遮挡。演示取前排浅帽、浅色袖、深色外搭和腰部衣层；面料、色泽和完整裁片为推定。",
   "sources": [
     [
       "Fatih Hadžić · 普拉夫与古西涅的回顾照片",
       "https://avlija.me/fatih-hadzic-plav-gusinje/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特示意浅色圆帽、浅色内衣袖、深色外搭及宽腰层。",
+    "reason": "已重新生成，等待独立对照史料复核。"
+  }
 }

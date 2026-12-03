@@ -26,7 +26,7 @@
   "material": "主教冠、宽饰边和长衣层；纤维未详",
   "short": "圣尼古拉图像戴画有花形纹样的主教冠，肩胸宽缘与层叠长衣可辨。",
   "background": "研究图版说明了晚中世纪宗教图像如何表现主教礼仪服。",
-  "caveat": "复原依据保存的衣冠明暗，省略手持器物和光环。壁画表现圣徒服饰，人物身份属于宗教叙事。",
+  "caveat": "依据壁画衣冠轮廓、花纹和肩胸的宽饰边。主图的衣色、织纹、下摆和实际礼服扣合细节为推定。壁画人物属于宗教叙事。",
   "sources": [
     [
       "马耳他文化遗产主管部门 · 礼拜堂清单",
@@ -41,5 +41,12 @@
       "https://www.um.edu.mt/library/oar/bitstream/123456789/53504/1/The_Hal_Millieri_frescoes_and_Maurice_Caruana_Curran_2018.pdf#page=15"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特穿花纹冠、带宽浅边的深色肩胸外层和浅色长内衣。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

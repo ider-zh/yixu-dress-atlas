@@ -26,12 +26,19 @@
   "material": "单色照片所见格纹、条纹织物；纤维未详",
   "short": "前景坐者将格纹披布覆于头肩，额侧露出贴头内层。膝上的衣料有粗条纹，衣纹随坐姿分散。",
   "background": "Granger 汇集的档案图注认定照片为 1980 年代的杰尔巴犹太年长女性，画中还有一位女性。",
-  "caveat": "复原取前景坐者。照片为单色，格纹明度与内层帽布的构造只做近似。",
+  "caveat": "档案单色照片可辨格纹头披、贴头内层及粗条纹腿部衣料；颜色、结构和立姿中的垂褶为演示推定。",
   "sources": [
     [
       "AGIP／Rue des Archives，Granger · Femmes juives of Djerba，0141602",
       "https://www.granger.com/media/0141602"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构长者独立站姿展示格纹罩头披层、浅头巾与粗条纹围衣。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

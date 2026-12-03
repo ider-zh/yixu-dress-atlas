@@ -26,12 +26,19 @@
   "material": "浅扣襟衣、宽腰带、浅短裤、深长袜和鞋；纤维未详",
   "short": "前排中间男童的浅衣有竖线和扣点，腰位有宽束，膝下是深袜。",
   "background": "照片随一家人的出境资料保存。条目选前排中间的孩子。",
-  "caveat": "梅利哈是家庭来源，影楼地点未录。服饰明暗依旧照，未核定孩子在兄弟中的确切姓名。",
+  "caveat": "据护照附图中的竖线浅衣、纽扣、宽腰位及深袜展示。主图准确颜色、织物和未见衣缝为推定。",
   "sources": [
     [
       "《The Voice of the Maltese》 · 国家档案馆藏阿佐帕尔迪家庭护照照",
       "https://ozmalta.com/newsletters/NEWS445.pdf#page=20"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立儿童模特穿浅竖线纽扣衣、宽腰束、及膝裤与深袜。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

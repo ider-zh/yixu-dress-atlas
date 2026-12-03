@@ -26,7 +26,7 @@
   "material": "展照可辨布层；材料按展陈资料",
   "short": "浅色衫袖与红底多道圆纹前围叠穿，领口和头部有艳色点缀。",
   "background": "展签标为 19 世纪末斯科普里未婚女子套装。",
-  "caveat": "未婚是展签服饰类别，不能据此推出穿者实际年龄。2011 年为展陈摄影时间。",
+  "caveat": "未婚是展签服饰类别，不能据此推出穿者实际年龄。2011 年为展陈摄影时间。双层前围的可见圆纹与宽边参考展陈照片，精细织法、鞋履与背面结构为推定。",
   "sources": [
     [
       "图像档案 · Vassia Atanassova – Spiritia",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/mk-skopje-late-ottoman-woman-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Vassia Atanassova – Spiritia · CC BY-SA 3.0 · 缩放、转码"
+  "caption": "Vassia Atanassova – Spiritia · CC BY-SA 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿红底双层圆纹前围，保留上层外展、横贯淡蓝色宽边与下层圆纹，并搭配浅色宽袖和黄头巾。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

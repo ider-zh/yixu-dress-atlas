@@ -34,5 +34,12 @@
   ],
   "reference": "images/pe-lima-saya-manto-blue-skirt-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "穿 saya 裙的两位女子 38.145.463，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+  "caption": "穿 saya 裙的两位女子 38.145.463，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特从新角度演示蓝色褶长裙及黑色覆头披巾，按史料保留单眼露出的穿法。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

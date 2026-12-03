@@ -33,5 +33,9 @@
       "https://zemaljskimuzej.ba/en/item/remains-of-knez-mirko-radojevics-funerary-shroud/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "needs-regeneration",
+    "reason": "现有主图只展示织物。馆方依据残片辨认出紫色锦缎、镀金银线与狮形或狮鹫纹，并记载织物覆盖棺内遗体；现有证据无法确定罩衣的完整裁片、扣合方式或生前如何穿着。"
+  }
 }

@@ -25,7 +25,7 @@
   "material": "陶土，原衣料与色泽未详",
   "short": "立像仅存下半身。残片上的纵褶延伸到足边，一侧有被抬起的披布，足部与底座相连。",
   "background": "突尼斯国家遗产研究所刊物收录迦太基博物馆藏 69.1.1。图版编号 22 将这一残片与同地其他布匿女性陶塑并列。",
-  "caveat": "复原聚焦衣身下部；披布如何在肩部固定、手掌形态与织物原色无法由残片确定。",
+  "caveat": "残片只支持接近足边的纵褶及一侧抬起的披幅。试穿的上身裁法、肩部固定、持布手势与配色为推定。",
   "sources": [
     [
       "突尼斯国家遗产研究所 · Zohra Chérif，藏品说明 69.1.1",
@@ -36,5 +36,11 @@
       "https://www.inp2020.tn/periodiques/reppal/reppal13.pdf#page=85"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构成年模特的全身构图展示长衣的足边纵褶和由一手提起的侧披幅。"
+  }
 }

@@ -28,7 +28,7 @@
   ],
   "short": "队列中背面近景的舞者戴红色平顶帽，后背衣片收腰，宽大的长裙舞动时展开。裙片上局部可见浅金色几何线纹，深色长辫垂到后腰下方。",
   "background": "叶诺卡万的 HayBuis 节以乡土花草为主题，也有亚美尼亚民俗舞演出。照片提供红色舞服在移动时的后视造型。",
-  "caveat": "复原取前景、背向镜头且长辫最清楚的舞者，支持后视衣片和裙褶解读；图中未见完整鞋履，着地部分与纹样位置近似，人物年龄无确切资料。",
+  "caveat": "原照记录背部收腰、宽裙和长发辫。主图让独立模特回身以新动作展示，落地长度、鞋履及裙片纹样细部为近似，原穿者实龄不详。",
   "sources": [
     [
       "AlexanderChatik · HayBuis 节舞蹈照片",
@@ -46,5 +46,12 @@
   "evidence": true,
   "reference": "images/am-yenokavan-2023-red-folk-dance-dress-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Armenian dance.jpg，AlexanderChatik 摄；Wikimedia Commons，CC BY-SA 4.0。保留完整画幅，缩放并转为同许可的 WebP。"
+  "caption": "Armenian dance.jpg，AlexanderChatik 摄；Wikimedia Commons，CC BY-SA 4.0。保留完整画幅，缩放并转为同许可的 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特侧背回首展现红平顶帽、下垂长辫、收腰红衣和宽摆。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

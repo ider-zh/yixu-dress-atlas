@@ -25,12 +25,19 @@
   "material": "织物与铜合金扣饰",
   "short": "图版左上为一角带深色残布的肩披，边缘密缀细小铜合金件，保存呈不规则折角。",
   "background": "Heiki Valk 将残角放在锡克萨拉女性的披肩与饰件传统中讨论。原图同时展示多种墓地饰物。",
-  "caveat": "器物图只重现肩披残角。原披肩尺寸、中段纹路、织物初始配色与搭配的首饰不能由这块残片确认。",
+  "caveat": "考古图版为肩披残角；主图仅据残角演示深色织物及铜合金小件的饰边。披肩的完整尺寸、中段纹路、初始配色和搭配均未获确认。",
   "sources": [
     [
       "Heiki Valk · 《Eesti kunsti ajalugu》印刷页 82，墓葬图版",
       "https://sisu.ut.ee/wp-content/uploads/sites/625/Eesti-kunsti-ajalugu-1-Ida-Eesti-mitte-eestlased-sisu_lk1-544-81-82-11.pdf#page=2"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人披深色肩布，展示密缀暗色小铜合金件的边缘。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

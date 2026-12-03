@@ -49,5 +49,12 @@
   ],
   "reference": "images/at-bregenzerwald-bopp-juppe-fozzelhaube-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "弗里德里希·博普，维也纳民俗博物馆 pos/376；馆方标注 CC PDM 1.0，照片正面整幅等比转为 WebP。"
+  "caption": "弗里德里希·博普，维也纳民俗博物馆 pos/376；馆方标注 CC PDM 1.0，照片正面整幅等比转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特站立展示黑色高领上衣、密褶长裙、窄横带与洋葱状 Fozzelhaube。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

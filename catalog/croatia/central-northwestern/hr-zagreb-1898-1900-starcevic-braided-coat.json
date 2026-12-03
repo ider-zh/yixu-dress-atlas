@@ -45,5 +45,12 @@
   ],
   "reference": "images/hr-zagreb-1898-1900-starcevic-braided-coat-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "纽约公共图书馆数字馆藏，影像 1547290，馆方列为可自由使用。保留原图全幅，按比例转制 WebP。"
+  "caption": "纽约公共图书馆数字馆藏，影像 1547290，馆方列为可自由使用。保留原图全幅，按比例转制 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立年长模特演示深色短横绦外衣、背心、浅衬衫和小领结。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

@@ -26,7 +26,7 @@
   "material": "历史影像；未核实织物纤维",
   "short": "中央男子的短帽较暗；条纹长衣外层持续到腿侧，前幅敞开。",
   "background": "Pascal Sébah 图版 XXI 第 3 人题为 Bourgeois de Monastir，今比托拉。",
-  "caveat": "主图取照片中央人物；这是一套展览服饰摆拍，照片不提供具体衣色。",
+  "caveat": "试穿图服饰以原照片中央人物的装束为依据。原照是展览服饰摆拍，具体衣色、纤维和织纹均属推定。",
   "sources": [
     [
       "美国国会图书馆 · 1873 年服饰图版 XXI",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/mk-bitola-bourgeois-1873-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Pascal Sébah／美国国会图书馆 · 公共领域 · 缩放、转码"
+  "caption": "Pascal Sébah／美国国会图书馆 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构文字说明独立构图",
+    "promptSummary": "按原档案中央人物的暗短帽、敞开条纹长衣、束腰、宽腿裤及有纹脚部层次，独立生成全身站姿。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

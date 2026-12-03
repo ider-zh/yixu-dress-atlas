@@ -26,12 +26,19 @@
   "material": "壁画颜料；纤维未详",
   "short": "女性的垂披与袖身在头肩和手臂处交叠，与先知以利亚的衣层形成对照。",
   "background": "壁画以先知和寡妇的故事为题。服饰可作为本地壁画视觉证据。",
-  "caveat": "人物属于宗教叙事；主图依据壁画，纤维和现实穿用场合未确认。",
+  "caveat": "宗教叙事壁画支持头披与袖身的叠层；衣料、色泽和现实穿用场合未获证实。",
   "sources": [
     [
       "Hrčak · 莫拉查修道院壁画研究",
       "https://hrcak.srce.hr/file/76638#page=3"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特演示披布覆头垂至肩旁，露出下层长衣与袖口。",
+    "reason": "已重新生成，等待独立对照史料复核。"
+  }
 }

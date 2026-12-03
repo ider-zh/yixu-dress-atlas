@@ -26,7 +26,7 @@
   "material": "红衣、黄裙及浅色条边；纤维未详",
   "short": "上身红衣由黄与浅色肩袖带点亮，宽黄裙的裙边转为红色。",
   "background": "学校活动影像留下年轻一代学习埃斯梅拉达斯马林巴舞的服饰样本。",
-  "caveat": "青少年为基于学段及图像的大类索引，照片没有公开确切岁数。主图移除周边人物。",
+  "caveat": "青少年索引基于档案学段及图像，照片未公开确切岁数。试穿图用独立成年模特演示服饰结构，未复原表演人物。",
   "sources": [
     [
       "联合国教科文组织 · 埃斯梅拉达斯与哥伦比亚南太平洋马林巴音乐",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/ec-esmeraldas-school-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "UNICEF Ecuador／Arcos · CC BY 2.0 · 缩放、转码"
+  "caption": "UNICEF Ecuador／Arcos · CC BY 2.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特用自然站姿试穿肩袖浅黄饰带的红上衣及红缘宽黄裙。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

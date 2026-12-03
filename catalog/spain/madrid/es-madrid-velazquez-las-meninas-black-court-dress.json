@@ -25,7 +25,7 @@
   ],
   "short": "画面左侧画师穿深色衣服，颈部露出短浅领，肩到手肘之间有细褶与柔光。",
   "background": "普拉多博物馆把画左人物识别为作者迭戈·委拉斯开兹。《宫娥》所见为 17 世纪西班牙宫廷场景。",
-  "caveat": "图集中展示可见的上装，并省略画中胸前识别徽号。深色色差、衣料层数和下装完整形制未详。",
+  "caveat": "试穿示意参考画中左侧画师的上装。深色色差、面料、袖层和下装为推定。",
   "sources": [
     [
       "普拉多博物馆 · 《宫娥》人物及作品说明",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/es-madrid-velazquez-las-meninas-black-court-dress-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "委拉斯开兹《宫娥》局部，维基共享资源标为公有领域。原图缩放并转为 WebP。"
+  "caption": "委拉斯开兹《宫娥》局部，维基共享资源标为公有领域。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿深色宫廷上装，展示浅色短领与肩袖褶层。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

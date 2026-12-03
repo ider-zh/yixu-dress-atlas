@@ -25,12 +25,19 @@
   "material": "美洲豹犬齿，长约 64 毫米",
   "short": "齿根近端有穿孔，表面刻有短线；齿身逐渐弯窄。",
   "background": "展品编号 48.606。馆方将其归入约 1800 年前的沿岸制陶和捕鱼社群。",
-  "caveat": "日期为区域考古估年。主图重建器物外形，佩戴者、身体位置与原系带未获确认。",
+  "caveat": "日期为区域考古估年。馆方将实物著录为带钻孔及刻纹的坠饰。主图用复制件演示以现代细绳穿过原有钻孔；衣着、胸前位置及系绳为演示搭配，原先佩戴者和位置未确认。",
   "sources": [
     [
       "乌拉圭国家人类学博物馆 · 展品 48.606，图与条目见 76–77 页",
       "https://mna.gub.uy/innovaportal/file/107998/1/catalogo_logros-de-la-humanidad.pdf#page=77"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，独立合成模特演示复制件穿戴",
+    "promptSummary": "独立合成成年模特以细绳在胸前悬挂犬齿复制件，采用馆藏 64 × 15 × 8 毫米尺寸、近根钻孔、刻线和弧形收尖。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

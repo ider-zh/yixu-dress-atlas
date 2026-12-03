@@ -25,12 +25,19 @@
   "material": "银质",
   "short": "两件器物的体积略有差别，各有顶部穿环和环绕球面的棕榈叶状装饰。",
   "background": "展览图录第 303 件列出登记号 152k、152ak，还记录了两件不同的尺寸。",
-  "caveat": "复原以馆藏照片观察的表面为准。氧化状态可能使表面较深，确切缝缀位置和原穿戴者未详。",
+  "caveat": "球形扣依据图录实物。氧化会使表面较暗，衣装、确切缝缀位置与固定方式为试戴示意。",
   "sources": [
     [
       "捷克科学院考古研究所 · 大摩拉维亚展览图录，第 303 件",
       "https://www.arub.cz/wp-content/uploads/Great_Moravia_and_the_Beginnings_of_Christianity_kompr.pdf#page=427"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试戴两件尺寸略异的银球形扣，展示顶部穿环与棕榈叶纹。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

@@ -25,7 +25,7 @@
   ],
   "short": "短袖长裙下摆外展，饰有波浪状垂穗与中心带点的圆纹。肩上的披巾由扣针及棕榈叶形扣件固定。",
   "background": "王后纳皮尔－阿苏的雕像双手交叠在腹前，服装正面有几何装饰带。卢浮宫登记了姓名以及王后与翁塔什－纳皮里沙的关系。",
-  "caveat": "雕像缺头，复原只呈现肩部以下。雕塑纹线可支持选取局部细节，布料、染色和放量均为推定。",
+  "caveat": "雕像缺头。主图用独立模特示意雕塑纹线可支持的服饰细节，布料、染色、放量、扣件的细部形态和未见的外观为推定。",
   "sources": [
     [
       "卢浮宫 · 纳皮尔－阿苏像 SB 2731",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/ir-susa-napirasu-palmette-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "纳皮尔－阿苏雕像 SB 2731，Shonagon 摄，CC0 1.0。原图缩放并转为 WebP。"
+  "caption": "纳皮尔－阿苏雕像 SB 2731，Shonagon 摄，CC0 1.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成伊朗成年模特试穿短袖长裙与肩披，展示棕榈叶形扣件及裙脚垂穗。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

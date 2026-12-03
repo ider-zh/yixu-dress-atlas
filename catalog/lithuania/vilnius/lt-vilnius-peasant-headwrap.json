@@ -25,7 +25,7 @@
   "material": "画中布料与头布，实际材质未详",
   "short": "最左人物以浅布覆头并缠至下颏。暖褐长衣在腰部束起，下露较浅腿装。",
   "background": "立陶宛国家艺术博物馆藏《立陶宛农民》。图像研究以画面为例观察 18 世纪后半的帽式和外衣。",
-  "caveat": "人物姓名、性别与实际年龄未知。1775 年用于浏览索引，画作未获确切年。",
+  "caveat": "人物姓名、性别与实际年龄未知。1775 年用于浏览索引，画作未获确切年。图中包头布系法、衣料与鞋履为推定。",
   "sources": [
     [
       "立陶宛国家艺术博物馆 · Lithuanian Peasants",
@@ -46,5 +46,12 @@
   ],
   "reference": "images/lt-vilnius-peasant-headwrap-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "《立陶宛农民》，Smuglevičius 工作室，公有领域。保留原画并缩放转为 WebP。"
+  "caption": "《立陶宛农民》，Smuglevičius 工作室，公有领域。保留原画并缩放转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特展示下颌绕系的浅色头布、束腰暖褐长衣及浅色腿装。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

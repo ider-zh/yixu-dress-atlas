@@ -31,7 +31,7 @@
   ],
   "short": "正面肖像中的女性戴一对长耳坠及小鼻饰。多束细颈饰贴颈成层，胸前露出更长的串饰与浅色片状垂饰，下面是深色上衣。",
   "background": "尼泊尔影像图书馆及 Aperture 将原照中的穿者记为参与带领 1980 年卡尔贾希农民运动的塔鲁女性。现存档案肖像记录了她的首饰组合。",
-  "caveat": "复原以匿名模特表现肖像中可见的头肩与上胸。颜色依发表影像，原件着色过程及首饰矿物、金属种类未详；原图授权未确认，参见档案发表页。",
+  "caveat": "颜色参考发表影像。原件着色过程及首饰的矿物、金属种类未详。原图授权未确认，参见档案发表页。",
   "sources": [
     [
       "Aperture 与尼泊尔影像图书馆 · 卡尔贾希肖像，© Premkali Chaudhary Collection",
@@ -45,5 +45,12 @@
       "INSEC · Human Rights Year Book 1995，Dang-Deukhuri 农运乡村记载",
       "https://www.insec.org.np/wp-content/uploads/2024/07/RS2717_Nepal-Human-Rights-Year-book1995-English.pdf#page=173"
     ]
-  ]
+  ],
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成塔鲁成年模特试戴长耳坠、小鼻饰、绿赭近颈串饰及胸前长珠串与浅色垂片。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

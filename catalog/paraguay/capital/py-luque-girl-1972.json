@@ -26,12 +26,19 @@
   "material": "浅开襟上衣及较深纹样内层；纤维未详",
   "short": "女孩在外层衣领内露出一段深色花样织物，前襟开。",
   "background": "档案把人物标为女孩，为 1970 年代中央省儿童服装留下特写。",
-  "caveat": "选头至胸衣层，不推定整裙或前开襟的具体扣件，原色未录。",
+  "caveat": "史料仅支持头胸范围的层叠，原配色、整裙轮廓与具体扣件未录，图中细纹为演示性近似。",
   "sources": [
     [
       "José María Blanch · 《面孔》，图片 40093",
       "https://fotosdeparaguay.com/rostros/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特示范浅色开襟外层与深色内层织物在领口附近的叠穿关系。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

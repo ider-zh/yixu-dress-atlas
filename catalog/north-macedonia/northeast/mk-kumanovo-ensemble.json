@@ -39,5 +39,12 @@
   ],
   "reference": "images/mk-kumanovo-ensemble-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Orce Wiki · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Orce Wiki · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特展示浅色袖口、白头布、暗上衣、深红菱纹前围和浅色下摆。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

@@ -23,14 +23,21 @@
   "evidence": true,
   "evidenceType": "墓葬饰件",
   "material": "金",
-  "short": "墓中两枚环以粗金线成形，端部收细，外径约 1.3 和 1.9 厘米。",
-  "background": "随葬品见论文图 7。墓葬属于早期青铜时代。",
-  "caveat": "出土位置不足以确认它们戴在耳、手指或其他部位。",
+  "short": "两枚粗金线环的外径约 1.3 和 1.9 厘米，线材横截面呈菱形，每枚均为一端尖、一端加厚。",
+  "background": "两枚金环见论文图 7 第 3、4 项，与其他物件一同发现于早期青铜时代原葬上方。",
+  "caveat": "主图用现代复制件，将织物小环穿过两枚金环以示范衣面固定。出土位置不能确认原用法，是否为耳饰、指饰或其他佩件未知。",
   "sources": [
     [
       "考古论文 · 《Gruda Boljevića》图 7–8",
       "https://www.godisnjak.anubih.ba/index.php/godisnjak/en/article/download/234/233/262#page=6"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，写实现代复制件试穿演示",
+    "promptSummary": "以虚构模特在中性衣服上佩戴两个金环复制件，分别用布质固定环穿过两枚不同外径的金环。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

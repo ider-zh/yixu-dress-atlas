@@ -26,7 +26,7 @@
   "material": "浅领、深外衣和裤，纤维未详",
   "short": "右方男孩衣领较浅，深上衣有长袖，下配深长裤。",
   "background": "同一张照片包含一名穿深裙女孩。此来源使两种儿童穿着能在同场相互比较。",
-  "caveat": "仅依据右方男孩可辨部位，衣物颜色和精细缝线未由照片确认。",
+  "caveat": "仅依据右方男孩可辨服饰。衣物原色、缝线、腰带细节与鞋履未由照片确认。",
   "sources": [
     [
       "博物馆捐赠影像 · 弗尔沙茨照相馆女孩与男孩",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/rs-vrsac-boy-1875-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "J. Dajković 照相馆，《女孩与男孩》，19 世纪后半，馆方捐赠影像 CC0 1.0。完整照片缩放转 WebP。"
+  "caption": "J. Dajković 照相馆，《女孩与男孩》，19 世纪后半，馆方捐赠影像 CC0 1.0。完整照片缩放转 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特站姿试穿浅色褶领、深色长袖上衣和深色长裤。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

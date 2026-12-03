@@ -26,12 +26,19 @@
   "material": "浅翻领、深色纹理外层；纤维未详",
   "short": "浅翻领露在颈部，深色宽幅沿胸前斜落。",
   "background": "国家摄影档案记录的 19 世纪高地衣着。照片记录肩胸，适合对照独立时期水彩中的包覆结构。",
-  "caveat": "主图限可见上身，灰阶。具体穿着场合、原染料和更下部的搭配未详。",
+  "caveat": "仅复原肖像支持的上身衣层。具体场合、原色及更下部搭配未详，配色为演示性推定。",
   "sources": [
     [
       "厄瓜多尔国家文化遗产研究所 · INPC 5220",
       "https://fotografia.patrimoniocultural.gob.ec/web/es/galeria/element/5220"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿扳领浅内衫及从胸前斜落的深色披幅。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

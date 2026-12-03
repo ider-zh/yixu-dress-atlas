@@ -26,7 +26,7 @@
   "material": "多色织物",
   "short": "长方形前围上分布横向色带，底边垂流苏。",
   "background": "藏于采蒂涅民族志馆，展签注明来自普列夫利亚附近。",
-  "caveat": "馆展年代覆盖整个 19 世纪。主图只显示围裙，系法和穿用场合未载。",
+  "caveat": "馆展年代覆盖整个 19 世纪。主图以独立模特示范前围在腰前的一种穿法，系带、其余衣物和穿用场合未获确认。",
   "sources": [
     [
       "图像档案 · Sailko／黑山国家博物馆民族志馆",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/me-pljevlja-apron-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码"
+  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年女子在长裙前实际系戴长方形前围，保留深色底、红色纹带和长流苏。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

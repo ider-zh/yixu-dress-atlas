@@ -26,7 +26,7 @@
   ],
   "short": "最右侧长者赤脚，身着宽松前开细条上衣，配大格纹长裹裙。",
   "background": "剑桥大学考古及人类学博物馆 LS.124131.TC1。Evans 影像同框另外三名儿童，也能看到不同年龄的裹裙穿法。",
-  "caveat": "复原仅取右侧长者，依据黑白调子给出对比。实际织物颜色、纽扣和原衣固定方式未录。",
+  "caveat": "服饰取自档案最右长者。主图采用独立模特及自然站姿，配色来自档案明暗的演示性推定，织物、纽扣和固定方式未详。",
   "sources": [
     [
       "剑桥大学考古及人类学博物馆 · Patani Malay 家庭，LS.124131.TC1",
@@ -37,5 +37,12 @@
       "https://collections.maa.cam.ac.uk/media/library_images/thumbnail/729153_LS.124131.TC1.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成长者模特试穿前开细条长衣及大格纹长裹裙。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

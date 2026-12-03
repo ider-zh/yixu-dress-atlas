@@ -26,7 +26,7 @@
   "material": "条纹围布、羽样冠带、多股饰件；材料未详",
   "short": "取最右衣模，膝附近结束的直条围布、胸前饰串和头部细羽结构可辨。",
   "background": "以 2008 年的展陈照片为据。本地习俗、衣物制作时间和展示日期分别处理。",
-  "caveat": "分期采用摄影档案日期。服饰具体村落、使用时期及材料未详。主图保留展陈模型形态，省略周围展具。",
+  "caveat": "分期采用摄影档案日期。具体村落、使用时期与材料未详。试穿所用素色底层为展示搭配。",
   "sources": [
     [
       "图像档案 · Museo Etnográfico Abya-Yala",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ec-shuar-museum-male-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Museo Etnográfico Abya-Yala · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Museo Etnográfico Abya-Yala · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特参考民族志展陈中最右衣模，演示近膝条纹围布、胸前饰串和细羽头束。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

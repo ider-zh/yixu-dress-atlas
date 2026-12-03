@@ -26,12 +26,19 @@
   "material": "深头披、浅胸前衣层、深下装；纤维未详",
   "short": "图中第三位站者深色布覆盖头肩，胸前露出较浅近方区域，下层颜色深。",
   "background": "和同照片的条纹女装共处一幅工作场景，保留罩头与衣层的不同搭配。",
-  "caveat": "选深披布站者，原色、扣结与衣料未经确认。",
+  "caveat": "原片选第三位深披布站者。主图以独立模特与斜角站姿展示深披布、前胸浅方幅和深下装，原色、扣结和衣料未确认。",
   "sources": [
     [
       "Philenews 历史照片专辑 · 哥尼耶利收割者，1964",
       "https://en.philenews.com/local/retro-shots-of-the-capital-from-yesteryears-of-nicosia-photos/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特在肩头披深布，示胸前浅色区域和深下装。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

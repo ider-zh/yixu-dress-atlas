@@ -27,12 +27,19 @@
   ],
   "short": "左侧长者的布头饰向上折起，深衣前有密排浅色装饰，腰下可见多层织幅。",
   "background": "剑桥大学考古及人类学博物馆藏 LS.17485.EVN，由 Evans 拍摄。档案指名长者 Lipatan，与孙辈同穿 Batawi 礼服。",
-  "caveat": "馆方估计照片可能摄于一场婚礼。照片只取四分之三身，复原省去道具并简化腰间悬垂件，实际服装颜色未详。",
+  "caveat": "馆方估计照片可能摄于一场婚礼。档案仅收录四分之三身，服装实际颜色、下层与鞋履为演示性推定。",
   "sources": [
     [
       "剑桥大学考古及人类学博物馆 · Lipatan 与孙辈，LS.17485.EVN",
       "https://collections.maa.cam.ac.uk/photographs/310757/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成长者模特试戴上折布头饰，试穿密排浅色饰件的深色前开衣与多层下幅。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

@@ -25,7 +25,7 @@
   "material": "头布、披幅、短外衣、丝质围裹与皮鞋",
   "short": "长浅披幅斜跨胸部，盖过深色短外衣，下方的浅色围裹布垂至鞋边。",
   "background": "Mey 所编档案将所取人物识别为 Bohmong 首领之子。服饰注释记录浅色丝质下装和深色皮鞋。",
-  "caveat": "灰阶复原保留照片可辨层次。穿着者当时年龄、具体织物色值以及头布完整展开方式未录。",
+  "caveat": "照片以灰阶记录层次，穿着者当时年龄、织物实色和头布展开方式未录。鞋履和具体裹系为演示性推定。",
   "sources": [
     [
       "J. P. Mills 摄 · Wolfgang Mey 编，档案第 61 号，图版",
@@ -36,5 +36,12 @@
       "https://archive.org/download/j.-p.-mills-and-the-chittagong-hill-tracts/J.P._Mills_and_the_Chittagong_Hill_Tracts.pdf#page=270"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成马尔马成年模特试穿跨胸浅披幅、深色短外衣、长垂浅围布和浅色头布。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

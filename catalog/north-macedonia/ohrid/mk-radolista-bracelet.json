@@ -25,12 +25,19 @@
   "material": "青铜",
   "short": "镯体环形，端部搭接，有局部冲圈和细刻痕。",
   "background": "Kuzman 报告的图版 I 将多件同地青铜镯分别绘出，主图对应左上图。",
-  "caveat": "主图示单件开口镯，个人身份、衣袖及实际佩戴方式未详。",
+  "caveat": "主图用独立模特展示图版 I 左上青铜镯的搭接端。衣袖、原佩戴者及实物所处手腕位置未详。",
   "sources": [
     [
       "Pasko Kuzman · 拉多利什塔考古报告，图版 I",
       "https://www.paskokuzman.com/publications/prilog-radolishta-struga/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人将青铜镯戴在手腕，展示搭接端、局部冲圈与细刻线。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

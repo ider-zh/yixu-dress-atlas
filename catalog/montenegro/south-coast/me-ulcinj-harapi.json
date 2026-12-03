@@ -26,7 +26,7 @@
   "material": "黑白照片；织物未详",
   "short": "档案中的哈拉皮戴头巾，条纹上衣与浅裤对照。",
   "background": "乌尔齐尼博物馆教育出版物收录这张赴采蒂涅的代表团照片；地方档案关联当地非裔居民哈拉皮。",
-  "caveat": "主图取头肩和条纹上衣；裤装见所引原图。聚会着装与平日用衣的关系未载。",
+  "caveat": "主图根据所引图版与档案的头覆、条纹上衣、浅裤另做试穿。颜色、面料、条纹走势细部、鞋和固定方式为推定；聚会服饰与日常穿用关系未载。",
   "sources": [
     [
       "黑山国家博物馆教育图录 · 乌尔齐尼图库",
@@ -37,5 +37,12 @@
       "https://www.arkiva.me/Foto-Video/Foto-Arkivi-Ulqin/i-JDMRtPj"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年模型穿浅色头覆、条纹上衣与浅裤，以新姿态在空背景展示穿着结构。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

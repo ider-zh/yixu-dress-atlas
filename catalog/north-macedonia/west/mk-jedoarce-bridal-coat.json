@@ -26,7 +26,7 @@
   "material": "厚羊毛呢及饰带",
   "short": "象牙白长衣用窄红边区分开襟，后面留垂挂的假袖。",
   "background": "馆藏 13075 号，Gornik 婚礼外衣。",
-  "caveat": "主图按展品可见形态示意。内层婚服与袖摆固定方法需要额外证据。",
+  "caveat": "依据馆藏保留的衣缘、彩绣和假袖。主图的内搭、后侧垂挂与系法为推定。",
   "sources": [
     [
       "北马其顿共和国博物馆 · Museum With No Frontiers 馆藏图录",
@@ -37,5 +37,12 @@
       "https://museum.org.mk/page/etnologija"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构资料独立生成写实模特",
+    "promptSummary": "独立模特试穿窄红边象牙白婚衣，展示彩纹前片和后垂假袖。",
+    "reason": "已替换为独立模特试穿图，待独立人工对照史料复核。"
+  }
 }

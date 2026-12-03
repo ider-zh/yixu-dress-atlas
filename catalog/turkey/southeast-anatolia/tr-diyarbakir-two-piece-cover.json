@@ -25,7 +25,7 @@
   ],
   "short": "深色 çarşaf 由两片组成。一片从肩垂下并在身前交叠，另一片自头部覆盖上身与面部。",
   "background": "原图中央人物示意书中所述的迪亚巴克尔穆斯林女子出行装。图册并列本地基督徒女性及来自帕卢的库尔德女子。",
-  "caveat": "图册是为展览制作的摄影摆拍。复原用灰阶呈现。薄边、垂褶和下层衣物能否看见取决于披覆方式，内层剪裁未作推定。",
+  "caveat": "图册是展览摆拍。主图改用独立模特及偏侧角度，保留两片披覆关系。薄边、垂褶、色调及内层并无确切资料。",
   "sources": [
     [
       "盖蒂研究所藏本 · 第三部图版 XXII 与说明",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/tr-diyarbakir-two-piece-cover-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "1873 年《Les costumes populaires de la Turquie》第三部图版 XXII，以中央披覆人物为对象。Pascal Sébah 摄，盖蒂研究所藏本，公有领域。保留整张图版并缩放。"
+  "caption": "1873 年《Les costumes populaires de la Turquie》第三部图版 XXII，以中央披覆人物为对象。Pascal Sébah 摄，盖蒂研究所藏本，公有领域。保留整张图版并缩放。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特以新姿态展示肩披前襟交叠和另一片覆盖头部与面部的布。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

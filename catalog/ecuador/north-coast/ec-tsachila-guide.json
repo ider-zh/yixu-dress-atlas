@@ -26,7 +26,7 @@
   "material": "红粉披幅、深浅横条围布与多股饰串；材质未详",
   "short": "肩上红粉色宽布斜搭，腰下深布有平行浅色纹，胸前叠数道饰串。",
   "background": "照片在向导活动中呈现衣物，区分服饰、颈饰与当地可见的红色头发造型。",
-  "caveat": "主图限照片所见轮廓。原纤维、头发着色材料及服饰穿用频率未在图注明确。",
+  "caveat": "史料仅支持照片可见结构。原纤维、发式着色材料及服饰穿用频率不详，素色内层为展示搭配。",
   "sources": [
     [
       "图像档案 · calliopejen",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ec-tsachila-guide-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "calliopejen · CC BY-SA 2.0 · 缩放、转码"
+  "caption": "calliopejen · CC BY-SA 2.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示亮粉肩披、深色白带围幅、红腰结、胸串及前额发式。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

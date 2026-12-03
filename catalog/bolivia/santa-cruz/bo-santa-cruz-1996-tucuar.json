@@ -27,7 +27,7 @@
   ],
   "short": "深浅植物纤维从腰带垂下，浅色珠状种籽与羽饰沿髋部形成半圆的几道垂挂。",
   "background": "MUSEF 17647 为 1996 年的 Tucuar，目录称用于妇女节庆，植物束系在腰幅上，再附装饰线。",
-  "caveat": "图谱复原裁到腰腿，素色不透底布为展示用。馆方描述配件，具体穿着者、节庆及搭配无法确定。",
+  "caveat": "馆藏提供配件形态，具体穿着者、节庆及搭配未确定。试穿图采用不透的素色底层，系挂方式属演示性推定。",
   "sources": [
     [
       "玻利维亚国立民族志与民俗博物馆 · 瓜拉约 Tucuar，17647（图版）",
@@ -38,5 +38,12 @@
       "https://www.musef.gob.bo/medios/editorial/catalogos/2019_Vistiendo_Memorias.pdf#page=464"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示瓜拉约植物纤维围裙，呈现垂束和腰侧种籽及羽饰。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

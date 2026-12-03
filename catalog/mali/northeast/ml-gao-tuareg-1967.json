@@ -26,12 +26,19 @@
   ],
   "short": "额上浅调头巾由多层横褶交叠，一条布尾垂过肩头；深而宽的 V 形开口里露出较浅的 V 领，轻软宽衣在膝上聚褶。",
   "background": "Marli Shamir 1967 年在加奥拍摄，底片为史密森尼 EEPA 2013-009-0897a。说明将坐者归为图阿雷格人。",
-  "caveat": "复原只见一名坐者。照片中有动物挡住部分下衣，布面深浅由单色影像推定，裤脚和鞋不作复原依据。",
+  "caveat": "档案支持多层横褶头布、垂肩布尾和两重 V 领；搭配衣料、颜色及站立时的长度与垂褶为演示推定。",
   "sources": [
     [
       "史密森尼 Marli Shamir 摄影档案 · 加奥图阿雷格人，0897a",
       "https://africa.si.edu/archives/object/sova-eepa-2013-009-ref2902"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "以虚构成年模特的站姿展示浅色层叠头巾、深 V 外衣及浅色 V 形内领。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

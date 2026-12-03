@@ -25,12 +25,19 @@
   "material": "金、深色头部附件",
   "short": "一对细金环以深色小头像收端，环线相对简洁。",
   "background": "由奥赫里德保护机构与博物馆收藏，北马其顿共和国博物馆图录第 60 页下方列该件。",
-  "caveat": "按出土件展示。耳饰材料的细部，以及与头发或配套衣装的关系未录。",
+  "caveat": "主图用独立模特示意细金环、锥形金托和深色小头像。耳饰材料细部及原佩戴者的发式、衣装未录。",
   "sources": [
     [
       "北马其顿共和国博物馆 · 《非洲在马其顿》图录 p.60",
       "https://museum.org.mk/codeframe/external/media/source/%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B7%D0%B8/Afrika%20vo%20Makedonija.pdf#page=60"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人试戴细金耳环，以深色头像收端，展示环体和耳垂的关系。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

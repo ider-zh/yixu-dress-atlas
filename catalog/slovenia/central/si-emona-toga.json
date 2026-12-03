@@ -26,7 +26,7 @@
   "material": "原证据为镀金青铜像，服装面料未留存",
   "short": "雕像的长披自肩叠下，胸腹形成连续弧形深褶，下层贴近颈部。",
   "background": "馆方将人物辨为身穿托加与内衣的年轻男子。青铜光泽来自原物，并非织物色。",
-  "caveat": "主图采用衣模呈现可读的肩胸褶裥，浅色只作表现；整件织物的纤维和原色未确认。",
+  "caveat": "主图演示肩胸连贯深褶，衣色、纤维、系结方式和鞋履为推定。",
   "sources": [
     [
       "斯洛文尼亚国家博物馆 · 埃莫纳公民",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/si-emona-toga-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Daniel Thornton · CC BY 2.0 · 缩放、转码"
+  "caption": "Daniel Thornton · CC BY 2.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "立姿模特穿贴近颈部的内衣，长披由肩垂落并形成腹前连续弧形深褶。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

@@ -25,12 +25,19 @@
   "material": "银片制空心珠",
   "short": "低位空心珠与其余三枚大小相近，几枚位于耳环下弧上下。",
   "background": "Ungerman 图 61 第 2 件指向杜利察 1 号墓。同期比较里，这组东部样本和普雷斯帕湖下珠明显偏大的样本有差异。",
-  "caveat": "主图按同图第 2 件示形。断代取本地类型约 10 世纪，墓主年龄、性别未确认。",
+  "caveat": "试戴依据图 61.2，为耳饰佩戴与四珠位置的一种示意。断代依本地约 10 世纪同类判断，墓主年龄、性别以及衣装搭配未确认。",
   "sources": [
     [
       "捷克科学院考古研究所 · Šimon Ungerman，图 61.2",
       "https://www.arub.cz/wp-content/uploads/spisy_arub_69.pdf#page=112"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人试戴细上弧、下弧三枚珠与其下第四枚近似大小的四珠耳饰。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

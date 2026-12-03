@@ -43,5 +43,12 @@
   ],
   "reference": "images/py-alihuata-1932-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "阿根廷医生历史照片集，摄影者未录 · 公有领域 · 缩放、转码"
+  "caption": "阿根廷医生历史照片集，摄影者未录 · 公有领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿檐帽、带胸袋的棉布上衣及直筒长裤，清楚展示穿着面部。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

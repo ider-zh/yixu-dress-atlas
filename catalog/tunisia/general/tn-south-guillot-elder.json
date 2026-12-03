@@ -26,12 +26,19 @@
   "material": "单色银盐照片；原织物成分与颜色未详",
   "short": "成对照片中右侧男子头上与下颌有浅布多层缠绕。大披布斜跨胸前，一侧下端露出长流苏。",
   "background": "照片署名 Paul E. Guillot，目录把成对图版列为约 1910 年的南部人物。选用右侧可见年长外观与浅胡须的人像。",
-  "caveat": "原照片仅到腰部，实际年龄未载。复原以单色相片近似再现可见部分，未补造裤装。",
+  "caveat": "拍卖图录第 389 号支持浅色层叠头布、斜过胸前的大披布和流苏。织物原色、内层结构与扣系方式为演示推定。",
   "sources": [
     [
       "Bibliorare · 2014 年 12 月 18 日图录，印页 168，389 号",
       "https://www.bibliorare.com/fp/cat-vent_gros18-12-2014-cat/HTML/files/assets/common/downloads/publication.pdf#page=84"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构年长模特的不同转向与坐姿展示层叠头布、斜披衣与清晰的长流苏。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

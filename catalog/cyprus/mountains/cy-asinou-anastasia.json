@@ -26,7 +26,7 @@
   "material": "浅色平帽、长外衣、内层和红色系结；纤维未详",
   "short": "左下方的小型捐赠者形象戴浅色平帽，胸前有红色系结，长衣层次可辨。",
   "background": "Apsida 馆藏记录识别小像为阿纳斯塔西娅，所戴帽具有西方服饰特点。",
-  "caveat": "以壁画层的估年索引。馆藏指出捐赠者画法和服饰可能属于较晚层，单独落笔日期未确定。",
+  "caveat": "壁画层断代为估年，捐赠者的衣装可能属于较晚层，单独落笔时间未知。新主图用独立模特与坐姿示头帽、系结及袍层，颜色和下摆结构为推定。",
   "sources": [
     [
       "Apsida · 阿西努阿纳斯塔西娅壁画",
@@ -37,5 +37,12 @@
       "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/panagia-asinou-church/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特改作坐姿，示低浅帽、胸前红结、长内衣和外披。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

@@ -25,12 +25,19 @@
   "material": "铜合金",
   "short": "宽弓、V 线和回弯针脚组成扣件，末梢有小环状轮廓。",
   "background": "Curta 图 3 的第 1 件辨作普里莱普扣针。当地存多件相近附件。",
-  "caveat": "主图仅示出版图中左上角一件。缺乏足够证据判定穿者或扣在衣襟、肩部等具体位置。",
+  "caveat": "主图依据出版图中左上一件，在现代独立模特的肩布上演示扣件的一种用法。史料不能确定它原位于衣襟、肩部或其他部位，也不能确认穿者和衣料。",
   "sources": [
     [
       "Florin Curta · Archaeologia Bulgarica XVII，图 3",
       "https://www.archaeologia-bulgarica.com/en/wp-content/uploads/2016/01/PDF_website_Archelogia_Bulgarica_1_2013.pdf#page=10"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人用宽弓扣件固定肩布，示抬起的弓体与弯回针脚。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

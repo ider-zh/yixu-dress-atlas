@@ -25,7 +25,7 @@
   ],
   "short": "短围布贴近身体，两腿之间收束；腹前的布褶向下延展，两膝附近各有布缘。",
   "background": "馆方通过砂岩象神像上的 sampot 讨论前吴哥时期将织物的末端从两腿间向后收起的一种方式。",
-  "caveat": "图只复原腰至膝的服装结构；石雕所示为神祇着装，布料、色泽和穿着者为推定。",
+  "caveat": "雕像表现的是神祇着装。主图以现代模特演示雕像上可辨的短围布结构，布料、色泽、上衣及具体束系均为推定。",
   "sources": [
     [
       "大都会艺术博物馆 · 立姿象神 1982.220.7",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/kh-pre-angkor-ganesha-sampot-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "立姿象神 1982.220.7，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。"
+  "caption": "立姿象神 1982.220.7，大都会艺术博物馆 Open Access（CC0）。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成模特试穿膝上短围布，展示双腿各自收束、腹前布褶与中央垂片。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

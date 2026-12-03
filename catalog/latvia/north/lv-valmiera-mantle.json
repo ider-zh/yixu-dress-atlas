@@ -25,12 +25,19 @@
   "material": "羊毛混纺织料、流苏",
   "short": "披幅是一块细小明暗格相间的织料，图版的折边处露出排列密集的深色流苏。",
   "background": "斯特劳佩研究以图版并列中世纪当地女子复原形象和这件 14 世纪披幅。",
-  "caveat": "复原聚焦图版可见的边缘与织纹。织物尺寸、完整轮廓和原穿着者身份未据图推定。",
+  "caveat": "依据图版的小格纹与密集深色流苏示范披着。披法、尺寸、色调与内搭为推定，原穿着者身份未详。",
   "sources": [
     [
       "Vija Stikāne · 《14–16 世纪的斯特劳佩》，第 39 页",
       "https://lielstraupespils.lv/files/uploadfiles/Vija%20Stik%C4%81ne.%20Straupe%20during%20the%2014.-16th%20Century.pdf#page=39"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "独立模特把细双色方格披幅搭在双肩，前侧可见短而密的深色流苏。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

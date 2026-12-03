@@ -40,5 +40,12 @@
   ],
   "reference": "images/ro-saliste-c1910-elder-festive-apron-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "埃米尔·菲舍尔摄，ASTRA 博物馆 GD 68，罗马尼亚国家遗产研究院图版，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。保留整张合照及边框，等比缩放转为 WebP。"
+  "caption": "埃米尔·菲舍尔摄，ASTRA 博物馆 GD 68，罗马尼亚国家遗产研究院图版，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。保留整张合照及边框，等比缩放转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立年长模特演示浅头巾、宽袖衫、闭合胸衣、深色有穗前围和露出的长浅裙。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

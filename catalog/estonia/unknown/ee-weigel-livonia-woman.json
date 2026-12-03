@@ -26,12 +26,23 @@
   "material": "木刻所示毛皮饰边与布幅，实物材质未详",
   "short": "版画女子穿高领长斗篷，内见毛皮饰边长衣，头上为三尖头饰，身前另有串珠。",
   "background": "大英博物馆编号 1871,1209.3215，版画第 50 号。山墙状头饰和宽大斗篷可在所据 1639 年版中辨认。",
-  "caveat": "图谱依据历史服装书所画的具体人物。档案未有实物验证作者的用色、实际穿着地点或身份。",
+  "caveat": "版画第 50 号提供高领斗篷、三尖头饰、毛皮样饰边和串珠的外形；主图色调参考 1577 年着色扫描，衣料、织边、串珠的佩带与实际在地穿着情况未获实物证实。",
   "sources": [
     [
       "大英博物馆 · Livonica Femina，1871,1209.3215",
       "https://www.britishmuseum.org/collection/object/P_1871-1209-3215"
+    ],
+    [
+      "Internet Archive · 1577 年版第 50 号图版，着色扫描",
+      "https://archive.org/download/bub_gb_c5yCz4UNo58C/bub_gb_c5yCz4UNo58C.pdf#page=113"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人穿高领长斗篷、毛皮样边、三尖头饰与带串珠的长衣，采用新站姿。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

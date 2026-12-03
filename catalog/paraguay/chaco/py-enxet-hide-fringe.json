@@ -25,12 +25,19 @@
   "material": "皮革、玻璃珠；约 78 × 26 厘米",
   "short": "狭长皮面一缘开成长垂条，近边另有细珠缀饰。",
   "background": "馆藏使用围裙或裹裙类名称。短边尺寸和悬垂皮条可从档案图像辨认。",
-  "caveat": "制作、使用及实际采集日期未明确；采用早期收藏与入馆纪年，主图仅示物。",
+  "caveat": "制作、使用及实际采集日期未明确，采用早期收藏与入馆纪年。试穿图的系挂位置与素色搭配属演示性推定。",
   "sources": [
     [
       "史密森尼国家美洲印第安人博物馆 · 8/8908",
       "https://americanindian.si.edu/collections-search/object/NMAI_95982"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特示范佩戴带沿口细饰和成列长皮条的恩谢特流苏围片。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

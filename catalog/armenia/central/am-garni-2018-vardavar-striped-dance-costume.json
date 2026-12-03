@@ -27,7 +27,7 @@
   ],
   "short": "画面偏左、背向镜头的舞者穿红色细竖条纹长衣，腰间横束色泽偏浅、带花纹的腰饰，下缘可见深红内层。",
   "background": "照片记录瓦尔达瓦尔节在加尔尼神庙前的民俗舞。队列并穿不同色彩的服装，记录的是 2018 年活动现场的实际穿着。",
-  "caveat": "复原限于照片前排偏左的条纹衣舞者背面。正襟构造和帽饰局部被周围身影、姿势遮住，人物年龄与性别未见档案说明。",
+  "caveat": "照片支持背部细条纹、浅色花纹腰饰及深红下层。主图另用独立回身模特示意。正襟构造、帽饰细部及档案人物实龄与性别未获确认。",
   "sources": [
     [
       "TonJ · 加尔尼神庙前的瓦尔达瓦尔节民间舞蹈",
@@ -45,5 +45,12 @@
   "evidence": true,
   "reference": "images/am-garni-2018-vardavar-striped-dance-costume-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Armenian folk dance during \"Vardavar\".jpg，TonJ 摄；Wikimedia Commons，CC BY-SA 4.0。保留完整画幅，缩放并转为同许可的 WebP。"
+  "caption": "Armenian folk dance during \"Vardavar\".jpg，TonJ 摄；Wikimedia Commons，CC BY-SA 4.0。保留完整画幅，缩放并转为同许可的 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特侧背回首，展示红条纹长衣、浅纹腰饰与深红下层。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

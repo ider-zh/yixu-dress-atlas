@@ -26,7 +26,7 @@
   ],
   "short": "侧坐人物身着赭棕色素面袍，披搭橄榄绿色肩巾，腰间可见深色窄带。高锥帽的棕红帽身配暗绿帽尖和一圈蓝色帽箍。",
   "background": "16 世纪，将绘画和书法装裱为画册逐渐流行。这张画页用赭棕大色块刻画静坐的苏菲修行者，近袖口垂着一串念珠。",
-  "caveat": "服装层次、帽箍和色彩取自画页。衣物纤维、侧面闭合方式及画幅遮挡处均未详，复原图用素面织物示意。馆方的布哈拉归属为学术判断。",
+  "caveat": "画页提供帽箍、衣层及配色。新主图另用独立站姿展示，纤维、衣侧闭合和被挡物细部为推定。布哈拉为馆方的学术归属。",
   "sources": [
     [
       "大都会艺术博物馆 ·《德尔维什肖像》57.51.27 与公有领域图像",
@@ -39,5 +39,12 @@
   "country": "乌兹别克斯坦",
   "region": "亚洲",
   "evidence": true,
-  "reference": "images/uz-bukhara-16c-dervish-conical-cap-and-mantle-reference.webp"
+  "reference": "images/uz-bukhara-16c-dervish-conical-cap-and-mantle-reference.webp",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特站立示赭棕素袍、橄榄肩披、红棕高帽及蓝箍绿尖。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

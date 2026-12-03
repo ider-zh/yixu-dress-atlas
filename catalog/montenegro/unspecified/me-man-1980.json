@@ -27,7 +27,7 @@
   "material": "彩色照片；纤维未详",
   "short": "头部短帽为深红，深色上衣前缘露出浅衫。",
   "background": "拍摄者 Lidine Mia 将胶片照片标为黑山，保存了一种当时仍可见的衣装组合。",
-  "caveat": "年长按影像表现索引。确切年龄、短帽用料及具体村镇未载。",
+  "caveat": "年长按影像表现索引。确切年龄、短帽用料及具体村镇未载。主图由独立模特重新展示短帽与深外衣、浅衫的配搭，纤维和小处饰线为推定。",
   "sources": [
     [
       "图像档案 · Lidine Mia",
@@ -40,5 +40,12 @@
   ],
   "reference": "images/me-man-1980-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Lidine Mia · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Lidine Mia · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立年长男性以正侧近景展示暗红无檐短帽、同色饰线深外衣和细条浅衫。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

@@ -39,5 +39,12 @@
   ],
   "reference": "images/ec-manteno-cap-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "大都会艺术博物馆 · 1988.117.10 · CC0 · 缩放、转码"
+  "caption": "大都会艺术博物馆 · 1988.117.10 · CC0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试戴参考曼特尼奥陶像头部刻纹的贴头无檐帽，复原深底浅色几何纹。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

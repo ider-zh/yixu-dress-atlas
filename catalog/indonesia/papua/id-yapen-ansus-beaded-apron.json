@@ -25,12 +25,19 @@
   ],
   "short": "腰前的梯形 sirew 以玻璃珠编成，有回纹，下缘附彩布片。另有一串形似杨桃的黄色玻璃珠项饰。",
   "background": "展览图录按安苏斯传统分别记录腰前围片、项饰与其他珠饰，并说明玻璃珠及金属进入地方服饰的过程。",
-  "caveat": "复原聚焦围片和可见珠饰，内搭和下装示意。采用展览记录年，制作日期未详。",
+  "caveat": "图录照片及文字支持围片系法、玻璃珠与胸部可见层次，裙下部、完整搭配及颜色为演示性推定。采用展览记录年，制作日期未详。",
   "sources": [
     [
       "印度尼西亚教育文化部合展图录 · 安苏斯服装，印刷页 60–61",
       "https://repositori.kemendikdasmen.go.id/27452/2/Pameran%20Bersama%20Busana%20Tradisional%20Se%20Sulawesi%20Maluku%20dan%20Irian%20Jaya.pdf#page=68"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "依据展览图录印刷页 60 的照片及文字，独立合成成年模特试穿腰系梯形 sirew，展示彩色玻璃珠回纹、下缘彩布片及黄色杨桃形玻璃珠项饰。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

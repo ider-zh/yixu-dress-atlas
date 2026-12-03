@@ -25,7 +25,7 @@
   "material": "金",
   "short": "近球形的铃腹宽于颈部，顶端为较高的立体构件。照片以灰阶记录立体反光。",
   "background": "馆藏 1974.271.2 将器物列为铃形坠，可与贝拉瓜斯鹰形坠比较两种立体形态。",
-  "caveat": "使用馆方断代范围，索引归入前殖民图录。复原维持旧照片灰阶，金属在原场合的光泽和系挂位置未详。",
+  "caveat": "使用馆方断代范围，索引归入前殖民图录。金色以馆藏材料说明为依据，具体光泽、系绳和系挂部位为演示性推定。",
   "sources": [
     [
       "大都会艺术博物馆 · 铃形金坠 1974.271.2",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/pa-veraguas-bell-pendant-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "The Metropolitan Museum of Art，1974.271.2，Open Access CC0，照片缩放转 WebP。"
+  "caption": "The Metropolitan Museum of Art，1974.271.2，Open Access CC0，照片缩放转 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试戴馆藏铃形金坠，呈现球腹、收窄的颈部和立体顶饰，参考馆藏高度。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -27,7 +27,7 @@
   ],
   "short": "白色缎面礼服有宽领口和密排交叠的胸褶，短泡袖堆叠出数层布结状褶饰。腰间有粉红花饰，宽大裙摆随坐姿铺开。",
   "background": "斐迪南·格奥尔格·瓦尔德米勒在画面右下署年 1839。维也纳博物馆将此画纳入比德迈尔时期陈列；同馆题名提及白色缎衣，肖像提供了衣物缎面反光和褶线的视觉证据。",
-  "caveat": "馆录未明确人物身份和年龄，按女性肖像收录。复原图的裙摆下沿、鞋履、内衬结构、纤维成分和椅子靠背细节均依据画面作适度推定。",
+  "caveat": "馆录未明确人物身份和年龄。试穿示意依据画中礼服与腰间花饰，裙摆下沿、鞋履、内衬结构和纤维成分为推定。",
   "sources": [
     [
       "维也纳博物馆 · Sitzendes Mädchen in weißem Atlaskleid，9666",
@@ -40,5 +40,12 @@
   ],
   "reference": "images/at-waldmuller-1839-ivory-satin-dress-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "斐迪南·格奥尔格·瓦尔德米勒，1839 年，维也纳博物馆 9666。摄影 Birgit und Peter Kainz，CC BY 4.0 Wien Museum。由馆方整图等比转为 WebP，未裁切。"
+  "caption": "斐迪南·格奥尔格·瓦尔德米勒，1839 年，维也纳博物馆 9666。摄影 Birgit und Peter Kainz，CC BY 4.0 Wien Museum。由馆方整图等比转为 WebP，未裁切。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特站姿试穿象牙白缎面礼服，展示宽领、交叠胸褶、泡袖、腰际粉花和宽裙。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

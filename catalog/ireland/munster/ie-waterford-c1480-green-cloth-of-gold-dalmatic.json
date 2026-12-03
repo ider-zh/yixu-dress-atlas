@@ -30,7 +30,7 @@
   ],
   "short": "取沃特福德基督教堂图组 IMG_4758 正前方展柜中的 T 形礼服。宽袖在身侧展开，两条窄红边饰带从肩部纵向下垂，金地上间见深绿纹样。",
   "background": "沃特福德馆藏同套达尔马提卡礼服体现爱尔兰港口城市教会对欧洲织物与刺绣的采购。虚拟馆藏说明记录了绿绒金地与石榴纹，也指出绣带上可辨认若干圣徒形象。",
-  "caveat": "基督教堂展柜照片未注单件编号，按同组馆藏和可见外形定位。复原依据礼服外侧，内穿浅色袍、人体比例和布料垂坠作示意。",
+  "caveat": "照片未注单件编号，按同组馆藏和可见外形定位。试穿示意根据外侧形制，打底白袍、垂坠及刺绣细部为推定。",
   "sources": [
     [
       "沃特福德宝藏博物馆 · 中世纪博物馆礼服展",
@@ -45,5 +45,12 @@
       "https://askaboutireland.ie/reading-room/arts-literature/the-virtual-museum/waterford-museum-of-treas/ecclesiastical/the-waterford-dalmatic/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿金地绿纹达尔马提卡，展示宽袖、金地绿纹和肩垂红边绣带。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

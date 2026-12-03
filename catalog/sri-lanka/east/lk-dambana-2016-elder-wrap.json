@@ -27,12 +27,19 @@
   ],
   "short": "坐姿人物将白色布料叠裹腰腿，布幅在腿前形成斜褶，下缘有细窄蓝纹，足部露出。",
   "background": "摄影者在文件说明中辨认人物为当地维达领袖乌鲁瓦里格·万尼拉·阿托。图录取该次访问所见单人坐像。",
-  "caveat": "复原聚焦腰裹布与双腿，衣物层数和包裹顺序未经记录。照片对应一位穿者的实际搭配。",
+  "caveat": "照片对应一位实际穿者的搭配，衣层及包裹顺序未经记录。相配上衣和座具为演示性选择。",
   "sources": [
     [
       "维基共享资源 · 20160126 Sri Lanka 3926 Dambana sRGB",
       "https://commons.wikimedia.org/wiki/File:20160126_Sri_Lanka_3926_Dambana_sRGB_(25143078323).jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成斯里兰卡长者模特试穿白色腰裹布，展示腿前斜褶、细窄蓝边和裸足。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

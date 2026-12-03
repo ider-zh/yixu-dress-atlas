@@ -33,5 +33,12 @@
       "https://www.kamra.si/mm-elementi/porocna-fotografija-ludvika-gutenbergerja-in-marije-roj-premru/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立成年模特展示浅高领、收腰、展开的袖线及下垂浅纱。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

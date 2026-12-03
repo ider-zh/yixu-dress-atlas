@@ -38,5 +38,12 @@
   ],
   "reference": "images/kh-ban-lung-child-button-shirt-shorts-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "班隆儿童，Joshua Jensen 摄，CC BY 2.0。原图缩放并转为 WebP。"
+  "caption": "班隆儿童，Joshua Jensen 摄，CC BY 2.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成柬埔寨儿童模特穿深色翻领短袖衫、松身橙褐短裤、凉鞋和细手镯。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

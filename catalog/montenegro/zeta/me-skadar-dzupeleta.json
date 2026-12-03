@@ -26,7 +26,7 @@
   "material": "织物；横向纹带",
   "short": "深色裙体下部外扩，横纹随裙体弧面排列。",
   "background": "采蒂涅民族志馆将物件归入湖区阿尔巴尼亚女装。",
-  "caveat": "目录未注明湖的哪一岸，本条以跨境湖区索引，裙体以外的穿法未载。",
+  "caveat": "目录未注明湖的哪一岸，本条以跨境湖区索引。主图示范深色钟形裙下部外扩及随裙面展开的浅横带，上衣、背心、鞋和具体穿法为推定。",
   "sources": [
     [
       "图像档案 · Sailko／黑山国家博物馆民族志馆",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/me-skadar-dzupeleta-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码"
+  "caption": "Sailko／黑山国家博物馆民族志馆 · CC BY 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人穿深色钟形裙，展示着身后的紧腰、外扩裙体与浅色横纹。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

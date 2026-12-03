@@ -26,7 +26,7 @@
   "material": "深色帽与翻领织物外衣，纤维未详",
   "short": "肖像中的杜特卡戴下弯宽沿深色帽，上衣翻领较尖，袖口接小颗深色纽扣。",
   "background": "Martin Martinček 拍摄了多张杜特卡的人像，馆藏另一张图的题名明确称其为编篮人。",
-  "caveat": "只复原照片可辨的坐姿和上衣层次。帽料为图像质感判断，衣着实际色泽未记录。",
+  "caveat": "依据原照可辨的头部与上衣衣层。试穿以不同人物和坐姿呈现，帽料、衣色、下装与未见结构属推定。",
   "sources": [
     [
       "斯洛伐克国家美术馆 · UP-DK 2954",
@@ -37,5 +37,12 @@
       "https://www.webumenia.sk/dielo/SVK:SNG.UP-DK_2934"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立年长模特演示深色下弯宽檐帽、尖折襟与袖扣。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

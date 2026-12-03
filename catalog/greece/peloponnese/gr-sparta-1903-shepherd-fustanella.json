@@ -25,7 +25,7 @@
   ],
   "short": "背向镜头的牧人肩上是深色外披，腰下露出卷褶明显的浅色短裙，腿部另有深色衣物。",
   "background": "摄影师弗雷德里克·布瓦索纳的照片档案将前景人物识别为穿 fustanella 百褶裙的牧人。",
-  "caveat": "图沿用背面视角展示裙褶。正面衣服、实际颜色、下腿绑束方式和鞋材未详。",
+  "caveat": "原照为背视。主图用独立模特回身展示浅色褶裙与深色披层；前身衣服、准确颜色、下腿绑束和鞋材为推定。",
   "sources": [
     [
       "弗雷德里克·布瓦索纳 · 斯巴达附近牧人照片",
@@ -34,5 +34,12 @@
   ],
   "reference": "images/gr-sparta-1903-shepherd-fustanella-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Frédéric Boissonnas 摄，维基共享资源标为公有领域。原图缩放并转为 WebP。"
+  "caption": "Frédéric Boissonnas 摄，维基共享资源标为公有领域。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特回身展示浅色百褶短裙、深披与腿衣，面孔可辨。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

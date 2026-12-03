@@ -26,7 +26,7 @@
   ],
   "short": "三位儿童中靠左的一位叠戴布头巾，银色扣子排列在深调衣襟上，肩头另有浅色布幅。",
   "background": "Ivor Hugh Norman Evans 摄，剑桥大学考古及人类学博物馆藏 LS.17529.EVN。同场可见两位巴瑶男子、三位儿童，节日为开斋节。",
-  "caveat": "复原取三位儿童中的左位，保留可见衣扣及肩披，衣扣的实际数量及细排未详。确切年龄、性别、颜色和下装收边未详。",
+  "caveat": "服饰依据档案合影中三位儿童的左位。衣扣数量与排法、穿者确切年龄和性别、配色、下装收边和鞋履未详。",
   "sources": [
     [
       "剑桥大学考古及人类学博物馆 · 开斋节影像 LS.17529.EVN",
@@ -37,5 +37,12 @@
       "https://collections.maa.cam.ac.uk/photographs/305518/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成巴瑶儿童模特试戴叠布头巾，试穿有密排银扣的深衣和浅色肩披。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

@@ -25,12 +25,19 @@
   "material": "浅色短袖衣；纤维未详",
   "short": "最左前方侧向儿童穿浅色短袖衣，袖口在上臂处有一道折边。",
   "background": "档案记录塞浦路斯红十字会分发物资，前景儿童的上衣清楚。",
-  "caveat": "按可辨位置复原上半身。本人未具名；衣料、下装和款式来源未录。",
+  "caveat": "原照仅可辨最左方儿童的上半身和上臂折边。主图由独立儿童采用新姿态试穿，料色、下装、鞋和具体裁片为推定。",
   "sources": [
     [
       "红十字国际委员会视听档案 · 图 42346",
       "https://avarchives.icrc.org/Picture/42346"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立儿童从正面偏侧试穿浅色短袖上衣，显示上臂窄折边。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

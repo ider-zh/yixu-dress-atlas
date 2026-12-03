@@ -27,7 +27,7 @@
   ],
   "short": "高毡帽外绕布巾，深色短外衣配一道宽厚浅色束腰。裤腿从髋部宽褶逐渐收至踝部。",
   "background": "图册以这位留灰白长须的男子示意埃尔祖鲁姆周边农夫穿着，同时记下毛织衣料、缠绕式束带和系带皮鞋。",
-  "caveat": "图册是为展览制作的摄影摆拍。年长者按影像外观归类，确岁未载。黑白重绘不指定头巾颜色或穿者的社群身份。",
+  "caveat": "档案为展览摆拍。年长者仅据档案外观归类，实岁及社群身份未载。主图另用独立模特试穿，头巾配色、面料及鞋履为推定。",
   "sources": [
     [
       "盖蒂研究所藏本 · 第三部图版 XIX 与说明",
@@ -40,5 +40,12 @@
   ],
   "reference": "images/tr-erzurum-farmer-kasak-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "1873 年《Les costumes populaires de la Turquie》第三部图版 XIX，以中央留灰白长须的男子为对象。Pascal Sébah 摄，盖蒂研究所藏本，公有领域。保留整张图版并缩放。"
+  "caption": "1873 年《Les costumes populaires de la Turquie》第三部图版 XIX，以中央留灰白长须的男子为对象。Pascal Sébah 摄，盖蒂研究所藏本，公有领域。保留整张图版并缩放。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立年长模特坐姿展示缠巾高帽、深短外衣、宽浅束腰和收踝宽裤。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

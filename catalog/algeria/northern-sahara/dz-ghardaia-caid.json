@@ -26,7 +26,7 @@
   ],
   "short": "头顶深调圆帽有水平环线，浅布由耳侧垂落至肩。大幅浅色披衣在胸前收拢，下部形成纵垂褶。",
   "background": "Frédéric Gadmer 的彩色玻璃片 A61354S 题为《盖尔达耶地方长官肖像》，见阿尔贝·卡恩博物馆档案。",
-  "caveat": "原图证实其地方长官身份和拍摄地点。披衣的具体裁法、扣件和原材未详，复原沿用照片里的浅深关系。",
+  "caveat": "照片证实地方长官身份和拍摄地。演示采用独立模特并保留服饰的明暗关系；具体裁法、扣件和原材未详。",
   "sources": [
     [
       "阿尔贝·卡恩博物馆 · Portrait du caïd de Ghardaïa，A61354S",
@@ -43,5 +43,11 @@
   ],
   "reference": "images/dz-ghardaia-caid-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Frédéric Gadmer／上塞纳省阿尔贝·卡恩博物馆，A61354S，CC BY-SA 4.0。全图等比缩放并转为 WebP。"
+  "caption": "Frédéric Gadmer／上塞纳省阿尔贝·卡恩博物馆，A61354S，CC BY-SA 4.0。全图等比缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构成年模特的坐姿展示深色圆帽、浅色侧垂头布和胸前收拢的宽披衣。"
+  }
 }

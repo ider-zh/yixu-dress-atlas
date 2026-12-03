@@ -26,7 +26,7 @@
   "material": "淡色衫、宽檐帽与暖深底彩花裙；纤维未详",
   "short": "可见白衫和浅色帽，宽摆深裙近下缘排列蓝绿红花纹。",
   "background": "照片是对一套地方服装的呈现，保留不同颜色的花样边饰。",
-  "caveat": "以穿着展示作为样本。主图按照片近似细花，原织法及日常使用程度未录。",
+  "caveat": "以照片中的穿着展示作为样本。试穿图近似裙缘细花，原织法及日常使用程度未录。",
   "sources": [
     [
       "图像档案 · Belenpro",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ec-cuenca-chola-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Belenpro · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Belenpro · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特以自然站姿试穿白色短袖衫、浅色宽檐帽和下缘彩绣的深色宽摆裙。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

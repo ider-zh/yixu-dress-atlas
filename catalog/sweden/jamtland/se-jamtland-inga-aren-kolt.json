@@ -25,7 +25,7 @@
   ],
   "short": "着色照片中，英加戴红色尖帽，穿深蓝 kolt，胸前饰片有红绿等色条，几何织带束腰，衣摆饰红带与深色带。",
   "background": "海伦妮·索菲·埃德隆德拍摄了英加·奥伦的全身独照，也为她与玛丽亚·林达尔拍过双人像。双人像中英加在左。萨米服饰的版型和装饰随地区而异。",
-  "caveat": "原照片经过手工着色，颜色来自照片的历史着色层，后背结构和具体织物为推定。",
+  "caveat": "照片经过手工着色。主图用独立模特按着色层示意，色带排序细节、后背结构和具体织物为推定。",
   "sources": [
     [
       "北欧博物馆馆藏照片 · 英加·奥伦独照（DigitaltMuseum 镜像）",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/se-jamtland-inga-aren-kolt-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "海伦妮·索菲·埃德隆德摄，北欧博物馆馆藏，经 DigitaltMuseum 公开镜像提供。镜像标注无已知出版限制。手工着色原图已转换为 WebP。"
+  "caption": "海伦妮·索菲·埃德隆德摄，北欧博物馆馆藏，经 DigitaltMuseum 公开镜像提供。镜像标注无已知出版限制。手工着色原图已转换为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年模特穿尖顶红帽、深蓝 kolt、多色胸饰、几何织带及有红浅深横边的衣摆。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

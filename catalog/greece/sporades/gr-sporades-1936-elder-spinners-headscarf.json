@@ -26,7 +26,7 @@
   ],
   "short": "站姿女子的浅纹头巾沿脸颊围下，衣袖收在腕部，宽褶裙下方可见浅暗横带和包足的低鞋。",
   "background": "安东尼斯·伊科诺米迪斯的馆藏照片题名为纺羊毛的年长女子，记录了地方纺织劳动与日常着装。",
-  "caveat": "去除纺具以便看衣服。照片为单色，织料、配色、头巾结法和裙身背面未详。",
+  "caveat": "原照为单色。主图取头巾、收腕袖与裙缘横纹，不展示纺具；织料、配色、系巾和裙身背面未详。",
   "sources": [
     [
       "希腊文学与历史档案 ELIA／MIET · 纺羊毛的年长女子 22_542607",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/gr-sporades-1936-elder-spinners-headscarf-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Antonis Oikonomidis 摄，希腊文学与历史档案 ELIA／MIET 22_542607，CC BY 4.0。原图缩放并转为 WebP。"
+  "caption": "Antonis Oikonomidis 摄，希腊文学与历史档案 ELIA／MIET 22_542607，CC BY 4.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立长者模特展示浅纹头巾、收腕长袖与有浅暗横带的宽褶裙。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

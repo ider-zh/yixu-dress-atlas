@@ -26,7 +26,7 @@
   "material": "照片所见衣料和金属首饰，具体材质未详",
   "short": "女性以宽深色布带贴着前额，再在头顶打结。颈间叠绕数层织物，浅色镂织披肩落至上臂，双腕佩细环。",
   "background": "原卡属于以摩洛哥东部为题的法文系列。通过明确地点和穿者的照片，可以观察乌季达一例搭配。",
-  "caveat": "复原依照这张黑白明信片，布料原色、是否同一成套服饰和人的具体年龄没有确证。",
+  "caveat": "黑白明信片支持额带、头顶系结、颈部织物叠层与浅色镂织披肩。配色、下装和相关织物的材质为推定。",
   "sources": [
     [
       "法国犹太艺术与历史博物馆 · La France au Maroc Oriental",
@@ -39,5 +39,11 @@
   ],
   "reference": "images/mo-oujda-1910-jewish-woman-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "《La France au Maroc Oriental》乌季达明信片，Commons 标注公有领域。完整画幅转为 WebP。"
+  "caption": "《La France au Maroc Oriental》乌季达明信片，Commons 标注公有领域。完整画幅转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以新面貌和斜侧立姿演示宽额带的头顶系结、颈间叠布、浅色镂织披肩及细手镯。"
+  }
 }

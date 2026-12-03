@@ -2,7 +2,10 @@
   "id": "vn-haiduong-1632-duchess-gold-bordered-robe",
   "title": "1632 年东阳寺阮世美夫人像的金纹衣边与宽袖",
   "date": 1632,
-  "yearRange": [1632, 1632],
+  "yearRange": [
+    1632,
+    1632
+  ],
   "when": "1632 年（木像原型的馆方标签断代）",
   "era": "工业革命前",
   "country": "越南",
@@ -11,13 +14,21 @@
   "vietnamRegion": "北部",
   "indexPlace": "越南 · 历史上的海阳省东阳寺",
   "place": "越南美术博物馆展签将原型木像标为海阳省四岐地区东阳寺（Chùa Đông Dương）来源。复原采用河内馆内的陈列造像。",
-  "group": ["女性", "贵族"],
+  "group": [
+    "女性",
+    "贵族"
+  ],
   "evidence": true,
   "evidenceType": "馆陈木雕肖像 · 阮世美郡公夫人像",
-  "tags": ["后黎朝", "宽袖", "金纹缘饰", "木雕"],
+  "tags": [
+    "后黎朝",
+    "宽袖",
+    "金纹缘饰",
+    "木雕"
+  ],
   "short": "木像作盘坐状，圆形内领外叠斜襟。金色卷纹缘带由双肩延伸至胸口和衣缘。肩上金纹下排列垂饰，袖片铺向盘坐的膝侧。",
   "background": "造像表现后黎朝时期北部贵族女性的服饰层次。越南美术博物馆展签将人物记为郡公阮世美（Nguyễn Thế Mỹ）的夫人，赋予雕像明确的身份与地域线索。",
-  "caveat": "以博物馆陈列的复制像所见为依据，1632 年指展签所列原型断代。木雕漆层不能直接证明织物材质、染色或刺绣工艺，复原将其可辨颜色和金色缘饰转译为可穿服装。",
+  "caveat": "以博物馆陈列复制像可辨服饰形式为依据，1632 年指展签所列原型断代。木雕漆层不能直接证明纤维、染色或刺绣工艺，颜色、织法以及立姿下的落褶为推定。",
   "sources": [
     [
       "Daderot · 越南美术博物馆展件与展签原照，CC0",
@@ -34,5 +45,12 @@
   ],
   "reference": "images/vn-haiduong-1632-duchess-gold-bordered-robe-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Daderot 摄，越南美术博物馆陈列之阮世美郡公夫人像与展签，维基共享资源 CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。缩放转为 WebP，未裁切。"
+  "caption": "Daderot 摄，越南美术博物馆陈列之阮世美郡公夫人像与展签，维基共享资源 CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。缩放转为 WebP，未裁切。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成越南成年模特以站姿试穿斜襟长袍，展示圆内领、肩至胸襟的金色卷纹缘带与肩下垂饰。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

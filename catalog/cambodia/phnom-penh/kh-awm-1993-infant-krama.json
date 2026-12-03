@@ -25,12 +25,19 @@
   ],
   "short": "坐姿母亲怀里的新生儿被一幅格巾（krama）包起，数层布折汇在抱持的手臂前。",
   "background": "澳大利亚战争纪念馆在照片题注中明确把包裹新生儿的布标为传统格巾 krama。这是格巾在照料婴儿时使用的一例。",
-  "caveat": "图仅以颈部以下示出照片中的布层。原件为黑白照，颜色、材质和包裹方向为推定。",
+  "caveat": "原件为黑白照。主图使用独立模特示范格巾包裹，颜色、材质、包裹方向、相配衣物和座具为推定。",
   "sources": [
     [
       "澳大利亚战争纪念馆 · 裹格巾的新生儿 P03258.438",
       "https://collection.awm.gov.au/C958443"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成人及婴儿演示格纹 krama 包裹，展示婴儿被抱持时汇集在成人前臂处的布褶。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

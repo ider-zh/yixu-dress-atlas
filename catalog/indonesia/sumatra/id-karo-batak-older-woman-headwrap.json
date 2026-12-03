@@ -39,5 +39,12 @@
   ],
   "reference": "images/id-karo-batak-older-woman-headwrap-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "塔西洛·亚当摄，热带博物馆 TM 10005389，CC BY-SA 3.0。原图缩放并转为 WebP。"
+  "caption": "塔西洛·亚当摄，热带博物馆 TM 10005389，CC BY-SA 3.0。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成卡罗巴塔克长者佩戴横展头巾，以侧折布端和深浅细纹说明其形态。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

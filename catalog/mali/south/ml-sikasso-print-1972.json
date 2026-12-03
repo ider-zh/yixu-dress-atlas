@@ -26,7 +26,7 @@
   ],
   "short": "画面中央的女子从背后可见棕红浅点布、方形背领和稍外展的长下摆，头巾花色与衣身接近。",
   "background": "Fred P. M. van der Kraaij 于 1972 年记录了锡卡索的展会。彩色反转片保留同场不同织物的色泽。",
-  "caveat": "背面细节较清晰，正面裁剪和腰间接合方式看不清。复原参照该女子的背面轮廓。",
+  "caveat": "档案支持方形背领、棕红浅点布及长下摆的轮廓；正面裁剪与腰部缝合方式未获确认。",
   "sources": [
     [
       "莱顿非洲研究中心 · Fred van der Kraaij 收藏，第 02–021 号",
@@ -39,5 +39,11 @@
   ],
   "reference": "images/ml-sikasso-print-1972-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Fred P. M. van der Kraaij 摄于 1972 年，CC BY-SA 4.0。保留首帧画幅并转为 WebP。"
+  "caption": "Fred P. M. van der Kraaij 摄于 1972 年，CC BY-SA 4.0。保留首帧画幅并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构模特的独立斜后站姿展示棕红浅点长衣、方形背领与配色头巾。"
+  }
 }

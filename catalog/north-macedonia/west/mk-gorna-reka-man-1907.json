@@ -26,7 +26,7 @@
   "material": "历史影像；未核实织物纤维",
   "short": "浅头巾与浅裤在暗色腰层、短外衣两端产生对比。",
   "background": "原图为上雷卡一名阿尔巴尼亚裔男子的衣装记录。",
-  "caveat": "主图示可辨正面和灰阶。照片中的布层颜色、穿用场合未确证。",
+  "caveat": "试穿按照片可辨的衣层和明暗呈现，颜色、纤维、后身和穿用场合未获证实。",
   "sources": [
     [
       "图像档案 · Bajazid Elmaz Doda",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/mk-gorna-reka-man-1907-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Bajazid Elmaz Doda · 公共领域 · 缩放、转码"
+  "caption": "Bajazid Elmaz Doda · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特展示浅头巾与浅宽裤、深色腰层和短外衣。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

@@ -26,12 +26,19 @@
   "material": "浅长衣和兜头披布；纤维未详",
   "short": "衣裙及踝，披布遮头并向肩背垂落，穿者赤足。",
   "background": "马耳他旅游研究期刊引用威尼斯骑士圭多蒂的草图来辨识长衣及披布。",
-  "caveat": "主图省略画中篮筐。画稿未录村镇及纤维，色调采用研究所刊图版的可见色。",
+  "caveat": "依据画稿可辨的及踝裙衣、遮头披布和赤足。主图的原色、纤维、背部构造和确切穿用场合未证。",
   "sources": [
     [
       "Futouristic · 早期比尔古女性服饰研究图 3",
       "https://futouristic.scholasticahq.com/article/131672.pdf#page=21"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立赤足模特穿接近脚踝的浅裙，外披遮头并从肩向后垂落。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

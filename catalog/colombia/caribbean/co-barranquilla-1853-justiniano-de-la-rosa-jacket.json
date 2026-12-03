@@ -43,5 +43,12 @@
   ],
   "reference": "images/co-barranquilla-1853-justiniano-de-la-rosa-jacket-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "弗雷德里克·埃德温·丘奇绘，《巴兰基亚男孩肖像》，库珀·休伊特史密森尼设计博物馆 1917-4-713，路易斯·P. 丘奇赠。维基共享资源标注为公有领域，图版按原比例转制为 WebP，未裁切。"
+  "caption": "弗雷德里克·埃德温·丘奇绘，《巴兰基亚男孩肖像》，库珀·休伊特史密森尼设计博物馆 1917-4-713，路易斯·P. 丘奇赠。维基共享资源标注为公有领域，图版按原比例转制为 WebP，未裁切。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特试穿深色翻领外套、浅色高尖领竖褶衬衫及米色领巾。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

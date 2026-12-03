@@ -48,5 +48,12 @@
     ]
   ],
   "evidence": true,
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特站立演示贴覆头部的深色薄纱、肩披与喉下小扣。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

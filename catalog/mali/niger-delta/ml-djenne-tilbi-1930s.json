@@ -25,7 +25,7 @@
   ],
   "short": "浅棉袍上以接近底布色泽的丝线直接绣出小螺旋，部分纹样相接，边上还有细长线形轮廓。",
   "background": "Bernhard Gardi 刊出巴塞尔文化博物馆 III 26’553 的图 5。研究把刺绣定于 20 世纪 30 年代，指出它与用盘线形成的螺旋不同。",
-  "caveat": "图版只显示刺绣局部。复原按图展示近色丝线与布面，领口之外的裁剪和整体纹样布局未详。",
+  "caveat": "图版只显示刺绣局部。演示依据近本色小螺旋和细长线形纹样制作；整袍裁剪、下装与完整刺绣布局为推定。",
   "sources": [
     [
       "Bernhard Gardi · 巴塞尔文化博物馆，III 26’553，图注",
@@ -36,5 +36,11 @@
       "https://www.panafprehistory.org/images/uploads/LES_BOUBOUS_MALIENS-_UNE_TRADITION_MILLENAIRE_Bernhard_Gardi.pdf#page=11"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "用虚构成年模特演示浅棉袍及与底布近色的小螺旋丝线刺绣。"
+  }
 }

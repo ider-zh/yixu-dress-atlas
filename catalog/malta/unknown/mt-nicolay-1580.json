@@ -26,7 +26,7 @@
   "material": "头饰、衣身、长裙；纤维未详",
   "short": "版画用黑白线条表现衣身轮廓、裙部垂纹和头部配搭。",
   "background": "尼科莱 1551 年经马耳他，现条目所用的是 1580 年意大利语版画页。",
-  "caveat": "1580 年指本版出版。灰阶复原依图，不据画中姿态推断穿者职业、社会身份或原料。",
+  "caveat": "1580 年指本版出版。主图依据版画可辨的头披、长衣与褶线展示，颜色、材质、腰束和搭配鞋履未获确认。",
   "sources": [
     [
       "拉斯卡里迪斯基金会 · 1580 年版《马耳他岛的女子》",
@@ -37,5 +37,12 @@
       "https://www.um.edu.mt/library/oar/bitstream/123456789/22054/1/17PHDHST001.pdf#page=91"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特展示贴头披布、长衣整体轮廓和自然下坠的垂纹。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

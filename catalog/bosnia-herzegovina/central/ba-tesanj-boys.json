@@ -39,5 +39,12 @@
   ],
   "reference": "images/ba-tesanj-boys-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "摄影者未署名／Tesanj.net · 公共领域 · 缩放、转码"
+  "caption": "摄影者未署名／Tesanj.net · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "档案前排两位男孩穿着的短帽与扣式上衣对应两位独立儿童模特，区分长短外层。颜色、织物和剪裁细节属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

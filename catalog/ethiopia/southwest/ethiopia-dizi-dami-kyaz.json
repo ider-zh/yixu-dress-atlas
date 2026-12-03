@@ -27,7 +27,7 @@
   "material": "额饰材质未知",
   "short": "Frobenius 档案中的达米 kyaz 长者戴有锥形额饰，底部呈圆片。外披带兜帽，可见浅色宽边和多处流苏。",
   "background": "Eike Haberland 的影像以地区和人物角色为线索。Frobenius 合作展览将此例列在社群领袖主题下，目录编号 FoA 37-Ha06-08。",
-  "caveat": "断代跨越 1974 年，按档案区间的中间年归组。黑白照片中的配色、额饰材质和未见部分作示意处理。",
+  "caveat": "年代按跨越 1974 年的档案区间归组。档案照支持锥形额饰、圆形底座与宽边流苏兜帽；饰件材质、染色及系法为推定。",
   "sources": [
     [
       "Frobenius 研究所合作展览 · Community leaders，FoA 37-Ha06-08",
@@ -38,5 +38,12 @@
       "https://www.frobenius-institut.de/en/aktuelles/wax-and-gold-eng"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "以虚构老年模特的不同视角展示有圆形底盘的锥形额饰与具宽边流苏的兜帽。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

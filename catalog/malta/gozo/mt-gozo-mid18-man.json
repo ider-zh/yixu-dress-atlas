@@ -26,12 +26,19 @@
   "material": "高冠帽、前胸带饰上衣、及膝裤和袜鞋；纤维未详",
   "short": "画稿男子帽顶较高，浅袖伸出，躯干前部有饰，下装止于膝附近，露出袜鞋。",
   "background": "同一手稿图版保留 18 世纪中叶的男性和女性服饰表现。",
-  "caveat": "按图版示意可见比例，原始色彩、纤维和穿用场合未录。",
+  "caveat": "依据灰阶画稿可辨的帽形、袖身对照、衣前装饰及及膝裤，原色、纤维、装饰精细形状及穿用场合未录。",
   "sources": [
     [
       "马耳他大学 · Cassar-Pullicino《马耳他服饰史札记》",
       "https://www.um.edu.mt/library/oar/bitstream/123456789/124271/1/Notes_for_a_history_of_Maltese_costume.pdf#page=9"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立模特展示高冠帽、浅袖、前身饰边及膝裤与袜鞋。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

@@ -26,12 +26,19 @@
   ],
   "short": "方领上衣有宽肩带及横带纹，收腰以下外展；下身围布长至脚踝，颈前有三枚浅色圆片。",
   "background": "Marli Shamir 1968 年在加奥附近记录该人物。史密森尼底片编号 EEPA 2013-009-0915 的档案标题将人物归为桑海。",
-  "caveat": "单色底片可辨深浅与外形，配色、贴身结构、圆片材质和下衣的系法未详。",
+  "caveat": "单色底片支持方领、宽肩带与腰部外展轮廓；配色、贴身结构、圆饰材质及围布系法为演示推定。",
   "sources": [
     [
       "史密森尼 Marli Shamir 摄影档案 · 加奥附近桑海女性，0915",
       "https://africa.si.edu/archives/object/sova-eepa-2013-009-ref3190"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构成年模特的独立坐姿展示方领短上衣、三枚圆饰及长围布。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

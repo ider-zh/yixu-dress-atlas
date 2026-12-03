@@ -30,12 +30,19 @@
   ],
   "short": "采用画面从左数第三人，即坐着的成年男子右侧的女孩。她梳中分头发，长袖且袖身较窄，胸前中央布片上横排数道深色带纹，腰部下方展开为有纵褶的裙。",
   "background": "格鲁吉亚摄影博物馆将照片归在图舍季的区域服饰资料中，同一张照片可见男、女和不同年龄人物的服装差异。影像由 Giorgi Gersamia 收藏，馆方将拍摄者归于 Vasil Roinashvili。",
-  "caveat": "摄影归属尚未完全确认，女孩姓名及确切年龄无记录。邻座挡住靠近裙摆及鞋的部分，复原补全的是裙长、鞋、背面与色泽，原照授权状况未明。",
+  "caveat": "原照摄影归属及许可尚未确定，儿童姓名与实龄未载。新主图另用独立儿童模特，裙长、鞋和配色为推定。",
   "sources": [
     [
       "格鲁吉亚摄影博物馆 · 图舍季地区服饰群像",
       "https://photomuseum.ge/en/photo/tushetians-in-traditional-dress/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立儿童以新站姿试穿长袖窄袖裙，呈现胸中央横带和腰下纵褶。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

@@ -26,12 +26,18 @@
   "material": "皮革、玻璃珠",
   "short": "长皮围裙边缘横排红、白、黑珠段。裙尾外展，末端连成三道并列拱形珠纹。",
   "background": "史密森国家非洲艺术博物馆藏 85-14-9，实物记录约 123.2 × 36.5 厘米。",
-  "caveat": "1985 年为便于浏览的年代索引。平铺图只呈围裙本身，不推断系挂高度和原佩戴者。",
+  "caveat": "1985 年为便于浏览的年代索引。试穿示意以原件形态和珠纹为依据，系挂位置、内搭与穿者为演示推定。",
   "sources": [
     [
       "史密森国家非洲艺术博物馆 · Turkana Apron，85-14-9",
       "https://africa.si.edu/collection/object/nmafa_85-14-9"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "独立生成的写实试穿示意",
+    "promptSummary": "以虚构成年模特全身摄影演示长皮围裙实际穿着，参考长系带、红白黑分区珠纹和底缘并列拱纹。"
+  }
 }

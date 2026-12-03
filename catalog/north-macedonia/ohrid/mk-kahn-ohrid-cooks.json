@@ -26,7 +26,7 @@
   "material": "Autochrome 影像可见配色；纤维未知",
   "short": "坐姿妇女浅色头肩布引出深衣身，手臂浅袖露在外。",
   "background": "馆方把照片释为当地妇女准备早饭。取左部可见的人物衣层。",
-  "caveat": "主图只示常用活动姿态下的外观。图像色块与实际布料颜色可能有差异。",
+  "caveat": "主图用独立站姿演示头肩布和衣层，下装与鞋履细节属推定。图像色块与实际布料颜色可能有差异。",
   "sources": [
     [
       "阿尔贝·卡恩博物馆 · A 2 127",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/mk-kahn-ohrid-cooks-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Auguste Léon／Musée départemental Albert-Kahn A 2 127 · CC0 · 缩放、转码"
+  "caption": "Auguste Léon／Musée départemental Albert-Kahn A 2 127 · CC0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以彩色档案所见浅色头肩布、深色衣身和浅袖为依据，独立生成两位模特站姿试穿。颜色、面料和下装细节属推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

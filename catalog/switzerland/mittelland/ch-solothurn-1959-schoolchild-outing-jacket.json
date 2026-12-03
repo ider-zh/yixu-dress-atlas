@@ -27,7 +27,7 @@
   ],
   "short": "取档案从左数第四个孩子。背面可见棕调纹理的长袖短外套、深色针织帽和直筒长裤，斜肩带连至靠腰的浅褐色布包。",
   "background": "馆藏题签写有四年级和 1949 年出生届（4. Kl. Jahrg. 49）。镜头只拍到背面，但记录了学校户外活动中防寒外套、帽和便携布包的搭配。",
-  "caveat": "服饰颜色取自有低角度阳光的彩色幻灯片。人物性别、正面衣扣、纤维和鞋袜未详，复原以示意性男童模特展示背面。",
+  "caveat": "服饰颜色部分取自有低角度阳光的幻灯片。主图用独立模特示意外套背面、斜肩带及布包；人物性别、正面衣扣、纤维和鞋袜未详。",
   "sources": [
     [
       "索洛图恩中央图书馆 · Ernst Klöti 0506，1959 年四年级户外照片",
@@ -36,5 +36,12 @@
   ],
   "reference": "images/ch-solothurn-1959-schoolchild-outing-jacket-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Ernst Klöti，索洛图恩中央图书馆藏，CC BY-SA 4.0。全图未裁切，缩放转为 WebP。 https://creativecommons.org/licenses/by-sa/4.0/"
+  "caption": "Ernst Klöti，索洛图恩中央图书馆藏，CC BY-SA 4.0。全图未裁切，缩放转为 WebP。 https://creativecommons.org/licenses/by-sa/4.0/",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立儿童模特回身露出面部、短外套背面和从肩垂向腰部的帆布包。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

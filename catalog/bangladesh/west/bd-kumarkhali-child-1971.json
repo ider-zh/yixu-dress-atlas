@@ -25,12 +25,19 @@
   "material": "可见童衣上部，纤维未详",
   "short": "画面最左下儿童的深浅织物在肩胸处呈小圆形或近圆纹，衣襟可见范围有限。",
   "background": "这张民用车站照片同时记录成人头肩的披幅与儿童贴身上装。",
-  "caveat": "取最左下儿童，服饰实际色泽、下装、性别与准确年龄未记录。",
+  "caveat": "档案中儿童仅部分可见，实际色泽、下装、性别与准确年龄未记录。主图下装、鞋履与衣襟细部为演示性推定。",
   "sources": [
     [
       "Anne de Henning 摄 · 库马尔卡利母子候车，展览图录",
       "https://www.theguardian.com/world/gallery/2021/dec/10/freedom-in-the-making-bangladesh-by-anne-de-henning-in-pictures"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特试穿肩胸有小圆纹的深色衣层，示意可见的衣襟。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

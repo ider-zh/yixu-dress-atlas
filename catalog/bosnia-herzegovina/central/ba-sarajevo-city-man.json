@@ -26,7 +26,7 @@
   "material": "照片未注明纤维与原色",
   "short": "坐姿男子的无檐帽、饰边短衣、摺叠腰布与下衣并置。",
   "background": "萨拉热窝城市博物馆照片将其著录为穿城镇装的波什尼亚克男子。",
-  "caveat": "主图沿用老照片灰阶；腰带背部、帽材质和衣色未录。",
+  "caveat": "照片中的坐姿改以站姿展示穿着。腰带背部、帽材质、衣色及未见的下装细节属推定。",
   "sources": [
     [
       "图像档案 · Muradif Karahasanović／萨拉热窝城市博物馆",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ba-sarajevo-city-man-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Muradif Karahasanović／萨拉热窝城市博物馆 · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Muradif Karahasanović／萨拉热窝城市博物馆 · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构文字说明独立构图",
+    "promptSummary": "按原照可见的无檐帽、饰边短衣、叠缠腰布及深色阔裤，独立生成另一位模特以站姿试穿。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

@@ -26,7 +26,7 @@
   "material": "彩色织物与饰带；纤维未详",
   "short": "深蓝帽、深色外衣、红底与金色饰条可辨，腰部有宽束层。",
   "background": "照片记录社团成员参加圣特里丰节，联合国教科文组织另有仪式与服饰的资料。",
-  "caveat": "按照片记录 2023 年的穿法；照片并不能为同形各件确定最初年代。",
+  "caveat": "条目按照片记录 2023 年的穿法。主图用独立模特演示所见的蓝帽、胸前金饰、深色外衣和红色束腰，金穗编排、腰片长度、裤装和鞋为推定。照片无法确定同形各件的最初年代。",
   "sources": [
     [
       "联合国教科文组织 · 科托尔博卡水手会的文化实践",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/me-boka-navy-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Ivan Petrović Poljak · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Ivan Petrović Poljak · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立男子在棚内坐姿演示深蓝软帽、红色前身与束腰、深色金饰外衣和胸前金穗。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

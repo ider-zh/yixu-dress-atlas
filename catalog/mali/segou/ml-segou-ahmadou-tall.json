@@ -26,7 +26,7 @@
   ],
   "short": "细高的筒帽微收，深调外袍沿肩臂垂褶，袖口宽，胸口露出一截浅色内层，下有深色横缘。",
   "background": "图版见 Eugène Mage 1868 年刊行的西苏丹游记第 291 页，后刊于 Camille Piétri 的《Les Français au Niger》第 95 页。两版同为侧身像。",
-  "caveat": "复原只展示上身衣物，使用单色版画推定的颜色。帽材、裤装、服装长度和手部姿势未作为证据。",
+  "caveat": "版画提供高筒帽、宽袖外袍和浅色胸层的依据。帽材、配色和未见的下装、全衣长度为演示推定。",
   "sources": [
     [
       "维基共享资源 · Ahmadou, roi de Ségou，图版及刊行记录",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ml-segou-ahmadou-tall-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "塞古艾哈迈杜·塔勒历史版画，维基共享资源标注公有领域，整幅转为 WebP。"
+  "caption": "塞古艾哈迈杜·塔勒历史版画，维基共享资源标注公有领域，整幅转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "用虚构年长模特的不同面貌和坐姿展示高帽、宽袖长袍与浅色胸衣层。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

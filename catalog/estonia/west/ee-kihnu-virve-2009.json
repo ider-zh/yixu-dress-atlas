@@ -26,7 +26,7 @@
   "material": "彩照所见蓝色衣料与印花头巾",
   "short": "人物戴亮红色印花包巾，衣领旁另露红布，以深蓝长袖上衣相配。",
   "background": "照片记录当地歌手 Virve Köster，常称 Kihnu Virve。图录以照片背景中人物的上半身为准。",
-  "caveat": "下装被前景遮挡。原构图和服饰改绘均按 CC BY-SA 2.0 许可提供。",
+  "caveat": "试穿示意依据照片可见的头巾与衣层。组织纹样、原纤维和下装细节未详。",
   "sources": [
     [
       "ToBreatheAsOne · Kihnu Virve, 2009",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/ee-kihnu-virve-2009-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "ToBreatheAsOne，2009，CC BY-SA 2.0。保留原照构图并转为 WebP。"
+  "caption": "ToBreatheAsOne，2009，CC BY-SA 2.0。保留原照构图并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成年长模特站姿展示亮红印花头巾、领旁红色衣层与深蓝长袖上衣。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

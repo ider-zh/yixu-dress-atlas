@@ -26,12 +26,19 @@
   "material": "桃色下装、短衣层和头部包布；纤维未详",
   "short": "右边坐者的桃色下层堆褶，局部有深色花纹，头顶包布显示浅蓝与绿色。",
   "background": "这组风俗图保留坐姿中的下装体量，以及着色版对布面纹理的概括。",
-  "caveat": "按版画保留坐姿。坐姿遮挡裁剪线，服装款名、颜色原物及人物社群未能逐一确定。",
+  "caveat": "着色版画的坐姿遮挡裁剪线。主图另用独立站姿模特展示桃色长下层与层叠浅蓝绿头布，服装款名、实物颜色、面料和社群未获确认。",
   "sources": [
     [
       "CVAR · 《Cypriots》，1793 年服饰版画",
       "https://cvar.severis.org/en/collections/item/cypriots/5208/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年模特站立演示桃色下层和层叠浅蓝绿色包头。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

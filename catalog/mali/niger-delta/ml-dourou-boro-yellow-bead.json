@@ -25,7 +25,7 @@
   ],
   "short": "图 2 的 DB-4 是一颗短圆柱形黄珠，边沿圆钝，中心贯通；表 1 所列长 5.4 毫米、直径 6.7 毫米。",
   "background": "日内瓦大学等机构发掘和研究了杜鲁博罗玻璃珠。研究以多件有机材料的碳十四测年把遗址最后的丧葬活动定在公元 600 至 850 年，DB-4 归于这一使用阶段。",
-  "caveat": "年代取自考古环境，珠子未单件测年。图录以单珠与细绳示意穿孔。原串联方式、使用部位及穿用者均未详。",
+  "caveat": "年代取自考古环境，单珠未直接测年。主图使用带孔黄珠的现代复制件试穿，原串联方式、使用部位及穿用者均未知。",
   "sources": [
     [
       "Truffa Giachet 等 · PLOS ONE 考古和成分研究",
@@ -42,5 +42,12 @@
   ],
   "reference": "images/ml-dourou-boro-yellow-bead-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Miriam Truffa Giachet、Bernard Gratuze、Anne Mayor、Eric Huysecom，PLOS ONE（2020）图 2。CC BY 4.0，整幅转为 WebP。图中红色碎片 DB-5 后由研究判为近现代。"
+  "caption": "Miriam Truffa Giachet、Bernard Gratuze、Anne Mayor、Eric Huysecom，PLOS ONE（2020）图 2。CC BY 4.0，整幅转为 WebP。图中红色碎片 DB-5 后由研究判为近现代。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，写实现代复制件试穿演示",
+    "promptSummary": "虚构模特佩戴长约 5.4 毫米、直径约 6.7 毫米的圆端黄玻璃珠复制件，演示现代细绳贯穿珠孔。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

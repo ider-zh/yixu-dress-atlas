@@ -25,12 +25,19 @@
   "material": "青铜",
   "short": "拱身由连续八字形圈装饰，针脚有仿圈和小凸钮。",
   "background": "国家博物馆将此扣针列入拉泰讷时期的装饰品。",
-  "caveat": "保存物能说明金属扣合构造。穿用者、衣襟与布料未详。",
+  "caveat": "国家博物馆说明此类扣针用于固定衣物兼作装饰。主图在独立模特身上示意其扣合构造，针的位置、穿用者及衣料未获确认。",
   "sources": [
     [
       "波黑国家博物馆 · 八字纹扣针",
       "https://zemaljskimuzej.ba/predmet/fibula-s-osmicastim-ukrasom/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立模特用有连续八字形线圈的青铜扣针固定两层衣布，示线圈、针和扣合的关系。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

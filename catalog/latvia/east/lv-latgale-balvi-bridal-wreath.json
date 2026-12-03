@@ -26,12 +26,19 @@
   "material": "带织物饰结的环状底，纤维未详",
   "short": "不规则环圈上附有粉红、深蓝与暗绿色的饰结。若干接缝及编缠的底部可辨。",
   "background": "博物馆将物件著录为新娘花冠。它为拉特加莱北部的婚礼头饰提供了一件有明确地点的实物。",
-  "caveat": "1850 年为时间线索引值。复原取馆藏现状，正面朝向、初制色泽和具体婚礼穿法未详。",
+  "caveat": "1850 年为时间线索引值。主图展示花冠实物可辨的环圈与粉蓝饰结，花冠方向、初制色泽及配穿衣物为演示选择。",
   "sources": [
     [
       "拉脱维亚民族志露天博物馆 · 纺织品馆藏",
       "https://www.lebm.gov.lv/lv/galerija/tekstiliju-krajums"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "独立戴冠模特展示露出编缠底部的细环及其粉色、深蓝与暗绿色饰结。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

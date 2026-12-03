@@ -26,7 +26,7 @@
   "material": "历史影像；未核实织物纤维",
   "short": "浅色头面覆盖与近脚踝的深色垂布相接，双臂邻近外层边缘。",
   "background": "按档案题记，这位穿着者是当地土耳其女子。",
-  "caveat": "远景看不到缝接与面料。主图按照片灰度示形，人物身份以外的细节未载。",
+  "caveat": "远景原照只支持浅色头面覆盖与深色近踝罩衣的叠穿轮廓。新图中模特暂时放低面布边缘以展示试穿，配色、面料、缝合与固定方式属推定。",
   "sources": [
     [
       "图像档案 · Franz Baron Nopcsa",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/mk-skopje-turkish-1903-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Franz Baron Nopcsa · 公共领域 · 缩放、转码"
+  "caption": "Franz Baron Nopcsa · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，按档案服饰结构独立构图",
+    "promptSummary": "由独立模特演示浅色头布及近脚踝的深色罩衣，暂时放低面布边缘以同时展示佩戴关系与可见面部。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

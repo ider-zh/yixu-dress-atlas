@@ -27,7 +27,7 @@
   "material": "画中织物，纤维未详",
   "short": "身着浅色上衣的使节以层叠白布裹头，外加深色披衣。浅色衣襟和深色外层在画面中形成清晰的分层。",
   "background": "伯明翰大学收藏的画作记录了阿赫马德·曼苏尔派往伊丽莎白一世宫廷的使节阿卜杜勒·瓦希德。画上题记注明其 42 岁。",
-  "caveat": "依据肖像能确认的轮廓呈现上半身。画中未显出的系扎、内层和织物手感为推定。",
+  "caveat": "馆藏油画仅作白色叠裹、浅衣和深披层的服饰依据。色泽细部、纤维和系法为演示推定，采用独立模特。",
   "sources": [
     [
       "伯明翰大学 · Moroccan Ambassador to Queen Elizabeth I，BIRRC-A0427",
@@ -44,5 +44,12 @@
   ],
   "reference": "images/mo-saad-1600-envoy-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "伯明翰大学藏 BIRRC-A0427，1600 年，Wikimedia Commons 标注公有领域。完整画幅缩小转为 WebP。"
+  "caption": "伯明翰大学藏 BIRRC-A0427，1600 年，Wikimedia Commons 标注公有领域。完整画幅缩小转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "用虚构成年模特展示浅色绕头布、浅衣与深色披衣之间的层叠。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

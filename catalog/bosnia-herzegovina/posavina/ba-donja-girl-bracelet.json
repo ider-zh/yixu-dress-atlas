@@ -26,12 +26,19 @@
   "material": "青铜",
   "short": "开口镯表面有凸钮，开口两端邻近横向细肋。",
   "background": "馆方依据内径较小判断这件下多利纳型铜镯可能由女孩使用，并单独记载当地一处可确认的同类手镯墓葬组合。",
-  "caveat": "主图示现存器物形态，年龄根据馆方对尺寸的解释索引，佩戴手与配套袖口未详。",
+  "caveat": "年龄依据馆方对小直径的解释。试戴手、镯面铸造细节与配套衣物属推定。",
   "sources": [
     [
       "波黑国家博物馆 · 下多利纳型手镯",
       "https://zemaljskimuzej.ba/predmet/narukvica-tipa-donja-dolina/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据原刊结构说明独立构图",
+    "promptSummary": "依据波黑国家博物馆实物照片，展示小尺寸开口镯、成列凸钮和端部细肋在手腕上的关系。",
+    "reason": "等待另一位审查者按原刊图文逐图复核。"
+  }
 }

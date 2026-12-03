@@ -26,7 +26,7 @@
   "material": "历史影像；未核实织物纤维",
   "short": "浅色下摆围着深色有纹前围，部分前围下缘带穗。头布与短背心层次可见。",
   "background": "多人合影提供同一地区衣层变化的样本。",
-  "caveat": "仅按照片可读明暗和件数示意。个别穿者的社群、纤维与服装用途未载。",
+  "caveat": "仅按照片可读明暗和件数示意，色彩、饰纹细节和装束未见部分属推定。个别穿者的社群、纤维与服装用途未载。",
   "sources": [
     [
       "图像档案 · 摄影者未署名／Nova Iskra",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/mk-krusevo-women-1899-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "摄影者未署名／Nova Iskra · 公共领域 · 缩放、转码"
+  "caption": "摄影者未署名／Nova Iskra · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构文字说明独立构图",
+    "promptSummary": "以照片可辨的浅头巾、深色绣胸襟、圆形腰扣和露出浅色下摆的深前围为依据，独立生成两位模特的全身试穿。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

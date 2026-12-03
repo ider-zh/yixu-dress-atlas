@@ -26,7 +26,7 @@
   "material": "浅色短袖、深领边和侧方条饰；纤维未详",
   "short": "青年穿短袖浅衣，领口深色，侧面有纵向色带。",
   "background": "1925 年出版图版称人物为 youth，田野摄影年代早于成书，对照片中的青年衣形提供依据。",
-  "caveat": "青年归为青少年索引，精确岁数未录。主图用灰阶限制在照片中的衣服。",
+  "caveat": "青年归为青少年索引，精确岁数未录。档案为黑白照片，试穿图的织物颜色、下装细部和未见衣物结构属推定。",
   "sources": [
     [
       "史密森学会图书馆 · S. A. Barrett《The Cayapa Indians of Ecuador》",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/ec-chachi-youth-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "S. A. Barrett／史密森学会图书馆 · 图版 XVI · 美国无版权 · 裁切、转码"
+  "caption": "S. A. Barrett／史密森学会图书馆 · 图版 XVI · 美国无版权 · 裁切、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成的厄瓜多尔查奇青年用自然站姿试穿浅色短袖套头衣，展示深色领缘及衣身两侧纵向深纹。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

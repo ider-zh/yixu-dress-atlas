@@ -25,7 +25,7 @@
   ],
   "short": "低帽配镀金银饰 tepelik，长开襟衣镶绣边，束宽条纹腰带，下穿宽松 şalvar。",
   "background": "同一图版把特拉布宗穆斯林女性的室内装与街道装并排展示。左侧未覆外披的女性是这条记录的依据。",
-  "caveat": "图册是为展览制作的摄影摆拍。头饰垂饰和袍缘按图册说明辅助推定，颜色以黑白呈现。",
+  "caveat": "档案为展览摆拍。主图改用独立模特展示低帽顶饰、绣边开襟衣、条纹束腰和宽裤，衣料、原色和垂饰细部未获证实。",
   "sources": [
     [
       "盖蒂研究所藏本 · 第三部图版 XVIII 与说明",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/tr-trabzon-indoor-entari-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "1873 年《Les costumes populaires de la Turquie》第三部图版 XVIII，以左侧室内装人物为对象。Pascal Sébah 摄，盖蒂研究所藏本，公有领域。保留整张图版并缩放。"
+  "caption": "1873 年《Les costumes populaires de la Turquie》第三部图版 XVIII，以左侧室内装人物为对象。Pascal Sébah 摄，盖蒂研究所藏本，公有领域。保留整张图版并缩放。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成人以不同站姿展示低帽、绣边 entari、条腰带及宽裤。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

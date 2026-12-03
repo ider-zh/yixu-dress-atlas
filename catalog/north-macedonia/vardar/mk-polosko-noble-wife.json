@@ -26,7 +26,7 @@
   "material": "颜料图像；衣料依据研究辨读",
   "short": "女性衣袖较合体，前身层次较收；研究在浅内衫上辨出有环线的小花纹。",
   "background": "同一捐助者组像有成人和较小人物，画面保存状况限制细节辨认。",
-  "caveat": "主图示壁画可确认的轮廓，隐蔽处和布料实际色彩无法核验。",
+  "caveat": "依据研究所见的合袖与小环花纹示意对照层次。主图色调、纤维、头布和画面不完整部位为推定。",
   "sources": [
     [
       "Elizabeta Dimitrova · 波洛什科圣乔治教堂世俗人物服饰",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/mk-polosko-noble-wife-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "波洛什科圣乔治教堂壁画 · 公共领域 · 缩放、转码"
+  "caption": "波洛什科圣乔治教堂壁画 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构资料独立生成写实模特",
+    "promptSummary": "独立模特展示合体长袖、浅内衫的小花环线与较收窄的前身叠层。",
+    "reason": "已替换为独立模特试穿图，待独立人工对照史料复核。"
+  }
 }

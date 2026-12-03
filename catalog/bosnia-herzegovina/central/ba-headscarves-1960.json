@@ -26,7 +26,7 @@
   "material": "灰阶照片；纤维未详",
   "short": "画面左前和中偏右两人保留不同的头部包裹，一位有宽折边，另一位的巾下垂。",
   "background": "两位女子同框，档案以传统头部包裹标注。",
-  "caveat": "主图取正面清楚处、保留摄影灰阶。照片的其他人物与看不到的布背未纳入。",
+  "caveat": "试穿依据原照可辨的两种头部包裹轮廓，试穿略打开面部布缘，色调、巾背与未见衣层属推定。",
   "sources": [
     [
       "波兹南大学摄影档案 · Józef Burszta",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ba-headscarves-1960-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Józef Burszta／波兹南大学数字档案 · CC BY-SA 3.0 PL · 缩放、转码"
+  "caption": "Józef Burszta／波兹南大学数字档案 · CC BY-SA 3.0 PL · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由两位独立模特展示宽折边头巾与侧面长垂头巾的包裹方式。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

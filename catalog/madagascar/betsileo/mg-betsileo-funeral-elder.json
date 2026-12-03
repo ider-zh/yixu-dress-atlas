@@ -27,7 +27,7 @@
   ],
   "short": "前景居中的坐者戴橄榄色软檐帽，红与黄赭相间的宽条披布跨过双肩，露灰调长袖和长裤。",
   "background": "摄影者 JeanMicheletAnne 的图注把在场长辈称为 Ray aman-dReny。现场还有采用不同披布的其他长者。",
-  "caveat": "取前景红黄条披布长者一人。原照支持颜色和披法，着装者姓名及衣料组成未记载。",
+  "caveat": "档案照中的宽红黄披布、橄榄色软帽与灰调内搭有据，具体系法、面料与未见的鞋履为演示推定。",
   "sources": [
     [
       "维基共享资源 · Enterrement Betsileo，JeanMicheletAnne",
@@ -40,5 +40,12 @@
   ],
   "reference": "images/mg-betsileo-funeral-elder-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "JeanMicheletAnne，2012 年贝齐寮葬礼现场，CC BY-SA 4.0。保留完整视野并等比缩放转为 WebP。"
+  "caption": "JeanMicheletAnne，2012 年贝齐寮葬礼现场，CC BY-SA 4.0。保留完整视野并等比缩放转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "用虚构老年模特的直立姿势展示橄榄软檐帽、灰衣与红黄相间的宽条披布。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

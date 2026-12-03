@@ -25,7 +25,7 @@
   "material": "原证据为陶土；裙料未详",
   "short": "侧卧人物腰下的裙身刻有线条，长度约及小腿中部，裙缘表现为成排流苏。",
   "background": "馆藏《沉睡的女子》保留马耳他神庙时期衣物长度和裙缘轮廓的少见证据。",
-  "caveat": "主图示意陶像可见的裙段。裙色、纤维和真实系结方式未录，人物身份亦未确定。",
+  "caveat": "试穿示意依据陶像可见的裙段。裙色、纤维、真实系结方式、流苏的具体结构和上衣均为推定，原人物身份未定。",
   "sources": [
     [
       "马耳他国家考古博物馆 · 《沉睡的女子》",
@@ -36,5 +36,12 @@
       "https://heritagemalta.mt/news/open-day-at-the-national-museum-of-archaeology/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿及小腿长裙，展示由腰际落下的细褶和沿下摆排列的短流苏。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

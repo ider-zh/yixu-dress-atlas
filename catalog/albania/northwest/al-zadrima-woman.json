@@ -33,5 +33,12 @@
       "https://commons.wikimedia.org/wiki/File:Gheg_woman_in_Zadrima_%28Carleton_Coon%2C_1929%29.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立成年模特演示浅色条纹袖、沿口多重浅边深衣及胸腰小饰。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

@@ -43,5 +43,12 @@
   ],
   "reference": "images/at-vienna-1770-maria-theresa-mourning-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "雅各布·马蒂亚斯·施穆策据约瑟夫·迪克勒所绘肖像刻制，1770 年，阿尔贝蒂娜博物馆 DG2013/108；原件照片 Caroline Heider。奥地利 Kulturpool 标注公有领域，原始取景等比转为 WebP，未裁切。"
+  "caption": "雅各布·马蒂亚斯·施穆策据约瑟夫·迪克勒所绘肖像刻制，1770 年，阿尔贝蒂娜博物馆 DG2013/108；原件照片 Caroline Heider。奥地利 Kulturpool 标注公有领域，原始取景等比转为 WebP，未裁切。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特试戴黑色褶边帽和背后面纱，展示胸前系带、黑上衣、浅袖口与胸饰。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

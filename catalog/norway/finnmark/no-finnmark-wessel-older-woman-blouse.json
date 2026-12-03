@@ -26,7 +26,7 @@
   "evidence": true,
   "short": "木屋门口坐姿妇人穿浅色长袖上衣，领口有小系结，素面布料在膝上出现宽松折褶。",
   "background": "挪威国家图书馆保存埃利西夫·韦塞尔拍摄的这张照片，馆方题名估计妇女约百岁。",
-  "caveat": "只按照片演示松量和明暗。实际纤维、色彩、身份和确切年龄均无可靠记录。",
+  "caveat": "资料只支持领口形状、宽松程度和明暗关系。衣料、原色、下装和人物身份未能确认。",
   "sources": [
     [
       "挪威国家图书馆 · 韦塞尔照片 blds_07577",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/no-finnmark-wessel-older-woman-blouse-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "埃利西夫·韦塞尔摄，挪威国家图书馆 blds_07577，馆方标注无已知版权限制。原图缩放并转为 WebP。"
+  "caption": "埃利西夫·韦塞尔摄，挪威国家图书馆 blds_07577，馆方标注无已知版权限制。原图缩放并转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成年长模特展示浅色宽松长袖上衣、领口小系结和袖口的布褶。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

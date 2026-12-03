@@ -26,7 +26,7 @@
   ],
   "short": "少年戴深色高帽，穿带浅边和胸前卷饰的制服，浅色肩带斜过上身，裤脚收进长靴。",
   "background": "史密森尼档案把照片中的艾哈迈德·沙阿年龄估为约十二岁。他于 1909 年即位。",
-  "caveat": "原档案的摄影师系列跨度较宽，约 1910 年为据年龄的估算。复原用灰阶，徽记、织物和准确染色未知。",
+  "caveat": "档案依据约 12 岁的青少年肖像。主图改用独立青少年模特示意帽、浅饰边、胸前卷饰及斜肩带，色调、衣料、纹章细部和靴子构造为推定。",
   "sources": [
     [
       "史密森尼档案 · 艾哈迈德肖像 FSA A.4 2.12.GN.44.08",
@@ -41,5 +41,12 @@
       "https://www.iranicaonline.org/articles/ahmad-shah-qajar-1909-1925-the-seventh-and-last-ruler-of-the-qajar-dynasty/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立青少年以不同坐姿示深高帽、浅边制服、卷饰和斜肩带。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

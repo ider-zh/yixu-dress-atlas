@@ -29,7 +29,7 @@
   ],
   "short": "花纹礼裙正面有宽大的金色三角饰片与蝴蝶结，肘下垂着层叠蕾丝，裙前挂了两枚小表，颈间搭配贴颈饰带与金色十字形坠饰。",
   "background": "画家华金·古铁雷斯于 1775 年为玛丽亚·塔德娅·冈萨雷斯·曼里克绘制此像，与她丈夫的画像成对。两枚小表的佩戴方式保留了当时波哥大精英如何用配饰和礼服展示身份的线索。",
-  "caveat": "复原以肖像可见的坐姿与裙面为准。面料纤维、花纹的制作方法、裙背的接缝以及画外裙裾未有实物可核，均依图像作近似处理。",
+  "caveat": "肖像提供礼裙正面层次与饰件的证据。面料纤维、花纹制作方法、裙背接缝及画外结构未有实物可核，试穿图均为近似。",
   "sources": [
     [
       "安第斯大学 · Ana María Orobio Pinzón 对 1775 年肖像的实物文化分析",
@@ -46,5 +46,12 @@
   ],
   "referenceKind": "证据参考图",
   "caption": "华金·古铁雷斯，1775 年，波哥大殖民博物馆藏。PPazo1995 摄影，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。按原比例缩小并转为 WebP，未裁切。",
-  "reference": "images/co-bogota-1775-marquess-gonzalez-robe-reference.webp"
+  "reference": "images/co-bogota-1775-marquess-gonzalez-robe-reference.webp",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特站立演示金色三角饰片、蝴蝶结、肘下叠蕾丝、两枚挂表与颈间十字饰。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

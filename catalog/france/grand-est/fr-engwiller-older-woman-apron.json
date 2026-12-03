@@ -26,12 +26,19 @@
   ],
   "short": "年迈妇人戴阿尔萨斯蝴蝶结式帽，肩披布巾，长裙外扎浅色竖纹围裙，脚穿木屐，手持扫帚。",
   "background": "阿尔萨斯博物馆保存这张记录村落日常衣着的老照片，出版地为斯特拉斯堡。",
-  "caveat": "原图为单色，复原以灰阶估计明暗关系。织物成分、裙背做法与确切配色未详。",
+  "caveat": "试穿示意依据档案照片的可辨衣层。纤维、色彩、围裙系法与木屐细节为推定。",
   "sources": [
     [
       "斯特拉斯堡阿尔萨斯博物馆 · 昂格维莱尔老年妇女 66.2014.0.205",
       "https://collections.musees.strasbourg.eu/fr/document/vieille-femme-engwiller/5ee338a8461cda28a3a77524"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成年长模特展示蝴蝶结式帽、肩巾、浅色竖纹围裙、暗裙及木屐。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

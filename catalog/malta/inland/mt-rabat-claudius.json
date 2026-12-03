@@ -26,7 +26,7 @@
   "material": "原证据为大理石；衣料未详",
   "short": "服装在前身交叠，厚褶沿胸与身侧绕过，余幅向下垂落。",
   "background": "Lowe 将此像认作皇帝克劳狄乌斯。雕塑表现罗马公共礼服的披裹层次。",
-  "caveat": "考古场所是马耳他。像主的身份指罗马皇帝，主图范围限于服饰保存部分，原料和颜色未定。",
+  "caveat": "考古场所是马耳他，研究将雕像认作罗马皇帝。试穿示意依据雕像保存部分，衣物原料、颜色、披裹细节和鞋履未定。",
   "sources": [
     [
       "Benedict Lowe · 罗马麦利特宅邸考古图版",
@@ -37,5 +37,12 @@
       "https://heritagemalta.mt/explore/domvs-romana/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿大幅托加，展示胸前厚褶、腰前环形垂布和沿一侧垂落的余幅。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

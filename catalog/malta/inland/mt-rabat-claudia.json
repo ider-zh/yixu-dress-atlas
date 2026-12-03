@@ -25,7 +25,7 @@
   "material": "原证据为大理石；衣料未详",
   "short": "胸下的雕刻褶层由一侧向下斜拢，可见较宽的外披叠在贴身衣层上。",
   "background": "遗产局和 Lowe 将雕像与克劳狄乌斯之女克劳迪娅·安东尼娅联系。",
-  "caveat": "主图取可见衣褶，避开展示时分开的头和躯干。衣料、原色和佩戴者年龄未录。",
+  "caveat": "试穿示意依据雕像残件保存的胸下外披与长衣褶层。人物年龄、上身和背面衣层、衣料、色彩及外披的固定方法未录。",
   "sources": [
     [
       "Benedict Lowe · 罗马麦利特宅邸考古图版",
@@ -36,5 +36,12 @@
       "https://heritagemalta.mt/explore/domvs-romana/"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特展示胸下外披、绕腰斜褶及长衣露出的直褶。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

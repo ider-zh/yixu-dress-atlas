@@ -25,7 +25,7 @@
   "material": "金属；合金成分以检测为准",
   "short": "可见细股绞绕成环，两端靠近处留连接结构，环下系一件小垂饰。",
   "background": "馆陈断在 7 至 8 世纪，保留环的结构及闭合附近的小件。",
-  "caveat": "只呈现馆陈状态，关联墓主人、穿用人群与原始表面色泽未详。",
+  "caveat": "颈环的构造依据馆陈；试穿图中的佩戴高度和内搭属推定，关联墓主人、穿用人群与原始表面色泽未详。",
   "sources": [
     [
       "图像档案 · Zde",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/al-koman-torque-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Zde · CC BY-SA 3.0 · 缩放、转码"
+  "caption": "Zde · CC BY-SA 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用史料中的服饰结构描述独立构图",
+    "promptSummary": "以展陈金属颈环的细股绞绕、连接端及单件球形垂饰为据，独立生成佩戴示意。颈环在身上的高度和内搭为推定。",
+    "reason": "等待另一位审查者逐图对照史料。"
+  }
 }

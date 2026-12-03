@@ -26,7 +26,7 @@
   "material": "深红披衣和暗色领层；纤维未详",
   "short": "男孩坐姿中，深红布层斜过两肩和胸前，靠近领口露出更深的衣里；膝前可见垂褶。",
   "background": "Steve Evans 的肖像提供一例不丹儿童的深红包裹式衣着。",
-  "caveat": "主图只取原照可见的衣着范围。具体地点、年龄、用途和是否具有宗教身份均未录。",
+  "caveat": "服饰依据照片中可辨的部分复原，其他衣层为推定。具体地点、年龄、用途和是否具有宗教身份均未录。",
   "sources": [
     [
       "Steve Evans 摄 · 不丹男孩，2007",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/bt-boy-red-wrap-2007-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Steve Evans 摄，CC BY 2.0。参考图缩放转 WebP，主图依照片重绘男童叠披衣。"
+  "caption": "Steve Evans 摄，CC BY 2.0。参考图缩放转 WebP，主图依照片重绘男童叠披衣。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成不丹模特站立展示深红斜搭裹布、领口内层和膝前布褶。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

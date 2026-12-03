@@ -26,7 +26,7 @@
   "material": "据壁画可见的衣层和色块，面料未详",
   "short": "取图右主教：帽冠上抬并有红边，金色罩衣下露粉色长袍。",
   "background": "壁画中另有低饱和深长衣的修士，此条只取主教礼仪服。",
-  "caveat": "宗教行列图所画的是社会角色类型。复原只借可见衣片、帽形与色块，原染色、实际衣料及本地日常穿法未确定。",
+  "caveat": "宗教行列图所画的是社会角色类型。复原只借可见衣片、帽形与色块，原染色、实际衣料及本地日常穿法未确定。 主图中的具体配色和全身搭配为演示选择。",
   "sources": [
     [
       "科佩尔旅游局 · 赫拉斯托夫列 1490 年壁画",
@@ -47,5 +47,12 @@
   ],
   "reference": "images/si-hrastovlje-bishop-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Cristina Sanvito · CC BY 2.0 · 缩放、转码"
+  "caption": "Cristina Sanvito · CC BY 2.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，仅以可辨的服饰结构为依据独立生成写实模特",
+    "promptSummary": "独立站姿，展示高挑红边礼帽、暖金罩衣和下层粉色长袍。",
+    "reason": "已生成独立模特的穿戴图，待独立人工对照史料复核。"
+  }
 }

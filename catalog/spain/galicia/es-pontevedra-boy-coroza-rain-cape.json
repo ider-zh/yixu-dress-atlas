@@ -26,7 +26,7 @@
   ],
   "short": "男孩披植物纤维衣，粗束从肩向下展开，衣摆近踝。照片可见带尖顶的头部防护和内层短裤。",
   "background": "摄影师露丝·玛蒂尔达·安德森在加利西亚的照片记录了这种 coroza 防雨衣及它在儿童身上的大小。",
-  "caveat": "原件为单色。复原依据照片轮廓，植物种类、具体编结、接缝及穿者身份未详。",
+  "caveat": "试穿示意依据单色档案照片的轮廓。植物种类、编结、接缝、精确颜色及穿者身份未详。",
   "sources": [
     [
       "Praza Pública · 安德森在加利西亚的照片与说明",
@@ -37,5 +37,12 @@
       "https://www.cultura.gob.es/mtraje/eu/colecciones/moda-indumentaria/indumentaria-popular/coroza.html"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特试穿尖顶长雨披，展示肩部悬垂的粗植物纤维和内层短裤。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

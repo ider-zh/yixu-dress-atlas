@@ -27,7 +27,7 @@
   "material": "照片服装纤维未详",
   "short": "菲利普·保利奇克拍摄的一位年轻哈勒尔女性，穿宽松素面长袍，领口敞开，袖口约在前臂中段，胸前垂下串珠。",
   "background": "服饰研究将此照片与见闻记录和馆藏成衣对照。19 世纪中后期哈勒尔的区域贸易带来多种布料，棉与丝的使用因年代、财富与场合而异。",
-  "caveat": "本条聚焦图 4 的轮廓。图中衣物的靛蓝色与棉布手感取自同地区记述作复原参考，具体色彩、纤维和缝线无法凭照片确认。",
+  "caveat": "旧照支持素面宽袍、敞领、前臂长度的袖口及串珠。靛蓝和棉布质感取同地区记述作参考，实际色泽、纤维和褶量未获确认。",
   "sources": [
     [
       "Peri M. Klemm · Fashioning History: Women's Costumes from Eastern Hararghe，图 4",
@@ -44,5 +44,12 @@
   ],
   "reference": "images/ethiopia-harar-paulitschke-woman-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "菲利普·保利奇克摄于 1885 年，1888 年刊本图版 38。Wikimedia Commons 的数字文件标注 CC BY-SA 4.0。完整图版转为 WebP。"
+  "caption": "菲利普·保利奇克摄于 1885 年，1888 年刊本图版 38。Wikimedia Commons 的数字文件标注 CC BY-SA 4.0。完整图版转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照史料独立生成写实模特",
+    "promptSummary": "用虚构成年模特的斜向站姿演示低圆领、前臂露出的素面宽袍及垂胸珠链。",
+    "reason": "新主图等待独立对照史料复核。"
+  }
 }

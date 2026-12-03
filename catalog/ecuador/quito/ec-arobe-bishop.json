@@ -44,5 +44,12 @@
   ],
   "reference": "images/ec-arobe-bishop-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Vicente Albán／西班牙美洲博物馆 2006/05/01 · 公共领域 · 缩放、转码"
+  "caption": "Vicente Albán／西班牙美洲博物馆 2006/05/01 · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿深色窄红边肩披、浅袖、内搭和垂链，双臂自然下垂。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -26,12 +26,23 @@
   "material": "铜合金与青铜",
   "short": "耳件有双锥扣钮，其中一件保留 S 形端；另出土三角截面的指环。",
   "background": "同一墓地内的成人女性墓，记录指环在右手。",
-  "caveat": "主图示器件与观察角度，纺织品与佩戴后外观无从确认。",
+  "caveat": "报告记录两枚约 3.3 厘米的青铜耳件，各带一颗双锥珠，一件末端保留 S 形环。右手所出指环为三角截面。固定细节、手指及衣物属推定。",
   "sources": [
     [
       "波黑国家博物馆考古年刊 · 24 号墓，图版 XXIX",
       "https://zemaljskimuzej.ba/app/uploads/glasnik/gzm-ns-a-21-22-1966-67.pdf#page=256"
+    ],
+    [
+      "Nada Miletić · 24 号墓记录，印刷第 86 页",
+      "https://zemaljskimuzej.ba/app/uploads/glasnik/gzm-ns-a-21-22-1966-67.pdf#page=130"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据原刊结构说明独立构图",
+    "promptSummary": "依据 Nada Miletić 第 24 号墓记录及图版 XXIX 第 11、12 件，以独立模特演示小型双锥饰端的青铜耳环和右手指环。",
+    "reason": "等待另一位审查者按原刊图文逐图复核。"
+  }
 }

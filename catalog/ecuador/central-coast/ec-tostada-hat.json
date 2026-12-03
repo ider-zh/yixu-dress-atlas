@@ -38,5 +38,12 @@
   ],
   "reference": "images/ec-tostada-hat-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Edjoerv · CC BY-SA 4.0 · 缩放、转码"
+  "caption": "Edjoerv · CC BY-SA 4.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试戴低平圆柱帽冠、水平大帽檐和深色帽带的金棕编织草帽。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -27,7 +27,7 @@
   "material": "黑白照片；织物纤维未详，有金属饰件",
   "short": "坐像里外衣胸肩有浅色边，下方可辨宽金属饰件与扣合部分。",
   "background": "Wellcome 图像档案明确记为一位年长女子。",
-  "caveat": "档案断代为 20 世纪第一季度，跨 1918 年。主图仅复原摄影构图所见部分。",
+  "caveat": "档案断代为 20 世纪第一季度，跨 1918 年。主图以独立站姿展示原照可辨的胸肩浅边和宽金属腰带，带面工艺、完整裙身、头巾系折与鞋为推定。",
   "sources": [
     [
       "图像档案 · D. Djordjevic／Wellcome Collection",
@@ -40,5 +40,12 @@
   ],
   "reference": "images/me-cetinje-elderly-woman-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "D. Djordjevic／Wellcome Collection · 公共领域 · 缩放、转码"
+  "caption": "D. Djordjevic／Wellcome Collection · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立年长女子站立，展示深色头覆盖与浅边外衣，以及有明显扣合位置的宽金属腰带。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

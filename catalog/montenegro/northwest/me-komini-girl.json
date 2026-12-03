@@ -26,12 +26,19 @@
   "material": "石刻；织物未详",
   "short": "较小人物的覆层绕过发顶，从耳边垂至肩侧。",
   "background": "同一墓碑比照成年女性与女孩两种尺寸的披头形态。",
-  "caveat": "以馆档对人物身份的释读为准；披覆的系结与纤维未保存，具体断代以地区墓碑研究作参考。",
+  "caveat": "馆档将较小人物释为披覆的女孩。图录仅演示所见的发顶覆层与耳肩处垂布，系结、衣料和配色为推定。",
   "sources": [
     [
       "Ubi Erat Lupa · 墓碑 29979",
       "https://lupa.at/29979"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照服饰结构独立生成写实模特",
+    "promptSummary": "以虚构儿童模特示意薄织覆层绕过发顶并沿耳侧垂至肩头。",
+    "reason": "已重新生成，等待独立对照史料复核。"
+  }
 }

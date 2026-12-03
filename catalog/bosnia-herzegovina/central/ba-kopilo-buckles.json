@@ -25,12 +25,19 @@
   "material": "青铜",
   "short": "两件锥形带件以弧线纹形成外环。",
   "background": "墓 18 个体经研究估计约 25 至 35 岁，另见扣针、耳或鬓侧环饰等。",
-  "caveat": "主图只示两件带件，纺织品、固定方式与性别均不作推定。",
+  "caveat": "论文将两件锥形带件归于墓 18 个体的装束。主图以独立模特示意其中一件位于腰带前方；原纺织品、固定方法和两件是否佩在同一条带上未知。",
   "sources": [
     [
       "波黑国家博物馆考古年刊 · 科皮洛墓 18，图 3",
       "https://zemaljskimuzej.ba/app/uploads/glasnik/gzm-ns-a-56-2024.pdf#page=19"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成。根据馆藏服饰结构的文字说明生成独立合成模特与姿态。",
+    "promptSummary": "独立成年模特在素腰带前试戴一件圆锥状青铜带件，展示中心隆起和环列弧线纹。",
+    "reason": "主图已重新生成，待独立对照史料复核。"
+  }
 }

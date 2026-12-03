@@ -2,7 +2,10 @@
   "id": "co-vaupes-1970-tukano-girl-white-dress",
   "title": "1970 年沃佩斯图卡诺女孩的浅色连衣裙",
   "date": 1970,
-  "yearRange": [1970, 1970],
+  "yearRange": [
+    1970,
+    1970
+  ],
   "when": "1970 年（档案照片）",
   "era": "近现代",
   "country": "哥伦比亚",
@@ -11,16 +14,37 @@
   "colombiaRegion": "亚马孙地区",
   "indexPlace": "哥伦比亚 · 沃佩斯省皮拉帕拉纳河流域",
   "place": "馆方将摄影行程系于今沃佩斯省，在档案中列有皮拉帕拉纳河与亚瓦拉特。具体聚落未明确。",
-  "group": ["女性", "儿童"],
+  "group": [
+    "女性",
+    "儿童"
+  ],
   "evidenceType": "彩色档案照片 · Brian Moser，DD0009，Tukano_155",
   "evidence": true,
-  "tags": ["儿童装", "连衣裙", "图卡诺", "亚马孙"],
+  "tags": [
+    "儿童装",
+    "连衣裙",
+    "图卡诺",
+    "亚马孙"
+  ],
   "short": "女孩穿档案称为白色的短袖连衣裙。照片可见近 V 形的交叠前襟、腰间横缝和偏暖白色的布面。",
   "background": "档案把画中女孩估为七至八岁。她靠在集体住宅马洛卡的墙旁。这张照片来自布赖恩·莫泽为 1971 年纪录片《众神之战》赴沃佩斯考察时的影像。",
   "caveat": "照片只见上身至腰下。复原补出一小段裙身，裙摆、衣背、纤维和结扣都未能核对。照片记录一个孩子的穿着。",
   "sources": [
-    ["哥伦比亚共和国银行虚拟图书馆 ·《穿白裙的原住民女孩》", "https://cdm17054.contentdm.oclc.org/digital/collection/p17054coll35/id/1351"],
-    ["米格尔·德·塞万提斯虚拟图书馆 · 书目与拍摄说明", "https://www.cervantesvirtual.com/obra/nina-indigena-con-vestido-blanco-1271387/"]
+    [
+      "哥伦比亚共和国银行虚拟图书馆 ·《穿白裙的原住民女孩》",
+      "https://cdm17054.contentdm.oclc.org/digital/collection/p17054coll35/id/1351"
+    ],
+    [
+      "米格尔·德·塞万提斯虚拟图书馆 · 书目与拍摄说明",
+      "https://www.cervantesvirtual.com/obra/nina-indigena-con-vestido-blanco-1271387/"
+    ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成儿童模特演示暖白短袖裙的近 V 形交叠前襟和腰部横缝。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

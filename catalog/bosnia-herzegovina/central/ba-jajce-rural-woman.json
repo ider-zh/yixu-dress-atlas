@@ -33,5 +33,12 @@
       "https://gams.uni-graz.at/o:vase.2661"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特展示大幅头部包裹、浅色衣身和深色长围片。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

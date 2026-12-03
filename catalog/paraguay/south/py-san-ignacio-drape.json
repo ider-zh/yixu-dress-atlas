@@ -25,7 +25,7 @@
   "material": "原证据为彩绘木雕，服饰纤维未详",
   "short": "深浅布层横绕肩部，再汇合到腰间，较长的折面下垂。",
   "background": "国家文化秘书处记录博物馆包含瓜拉尼工匠与耶稣会人员在 17 至 18 世纪制作的木雕。",
-  "caveat": "本条只取馆照这尊雕像的衣褶，省略人物和所持之物。藏址已知，制作村落和衣料未确认。",
+  "caveat": "衣褶轮廓与色彩参考馆照所见雕像。制作村落、原衣料与具体穿法未确认，试穿用内层为演示搭配。",
   "sources": [
     [
       "巴拉圭国家文化秘书处 · 圣伊格纳西奥瓜拉尼耶稣会博物馆",
@@ -36,5 +36,12 @@
       "https://commons.wikimedia.org/wiki/File:Museo_Diocesano_de_San_Ignacio_Guaz%C3%BA_7507.jpg"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示圣伊格纳西奥雕像所见的肩部横覆、腰间斜绕和沿腿下垂衣褶。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

@@ -29,7 +29,7 @@
   ],
   "short": "取前景右侧、短发低头者。她穿浅色圆领短袖衣和浅色短裤，裤口有细缝边。原照的另一人站在她左侧。",
   "background": "保加利亚人民共和国时期，中学及大学学生参加被组织起来的季节性劳动队。照片属于摄影者关于巴尔达尔斯基格兰 1984 年学生劳动队的组照，提供一份现场衣着记录。",
-  "caveat": "该人物姓名和年龄未载，也无法从相片判断衣物是否统一配发。黑白复原从头部至短裤下缘取景，布料颜色与精确织法未推断。",
+  "caveat": "档案服装只保留轮廓与明度。试穿图的配色、布料、鞋履及未见部分属推定。",
   "sources": [
     [
       "Alex44 · 巴尔达尔斯基格兰 1984 年劳动队组照",
@@ -47,5 +47,12 @@
   "evidence": true,
   "reference": "images/bg-bardarski-geran-1984-brigade-tshirt-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Alex44 拍摄并将照片释放至公有领域。保留原画幅并转码为 WebP。"
+  "caption": "Alex44 拍摄并将照片释放至公有领域。保留原画幅并转码为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据所引史料的服饰结构独立构图",
+    "promptSummary": "由独立模特演示档案中的浅色圆领短袖衫和浅色短裤。",
+    "reason": "等待另一位审查者对照史料独立复核。"
+  }
 }

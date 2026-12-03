@@ -25,12 +25,19 @@
   "material": "蓝格短袖衫；纤维未详",
   "short": "右侧年轻摊商所穿开领衫为蓝色格纹，前襟有钮扣。",
   "background": "同一市场照片里的深罩头披和短袖格衫为不同代际穿着提供可直接对比的彩色记录。",
-  "caveat": "只取原图可辨上衣。档案称其为年轻摊商，未载姓名和实龄。",
+  "caveat": "原照可辨摊商蓝格开领衫及前襟纽扣。主图采用独立模特，背面、纤维、下装和鞋履为推定。",
   "sources": [
     [
       "戈佐历史照片档案 · Patrick Fenech 摄，Ċensa Vella 在伊托克市场",
       "https://gozoalbum.gov.mt/album/photo/censa-vella-at-it-tokk/74e2fe0a6343a59"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，参照可辨服饰结构制作独立模特穿戴照片",
+    "promptSummary": "独立成年模特穿蓝色格纹开领短袖衫，显示钮扣和肩线。",
+    "reason": "已生成独立模特穿戴示意，待独立人工对照史料复核。"
+  }
 }

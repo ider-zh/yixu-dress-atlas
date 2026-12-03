@@ -26,7 +26,7 @@
   "material": "羽毛和系绳；细部材料未详",
   "short": "正面人物头上可辨低位环束和横向伸展的少量羽饰。",
   "background": "肖像可与史密森尼收藏的伊希尔实物并列观察形态。图注使用历史族名 Chamacoco。",
-  "caveat": "只示头饰局部。单张历史肖像没有确认羽种、编结方式及特定仪式含义。",
+  "caveat": "单张历史肖像没有确认羽种、编结方式及特定仪式含义。试穿主图采用不同模特演示头饰结构，未据此推断实际使用者范围。颜色与未见的固定细节为演示性推定。",
   "sources": [
     [
       "Guido Boggiani · 米列特肖像转录",
@@ -37,5 +37,12 @@
       "https://sova.si.edu/record/naa.photolot.8"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特模拟佩戴伊希尔低位环束及少量横伸深色羽饰，采用不同面貌及姿态。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

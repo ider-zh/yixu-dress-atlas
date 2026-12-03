@@ -25,7 +25,7 @@
   "material": "石雕服饰造型；真实衣料未详",
   "short": "巨像只余下半部，裙缘成排垂落，局部还刻有人形轮廓。",
   "background": "遗产局与博物馆分别用褶裙及流苏裙边描述残件，馆藏编号 14406。",
-  "caveat": "主图限于可见裙段。性别、上身穿着、纤维及局部人形刻划的用途未定。",
+  "caveat": "试穿示意仅据石雕可辨认的裙部轮廓。性别、裙长、上衣、纤维、色彩和流苏的实际做法未定，局部人形刻划的用途亦未定。",
   "sources": [
     [
       "马耳他遗产局 · 塔尔欣神庙建筑群",
@@ -36,5 +36,12 @@
       "https://artsandculture.google.com/asset/tarxien-colossal-statue/3gHjHEFnR1slaA?hl=en"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特试穿裙装，依据石雕残件表现厚重纵褶和成排裙缘流苏。",
+    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+  }
 }

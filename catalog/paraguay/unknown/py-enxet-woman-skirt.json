@@ -25,12 +25,19 @@
   "material": "皮革、颜料；约 148 × 77 厘米",
   "short": "皮质展开呈长方形，面上留有深浅不一的线纹和色块。",
   "background": "彩绘皮裙可与查科的缀珠流苏皮裙对读，观察不同的表面处理。",
-  "caveat": "1925 年为购入时间，原收购来源、制作年份、穿着者与系法未录。",
+  "caveat": "1925 年为购入时间。原收购来源、制作年份、穿着者与系法未录，试穿图的围裹及配衣属演示性推定。",
   "sources": [
     [
       "史密森尼国家美洲印第安人博物馆 · 14/600",
       "https://americanindian.si.edu/collections-search/object/NMAI_151235"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特演示近长方形皮裙的围裹，呈现馆藏皮面上的深浅线纹及红褐色块。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

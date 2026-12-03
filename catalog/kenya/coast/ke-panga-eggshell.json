@@ -25,7 +25,7 @@
   "material": "鸵鸟蛋壳",
   "short": "小珠整体扁圆，中间开孔，外缘保留磨圆与磨损痕迹。",
   "background": "同一遗址第 8 层出现较多鸵鸟蛋壳珠。图 2g 列有一件珠体的两面视图，可与贝壳饰件比较。",
-  "caveat": "时间取地层的约年。复原仅显示单珠，整串的数量与使用方式未定。",
+  "caveat": "年代取地层的约年。主图为现代模特佩戴一件蛋壳珠复制品的穿绳示意。扁圆珠形、中心孔和尺度参考发掘图版；原串数量、系绳和佩戴位置未获确认。",
   "sources": [
     [
       "Shipton 等 · Nature Communications，图 2g",
@@ -38,5 +38,12 @@
   ],
   "reference": "images/ke-panga-eggshell-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Shipton 等，2018，图 2g。裁出蛋壳珠两面，由论文 CC BY 4.0 图版转为 WebP。"
+  "caption": "Shipton 等，2018，图 2g。裁出蛋壳珠两面，由论文 CC BY 4.0 图版转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，以考古图版中的器形和尺度为依据，独立生成现代模特佩戴示意",
+    "promptSummary": "现代合成模特佩戴按图版比例制作的扁圆蛋壳珠复制品。浅色细绳穿过中心开孔，画面同时展示模特面部和佩戴关系。",
+    "reason": "已用合成模特实际佩戴复制品的示意替换器物特写，待独立人工对照史料复核。"
+  }
 }

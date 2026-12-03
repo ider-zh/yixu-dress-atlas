@@ -26,7 +26,7 @@
   "material": "深色披、深檐帽及红裙；纤维未详",
   "short": "深披围至肩，边缘较浅并见点状饰。红裙坐姿中展宽，帽檐较平。",
   "background": "记录劳动姿势中的穿着，提供和昆卡节庆裙的用途对照。",
-  "caveat": "主图省略制线工具，颜色依据单张照片，披布材料未录。",
+  "caveat": "主图省略制线工具，颜色依据单张照片，披布材料及未见细部未录。",
   "sources": [
     [
       "图像档案 · Kleverenrique",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ec-canari-spinner-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Kleverenrique · CC BY-SA 3.0 · 缩放、转码"
+  "caption": "Kleverenrique · CC BY-SA 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "promptSummary": "独立合成成年模特站立试穿浅点饰缘深披、红裙和平檐帽。",
+    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
+  }
 }

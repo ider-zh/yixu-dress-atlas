@@ -26,7 +26,7 @@
   "material": "壁画颜料；实际衣料未确认",
   "short": "左侧母亲头布前部交叠为近八字，末段垂向肩后。深外衣与较浅的领、袖层对比。",
   "background": "题记和研究将两名捐助者辨作米莉察和儿子尼古拉。",
-  "caveat": "主图仅示研究照片可辨的衣层。头披侧面与受损处只能按表面所见示意。",
+  "caveat": "依据壁画与研究辨认的头布及外衣对比。主图的精确色调、织物、衣长和束系方式为推定。",
   "sources": [
     [
       "Dimitrova 与 Zorova · 马特卡捐助者壁画，图 11",
@@ -37,5 +37,12 @@
       "https://doi.org/10.2298/ZOG2448209S"
     ]
   ],
-  "reference": null
+  "reference": null,
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成，使用服饰结构资料独立生成写实模特",
+    "promptSummary": "独立模特以头布前部八字交叠和垂到肩后的尾段，搭配深外衣和浅领袖。",
+    "reason": "已替换为独立模特试穿图，待独立人工对照史料复核。"
+  }
 }
