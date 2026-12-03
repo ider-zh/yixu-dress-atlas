@@ -1,0 +1,54 @@
+{
+  "id": "tj-takhti-chiton",
+  "title": "奥克苏斯神庙女像的斜叠上衣与密褶长裙",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "哈特隆与瓦赫什河谷",
+  "tajikistanPeriod": "史前聚落与古代巴克特里亚",
+  "date": -175,
+  "yearRange": [
+    -200,
+    -150
+  ],
+  "when": "约公元前 200–150 年",
+  "indexPlace": "塔吉克斯坦 · 哈特隆州塔赫特桑金奥克苏斯神庙，出土地",
+  "place": "哈特隆州塔赫特桑金奥克苏斯神庙，出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古陶塑衣装"
+  ],
+  "evidence": true,
+  "evidenceType": "考古陶塑衣装",
+  "material": "生黏土陶塑；原衣纤维未详",
+  "short": "女像残片保留上身斜叠褶、胸下窄带及竖褶长裙，可辨袖部的一段。",
+  "background": "神庙第 6 走廊第 5 窖藏。论文与图录将残片 TS4003、4005、4006、1091 放在一起讨论。",
+  "caveat": "整衣组合、袖长与配色有推定。图以可见服形为依据。",
+  "sources": [
+    [
+      "主要图证 · 考古陶塑衣装",
+      "https://www.flickr.com/photos/156915032@N07/51656290352/"
+    ],
+    [
+      "Encyclopædia Iranica · 塔赫特桑金图 II、III",
+      "https://www.iranicaonline.org/articles/takht-i-sangin/"
+    ],
+    [
+      "参考图授权 · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ]
+  ],
+  "reference": "images/tj-takhti-chiton-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "ALFGRN · CC BY-SA 2.0 · 缩放并转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_early",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "女像残片保留上身斜叠褶、胸下窄带及竖褶长裙，可辨袖部的一段。 整衣组合、袖长与配色有推定。图以可见服形为依据。"
+  }
+}

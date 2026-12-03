@@ -1,0 +1,44 @@
+{
+  "id": "tj-karatag-official",
+  "title": "卡拉塔格官员礼袍的椭圆腰扣",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "杜尚别、希萨尔与拉什特",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1901,
+  "yearRange": [
+    1901,
+    1901
+  ],
+  "when": "1901 年",
+  "indexPlace": "塔吉克斯坦 · 希萨尔以西卡拉塔格，拍摄地",
+  "place": "希萨尔以西卡拉塔格，拍摄地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "原档可辨带光泽长袍、襟边细饰、白裹头及较宽的椭圆腰扣。",
+  "background": "Dudin 的 1901 年田野摄影，俄罗斯民族志博物馆藏 47-102。图目记录当地官员。",
+  "caveat": "衣料与色相未详，复原聚焦服装与腰带。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://mytashkent.uz/wp-content/uploads/2024/01/otchyot_s_m_dudina_o_poezdkah_v_srednyuyu_aziyu_v_1900_1902_gg_140124-061703.pdf#page=148"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "原档可辨带光泽长袍、襟边细饰、白裹头及较宽的椭圆腰扣。 衣料与色相未详，复原聚焦服装与腰带。"
+  }
+}

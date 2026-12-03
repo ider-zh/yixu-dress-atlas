@@ -1,0 +1,44 @@
+{
+  "id": "tj-piskon-adult",
+  "title": "皮斯孔男子的白裹巾与竖条长袍",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "泽拉夫尚河谷与雅格诺布",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1896,
+  "yearRange": [
+    1896,
+    1896
+  ],
+  "when": "1896 年",
+  "indexPlace": "塔吉克斯坦 · 雅格诺布河谷皮斯孔村，档案地",
+  "place": "雅格诺布河谷皮斯孔村，档案地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "右侧成年男子白裹巾覆头，着竖条长袍，下摆呈近直轮廓。",
+  "background": "民族志研究第 106 页图 1 复刊两个村庄的日常服饰合照。",
+  "caveat": "同框人物穿着不同。年龄为约估，遮挡部分和衣色为示意。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://ravshanfikr.tj/ma-alla.raw?fid=521&task=download#page=106"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "右侧成年男子白裹巾覆头，着竖条长袍，下摆呈近直轮廓。 同框人物穿着不同。年龄为约估，遮挡部分和衣色为示意。"
+  }
+}

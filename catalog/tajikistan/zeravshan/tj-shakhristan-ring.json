@@ -1,0 +1,47 @@
+{
+  "id": "tj-shakhristan-ring",
+  "title": "下沙赫里斯坦窖藏的绿松石金戒",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "泽拉夫尚河谷与雅格诺布",
+  "tajikistanPeriod": "蒙古征服后与近世诸政权",
+  "date": 1278,
+  "yearRange": [
+    1258,
+    1299
+  ],
+  "when": "13 世纪，窖藏晚于 1258–1259 年钱币",
+  "indexPlace": "塔吉克斯坦 · 索格德州下沙赫里斯坦，出土地",
+  "place": "索格德州下沙赫里斯坦，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土戒指"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土戒指",
+  "material": "金、绿松石",
+  "short": "取图版底行左一 KP520/1。锥形宽镶台举托不规则圆形绿松石，四道细长金爪扣住，戒带有编织般的浅纹。",
+  "background": "1957 年发现的窖藏包含银饰、金戒与钱币，研究以币年确定入藏的最早时间。",
+  "caveat": "发行时点不等同于戒指制作年。佩戴者身份不详，衣装为朴素示意。",
+  "sources": [
+    [
+      "主要图证 · 考古出土戒指",
+      "https://abashin.org/wp-content/uploads/2025/08/negmatov2.pdf#page=218"
+    ],
+    [
+      "发掘研究 · 戒指与窖藏断代",
+      "https://abashin.org/wp-content/uploads/2025/08/negmatov2.pdf#page=180"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_early",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "取图版底行左一 KP520/1。锥形宽镶台举托不规则圆形绿松石，四道细长金爪扣住，戒带有编织般的浅纹。 发行时点不等同于戒指制作年。佩戴者身份不详，衣装为朴素示意。"
+  }
+}

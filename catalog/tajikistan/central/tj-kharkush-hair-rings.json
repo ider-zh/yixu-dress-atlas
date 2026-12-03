@@ -1,0 +1,44 @@
+{
+  "id": "tj-kharkush-hair-rings",
+  "title": "哈尔库什少女墓的发侧铜链与小球",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "杜尚别、希萨尔与拉什特",
+  "tajikistanPeriod": "粟特城邦与吐火罗诸地",
+  "date": 650,
+  "yearRange": [
+    500,
+    799
+  ],
+  "when": "约 6–8 世纪（论文断代）",
+  "indexPlace": "塔吉克斯坦 · 图尔孙扎德区哈尔库什墓地，出土地",
+  "place": "图尔孙扎德区哈尔库什墓地，出土地",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土头饰"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土头饰",
+  "material": "铜",
+  "short": "图 1-3 可对照短铜链及有挂耳的小铜球，墓内饰件较集中于颅左和眼眶附近。",
+  "background": "报告讨论另一位约 13–14 岁的少女。小件可按图版观察尺寸和连接形式。",
+  "caveat": "同墓有十二件，主图仅示其中两枚。具体发辫系法、饰件组合与底衣为示意。",
+  "sources": [
+    [
+      "主要图证 · 考古出土头饰",
+      "https://istorik.tarena.tj/sites/default/files/Book-Istorik/2025/Muarrikh_%E2%84%962%2842%29_2025.pdf#page=149"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_early",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "图 1-3 可对照短铜链及有挂耳的小铜球，墓内饰件较集中于颅左和眼眶附近。 同墓有十二件，主图仅示其中两枚。具体发辫系法、饰件组合与底衣为示意。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "tj-pamir-kazakh-work",
+  "title": "帕米尔哈萨克牧人的宽檐帽与深工作衣",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "帕米尔与达尔瓦兹",
+  "tajikistanPeriod": "苏维埃时期",
+  "date": 1976,
+  "yearRange": [
+    1976,
+    1976
+  ],
+  "when": "1976 年",
+  "indexPlace": "塔吉克斯坦 · 帕米尔，档案未标具体村镇",
+  "place": "帕米尔，档案未标具体村镇",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "照片男子戴浅冠深宽檐帽，深上衣领片相交，配深裤和高靴。",
+  "background": "档案记载这位帕米尔牧人为哈萨克族，保留当地不同群体的衣着记录。",
+  "caveat": "具体工装材料、着衣习惯及照片未见部分未详。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://russiainphoto.ru/photos/134817/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "照片男子戴浅冠深宽檐帽，深上衣领片相交，配深裤和高靴。 具体工装材料、着衣习惯及照片未见部分未详。"
+  }
+}

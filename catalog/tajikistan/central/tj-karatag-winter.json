@@ -1,0 +1,44 @@
+{
+  "id": "tj-karatag-winter",
+  "title": "卡拉塔格冬装的深长袍与白头巾",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "杜尚别、希萨尔与拉什特",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1901,
+  "yearRange": [
+    1901,
+    1901
+  ],
+  "when": "1901 年",
+  "indexPlace": "塔吉克斯坦 · 希萨尔以西卡拉塔格，拍摄地",
+  "place": "希萨尔以西卡拉塔格，拍摄地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "左侧男子以多圈白巾裹头，一端垂左肩，深色冬袍及小腿，宽袖收口，露浅底衣与暗靴。",
+  "background": "S. M. Dudin 田野调查报告同一档案中按冬季和夏季拍摄，俄罗斯民族志博物馆藏 47-101。",
+  "caveat": "原照的明暗为参考。条纹织法、具体颜色与穿者年龄不详。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://mytashkent.uz/wp-content/uploads/2024/01/otchyot_s_m_dudina_o_poezdkah_v_srednyuyu_aziyu_v_1900_1902_gg_140124-061703.pdf#page=147"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "左侧男子以多圈白巾裹头，一端垂左肩，深色冬袍及小腿，宽袖收口，露浅底衣与暗靴。 原照的明暗为参考。条纹织法、具体颜色与穿者年龄不详。"
+  }
+}

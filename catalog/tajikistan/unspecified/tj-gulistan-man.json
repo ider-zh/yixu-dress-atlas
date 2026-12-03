@@ -1,0 +1,44 @@
+{
+  "id": "tj-gulistan-man",
+  "title": "古利斯坦男子几何绣圆帽与浅衬衫",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "地点未详",
+  "tajikistanPeriod": "苏维埃时期",
+  "date": 1958,
+  "yearRange": [
+    1958,
+    1958
+  ],
+  "when": "1958 年",
+  "indexPlace": "塔吉克斯坦 · 古利斯坦村，旧斯大林纳巴德州档案地点",
+  "place": "古利斯坦村，旧斯大林纳巴德州档案地点",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "彩色档案可见布与饰线，纤维未详",
+  "short": "右侧成年男子以浅色长袖衬衣配低深帽，帽上见成列浅色几何纹。",
+  "background": "彩色村办公场景保留不同年龄男女同处一室时的服装。",
+  "caveat": "具体衣料、村名与今地重新对应及背面未详。按苏维埃时代行政地理索引。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://russiainphoto.ru/photos/268312/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "右侧成年男子以浅色长袖衬衣配低深帽，帽上见成列浅色几何纹。 具体衣料、村名与今地重新对应及背面未详。按苏维埃时代行政地理索引。"
+  }
+}

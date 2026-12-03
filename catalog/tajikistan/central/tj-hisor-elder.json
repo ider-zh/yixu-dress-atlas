@@ -1,0 +1,50 @@
+{
+  "id": "tj-hisor-elder",
+  "title": "希萨尔女乐手的白点纹披巾",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "杜尚别、希萨尔与拉什特",
+  "tajikistanPeriod": "独立后与当代塔吉克斯坦",
+  "date": 2015,
+  "yearRange": [
+    2015,
+    2015
+  ],
+  "when": "2015 年 3 月 21 日",
+  "indexPlace": "塔吉克斯坦 · 希萨尔，活动拍摄地",
+  "place": "希萨尔，活动拍摄地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片可见染织图样、布面和饰边",
+  "short": "前右女性戴白点纹披头巾，袍面为红紫黄的大块染织纹。",
+  "background": "当地节庆图记录两名女乐手服装。",
+  "caveat": "原穿者年龄未载，复原模特年龄为示意；织物是否为扎经染色尚未检验。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://commons.wikimedia.org/wiki/File:Женщины_с_дойрой_(Гиссар).JPG"
+    ],
+    [
+      "参考图授权 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/tj-hisor-elder-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Шухрат Саъдиев · CC BY-SA 4.0 · 缩放并转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "前右女性戴白点纹披头巾，袍面为红紫黄的大块染织纹。 原穿者年龄未载，复原模特年龄为示意；织物是否为扎经染色尚未检验。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "tj-darvaz-chakan",
+  "title": "达尔瓦兹花绣长衣的错列圆花",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "帕米尔与达尔瓦兹",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1910,
+  "yearRange": [
+    1900,
+    1920
+  ],
+  "when": "20 世纪初（论文断代）",
+  "indexPlace": "塔吉克斯坦 · 达尔瓦兹山区，馆藏归属",
+  "place": "达尔瓦兹山区，馆藏归属",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "浅底布与绣线",
+  "short": "套头衣前短 V 口，大小圆花错落布置，宽袖端有较粗的连续绣带。",
+  "background": "塔吉克斯坦国家博物馆藏，研究图 2 为衣装实物。",
+  "caveat": "服装背面和穿着内层未载，主图与馆藏照片分开呈现。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://institute-history.tj/sites/default/files/book-20.pdf#page=482"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "套头衣前短 V 口，大小圆花错落布置，宽袖端有较粗的连续绣带。 服装背面和穿着内层未载，主图与馆藏照片分开呈现。"
+  }
+}

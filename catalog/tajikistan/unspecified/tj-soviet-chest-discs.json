@@ -1,0 +1,50 @@
+{
+  "id": "tj-soviet-chest-discs",
+  "title": "塔吉克女子的宽额布与多排圆胸饰",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "地点未详",
+  "tajikistanPeriod": "苏维埃时期",
+  "date": 1934,
+  "yearRange": [
+    1930,
+    1939
+  ],
+  "when": "1930 年代",
+  "indexPlace": "塔吉克斯坦 · 档案未注明具体地点",
+  "place": "档案未注明具体地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "头上浅宽额布外围深布，深色衣层在胸襟有数排圆形浅饰。",
+  "background": "俄摄影档案保留前视衣饰及头部组合。",
+  "caveat": "原色、圆饰具体材料和地点未详。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://russiainphoto.ru/photos/21085/"
+    ],
+    [
+      "参考图授权 · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/tj-soviet-chest-discs-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Sergey Strunnikov · CC BY 4.0 · 缩放并转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "头上浅宽额布外围深布，深色衣层在胸襟有数排圆形浅饰。 原色、圆饰具体材料和地点未详。"
+  }
+}

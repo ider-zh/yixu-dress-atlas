@@ -1,0 +1,49 @@
+{
+  "id": "tj-panjikent-banquet",
+  "title": "片治肯特宴饮壁画人物的赭衣与方牌腰带",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "泽拉夫尚河谷与雅格诺布",
+  "tajikistanPeriod": "粟特城邦与吐火罗诸地",
+  "date": 712,
+  "yearRange": [
+    700,
+    725
+  ],
+  "when": "8 世纪初（馆藏断代）",
+  "indexPlace": "塔吉克斯坦 · 古片治肯特，出土地",
+  "place": "古片治肯特，出土地",
+  "group": [
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "考古壁画",
+  "material": "壁画颜料；衣物材料不详",
+  "short": "左侧祝饮人物上衣呈赭黄，深红线沿领和肩，袖口较深，窄带上有方形牌片。",
+  "background": "塔吉克斯坦国家古物博物馆藏 KP190-909。选其中一位人物服形展示。",
+  "caveat": "主图仅呈较可辨的上半部，发式、具体面料、模特性别和姿势为示意。",
+  "sources": [
+    [
+      "主要图证 · 考古壁画",
+      "https://commons.wikimedia.org/wiki/File:Banquet_scene_NMAT_KP190-909.jpg"
+    ],
+    [
+      "参考图授权 · 公共领域",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/tj-panjikent-banquet-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Marie-Lan Nguyen 摄 · 公共领域 · 缩放并转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_early",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "左侧祝饮人物上衣呈赭黄，深红线沿领和肩，袖口较深，窄带上有方形牌片。 主图仅呈较可辨的上半部，发式、具体面料、模特性别和姿势为示意。"
+  }
+}

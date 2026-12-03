@@ -1,0 +1,50 @@
+{
+  "id": "tj-bread-seller",
+  "title": "塔吉克面饼摊女摊主的深靛衣与浅滚边",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "地点未详",
+  "tajikistanPeriod": "独立后与当代塔吉克斯坦",
+  "date": 2008,
+  "yearRange": [
+    2008,
+    2008
+  ],
+  "when": "2008 年 6 月 13 日",
+  "indexPlace": "塔吉克斯坦 · 塔吉克斯坦，摄影档案未注明市集",
+  "place": "塔吉克斯坦，摄影档案未注明市集",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片所见布料与滚边，纤维未详",
+  "short": "深靛上装前缘见浅色细波纹滚边，头戴茶色至灰色布巾。",
+  "background": "摄影者 Steve Evans 的市场纪实，以面饼摊女性为题。",
+  "caveat": "取衣物的颜色和轮廓；生产地点、衣背和纤维未详。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://commons.wikimedia.org/wiki/File:Tajik_woman_selling_bread.jpg"
+    ],
+    [
+      "参考图授权 · CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ]
+  ],
+  "reference": "images/tj-bread-seller-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Steve Evans · CC BY 3.0 · 缩放并转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "深靛上装前缘见浅色细波纹滚边，头戴茶色至灰色布巾。 取衣物的颜色和轮廓；生产地点、衣背和纤维未详。"
+  }
+}

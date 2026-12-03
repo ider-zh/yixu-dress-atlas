@@ -1,0 +1,44 @@
+{
+  "id": "tj-rasht-yellow",
+  "title": "拉什特黄底绣衣的八枚大圆花",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "杜尚别、希萨尔与拉什特",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1910,
+  "yearRange": [
+    1900,
+    1920
+  ],
+  "when": "20 世纪初（研究断代）",
+  "indexPlace": "塔吉克斯坦 · 拉什特河谷，馆藏归属",
+  "place": "拉什特河谷，馆藏归属",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "馆照所见织布及刺绣；细类按图录",
+  "short": "明黄直身长衣前有两列相对的大红绿圆花，袖绣较密，侧身露出素黄布。",
+  "background": "服装研究论文图 1.2.5实物图。",
+  "caveat": "按实物可见纹样、位置和色面复原，具体配裤和完整背面未详。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://institute-history.tj/sites/default/files/2022/Document-RU/Kobiloba_Mastona/Disertatsia_QM.pdf#page=161"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "明黄直身长衣前有两列相对的大红绿圆花，袖绣较密，侧身露出素黄布。 按实物可见纹样、位置和色面复原，具体配裤和完整背面未详。"
+  }
+}

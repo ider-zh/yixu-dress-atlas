@@ -1,0 +1,44 @@
+{
+  "id": "tj-dushanbe-mayday",
+  "title": "杜尚别街头的圆领浅色无袖连衣裙",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "杜尚别、希萨尔与拉什特",
+  "tajikistanPeriod": "苏维埃时期",
+  "date": 1960,
+  "yearRange": [
+    1960,
+    1960
+  ],
+  "when": "1960 年 5 月 1 日",
+  "indexPlace": "塔吉克斯坦 · 杜尚别（时称斯大林纳巴德），档案地",
+  "place": "杜尚别（时称斯大林纳巴德），档案地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "前中成年女子穿浅无袖衣，圆领宽弧分层，下接收腰和细褶中长裙。",
+  "background": "档案记五一当天的市区场景，女子还有一件另拿在手的外搭。",
+  "caveat": "原色与纤维未详。图保存连衣裙的装配，个人身份未见档案。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://russiainphoto.ru/photos/321239/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "前中成年女子穿浅无袖衣，圆领宽弧分层，下接收腰和细褶中长裙。 原色与纤维未详。图保存连衣裙的装配，个人身份未见档案。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "tj-sanjar-child",
+  "title": "桑贾尔沙阿出土儿童棉袍",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "泽拉夫尚河谷与雅格诺布",
+  "tajikistanPeriod": "粟特城邦与吐火罗诸地",
+  "date": 740,
+  "yearRange": [
+    700,
+    799
+  ],
+  "when": "8 世纪（研究断代）",
+  "indexPlace": "塔吉克斯坦 · 片治肯特以东桑贾尔沙阿城堡第 9 室，出土地",
+  "place": "片治肯特以东桑贾尔沙阿城堡第 9 室，出土地",
+  "group": [
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土织物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土织物",
+  "material": "平纹棉",
+  "short": "袍的短领可翻，前斜交襟在腰边系合，身片收束而下段展开。图版保留正背形及裁片。",
+  "background": "史密森学会和发掘研究刊出这件桑贾尔沙阿出土儿童袍。",
+  "caveat": "断代跨 750 年，按早期粟特衣装实例索引。实际穿者性别和精确年龄不详，颜色按素织示意。",
+  "sources": [
+    [
+      "主要图证 · 考古出土织物",
+      "https://sogdians.si.edu/sanjar-shah-kaftan/"
+    ],
+    [
+      "考古发掘及织物版图",
+      "https://www.academia.edu/12666520/Textile_Objects_from_the_Citadel_of_Sanjar_Shah_Bulletin_of_Miho_Museum_Vol_15_2014_"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_early",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "袍的短领可翻，前斜交襟在腰边系合，身片收束而下段展开。图版保留正背形及裁片。 断代跨 750 年，按早期粟特衣装实例索引。实际穿者性别和精确年龄不详，颜色按素织示意。"
+  }
+}

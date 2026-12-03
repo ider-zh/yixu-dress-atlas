@@ -1,0 +1,44 @@
+{
+  "id": "tj-pamir-child",
+  "title": "帕米尔女孩的斜条袖口与贴头圆帽",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "帕米尔与达尔瓦兹",
+  "tajikistanPeriod": "苏维埃时期",
+  "date": 1937,
+  "yearRange": [
+    1937,
+    1937
+  ],
+  "when": "1937 年",
+  "indexPlace": "塔吉克斯坦 · 帕米尔，档案未标村镇",
+  "place": "帕米尔，档案未标村镇",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "右前孩子的深圆帽较贴头，披袍袖口有斜细条，膝部见有纹下层。",
+  "background": "俄摄影档案按帕米尔田野背景编目，保留穿者衣装与所在场景。",
+  "caveat": "衣料与原色未详。年龄依据形貌估读，图以新人物示意遮档部分。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://russiainphoto.ru/photos/178072/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_recent",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "右前孩子的深圆帽较贴头，披袍袖口有斜细条，膝部见有纹下层。 衣料与原色未详。年龄依据形貌估读，图以新人物示意遮档部分。"
+  }
+}

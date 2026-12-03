@@ -1,0 +1,48 @@
+{
+  "id": "tj-hulbuk-lute-garment",
+  "title": "胡尔布克壁画左侧女乐伎的细腰带与多边纹下裳",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "哈特隆与瓦赫什河谷",
+  "tajikistanPeriod": "早期伊斯兰诸王朝与河中地区",
+  "date": 1049,
+  "yearRange": [
+    1000,
+    1099
+  ],
+  "when": "11 世纪（研究断代）",
+  "indexPlace": "塔吉克斯坦 · 哈特隆州胡尔布克宫殿旧址，出土地",
+  "place": "哈特隆州胡尔布克宫殿旧址，出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "考古壁画",
+  "material": "彩绘壁画；原衣纤维未详",
+  "short": "左人圆领浅袖衣在腰部有细带扣，深下裳可见连续多边纹，膝旁有斜饰带。",
+  "background": "图 6 是鲁巴布女乐伎残片，图 8 为同幅对读研究复绘。",
+  "caveat": "壁面磨损，复原以论文图版解释衣片。具体配色、下层与现代摆姿有推定。",
+  "sources": [
+    [
+      "主要图证 · 考古壁画",
+      "https://www.persee.fr/doc/arasi_0004-3958_2018_num_73_1_1990?pageId=T1_10"
+    ],
+    [
+      "壁画原片照片 · 图 6、7",
+      "https://www.persee.fr/doc/arasi_0004-3958_2018_num_73_1_1990?pageId=T1_9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_early",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "左人圆领浅袖衣在腰部有细带扣，深下裳可见连续多边纹，膝旁有斜饰带。 壁面磨损，复原以论文图版解释衣片。具体配色、下层与现代摆姿有推定。"
+  }
+}

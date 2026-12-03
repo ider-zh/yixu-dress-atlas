@@ -1,0 +1,44 @@
+{
+  "id": "tj-namadgut-qazi",
+  "title": "伊什科希姆法官的白裹头与双领宽袍",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "帕米尔与达尔瓦兹",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1898,
+  "yearRange": [
+    1898,
+    1899
+  ],
+  "when": "1898–1899 年",
+  "indexPlace": "塔吉克斯坦 · 瓦罕谷伊什科希姆，档案地",
+  "place": "瓦罕谷伊什科希姆，档案地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "白色多层头裹一端垂至左胸肩，浅色宽袍的双领与肩缝有窄纹饰，袖口局部收束。",
+  "background": "Ole Olufsen 第二次丹麦帕米尔考察图 4，图注记为伊什科希姆法官 Khudadad。",
+  "caveat": "主图改用独立姿势。暗线具体材质、领里与衣背未知。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://iling-ran.ru/conferences/2018_lashkarbekov_collection.pdf#page=408"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "白色多层头裹一端垂至左胸肩，浅色宽袍的双领与肩缝有窄纹饰，袖口局部收束。 主图改用独立姿势。暗线具体材质、领里与衣背未知。"
+  }
+}

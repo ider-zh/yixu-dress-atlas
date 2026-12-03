@@ -1,0 +1,54 @@
+{
+  "id": "tj-takhti-bashlyk",
+  "title": "奥克苏斯神庙男头像的卷缘垂边软帽",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "哈特隆与瓦赫什河谷",
+  "tajikistanPeriod": "史前聚落与古代巴克特里亚",
+  "date": -201,
+  "yearRange": [
+    -300,
+    -101
+  ],
+  "when": "公元前 3–2 世纪",
+  "indexPlace": "塔吉克斯坦 · 哈特隆州塔赫特桑金奥克苏斯神庙，出土地",
+  "place": "哈特隆州塔赫特桑金奥克苏斯神庙，出土地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古彩绘陶塑"
+  ],
+  "evidence": true,
+  "evidenceType": "考古彩绘陶塑",
+  "material": "泥塑与颜料；穿戴实物材质未详",
+  "short": "低软帽有宽卷缘，面侧两片向下延伸，额上可见深色带。",
+  "background": "神庙第 2 走廊第 4 窖藏。图录收录此彩绘头部造像 M7258。",
+  "caveat": "仅从陶塑判断帽形，原衣纤维、下装和具体佩戴身份未经证实。",
+  "sources": [
+    [
+      "主要图证 · 考古彩绘陶塑",
+      "https://www.flickr.com/photos/156915032@N07/51657103231/"
+    ],
+    [
+      "Encyclopædia Iranica · 塔赫特桑金图 II、III",
+      "https://www.iranicaonline.org/articles/takht-i-sangin/"
+    ],
+    [
+      "参考图授权 · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ]
+  ],
+  "reference": "images/tj-takhti-bashlyk-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "ALFGRN · CC BY-SA 2.0 · 缩放并转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_early",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "低软帽有宽卷缘，面侧两片向下延伸，额上可见深色带。 仅从陶塑判断帽形，原衣纤维、下装和具体佩戴身份未经证实。"
+  }
+}

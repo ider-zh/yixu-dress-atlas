@@ -1,0 +1,44 @@
+{
+  "id": "tj-khujand-water-vendor",
+  "title": "苦盏水贩的窄头巾与竖条束腰袍",
+  "country": "塔吉克斯坦",
+  "region": "亚洲",
+  "tajikistanRegion": "苦盏与费尔干纳西缘",
+  "tajikistanPeriod": "布哈拉、浩罕与俄帝国扩张",
+  "date": 1868,
+  "yearRange": [
+    1865,
+    1872
+  ],
+  "when": "约 1865–1872 年（档案断代）",
+  "indexPlace": "塔吉克斯坦 · 苦盏，档案地",
+  "place": "苦盏，档案地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白档案可见织物，纤维和原色未详",
+  "short": "档案中肩负扁担的水贩戴窄头巾，及膝竖条袍腰部收拢，腿有紧束布和低靴。",
+  "background": "美国国会图书馆藏《突厥斯坦相册》职业档案记录苦盏服饰。",
+  "caveat": "原照具体年份、纤维和色相未详；主图保留照片形制，使用独立人物。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://www.loc.gov/pictures/item/2007680570/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tj_archives",
+    "generatedAt": "2026-12-04",
+    "method": "OpenAI 图像生成；根据史料服饰制作全新的写实虚拟人物、姿势与摄影光线，另行核对生成结果。",
+    "promptSummary": "档案中肩负扁担的水贩戴窄头巾，及膝竖条袍腰部收拢，腿有紧束布和低靴。 原照具体年份、纤维和色相未详；主图保留照片形制，使用独立人物。"
+  }
+}
