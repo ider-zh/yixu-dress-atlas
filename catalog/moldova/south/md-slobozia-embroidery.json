@@ -1,0 +1,48 @@
+{
+  "id": "md-slobozia-embroidery",
+  "title": "斯洛博齐亚马雷青年女子的团花肩绣",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "南部普鲁特河与卡胡尔",
+  "moldovaPeriod": "苏维埃摩尔达维亚时期",
+  "date": 1980,
+  "yearRange": [
+    1980,
+    1980
+  ],
+  "when": "1980 年（馆藏档案）",
+  "indexPlace": "摩尔多瓦 · 卡胡尔区斯洛博齐亚马雷，活动及照片关联地",
+  "place": "卡胡尔区斯洛博齐亚马雷，活动及照片关联地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片；纤维未详",
+  "short": "前景围花头巾女子的浅衫肩部密排深色团花，前臂有疏开的花枝纹带，下层为深色花裙。",
+  "background": "地方历史与民族志博物馆保留的照片记录当地一次公共庆典，登记号 PMC-335。",
+  "caveat": "主图着重半身衣形；原色、头巾材料及衣料均未录。",
+  "sources": [
+    [
+      "摩尔多瓦可移动文化遗产登记 · 斯洛博齐亚马雷庆典照片 PMC-335",
+      "https://secbcm.gov.md/eng/fotografie/fotografie---s-rb-toare-local----pmc-335"
+    ],
+    [
+      "联合国教科文组织 · 摩尔多瓦与罗马尼亚的 altiță 肩绣衫",
+      "https://ich.unesco.org/en/RL/the-art-of-the-traditional-blouse-with-embroidery-on-the-shoulder-alti-an-element-of-cultural-identity-in-romania-and-the-republic-of-moldova-01861"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。前景围花头巾女子的浅衫肩部密排深色团花，前臂有疏开的花枝纹带，下层为深色花裙。 主图着重半身衣形；原色、头巾材料及衣料均未录。"
+  }
+}

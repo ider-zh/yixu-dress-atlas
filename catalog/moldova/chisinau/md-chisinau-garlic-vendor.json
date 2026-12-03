@@ -1,0 +1,54 @@
+{
+  "id": "md-chisinau-garlic-vendor",
+  "title": "基希讷乌蒜贩的腰束、浅裤与绑腿",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "基希讷乌都会区",
+  "moldovaPeriod": "比萨拉比亚与帝国时期",
+  "date": 1895,
+  "yearRange": [
+    1890,
+    1900
+  ],
+  "when": "约 1890–1900 年（纽约公共图书馆档案）",
+  "indexPlace": "摩尔多瓦 · 基希讷乌，纽约公共图书馆档案地点",
+  "place": "基希讷乌，纽约公共图书馆档案地点",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片；布料未详",
+  "short": "宽边圆帽上方帽顶隆起。腰处系窄带，浅腿装下部环绕浅色束层。",
+  "background": "Pavel M. Kondratskiy 镜头下的街贩，纽约公共图书馆图号 1232290。",
+  "caveat": "原照片为黑白，主图选用低饱和色拟示明暗；剪裁以原照片可见部分为准。",
+  "sources": [
+    [
+      "纽约公共图书馆 · 蒜贩影像",
+      "https://old-digitalcollections.nypl.org/items/510d47db-aeb9-a3d9-e040-e00a18064a99"
+    ],
+    [
+      "共享资源 · 文件与授权",
+      "https://commons.wikimedia.org/wiki/File:Chisinau_garlic_seller.jpg"
+    ],
+    [
+      "证据参考图授权 · 公共领域标识",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/md-chisinau-garlic-vendor-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Pavel M. Kondratskiy／纽约公共图书馆 · 公共领域标识 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。宽边圆帽上方帽顶隆起。腰处系窄带，浅腿装下部环绕浅色束层。 原照片为黑白，主图选用低饱和色拟示明暗；剪裁以原照片可见部分为准。"
+  }
+}

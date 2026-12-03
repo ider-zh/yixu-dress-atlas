@@ -1,0 +1,44 @@
+{
+  "id": "md-besalma-gagauz-headcloth",
+  "title": "贝沙尔马加告兹女子礼服的浅色头披",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "加告兹与塔拉克利亚",
+  "moldovaPeriod": "比萨拉比亚与帝国时期",
+  "date": 1898,
+  "yearRange": [
+    1880,
+    1917
+  ],
+  "when": "约 19 世纪末至 20 世纪初（图录断代）",
+  "indexPlace": "摩尔多瓦 · 贝沙尔马，地方历史民族志博物馆馆藏",
+  "place": "贝沙尔马，地方历史民族志博物馆馆藏",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "纤维未详；外观以图像为准",
+  "short": "展图右侧罩头浅色，深长衣前襟和下缘有酒红层次。",
+  "background": "国家民族志研究记录贝沙尔马藏品。此条与同图中间男子装可以并看。",
+  "caveat": "只取右侧女装。馆展归属和服装用途用作者说明，衣料未知。",
+  "sources": [
+    [
+      "Olga Radova-Karanastas · 贝沙尔马馆藏图 3",
+      "https://ibn.idsi.md/sites/default/files/imag_file/416-421_2.pdf#page=6"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ethno",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。展图右侧罩头浅色，深长衣前襟和下缘有酒红层次。 只取右侧女装。馆展归属和服装用途用作者说明，衣料未知。"
+  }
+}

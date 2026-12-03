@@ -2593,3 +2593,41 @@ test("Montenegro combines nine periods, regional and age filters, and linked evi
   assert.equal(filtered.node("#montenegro-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("montenegroRegion"), false);
 });
+
+test("Moldova exposes all eight historical periods before dress records are available", () => {
+  const atlas = load("?view=time&country=摩尔多瓦",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "摩尔多瓦"))');
+  assert.equal(atlas.node("#heading").textContent, "摩尔多瓦服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 8);
+});
+
+test("Moldova combines regional, historical and age filters with a verified detail link", () => {
+  const atlas = load("?view=time&country=摩尔多瓦");
+  const records = atlas.evaluate("getItems()");
+  assert(atlas.node("#period-rail").children.slice(1).every(stage => !stage.disabled));
+  assert.equal(new Set(records.map(item => item.moldovaRegion)).size, 6);
+  for (const group of ["男性", "女性", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified" &&
+    item.imageReview.reviewer && item.imageReview.generatedAt &&
+    item.imageReview.method && item.imageReview.promptSummary));
+
+  const child = records.find(item => item.group.includes("儿童") &&
+    item.moldovaPeriod === "独立前后与当代摩尔多瓦");
+  assert(child);
+  const params = new URLSearchParams({
+    view: "time", country: "摩尔多瓦", moldovaRegion: child.moldovaRegion,
+    period: child.moldovaPeriod, who: "儿童",
+  });
+  const filtered = load("?" + params + "#" + child.id);
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#moldova-region").value, child.moldovaRegion);
+  const results = filtered.evaluate("getItems()");
+  assert(results.some(item => item.id === child.id));
+  assert(results.every(item => item.moldovaRegion === child.moldovaRegion &&
+    item.moldovaPeriod === child.moldovaPeriod && item.group.includes("儿童")));
+  filtered.evaluate('setCountry("黑山")');
+  assert.equal(filtered.node("#moldova-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("moldovaRegion"), false);
+});

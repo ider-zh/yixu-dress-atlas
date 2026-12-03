@@ -1,0 +1,51 @@
+{
+  "id": "md-balti-youth-1970",
+  "title": "伯尔兹青年女子的短裙、扣襟外套与浅衫",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "北部普鲁特河与索罗卡",
+  "moldovaPeriod": "苏维埃摩尔达维亚时期",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年（原摄年份）",
+  "indexPlace": "摩尔多瓦 · 伯尔兹，照片摄制地",
+  "place": "伯尔兹，照片摄制地",
+  "group": [
+    "女性",
+    "青少年",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片；布料未详",
+  "short": "摄影前景的女子穿短直裙，浅色内衫外罩有正面扣合的短外套。",
+  "background": "摄影者把画面主题记为伯尔兹的年轻人，可观察苏维埃时期的普通街头装。",
+  "caveat": "图中女子年龄并未登记，按青年群像与衣装索引。原色及主图中的长靴为示意。",
+  "sources": [
+    [
+      "Ion Chibzii · 1970 年伯尔兹年轻人",
+      "https://commons.wikimedia.org/wiki/File:Young_people_from_Balti_%281970%29._%2821026246613%29.jpg"
+    ],
+    [
+      "证据参考图授权 · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ]
+  ],
+  "reference": "images/md-balti-youth-1970-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Ion Chibzii · CC BY-SA 2.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。摄影前景的女子穿短直裙，浅色内衫外罩有正面扣合的短外套。 图中女子年龄并未登记，按青年群像与衣装索引。原色及主图中的长靴为示意。"
+  }
+}

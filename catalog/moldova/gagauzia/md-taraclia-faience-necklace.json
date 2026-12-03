@@ -1,0 +1,43 @@
+{
+  "id": "md-taraclia-faience-necklace",
+  "title": "塔拉克利亚萨尔马提亚墓的蓝釉珠饰",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "加告兹与塔拉克利亚",
+  "moldovaPeriod": "铁器时代与古典古代",
+  "date": 100,
+  "yearRange": [
+    1,
+    199
+  ],
+  "when": "公元 1–2 世纪",
+  "indexPlace": "摩尔多瓦 · 塔拉克利亚附近，4 号墓丘 6 号墓出土地",
+  "place": "塔拉克利亚附近，4 号墓丘 6 号墓出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "费昂斯珠饰",
+  "short": "胸部发现蓝及青绿色珠件，含八枚纵棱圆珠、两枚圣甲虫形珠、一枚扁短圆柱形坠。",
+  "background": "国家历史博物馆将该组珠饰归于 1 至 2 世纪的萨尔马提亚墓葬。",
+  "caveat": "佩戴部位有考古依据，穿串顺序、珠件的主图尺度和下方衣装为示意。",
+  "sources": [
+    [
+      "摩尔多瓦国家历史博物馆 · 尤金·萨瓦考古图版",
+      "https://www.nationalmuseum.md/ro/news/arhive/august_2026_dedicat_celei_de_a_70_a_aniversari_a_domnului_arheolog_savant_dr_hab_eugen_sava/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ancient",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。胸部发现蓝及青绿色珠件，含八枚纵棱圆珠、两枚圣甲虫形珠、一枚扁短圆柱形坠。 佩戴部位有考古依据，穿串顺序、珠件的主图尺度和下方衣装为示意。"
+  }
+}

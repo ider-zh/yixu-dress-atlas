@@ -1,0 +1,48 @@
+{
+  "id": "md-colicauti-child",
+  "title": "科利克乌茨儿童浅衣的袖纹与深边",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "北部普鲁特河与索罗卡",
+  "moldovaPeriod": "比萨拉比亚与帝国时期",
+  "date": 1906,
+  "yearRange": [
+    1906,
+    1906
+  ],
+  "when": "1906 年",
+  "indexPlace": "摩尔多瓦 · 布里切尼区科利克乌茨，照片关联地点；旧属霍京县",
+  "place": "布里切尼区科利克乌茨，照片关联地点；旧属霍京县",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片；织物纤维未详",
+  "short": "母亲怀中的儿童穿浅色宽袖衣，袖上有相间的深纹，下层浅色并见一道深边。",
+  "background": "国家非遗名录收录 1906 年照片。照片中的旧县称在当代区划已变化。",
+  "caveat": "原图角度不足以确认下部剪裁、儿童确切年龄。主图仅展示上身。坐姿、近似年龄、帽布形制和色调为示意。",
+  "sources": [
+    [
+      "摩尔多瓦非物质文化遗产名录 · 图 7",
+      "https://patrimoniuimaterial.md/sites/default/files/National%20Inventory%20of%20Active%20Intangible%20Cultural%20Heritage%20Elements.pdf#page=9"
+    ],
+    [
+      "科利克乌茨市镇 · 地方历史定位",
+      "https://primariacolicauti.md/wp-content/uploads/2023/12/STRATEGIE-SDSE-Colicauti-2023-2028.pdf#page=10"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ethno",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。母亲怀中的儿童穿浅色宽袖衣，袖上有相间的深纹，下层浅色并见一道深边。 原图角度不足以确认下部剪裁、儿童确切年龄。主图仅展示上身。坐姿、近似年龄、帽布形制和色调为示意。"
+  }
+}

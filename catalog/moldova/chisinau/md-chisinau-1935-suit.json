@@ -1,0 +1,44 @@
+{
+  "id": "md-chisinau-1935-suit",
+  "title": "基希讷乌街头照片中男子的三件套与帽",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "基希讷乌都会区",
+  "moldovaPeriod": "战间期与第二次世界大战",
+  "date": 1935,
+  "yearRange": [
+    1935,
+    1935
+  ],
+  "when": "1935 年 5 月 26 日",
+  "indexPlace": "摩尔多瓦 · 基希讷乌，图录所记摄制地",
+  "place": "基希讷乌，图录所记摄制地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片；面料依据外观，纤维未详",
+  "short": "取左侧男士，深色有檐帽、翻领外套、内层马甲与浅领衫、领带清晰。",
+  "background": "Bujorean 收录有街头拍摄日期的照片，可与同年代节庆装比较。",
+  "caveat": "照片原色和裁缝店未载，主图只拟近似深浅。",
+  "sources": [
+    [
+      "Bujorean · 图 A.3.30",
+      "https://anacec.md/files/Bujorean-teza.pdf#page=235"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。取左侧男士，深色有檐帽、翻领外套、内层马甲与浅领衫、领带清晰。 照片原色和裁缝店未载，主图只拟近似深浅。"
+  }
+}

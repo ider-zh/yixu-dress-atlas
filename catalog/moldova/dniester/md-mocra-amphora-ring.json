@@ -1,0 +1,52 @@
+{
+  "id": "md-mocra-amphora-ring",
+  "title": "莫克拉出土的双耳瓶纹嵌石指环",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "德涅斯特河中下游与左岸",
+  "moldovaPeriod": "铁器时代与古典古代",
+  "date": 100,
+  "yearRange": [
+    1,
+    199
+  ],
+  "when": "公元 1–2 世纪",
+  "indexPlace": "摩尔多瓦 · 雷布尼察附近莫克拉，2 号墓丘 2 号墓出土地",
+  "place": "雷布尼察附近莫克拉，2 号墓丘 2 号墓出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "金、绿松石",
+  "short": "小金指环正面有卷柄双耳容器形及泪滴状绿松石。",
+  "background": "可移动遗产登记给出约 16 毫米的指环尺度和明确的墓葬定位。",
+  "caveat": "主图展示尺寸近似的佩戴方式；手指选择、衣物和模特身份为示意。",
+  "sources": [
+    [
+      "摩尔多瓦可移动文化遗产登记 · T-1876",
+      "https://secbcm.gov.md/eng/podoabe/nasture-11-1-1-1-1-1-1-1-1-1-1-1-1-1"
+    ],
+    [
+      "摩尔多瓦国家考古署 · 萨尔马提亚墓的金戒及骨骼鉴定",
+      "https://ana.md/mormantul-sarmatic-princiar-de-la-mocra/"
+    ],
+    [
+      "Bârcă、Symonenko · 图 53 莫克拉两枚同类戒指",
+      "https://biblioteca-digitala.ro/reviste/carte/limes/Barca_Symonenko-Calaretii-stepelor-Sarmatii-spatiul-nord-pontic.pdf#page=147"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ancient",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。小金指环正面有卷柄双耳容器形及泪滴状绿松石。 主图展示尺寸近似的佩戴方式；手指选择、衣物和模特身份为示意。"
+  }
+}

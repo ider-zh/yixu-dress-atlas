@@ -1,0 +1,50 @@
+{
+  "id": "md-drochia-festival-girl",
+  "title": "切特罗苏节庆女童红裙的花边与浅袖",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "北部普鲁特河与索罗卡",
+  "moldovaPeriod": "独立前后与当代摩尔多瓦",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年 6 月 22 日（节庆摄影）",
+  "indexPlace": "摩尔多瓦 · 德罗基亚区切特罗苏，活动地点",
+  "place": "德罗基亚区切特罗苏，活动地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代活动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代活动照片",
+  "material": "纤维未详；外观以图像为准",
+  "short": "中央前方女孩穿有红绣的浅衫，红裙下置花边和浅饰边；可见浅袜与深鞋。",
+  "background": "议会活动摄影记录同场的男童和女童衣装。",
+  "caveat": "儿童年龄和衣装制作年份未录。地名按活动地点。",
+  "sources": [
+    [
+      "摩尔多瓦议会 · 切特罗苏节庆照片",
+      "https://www.flickr.com/photos/135957213@N07/54606430963/"
+    ],
+    [
+      "证据参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/md-drochia-festival-girl-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摩尔多瓦议会 · CC0 1.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。中央前方女孩穿有红绣的浅衫，红裙下置花边和浅饰边；可见浅袜与深鞋。 儿童年龄和衣装制作年份未录。地名按活动地点。"
+  }
+}

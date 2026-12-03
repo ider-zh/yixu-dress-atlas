@@ -1,0 +1,44 @@
+{
+  "id": "md-costesti-carnelian-ring",
+  "title": "科斯泰什蒂年轻女子墓的红玉髓戒指",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "中部科德鲁与奥尔海伊",
+  "moldovaPeriod": "摩尔达维亚公国与近世边境",
+  "date": 1349,
+  "yearRange": [
+    1300,
+    1399
+  ],
+  "when": "14 世纪（馆藏断代）",
+  "indexPlace": "摩尔多瓦 · 亚洛韦尼区科斯泰什蒂，2 号墓地 10 号墓出土地",
+  "place": "亚洛韦尼区科斯泰什蒂，2 号墓地 10 号墓出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "红玉髓",
+  "short": "橙红色整料雕成，戒面展宽呈椭圆。原件外宽约 25 毫米。",
+  "background": "墓主约十八至二十岁。登记记载戒指出于颅骨下方。",
+  "caveat": "主图试戴用以说明指环形态。出土位置无法确定当时戴在哪个手指，背景衣装为示意。",
+  "sources": [
+    [
+      "摩尔多瓦可移动文化遗产登记 · 科斯泰什蒂红玉髓戒指",
+      "https://secbcm.gov.md/eng/podoabe/nasture-11-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ancient",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。橙红色整料雕成，戒面展宽呈椭圆。原件外宽约 25 毫米。 主图试戴用以说明指环形态。出土位置无法确定当时戴在哪个手指，背景衣装为示意。"
+  }
+}

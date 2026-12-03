@@ -1,0 +1,51 @@
+{
+  "id": "md-telita-striped-wrap",
+  "title": "泰利察民俗节年长女子的多色横条围裙",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "德涅斯特河中下游与左岸",
+  "moldovaPeriod": "独立前后与当代摩尔多瓦",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 6 月 8 日（节庆摄影）",
+  "indexPlace": "摩尔多瓦 · 阿内尼诺伊区泰利察，活动地点",
+  "place": "阿内尼诺伊区泰利察，活动地点",
+  "group": [
+    "女性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代活动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代活动照片",
+  "material": "纤维未详；外观以图像为准",
+  "short": "照片右方女子穿浅色头巾和领口聚褶衫，红蓝几何袖纹配多色束腰及深色横条围裙。",
+  "background": "官方活动照片摄于德涅斯特河岸民俗活动。",
+  "caveat": "年龄按照片外观索引，穿着者居地、原衣断代和纤维未详。",
+  "sources": [
+    [
+      "摩尔多瓦议会 · 泰利察 2024 年民俗活动",
+      "https://commons.wikimedia.org/wiki/File:08.06.2024_Festivalul_de_folclor_%E2%80%9ELa_Nistru%2C_la_m%C4%83rgioar%C4%83%E2%80%9D%2C_s._Teli%C8%9Ba%2C_raionul_Anenii_Noi_-_039.jpg"
+    ],
+    [
+      "证据参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/md-telita-striped-wrap-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摩尔多瓦议会 · CC0 1.0 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。照片右方女子穿浅色头巾和领口聚褶衫，红蓝几何袖纹配多色束腰及深色横条围裙。 年龄按照片外观索引，穿着者居地、原衣断代和纤维未详。"
+  }
+}

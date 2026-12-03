@@ -1,0 +1,55 @@
+{
+  "id": "md-chisinau-jewish-coat",
+  "title": "基希讷乌犹太男子肖像中的短帽与层叠大襟",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "基希讷乌都会区",
+  "moldovaPeriod": "比萨拉比亚与帝国时期",
+  "date": 1895,
+  "yearRange": [
+    1890,
+    1900
+  ],
+  "when": "约 1890–1900 年（纽约公共图书馆档案）",
+  "indexPlace": "摩尔多瓦 · 基希讷乌，档案所示摄制地",
+  "place": "基希讷乌，档案所示摄制地",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片；布料未详",
+  "short": "短帽贴于头顶，厚重大襟在衣颈多处重叠。",
+  "background": "纽约公共图书馆按历史档案题名及摄制地著录此像。年长按影像外观索引。",
+  "caveat": "仅示上半身，帽料、原色和服装用途未详。这套衣形对应此张照片。",
+  "sources": [
+    [
+      "纽约公共图书馆 · 基希讷乌肖像",
+      "https://old-digitalcollections.nypl.org/items/510d47db-aebb-a3d9-e040-e00a18064a99"
+    ],
+    [
+      "共享资源 · 文件与授权",
+      "https://commons.wikimedia.org/wiki/File:Chisinau_jew.jpg"
+    ],
+    [
+      "证据参考图授权 · 公共领域标识",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/md-chisinau-jewish-coat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Pavel M. Kondratskiy／纽约公共图书馆 · 公共领域标识 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。短帽贴于头顶，厚重大襟在衣颈多处重叠。 仅示上半身，帽料、原色和服装用途未详。这套衣形对应此张照片。"
+  }
+}

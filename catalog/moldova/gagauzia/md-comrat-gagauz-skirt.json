@@ -1,0 +1,44 @@
+{
+  "id": "md-comrat-gagauz-skirt",
+  "title": "科姆拉特加告兹女子的绿褶裙与浅黄头巾",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "加告兹与塔拉克利亚",
+  "moldovaPeriod": "战间期与第二次世界大战",
+  "date": 1924,
+  "yearRange": [
+    1900,
+    1949
+  ],
+  "when": "20 世纪上半叶（图录断代）",
+  "indexPlace": "摩尔多瓦 · 科姆拉特，服饰归属地",
+  "place": "科姆拉特，服饰归属地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏服饰",
+  "material": "纤维未详；外观以图像为准",
+  "short": "浅黄头巾垂于肩旁，深袖与花纹前幅交叠，绿褶裙下缘有深横带。",
+  "background": "国家民族志与自然历史博物馆馆藏。该套展示中鞋履可辨，但织物名称未定。",
+  "caveat": "馆藏宽断代跨帝国末年、战间期与战后初期。主图依据展品可见衣片。",
+  "sources": [
+    [
+      "Bîzgu 民族志图录 · 科姆拉特服装 A5.27(c)",
+      "https://www.anacec.md/files/Bizgu-teza.pdf#page=312"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ethno",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。浅黄头巾垂于肩旁，深袖与花纹前幅交叠，绿褶裙下缘有深横带。 馆藏宽断代跨帝国末年、战间期与战后初期。主图依据展品可见衣片。"
+  }
+}
