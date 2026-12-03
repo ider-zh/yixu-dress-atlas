@@ -1,0 +1,44 @@
+{
+  "id": "md-capriana-silk-coat",
+  "title": "卡普里亚纳修道院墓葬的丝衣与银丝横扣",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "中部科德鲁与奥尔海伊",
+  "moldovaPeriod": "摩尔达维亚公国与近世边境",
+  "date": 1584,
+  "yearRange": [
+    1580,
+    1589
+  ],
+  "when": "1580 年代（随葬钱币与地层）",
+  "indexPlace": "摩尔多瓦 · 斯特勒谢尼区卡普里亚纳修道院，39 号墓出土地",
+  "place": "斯特勒谢尼区卡普里亚纳修道院，39 号墓出土地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬织物"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬织物",
+  "material": "丝，夹银金属线的编带；银质袖扣",
+  "short": "保存了褐赭色丝片、窄平编带、有环的横扣带和衣袖部位的小球状钮。",
+  "background": "墓中纺织物的层位与钱币将葬期指向 1580 年代。研究以邻地同期壁画作为宽式外衣的比较。",
+  "caveat": "主图的完整衣片、带扣数量及具体布局依比较例示意。原件仅存碎片。",
+  "sources": [
+    [
+      "Gugeanu、Postică · 卡普里亚纳墓 39 纺织品图 15",
+      "https://ibn.idsi.md/sites/default/files/imag_file/26_Gugeanu_Postica_com.pdf#page=6"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ancient",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。保存了褐赭色丝片、窄平编带、有环的横扣带和衣袖部位的小球状钮。 主图的完整衣片、带扣数量及具体布局依比较例示意。原件仅存碎片。"
+  }
+}

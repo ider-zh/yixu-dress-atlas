@@ -1,0 +1,50 @@
+{
+  "id": "md-tiraspol-tailored-jacket",
+  "title": "蒂拉斯波尔作家群像的浅纹翻领外套",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "德涅斯特河中下游与左岸",
+  "moldovaPeriod": "战间期与第二次世界大战",
+  "date": 1929,
+  "yearRange": [
+    1928,
+    1931
+  ],
+  "when": "约 1930 年（原刊 1930 年）",
+  "indexPlace": "摩尔多瓦 · 蒂拉斯波尔，合影摄制关联地",
+  "place": "蒂拉斯波尔，合影摄制关联地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片；布料未详",
+  "short": "取前排中间男子，浅纹织面有宽翻领，对照深色无领衫和窄浅前襟。",
+  "background": "该组坐立合照曾由《Întrebări literari》刊登，记录当时德涅斯特河左岸城镇的装束。",
+  "caveat": "主图仅表现上身可辨剪裁。照片无法判断原色和腰以下的完整裤装。",
+  "sources": [
+    [
+      "《Întrebări literari》 · 蒂拉斯波尔作家群像",
+      "https://commons.wikimedia.org/wiki/File:MASSR_writers_%28Leht%C8%9B%C3%AEr%2C_Gordinschi%2C_Andriescu%2C_Milev%2C_Dumitra%C8%99co%2C_Chioru%2C_Iji%C8%9Bchi%29%2C_Tiraspol_ca._1930.png"
+    ],
+    [
+      "证据参考图授权 · 公共领域标识",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/md-tiraspol-tailored-jacket-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "摄影者未详／《Întrebări literari》 · 公共领域标识 · 缩放、转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。取前排中间男子，浅纹织面有宽翻领，对照深色无领衫和窄浅前襟。 主图仅表现上身可辨剪裁。照片无法判断原色和腰以下的完整裤装。"
+  }
+}

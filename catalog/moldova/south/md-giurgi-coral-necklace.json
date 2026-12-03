@@ -1,0 +1,47 @@
+{
+  "id": "md-giurgi-coral-necklace",
+  "title": "久尔久列什蒂墓的管珠与化石贝壳项饰",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "南部普鲁特河与卡胡尔",
+  "moldovaPeriod": "史前、铜石并用与青铜时代",
+  "date": -4400,
+  "yearRange": [
+    -4500,
+    -4300
+  ],
+  "when": "约公元前 4500–4300 年",
+  "indexPlace": "摩尔多瓦 · 卡胡尔区久尔久列什蒂，2 号墓出土地",
+  "place": "卡胡尔区久尔久列什蒂，2 号墓出土地",
+  "group": [
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "化石贝壳；登记将较小的管珠标为珊瑚",
+  "short": "穿孔并磨过的贝壳与细小管珠可分辨。登记记录 35 枚贝壳、26 枚管珠。",
+  "background": "同一墓地的不同墓葬还出有腿饰和螺旋铜饰，可比较部位与材料。 该墓为年龄难细定的儿童墓，发掘综述将管珠另释为白色大理石。",
+  "caveat": "主图使用近似珠数与穿线。素衣、具体年龄及材料有争议的管珠配色用于展示。",
+  "sources": [
+    [
+      "摩尔多瓦可移动文化遗产登记 · T-3343",
+      "https://secbcm.gov.md/rom/podoabe/colier-t-3343"
+    ],
+    [
+      "Veaceslav Bicbaev · 久尔久列什蒂墓地发掘综述，第 218–219 页",
+      "https://e-edu.nbu.bg/pluginfile.php/586999/mod_resource/content/1/Anthony%20et%20al%20ed_2010_The%20Lost%20World%20of%20Old%20Europe%20Catalogue.pdf#page=107"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ancient",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。穿孔并磨过的贝壳与细小管珠可分辨。登记记录 35 枚贝壳、26 枚管珠。 主图使用近似珠数与穿线。素衣、具体年龄及材料有争议的管珠配色用于展示。"
+  }
+}

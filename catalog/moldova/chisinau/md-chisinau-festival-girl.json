@@ -1,0 +1,48 @@
+{
+  "id": "md-chisinau-festival-girl",
+  "title": "基希讷乌传统服饰日的蓝前围与轻袖上衣",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "基希讷乌都会区",
+  "moldovaPeriod": "独立前后与当代摩尔多瓦",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年（传统服饰日照片）",
+  "indexPlace": "摩尔多瓦 · 基希讷乌国家民族志与自然历史博物馆，活动地点",
+  "place": "基希讷乌国家民族志与自然历史博物馆，活动地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代活动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代活动照片",
+  "material": "纤维未详；外观以图像为准",
+  "short": "一位参加活动的女子浅色长袖外有窄间纹，蓝前围在近下缘处用红褐横带，衬在有浅色花边的白色长裙上。",
+  "background": "官方通讯社刊有当届传统服饰日的组图。",
+  "caveat": "按 2026 年现场穿搭记录。主图简化窄腰带和前围末端穗饰，照片未注明穿者家乡或织造年代。",
+  "sources": [
+    [
+      "Moldpres · 传统服饰日组图",
+      "https://www.moldpres.md/eng/stiri-in-imagini/photo-gallery-color-tradition-and-identity-on-national-day-of-traditional-costume"
+    ],
+    [
+      "Moldpres · 条目使用的具体照片",
+      "https://www.moldpres.md/uploads/0/images/large/watermark_990a848f8f3e33210195d64d3ffc574d_dsc-9145_6a411f51de3b2.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。一位参加活动的女子浅色长袖外有窄间纹，蓝前围在近下缘处用红褐横带，衬在有浅色花边的白色长裙上。 按 2026 年现场穿搭记录。主图简化窄腰带和前围末端穗饰，照片未注明穿者家乡或织造年代。"
+  }
+}

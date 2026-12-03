@@ -1,0 +1,44 @@
+{
+  "id": "md-chisinau-schoolgirl",
+  "title": "基希讷乌女学生的绣衫与深色围裙",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "基希讷乌都会区",
+  "moldovaPeriod": "战间期与第二次世界大战",
+  "date": 1934,
+  "yearRange": [
+    1934,
+    1934
+  ],
+  "when": "1934 年",
+  "indexPlace": "摩尔多瓦 · 基希讷乌，名录所记摄制地",
+  "place": "基希讷乌，名录所记摄制地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片；织物纤维未详",
+  "short": "取照片前排偏左一人，浅衫的肩部和前臂有深纹带，深围裹裙露出对比边与长袜。",
+  "background": "非遗名录刊载当地女学生肖像，能看见学校场合中的成组服饰。",
+  "caveat": "学生实际年龄无记载。主图的色调、鞋细节及个别后片形状为示意。",
+  "sources": [
+    [
+      "摩尔多瓦非物质文化遗产名录 · 1934 年照片",
+      "https://patrimoniuimaterial.md/sites/default/files/National%20Inventory%20of%20Active%20Intangible%20Cultural%20Heritage%20Elements.pdf#page=11"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ethno",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。取照片前排偏左一人，浅衫的肩部和前臂有深纹带，深围裹裙露出对比边与长袜。 学生实际年龄无记载。主图的色调、鞋细节及个别后片形状为示意。"
+  }
+}

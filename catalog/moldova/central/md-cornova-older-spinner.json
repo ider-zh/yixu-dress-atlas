@@ -1,0 +1,45 @@
+{
+  "id": "md-cornova-older-spinner",
+  "title": "科尔诺瓦纺线年长女子的花头巾与深色长衣",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "中部科德鲁与奥尔海伊",
+  "moldovaPeriod": "战间期与第二次世界大战",
+  "date": 1931,
+  "yearRange": [
+    1931,
+    1931
+  ],
+  "when": "1931 年",
+  "indexPlace": "摩尔多瓦 · 温盖尼区科尔诺瓦，田野照片摄制地",
+  "place": "温盖尼区科尔诺瓦，田野照片摄制地",
+  "group": [
+    "女性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片；布料未详",
+  "short": "取画面左上方纺线的年长女子，浅色有小纹头巾扎在脑后，深色长袖上衣与长下层连续。",
+  "background": "Iosif Berman 摄于科尔诺瓦调查；历史报道重新刊出该照片。",
+  "caveat": "年长按画面表现；原色、鞋履和织物纤维均不详，试穿图在这些部位保留简化。",
+  "sources": [
+    [
+      "Iosif Berman · 科尔诺瓦田野照片",
+      "https://historia.ro/sectiune/general/cornova-satul-basarabean-care-la-1931-nu-se-582067.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。取画面左上方纺线的年长女子，浅色有小纹头巾扎在脑后，深色长袖上衣与长下层连续。 年长按画面表现；原色、鞋履和织物纤维均不详，试穿图在这些部位保留简化。"
+  }
+}

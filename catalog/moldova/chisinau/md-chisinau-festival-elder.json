@@ -1,0 +1,49 @@
+{
+  "id": "md-chisinau-festival-elder",
+  "title": "基希讷乌节庆年长男子的红绣白衫",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "基希讷乌都会区",
+  "moldovaPeriod": "独立前后与当代摩尔多瓦",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年（传统服饰日照片）",
+  "indexPlace": "摩尔多瓦 · 基希讷乌国家民族志与自然历史博物馆，活动地点",
+  "place": "基希讷乌国家民族志与自然历史博物馆，活动地点",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代活动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代活动照片",
+  "material": "纤维未详；外观以图像为准",
+  "short": "浅长衫两条红色绣带沿胸前向下，深色有檐帽与红腰层可辨。",
+  "background": "官方通讯社的服饰日照片记录在馆活动的节庆穿法。",
+  "caveat": "年龄依照片外观索引；主图仅展示上半身，着装人的村镇未见。",
+  "sources": [
+    [
+      "Moldpres · 传统服饰日组图",
+      "https://www.moldpres.md/eng/stiri-in-imagini/photo-gallery-color-tradition-and-identity-on-national-day-of-traditional-costume"
+    ],
+    [
+      "Moldpres · 条目使用的具体照片",
+      "https://www.moldpres.md/uploads/0/images/large/watermark_990a848f8f3e33210195d64d3ffc574d_dsc-8759_6a411e2bb0df3.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_late",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。浅长衫两条红色绣带沿胸前向下，深色有檐帽与红腰层可辨。 年龄依照片外观索引；主图仅展示上半身，着装人的村镇未见。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "md-giurgi-child-beads",
+  "title": "久尔久列什蒂儿童墓的铜珠与白石腿饰",
+  "country": "摩尔多瓦",
+  "region": "欧洲",
+  "moldovaRegion": "南部普鲁特河与卡胡尔",
+  "moldovaPeriod": "史前、铜石并用与青铜时代",
+  "date": -4400,
+  "yearRange": [
+    -4500,
+    -4300
+  ],
+  "when": "约公元前 4500–4300 年",
+  "indexPlace": "摩尔多瓦 · 卡胡尔区久尔久列什蒂，3 号墓出土地",
+  "place": "卡胡尔区久尔久列什蒂，3 号墓出土地",
+  "group": [
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "铜、大理石",
+  "short": "148 枚小铜管珠与 6 枚白色大理石珠。出土记录称它们绕于儿童腿部三圈。",
+  "background": "墓地位于普鲁特河下游近多瑙河汇合处，是铜石并用时代平地墓群。 发掘综述估计墓主约两至三岁。",
+  "caveat": "只按出土位置表现腿部饰件。精确绑法、高度、缠绕一条还是两条腿的配置及儿童衣物均无定论，素色长衣为示意。",
+  "sources": [
+    [
+      "摩尔多瓦可移动文化遗产登记 · T-3551",
+      "https://secbcm.gov.md/eng/podoabe/-irag-de-m-rgele-t-3551"
+    ],
+    [
+      "Veaceslav Bicbaev · 久尔久列什蒂墓地发掘综述，第 218–219 页",
+      "https://e-edu.nbu.bg/pluginfile.php/586999/mod_resource/content/1/Anthony%20et%20al%20ed_2010_The%20Lost%20World%20of%20Old%20Europe%20Catalogue.pdf#page=107"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "md_ancient",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依据史料衣装重新设计虚拟模特、姿势与摄影场景。",
+    "promptSummary": "以原创虚拟模特展示可见服饰细节。148 枚小铜管珠与 6 枚白色大理石珠。出土记录称它们绕于儿童腿部三圈。 只按出土位置表现腿部饰件。精确绑法、高度、缠绕一条还是两条腿的配置及儿童衣物均无定论，素色长衣为示意。"
+  }
+}
