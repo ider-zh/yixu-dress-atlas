@@ -1,0 +1,49 @@
+{
+  "id": "tm-met-choga",
+  "title": "乔杜尔或约穆特红羊毛开襟袍",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "地点未详",
+  "turkmenistanPeriod": "蒙古征服后与近世诸汗国",
+  "date": 1830,
+  "yearRange": [
+    1800,
+    1860
+  ],
+  "when": "19 世纪中叶或更早（馆方断代）",
+  "indexPlace": "土库曼斯坦 · 馆目归属土库曼斯坦，制作地点未详",
+  "place": "馆目归属土库曼斯坦，制作地点未详",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "手纺平纹羊毛、棉布衬",
+  "short": "赤色地零散小花与几何纹，前襟附近饰块较大，袖缘有棕金纹，内衬为印花棉布。",
+  "background": "大都会艺术博物馆藏 1998.244，馆方讨论乔杜尔与约穆特两种可能归属。",
+  "caveat": "穿者性别、制作地点与确切入藏前使用年代未详。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://www.metmuseum.org/art/collection/search/453562"
+    ],
+    [
+      "参考图授权 · CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "reference": "images/tm-met-choga-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 1998.244 · CC0 1.0 · 缩放并转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "赤色地零散小花与几何纹，前襟附近饰块较大，袖缘有棕金纹，内衬为印花棉布。 穿者性别、制作地点与确切入藏前使用年代未详。"
+  }
+}

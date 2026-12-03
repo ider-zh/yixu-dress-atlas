@@ -1,0 +1,43 @@
+{
+  "id": "tm-kone-urgench-rider",
+  "title": "库尼亚乌尔根奇釉砖骑手的浅长衣",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "达绍古兹与花剌子模",
+  "turkmenistanPeriod": "塞尔柱时期",
+  "date": 1200,
+  "yearRange": [
+    1180,
+    1230
+  ],
+  "when": "12 世纪末至 13 世纪初",
+  "indexPlace": "土库曼斯坦 · 达绍古兹州库尼亚乌尔根奇东北，发现地",
+  "place": "达绍古兹州库尼亚乌尔根奇东北，发现地",
+  "group": [
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古釉砖人物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古釉砖人物",
+  "material": "釉陶彩绘；布料未详",
+  "short": "骑手披深色长发，浅色长衣上散有细小晕纹，紧窄下层与红褐尖足轮廓可以分辨。",
+  "background": "《Court and Cosmos》第 19 号，馆藏 237[15]。馆目推测该件可能是由卡尚输入的未完成釉砖。",
+  "caveat": "断代跨越 1221 年，按约 1200 年索引。画中衣色与真实纤维、性别及制作人未确证。",
+  "sources": [
+    [
+      "主要图证 · 考古釉砖人物",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Court_and_Cosmos.pdf#page=95"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "骑手披深色长发，浅色长衣上散有细小晕纹，紧窄下层与红褐尖足轮廓可以分辨。 断代跨越 1221 年，按约 1200 年索引。画中衣色与真实纤维、性别及制作人未确证。"
+  }
+}

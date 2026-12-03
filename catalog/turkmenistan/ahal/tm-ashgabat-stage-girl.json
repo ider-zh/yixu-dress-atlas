@@ -1,0 +1,44 @@
+{
+  "id": "tm-ashgabat-stage-girl",
+  "title": "阿什哈巴德儿童展演的绿金长背心",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "阿哈尔与科佩特山北麓",
+  "turkmenistanPeriod": "独立后与当代土库曼斯坦",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 7 月 3 日（报道日期）",
+  "indexPlace": "土库曼斯坦 · 阿什哈巴德国家博物馆，活动地点",
+  "place": "阿什哈巴德国家博物馆，活动地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片所见光泽织物、边饰与白色底衣",
+  "short": "前排女孩绿金色背心及踝，立襟与前缘织深纹，袖窿敞开，内搭白长袖裙并梳双辫。",
+  "background": "国家博物馆以儿童为主题的展示活动发布现场图，记录舞台上的衣着。",
+  "caveat": "服装可用作现场演出实例。光泽面料的具体纤维和年龄按可见范围描述。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://www.turkmenistan.gov.tm/index.php/en/post/108083/child-connection-between-generations"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "前排女孩绿金色背心及踝，立襟与前缘织深纹，袖窿敞开，内搭白长袖裙并梳双辫。 服装可用作现场演出实例。光泽面料的具体纤维和年龄按可见范围描述。"
+  }
+}

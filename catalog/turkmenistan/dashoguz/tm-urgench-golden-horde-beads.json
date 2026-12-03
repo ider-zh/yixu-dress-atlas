@@ -1,0 +1,47 @@
+{
+  "id": "tm-urgench-golden-horde-beads",
+  "title": "库尼亚乌尔根奇出土的方筒珠与眼纹圆珠",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "达绍古兹与花剌子模",
+  "turkmenistanPeriod": "蒙古征服后与近世诸汗国",
+  "date": 1300,
+  "yearRange": [
+    1200,
+    1399
+  ],
+  "when": "约 13–14 世纪（金帐汗国时期）",
+  "indexPlace": "土库曼斯坦 · 达绍古兹州库尼亚乌尔根奇，出土地",
+  "place": "达绍古兹州库尼亚乌尔根奇，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土玻璃珠"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土玻璃珠",
+  "material": "玻璃",
+  "short": "考古图 7 的第 5 件为约 3 厘米略扁方筒，有弧条纹；第 6 件约 2 厘米，扁圆，中心有孔并带一圈小眼状纹。",
+  "background": "花剌子模考古研究将这两件出土物列入 13–14 世纪相关出土资料。",
+  "caveat": "发表图为黑白。是否合用、串联方式、模特年龄和织物均为示意，玻璃原色未证实。",
+  "sources": [
+    [
+      "主要图证 · 考古出土玻璃珠",
+      "https://abashin.org/wp-content/uploads/2025/07/karakalpakiya.pdf#page=136"
+    ],
+    [
+      "同篇研究 · 相关断代讨论",
+      "https://abashin.org/wp-content/uploads/2025/07/karakalpakiya.pdf#page=132"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "考古图 7 的第 5 件为约 3 厘米略扁方筒，有弧条纹；第 6 件约 2 厘米，扁圆，中心有孔并带一圈小眼状纹。 发表图为黑白。是否合用、串联方式、模特年龄和织物均为示意，玻璃原色未证实。"
+  }
+}

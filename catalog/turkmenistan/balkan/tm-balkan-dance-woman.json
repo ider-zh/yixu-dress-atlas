@@ -1,0 +1,44 @@
+{
+  "id": "tm-balkan-dance-woman",
+  "title": "里海岸舞蹈演出的绿面绣花长衣",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "里海沿岸与巴尔坎",
+  "turkmenistanPeriod": "独立后与当代土库曼斯坦",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年（报道刊期）",
+  "indexPlace": "土库曼斯坦 · 土库曼斯坦里海岸活动，摄影地",
+  "place": "土库曼斯坦里海岸活动，摄影地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片所见织物、绣饰与发辫",
+  "short": "近处女表演者的绿色长裙有彩花与几何饰边，胸前饰扣、低装饰帽和双辫同见。",
+  "background": "Kushtdepdi 舞蹈活动报道为该套西部沿海演出服的视觉来源。",
+  "caveat": "县镇未单列，衣装归于拍摄活动，演员身份、籍贯及制作地未详。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://www.turkmenistan.gov.tm/en/post/53930/many-faces-kushtdepdi-ancient-and-timeless-turkmen-dance"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "近处女表演者的绿色长裙有彩花与几何饰边，胸前饰扣、低装饰帽和双辫同见。 县镇未单列，衣装归于拍摄活动，演员身份、籍贯及制作地未详。"
+  }
+}

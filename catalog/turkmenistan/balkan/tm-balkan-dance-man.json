@@ -1,0 +1,44 @@
+{
+  "id": "tm-balkan-dance-man",
+  "title": "里海岸舞蹈男装的蓝背心与白毛帽",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "里海沿岸与巴尔坎",
+  "turkmenistanPeriod": "独立后与当代土库曼斯坦",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年（报道刊期）",
+  "indexPlace": "土库曼斯坦 · 土库曼斯坦里海岸活动，摄影地",
+  "place": "土库曼斯坦里海岸活动，摄影地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片所见卷毛帽、绣边与布料",
+  "short": "近处男表演者戴宽大的白毛状帽。蓝背心前缘有黄红几何宽带，盖在白长袖上衣之外，配深裤。",
+  "background": "Kushtdepdi 舞蹈活动报道提供海岸场景中的表演服见证。",
+  "caveat": "主图取原照的衣型。料种、演员籍贯和精确制作地点未载。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://www.turkmenistan.gov.tm/en/post/53930/many-faces-kushtdepdi-ancient-and-timeless-turkmen-dance"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "近处男表演者戴宽大的白毛状帽。蓝背心前缘有黄红几何宽带，盖在白长袖上衣之外，配深裤。 主图取原照的衣型。料种、演员籍贯和精确制作地点未载。"
+  }
+}

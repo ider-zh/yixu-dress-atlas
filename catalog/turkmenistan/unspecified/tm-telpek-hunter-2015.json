@@ -1,0 +1,44 @@
+{
+  "id": "tm-telpek-hunter-2015",
+  "title": "期刊照片中的灰毛圆帽与红细条袍",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "地点未详",
+  "turkmenistanPeriod": "独立后与当代土库曼斯坦",
+  "date": 2015,
+  "yearRange": [
+    2015,
+    2015
+  ],
+  "when": "2015 年刊载",
+  "indexPlace": "土库曼斯坦 · 土库曼斯坦，期刊未列拍摄地",
+  "place": "土库曼斯坦，期刊未列拍摄地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片可见毛皮与条纹织物",
+  "short": "图片男子戴较低的米灰短卷毛帽、穿红细条宽袍并系腰。",
+  "background": "同刊用不同穿者示范现代语境中的特尔佩克毛帽与袍装。",
+  "caveat": "刊出年代用于索引，鞋、原料和袍身背面未明。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://maryairport.gov.tm/media/magazines/files/Lachyn11_Stitched_6_9_2015.pdf#page=38"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "图片男子戴较低的米灰短卷毛帽、穿红细条宽袍并系腰。 刊出年代用于索引，鞋、原料和袍身背面未明。"
+  }
+}

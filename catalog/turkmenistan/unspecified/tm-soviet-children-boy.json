@@ -1,0 +1,48 @@
+{
+  "id": "tm-soviet-children-boy",
+  "title": "土库曼学龄男孩的浅色交襟衣",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "地点未详",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1974,
+  "yearRange": [
+    1970,
+    1979
+  ],
+  "when": "1970 年代",
+  "indexPlace": "土库曼斯坦 · 土库曼苏维埃社会主义共和国，档案未标村镇",
+  "place": "土库曼苏维埃社会主义共和国，档案未标村镇",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白或褐调档案，纤维及原色未详",
+  "short": "右侧学龄儿童戴低圆帽，较浅的 V 形交襟衣到小腿，袖宽，下面露出深裤。",
+  "background": "摄影者 Georgy Argirópulo 记录当地儿童合照，图中同龄穿者可对照衣长和帽口。",
+  "caveat": "年龄与性别按画面估读，衣料和剪裁细部未详。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://russiainphoto.ru/photos/115277/"
+    ],
+    [
+      "摄影集同版",
+      "https://cameralabs.org/12433-uvidet-vremya-v-snimkakh-1960-70-kh-godov-fotografa-etnografa-georgiya-argiropulo"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "右侧学龄儿童戴低圆帽，较浅的 V 形交襟衣到小腿，袖宽，下面露出深裤。 年龄与性别按画面估读，衣料和剪裁细部未详。"
+  }
+}

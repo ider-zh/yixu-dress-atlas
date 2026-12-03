@@ -1,0 +1,54 @@
+{
+  "id": "tm-nisa-warrior-hat",
+  "title": "旧尼萨陶塑男像的圆顶头盔",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "阿哈尔与科佩特山北麓",
+  "turkmenistanPeriod": "史前绿洲与帕提亚",
+  "date": -151,
+  "yearRange": [
+    -200,
+    -101
+  ],
+  "when": "公元前 2 世纪（馆方断代）",
+  "indexPlace": "土库曼斯坦 · 阿哈尔州旧尼萨方厅附近，出土地",
+  "place": "阿哈尔州旧尼萨方厅附近，出土地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古陶塑头像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古陶塑头像",
+  "material": "陶质图证；原头盔材质和颜色未详",
+  "short": "圆顶带较短的顶部脊，前沿略挑，侧面圆护颊有浅浮纹。",
+  "background": "旧尼萨方厅附近发现头戴希腊式头盔的陶塑人像，Iranica 条目比较了这些头像的护颊装饰。",
+  "caveat": "主图用于戴法示意。冶金材料、服装配色和实际使用环境并无直接记录。",
+  "sources": [
+    [
+      "主要图证 · 考古陶塑头像",
+      "https://commons.wikimedia.org/wiki/File:Nisa_Fortress_Parthian_Square_Hall_Head_of_a_Warrior_2nd_cent_BCE_Clay_(2).jpg"
+    ],
+    [
+      "Encyclopædia Iranica · 尼萨",
+      "https://www.iranicaonline.org/articles/nisa/"
+    ],
+    [
+      "参考图授权 · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ]
+  ],
+  "reference": "images/tm-nisa-warrior-hat-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Bruce Allardice · CC BY-SA 2.0 · 缩放并转为 WebP",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "圆顶带较短的顶部脊，前沿略挑，侧面圆护颊有浅浮纹。 主图用于戴法示意。冶金材料、服装配色和实际使用环境并无直接记录。"
+  }
+}

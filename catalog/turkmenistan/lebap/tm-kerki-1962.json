@@ -1,0 +1,48 @@
+{
+  "id": "tm-kerki-1962",
+  "title": "阿姆河克尔基女装的筒形帽与斜覆巾",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "列巴普与阿姆河谷",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年",
+  "indexPlace": "土库曼斯坦 · 列巴普州克尔基区阿姆河集体农场，档案地点",
+  "place": "列巴普州克尔基区阿姆河集体农场，档案地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白或褐调档案，纤维及原色未详",
+  "short": "成年女子浅色微花纹长衣遮住脚踝。较矮圆筒帽上斜覆深巾，下缘有一道浅线，颔侧可见小串饰。",
+  "background": "Anna Morozova 摄影，俄罗斯民族志博物馆藏 РЭМ 9181-53，题为该农场的土库曼女装。",
+  "caveat": "颜色和面料以示意处理。单张馆目并未细分族群归属。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/51755"
+    ],
+    [
+      "俄罗斯民族志博物馆 · Anna Morozova 采集档案",
+      "https://ethnomuseum.ru/collections/collectors/morozova-anna-stepanovna/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "成年女子浅色微花纹长衣遮住脚踝。较矮圆筒帽上斜覆深巾，下缘有一道浅线，颔侧可见小串饰。 颜色和面料以示意处理。单张馆目并未细分族群归属。"
+  }
+}

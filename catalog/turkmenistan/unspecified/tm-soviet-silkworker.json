@@ -1,0 +1,48 @@
+{
+  "id": "tm-soviet-silkworker",
+  "title": "土库曼丝厂女工的筒冠与竖饰襟",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "地点未详",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1933,
+  "yearRange": [
+    1933,
+    1933
+  ],
+  "when": "1933 年",
+  "indexPlace": "土库曼斯坦 · 土库曼苏维埃社会主义共和国，确切厂址未详",
+  "place": "土库曼苏维埃社会主义共和国，确切厂址未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白或褐调档案，纤维及原色未详",
+  "short": "照片成年女工戴花纹布包敷的较高筒冠，领边有浅色褶纹，前中点缀一条窄饰带。",
+  "background": "照片标注丝厂女工 Mamlyadova。图录的纺织工作身份与照片中的头部服装可分别核实。",
+  "caveat": "主图使用新的虚拟人物。原档为褐调，服装原色和厂址未记录。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://russiainphoto.ru/photos/107284/"
+    ],
+    [
+      "档案照片同版",
+      "https://masa.media/ru/site/zhenshchiny-tsentralnoy-azii-redkie-foto-xx-veka"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "照片成年女工戴花纹布包敷的较高筒冠，领边有浅色褶纹，前中点缀一条窄饰带。 主图使用新的虚拟人物。原档为褐调，服装原色和厂址未记录。"
+  }
+}

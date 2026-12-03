@@ -1,0 +1,44 @@
+{
+  "id": "tm-soviet-elder",
+  "title": "土库曼年长男子的卷毛帽与浅外衣",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "地点未详",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1974,
+  "yearRange": [
+    1970,
+    1979
+  ],
+  "when": "1970 年代（摄影集断代）",
+  "indexPlace": "土库曼斯坦 · 土库曼苏维埃社会主义共和国，档案未标村镇",
+  "place": "土库曼苏维埃社会主义共和国，档案未标村镇",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白或褐调档案，纤维及原色未详",
+  "short": "年长男子戴短卷深毛帽，浅色交叠 V 领内侧临近一条暗线，里层深色并露出白衬领。",
+  "background": "Georgy Argirópulo 摄影集第 45 图为带照片题名的长者肖像。",
+  "caveat": "原照衣色未标，在面貌、站姿与衣物被遮挡处采用新的拍摄示意。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://cameralabs.org/12433-uvidet-vremya-v-snimkakh-1960-70-kh-godov-fotografa-etnografa-georgiya-argiropulo"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "年长男子戴短卷深毛帽，浅色交叠 V 领内侧临近一条暗线，里层深色并露出白衬领。 原照衣色未标，在面貌、站姿与衣物被遮挡处采用新的拍摄示意。"
+  }
+}

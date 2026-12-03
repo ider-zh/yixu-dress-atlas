@@ -1,0 +1,44 @@
+{
+  "id": "tm-tekke-white-matron",
+  "title": "白棉红绣长者披头袍",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "地点未详",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1925,
+  "yearRange": [
+    1900,
+    1933
+  ],
+  "when": "20 世纪初至 1933 年前后入藏",
+  "indexPlace": "土库曼斯坦 · 馆藏归属土库曼服饰，具体制作地点未详",
+  "place": "馆藏归属土库曼服饰，具体制作地点未详",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "白棉与红丝绣线",
+  "short": "白底密有红丝枝叶纹，成对修长的红假袖垂在背后，由绣带连接。",
+  "background": "V&A 藏 T.61-1933。莱顿纺织研究中心以年长妇女或寡妇所用的白色罩衣说明其穿法。",
+  "caveat": "馆藏未确认具体制作年与地区。内裙和织物的体态表现为示意。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://www.trc-leiden.nl/trc-needles/individual-textiles-and-textile-types/daily-and-general-garments-and-textiles/turkmen-womans-robe"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "白底密有红丝枝叶纹，成对修长的红假袖垂在背后，由绣带连接。 馆藏未确认具体制作年与地区。内裙和织物的体态表现为示意。"
+  }
+}

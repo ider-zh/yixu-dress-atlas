@@ -2698,3 +2698,35 @@ test("Kazakhstan combines place, period and age with reviewed catalogue detail l
   assert.equal(filtered.node("#kazakhstan-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("kazakhstanRegion"), false);
 });
+
+test("Turkmenistan keeps all seven historical stages without records", () => {
+  const atlas = load("?view=time&country=土库曼斯坦",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "土库曼斯坦"))');
+  assert.equal(atlas.node("#heading").textContent, "土库曼斯坦服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+  assert.equal(atlas.node("#turkmenistan-region-filter").hidden, true);
+});
+
+test("Turkmenistan combines place, era and age with verified clothing details", () => {
+  const atlas = load("?view=time&country=土库曼斯坦");
+  const records = atlas.evaluate("getItems()");
+  const named = records.map(item => item.turkmenistanRegion).filter(region => region !== "地点未详");
+  assert.equal(new Set(named).size, 5);
+  assert(atlas.node("#period-rail").children.slice(1).every(stage => !stage.disabled));
+  for (const group of ["男性", "女性", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified" &&
+    item.imageReview.reviewer && item.imageReview.generatedAt &&
+    item.imageReview.method && item.imageReview.promptSummary));
+
+  const params = new URLSearchParams({view: "time", country: "土库曼斯坦",
+    turkmenistanRegion: "阿哈尔与科佩特山北麓", period: "独立后与当代土库曼斯坦", who: "儿童"});
+  const result = load("?" + params + "#tm-ashgabat-stage-girl");
+  assert.equal(result.node("#detail").open, true);
+  assert.equal(result.node("#turkmenistan-region").value, "阿哈尔与科佩特山北麓");
+  assert.deepEqual(Array.from(result.evaluate("getItems()"), item => item.id), ["tm-ashgabat-stage-girl"]);
+  result.evaluate('setCountry("哈萨克斯坦")');
+  assert.equal(result.node("#turkmenistan-region-filter").hidden, true);
+  assert.equal(result.writtenUrl().searchParams.has("turkmenistanRegion"), false);
+});

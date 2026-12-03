@@ -1,0 +1,44 @@
+{
+  "id": "tm-dashoguz-kemzor",
+  "title": "库尼亚乌尔根奇靛蓝外袍的双贴袋",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "达绍古兹与花剌子模",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1950,
+  "yearRange": [
+    1950,
+    1951
+  ],
+  "when": "1950–1951 年",
+  "indexPlace": "土库曼斯坦 · 达绍古兹州库尼亚乌尔根奇区，馆藏采集地",
+  "place": "达绍古兹州库尼亚乌尔根奇区，馆藏采集地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "棉布与印花棉衬",
+  "short": "靛蓝外袍开襟，两侧有纹样贴袋，衣缘与袖端有褐金色纹带，翻开的衣襟露小花衬。",
+  "background": "俄罗斯民族志博物馆藏 РЭМ 6620-10，馆目以 kemzor 记录，说明装饰技法在北部传播。",
+  "caveat": "衣内层及穿着时的皱褶为示意。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/214775"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "靛蓝外袍开襟，两侧有纹样贴袋，衣缘与袖端有褐金色纹带，翻开的衣襟露小花衬。 衣内层及穿着时的皱褶为示意。"
+  }
+}

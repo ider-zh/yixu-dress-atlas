@@ -1,0 +1,44 @@
+{
+  "id": "tm-kerki-elder",
+  "title": "克尔基年长者的浅裹帽与竖纹束腰袍",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "列巴普与阿姆河谷",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年",
+  "indexPlace": "土库曼斯坦 · 列巴普州旧克尔基区哈塔布乡，档案地点",
+  "place": "列巴普州旧克尔基区哈塔布乡，档案地点",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白或褐调档案，纤维及原色未详",
+  "short": "合照左侧年长男子戴低厚包头，及膝袍身条纹竖向，袖部转为横向，腰间浅布在侧面打结。",
+  "background": "Anna Morozova 的 1962 年祖孙三代合影，俄罗斯民族志博物馆 РЭМ 9181-74。",
+  "caveat": "服装色相、袖内裁缝及鞋面材料依可见形态示意。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/51778"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "合照左侧年长男子戴低厚包头，及膝袍身条纹竖向，袖部转为横向，腰间浅布在侧面打结。 服装色相、袖内裁缝及鞋面材料依可见形态示意。"
+  }
+}

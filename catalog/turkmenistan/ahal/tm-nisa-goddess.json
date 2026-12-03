@@ -1,0 +1,48 @@
+{
+  "id": "tm-nisa-goddess",
+  "title": "旧尼萨女像的竖褶衣与右肩披布",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "阿哈尔与科佩特山北麓",
+  "turkmenistanPeriod": "史前绿洲与帕提亚",
+  "date": -201,
+  "yearRange": [
+    -300,
+    -101
+  ],
+  "when": "公元前 3–2 世纪（研究断代）",
+  "indexPlace": "土库曼斯坦 · 阿哈尔州旧尼萨王城，出土地",
+  "place": "阿哈尔州旧尼萨王城，出土地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土雕像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土雕像",
+  "material": "石质雕像；原衣材质不详",
+  "short": "图版左侧完整女像穿密集竖褶长衣，肩上有较窄的卷叠披布，叠层边缘呈不对称尖形。",
+  "background": "研究将雕像与希腊化衣装形式相联系，出土于帕提亚旧尼萨。",
+  "caveat": "衣长依造像解读，颜色与衣料为示意；出土地并不能确定服装的本地制作或使用。",
+  "sources": [
+    [
+      "主要图证 · 考古出土雕像",
+      "https://archive.nyu.edu/bitstream/2451/43285/1/isawdca_000776.pdf#page=38"
+    ],
+    [
+      "土库曼斯坦驻英国使馆 · 尼萨发掘女像",
+      "https://uk.tmembassy.gov.tm/en/news/1314"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_early",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "图版左侧完整女像穿密集竖褶长衣，肩上有较窄的卷叠披布，叠层边缘呈不对称尖形。 衣长依造像解读，颜色与衣料为示意；出土地并不能确定服装的本地制作或使用。"
+  }
+}

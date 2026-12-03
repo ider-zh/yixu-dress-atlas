@@ -1,0 +1,48 @@
+{
+  "id": "tm-soviet-children-girl",
+  "title": "土库曼学龄女孩的点纹帽缘与长衣",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "地点未详",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1974,
+  "yearRange": [
+    1970,
+    1979
+  ],
+  "when": "1970 年代",
+  "indexPlace": "土库曼斯坦 · 土库曼苏维埃社会主义共和国，档案未标村镇",
+  "place": "土库曼苏维埃社会主义共和国，档案未标村镇",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白或褐调档案，纤维及原色未详",
+  "short": "取合照自左数第三个孩子，戴低帽，点纹饰集中在围边，宽松长衣的明暗变化较少。",
+  "background": "Georgy Argirópulo 的儿童群像保留相近年龄儿童的不同帽型与长衣。",
+  "caveat": "年龄性别按画面估读，遮挡的下身与配色为示意。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://russiainphoto.ru/photos/115277/"
+    ],
+    [
+      "摄影集同版",
+      "https://cameralabs.org/12433-uvidet-vremya-v-snimkakh-1960-70-kh-godov-fotografa-etnografa-georgiya-argiropulo"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "取合照自左数第三个孩子，戴低帽，点纹饰集中在围边，宽松长衣的明暗变化较少。 年龄性别按画面估读，遮挡的下身与配色为示意。"
+  }
+}

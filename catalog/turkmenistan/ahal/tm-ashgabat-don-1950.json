@@ -1,0 +1,44 @@
+{
+  "id": "tm-ashgabat-don-1950",
+  "title": "阿什哈巴德红丝细条女袍",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "阿哈尔与科佩特山北麓",
+  "turkmenistanPeriod": "苏维埃时期",
+  "date": 1954,
+  "yearRange": [
+    1950,
+    1959
+  ],
+  "when": "1950 年代",
+  "indexPlace": "土库曼斯坦 · 阿什哈巴德，馆藏地点",
+  "place": "阿什哈巴德，馆藏地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志服饰实物",
+  "material": "红色条纹丝料与深蓝袖末饰",
+  "short": "深红丝面贯穿黑白细条，袍腰略收，黑细襟边与深蓝袖末间有极细的绿带，侧有袋。",
+  "background": "俄罗斯民族志博物馆藏 РЭМ 10733-34，归为当地特克女性 don。",
+  "caveat": "真人图依现存衣袍展示穿着，里层袍裙及鞋为搭配示意。",
+  "sources": [
+    [
+      "主要图证 · 民族志服饰实物",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/466155"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "深红丝面贯穿黑白细条，袍腰略收，黑细襟边与深蓝袖末间有极细的绿带，侧有袋。 真人图依现存衣袍展示穿着，里层袍裙及鞋为搭配示意。"
+  }
+}

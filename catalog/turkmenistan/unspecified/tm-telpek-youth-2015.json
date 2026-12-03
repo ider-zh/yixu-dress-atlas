@@ -1,0 +1,44 @@
+{
+  "id": "tm-telpek-youth-2015",
+  "title": "当代展演中少年穿的白卷毛帽与肩穗",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "地点未详",
+  "turkmenistanPeriod": "独立后与当代土库曼斯坦",
+  "date": 2015,
+  "yearRange": [
+    2015,
+    2015
+  ],
+  "when": "2015 年刊载",
+  "indexPlace": "土库曼斯坦 · 土库曼斯坦，期刊未列拍摄地",
+  "place": "土库曼斯坦，期刊未列拍摄地",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片可见卷毛皮、织物与流苏",
+  "short": "照片少年白色卷毛宽帽、白交襟长袖、紫红和深灰肩穗，配黑腰带与深裤。",
+  "background": "土库曼斯坦文化期刊以特尔佩克毛帽为主题刊出当代服装照片。",
+  "caveat": "拍摄时间未单列。年龄按图估读，肩穗与服装用途依这次展演。",
+  "sources": [
+    [
+      "主要图证 · 当代纪实照片",
+      "https://maryairport.gov.tm/media/magazines/files/Lachyn11_Stitched_6_9_2015.pdf#page=38"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_recent",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "照片少年白色卷毛宽帽、白交襟长袖、紫红和深灰肩穗，配黑腰带与深裤。 拍摄时间未单列。年龄按图估读，肩穗与服装用途依这次展演。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "tm-merv-men-photo",
+  "title": "梅尔夫男子合影中松系的深长袍",
+  "country": "土库曼斯坦",
+  "region": "亚洲",
+  "turkmenistanRegion": "穆尔加布河与马雷绿洲",
+  "turkmenistanPeriod": "俄罗斯帝国扩张与政权过渡",
+  "date": 1900,
+  "yearRange": [
+    1890,
+    1910
+  ],
+  "when": "约 19 世纪末至 20 世纪初",
+  "indexPlace": "土库曼斯坦 · 梅尔夫，档案地点",
+  "place": "梅尔夫，档案地点",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白或褐调档案，纤维及原色未详",
+  "short": "取合照中间男子。黑色毛帽为低圆顶，深长袍腰前以细浅绳打结，胸前露浅布。复原站姿下领襟较合，只略见浅层。",
+  "background": "俄科学院人类学民族学博物馆图档 И-1904-39。研究按立体褐印像及馆藏著录给出约略年代。",
+  "caveat": "照片保留结构与明暗，袍色及原纤维不能单靠照片判断。",
+  "sources": [
+    [
+      "主要图证 · 历史档案照片",
+      "https://abashin.org/wp-content/uploads/2026/02/czentralnaya2.pdf#page=350"
+    ],
+    [
+      "俄科学院馆藏研究 · 图 13–14 与档案著录",
+      "https://abashin.org/wp-content/uploads/2025/12/prishhepova2.pdf#page=12"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "tm_arch",
+    "generatedAt": "2026-12-03",
+    "method": "OpenAI 图像生成；依实物或档案中的衣物制作原创写实穿着摄影，另行核对生成图。",
+    "promptSummary": "取合照中间男子。黑色毛帽为低圆顶，深长袍腰前以细浅绳打结，胸前露浅布。复原站姿下领襟较合，只略见浅层。 照片保留结构与明暗，袍色及原纤维不能单靠照片判断。"
+  }
+}
