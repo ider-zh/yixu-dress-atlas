@@ -26,7 +26,7 @@
   "material": "黑白影像；织物未详",
   "short": "右前顾客头发露出，围巾沿外衣领口落到胸前。",
   "background": "摄者以市场为题。前景衣着能与 1960 年代同城影像比较，活动语境有别。",
-  "caveat": "主图仅取右前衣装，忽略未见下装和个人身份。",
+  "caveat": "主图仅取右前衣装，忽略未见下装和个人身份。 新主图为独立 AI 真人风格试穿示意，不是史料影像；依据不足的色泽、织物和未见部位均不作为证据。",
   "sources": [
     [
       "图像档案 · Tomphotographe",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ba-market-sarajevo-2010-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Tomphotographe · CC BY 3.0 · 缩放、转码"
+  "caption": "Tomphotographe · CC BY 3.0 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-08",
+    "method": "OpenAI 图像生成；根据史料可见服装结构，采用独立真人风格合成模特重新拍摄构图，未使用原照人物或器物主图。",
+    "promptSummary": "市场顾客，露发、领口围巾与深色外衣",
+    "reason": "已核验新图中为独立合成的人物穿着；历史细节仍待独立复核。"
+  }
 }
