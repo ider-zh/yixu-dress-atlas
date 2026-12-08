@@ -2920,7 +2920,7 @@ test("Canada combines geographic, historical and wearers' filters with stable de
   }
 
   const params = new URLSearchParams({view: "time", country: "加拿大",
-    canadaRegion: "北极与因纽特地区", period: "原住民考古与早期跨洋接触", who: "婴幼儿"});
+    canadaRegion: "北极与因纽特地区", period: "原住民考古与早期跨洋接触", who: "儿童"});
   const result = load("?" + params + "#ca-baffin-1577-amauti");
   assert.equal(result.node("#detail").open, true);
   assert.equal(result.node("#canada-region").value, "北极与因纽特地区");
