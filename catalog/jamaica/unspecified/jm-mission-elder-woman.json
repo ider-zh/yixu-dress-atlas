@@ -1,0 +1,44 @@
+{
+  "id": "jm-mission-elder-woman",
+  "title": "传教档案女长者的格纹包头与系腰长衣",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1907,
+  "yearRange": [
+    1875,
+    1940
+  ],
+  "when": "约 1875–1940 年",
+  "indexPlace": "牙买加 · 牙买加 · 档案未注明教区",
+  "place": "牙买加 · 档案未注明教区",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案染色幻灯片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案染色幻灯片",
+  "material": "格纹棉感布与浅衣料",
+  "short": "最右老人戴深浅小格头裹，浅衣为较高圆领，袖长过肘，腰间可见抽束。",
+  "background": "档案与同图男装比较，显示同一合照中的不同袖型与帽巾。",
+  "caveat": "色为幻灯片所示，原衣实际色相、纤维和确切年代未明。",
+  "sources": [
+    [
+      "主要图证 · 档案染色幻灯片",
+      "https://commons.wikimedia.org/wiki/File:Sam,_Annie_and_Kate_Webster,_Jamaica,_ca.1875-ca.1940_(imp-cswc-GB-237-CSWC47-LS11-053).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "最右老人戴深浅小格头裹，浅衣为较高圆领，袖长过肘，腰间可见抽束。 色为幻灯片所示，原衣实际色相、纤维和确切年代未明。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "jm-kingston-maypole",
+  "title": "金斯敦五月柱表演女童的橙色背衣与三色裙层",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 8 月",
+  "indexPlace": "牙买加 · 金斯敦 · 官方活动场地，摄影地点",
+  "place": "金斯敦 · 官方活动场地，摄影地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代机构照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代机构照片",
+  "material": "不同颜色的演出织物",
+  "short": "近中间女童穿白短袖，袖缘带紫，橙色无袖上件叠在外，裙摆有橙、白、淡紫三段，配浅运动鞋。",
+  "background": "新闻署所示圣特蕾莎预备学校学生参与五月柱表演。",
+  "caveat": "衣色依现场照。布料成分和鞋的具体款式无法确认。",
+  "sources": [
+    [
+      "主要图证 · 当代机构照片",
+      "https://jis.gov.jm/augus-mawnin-market-kicks-off-week-long-emancipation-and-independence-celebrations/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "近中间女童穿白短袖，袖缘带紫，橙色无袖上件叠在外，裙摆有橙、白、淡紫三段，配浅运动鞋。 衣色依现场照。布料成分和鞋的具体款式无法确认。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "jm-port-royal-sash",
+  "title": "皇家港关联肖像中的流苏斜带与蕾丝领巾",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "英国殖民前期与奴隶制",
+  "date": 1684,
+  "yearRange": [
+    1684,
+    1684
+  ],
+  "when": "约 1684 年版画",
+  "indexPlace": "牙买加 · 金斯敦港 · 皇家港为人物活动地，肖像绘制地待证",
+  "place": "金斯敦港 · 皇家港为人物活动地，肖像绘制地待证",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史肖像版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像版画",
+  "material": "织物斜带、流苏及浅领巾",
+  "short": "版画的长发男子着带细花纹饰边的长袖上衣，颈前有浅尾领巾，从肩到对侧腰斜系宽流苏带。",
+  "background": "导览书刊印了与亨利·摩根有关的肖像。人物关联皇家港，影像本身的绘制地点未得到确认。",
+  "caveat": "这是一种肖像衣着。复原的暗色衣料及肩带颜色依据黑白版画推定。",
+  "sources": [
+    [
+      "主要图证 · 历史肖像版画",
+      "https://upload.wikimedia.org/wikipedia/commons/3/30/Stark%27s_Jamaica_guide_%28illustrated%29_containing_a_description_of_everything_relating_to_Jamaica_..._including_its_history%2C_inhabitants%2C_government%2C_resources_%28IA_starksjamaicagui00star_1%29.pdf#page=41"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "版画的长发男子着带细花纹饰边的长袖上衣，颈前有浅尾领巾，从肩到对侧腰斜系宽流苏带。 这是一种肖像衣着。复原的暗色衣料及肩带颜色依据黑白版画推定。"
+  }
+}

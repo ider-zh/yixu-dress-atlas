@@ -1,0 +1,43 @@
+{
+  "id": "jm-hope-gardens-holi-woman",
+  "title": "霍普花园洒红节女子的红肩披与蓝花衣摆",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 3 月",
+  "indexPlace": "牙买加 · 圣安德鲁教区 · 霍普花园，活动地点",
+  "place": "圣安德鲁教区 · 霍普花园，活动地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代新闻照片",
+  "material": "红绣衣与蓝花布",
+  "short": "另一张照片中女子穿短袖红绣衣，红织物从肩落下，下层可见深蓝装饰性花纹，腕处有浅金色镯。",
+  "background": "庆典服饰同场出现多个配色，与女童的黄衣形成可对照个案。",
+  "caveat": "原照未展示完整下缘，复原的裙长及背面披法为示意。",
+  "sources": [
+    [
+      "主要图证 · 当代新闻照片",
+      "https://past.jamaica-gleaner.com/article/lifestyle/20230317/indian-community-observes-colourful-holi-festival"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "另一张照片中女子穿短袖红绣衣，红织物从肩落下，下层可见深蓝装饰性花纹，腕处有浅金色镯。 原照未展示完整下缘，复原的裙长及背面披法为示意。"
+  }
+}

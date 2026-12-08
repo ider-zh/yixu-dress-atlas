@@ -1,0 +1,43 @@
+{
+  "id": "jm-tivoli-kumina-man",
+  "title": "蒂沃利花园库米纳男子的花纹长袖衫与微喇裤",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 1975,
+  "yearRange": [
+    1975,
+    1975
+  ],
+  "when": "1975 年",
+  "indexPlace": "牙买加 · 金斯敦 · 蒂沃利花园，照片拍摄地",
+  "place": "金斯敦 · 蒂沃利花园，照片拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案活动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案活动照片",
+  "material": "印纹衬布与深裤料",
+  "short": "前排近右男子穿浅底密纹开领长袖衫，配深微宽脚长裤与深鞋。",
+  "background": "旅游局存档的 1975 年库米纳表演照片包含多名衣装不同的舞者。",
+  "caveat": "档案黑白，以近右人物的背侧较清楚。正面领型、纹样布局及配色为复原推定。",
+  "sources": [
+    [
+      "主要图证 · 档案活动照片",
+      "https://nljdigital.nlj.gov.jm/items/show/11345"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "前排近右男子穿浅底密纹开领长袖衫，配深微宽脚长裤与深鞋。 档案黑白，以近右人物的背侧较清楚。正面领型、纹样布局及配色为复原推定。"
+  }
+}

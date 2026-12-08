@@ -1,0 +1,43 @@
+{
+  "id": "jm-kingston-straw-hat-1981",
+  "title": "金斯敦典礼观众的浅檐帽与尖领短衫",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 1981,
+  "yearRange": [
+    1981,
+    1981
+  ],
+  "when": "1981 年 5 月",
+  "indexPlace": "牙买加 · 金斯敦 · 国家体育馆，摄影地",
+  "place": "金斯敦 · 国家体育馆，摄影地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案活动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案活动照片",
+  "material": "浅色细编纹理帽料与上衣",
+  "short": "近前坐者戴浅檐帽，帽冠不高，短袖上衫有大尖领和短开襟。",
+  "background": "国家图书馆资料记照片拍在鲍勃·马利葬礼活动期间。衣着属于一位具体到场者。",
+  "caveat": "帽质、色相和下衣形态未明。复原取上半身，不据色调确认草材。",
+  "sources": [
+    [
+      "主要图证 · 档案活动照片",
+      "https://nljdigital.nlj.gov.jm/items/show/12341"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "近前坐者戴浅檐帽，帽冠不高，短袖上衫有大尖领和短开襟。 帽质、色相和下衣形态未明。复原取上半身，不据色调确认草材。"
+  }
+}

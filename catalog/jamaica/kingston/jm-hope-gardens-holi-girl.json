@@ -1,0 +1,44 @@
+{
+  "id": "jm-hope-gardens-holi-girl",
+  "title": "霍普花园洒红节女童的金花上衣与发髻饰",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 3 月",
+  "indexPlace": "牙买加 · 圣安德鲁教区 · 霍普花园，活动地点",
+  "place": "圣安德鲁教区 · 霍普花园，活动地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代新闻照片",
+  "material": "金黄衣料、窄银饰缘及发花",
+  "short": "前排中央孩子的黄上衣表面有细碎纹，斜沿是浅金属色窄带，发髻周围有黄花。",
+  "background": "同组活动照片记录牙买加印度裔社群的洒红节表演衣着。",
+  "caveat": "原构图只显示至腰附近。领深、腰部和后背衣片由演示补全。",
+  "sources": [
+    [
+      "主要图证 · 当代新闻照片",
+      "https://past.jamaica-gleaner.com/article/lifestyle/20230317/indian-community-observes-colourful-holi-festival"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "前排中央孩子的黄上衣表面有细碎纹，斜沿是浅金属色窄带，发髻周围有黄花。 原构图只显示至腰附近。领深、腰部和后背衣片由演示补全。"
+  }
+}

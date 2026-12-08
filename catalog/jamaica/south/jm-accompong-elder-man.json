@@ -1,0 +1,48 @@
+{
+  "id": "jm-accompong-elder-man",
+  "title": "阿孔蓬男长者的尖檐分片帽与开领衫",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣伊丽莎白与曼彻斯特",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 1968,
+  "yearRange": [
+    1968,
+    1968
+  ],
+  "when": "1968 年 11 月已入藏，拍摄年未详",
+  "indexPlace": "牙买加 · 圣伊丽莎白教区 · 阿孔蓬，照片地点",
+  "place": "圣伊丽莎白教区 · 阿孔蓬，照片地点",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "帽呢或织物、浅衬衣和内衫",
+  "short": "后侧男子戴分片尖檐帽，浅开领短袖外衣里有白色内层。",
+  "background": "和前景女性一起记录阿孔蓬成年晚年生活的上身衣帽。",
+  "caveat": "确切拍摄年未明，暂按入藏年归档。画面未显示可核实的下衣。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://nljdigital.nlj.gov.jm/items/show/2695"
+    ],
+    [
+      "图书馆图片目录 · 入藏信息",
+      "https://www.flickr.com/photos/28320522%40N08/2669275250"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "后侧男子戴分片尖檐帽，浅开领短袖外衣里有白色内层。 确切拍摄年未明，暂按入藏年归档。画面未显示可核实的下衣。"
+  }
+}

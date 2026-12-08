@@ -1,0 +1,44 @@
+{
+  "id": "jm-school-pinafore",
+  "title": "调查报告中的黄色翻领校衫和蓝背带裙",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2024,
+  "yearRange": [
+    2023,
+    2026
+  ],
+  "when": "2023 年调查报告所刊插图，摄影年不详",
+  "indexPlace": "牙买加 · 牙买加 · 校名及地点未注明",
+  "place": "牙买加 · 校名及地点未注明",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代机构照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代机构照片",
+  "material": "黄色衫料与蓝校裙料",
+  "short": "报告开页左侧女孩的亮黄领袖从宝蓝无袖校裙露出，可辨两层对比。",
+  "background": "机构报告照片保存该类校服的具体图像。调查年份与摄影年分开记录。",
+  "caveat": "彩色图可核对上身组合，裙长、徽章、精确拍摄日期与学校未证。",
+  "sources": [
+    [
+      "主要图证 · 当代机构照片",
+      "https://cdn.togetherforgirls.org/assets/files/Jamaica-2023-VACS-Summary-report.pdf#page=2"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "报告开页左侧女孩的亮黄领袖从宝蓝无袖校裙露出，可辨两层对比。 彩色图可核对上身组合，裙长、徽章、精确拍摄日期与学校未证。"
+  }
+}

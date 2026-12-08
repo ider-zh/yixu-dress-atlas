@@ -1,0 +1,43 @@
+{
+  "id": "jm-seville-coral-beads",
+  "title": "新塞维利亚工坊遗址的珊瑚珠颈饰演示",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣安与特里洛尼",
+  "jamaicaPeriod": "西班牙接触与殖民时期",
+  "date": 1521,
+  "yearRange": [
+    1509,
+    1534
+  ],
+  "when": "约 1509–1534 年",
+  "indexPlace": "牙买加 · 圣安教区 · 新塞维利亚遗址，出土地",
+  "place": "圣安教区 · 新塞维利亚遗址，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰珠及研究"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰珠及研究",
+  "material": "珊瑚",
+  "short": "图 9 右侧是工坊出土的钻孔细小珊瑚珠，长度、形状略有差异。左侧玻璃珠属于另一组。",
+  "background": "Woodward 结合遗址发掘和文字记述，指出当地泰诺人使用贝、石、珊瑚等材料作颈饰。",
+  "caveat": "珠粒并非以完整成串状态发现。演示中的串绳、颗数、佩戴者和素衣为推定。",
+  "sources": [
+    [
+      "主要图证 · 考古出土饰珠及研究",
+      "https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/44/2022/04/JCA-Woodward.pdf#page=15"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "图 9 右侧是工坊出土的钻孔细小珊瑚珠，长度、形状略有差异。左侧玻璃珠属于另一组。 珠粒并非以完整成串状态发现。演示中的串绳、颗数、佩戴者和素衣为推定。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "jm-kingston-jonkonnu",
+  "title": "琼孔努表演的多色布条长衣与浅帽",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2001,
+  "yearRange": [
+    2001,
+    2001
+  ],
+  "when": "2001 年",
+  "indexPlace": "牙买加 · 金斯敦 · 牙买加研究院，活动地点",
+  "place": "金斯敦 · 牙买加研究院，活动地点",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案活动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案活动照片",
+  "material": "浅布底衣、彩色布条与帽",
+  "short": "照片最左表演者身穿近及地的白调长衣，垂多色条片，头顶可见浅色低圆帽与深色饰物。",
+  "background": "牙买加国家图书馆记录研究院 2001 年现场，衣装属于表演个案。",
+  "caveat": "脸旁深色装饰在演示中没有复刻。照片光影影响细小配件判断。",
+  "sources": [
+    [
+      "主要图证 · 档案活动照片",
+      "https://nljdigital.nlj.gov.jm/items/show/4911"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照片最左表演者身穿近及地的白调长衣，垂多色条片，头顶可见浅色低圆帽与深色饰物。 脸旁深色装饰在演示中没有复刻。照片光影影响细小配件判断。"
+  }
+}

@@ -169,7 +169,7 @@ const coverIds = new Map([
   ["哈萨克斯坦", "kz-shilikty-gold"],
   ["土库曼斯坦", "tm-tekke-fish"],
   ["塔吉克斯坦", "tj-hulbuk-lute-garment"],
-  ["牙买加", "jm-seacole-dress"],
+  ["牙买加", "jm-bandana-lou"],
   ["斐济", "fj-nayau-woman"],
   ["缅甸", "mm-bagan-vest"],
   ["埃塞俄比亚", "ethiopia-terunesh-blue-kabba"],

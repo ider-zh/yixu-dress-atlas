@@ -1,0 +1,44 @@
+{
+  "id": "jm-schoolboy-1904",
+  "title": "立体学校照片男童的浅扣袄和卷边裤",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1904,
+  "yearRange": [
+    1904,
+    1904
+  ],
+  "when": "1904 年",
+  "indexPlace": "牙买加 · 牙买加 · 档案未注明学校地址",
+  "place": "牙买加 · 档案未注明学校地址",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅色夹克与薄裤",
+  "short": "左侧站立男孩穿及胯浅扣袄，内有领衫，浅裤卷边至小腿，未着鞋。",
+  "background": "纽约公共图书馆所藏学校立体影像包含短裙和裤装的不同范例。",
+  "caveat": "未由照片判断为学校规定制服。夹克袖型、裤料和原色只能作演示。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://old-digitalcollections.nypl.org/items/5e66b3e8-9c58-d471-e040-e00a180654d7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "左侧站立男孩穿及胯浅扣袄，内有领衫，浅裤卷边至小腿，未着鞋。 未由照片判断为学校规定制服。夹克袖型、裤料和原色只能作演示。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "jm-dancehall-1984",
+  "title": "录音室档案中的酒红营领衫与高腰长裤",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 1984,
+  "yearRange": [
+    1984,
+    1984
+  ],
+  "when": "1984 年",
+  "indexPlace": "牙买加 · 金斯敦 · Channel One 录音室，摄影地点",
+  "place": "金斯敦 · Channel One 录音室，摄影地点",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "密纹衬布与细褶裤料",
+  "short": "Beth Lesser 照片右侧男子穿酒红花纹短袖开领衫，配高腰褶长裤、浅圆扣以及深墨镜。",
+  "background": "档案作为舞厅文化衣着研究展示，服装在录音室场景中被记录。",
+  "caveat": "只按右侧人物选衣。扣头构造、暗部色差和面料成分未明。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://www.nybooks.com/online/2017/10/24/swagger-pomp-jamaicas-dancehall-style/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "Beth Lesser 照片右侧男子穿酒红花纹短袖开领衫，配高腰褶长裤、浅圆扣以及深墨镜。 只按右侧人物选衣。扣头构造、暗部色差和面料成分未明。"
+  }
+}

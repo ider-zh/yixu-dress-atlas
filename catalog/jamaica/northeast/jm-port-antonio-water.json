@@ -1,0 +1,43 @@
+{
+  "id": "jm-port-antonio-water",
+  "title": "安东尼奥港男子的软帽、浅长夹克与条裤",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "波特兰与圣玛丽",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "1899 年",
+  "indexPlace": "牙买加 · 波特兰教区 · 安东尼奥港，档案拍摄地",
+  "place": "波特兰教区 · 安东尼奥港，档案拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "夹克织物、细条裤及帽",
+  "short": "前景男子戴短檐软帽，浅外衣较长并有圆弧下襟，内有浅衫，深裤有细纵纹，着深色系带鞋。",
+  "background": "芝加哥菲尔德博物馆 CSB4066 保存 1899 年市街取水场景。",
+  "caveat": "黑白图无法核实明暗以外的色相。主图服饰展示采用另一姿势和地点。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://commons.wikimedia.org/wiki/File:Street,_man_pumping_water_(3795474265).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "前景男子戴短檐软帽，浅外衣较长并有圆弧下襟，内有浅衫，深裤有细纵纹，着深色系带鞋。 黑白图无法核实明暗以外的色相。主图服饰展示采用另一姿势和地点。"
+  }
+}

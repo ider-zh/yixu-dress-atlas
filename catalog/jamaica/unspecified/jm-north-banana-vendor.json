@@ -1,0 +1,43 @@
+{
+  "id": "jm-north-banana-vendor",
+  "title": "北岸港口运蕉妇女的白围裙与深条裙",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1926,
+  "yearRange": [
+    1926,
+    1926
+  ],
+  "when": "1926 年刊",
+  "indexPlace": "牙买加 · 牙买加北岸 · 档案未定位到具体港镇",
+  "place": "牙买加北岸 · 档案未定位到具体港镇",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅衫、围裙料、纹样裙布及头布",
+  "short": "画面右前人物穿领缘抽褶长袖浅衫，大白围裙覆在细密纵纹深裙上，头有布巾托物。",
+  "background": "出版照片记录北岸香蕉运输过程，提供工序现场的着装而非摆拍衣样。",
+  "caveat": "没有具体港镇。黑白图像不能确认裙布色值、头布纤维与领口材质。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://old-digitalcollections.nypl.org/items/510d47df-88d4-a3d9-e040-e00a18064a99"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "画面右前人物穿领缘抽褶长袖浅衫，大白围裙覆在细密纵纹深裙上，头有布巾托物。 没有具体港镇。黑白图像不能确认裙布色值、头布纤维与领口材质。"
+  }
+}

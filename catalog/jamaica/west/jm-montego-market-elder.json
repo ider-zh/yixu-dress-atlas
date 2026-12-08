@@ -1,0 +1,44 @@
+{
+  "id": "jm-montego-market-elder",
+  "title": "蒙特哥湾年长摊贩的红包头与浅花外衫",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣詹姆斯、汉诺威与韦斯特摩兰",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2020,
+  "yearRange": [
+    2020,
+    2020
+  ],
+  "when": "2020 年 2 月",
+  "indexPlace": "牙买加 · 圣詹姆斯教区 · 蒙特哥湾 Charles Gordon 市场",
+  "place": "圣詹姆斯教区 · 蒙特哥湾 Charles Gordon 市场",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代新闻照片",
+  "material": "红色织物、花纹开襟外衫",
+  "short": "照片中的 90 岁摊贩戴鲜红抽褶包头，穿红底衣与浅底印花开襟衫，肩有深色细带。",
+  "background": "《Jamaica Observer》在市场工作的报道，提供当代长者的日常衣着实例。",
+  "caveat": "此图主要给出上身，颈缘与所穿纤维待证。",
+  "sources": [
+    [
+      "主要图证 · 当代新闻照片",
+      "https://www.jamaicaobserver.com/2020/02/19/ninety-year-old-vendor-at-charles-gordon-market-has-no-plans-to-retire/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照片中的 90 岁摊贩戴鲜红抽褶包头，穿红底衣与浅底印花开襟衫，肩有深色细带。 此图主要给出上身，颈缘与所穿纤维待证。"
+  }
+}

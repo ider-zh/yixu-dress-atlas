@@ -1,0 +1,44 @@
+{
+  "id": "jm-mission-schoolgirl",
+  "title": "传教档案女童的水手式领衫与褶裙",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1907,
+  "yearRange": [
+    1875,
+    1940
+  ],
+  "when": "约 1875–1940 年",
+  "indexPlace": "牙买加 · 牙买加 · 档案未注明学校或教区",
+  "place": "牙买加 · 档案未注明学校或教区",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案染色幻灯片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案染色幻灯片",
+  "material": "浅衫布、褶裙及长袜",
+  "short": "左侧女孩穿宽领浅长袖衫，胸口附近有蓝圆饰，深浅褶裙腰间双扣，另配白袜黑鞋。",
+  "background": "博物馆将合照解释为疑似校装。与同照男孩的卷袖短裤可以比较。",
+  "caveat": "档案跨度较长，留彩图可能经手工上色。色相、衣物制作地和学校未证。",
+  "sources": [
+    [
+      "主要图证 · 档案染色幻灯片",
+      "https://commons.wikimedia.org/wiki/File:Jamaican_Children,_Jamaica,_ca.1875-ca.1940_(imp-cswc-GB-237-CSWC47-LS11-056).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "左侧女孩穿宽领浅长袖衫，胸口附近有蓝圆饰，深浅褶裙腰间双扣，另配白袜黑鞋。 档案跨度较长，留彩图可能经手工上色。色相、衣物制作地和学校未证。"
+  }
+}

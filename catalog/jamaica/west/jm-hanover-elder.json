@@ -1,0 +1,44 @@
+{
+  "id": "jm-hanover-elder",
+  "title": "汉诺威百岁长者的蓝粉格短袖衬衫",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣詹姆斯、汉诺威与韦斯特摩兰",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 5 月",
+  "indexPlace": "牙买加 · 汉诺威教区 · 新闻报道地点",
+  "place": "汉诺威教区 · 新闻报道地点",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代新闻照片",
+  "material": "格纹衬布和深裤料",
+  "short": "照片里男长者穿蓝、浅粉与白细格短袖开领扣衫，配深直筒裤。",
+  "background": "《Gleaner》报道该人士当时 109 岁，提供同时代老年男子日常服的明确信息。",
+  "caveat": "主图换姿势与人物，不由照片断定鞋履、商业品牌及衣料成分。",
+  "sources": [
+    [
+      "主要图证 · 当代新闻照片",
+      "https://past.jamaica-gleaner.com/article/lead-stories/20240520/uton-samuels-109-y-o-cutting-machine?qt-article_image_video=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照片里男长者穿蓝、浅粉与白细格短袖开领扣衫，配深直筒裤。 主图换姿势与人物，不由照片断定鞋履、商业品牌及衣料成分。"
+  }
+}

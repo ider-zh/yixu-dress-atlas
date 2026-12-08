@@ -1,0 +1,44 @@
+{
+  "id": "jm-buff-bay-graduate",
+  "title": "布夫湾小学男童的蓝袍与金色披领",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "波特兰与圣玛丽",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年",
+  "indexPlace": "牙买加 · 波特兰教区 · 布夫湾小学，照片拍摄地",
+  "place": "波特兰教区 · 布夫湾小学，照片拍摄地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代机构照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代机构照片",
+  "material": "蓝色袍布及金色披领织物",
+  "short": "右侧男童着蓝毕业袍，领前有宽金色分尖披领，袖近肘有折褶，脚着凉鞋。",
+  "background": "牙买加新闻署登载该校毕业活动，并记录特定礼仪装束。",
+  "caveat": "复原另设人物，校徽细节、金色面料质地和鞋形有简化。",
+  "sources": [
+    [
+      "主要图证 · 当代机构照片",
+      "https://jis.gov.jm/features/buff-bay-primary-celebrates-achievement-in-pep-exam/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "右侧男童着蓝毕业袍，领前有宽金色分尖披领，袖近肘有折褶，脚着凉鞋。 复原另设人物，校徽细节、金色面料质地和鞋形有简化。"
+  }
+}

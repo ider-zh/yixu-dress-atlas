@@ -1,0 +1,43 @@
+{
+  "id": "jm-halse-woman",
+  "title": "哈尔斯庄园版画女子的深缘白袄与蓝围裙",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣凯瑟琳与克拉伦登",
+  "jamaicaPeriod": "英国殖民前期与奴隶制",
+  "date": 1825,
+  "yearRange": [
+    1825,
+    1825
+  ],
+  "when": "1825 年",
+  "indexPlace": "牙买加 · 克拉伦登 · 哈尔斯庄园，图绘场景",
+  "place": "克拉伦登 · 哈尔斯庄园，图绘场景",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "着色历史版画"
+  ],
+  "evidence": true,
+  "evidenceType": "着色历史版画",
+  "material": "浅布上衣、深缘饰边、头巾与蓝裙料",
+  "short": "版画中央偏左女子的贴头巾偏玫红浅花，袖口蓬起，上衣深色曲缘与蓝色小腿长裙相衬。",
+  "background": "庄园影像来自废奴前殖民出版物，版本对劳动场景有选择和理想化。",
+  "caveat": "依据所选人物的可见衣衫。精确纤维、领缘缝制方法及颜色与实穿的关系待证。",
+  "sources": [
+    [
+      "主要图证 · 着色历史版画",
+      "https://www.slaveryimages.org/database/image-result.php?objectid=345"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "版画中央偏左女子的贴头巾偏玫红浅花，袖口蓬起，上衣深色曲缘与蓝色小腿长裙相衬。 依据所选人物的可见衣衫。精确纤维、领缘缝制方法及颜色与实穿的关系待证。"
+  }
+}

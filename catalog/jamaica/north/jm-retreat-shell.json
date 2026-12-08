@@ -1,0 +1,43 @@
+{
+  "id": "jm-retreat-shell",
+  "title": "圣安雷特里特遗址的穿孔螺壳坠饰",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣安与特里洛尼",
+  "jamaicaPeriod": "泰诺与早期社群",
+  "date": 1150,
+  "yearRange": [
+    800,
+    1500
+  ],
+  "when": "约 800–1500 年，按早期岛屿社群收录",
+  "indexPlace": "牙买加 · 圣安教区 · Retreat 遗址 4 号贝丘，出土地",
+  "place": "圣安教区 · Retreat 遗址 4 号贝丘，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "螺壳",
+  "short": "美国印第安人国家博物馆馆藏 3/3226。螺壳轮廓略圆，盘面保留天然浅桃与米色螺旋纹，近壳缘有穿孔。",
+  "background": "Theodoor de Booy 于 1913 年发掘。馆方将其大致归为 Meillacan Ostionoid，断代跨度较大。",
+  "caveat": "原件单独存藏，原先与其他衣饰的组合、具体佩挂位置和系绳未存。演示以单根素绳和普通底衣衬托器物。",
+  "sources": [
+    [
+      "主要图证 · 考古出土饰件",
+      "https://americanindian.si.edu/collections-search/object/NMAI_35363"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "美国印第安人国家博物馆馆藏 3/3226。螺壳轮廓略圆，盘面保留天然浅桃与米色螺旋纹，近壳缘有穿孔。 原件单独存藏，原先与其他衣饰的组合、具体佩挂位置和系绳未存。演示以单根素绳和普通底衣衬托器物。"
+  }
+}

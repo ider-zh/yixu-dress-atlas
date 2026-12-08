@@ -1,0 +1,43 @@
+{
+  "id": "jm-mandeville-vendor",
+  "title": "曼德维尔集市妇女的浅围裙与深下裙",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣伊丽莎白与曼彻斯特",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1904,
+  "yearRange": [
+    1904,
+    1904
+  ],
+  "when": "1904 年",
+  "indexPlace": "牙买加 · 曼彻斯特教区 · 曼德维尔，摄影地点",
+  "place": "曼彻斯特教区 · 曼德维尔，摄影地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅色衣布、深裙料与浅檐帽",
+  "short": "中央偏左妇女戴阔浅帽，宽松浅衣在深腰缘收住，长白围裙覆于较深的长裙。",
+  "background": "同一照片可参照集市儿童的浅裙与小帽。",
+  "caveat": "实际从事的交易与衣料颜色未由档案记录。复原侧重围裙与底裙的层次。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://old-digitalcollections.nypl.org/items/5e66b3e8-74b2-d471-e040-e00a180654d7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "中央偏左妇女戴阔浅帽，宽松浅衣在深腰缘收住，长白围裙覆于较深的长裙。 实际从事的交易与衣料颜色未由档案记录。复原侧重围裙与底裙的层次。"
+  }
+}

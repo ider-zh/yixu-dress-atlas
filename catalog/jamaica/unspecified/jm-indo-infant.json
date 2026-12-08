@@ -1,0 +1,45 @@
+{
+  "id": "jm-indo-infant",
+  "title": "印度裔成人的条纹长衣与抱婴布",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "1899 年",
+  "indexPlace": "牙买加 · 牙买加 · 档案未标明地点",
+  "place": "牙买加 · 档案未标明地点",
+  "group": [
+    "女性",
+    "儿童",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "纵条织物、承托包布与浅婴帽",
+  "short": "成人穿深高领长衣，下幅可见细纵条和宽褶，腰前圈拢一幅宽布承托幼儿。幼儿头戴浅帽，可见浅条袖。",
+  "background": "纽约公共图书馆所存 1899 年照片记录了照护时的衣层和包布。",
+  "caveat": "收带位置、连接和遮盖部分无法完全核对。复原另设姿态和人物。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://old-digitalcollections.nypl.org/items/5e66b3e8-9823-d471-e040-e00a180654d7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "成人穿深高领长衣，下幅可见细纵条和宽褶，腰前圈拢一幅宽布承托幼儿。幼儿头戴浅帽，可见浅条袖。 收带位置、连接和遮盖部分无法完全核对。复原另设姿态和人物。"
+  }
+}

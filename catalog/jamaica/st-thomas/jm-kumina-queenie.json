@@ -1,0 +1,47 @@
+{
+  "id": "jm-kumina-queenie",
+  "title": "圣托马斯库米纳档案中的白长衣与头巾",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣托马斯",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 1981,
+  "yearRange": [
+    1962,
+    2000
+  ],
+  "when": "20 世纪中后期摄影，确年待证",
+  "indexPlace": "牙买加 · 圣托马斯教区 · 档案系列所涉地区，摄影地未详",
+  "place": "圣托马斯教区 · 档案系列所涉地区，摄影地未详",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅素织物、包头巾与带鞋",
+  "short": "国家图书馆照片中所称 Queenie 的女子穿浅高领长袖裙，裙摆略张，配浅头巾和带式鞋。",
+  "background": "Imogene Kennedy 与圣托马斯库米纳表演传统有关。该照属于图书馆收录的相关档案。",
+  "caveat": "相片未注明确年，按近现代查看。具体布料、白色深浅、包头背面和裙摆形态为推定。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://nljdigital.nlj.gov.jm/items/show/2703"
+    ],
+    [
+      "牙买加新闻署 · 库米纳传承",
+      "https://jis.gov.jm/ancestral-kumina-drum-repatriated-jamaica/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "国家图书馆照片中所称 Queenie 的女子穿浅高领长袖裙，裙摆略张，配浅头巾和带式鞋。 相片未注明确年，按近现代查看。具体布料、白色深浅、包头背面和裙摆形态为推定。"
+  }
+}

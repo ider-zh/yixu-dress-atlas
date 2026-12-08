@@ -1,0 +1,45 @@
+{
+  "id": "jm-may-pen-infant",
+  "title": "梅彭母婴影像的爱心纹衣与浅粉襁褓",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣凯瑟琳与克拉伦登",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 5 月 17 日刊",
+  "indexPlace": "牙买加 · 克拉伦登教区 · 梅彭，报道地点",
+  "place": "克拉伦登教区 · 梅彭，报道地点",
+  "group": [
+    "女性",
+    "儿童",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代机构照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代机构照片",
+  "material": "粉底印花布、薄帽与襁褓",
+  "short": "照护者穿粉色蓝绿爱心纹织物，六周婴儿裹浅粉花纹布并戴浅色布帽。",
+  "background": "UNICEF 牙买加公开卫生报道记录当地家庭短暂的日常穿着场景。",
+  "caveat": "只复原可见衣物，人物和抱姿另设。看不到的婴儿内衣与成人下衣待证。",
+  "sources": [
+    [
+      "主要图证 · 当代机构照片",
+      "https://www.unicef.org/jamaica/stories/mom-on-mission-to-ensure-children-are-immunized"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照护者穿粉色蓝绿爱心纹织物，六周婴儿裹浅粉花纹布并戴浅色布帽。 只复原可见衣物，人物和抱姿另设。看不到的婴儿内衣与成人下衣待证。"
+  }
+}

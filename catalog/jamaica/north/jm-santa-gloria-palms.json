@@ -1,0 +1,43 @@
+{
+  "id": "jm-santa-gloria-palms",
+  "title": "北岸相遇记载中的棕榈覆片",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣安与特里洛尼",
+  "jamaicaPeriod": "西班牙接触与殖民时期",
+  "date": 1494,
+  "yearRange": [
+    1494,
+    1494
+  ],
+  "when": "1494 年所见，后世据原文献编印",
+  "indexPlace": "牙买加 · 牙买加北岸 · Santa Gloria 以西的停泊地，精确地点待证",
+  "place": "牙买加北岸 · Santa Gloria 以西的停泊地，精确地点待证",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "近同时代文字汇编"
+  ],
+  "evidence": true,
+  "evidenceType": "近同时代文字汇编",
+  "material": "棕榈叶，固定辅料不详",
+  "short": "Bernáldez 第 125 章记当地岸边居民以棕榈叶遮覆胸腹，另提到有人佩头羽。",
+  "background": "文字与 1494 年北岸接触有关。文献以外来记录者的观察为主，和遗址出土资料提供不同类型的证据。",
+  "caveat": "复原仅演示棕榈覆片的位置，固定绳和素色衣物均为展示用。文字不能确认各人的年龄、性别或完整服装。",
+  "sources": [
+    [
+      "主要图证 · 近同时代文字汇编",
+      "https://upload.wikimedia.org/wikipedia/commons/c/cb/Collections_%28IA_collectionss3v8mass%29.pdf#page=52"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "Bernáldez 第 125 章记当地岸边居民以棕榈叶遮覆胸腹，另提到有人佩头羽。 复原仅演示棕榈覆片的位置，固定绳和素色衣物均为展示用。文字不能确认各人的年龄、性别或完整服装。"
+  }
+}

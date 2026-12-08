@@ -1,0 +1,43 @@
+{
+  "id": "jm-country-sunday",
+  "title": "乡间周日盛装的条纹长裙与草帽",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "废奴过渡及解放后社会",
+  "date": 1843,
+  "yearRange": [
+    1843,
+    1843
+  ],
+  "when": "1843 年",
+  "indexPlace": "牙买加 · 牙买加乡村 · 版画未标出具体教区",
+  "place": "牙买加乡村 · 版画未标出具体教区",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "印花衣料、条纹裙布与草编",
+  "short": "前景女子穿浅花上衣和深细条纹长裙，中央浅布垂在裙前，戴包巾与带饰宽帽。",
+  "background": "1843 年图版同时画到乡间周日装和工作装，提供同一出版物对两种场合的观察。",
+  "caveat": "颜色和实际穿搭差异不能从单幅版画外推。主图展示中央衣层的可行组合。",
+  "sources": [
+    [
+      "主要图证 · 历史版画",
+      "https://www.slaveryimages.org/database/image-result.php?objectid=137"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "前景女子穿浅花上衣和深细条纹长裙，中央浅布垂在裙前，戴包巾与带饰宽帽。 颜色和实际穿搭差异不能从单幅版画外推。主图展示中央衣层的可行组合。"
+  }
+}

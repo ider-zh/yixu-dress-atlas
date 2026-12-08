@@ -1,0 +1,51 @@
+{
+  "id": "jm-trelawny-pouch",
+  "title": "特里洛尼马龙人衣着图中的斜挎小袋与系口短裤",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣詹姆斯、汉诺威与韦斯特摩兰",
+  "jamaicaPeriod": "英国殖民前期与奴隶制",
+  "date": 1796,
+  "yearRange": [
+    1796,
+    1796
+  ],
+  "when": "1796 年版画",
+  "indexPlace": "牙买加 · 圣詹姆斯教区 · 特里洛尼旧镇为群体关联地，版画场地未明",
+  "place": "圣詹姆斯教区 · 特里洛尼旧镇为群体关联地，版画场地未明",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "肩带、浅织物及束绳",
+  "short": "Raimbach 版画中的帕金森的细斜肩带通向胯侧浅色袋；宽短裤的下口有束系，脚未着鞋。",
+  "background": "版画题注将帕金森记为特里洛尼旧镇马龙人的首领之一，旧镇所在今属圣詹姆斯教区。",
+  "caveat": "图像源自殖民时期出版。断代为刊印年份，颜色、具体面料和与画面不同的姿态为演示。",
+  "sources": [
+    [
+      "主要图证 · 历史版画",
+      "https://www.slaveryimages.org/database/image-result.php?objectid=400"
+    ],
+    [
+      "牙买加国家图书馆 · 版画",
+      "https://nljdigital.nlj.gov.jm/items/show/2810"
+    ],
+    [
+      "国家遗产信托 · 旧镇位置",
+      "https://www.jnht.gov.jm/site_flagstaff.php"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "Raimbach 版画中的帕金森的细斜肩带通向胯侧浅色袋；宽短裤的下口有束系，脚未着鞋。 图像源自殖民时期出版。断代为刊印年份，颜色、具体面料和与画面不同的姿态为演示。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "jm-morant-maroon",
+  "title": "莫兰特湾事件档案中的深衣与植物装饰",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣托马斯",
+  "jamaicaPeriod": "废奴过渡及解放后社会",
+  "date": 1865,
+  "yearRange": [
+    1865,
+    1865
+  ],
+  "when": "1865 年",
+  "indexPlace": "牙买加 · 圣托马斯教区 · 历史事件地点，摄影地点未明",
+  "place": "圣托马斯教区 · 历史事件地点，摄影地点未明",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "成衣与叶饰",
+  "short": "群照后排右侧男子穿深色立领长袖扣襟短外衣及松裤，头周和胸前加有叶饰。",
+  "background": "藏档将群像与莫兰特湾事件相联系。地理归类依据事件与人群关联。",
+  "caveat": "服饰所示场合的具体目的、衣色、叶种和摄影地址均未确认。复原只引用服饰。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://commons.wikimedia.org/wiki/File:Colonel_Fyfe_and_Maroons,_Oversize_2009-0016E.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "群照后排右侧男子穿深色立领长袖扣襟短外衣及松裤，头周和胸前加有叶饰。 服饰所示场合的具体目的、衣色、叶种和摄影地址均未确认。复原只引用服饰。"
+  }
+}

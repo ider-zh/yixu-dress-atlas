@@ -1,0 +1,51 @@
+{
+  "id": "jm-bandana-lou",
+  "title": "班达纳舞台服的格纹包头、腰围与叠裙",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 1984,
+  "yearRange": [
+    1962,
+    2006
+  ],
+  "when": "20 世纪中后期演出传统，照片确年未详",
+  "indexPlace": "牙买加 · 牙买加 · 服饰传统所涉地，该图拍摄地未详",
+  "place": "牙买加 · 服饰传统所涉地，该图拍摄地未详",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片及服饰说明"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片及服饰说明",
+  "material": "格纹棉布、浅色裙料与饰件",
+  "short": "Louise Bennett-Coverley 的图像中，格纹头巾绕结，格布腰围覆在浅长裙外，浅裙下方有一道宽褶摆。",
+  "background": "牙买加新闻署将这类舞台服与红黄白班达纳格布联系，也保存了其他时间、地点的同类演出图。",
+  "caveat": "所示红黄白格取自当地描述。同一张照片未标明年份和地点，时间线按演出传统索引。",
+  "sources": [
+    [
+      "主要图证 · 档案照片及服饰说明",
+      "https://nljdigital.nlj.gov.jm/items/show/5809"
+    ],
+    [
+      "牙买加新闻署 · 班达纳布",
+      "https://jis.gov.jm/information/get-the-facts/bandana-miss-lou/"
+    ],
+    [
+      "另一次演出 · 1965 年照片",
+      "https://nljdigital.nlj.gov.jm/items/show/5801"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "Louise Bennett-Coverley 的图像中，格纹头巾绕结，格布腰围覆在浅长裙外，浅裙下方有一道宽褶摆。 所示红黄白格取自当地描述。同一张照片未标明年份和地点，时间线按演出传统索引。"
+  }
+}

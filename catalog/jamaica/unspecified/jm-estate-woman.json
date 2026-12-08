@@ -1,0 +1,43 @@
+{
+  "id": "jm-estate-woman",
+  "title": "甘蔗庄园档案女子的短立领与细点长裙",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1907,
+  "yearRange": [
+    1907,
+    1907
+  ],
+  "when": "1907 年印本",
+  "indexPlace": "牙买加 · 牙买加 · 庄园名称未详",
+  "place": "牙买加 · 庄园名称未详",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅衣料及细点裙料",
+  "short": "右端女子穿短立领长袖浅衫，肩胸片附近有抽褶，长裙浅底有细点；浅帽缘较暗。",
+  "background": "档案印本记录甘蔗种植园家庭生活的某些服饰。照片里的各人物衣形不尽相同。",
+  "caveat": "不能仅由图确定穿者族裔或职务，印本年份不一定是摄影日期。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://old-digitalcollections.nypl.org/items/510d47dd-e198-a3d9-e040-e00a18064a99"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "右端女子穿短立领长袖浅衫，肩胸片附近有抽褶，长裙浅底有细点；浅帽缘较暗。 不能仅由图确定穿者族裔或职务，印本年份不一定是摄影日期。"
+  }
+}

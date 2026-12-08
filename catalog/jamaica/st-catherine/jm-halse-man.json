@@ -1,0 +1,43 @@
+{
+  "id": "jm-halse-man",
+  "title": "哈尔斯庄园版画男子的高帽与白色长罩衫",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣凯瑟琳与克拉伦登",
+  "jamaicaPeriod": "英国殖民前期与奴隶制",
+  "date": 1825,
+  "yearRange": [
+    1825,
+    1825
+  ],
+  "when": "1825 年",
+  "indexPlace": "牙买加 · 克拉伦登 · 哈尔斯庄园，图绘场景",
+  "place": "克拉伦登 · 哈尔斯庄园，图绘场景",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "着色历史版画"
+  ],
+  "evidence": true,
+  "evidenceType": "着色历史版画",
+  "material": "浅色罩衫、长裤与深色帽料",
+  "short": "中央偏右男子戴窄檐高筒深帽，浅色长袖罩衫无明显翻领，前中开口，下着浅色及踝上长裤。",
+  "background": "这一版画同时表现同一地点的多种上衣、头饰和下装。",
+  "caveat": "深色脚部状态无法辨认鞋型，衣物后身和部分质地为演示。",
+  "sources": [
+    [
+      "主要图证 · 着色历史版画",
+      "https://www.slaveryimages.org/database/image-result.php?objectid=345"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "中央偏右男子戴窄檐高筒深帽，浅色长袖罩衫无明显翻领，前中开口，下着浅色及踝上长裤。 深色脚部状态无法辨认鞋型，衣物后身和部分质地为演示。"
+  }
+}

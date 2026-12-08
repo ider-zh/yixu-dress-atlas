@@ -1,0 +1,43 @@
+{
+  "id": "jm-indo-woman",
+  "title": "印度裔女子档案中的浅围布与头巾",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "1899 年",
+  "indexPlace": "牙买加 · 牙买加 · 档案未标注地点",
+  "place": "牙买加 · 档案未标注地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅纤维布、头巾及珠镯",
+  "short": "同一立体照片右侧女子穿过肘浅衫，浅下围叠折成不等长布端，包头处有浅巾，戴手镯和珠串。",
+  "background": "男女穿着可在同场影像中比较袖长、裹布和佩饰。",
+  "caveat": "原图为黑白，下装层数、具体布色和珠饰材料未明。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://old-digitalcollections.nypl.org/items/5e66b3e9-25e5-d471-e040-e00a180654d7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "同一立体照片右侧女子穿过肘浅衫，浅下围叠折成不等长布端，包头处有浅巾，戴手镯和珠串。 原图为黑白，下装层数、具体布色和珠饰材料未明。"
+  }
+}

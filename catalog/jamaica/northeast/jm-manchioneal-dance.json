@@ -1,0 +1,43 @@
+{
+  "id": "jm-manchioneal-dance",
+  "title": "曼奇奥尼尔舞者的丁香上衣与花纹层裙",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "波特兰与圣玛丽",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 8 月",
+  "indexPlace": "牙买加 · 波特兰教区 · 团体所在地，演出拍摄于金斯敦",
+  "place": "波特兰教区 · 团体所在地，演出拍摄于金斯敦",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代机构照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代机构照片",
+  "material": "印花裙布、浅色包边",
+  "short": "靠右舞者穿丁香色短袖衫，黄底印花裙逐层加宽，每层有浅边，配白短袜与深鞋。",
+  "background": "牙买加新闻署记录曼奇奥尼尔文化团体赴金斯敦演出，保留团体所在地与摄影地两项信息。",
+  "caveat": "复原采用独立脸部与姿态。领结、饰缘精确形状和鞋材待证。",
+  "sources": [
+    [
+      "主要图证 · 当代机构照片",
+      "https://jis.gov.jm/augus-mawnin-market-kicks-off-week-long-emancipation-and-independence-celebrations/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "靠右舞者穿丁香色短袖衫，黄底印花裙逐层加宽，每层有浅边，配白短袜与深鞋。 复原采用独立脸部与姿态。领结、饰缘精确形状和鞋材待证。"
+  }
+}
