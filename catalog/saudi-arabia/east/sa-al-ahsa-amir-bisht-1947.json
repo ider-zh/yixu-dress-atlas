@@ -1,0 +1,43 @@
+{
+  "id": "sa-al-ahsa-amir-bisht-1947",
+  "title": "哈萨绿洲长袍宽缘与垂面纹饰",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "哈萨绿洲与海湾东部",
+  "saudiPeriod": "王国建立与社会转型",
+  "date": 1947,
+  "yearRange": [
+    1947,
+    1947
+  ],
+  "when": "1947 年 6 月",
+  "indexPlace": "沙特阿拉伯 · 东部省 · 哈萨绿洲，档案摄地",
+  "place": "东部省 · 哈萨绿洲，档案摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "长外披与浅内袍，布料本色及纤维未详",
+  "short": "深色外披肩胸两侧有较宽的浅灰编饰边带斜收成 V 字形，正面下段另有成对浅灰纹片。浅色头巾以深色头箍固定。",
+  "background": "路易维尔大学所藏 1947 年哈萨肖像，题注将原照人物识别为宰赫兰的埃米尔阿卜杜勒·穆赫辛·伊本·吉卢维。同年同地档案还保留了装饰较素的比什特礼服，有助分辨两件外披的边饰。",
+  "caveat": "原照为黑白坐姿；以灰阶展示宽饰边。配鞋、背身、织线是否为金属线与下摆自然站立时的衣长均未由照片证实。",
+  "sources": [
+    [
+      "路易维尔大学档案 · ULPA SONJ_57814",
+      "https://digital.library.louisville.edu/concern/images/ulpa_sonj_57814"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保留外披宽边的 V 形、后段垂纹、浅内袍和头巾，改为匿名站姿。"
+  }
+}

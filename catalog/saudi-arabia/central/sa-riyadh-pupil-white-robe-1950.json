@@ -1,0 +1,44 @@
+{
+  "id": "sa-riyadh-pupil-white-robe-1950",
+  "title": "利雅得早期课堂上的浅袍与搭头巾",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "内志与中部",
+  "saudiPeriod": "王国建立与社会转型",
+  "date": 1950,
+  "yearRange": [
+    1950,
+    1950
+  ],
+  "when": "1950 年",
+  "indexPlace": "沙特阿拉伯 · 利雅得 · 档案照片摄地",
+  "place": "利雅得 · 档案照片摄地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白图像所见的浅色织物与深色头箍",
+  "short": "前排右侧学生着浅色直身长袍，长袖遮住大部分手臂。浅色头巾被深色窄箍压住，在耳后与颈侧垂落。",
+  "background": "利雅得皇家委员会刊物《Tatweer》将照片标为 1950 年（伊斯兰历 1369 年），记录当地早期正规学校的课室。",
+  "caveat": "原照中坐姿遮去不少下半身，复原以另外的行姿演示，保留灰阶。内层、纤维和头箍的背面结法未详。",
+  "sources": [
+    [
+      "利雅得皇家委员会 · Tatweer 第 76 期，第 2 页《利雅得记忆》",
+      "https://www.rcrc.gov.sa/wp-content/uploads/2023/06/Tatweer_76.pdf#page=2"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "由匿名学生站立演示浅色宽袖袍和以深色窄箍固定的浅巾。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "sa-madinah-gold-crown-founding-day-2022",
+  "title": "建国日影像中的麦地那式金色高冠与红纱",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "汉志与红海沿岸",
+  "saudiPeriod": "石油繁荣以来",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年",
+  "indexPlace": "沙特阿拉伯 · 麦地那 · 报道所称式样来源，摄地未载",
+  "place": "麦地那 · 报道所称式样来源，摄地未载",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "近现代摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "近现代摄影",
+  "material": "带刺绣红纱、金色珠饰与垂链；成分未载",
+  "short": "高冠由多层密集金色珠饰构成，额前悬弧形浅珠环，两侧有垂至胸前的长串饰。红纱和衣身上的金色植物纹彼此呼应。",
+  "background": "《阿拉伯新闻》报道 2022 年沙特建国日时刊出这身服装，将红衣、金色高冠与刺绣透明红纱归为麦地那式穿搭。",
+  "caveat": "本条索引当代活动影像的记录日期。原始服饰式样的确切年代、完整下装、首饰材料及实际拍摄地点均未由图文证实。",
+  "sources": [
+    [
+      "《阿拉伯新闻》 · 2022 年沙特建国日各地服饰报道",
+      "https://www.arabnews.com/fashion/saudis-proudly-showoff-their-regional-attires-on-founding-day-2030446"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名成人替代原报道人物，以不同环境演示红纱、高冠、额缘浅珠环及长垂饰。"
+  }
+}

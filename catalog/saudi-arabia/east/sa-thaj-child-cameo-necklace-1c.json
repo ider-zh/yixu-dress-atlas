@@ -1,0 +1,48 @@
+{
+  "id": "sa-thaj-child-cameo-necklace-1c",
+  "title": "塔季出土的儿童金链与人面圆坠",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "哈萨绿洲与海湾东部",
+  "saudiPeriod": "古代绿洲、商路与区域诸国",
+  "date": 50,
+  "yearRange": [
+    1,
+    100
+  ],
+  "when": "公元 1 世纪（展览断代）",
+  "indexPlace": "沙特阿拉伯 · 东部省 · 塔季泰勒扎耶尔遗址，出土地",
+  "place": "东部省 · 塔季泰勒扎耶尔遗址，出土地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "金、珍珠、绿松石与红宝石",
+  "short": "细金链下悬大圆坠，圆坠正中是深色立体人面。四侧镶有绿色片，其间隔有圆形浅色嵌粒，链与圆盘交接处可见深红饰点。",
+  "background": "沙特国家博物馆藏品 2059。该件为塔季约六岁女孩墓所出的随葬首饰，Ithra 以公元 1 世纪标注藏品。该墓未能确认女孩的身份，也无法据此确认首饰在日常生活中的使用。",
+  "caveat": "只演示金链和圆坠的比例及可见构造。佩戴高度、配袍与束发为推定；复原使用匿名孩童，无墓葬、面具或其他仪式用品。",
+  "sources": [
+    [
+      "沙特国家博物馆导览 · 塔季金饰图版，印刷第 95 页",
+      "https://www.islamkalvi.com/wp-content/uploads/2017/03/Museimguide.pdf#page=48"
+    ],
+    [
+      "Ithra · 塔季人面圆坠藏品 2059 与考古背景",
+      "https://ithraeyat.ithra.com/editions/gold/a-mask-of-mystery"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以素色密织长衣衬一副细金链和五厘米圆坠，强调深色人面、四向绿色嵌片、浅色圆粒。"
+  }
+}

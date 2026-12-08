@@ -1,0 +1,48 @@
+{
+  "id": "sa-eastern-child-bukhnuq-2022",
+  "title": "东部省女童金缘布赫努格头罩",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "哈萨绿洲与海湾东部",
+  "saudiPeriod": "石油繁荣以来",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年刊载，源照拍摄年未详",
+  "indexPlace": "沙特阿拉伯 · 东部省 · 服饰指南的归类地区；具体摄地未详",
+  "place": "东部省 · 服饰指南的归类地区；具体摄地未详",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "服饰研究图版"
+  ],
+  "evidence": true,
+  "evidenceType": "服饰研究图版",
+  "material": "指南记黑色丝薄纱、金色扎里绣线",
+  "short": "从额头至脸颊两侧可见数道密集金色绣带，覆头的深色薄巾向肩胸垂下，前额另有小金色坠饰。",
+  "background": "指南将布赫努格／穆赫努格（bukhnuq／mukhnuq）列为东部地区女童及少女服饰，并以一位女童的近照说明。薄纱在脸周开口，胸、肩与背部分别覆有衣片。",
+  "caveat": "入库日期为图版发行年。原图只清楚显示头像和肩上局部；搭配的深色长袖内袍、后背衣长和坠饰细型为演示。",
+  "sources": [
+    [
+      "沙特时尚委员会 · 东部省女童头罩图版，第 35 页",
+      "https://www.saudibureau.org/files/SAUDI-TRADITIONAL-FASHION.pdf#page=35"
+    ],
+    [
+      "沙特时尚委员会 · 头罩结构说明，第 34 页",
+      "https://www.saudibureau.org/files/SAUDI-TRADITIONAL-FASHION.pdf#page=34"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名女童穿金线密缘的黑色头罩，金边围合脸缘，淡化其余配衣。"
+  }
+}

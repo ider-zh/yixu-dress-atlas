@@ -1,0 +1,48 @@
+{
+  "id": "sa-eastern-elder-wrapped-ghutra-2022",
+  "title": "东部省长者的白色叠缠古特拉",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "哈萨绿洲与海湾东部",
+  "saudiPeriod": "石油繁荣以来",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年刊载，源照拍摄年未详",
+  "indexPlace": "沙特阿拉伯 · 东部省 · 服饰指南的归类地区；具体摄地未详",
+  "place": "东部省 · 服饰指南的归类地区；具体摄地未详",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "服饰研究图版"
+  ],
+  "evidence": true,
+  "evidenceType": "服饰研究图版",
+  "material": "指南记白及有色织物实例；照片中白织物纤维未确认",
+  "short": "白布叠缠头部，形成清楚的多层横向折线。白色巾尾沿脸侧通过下巴，再落在另一侧肩胸。",
+  "background": "沙特时尚委员会指南收录了东部省头巾的不同包法与面料，图版提供一位长者戴白巾穿白衣的可见示例。条目标注图版发行时间。",
+  "caveat": "指南讨论早期传统，但图中人物的拍摄年与地点未标明，不能给这身衣物断为 18 世纪。复原的衣领、肩部折叠方式和隐蔽叠层为演示。",
+  "sources": [
+    [
+      "沙特时尚委员会 · 东部省服饰图版，第 30 页",
+      "https://www.saudibureau.org/files/SAUDI-TRADITIONAL-FASHION.pdf#page=30"
+    ],
+    [
+      "沙特百科 · 东部省服饰",
+      "https://saudipedia.com/en/list-of-traditional-attire-of-the-eastern-province"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "长者使用头顶多重白布横折、脸侧下垂并绕颈搭肩的宽白巾，保留素色浅内袍。"
+  }
+}

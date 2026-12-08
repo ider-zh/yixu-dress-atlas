@@ -1,0 +1,47 @@
+{
+  "id": "sa-mecca-pilgrims-1568-engraving",
+  "title": "《自麦加返程的朝觐者》版画中的赭色外衣",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "汉志与红海沿岸",
+  "saudiPeriod": "奥斯曼汉志与地方政权",
+  "date": 1568,
+  "yearRange": [
+    1568,
+    1568
+  ],
+  "when": "画题指 1568 年，所用图版为后刻",
+  "indexPlace": "沙特阿拉伯 · 麦加·图题所指朝觐地",
+  "place": "麦加·图题所指朝觐地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰版画",
+  "material": "图示赭、绿与低饱和蓝色衣层",
+  "short": "前景人物罩宽松赭色外衣，下露绿色衣料和窄红部件，头部有蓝绿色裹覆。",
+  "background": "纽约公共图书馆藏欧洲服饰版画以自麦加返程的两名朝觐者为题，归入以尼古拉·德·尼科莱服饰图为源的图像传统。",
+  "caveat": "年代按照画题登记，穿着者是否出自汉志、衣料是否按实地原色表现均未证实，袍缘质感为演示。复原只取左侧人物，省略画中持物。",
+  "sources": [
+    [
+      "纽约公共图书馆数字图录 · 《自麦加返程的朝觐者》",
+      "https://digitalcollections.nypl.org/items/510d47e4-3c6c-a3d9-e040-e00a18064a99"
+    ],
+    [
+      "维基共享资源 · 同一馆藏高清图",
+      "https://commons.wikimedia.org/wiki/File:Habit_of_Moorish_pilgrims_returning_from_Mecca_in_1568._Pelerins_Maures_revenant_del_Mecque_(NYPL_b14140320-1638079).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "独立演示左侧朝觐者的宽赭色外衣、偏绿下层和小面积对比色，改变人物与场景。"
+  }
+}

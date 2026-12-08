@@ -1,0 +1,48 @@
+{
+  "id": "sa-asir-velvet-panel-thobe-2024",
+  "title": "阿西尔黑丝绒长袍的黄蓝几何绣片",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "阿西尔、吉赞与奈季兰",
+  "saudiPeriod": "石油繁荣以来",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年数字档案公布，实物制作年代未载",
+  "indexPlace": "沙特阿拉伯 · 阿西尔 · 收藏方标注的服饰地区",
+  "place": "阿西尔 · 收藏方标注的服饰地区",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "收藏机构成衣图像"
+  ],
+  "evidence": true,
+  "evidenceType": "收藏机构成衣图像",
+  "material": "丝绒与彩色刺绣；头巾纤维未详",
+  "short": "黑色丝绒袍胸腰处的黄蓝几何饰片自领前向下延伸，膝下两侧有宽黄饰条。袍袖下部有成组横线，档案图中的黑头巾一边缀有彩色小饰片。",
+  "background": "曼苏贾特基金会认为这件袍的饰片使人联想到阿西尔传统民居的室内彩绘。Saudipedia 的地方工艺资料记载，阿西尔黑绒绣袍可见于年轻或年长女性的节庆穿着。",
+  "caveat": "编年以该件公开数字档案所载发布日期为据。实物制作年代、具体穿着者未载。本次另用年长模特演示同类用法，背部与鞋履为演示。",
+  "sources": [
+    [
+      "曼苏贾特基金会 · 阿西尔丝绒长袍藏品图",
+      "https://www.mansoojat.org/articles/asir-velvet-thobe/"
+    ],
+    [
+      "Saudipedia · 阿西尔手工艺与节庆服饰",
+      "https://saudipedia.com/en/handicrafts-in-aseer-region"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_central",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "年长匿名模特演示黑丝绒、黄蓝竖向胸腹绣片、宽黄侧饰和黑头巾挂饰。"
+  }
+}

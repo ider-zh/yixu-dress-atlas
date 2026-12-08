@@ -1,0 +1,43 @@
+{
+  "id": "sa-eastern-bridal-daffah-2022",
+  "title": "东部省婚礼黑披衣的金色滚边和垂穗",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "哈萨绿洲与海湾东部",
+  "saudiPeriod": "石油繁荣以来",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年刊载，原件制作日期未详",
+  "indexPlace": "沙特阿拉伯 · 东部省 · 服饰指南的归类地区；具体产地未详",
+  "place": "东部省 · 服饰指南的归类地区；具体产地未详",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "服饰研究实物图版"
+  ],
+  "evidence": true,
+  "evidenceType": "服饰研究实物图版",
+  "material": "外披织物、金色扎里与编饰",
+  "short": "黑色外披前部开口较宽，富金色的边织带从肩侧斜入并在胸前相接，两侧有金色圆片，中央垂下两束金色长穗。",
+  "background": "沙特时尚委员会将东部的女性外披称为 daffah，介绍其手部开口、早期羊毛料及后来的丝料，并提及婚礼形式。条目取自该页所列黑底金缘实物。",
+  "caveat": "用图版日期索引，图版原件精确年代和具体纤维未给出。头部支撑方式、内搭与原偏垂衣片的铺展程度为演示。",
+  "sources": [
+    [
+      "沙特时尚委员会 · 东部省女式披衣图版，第 34 页",
+      "https://www.saudibureau.org/files/SAUDI-TRADITIONAL-FASHION.pdf#page=34"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "还原黑色无突出袖形的披衣，保留肩胸金缘、胸前圆片、居中两束金穗。"
+  }
+}

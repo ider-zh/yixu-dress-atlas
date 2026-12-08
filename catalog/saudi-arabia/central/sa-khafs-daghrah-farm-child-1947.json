@@ -1,0 +1,43 @@
+{
+  "id": "sa-khafs-daghrah-farm-child-1947",
+  "title": "内志农家儿童的浅色搭头巾",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "内志与中部",
+  "saudiPeriod": "王国建立与社会转型",
+  "date": 1947,
+  "yearRange": [
+    1947,
+    1947
+  ],
+  "when": "1947 年 8 月",
+  "indexPlace": "沙特阿拉伯 · Khafs Daghrah 农场 · 档案摄地",
+  "place": "Khafs Daghrah 农场 · 档案摄地",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白图像所见的浅色长衣与披头织物",
+  "short": "照片左侧较高的孩子身穿宽松浅色长衣。大幅浅色布盖过头顶并沿两侧低垂，长袖垂至手腕附近。",
+  "background": "路易斯维尔大学档案将这帧照片归入科尔西尼同一次农业摄影工作，注明人物为同一农家的孩子。资料以衣着形制索引。",
+  "caveat": "本条依据左侧人物剪影和灰阶，档案虽列有 Boys 主题，没有逐个确定人物。头巾收边、纤维和背面结构属推定。",
+  "sources": [
+    [
+      "路易斯维尔大学摄影档案 · Khafs Daghrah 农家儿童，ULPA SONJ_58904",
+      "https://digital.library.louisville.edu/concern/images/ulpa_sonj_58904?locale=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "另一名匿名儿童演示宽松浅色长袍和从头顶两侧垂落的披头巾，用灰阶处理。"
+  }
+}

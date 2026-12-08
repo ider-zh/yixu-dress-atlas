@@ -1,0 +1,47 @@
+{
+  "id": "sa-najd-pink-metal-thread-thawb",
+  "title": "内志玫红金属线绣宽袖礼袍",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "内志与中部",
+  "saudiPeriod": "王国建立与社会转型",
+  "date": 1947,
+  "yearRange": [
+    1942,
+    1952
+  ],
+  "when": "20 世纪 40–50 年代，展品赠予区间",
+  "indexPlace": "沙特阿拉伯 · 内志地区 · 馆方所述服饰归属地",
+  "place": "内志地区 · 馆方所述服饰归属地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "馆方注明金属包芯线；艳玫红色衣面",
+  "short": "正面开口两侧密绣宽幅浅金色花纹。近襟一圈为细密反复单元，疏密不同的单株花枝散列在玫红衣面。展柜左侧同一件袍可见宽阔的袖身轮廓。",
+  "background": "维多利亚与阿尔伯特博物馆《金线》展中收录的内志外袍。展方将这组服饰与阿卜杜勒阿齐兹国王在 1942 年、1952 年的赠礼联系，款式可用于婚礼和节庆等场合。",
+  "caveat": "日期为展方记载的同组赠礼范围，单件制作年未详。宽袖演示、同色头披、内衫、鞋履和人物为推定。复原取展柜左侧玫红衣及馆方衣襟特写。",
+  "sources": [
+    [
+      "维多利亚与阿尔伯特博物馆 · 金线展及玫红外袍正面图",
+      "https://www.vam.ac.uk/event/51BvLy3MQ2J/golden-threads-dress-from-saudi-arabia-2026-2027"
+    ],
+    [
+      "Community Jameel · 展柜图中的三件内志礼袍",
+      "https://www.communityjameel.org/news/bc4c2294-9a44-4f53-aff8-80adb8fe4340"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以正面图和展柜左侧同衣复原玫红色、宽袍袖、密集金绣襟及散列花枝。"
+  }
+}

@@ -2992,3 +2992,36 @@ test("Russia combines region, period and age with a reviewed detail link", () =>
   assert.equal(result.node("#russia-region-filter").hidden, true);
   assert.equal(result.writtenUrl().searchParams.has("russiaRegion"), false);
 });
+
+test("Saudi Arabia retains eight historical periods before records are loaded", () => {
+  const atlas = load("?view=time&country=沙特阿拉伯",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "沙特阿拉伯"))');
+  assert.equal(atlas.node("#heading").textContent, "沙特阿拉伯服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 8);
+  assert.equal(atlas.node("#saudi-region-filter").hidden, true);
+});
+
+test("Saudi Arabia combines region, period and age with a reviewed detail link", () => {
+  const atlas = load("?view=time&country=沙特阿拉伯");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.saudiRegion)).size, 5);
+  assert(atlas.node("#period-rail").children.slice(1).every(stage => !stage.disabled));
+  assert(records.every(item => item.imageReview?.status === "verified"));
+
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const params = new URLSearchParams({ view: "time", country: "沙特阿拉伯",
+    saudiRegion: "汉志与红海沿岸", period: "十九世纪与地方政权更迭", who: "儿童" });
+  const result = load("?" + params + "#sa-hijaz-infant-cloth-1880s");
+  assert.equal(result.node("#detail").open, true);
+  assert.equal(result.node("#saudi-region").value, "汉志与红海沿岸");
+  const filtered = result.evaluate("getItems()");
+  assert(filtered.some(item => item.id === "sa-hijaz-infant-cloth-1880s"));
+  assert(filtered.every(item => item.saudiRegion === "汉志与红海沿岸"
+    && item.saudiPeriod === "十九世纪与地方政权更迭" && item.group.includes("儿童")));
+  result.evaluate('setCountry("俄罗斯")');
+  assert.equal(result.node("#saudi-region-filter").hidden, true);
+  assert.equal(result.writtenUrl().searchParams.has("saudiRegion"), false);
+});

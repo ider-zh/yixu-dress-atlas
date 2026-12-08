@@ -1,0 +1,47 @@
+{
+  "id": "sa-mecca-scribe-robe-1880s",
+  "title": "麦加书记的素面深色外袍与浅头巾",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "汉志与红海沿岸",
+  "saudiPeriod": "十九世纪与地方政权更迭",
+  "date": 1886,
+  "yearRange": [
+    1885,
+    1887
+  ],
+  "when": "约 1885–1887 年",
+  "indexPlace": "沙特阿拉伯 · 麦加 · 图集所列拍摄地",
+  "place": "麦加 · 图集所列拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "原照可辨深色外袍和浅色缠头织物",
+  "short": "浅色松紧适中的缠头巾裹近头部。长外袍为深色素面，在腰际收束，长袖在腕口收拢。",
+  "background": "原证据为《麦加图集》第十三版面右下方的书记肖像，刊于 1888 年。档案说明原坐姿以纸张与笔墨表明职务。",
+  "caveat": "站姿为重新演示，衣色依原照明暗近似。档案指出原底片足部显影过曝并经描修，鞋型与真实面料仍不详。",
+  "sources": [
+    [
+      "大英图书馆／卡塔尔数字图书馆 · 麦加大谢里夫书记肖像",
+      "https://www.qdl.qa/en/archive/81055/vdc_100023619120.0x00001c"
+    ],
+    [
+      "卡塔尔国家图书馆 · 《麦加图集》第十三版面",
+      "https://ediscovery.qnl.qa/islandora/object/QNL%3A00056419"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "强调浅缠头、腰部束合和长袍留白，不重现坐姿或书写动作。"
+  }
+}

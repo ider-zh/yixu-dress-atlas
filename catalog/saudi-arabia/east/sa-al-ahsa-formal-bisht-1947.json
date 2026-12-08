@@ -1,0 +1,47 @@
+{
+  "id": "sa-al-ahsa-formal-bisht-1947",
+  "title": "哈萨绿洲男子素缘比什特礼装",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "哈萨绿洲与海湾东部",
+  "saudiPeriod": "王国建立与社会转型",
+  "date": 1947,
+  "yearRange": [
+    1947,
+    1947
+  ],
+  "when": "1947 年 5 月",
+  "indexPlace": "沙特阿拉伯 · 东部省 · 哈萨绿洲，档案摄地",
+  "place": "东部省 · 哈萨绿洲，档案摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "外披、头布、长袍和凉鞋；纤维未详",
+  "short": "深色开襟罩袍沿内缘有较浅窄边，露出素浅色的直身长袍。头布自然垂落在两边，足着系带薄底凉鞋。",
+  "background": "哈罗德·科西尼拍摄的肖像为路易维尔大学收藏（ULPA SONJ_48689）。档案将这一身列为阿卜杜拉·拉苏尔的礼装，辨认出比什特（bisht）、底袍和凉鞋。",
+  "caveat": "原照为黑白，光线、人物、姿态和鞋带缠缚方式另作。档案列有看不见的内衣，本条只重建可见外层。",
+  "sources": [
+    [
+      "路易维尔大学档案 · ULPA SONJ_48689",
+      "https://digital.library.louisville.edu/concern/images/ulpa_sonj_48689"
+    ],
+    [
+      "沙特百科 · 哈萨比什特",
+      "https://saudipedia.com/en/hasawi-bisht"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "一组重叠的深开襟外披、素色长衫、浅垂头布与薄底凉鞋保持原照明暗。"
+  }
+}

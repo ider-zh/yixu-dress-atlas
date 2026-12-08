@@ -1,0 +1,47 @@
+{
+  "id": "sa-hail-stables-enveloping-cloak-1879",
+  "title": "哈伊勒马厩版画中的宽摆包裹式披衣",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "北部与西北绿洲",
+  "saudiPeriod": "十九世纪与地方政权更迭",
+  "date": 1878,
+  "yearRange": [
+    1878,
+    1879
+  ],
+  "when": "1878–1879 年冬季旅行所见，1881 年刊行",
+  "indexPlace": "沙特阿拉伯 · 哈伊勒 · 版画题名所示地点",
+  "place": "哈伊勒 · 版画题名所示地点",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "单色版画可见织物、头巾与披衣轮廓",
+  "short": "图中央最靠近画面且背朝读者的高个子披覆一片宽大衣料，从肩头拢住两臂并垂近脚踝。衣料的明暗层次与头巾表面的浅条同见于版画。",
+  "background": "安妮·布伦特的《内志巡游》根据作者旅行中的绘画发表图版。此页题为《哈伊勒伊本·拉希德马厩》，对应 1878–1879 年冬阿拉伯半岛北部巡游。图版标在第一卷第 250 页对页。",
+  "caveat": "仅以指定人物的背面轮廓为依据。颜色、纤维、前襟结构、身份与年龄均无可靠细节，复原保留灰阶并用匿名成人演示。",
+  "sources": [
+    [
+      "《内志巡游》1881 年第一卷数字本 · 哈伊勒马厩图版",
+      "https://museumoftravel.org/images/library/blunt-1881.pdf#page=304"
+    ],
+    [
+      "美国国会图书馆 · 旅程年代及英文版出版说明",
+      "https://www.loc.gov/item/04012428/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "按版画中央近景人物演示宽披衣的背肩轮廓、拢衣姿态和头巾亮线。"
+  }
+}
