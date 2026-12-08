@@ -44,10 +44,10 @@
   "referenceKind": "证据参考图",
   "caption": "Marcin Czermiński 著作图版 · 公共领域 · 缩放、转码",
   "imageReview": {
-    "status": "pending-review",
+    "status": "needs-regeneration",
     "generatedAt": "2026-12-08",
     "method": "独立生成写实摄影式 AI 试穿示意，虚构模特，不复刻史料人物、姿势或构图。",
     "promptSummary": "垂肩覆头布、浅色踝长衣、深色长围片和叠腰布",
-    "reason": "复原图初筛通过；等待独立对照复核。"
+    "reason": "2026-12-08 独立复核：独立试穿稿把围片拉长，纵向纹理和腰前结构与图版不符。原始史料和未通过稿保留，暂停试穿展示。"
   }
 }

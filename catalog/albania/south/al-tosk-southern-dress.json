@@ -45,10 +45,11 @@
   "referenceKind": "证据参考图",
   "caption": "M. Edith Durham · 公共领域 · 缩放、转码",
   "imageReview": {
-    "status": "pending-review",
+    "status": "verified",
     "generatedAt": "2026-12-08",
     "method": "独立生成写实摄影式 AI 试穿示意，虚构模特，不复刻史料人物、姿势或构图。",
     "promptSummary": "成年男子浅色密褶裙、窄小腿衣、宽腰带和深色短背心",
-    "reason": "复原图初筛通过；等待独立对照复核。"
+    "reason": "仅作主体轮廓示意核准；不宣称配件、交叉带、纹样、配色或面料的准确复原。",
+    "reviewer": "2026-12-08 独立图源对照复核"
   }
 }
