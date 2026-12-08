@@ -2152,7 +2152,8 @@ test("Estonia shows seven stages and combines island and children filters with d
   assert.equal(stages.length, 7);
   assert(stages.every(stage => !stage.disabled));
   const items = atlas.evaluate("getItems()");
-  assert.equal(new Set(items.map(item => item.estoniaRegion)).size, 7);
+  assert.equal(new Set(items.map(item => item.estoniaRegion)).size, 6);
+  assert(!items.some(item => item.estoniaRegion === "南部与塔尔图"));
   for (const role of ["男性", "女性", "儿童", "年长者"]) {
     assert(items.some(item => item.group.includes(role)), role);
   }
@@ -2173,7 +2174,7 @@ test("Lithuania exposes all seven stages and combines its regional and children 
   assert.equal(atlas.node("#heading").textContent, "立陶宛服饰时间线");
   const stages = atlas.node("#period-rail").children.slice(1);
   assert.equal(stages.length, 7);
-  assert(stages.every(stage => !stage.disabled));
+  assert.deepEqual(stages.filter(stage => stage.disabled).map(stage => stage.dataset.period).sort(), ["史前聚落与波罗的海诸社群"]);
   const items = atlas.evaluate("getItems()");
   assert.equal(new Set(items.map(item => item.lithuaniaRegion)).size, 7);
   for (const role of ["男性", "女性", "儿童", "年长者"]) {
@@ -2270,7 +2271,7 @@ test("Bangladesh exposes seven periods and supports regional and age filters", (
   assert.equal(atlas.node("#heading").textContent, "孟加拉国服饰时间线");
   const stages = atlas.node("#period-rail").children.slice(1);
   assert.equal(stages.length, 7);
-  assert(stages.every(stage => !stage.disabled));
+  assert.deepEqual(stages.filter(stage => stage.disabled).map(stage => stage.dataset.period).sort(), ["早期聚落与古代孟加拉", "莫卧儿与纳瓦布时期"]);
   const items = atlas.evaluate("getItems()");
   assert.equal(new Set(items.map(item => item.bangladeshRegion)).size, 7);
   for (const role of ["男性", "女性", "儿童", "年长者"]) {
@@ -2523,7 +2524,7 @@ test("Bosnia and Herzegovina combines nine periods, regional and age filters, an
   assert.equal(atlas.node("#heading").textContent, "波斯尼亚和黑塞哥维那服饰时间线");
   const stages = atlas.node("#period-rail").children.slice(1);
   assert.equal(stages.length, 9);
-  assert(stages.every(stage => !stage.disabled));
+  assert.deepEqual(stages.filter(stage => stage.disabled).map(stage => stage.dataset.period).sort(), ["波斯尼亚领地与王国"]);
   const records = atlas.evaluate("getItems()");
   assert.equal(new Set(records.map(item => item.bosniaRegion)).size, 9);
   for (const group of ["男性", "女性", "儿童", "青少年", "年长者"]) {
@@ -2764,4 +2765,14 @@ test("Tajikistan combines era, region and age with reviewed catalogue detail lin
   filtered.evaluate('setCountry("土库曼斯坦")');
   assert.equal(filtered.node("#tajikistan-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("tajikistanRegion"), false);
+});
+
+test("Non-wearable archival records are excluded from the try-on site", () => {
+  const {evaluate} = load();
+  for (const id of ["ba-mirko-shroud", "bd-dinajpur-kantaji-panel", "bd-paharpur-dancer", "ee-tartu-buttonhole", "lt-sventoji-amber-button", "mk-neolithic-prilep-whorls", "mk-scupi-child", "mk-trebenishta-gold-mask", "mk-trebenishta-sandal"]) {
+    assert.equal(evaluate("catalog.some(item => item.id === " + JSON.stringify(id) + ")"), false, id);
+    assert.equal(existsSync(new URL("assets/worn/" + id + ".webp", dist)), false, id);
+    assert.equal(existsSync(new URL("assets/research/" + id + ".webp", dist)), false, id);
+    assert.equal(evaluate("regionalComparisons.some(group => group.ids.includes(" + JSON.stringify(id) + "))"), false, id);
+  }
 });

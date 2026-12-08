@@ -26,7 +26,7 @@
   "material": "单色照片所见织物与剪裁",
   "short": "坐姿肖像中浅衣覆盖双臂，下摆在腿前铺开，帽与衣缘有装饰对比。",
   "background": "爱沙尼亚国家博物馆 ERM Fk 2992:91。Hilja Praakli 自制服装，曾在塔林学习刺绣，后在拉克韦雷和佩采里任教。",
-  "caveat": "复原仅取照片可见的衣形。该例用于呈现对塞托服装的再设计，原照片记录的是制作者对服装的改造，面料成分及前后穿着细节未详。",
+  "caveat": "复原仅取照片可见的衣形。该例用于呈现对塞托服装的再设计，原照片记录的是制作者对服装的改造，面料成分及前后穿着细节未详。 新图是 AI 模特试穿示意；颜色、布料以及史料没有显示的细节不作为考证。",
   "sources": [
     [
       "爱沙尼亚博物馆目录 MuIS · ERM Fk 2992:91",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/ee-seto-hilja-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "爱沙尼亚国家博物馆 ERM Fk 2992:91，经 Finno-Ugric Dataspace 发布，CC BY 4.0，等比转为 WebP。"
+  "caption": "爱沙尼亚国家博物馆 ERM Fk 2992:91，经 Finno-Ugric Dataspace 发布，CC BY 4.0，等比转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-08",
+    "method": "OpenAI 图像生成；根据可辨的衣着另作独立真人风格模特试穿，不复制档案人物。",
+    "promptSummary": "塞托再设计的浅色长袖、帽边与衣缘饰边；采用不复刻人物的静坐构图",
+    "reason": "已检查试穿表现为真实人体穿着，具体史料还原待独立复核。"
+  }
 }
