@@ -1,0 +1,44 @@
+{
+  "id": "de-nuremberg-teen-cap",
+  "title": "纽伦堡少年银尖笔像中的软帽与收袖衣",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "巴伐利亚",
+  "germanyPeriod": "中世纪诸邦与城市",
+  "date": 1484,
+  "yearRange": [
+    1484,
+    1484
+  ],
+  "when": "1484 年",
+  "indexPlace": "德国 · 巴伐利亚 · 纽伦堡，人物活动及绘制相关地",
+  "place": "巴伐利亚 · 纽伦堡，人物活动及绘制相关地",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏银尖笔素描"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏银尖笔素描",
+  "material": "素描所示软布帽与长袖衣",
+  "short": "13 岁的丢勒自画像戴软布帽，帽边卷起成窄沿。上衣长袖有褶，腕附近收束。",
+  "background": "阿尔贝蒂娜博物馆记录其年龄和早年纽伦堡生活环境。",
+  "caveat": "主图采用新的匿名人物与姿态。颜色、帽冠高低和未画衣片为示意。",
+  "sources": [
+    [
+      "主要图证 · 馆藏银尖笔素描",
+      "https://sammlungenonline.albertina.at/objects/86745"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "13 岁的丢勒自画像戴软布帽，帽边卷起成窄沿。上衣长袖有褶，腕附近收束。 主图采用新的匿名人物与姿态。颜色、帽冠高低和未画衣片为示意。"
+  }
+}

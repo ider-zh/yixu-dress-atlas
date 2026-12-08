@@ -1,0 +1,43 @@
+{
+  "id": "de-munich-dirndl",
+  "title": "慕尼黑节庆女装的浅蓝格胸衣与粉围裙",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "巴伐利亚",
+  "germanyPeriod": "统一后的德国",
+  "date": 2012,
+  "yearRange": [
+    2012,
+    2012
+  ],
+  "when": "2012 年 10 月 7 日",
+  "indexPlace": "德国 · 巴伐利亚 · 慕尼黑啤酒节，拍摄地",
+  "place": "巴伐利亚 · 慕尼黑啤酒节，拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代照片",
+  "material": "蓝白格织物、白衫与粉围布",
+  "short": "图中左侧年轻女子穿浅蓝细格贴身胸衣，白抽褶短袖从两侧露出，高束的粉围裙系在腰间。",
+  "background": "同图右侧人物另有染色、格距及领巾不同的同类衣装，反映一次节庆中的具体搭配。",
+  "caveat": "原图腰下不完整，复原取上身和围裙腰缘，搭配不推广为当代巴伐利亚通例。",
+  "sources": [
+    [
+      "主要图证 · 当代照片",
+      "https://commons.wikimedia.org/wiki/File:Lederhose_et_Dirndl_(8275719782).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "图中左侧年轻女子穿浅蓝细格贴身胸衣，白抽褶短袖从两侧露出，高束的粉围裙系在腰间。 原图腰下不完整，复原取上身和围裙腰缘，搭配不推广为当代巴伐利亚通例。"
+  }
+}

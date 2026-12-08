@@ -1,0 +1,43 @@
+{
+  "id": "de-berlin-football-red-top",
+  "title": "柏林观赛女装的红抽褶背衣与三色环饰",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "统一后的德国",
+  "date": 2006,
+  "yearRange": [
+    2006,
+    2006
+  ],
+  "when": "2006 年 6 月 30 日",
+  "indexPlace": "德国 · 柏林 · 世界杯球迷大道，摄影地点",
+  "place": "柏林 · 世界杯球迷大道，摄影地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代博物馆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代博物馆档案照片",
+  "material": "红色针织感上衫及彩布环饰",
+  "short": "前排女子的红色无袖上衣抽褶，下层只露出窄浅布肩带，颈边佩深红黄相间布饰。",
+  "background": "同一馆藏照片可比照其他观众的素色 T 恤及球迷围巾。",
+  "caveat": "下装不明。部分褶型和布料成分只可作演示。",
+  "sources": [
+    [
+      "主要图证 · 当代博物馆档案照片",
+      "https://www.hdg.de/lemo/bestand/objekt/foto-fussball-wm-2006.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "前排女子的红色无袖上衣抽褶，下层只露出窄浅布肩带，颈边佩深红黄相间布饰。 下装不明。部分褶型和布料成分只可作演示。"
+  }
+}

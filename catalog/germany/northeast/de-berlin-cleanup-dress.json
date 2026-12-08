@@ -1,0 +1,43 @@
+{
+  "id": "de-berlin-cleanup-dress",
+  "title": "柏林清理工作照片中的格纹短袖裙",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "战后重建与两德",
+  "date": 1946,
+  "yearRange": [
+    1946,
+    1946
+  ],
+  "when": "1946 年 7 月",
+  "indexPlace": "德国 · 柏林 · 猎人街，档案摄影地",
+  "place": "柏林 · 猎人街，档案摄影地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联邦档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联邦档案照片",
+  "material": "格纹衣布及腰接片",
+  "short": "左侧妇女穿格纹短袖及膝衣，翻折领口、腰缝和合体袖形可见。另一女性则穿条纹衣。",
+  "background": "战后柏林猎人街的拆清档案保留下现场日常工作穿着的个例。",
+  "caveat": "黑白色相、接缝细节和鞋履为复原推定。主图使用独立场景。",
+  "sources": [
+    [
+      "主要图证 · 联邦档案照片",
+      "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H29659,_Berlin,_J%C3%A4gerstra%C3%9Fe,_Tr%C3%BCmmerfrauen.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "左侧妇女穿格纹短袖及膝衣，翻折领口、腰缝和合体袖形可见。另一女性则穿条纹衣。 黑白色相、接缝细节和鞋履为复原推定。主图使用独立场景。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "de-hamburg-infant-1732",
+  "title": "汉堡馆藏的金色花纹婴儿洗礼长衣",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "地点未详",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1732,
+  "yearRange": [
+    1732,
+    1732
+  ],
+  "when": "1732 年",
+  "indexPlace": "德国 · 汉堡历史博物馆 · 收藏地点，制作与穿着地未详",
+  "place": "汉堡历史博物馆 · 收藏地点，制作与穿着地未详",
+  "group": [
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "丝、亚麻及细纹饰",
+  "short": "馆藏编号 1949,13a。金色窄长袍有浅色大幅花纹、圆领浅边、折口短袖，近衣摆和袖边可见小型蓝绿枝纹。",
+  "background": "馆方说明这是为洗礼场合保存的衣物，并注明丝、亚麻和年份。",
+  "caveat": "馆藏页面未注明原使用家庭或制作地，汉堡仅为现收藏地。照护者与底层配搭仅为演示。",
+  "sources": [
+    [
+      "主要图证 · 博物馆成衣",
+      "https://www.shmh.de/mit-kindern-durchs-museum-farben-gold-taufkleid/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "馆藏编号 1949,13a。金色窄长袍有浅色大幅花纹、圆领浅边、折口短袖，近衣摆和袖边可见小型蓝绿枝纹。 馆藏页面未注明原使用家庭或制作地，汉堡仅为现收藏地。照护者与底层配搭仅为演示。"
+  }
+}

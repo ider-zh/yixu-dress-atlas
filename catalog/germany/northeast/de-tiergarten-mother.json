@@ -1,0 +1,43 @@
+{
+  "id": "de-tiergarten-mother",
+  "title": "柏林家庭出游画中的浅高帽、深披与白领缘",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1772,
+  "yearRange": [
+    1772,
+    1772
+  ],
+  "when": "1772 年",
+  "indexPlace": "德国 · 柏林 · 蒂尔加滕，图绘场景",
+  "place": "柏林 · 蒂尔加滕，图绘场景",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏绘画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏绘画",
+  "material": "帽布、深色披层与白色领内布",
+  "short": "左侧母亲坐像着偏橄榄深色肩披，领内露白。帽架较高，内缘偏绿，侧面垂浅布。",
+  "background": "家庭出游绘画同时记录母亲与若干孩童穿着。",
+  "caveat": "复原照片取上身。帽架里面的构造和原有织物成分不由画面确定。",
+  "sources": [
+    [
+      "主要图证 · 馆藏绘画",
+      "https://www.berlin.museum/artikel/daniel-chodowiecki"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "左侧母亲坐像着偏橄榄深色肩披，领内露白。帽架较高，内缘偏绿，侧面垂浅布。 复原照片取上身。帽架里面的构造和原有织物成分不由画面确定。"
+  }
+}

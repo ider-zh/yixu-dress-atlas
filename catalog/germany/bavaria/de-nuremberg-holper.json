@@ -1,0 +1,47 @@
+{
+  "id": "de-nuremberg-holper",
+  "title": "纽伦堡女子肖像的白头罩与红上衣",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "巴伐利亚",
+  "germanyPeriod": "中世纪诸邦与城市",
+  "date": 1490,
+  "yearRange": [
+    1490,
+    1490
+  ],
+  "when": "1490 年",
+  "indexPlace": "德国 · 巴伐利亚 · 纽伦堡，作品制作及人物相关地",
+  "place": "巴伐利亚 · 纽伦堡，作品制作及人物相关地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏肖像画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像画",
+  "material": "白头布、红色织物",
+  "short": "Barbara Holper 像中白布在头顶有蓬起，额前绕有平带，长端向肩搭垂。内搭红衣领口近 V 形。",
+  "background": "该绘画记录丢勒母亲在较年轻时期的衣着，可与他 1514 年的炭笔像比较。",
+  "caveat": "颜色参照原画。领部遮挡处、下裙和发髻打结未在图中直接存证。",
+  "sources": [
+    [
+      "主要图证 · 馆藏肖像画",
+      "https://www.nuremberg.museum/projects/show/957-barbara-durer"
+    ],
+    [
+      "纽伦堡日耳曼国家博物馆 · Gm1160 展签",
+      "https://www.gnm.de/fileadmin/redakteure/Ausstellungen/Horizonte/GNM_Expanding_horizons.pdf#page=8"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "Barbara Holper 像中白布在头顶有蓬起，额前绕有平带，长端向肩搭垂。内搭红衣领口近 V 形。 颜色参照原画。领部遮挡处、下裙和发髻打结未在图中直接存证。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "de-cologne-merchant",
+  "title": "科隆酒商肖像的扁帽、红袖与阔毛领",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "北莱茵－威斯特法伦",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1528,
+  "yearRange": [
+    1528,
+    1528
+  ],
+  "when": "1528 年",
+  "indexPlace": "德国 · 北莱茵－威斯特法伦 · 科隆，商人活动及肖像关联地",
+  "place": "北莱茵－威斯特法伦 · 科隆，商人活动及肖像关联地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏肖像画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像画",
+  "material": "深外袍、红衣料及浅褐毛缘",
+  "short": "联画左位男子佩宽扁深帽，露棕红衣身与袖，黑彩外袍由阔浅棕毛领包裹，颈下露一小片白衫。",
+  "background": "Barthel Bruyn 的双联肖像记录科隆商户 Gerhard 和 Anna Pilgrum 夫妇。",
+  "caveat": "毛料种属、遮挡的衣袍下摆以及局部色值不能从画中确定。",
+  "sources": [
+    [
+      "主要图证 · 馆藏肖像画",
+      "https://www.wallraf.museum/en/collections/middle-ages/masterpieces/barthel-bruyn-portrait-diptych-of-gerhard-and-anna-pilgrum/the-hightlight/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "联画左位男子佩宽扁深帽，露棕红衣身与袖，黑彩外袍由阔浅棕毛领包裹，颈下露一小片白衫。 毛料种属、遮挡的衣袍下摆以及局部色值不能从画中确定。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "de-berlin-unification-jacket",
+  "title": "柏林统一庆典街头的宽袖亮面外衣",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "统一后的德国",
+  "date": 1990,
+  "yearRange": [
+    1990,
+    1990
+  ],
+  "when": "1990 年 10 月 3 日",
+  "indexPlace": "德国 · 柏林 · 勃兰登堡门，档案摄影地",
+  "place": "柏林 · 勃兰登堡门，档案摄影地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联邦档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联邦档案照片",
+  "material": "亮面外衣与暗色纽扣状细部",
+  "short": "中央偏左女士穿深亮面宽松户外上衣，领部圆抬、袖窿和袖身有松褶，胸前扣饰较小。",
+  "background": "统一庆典街头照片记录到场市民的便服，服装只按可见个例说明。",
+  "caveat": "衣料反光无法确定是真皮，原色及下衣未确认。",
+  "sources": [
+    [
+      "主要图证 · 联邦档案照片",
+      "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-1003-006,_Berlin,_am_Brandenburger_Tor,_Sekt.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "中央偏左女士穿深亮面宽松户外上衣，领部圆抬、袖窿和袖身有松褶，胸前扣饰较小。 衣料反光无法确定是真皮，原色及下衣未确认。"
+  }
+}

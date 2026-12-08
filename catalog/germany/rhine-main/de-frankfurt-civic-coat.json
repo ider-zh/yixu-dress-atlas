@@ -1,0 +1,44 @@
+{
+  "id": "de-frankfurt-civic-coat",
+  "title": "法兰克福年长市民肖像的双片白领与黑长外衣",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "黑森、莱茵兰－普法尔茨与萨尔",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1668,
+  "yearRange": [
+    1668,
+    1668
+  ],
+  "when": "1668 年",
+  "indexPlace": "德国 · 黑森 · 美因河畔法兰克福，人物及画像关联地",
+  "place": "黑森 · 美因河畔法兰克福，人物及画像关联地",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏肖像画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像画",
+  "material": "黑外衣、白色平垂领布、白腕缘",
+  "short": "深色长袖上装前胸垂两片宽白矩形领布，中央有细带与小白穗，腕口露浅纹边。",
+  "background": "施泰德尔博物馆肖像的画中人为约 68 岁的法兰克福市民 Johann Hector von Holzhausen。",
+  "caveat": "衣料纤维和黑色深浅无法由画作确证，主图取上身衣领及袖口。",
+  "sources": [
+    [
+      "主要图证 · 馆藏肖像画",
+      "https://sammlung.staedelmuseum.de/de/werk/bildnis-des-johann-hector-von-holzhausen"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "深色长袖上装前胸垂两片宽白矩形领布，中央有细带与小白穗，腕口露浅纹边。 衣料纤维和黑色深浅无法由画作确证，主图取上身衣领及袖口。"
+  }
+}

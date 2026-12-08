@@ -1,0 +1,47 @@
+{
+  "id": "de-mainz-layered-mantle",
+  "title": "美因茨墓碑女子的三层衣与成组别针",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "黑森、莱茵兰－普法尔茨与萨尔",
+  "germanyPeriod": "史前聚落与罗马时代",
+  "date": 30,
+  "yearRange": [
+    1,
+    60
+  ],
+  "when": "约公元 1 世纪上半叶",
+  "indexPlace": "德国 · 莱茵兰－普法尔茨 · 美因茨魏瑟瑙，出土地",
+  "place": "莱茵兰－普法尔茨 · 美因茨魏瑟瑙，出土地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土墓碑浮雕"
+  ],
+  "evidence": true,
+  "evidenceType": "出土墓碑浮雕",
+  "material": "石刻所示织物、扣针与圆饰",
+  "short": "图中左位女子衣层相叠，胸肩分布多枚小型固定饰件，中央另外可见圆盘形装饰。",
+  "background": "博物馆把铭文中的梅尼玛识别为墓碑上的女性个体，结合服饰结构阐读其家族形象。",
+  "caveat": "石雕能说明扣针位置与部分衣料褶裥。服色、纤维、完整扣针数和佩挂细节由演示处理。",
+  "sources": [
+    [
+      "主要图证 · 出土墓碑浮雕",
+      "https://guide.landesmuseum-mainz.de/erdgeschoss/steinhalle/der-blussus-stein/"
+    ],
+    [
+      "美因茨州立博物馆 · 服饰读图",
+      "https://www.landesmuseum-mainz.de/fileadmin/Landesmuseum_Mainz/UEber_uns/Verein_der_Freunde/5_2024_07_Blussus_final.pdf#page=3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "图中左位女子衣层相叠，胸肩分布多枚小型固定饰件，中央另外可见圆盘形装饰。 石雕能说明扣针位置与部分衣料褶裥。服色、纤维、完整扣针数和佩挂细节由演示处理。"
+  }
+}

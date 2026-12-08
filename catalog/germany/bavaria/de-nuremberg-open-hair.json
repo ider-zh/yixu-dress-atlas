@@ -1,0 +1,43 @@
+{
+  "id": "de-nuremberg-open-hair",
+  "title": "纽伦堡年轻女子肖像的细发带与深色低领衣",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "巴伐利亚",
+  "germanyPeriod": "中世纪诸邦与城市",
+  "date": 1497,
+  "yearRange": [
+    1497,
+    1497
+  ],
+  "when": "1497 年",
+  "indexPlace": "德国 · 巴伐利亚 · 纽伦堡绘画环境，具体地点未证",
+  "place": "巴伐利亚 · 纽伦堡绘画环境，具体地点未证",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏肖像画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像画",
+  "material": "绘画所示衣料、窄饰边与发带",
+  "short": "深蓝绿色衣领内露白布，窄边偏暖褐。年轻女子的披发有紧密卷曲，由细深蓝色发带束住。",
+  "background": "施泰德尔博物馆所藏丢勒早期女子肖像记录可辨的领口层次和头发处理。",
+  "caveat": "画中缺少下裙全貌。布料和明暗的实物色值未知，主图取上身。",
+  "sources": [
+    [
+      "主要图证 · 馆藏肖像画",
+      "https://sammlung.staedelmuseum.de/de/werk/bildnis-einer-jungen-frau-mit-offenem-haar"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "深蓝绿色衣领内露白布，窄边偏暖褐。年轻女子的披发有紧密卷曲，由细深蓝色发带束住。 画中缺少下裙全貌。布料和明暗的实物色值未知，主图取上身。"
+  }
+}

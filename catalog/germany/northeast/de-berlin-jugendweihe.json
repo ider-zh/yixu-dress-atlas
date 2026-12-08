@@ -1,0 +1,44 @@
+{
+  "id": "de-berlin-jugendweihe",
+  "title": "柏林青年礼展演中的圆浅领短袖裙",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "战后重建与两德",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年 2 月",
+  "indexPlace": "德国 · 柏林 · 青年礼时装展示，照片地点",
+  "place": "柏林 · 青年礼时装展示，照片地点",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联邦档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联邦档案照片",
+  "material": "深色裙布、浅领缘及手套",
+  "short": "画面右位模特着深短袖裙，圆瓣状浅领缘突出，浅长带从胸前垂至近腰，戴浅手套。",
+  "background": "档案记录青年成人礼服的展演，具体是展示中的一款。",
+  "caveat": "档案日期字段的日不一致，按月份索引。色相和裙摆未有完整证据。",
+  "sources": [
+    [
+      "主要图证 · 联邦档案照片",
+      "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-90700-0003,_Berlin,_Modenschau_zur_Jugendweihe.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "画面右位模特着深短袖裙，圆瓣状浅领缘突出，浅长带从胸前垂至近腰，戴浅手套。 档案日期字段的日不一致，按月份索引。色相和裙摆未有完整证据。"
+  }
+}

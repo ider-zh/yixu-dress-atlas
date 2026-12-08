@@ -1,0 +1,43 @@
+{
+  "id": "de-saxon-elector",
+  "title": "萨克森婚礼男子的毛边外袍与红宽袖",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "萨克森、萨克森－安哈尔特与图林根",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1526,
+  "yearRange": [
+    1526,
+    1526
+  ],
+  "when": "1526 年",
+  "indexPlace": "德国 · 萨克森宫廷相关 · 画作具体制作地未明",
+  "place": "萨克森宫廷相关 · 画作具体制作地未明",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏肖像画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像画",
+  "material": "毛边外衣、红色宽袖与白色褶布",
+  "short": "深棕毛边长袍下可见大量红袖面，内层白衫细密纵褶，颈佩宽链，软帽有窄金缘与羽饰。",
+  "background": "与同年婚礼女性肖像成对，便于比较服装层次和佩饰。",
+  "caveat": "衣物纤维、毛皮类别和下身样式未留实物。演示人物与背景重新设置。",
+  "sources": [
+    [
+      "主要图证 · 馆藏肖像画",
+      "https://lucascranach.org/en/DE_KSW_G11/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "深棕毛边长袍下可见大量红袖面，内层白衫细密纵褶，颈佩宽链，软帽有窄金缘与羽饰。 衣物纤维、毛皮类别和下身样式未留实物。演示人物与背景重新设置。"
+  }
+}

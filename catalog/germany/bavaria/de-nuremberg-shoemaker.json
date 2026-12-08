@@ -1,0 +1,43 @@
+{
+  "id": "de-nuremberg-shoemaker",
+  "title": "纽伦堡职业版画中的鞋匠工作围裙",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "巴伐利亚",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1568,
+  "yearRange": [
+    1568,
+    1568
+  ],
+  "when": "1568 年",
+  "indexPlace": "德国 · 巴伐利亚 · 纽伦堡职业书编绘环境",
+  "place": "巴伐利亚 · 纽伦堡职业书编绘环境",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史职业木刻"
+  ],
+  "evidence": true,
+  "evidenceType": "历史职业木刻",
+  "material": "工作围布、袖衫与贴腿织物",
+  "short": "木刻前右工匠戴贴头小帽，长幅素围裙覆住大腿，腰系在前，袖口较紧。",
+  "background": "约斯特·阿曼与汉斯·萨克斯相关的职业图册提供都市作坊衣层图证。",
+  "caveat": "木刻为黑白且人坐姿遮住衣料。复原站姿的围裙长短、面料和下衣色值为示意。",
+  "sources": [
+    [
+      "主要图证 · 历史职业木刻",
+      "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/staedtische-handwerke-der-schuhmacher-1568.pdf#page=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "木刻前右工匠戴贴头小帽，长幅素围裙覆住大腿，腰系在前，袖口较紧。 木刻为黑白且人坐姿遮住衣料。复原站姿的围裙长短、面料和下衣色值为示意。"
+  }
+}

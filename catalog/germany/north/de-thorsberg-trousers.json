@@ -1,0 +1,47 @@
+{
+  "id": "de-thorsberg-trousers",
+  "title": "托尔斯贝格沼泽出土连足羊毛长裤",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "北海沿岸与德国北部",
+  "germanyPeriod": "史前聚落与罗马时代",
+  "date": 275,
+  "yearRange": [
+    150,
+    400
+  ],
+  "when": "约公元 2–4 世纪",
+  "indexPlace": "德国 · 石勒苏益格－荷尔斯泰因 · 聚德布拉鲁普附近，出土地",
+  "place": "石勒苏益格－荷尔斯泰因 · 聚德布拉鲁普附近，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土成衣",
+  "material": "羊毛织物",
+  "short": "裤身沿小腿收窄，下方的袜形足套与裤腿连接，裤腰较高。实物可核对足部接片和面料结构。",
+  "background": "托尔斯贝格沼泽的纺织品是北部罗马时代衣物结构的直接图证。",
+  "caveat": "出土色不能等同于初制色。复原的上衣、腰间配搭和演示者身份未由实物确定。",
+  "sources": [
+    [
+      "主要图证 · 考古出土成衣",
+      "https://commons.wikimedia.org/wiki/File:Thorsberg_Trousers.jpg"
+    ],
+    [
+      "石勒苏益格考古博物馆 · 托尔斯贝格出土背景",
+      "https://museum-fuer-archaeologie.de/de/verlorene-krieger--germanen-zwischen-macht-und-mythos"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "裤身沿小腿收窄，下方的袜形足套与裤腿连接，裤腰较高。实物可核对足部接片和面料结构。 出土色不能等同于初制色。复原的上衣、腰间配搭和演示者身份未由实物确定。"
+  }
+}

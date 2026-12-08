@@ -1,0 +1,44 @@
+{
+  "id": "de-berlin-2016-youth",
+  "title": "柏林广场青少年的灰拉链衣与细条内衫",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "统一后的德国",
+  "date": 2016,
+  "yearRange": [
+    2016,
+    2016
+  ],
+  "when": "2016 年",
+  "indexPlace": "德国 · 柏林 · 亚历山大广场，摄影地点",
+  "place": "柏林 · 亚历山大广场，摄影地点",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代博物馆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代博物馆档案照片",
+  "material": "灰织夹克、条纹衫及浅牛仔质感布",
+  "short": "画面左侧青少年穿混灰拉链衫，袖口与领较深。内层为横条小扣领衫和浅圆领衫，下身可见浅裤。",
+  "background": "同组家庭照片也记录不同年龄成员的夹克、头巾和围脖。",
+  "caveat": "灰度照片不能确认织料成分、色值及未见处的衣袖细节。年龄按画面大致归类。",
+  "sources": [
+    [
+      "主要图证 · 当代博物馆档案照片",
+      "https://www.berlin.museum/ausstellung/berlin-im-blick"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "画面左侧青少年穿混灰拉链衫，袖口与领较深。内层为横条小扣领衫和浅圆领衫，下身可见浅裤。 灰度照片不能确认织料成分、色值及未见处的衣袖细节。年龄按画面大致归类。"
+  }
+}

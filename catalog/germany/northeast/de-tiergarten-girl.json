@@ -1,0 +1,44 @@
+{
+  "id": "de-tiergarten-girl",
+  "title": "柏林蒂尔加滕家庭画中女孩的条纹衣与白帽",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1772,
+  "yearRange": [
+    1772,
+    1772
+  ],
+  "when": "1772 年",
+  "indexPlace": "德国 · 柏林 · 蒂尔加滕，图绘场景",
+  "place": "柏林 · 蒂尔加滕，图绘场景",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏绘画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏绘画",
+  "material": "浅条纹衣料和帽布",
+  "short": "画面右下最年幼的女儿 Justine 戴以细带系住的白帽，穿有纵纹的浅衣裙，腰间系带，短袖露前臂。",
+  "background": "画作对同一家庭中的数位儿童记录了不同头帽与衣身处理。",
+  "caveat": "小比例绘画不能用于判定完整腰扣、裙撑或鞋履，复原配色随画面明暗。",
+  "sources": [
+    [
+      "主要图证 · 馆藏绘画",
+      "https://www.berlin.museum/artikel/daniel-chodowiecki"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "画面右下最年幼的女儿 Justine 戴以细带系住的白帽，穿有纵纹的浅衣裙，腰间系带，短袖露前臂。 小比例绘画不能用于判定完整腰扣、裙撑或鞋履，复原配色随画面明暗。"
+  }
+}

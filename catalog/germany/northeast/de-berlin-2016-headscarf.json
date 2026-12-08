@@ -1,0 +1,43 @@
+{
+  "id": "de-berlin-2016-headscarf",
+  "title": "柏林亚历山大广场访客的素色包巾与宽领夹克",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "统一后的德国",
+  "date": 2016,
+  "yearRange": [
+    2016,
+    2016
+  ],
+  "when": "2016 年",
+  "indexPlace": "德国 · 柏林 · 亚历山大广场，摄影地点",
+  "place": "柏林 · 亚历山大广场，摄影地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代博物馆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代博物馆档案照片",
+  "material": "深头巾及夹克织物",
+  "short": "成人妇女以素深巾覆盖头发及侧颈，外衣有宽领、金属色按扣、纵向拉链及袋盖。",
+  "background": "柏林城市博物馆选录 2016 年亚历山大广场友谊喷泉影像，记录到访家庭的日常衣着。",
+  "caveat": "黑白影像不支持断定准确色相、头巾纤维与穿者自我认同。复原只引用可见衣物。",
+  "sources": [
+    [
+      "主要图证 · 当代博物馆档案照片",
+      "https://www.berlin.museum/ausstellung/berlin-im-blick"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "成人妇女以素深巾覆盖头发及侧颈，外衣有宽领、金属色按扣、纵向拉链及袋盖。 黑白影像不支持断定准确色相、头巾纤维与穿者自我认同。复原只引用可见衣物。"
+  }
+}

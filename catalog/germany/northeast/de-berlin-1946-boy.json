@@ -1,0 +1,44 @@
+{
+  "id": "de-berlin-1946-boy",
+  "title": "战后柏林男童的短袖翻领衫与宽束带",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "战后重建与两德",
+  "date": 1946,
+  "yearRange": [
+    1946,
+    1946
+  ],
+  "when": "1946 年夏",
+  "indexPlace": "德国 · 柏林 · 滕珀尔霍夫，档案摄影地",
+  "place": "柏林 · 滕珀尔霍夫，档案摄影地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联邦档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联邦档案照片",
+  "material": "短袖衫布和深色束带",
+  "short": "最左男童可辨较深短袖、尖翻领、前扣和腰间深宽带。",
+  "background": "档案号 Bild 183-H1120-0601-007 记录滕珀尔霍夫的儿童影像，同场衫领风格各异。",
+  "caveat": "黑白照片不足以确认布料色值，下身轮廓及扣具材质也为推定。",
+  "sources": [
+    [
+      "主要图证 · 联邦档案照片",
+      "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H1120-0601-007,_Berlin-Tempelhof,_Kinderspeisung.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "最左男童可辨较深短袖、尖翻领、前扣和腰间深宽带。 黑白照片不足以确认布料色值，下身轮廓及扣具材质也为推定。"
+  }
+}

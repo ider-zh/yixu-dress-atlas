@@ -1,0 +1,43 @@
+{
+  "id": "de-cologne-pilgrum-woman",
+  "title": "科隆商妇肖像的宽折白头巾与深毛边外衣",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "北莱茵－威斯特法伦",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1528,
+  "yearRange": [
+    1528,
+    1528
+  ],
+  "when": "1528 年",
+  "indexPlace": "德国 · 北莱茵－威斯特法伦 · 科隆，家庭与画像关联地",
+  "place": "北莱茵－威斯特法伦 · 科隆，家庭与画像关联地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏肖像画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像画",
+  "material": "浅亚麻状头布、深色衣料和扣带",
+  "short": "联画右位女子头巾宽而在两侧折叠，深毛边外衣中央露窄白前片与暖红缘，腰边见赭色扣带。",
+  "background": "与同幅男装肖像配对，可以对比同一科隆商家对衣料和头饰的不同用法。",
+  "caveat": "颜色、毛料和扣饰种类根据绘画表现推定，主图另设人物与姿态。",
+  "sources": [
+    [
+      "主要图证 · 馆藏肖像画",
+      "https://www.wallraf.museum/en/collections/middle-ages/masterpieces/barthel-bruyn-portrait-diptych-of-gerhard-and-anna-pilgrum/the-hightlight/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "联画右位女子头巾宽而在两侧折叠，深毛边外衣中央露窄白前片与暖红缘，腰边见赭色扣带。 颜色、毛料和扣饰种类根据绘画表现推定，主图另设人物与姿态。"
+  }
+}

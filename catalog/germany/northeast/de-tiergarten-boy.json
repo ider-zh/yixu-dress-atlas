@@ -1,0 +1,44 @@
+{
+  "id": "de-tiergarten-boy",
+  "title": "柏林蒂尔加滕家庭画中男童的双排扣长外衣与三角帽",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1772,
+  "yearRange": [
+    1772,
+    1772
+  ],
+  "when": "1772 年",
+  "indexPlace": "德国 · 柏林 · 蒂尔加滕，图绘场景",
+  "place": "柏林 · 蒂尔加滕，图绘场景",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏绘画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏绘画",
+  "material": "棕浅外衣、衫布及深帽",
+  "short": "中间男童穿浅棕双排扣外衣，衣长近膝，有可见口袋，腕领边露浅衫，配深三角帽、浅袜和深鞋。",
+  "background": "Chodowiecki 的家庭绘画为儿童与成人城市出游衣着提供相邻图证。",
+  "caveat": "衣料纤维、闭合细节和鞋材料未由画作确定。",
+  "sources": [
+    [
+      "主要图证 · 馆藏绘画",
+      "https://www.berlin.museum/artikel/daniel-chodowiecki"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "中间男童穿浅棕双排扣外衣，衣长近膝，有可见口袋，腕领边露浅衫，配深三角帽、浅袜和深鞋。 衣料纤维、闭合细节和鞋材料未由画作确定。"
+  }
+}

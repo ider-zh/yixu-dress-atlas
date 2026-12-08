@@ -1,0 +1,43 @@
+{
+  "id": "de-gutach-bollenhut",
+  "title": "古塔赫黑森林女装的红绒球帽",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "巴登－符腾堡",
+  "germanyPeriod": "德意志诸邦、工业化与帝国",
+  "date": 1897,
+  "yearRange": [
+    1895,
+    1900
+  ],
+  "when": "约 1898 年",
+  "indexPlace": "德国 · 巴登－符腾堡 · 古塔赫，照片标示地点",
+  "place": "巴登－符腾堡 · 古塔赫，照片标示地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色石印照片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色石印照片",
+  "material": "绒球、帽基及织物衣裙",
+  "short": "人物戴浅色宽帽，帽顶为成簇红绒球。白泡袖与黑色系襟胸衣相叠，深裙宽而垂至小腿。",
+  "background": "古塔赫档案以彩色石印照片记录了黑森林地区的 Bollenhut 帽与衣裙组合。",
+  "caveat": "石印色彩经过人工处理，色相和细小刺绣依来源示意。单图不足以推断具体婚姻身份。",
+  "sources": [
+    [
+      "主要图证 · 彩色石印照片",
+      "https://commons.wikimedia.org/wiki/File:Schwarzwaelderin_in_Tracht_um_1900.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "人物戴浅色宽帽，帽顶为成簇红绒球。白泡袖与黑色系襟胸衣相叠，深裙宽而垂至小腿。 石印色彩经过人工处理，色相和细小刺绣依来源示意。单图不足以推断具体婚姻身份。"
+  }
+}

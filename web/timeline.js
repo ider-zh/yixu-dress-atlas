@@ -1076,6 +1076,8 @@ const chronologySources = {
     ["牙买加国家图书馆 · 政治体制与独立", "https://www.nlj.gov.jm/Ja50/index.htm"],
   ],
   "德国": [
+    ["德国历史博物馆 · 500 至 1500 年中世纪", "https://www.dhm.de/ausstellungen/dauerausstellung/mittelalter/"],
+    ["德国联邦政府 · 1990 年 10 月 3 日统一", "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/die-einheit-ist-wirklichkeit-432814"],
     ["德国历史博物馆 · 两千年史常设展", "https://www.dhm.de/archiv/ausstellungen/staendige-ausstellung/1789-1871/index_en.html"],
     ["德国历史博物馆 · LeMO 近现代德国史", "https://www.dhm.de/lemo/"],
   ],

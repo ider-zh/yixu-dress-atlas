@@ -1,0 +1,48 @@
+{
+  "id": "de-saxon-bride",
+  "title": "萨克森婚礼少女的金织条纹衣与浅褶领",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "萨克森、萨克森－安哈尔特与图林根",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1526,
+  "yearRange": [
+    1526,
+    1526
+  ],
+  "when": "1526 年",
+  "indexPlace": "德国 · 萨克森宫廷相关 · 画作具体制作地未明",
+  "place": "萨克森宫廷相关 · 画作具体制作地未明",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏肖像画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像画",
+  "material": "红色衣料、金织饰带及珍珠状饰件",
+  "short": "棕红衣身和袖上有金色带状纹饰，白色领插布细褶，边沿布珠，胸前叠连链并悬小十字坠，头顶戴细冠环。",
+  "background": "老卢卡斯·克拉纳赫所画成婚肖像与萨克森宫廷有关，馆方记画中人时年 14 岁。",
+  "caveat": "绘画中色彩和首饰用于个案重现。衣料真实成分及画面下方衣长不明。",
+  "sources": [
+    [
+      "主要图证 · 馆藏肖像画",
+      "https://lucascranach.org/en/DE_KSW_G12/"
+    ],
+    [
+      "魏玛古典基金会 · 肖像与年龄",
+      "https://100schaetze.klassik-stiftung.de/objekt/lucas-cranach-d-ae-portraet-herzogin-sibylle-von-sachsen-1526/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "棕红衣身和袖上有金色带状纹饰，白色领插布细褶，边沿布珠，胸前叠连链并悬小十字坠，头顶戴细冠环。 绘画中色彩和首饰用于个案重现。衣料真实成分及画面下方衣长不明。"
+  }
+}

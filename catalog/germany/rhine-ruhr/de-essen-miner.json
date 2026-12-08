@@ -1,0 +1,43 @@
+{
+  "id": "de-essen-miner",
+  "title": "埃森矿工的硬帽与深色耐磨工装",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "北莱茵－威斯特法伦",
+  "germanyPeriod": "战后重建与两德",
+  "date": 1961,
+  "yearRange": [
+    1961,
+    1961
+  ],
+  "when": "1961 年 1 月",
+  "indexPlace": "德国 · 北莱茵－威斯特法伦 · 埃森，摄影地点",
+  "place": "北莱茵－威斯特法伦 · 埃森，摄影地点",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联邦档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联邦档案照片",
+  "material": "厚织物、硬质防护帽",
+  "short": "近前矿工戴硬帽，工作外套与裤均偏深。档案同时记录工人携带的灯和辅助器材。",
+  "background": "鲁尔区埃森的矿井工作影像为战后职业衣装提供了地点明确的例子。",
+  "caveat": "原照片黑白。帽灯、罐和背带的位置在照片与复原中有差别，衣装的保护功能不从图推定。",
+  "sources": [
+    [
+      "主要图证 · 联邦档案照片",
+      "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F009358-0003,_Essen,_Bergm%C3%A4nner_(Kumpel)_vor_F%C3%B6rderkorb.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "近前矿工戴硬帽，工作外套与裤均偏深。档案同时记录工人携带的灯和辅助器材。 原照片黑白。帽灯、罐和背带的位置在照片与复原中有差别，衣装的保护功能不从图推定。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "de-frankfurt-bonnet",
+  "title": "法兰克福市民女装肖像中的翼形浅蕾丝帽",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "黑森、莱茵兰－普法尔茨与萨尔",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1776,
+  "yearRange": [
+    1776,
+    1776
+  ],
+  "when": "1776 年",
+  "indexPlace": "德国 · 黑森 · 美因河畔法兰克福，人物与肖像所涉地",
+  "place": "黑森 · 美因河畔法兰克福，人物与肖像所涉地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏肖像画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像画",
+  "material": "浅蕾丝和深色披衣",
+  "short": "所画浅帽以层叠褶边从头侧展开，黑色披层在领边形成发亮的折面，白里布从领口露出。",
+  "background": "法兰克福歌德故居藏家人肖像，馆方记凯瑟琳娜·伊丽莎白·歌德在这幅肖像中约 45 岁。",
+  "caveat": "复原仅展示胸肩，黑披层边饰成分、背部缝线和颜色明暗未由实物证实。",
+  "sources": [
+    [
+      "主要图证 · 馆藏肖像画",
+      "https://freies-deutsches-hochstift.de/mediaguide/goethe-haus/2-obergeschoss/zimmer-der-frau-rath/catharina-elisabeth-goethe/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "所画浅帽以层叠褶边从头侧展开，黑色披层在领边形成发亮的折面，白里布从领口露出。 复原仅展示胸肩，黑披层边饰成分、背部缝线和颜色明暗未由实物证实。"
+  }
+}

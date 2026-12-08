@@ -1,0 +1,48 @@
+{
+  "id": "de-hamburg-1604-elder",
+  "title": "汉堡年长妇女的三角白帽与浅毛缘黑袍",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "北海沿岸与德国北部",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1604,
+  "yearRange": [
+    1604,
+    1604
+  ],
+  "when": "1604 年",
+  "indexPlace": "德国 · 汉堡 · 市民肖像所涉地",
+  "place": "汉堡 · 市民肖像所涉地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏肖像画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像画",
+  "material": "黑绒、浅褐毛缘及白头巾",
+  "short": "黑袍肩缘及中央开口有浅褐毛绒状边，颈围高白硬褶，两侧白帽有近三角垂片，腕露白边。",
+  "background": "题注记画中年长女性 61 岁，可与同画家所绘较年轻商妇并读。",
+  "caveat": "毛缘种类、内层衣襟和日常穿用时段未证。主图为另一位穿着演示者。",
+  "sources": [
+    [
+      "主要图证 · 馆藏肖像画",
+      "https://rkd.nl/images/274752"
+    ],
+    [
+      "荷兰艺术史研究所 · 档案组",
+      "https://masters-of-mobility.rkdstudies.nl/11-david-kindt-c-1580-1652-portrait-painter-in-hamburg/113-portraits/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "黑袍肩缘及中央开口有浅褐毛绒状边，颈围高白硬褶，两侧白帽有近三角垂片，腕露白边。 毛缘种类、内层衣襟和日常穿用时段未证。主图为另一位穿着演示者。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "de-nuremberg-turner",
+  "title": "纽伦堡作坊画中的肩兜和及膝束腰衣",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "巴伐利亚",
+  "germanyPeriod": "中世纪诸邦与城市",
+  "date": 1425,
+  "yearRange": [
+    1420,
+    1430
+  ],
+  "when": "约 1425 年",
+  "indexPlace": "德国 · 巴伐利亚 · 纽伦堡，图册人物及制作相关地",
+  "place": "巴伐利亚 · 纽伦堡，图册人物及制作相关地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "慈善机构手稿图像"
+  ],
+  "evidence": true,
+  "evidenceType": "慈善机构手稿图像",
+  "material": "所绘灰褐罩肩、浅衣及贴腿织物",
+  "short": "18v 页记录的车木工穿短罩肩，浅长袖上衣及膝、前有小开口，细深腰带收住，腿着浅贴腿衣。",
+  "background": "纽伦堡十二兄弟基金会住民图册采用带职业的个体图像，便于看见平日工作时的衣着。",
+  "caveat": "绘本色与真实衣料色未必相同。具体袖接片和鞋背缝线待证。",
+  "sources": [
+    [
+      "主要图证 · 慈善机构手稿图像",
+      "https://www.gnm.de/forschung/forschungsprojekte-archiv/hausbuecher-der-nuernberger-zwoelfbruederstiftungen"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "18v 页记录的车木工穿短罩肩，浅长袖上衣及膝、前有小开口，细深腰带收住，腿着浅贴腿衣。 绘本色与真实衣料色未必相同。具体袖接片和鞋背缝线待证。"
+  }
+}

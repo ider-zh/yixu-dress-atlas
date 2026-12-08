@@ -1,0 +1,43 @@
+{
+  "id": "de-leipzig-disc-hat",
+  "title": "莱比锡时装展的浅盘帽、长披层与直褶裙",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "萨克森、萨克森－安哈尔特与图林根",
+  "germanyPeriod": "战后重建与两德",
+  "date": 1987,
+  "yearRange": [
+    1987,
+    1987
+  ],
+  "when": "1987 年 8 月",
+  "indexPlace": "德国 · 萨克森 · 莱比锡，照片拍摄地",
+  "place": "萨克森 · 莱比锡，照片拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联邦档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联邦档案照片",
+  "material": "帽料和浅色织物",
+  "short": "右前方模特的宽浅盘帽近水平，无袖披层在身侧垂下，浅裙有明显纵褶，配深鞋。",
+  "background": "档案属于 1987 年展会时装展示，书写时期服装设计的一个案例。",
+  "caveat": "黑白影像未能确认面料与具体色值，叠穿固定方式属复原。",
+  "sources": [
+    [
+      "主要图证 · 联邦档案照片",
+      "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0825-005,_Leipzig,_Mode_zur_Messe.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "右前方模特的宽浅盘帽近水平，无袖披层在身侧垂下，浅裙有明显纵褶，配深鞋。 黑白影像未能确认面料与具体色值，叠穿固定方式属复原。"
+  }
+}
