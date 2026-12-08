@@ -1,0 +1,43 @@
+{
+  "id": "mm-ubein-vendor",
+  "title": "乌本桥女小贩的绿衣、红纹笼基与头盘",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "伊洛瓦底江中游与曼德勒",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 2013,
+  "yearRange": [
+    2013,
+    2013
+  ],
+  "when": "2013 年 12 月 20 日",
+  "indexPlace": "缅甸 · 曼德勒省 · 阿玛拉布拉乌本桥，照片拍摄地",
+  "place": "曼德勒省 · 阿玛拉布拉乌本桥，照片拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代照片",
+  "material": "长袖布衣、花纹布与货盘",
+  "short": "原图左侧小贩穿绿长袖上衣、红黑花纹踝长笼基，货盘顶在头上。",
+  "background": "Paul Arps 的照片同时记录另一名小贩的格衫与金棕色织物，显示同场合的不同配法。",
+  "caveat": "衣料纤维和花纹完整重复方式不详；只参考左侧人物的可见组合。",
+  "sources": [
+    [
+      "主要图证 · 当代照片",
+      "https://commons.wikimedia.org/wiki/File:U_Bein_bridge,_two_women.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "原图左侧小贩穿绿长袖上衣、红黑花纹踝长笼基，货盘顶在头上。 衣料纤维和花纹完整重复方式不详；只参考左侧人物的可见组合。"
+  }
+}

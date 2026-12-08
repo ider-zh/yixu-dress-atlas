@@ -1,0 +1,43 @@
+{
+  "id": "mm-karen-recruit-tunic",
+  "title": "英属时期档案中克伦新兵的格纹长衫",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "孟邦、克伦与德林达依",
+  "myanmarPeriod": "英属缅甸与战时过渡",
+  "date": 1900,
+  "yearRange": [
+    1895,
+    1905
+  ],
+  "when": "约 1900 年",
+  "indexPlace": "缅甸 · 克伦相关地区 · 原图未注明具体拍摄地点",
+  "place": "克伦相关地区 · 原图未注明具体拍摄地点",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白图可辨格纹；纤维未明",
+  "short": "图版 XXI 左侧的新兵穿膝长格纹短袖衫、包头巾，赤足；右侧是着制服者。",
+  "background": "殖民期《上缅甸与掸邦地志》用这幅照片记录克伦招募人员的两种着装。",
+  "caveat": "黑白照片无法确定纤维、色配和拍摄地。地区筛选按群体关联归类。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://www.burmalibrary.org/docs07/Scott_1-2-red.pdf#page=193"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "图版 XXI 左侧的新兵穿膝长格纹短袖衫、包头巾，赤足；右侧是着制服者。 黑白照片无法确定纤维、色配和拍摄地。地区筛选按群体关联归类。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mm-intha-skirt",
+  "title": "茵莱湖因达深红横纹筒裙",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "掸邦与克耶山地",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 1965,
+  "yearRange": [
+    1960,
+    1970
+  ],
+  "when": "约 1960–1970 年",
+  "indexPlace": "缅甸 · 掸邦 · 茵莱湖地区，UBC 馆藏记录产地",
+  "place": "掸邦 · 茵莱湖地区，UBC 馆藏记录产地",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "横条纹织布",
+  "short": "3587/46 为闭合式筒裙，暗红底反复出现赭黄细带与青白窄线。",
+  "background": "馆藏标为因达，并保留了围幅和布面细节。",
+  "caveat": "上衣、佩饰和模特为展示推定，与 2019 年家庭照片无直接套装关系。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://collection-online.moa.ubc.ca/search/item?place_made%5B0%5D=68324&tab=more&row=25"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "3587/46 为闭合式筒裙，暗红底反复出现赭黄细带与青白窄线。 上衣、佩饰和模特为展示推定，与 2019 年家庭照片无直接套装关系。"
+  }
+}

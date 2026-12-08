@@ -1,0 +1,48 @@
+{
+  "id": "mm-kachin-chief",
+  "title": "葡萄地区 Hkahku 首领的包头尖盔与龙袍",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "克钦与实皆北部",
+  "myanmarPeriod": "英属缅甸与战时过渡",
+  "date": 1924,
+  "yearRange": [
+    1920,
+    1929
+  ],
+  "when": "20 世纪 20 年代",
+  "indexPlace": "缅甸 · 克钦邦 · 葡萄附近，史料所指地区",
+  "place": "克钦邦 · 葡萄附近，史料所指地区",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "布头巾、金属质感头盔、花纹长袍",
+  "short": "WAG0166 中 Nga Lang La 有深色布包头与小尖盔，身前深色中式袍上可见浅色花鸟和龙样纹饰。",
+  "background": "James Henry Green 记录地方首领；大英博物馆指出原照片还配有缅式下裹衣。",
+  "caveat": "现有可核对转载主要及于上身，演示同样以中上身为主；明暗之外的色彩为推定。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://english.dvb.no/the-fabled-lords-of-kachin/"
+    ],
+    [
+      "大英博物馆展览指南 · 第 78 页",
+      "https://www.britishmuseum.org/sites/default/files/2023-11/Burma_to_Myanmar_large_print_guide.pdf#page=78"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "WAG0166 中 Nga Lang La 有深色布包头与小尖盔，身前深色中式袍上可见浅色花鸟和龙样纹饰。 现有可核对转载主要及于上身，演示同样以中上身为主；明暗之外的色彩为推定。"
+  }
+}

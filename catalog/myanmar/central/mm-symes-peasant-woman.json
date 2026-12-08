@@ -1,0 +1,47 @@
+{
+  "id": "mm-symes-peasant-woman",
+  "title": "贡榜时期农妇的斜披布与格纹曳裙",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "伊洛瓦底江中游与曼德勒",
+  "myanmarPeriod": "贡榜时期",
+  "date": 1797,
+  "yearRange": [
+    1795,
+    1800
+  ],
+  "when": "观察于 1795 年，版刊 1800 年",
+  "indexPlace": "缅甸 · 上缅甸 · 使团资料所涉王都地区，具体村落未详",
+  "place": "上缅甸 · 使团资料所涉王都地区，具体村落未详",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "织物；黑白版刻未定衣料",
+  "short": "夫妇合刻右侧女子挽圆高髻，浅纹长袖上覆深斜披布；下裹衣在下方呈格横线并略有曳尾。",
+  "background": "使团画师的题材并列了农人和宫廷服饰，保存同一时期不同生活角色的衣形线索。",
+  "caveat": "版画未注明具体写生地点，服色、织料和局部围裹关系均为推定。",
+  "sources": [
+    [
+      "主要图证 · 历史版画",
+      "https://commons.wikimedia.org/wiki/File:Burman_peasant_and_wife.gif"
+    ],
+    [
+      "Wellcome Collection · 1800 年刊使团纪事",
+      "https://wellcomecollection.org/works/m3jvvu5e"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "夫妇合刻右侧女子挽圆高髻，浅纹长袖上覆深斜披布；下裹衣在下方呈格横线并略有曳尾。 版画未注明具体写生地点，服色、织料和局部围裹关系均为推定。"
+  }
+}

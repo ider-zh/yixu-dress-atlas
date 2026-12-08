@@ -1,0 +1,43 @@
+{
+  "id": "mm-mandalay-minister",
+  "title": "曼德勒秘书大臣紫绒金绣礼服",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "伊洛瓦底江中游与曼德勒",
+  "myanmarPeriod": "贡榜时期",
+  "date": 1869,
+  "yearRange": [
+    1853,
+    1885
+  ],
+  "when": "约 1853–1885 年",
+  "indexPlace": "缅甸 · 曼德勒 · V&A 馆藏记录地区",
+  "place": "曼德勒 · V&A 馆藏记录地区",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "紫色丝绒与金绣",
+  "short": "IM.44 为深莓紫绒衣，肩部有层叠金绣轮廓，窄袖和分层衣摆皆饰重边。",
+  "background": "馆方将这件典礼礼衣与宫廷秘书大臣 Atwinwun 服阶相连，可与女性国家典礼袍比较。",
+  "caveat": "原物可核对绣饰和主要剪裁。衣下搭配、鞋和穿者为演示。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://collections.vam.ac.uk/item/O11766"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "IM.44 为深莓紫绒衣，肩部有层叠金绣轮廓，窄袖和分层衣摆皆饰重边。 原物可核对绣饰和主要剪裁。衣下搭配、鞋和穿者为演示。"
+  }
+}

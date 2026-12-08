@@ -1,0 +1,48 @@
+{
+  "id": "mm-bamar-elder-woman",
+  "title": "与家人同框的缅族老年妇女素色短袄",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "地点未详",
+  "myanmarPeriod": "英属缅甸与战时过渡",
+  "date": 1897,
+  "yearRange": [
+    1895,
+    1900
+  ],
+  "when": "约 1900 年，1900 年已刊",
+  "indexPlace": "缅甸 · 缅族家庭 · 照片未注明村名",
+  "place": "缅族家庭 · 照片未注明村名",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "素织物；纤维不详",
+  "short": "图 432 右半的长者身穿素浅袄，纹饰少；黑白照片里能分辨上衣与下衣的明暗区别。",
+  "background": "原书图示女儿请双亲受养的家庭场景。邻页指出所记录长者的衣着比年轻人简朴。",
+  "caveat": "照片中下衣受姿势或家人部分遮挡，主图下衣、发髻和色彩为示意。",
+  "sources": [
+    [
+      "主要图证 · 历史照片",
+      "https://archive.org/details/burmaferrars00ferr/page/192/mode/2up"
+    ],
+    [
+      "文字 · Ferrars 第 193 页",
+      "https://archive.org/details/burmaferrars00ferr/page/193/mode/2up"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "图 432 右半的长者身穿素浅袄，纹饰少；黑白照片里能分辨上衣与下衣的明暗区别。 照片中下衣受姿势或家人部分遮挡，主图下衣、发髻和色彩为示意。"
+  }
+}

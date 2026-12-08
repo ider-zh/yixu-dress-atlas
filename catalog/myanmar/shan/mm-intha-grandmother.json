@@ -1,0 +1,44 @@
+{
+  "id": "mm-intha-grandmother",
+  "title": "茵莱湖祖母的短袖衫与浅锥斗笠",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "掸邦与克耶山地",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年 8 月 23 日",
+  "indexPlace": "缅甸 · 掸邦 · 茵莱湖，照片拍摄地",
+  "place": "掸邦 · 茵莱湖，照片拍摄地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代照片",
+  "material": "短袖织物与编织斗笠",
+  "short": "照片中祖母穿粉褐短袖衫，戴橙黄色浅锥帽，家中孩子穿深色或蓝色短袖衫。",
+  "background": "Maren Humburg 的照片记录因达家庭在茵莱湖的日常活动。",
+  "caveat": "档案照片只提供上身衣帽的充分信息，主图据此取景，帽材和内层细节为示意。",
+  "sources": [
+    [
+      "主要图证 · 当代照片",
+      "https://commons.wikimedia.org/wiki/File:Hanging_out_with_grandma.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照片中祖母穿粉褐短袖衫，戴橙黄色浅锥帽，家中孩子穿深色或蓝色短袖衫。 档案照片只提供上身衣帽的充分信息，主图据此取景，帽材和内层细节为示意。"
+  }
+}

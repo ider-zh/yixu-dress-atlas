@@ -1,0 +1,43 @@
+{
+  "id": "mm-mandalay-queen",
+  "title": "曼德勒王室女性深绿绒国家典礼袍",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "伊洛瓦底江中游与曼德勒",
+  "myanmarPeriod": "贡榜时期",
+  "date": 1869,
+  "yearRange": [
+    1860,
+    1878
+  ],
+  "when": "约 1860–1878 年",
+  "indexPlace": "缅甸 · 曼德勒 · V&A 馆藏记录地区",
+  "place": "曼德勒 · V&A 馆藏记录地区",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "深绿丝绒及金线",
+  "short": "IM.45 深绿丝绒上有密集金绣、肩饰、窄长袖与宽摆，前方垂有花饰形衣片。",
+  "background": "馆藏把此袍记为王室女性国家典礼装，部分前垂片反映泰式衣饰构成。",
+  "caveat": "穿者和底衣供演示，按馆藏单件确定袍服的装饰与轮廓。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://collections.vam.ac.uk/item/O11749"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "IM.45 深绿丝绒上有密集金绣、肩饰、窄长袖与宽摆，前方垂有花饰形衣片。 穿者和底衣供演示，按馆藏单件确定袍服的装饰与轮廓。"
+  }
+}

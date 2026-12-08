@@ -1,0 +1,43 @@
+{
+  "id": "mm-nyaungyan-court-man",
+  "title": "瑞波壁画男子的浅 V 领套衫与弧形胸饰",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "伊洛瓦底江中游与曼德勒",
+  "myanmarPeriod": "东吁时期",
+  "date": 1740,
+  "yearRange": [
+    1740,
+    1740
+  ],
+  "when": "约 1740 年",
+  "indexPlace": "缅甸 · 瑞波 · Saungtamo 石窟，壁画所在地",
+  "place": "瑞波 · Saungtamo 石窟，壁画所在地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史壁画",
+  "material": "颜料壁画；织物和胸饰成分未明",
+  "short": "大野徹论文图 6 及相邻文字可识浅 V 领、及膝短袖套衫、踝长底衣与 Bayet 弧形胸饰。",
+  "background": "晚期东吁系宫廷图像保留了以叠穿长短层次区分人物的服饰表现。",
+  "caveat": "色彩和扣合据图版及文字推定，较高帽形简化作低式额带。主图为壁画服饰演示。",
+  "sources": [
+    [
+      "主要图证 · 历史壁画",
+      "https://www.jstage.jst.go.jp/article/tak/14/2/14_KJ00000133034/_pdf#page=13"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "大野徹论文图 6 及相邻文字可识浅 V 领、及膝短袖套衫、踝长底衣与 Bayet 弧形胸饰。 色彩和扣合据图版及文字推定，较高帽形简化作低式额带。主图为壁画服饰演示。"
+  }
+}

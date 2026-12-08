@@ -1,0 +1,47 @@
+{
+  "id": "mm-khumi-dance",
+  "title": "南钦 Khumi 舞蹈胸布的红绿横带",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "钦山与西部高地",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 1984,
+  "yearRange": [
+    1980,
+    1989
+  ],
+  "when": "约 1980–1989 年",
+  "indexPlace": "缅甸 · 南钦 · UBC 馆藏记录产地",
+  "place": "南钦 · UBC 馆藏记录产地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "多色织物；参照裙有珠饰",
+  "short": "3587/16 胸布有红及深绿宽带，斜橙线交出菱纹，点缀小等臂十字，末端有粉色布缘。",
+  "background": "馆方将该物记为 Khumi 舞蹈胸布 ah khin。同支系同年代另藏裹裙可比较。",
+  "caveat": "裙和底衣是演示搭配，胸布与参照裙为不同藏品。闭合方式部分推定。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://collection-online.moa.ubc.ca/search/item?place_made%5B0%5D=68324&tab=more&row=58"
+    ],
+    [
+      "同支系参照裹裙",
+      "https://collection-online.moa.ubc.ca/search/item?place_made%5B0%5D=68324&tab=more&row=59"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "3587/16 胸布有红及深绿宽带，斜橙线交出菱纹，点缀小等臂十字，末端有粉色布缘。 裙和底衣是演示搭配，胸布与参照裙为不同藏品。闭合方式部分推定。"
+  }
+}

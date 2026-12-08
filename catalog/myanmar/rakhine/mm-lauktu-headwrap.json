@@ -1,0 +1,47 @@
+{
+  "id": "mm-lauktu-headwrap",
+  "title": "若开 Lauktu 女性菱纹流苏头巾",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "若开沿海",
+  "myanmarPeriod": "英属缅甸与战时过渡",
+  "date": 1915,
+  "yearRange": [
+    1910,
+    1920
+  ],
+  "when": "约 1910–1920 年",
+  "indexPlace": "缅甸 · 若开 · Lauktu 地区，馆藏记录归属地",
+  "place": "若开 · Lauktu 地区，馆藏记录归属地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "彩色织布和红流苏",
+  "short": "2006-1-23 紫红与深色平行条缘间排连续褐绿和钝红菱纹，两端有短红穗。",
+  "background": "费城馆将其登记为 Lauktu 女性包头布，提供若开内陆丘陵着装实例。",
+  "caveat": "复原根据布面示意头巾系法。底衣配搭不是同批有证的套装。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://press.philamuseum.org/art-of-the-zo-textiles-from-myanmar-india-and-bangladesh/"
+    ],
+    [
+      "展签 · 第 27 页",
+      "https://pmalibrary.org/exhibitionlabels/wp-content/uploads/2018/09/ArtoftheZoFINALmaterialsrev11-27-15_000013744.pdf#page=27"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "2006-1-23 紫红与深色平行条缘间排连续褐绿和钝红菱纹，两端有短红穗。 复原根据布面示意头巾系法。底衣配搭不是同批有证的套装。"
+  }
+}

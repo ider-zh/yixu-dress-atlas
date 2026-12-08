@@ -1,0 +1,47 @@
+{
+  "id": "mm-rakhine-htamein",
+  "title": "若开节庆女式波纹裹裙与曳尾",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "若开沿海",
+  "myanmarPeriod": "贡榜时期",
+  "date": 1850,
+  "yearRange": [
+    1840,
+    1860
+  ],
+  "when": "约 1850 年",
+  "indexPlace": "缅甸 · 若开 · V&A 馆藏记录产地",
+  "place": "若开 · V&A 馆藏记录产地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "棉腰头、丝织波纹主片与丝曳尾",
+  "short": "V&A 4396(IS) 从红棉腰头接到黄、绿、红、白波纹丝织主片，珊瑚粉曳尾有细横纹。",
+  "background": "馆藏资料将这件 hta-mein 与配身上衣 ein-gyi、胸布 yinzi 一起放在节庆穿着语境中。",
+  "caveat": "裹裙原物可核对；上衣剪裁细节、鞋履和饰件据档案补全，完整原套配件未存。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://collections.vam.ac.uk/item/O11128"
+    ],
+    [
+      "丝织档案 · SILKNOW",
+      "https://ada.silknow.org/object/71d3e2c8-b4a1-3651-88e3-1f237231d2c5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "V&A 4396(IS) 从红棉腰头接到黄、绿、红、白波纹丝织主片，珊瑚粉曳尾有细横纹。 裹裙原物可核对；上衣剪裁细节、鞋履和饰件据档案补全，完整原套配件未存。"
+  }
+}

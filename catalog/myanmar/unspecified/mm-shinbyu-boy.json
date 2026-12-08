@@ -1,0 +1,44 @@
+{
+  "id": "mm-shinbyu-boy",
+  "title": "缅族男孩剃度前的王子式礼衣",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "地点未详",
+  "myanmarPeriod": "英属缅甸与战时过渡",
+  "date": 1897,
+  "yearRange": [
+    1895,
+    1900
+  ],
+  "when": "约 1900 年，1900 年已刊",
+  "indexPlace": "缅甸 · 缅族仪式 · 照片未注明具体地点",
+  "place": "缅族仪式 · 照片未注明具体地点",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "花纹织物、冠和串饰",
+  "short": "图 31 中央男孩戴高冠，浅色长袖内衣外有层叠饰件，花纹裹衣张幅较宽。",
+  "background": "这是 shinbyu 皈入沙弥生活前的节庆着装。仪式之后才剃发并换穿素色袈裟。",
+  "caveat": "参考中央男孩，颜色和华纹织法据黑白照片推定。",
+  "sources": [
+    [
+      "主要图证 · 历史照片",
+      "https://archive.org/details/burmaferrars00ferr/page/15/mode/2up"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "图 31 中央男孩戴高冠，浅色长袖内衣外有层叠饰件，花纹裹衣张幅较宽。 参考中央男孩，颜色和华纹织法据黑白照片推定。"
+  }
+}

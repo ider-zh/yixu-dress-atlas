@@ -1,0 +1,43 @@
+{
+  "id": "mm-zantu-tunic",
+  "title": "南钦 Zantu 男式两片拼缝 V 领衫",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "钦山与西部高地",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 1969,
+  "yearRange": [
+    1960,
+    1979
+  ],
+  "when": "约 1960–1979 年",
+  "indexPlace": "缅甸 · 南钦 · UBC 馆藏记录产地",
+  "place": "南钦 · UBC 馆藏记录产地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "两幅窄织布",
+  "short": "3587/23 两片布在中央局部经缝线连接，留出 V 形领；深底上有暗红棕横带、三列竖纹和锯齿菱纹。",
+  "background": "馆方将其归入南钦 Asho 并记录穿者为 Zantu 男性，窄幅织物的拼接决定形状。",
+  "caveat": "只复原登记的上衣，下搭和肤色为演示；织物的低对比度以馆影为据。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://collection-online.moa.ubc.ca/search/item?place_made%5B0%5D=68324&tab=more&row=23"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "3587/23 两片布在中央局部经缝线连接，留出 V 形领；深底上有暗红棕横带、三列竖纹和锯齿菱纹。 只复原登记的上衣，下搭和肤色为演示；织物的低对比度以馆影为据。"
+  }
+}

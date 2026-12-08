@@ -1,0 +1,47 @@
+{
+  "id": "mm-shan-sabwa",
+  "title": "掸族统领的盘扣上衣与宽直筒长裤",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "掸邦与克耶山地",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 1957,
+  "yearRange": [
+    1948,
+    1966
+  ],
+  "when": "1966 年以前，确年待证",
+  "indexPlace": "缅甸 · 掸地 · UBC 馆藏归属地",
+  "place": "掸地 · UBC 馆藏归属地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "疑为丝织物",
+  "short": "Ei36a 和 Ei36b 配存，圆领浅色长袖衫用中线盘扣，有两下贴袋与左胸小袋。配同色宽长裤，裤腰折卷。",
+  "background": "馆方将该套衣裤与掸族地方统领 sabwa 的穿着身份相联系。",
+  "caveat": "套装在 1966 年前制作，开始年份未明；此处用于近现代检索。鞋和具体场景为示意。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://collection-online.moa.ubc.ca/search/item?place_made%5B0%5D=68324&tab=more&row=33"
+    ],
+    [
+      "套装下衣 · Ei36b",
+      "https://collection-online.moa.ubc.ca/search/item?place_made%5B0%5D=68324&tab=more&row=34"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "Ei36a 和 Ei36b 配存，圆领浅色长袖衫用中线盘扣，有两下贴袋与左胸小袋。配同色宽长裤，裤腰折卷。 套装在 1966 年前制作，开始年份未明；此处用于近现代检索。鞋和具体场景为示意。"
+  }
+}

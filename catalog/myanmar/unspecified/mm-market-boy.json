@@ -1,0 +1,44 @@
+{
+  "id": "mm-market-boy",
+  "title": "街边少年摊贩的长袖领衫与细格笼基",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "地点未详",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 1981,
+  "yearRange": [
+    1981,
+    1981
+  ],
+  "when": "1981 年",
+  "indexPlace": "缅甸 · 缅甸 · 照片未注明市镇",
+  "place": "缅甸 · 照片未注明市镇",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "浅灰细格布、蓝色衬布与红褐肩包",
+  "short": "中央少年穿蓝色长袖翻领衫、浅灰细格裹布，斜挎红褐布包。",
+  "background": "H. Grobe 摄于 1981 年。照片中另一位少年使用不同的大格裹布，上下衣可以自由搭配。",
+  "caveat": "原照片未清楚显示腰结和鞋履；主图以可见部分为准。",
+  "sources": [
+    [
+      "主要图证 · 历史照片",
+      "https://commons.wikimedia.org/wiki/File:Burma1981-036.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "中央少年穿蓝色长袖翻领衫、浅灰细格裹布，斜挎红褐布包。 原照片未清楚显示腰结和鞋履；主图以可见部分为准。"
+  }
+}

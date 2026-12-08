@@ -1,0 +1,43 @@
+{
+  "id": "mm-karen-ei42",
+  "title": "克伦女士黑底红阶纹 V 领筒衫",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "孟邦、克伦与德林达依",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 1954,
+  "yearRange": [
+    1948,
+    1960
+  ],
+  "when": "约 1960 年前，确年待证",
+  "indexPlace": "缅甸 · 克伦相关地区 · UBC 馆藏缺具体产地",
+  "place": "克伦相关地区 · UBC 馆藏缺具体产地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "织布、红羊毛、白线和流苏",
+  "short": "Ei42 无袖 V 领，红色阶梯纹邻接白色波纹，两者环绕领口和袖窿并延伸成穗，下摆有多道彩色横带。",
+  "background": "馆藏将这件上衣归为克伦女士服饰。装饰位置可与早期档案所示克伦长衫的格纹对照。",
+  "caveat": "馆藏登记制作于约 1960 年前，时间线采用近现代安放范围，具体制作年及地区不明。下衣仅作穿着演示。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://collection-online.moa.ubc.ca/search/item?place_made%5B0%5D=68324&tab=more&row=29"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "Ei42 无袖 V 领，红色阶梯纹邻接白色波纹，两者环绕领口和袖窿并延伸成穗，下摆有多道彩色横带。 馆藏登记制作于约 1960 年前，时间线采用近现代安放范围，具体制作年及地区不明。下衣仅作穿着演示。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "mm-hanthawaddy-mara-wrap",
+  "title": "勃固釉陶中魔罗之女的层冠与裹裙",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "下缅甸三角洲与勃固",
+  "myanmarPeriod": "阿瓦、勃固与并立诸邦",
+  "date": 1480,
+  "yearRange": [
+    1475,
+    1485
+  ],
+  "when": "约 1479 年",
+  "indexPlace": "缅甸 · 勃固 · Shwegugyi 寺院群 Ajapala 祠，原建筑地点",
+  "place": "勃固 · Shwegugyi 寺院群 Ajapala 祠，原建筑地点",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "宗教釉陶"
+  ],
+  "evidence": true,
+  "evidenceType": "宗教釉陶",
+  "material": "釉陶；服料不详",
+  "short": "B86P14 陶板右前方人物戴尖层冠和大圆耳饰，胸前饰件成列，红褐下衣有深色菱纹斜片和浅色竖缘。",
+  "background": "汉达瓦底时期勃固的釉陶以铭文识别魔罗诸女。用馆藏主图和图录号 29 匹配衣饰。",
+  "caveat": "这是宗教人物的服饰演示。胸衣按合理覆盖补全，不能据神话图像确定实际妇女的年龄或日常穿法。",
+  "sources": [
+    [
+      "主要图证 · 宗教釉陶",
+      "https://searchcollection.asianart.org/objects/12163/daughters-of-the-demon-mara"
+    ],
+    [
+      "图录第 29 项 · 釉陶图版",
+      "https://angkordatabase.asia/libs/docs/publications/buddhist-art-of-myanmar/Buddhist_Art_of_Myanmar_Asia_Society_2015.pdf#page=164"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "B86P14 陶板右前方人物戴尖层冠和大圆耳饰，胸前饰件成列，红褐下衣有深色菱纹斜片和浅色竖缘。 这是宗教人物的服饰演示。胸衣按合理覆盖补全，不能据神话图像确定实际妇女的年龄或日常穿法。"
+  }
+}
