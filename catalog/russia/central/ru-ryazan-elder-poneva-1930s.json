@@ -1,0 +1,43 @@
+{
+  "id": "ru-ryazan-elder-poneva-1930s",
+  "title": "梁赞波涅瓦裙的黑色嵌幅与浅色格线",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "莫斯科与欧洲中部",
+  "russiaPeriod": "革命与苏联时期",
+  "date": 1934,
+  "yearRange": [
+    1930,
+    1939
+  ],
+  "when": "20 世纪 30 年代",
+  "indexPlace": "俄罗斯 · 梁赞地区 · 馆藏服饰所属地",
+  "place": "梁赞地区 · 馆藏服饰所属地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆藏品"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆藏品",
+  "material": "深色格织裙料、浅色线与窄织带",
+  "short": "馆藏波涅瓦裙由深底浅格织幅和较大的素黑嵌幅构成，下缘用细窄的黄黑织带修边。",
+  "background": "俄罗斯民族博物馆的馆藏资料记录了格织幅、嵌幅和边带。图像由一位年长模特演示裙的围裹方式。",
+  "caveat": "馆藏条目支持裙料与拼接细节。模特年龄、衬衫、头巾、鞋履与具体裙长为展示选择，藏品目录未证实原穿着者年龄。",
+  "sources": [
+    [
+      "俄罗斯民族博物馆 · 梁赞波涅瓦裙",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/659858"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "把素黑嵌幅、稀疏浅色方格与窄黄色裙边作为画面中心。"
+  }
+}

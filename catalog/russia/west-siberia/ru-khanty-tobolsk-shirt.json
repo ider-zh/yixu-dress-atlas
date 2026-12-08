@@ -1,0 +1,43 @@
+{
+  "id": "ru-khanty-tobolsk-shirt",
+  "title": "托博尔斯克省档案中的汉特印花长衫",
+  "country": "俄罗斯",
+  "region": "亚洲",
+  "russiaRegion": "西西伯利亚与阿尔泰",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1889,
+  "yearRange": [
+    1880,
+    1899
+  ],
+  "when": "19 世纪末",
+  "indexPlace": "俄罗斯 · 今西西伯利亚 · 历史托博尔斯克省，馆藏来源地；具体村镇未详",
+  "place": "今西西伯利亚 · 历史托博尔斯克省，馆藏来源地；具体村镇未详",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "印花细棉布、玻璃珠",
+  "short": "长衫主体由连续的赭、红、棕多色印花布裁制，衣身与袖纹相接。短竖领口与两侧袖末分别用显眼的蓝色织物装饰，领口周边另有浅色细边。",
+  "background": "馆藏编号 РЭМ 8-6，以服饰实物记录汉特衣物与印花棉布的结合。托博尔斯克省为历史行政区，不与今天行政界线等同。",
+  "caveat": "馆方分类列为男装，实物描述写作女衬衣。条目暂不限定穿者性别。试穿者、内层长裤、鞋履和后身细节为示意。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 汉特衬衣 РЭМ 8-6",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/171110"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "蓝缘短开口、蓝袖口、赭棕红多色连续印花棉布直身长衫，衣裤搭配从简。"
+  }
+}

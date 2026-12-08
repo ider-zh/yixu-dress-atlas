@@ -1,0 +1,43 @@
+{
+  "id": "ru-moscow-pushkin-square-1992",
+  "title": "普希金广场街拍中的浅色开襟风衣",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "莫斯科与欧洲中部",
+  "russiaPeriod": "当代俄罗斯",
+  "date": 1992,
+  "yearRange": [
+    1992,
+    1992
+  ],
+  "when": "1992 年 4 月 29 日",
+  "indexPlace": "俄罗斯 · 莫斯科 · 普希金广场，档案标注摄影地",
+  "place": "莫斯科 · 普希金广场，档案标注摄影地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆档案照片",
+  "material": "黑白摄影所示浅色风衣与深衣、腿袜",
+  "short": "前景两名迎向镜头的女性中，左侧人物穿及膝附近的浅色开襟风衣，里面露深色短下装、浅色胸前布面及深色腿袜。",
+  "background": "弗拉基米尔·谢尔吉延科于 1992 年 4 月在市中心拍下这张街头照片，档案以《女装时尚》为题。",
+  "caveat": "两名同框女性穿搭各异，本条仅选左侧。配色保留黑白明暗，胸前搭配和腰带为演示，纤维及背面结构未由照片确定。",
+  "sources": [
+    [
+      "俄罗斯摄影史 · 1992 年普希金广场档案照片",
+      "https://russiainphoto.ru/photos/24175/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "另作匿名女模和街道，保留浅风衣敞穿、深短下装和腿袜的比例。"
+  }
+}

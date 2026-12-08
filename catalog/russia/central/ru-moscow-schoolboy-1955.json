@@ -1,0 +1,44 @@
+{
+  "id": "ru-moscow-schoolboy-1955",
+  "title": "莫斯科男童校服的束带、短门襟与帽檐",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "莫斯科与欧洲中部",
+  "russiaPeriod": "革命与苏联时期",
+  "date": 1955,
+  "yearRange": [
+    1955,
+    1955
+  ],
+  "when": "1955 年 9 月 1 日",
+  "indexPlace": "俄罗斯 · 莫斯科 · 原第 646 号学校门前，照片摄地",
+  "place": "莫斯科 · 原第 646 号学校门前，照片摄地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白照片所示深色套衫、长裤、帽与腰带",
+  "short": "照片右侧学童着长袖深色套衫，扣子集中在领口以下短幅内。浅尖领、带方扣的腰带、深色有檐帽和直筒长裤可在照片辨认。",
+  "background": "档案题注将照片标为开学日，两名校童穿相近的上衣和长裤，并携带书包。",
+  "caveat": "复原选取右侧孩子的衣装。配色沿用黑白明暗，帽章略去，纤维和外套不可见部分未由相片证实。",
+  "sources": [
+    [
+      "俄罗斯摄影史 · 原第 646 号学校门前的两个男童",
+      "https://russiainphoto.ru/photos/263108/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名男童以贴边有檐帽、尖领短门襟长衫、束腰带和深长裤演示，变换原环境。"
+  }
+}

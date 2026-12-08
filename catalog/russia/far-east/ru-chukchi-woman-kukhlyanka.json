@@ -1,0 +1,43 @@
+{
+  "id": "ru-chukchi-woman-kukhlyanka",
+  "title": "瓦耶吉楚科奇女式砖棕连帽鹿皮外衣",
+  "country": "俄罗斯",
+  "region": "亚洲",
+  "russiaRegion": "远东",
+  "russiaPeriod": "革命与苏联时期",
+  "date": 1964,
+  "yearRange": [
+    1960,
+    1969
+  ],
+  "when": "20 世纪 60 年代",
+  "indexPlace": "俄罗斯 · 楚科奇自治区 · 阿纳德尔区瓦耶吉，馆藏来源地",
+  "place": "楚科奇自治区 · 阿纳德尔区瓦耶吉，馆藏来源地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "驯鹿皮和毛、水獭毛、玻璃珠、棉线、毛线等",
+  "short": "上层套头衣为砖棕色，宽袖、连帽，前胸有浅毛围出的护片。领下有珠饰圆形单元及垂条，下摆和腕端见浅毛缘。",
+  "background": "馆藏编号 РЭМ 12905-6。博物馆将它记录为夏秋节庆外衣，并记载鹿皮的外表用桤木树皮液染色，内层保留修短毛，前后装饰包括彩珠和垂穗。",
+  "caveat": "衣物的复原以展示正面为依据。鞋袜只作穿用示意，未复现馆方所述背面腰带细节。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 瓦耶吉女式套头鹿皮长衣 РЭМ 12905-6",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/674411"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "真人穿砖棕连帽皮衣与浅毛胸片及袖端、下摆，少量胸部垂饰对应实物。"
+  }
+}

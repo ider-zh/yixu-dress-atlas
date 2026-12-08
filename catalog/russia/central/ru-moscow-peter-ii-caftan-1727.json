@@ -1,0 +1,48 @@
+{
+  "id": "ru-moscow-peter-ii-caftan-1727",
+  "title": "彼得二世礼服外套的金绣宽袖口与袋盖",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "莫斯科与欧洲中部",
+  "russiaPeriod": "帝国前中期",
+  "date": 1727,
+  "yearRange": [
+    1727,
+    1727
+  ],
+  "when": "馆藏定为 1727 年",
+  "indexPlace": "俄罗斯 · 莫斯科 · 加冕仪式关联地",
+  "place": "莫斯科 · 加冕仪式关联地",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "博物馆藏品"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆藏品",
+  "material": "银灰色衣地、金属线刺绣",
+  "short": "浅灰银色长外套的前缘、宽翻袖口和低位袋盖装饰有金色纹样，前下摆略向两侧展开。",
+  "background": "馆方将此外套列为彼得二世的加冕礼服组成部分，记录制作时间为 1727 年、制作地为法国。莫斯科的实际加冕仪式在 1728 年举行，少年服装的尺度和装饰可从藏品观察。",
+  "caveat": "内衬、衬衫、裤装和鞋在复原中为演示。年龄依据礼服关联的穿着者，复原人物不参照其肖像。",
+  "sources": [
+    [
+      "莫斯科克里姆林宫博物馆 · 彼得二世加冕礼服外套",
+      "https://collectiononline.kreml.ru/en/entity/OBJECT/51575"
+    ],
+    [
+      "克里姆林宫博物馆研究文集 · 加冕日期",
+      "https://kreml.ru/storage/mediafiles/files/researches/26932/12bikovasbor27.pdf#page=23"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "由匿名少年演示浅银灰长外套、金色绣边、大袋盖和翻袖口。"
+  }
+}

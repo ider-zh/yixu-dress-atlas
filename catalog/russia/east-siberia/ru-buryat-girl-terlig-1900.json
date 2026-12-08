@@ -1,0 +1,48 @@
+{
+  "id": "ru-buryat-girl-terlig-1900",
+  "title": "外贝加尔布里亚特少女的阶梯襟深红长袍",
+  "country": "俄罗斯",
+  "region": "亚洲",
+  "russiaRegion": "东西伯利亚",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1900,
+  "yearRange": [
+    1891,
+    1910
+  ],
+  "when": "约 19 世纪末至 20 世纪初",
+  "indexPlace": "俄罗斯 · 外贝加尔地区 · 历史外贝加尔州，馆藏来源地",
+  "place": "外贝加尔地区 · 历史外贝加尔州，馆藏来源地",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "丝织物、棉织物",
+  "short": "这件少女长袍（тэрлиг）以深红为主，前襟折转成阶梯状，黑色襟片镶浅色纹边。袖口有蓝带，下裙处分布多层对比色横带。",
+  "background": "馆藏编号 РЭМ 8762-19373。博物馆在同地区服饰比较中将少女衣着视为儿童服饰向成年女装过渡的一类。此处按藏品的少女分类登记，未给单件附加确切年龄。",
+  "caveat": "衣襟、袖缘和裙带据实物正面；头饰、内层、鞋型与后身闭合结构均非单件已知。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 布里亚特少女长袍 РЭМ 8762-19373",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/114770"
+    ],
+    [
+      "俄罗斯民族志博物馆 · 外贝加尔服饰与年龄分类",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/779129"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以正面阶梯襟、深红长裙和蓝袖端为主，匿名少女自然直立展示着装关系。"
+  }
+}

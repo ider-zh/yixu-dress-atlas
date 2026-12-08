@@ -1,0 +1,43 @@
+{
+  "id": "ru-dagestan-wrapped-daywear",
+  "title": "达吉斯坦成年女子的包头披巾",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "南俄罗斯与北高加索",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1910,
+  "yearRange": [
+    1905,
+    1915
+  ],
+  "when": "约 1905–1915 年",
+  "indexPlace": "俄罗斯 · 今俄罗斯达吉斯坦共和国，档案未注明村镇",
+  "place": "今俄罗斯达吉斯坦共和国，档案未注明村镇",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "披巾与长裙"
+  ],
+  "evidence": true,
+  "evidenceType": "披巾与长裙",
+  "material": "披巾及长裙面料未详",
+  "short": "浅褐色披巾从头顶裹至肩胸，和深蓝紫的长裙形成层次。",
+  "background": "美国国会图书馆所藏普罗库金–戈尔斯基彩色摄影，记录了五位人物的不同披裹方式。图示采用照片前列靠左者的穿法。",
+  "caveat": "档案未记人物年龄、族属与面料。图示采用成熟成年形象，面部和鞋履细节为推定。",
+  "sources": [
+    [
+      "美国国会图书馆｜达吉斯坦人物",
+      "https://www.loc.gov/item/2018679952/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以档案前列靠左者的浅褐色围裹披巾和暗蓝紫长裙为依据。"
+  }
+}

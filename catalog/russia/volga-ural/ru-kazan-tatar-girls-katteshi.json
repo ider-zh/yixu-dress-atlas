@@ -1,0 +1,44 @@
+{
+  "id": "ru-kazan-tatar-girls-katteshi",
+  "title": "喀山鞑靼少女的卡捷希小帽",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "伏尔加河流域与乌拉尔",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1895,
+  "yearRange": [
+    1880,
+    1910
+  ],
+  "when": "19 世纪末—20 世纪初",
+  "indexPlace": "俄罗斯 · 旧喀山省下乌拉村，今俄罗斯鞑靼斯坦共和国",
+  "place": "旧喀山省下乌拉村，今俄罗斯鞑靼斯坦共和国",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "小帽"
+  ],
+  "evidence": true,
+  "evidenceType": "小帽",
+  "material": "红丝绒、纸板、仿珍珠",
+  "short": "低矮红丝绒小帽的硬质帽墙与软顶形成对比，正面以仿珍珠绣花。",
+  "background": "俄民族志博物馆藏 РЭМ 6983-11，帽高约 5 厘米、帽顶直径约 14 厘米。馆方记载此类帽为喀山鞑靼少女佩饰。",
+  "caveat": "图中呈现帽佩戴在头顶的近似比例。发式、帽以外的衣着和场景为推定。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆｜喀山鞑靼少女小帽",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/193843"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以低矮红丝绒帽、硬帽墙、软布顶及正面珍珠色小刺绣为中心。"
+  }
+}

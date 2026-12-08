@@ -1,0 +1,47 @@
+{
+  "id": "ru-southern-ural-bashkir-woman",
+  "title": "南乌拉尔巴什基尔女子的红披巾与胸饰",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "伏尔加河流域与乌拉尔",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1910,
+  "yearRange": [
+    1910,
+    1910
+  ],
+  "when": "1910 年",
+  "indexPlace": "俄罗斯 · 旧地名 Эхья，俄罗斯乌拉尔山区；据摄影档案地名归入伏尔加—乌拉尔",
+  "place": "旧地名 Эхья，俄罗斯乌拉尔山区；据摄影档案地名归入伏尔加—乌拉尔",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "披巾与胸饰"
+  ],
+  "evidence": true,
+  "evidenceType": "披巾与胸饰",
+  "material": "纺织物、银色金属饰片，具体材质未详",
+  "short": "红色披巾垂落在肩上，胸前排布多层银色圆饰，浅色衣袖从下面露出。",
+  "background": "普罗库金–戈尔斯基 1910 年摄影记录。可依据彩色影像观察披巾、胸饰、袖口及下装的色彩搭配。",
+  "caveat": "原照为坐姿，下装裁法受到遮挡；图中长裙式下摆和鞋履为推定。人物确切住址与饰片材质未详。",
+  "sources": [
+    [
+      "美国国会图书馆｜巴什基尔女子",
+      "https://www.loc.gov/pictures/item/2018679647/"
+    ],
+    [
+      "普罗库金–戈尔斯基摄影档案｜拍摄地点与日期",
+      "https://prokudinarchive.com/work/598"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "再现红色披巾、多排银色圆饰、浅色袖子与灰绿色下装。"
+  }
+}

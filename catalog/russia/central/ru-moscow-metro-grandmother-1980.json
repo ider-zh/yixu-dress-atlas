@@ -1,0 +1,44 @@
+{
+  "id": "ru-moscow-metro-grandmother-1980",
+  "title": "莫斯科地铁长者的深色外衣与对比纹头巾",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "莫斯科与欧洲中部",
+  "russiaPeriod": "革命与苏联时期",
+  "date": 1980,
+  "yearRange": [
+    1980,
+    1980
+  ],
+  "when": "1980 年",
+  "indexPlace": "俄罗斯 · 莫斯科 · 地铁车厢，档案摄地",
+  "place": "莫斯科 · 地铁车厢，档案摄地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白照片可见织物头巾与深色外衣",
+  "short": "照片后方长者将浅色图形醒目的头巾贴着发际围过头顶，然后在面部两侧下垂。图案在折叠处断续可见，身上外衣为深色。",
+  "background": "米哈伊尔·达舍夫斯基的《祖母与孙女》记录 1980 年莫斯科地铁中的两代人。本条取后方长者的头巾与外衣。",
+  "caveat": "原照只清楚表现头部和肩部，头巾系结、外衣衣长、纤维、原色及扣型未确定。复原另设人物和场景。",
+  "sources": [
+    [
+      "俄罗斯摄影史 · 达舍夫斯基《祖母与孙女》",
+      "https://russiainphoto.ru/photos/226731/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "另作匿名长者，保留头巾在额缘的明暗图形、裹覆和深色肩部。"
+  }
+}

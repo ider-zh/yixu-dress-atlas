@@ -1,0 +1,47 @@
+{
+  "id": "ru-north-caucasus-alanic-kaftan",
+  "title": "北高加索阿兰式丝缘长袍",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "南俄罗斯与北高加索",
+  "russiaPeriod": "早期考古文化",
+  "date": 749,
+  "yearRange": [
+    600,
+    899
+  ],
+  "when": "约 7–9 世纪",
+  "indexPlace": "俄罗斯 · 今俄罗斯西北高加索，馆方判定的服饰分布范围包括今卡拉恰伊–切尔克斯与卡巴尔达–巴尔卡尔一带",
+  "place": "今俄罗斯西北高加索，馆方判定的服饰分布范围包括今卡拉恰伊–切尔克斯与卡巴尔达–巴尔卡尔一带",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "长袍"
+  ],
+  "evidence": true,
+  "evidenceType": "长袍",
+  "material": "平纹亚麻、纹样丝织物、毛皮",
+  "short": "素色亚麻长袍以纹样丝织带装饰交叠的前襟和边缘，内侧留有毛皮。",
+  "background": "大都会艺术博物馆藏 1996.78.1。亚麻袍料与不同图案的丝织缘饰结合，可用来观察西北高加索的衣物构造。",
+  "caveat": "年代按现行馆藏条目；馆方只将其归入北高加索的一组相似纺织品，确切出土点未公布。图中完整的穿着形态为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆｜阿兰式长袍",
+      "https://www.metmuseum.org/art/collection/search/327518"
+    ],
+    [
+      "大都会艺术博物馆期刊｜同类长袍与长袜",
+      "https://www.metmuseum.org/met-publications/mans-caftan-leggings-from-caucasus-8-to-10-c-genealogy-the-metropolitan-museum-journal-v-36-2001"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保留原物的素色长袍、斜交前襟和窄纹样丝缘，配素色下装。"
+  }
+}

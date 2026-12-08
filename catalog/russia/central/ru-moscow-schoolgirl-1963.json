@@ -1,0 +1,44 @@
+{
+  "id": "ru-moscow-schoolgirl-1963",
+  "title": "莫斯科女学生的白围裙与深色校服",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "莫斯科与欧洲中部",
+  "russiaPeriod": "革命与苏联时期",
+  "date": 1963,
+  "yearRange": [
+    1963,
+    1963
+  ],
+  "when": "1963 年",
+  "indexPlace": "俄罗斯 · 莫斯科 · 高尔基街照相馆，档案拍摄地",
+  "place": "莫斯科 · 高尔基街照相馆，档案拍摄地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "照片所示白围裙、深色裙装与浅色领袖口",
+  "short": "正面照片可见深色长袖裙上罩白围裙。围裙过肩较宽，至腰间收窄再向下展开。深裙袖端和颈前可见浅色袖口与尖领。",
+  "background": "档案记载这位莫斯科学校学生在马雅可夫斯基地铁站附近的照相馆留影。白围裙与深裙的层次在原图清晰可辨。",
+  "caveat": "影像保留黑白层次。围裙背面交带、织物成分和鞋色未由原照确定。",
+  "sources": [
+    [
+      "俄罗斯摄影史 · 1963 年莫斯科女学生肖像",
+      "https://russiainphoto.ru/photos/258244/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "另作匿名女童与学校内景，重现尖领白袖口、白围裙和深色裙。"
+  }
+}

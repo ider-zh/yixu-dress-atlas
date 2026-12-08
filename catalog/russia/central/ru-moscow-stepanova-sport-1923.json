@@ -1,0 +1,43 @@
+{
+  "id": "ru-moscow-stepanova-sport-1923",
+  "title": "莫斯科运动服草图的方领与红白竖条",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "莫斯科与欧洲中部",
+  "russiaPeriod": "革命与苏联时期",
+  "date": 1923,
+  "yearRange": [
+    1923,
+    1923
+  ],
+  "when": "1923 年设计",
+  "indexPlace": "俄罗斯 · 莫斯科 · 馆方标注的草图设计地",
+  "place": "莫斯科 · 馆方标注的草图设计地",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服装设计草图"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服装设计草图",
+  "material": "草图以墨和彩线表现红白、黑的织物配色",
+  "short": "方领套头短袖上衣的衣身红白相间，黑袖末端沿同样的条纹收边。宽腿黑短裤的裤口也有窄红白边，腰部有一道深红线。",
+  "background": "瓦尔瓦拉·斯捷潘诺娃为运动服绘下几何结构。察里津诺博物馆编号 Гр-1409、КП-15478 的图纸写明作于 1923 年莫斯科。",
+  "caveat": "依据的是设计稿和馆方说明，无法据此确定是否制成或被特定人物穿用，也无法确定布料。图中袜、鞋和面料质地为演示。",
+  "sources": [
+    [
+      "察里津诺博物馆 · 斯捷潘诺娃运动服草图及馆藏说明",
+      "https://tsaritsyno-museum.ru/the_museum/collection/tkani-kostyum/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "将方领、红白竖条、黑短袖及宽腿短裤按草图独立演示于真人。"
+  }
+}

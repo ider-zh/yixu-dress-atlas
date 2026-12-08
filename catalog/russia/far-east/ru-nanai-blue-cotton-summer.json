@@ -1,0 +1,43 @@
+{
+  "id": "ru-nanai-blue-cotton-summer",
+  "title": "阿纽伊河纳奈女式夏季蓝棉袍",
+  "country": "俄罗斯",
+  "region": "亚洲",
+  "russiaRegion": "远东",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1900,
+  "yearRange": [
+    1891,
+    1910
+  ],
+  "when": "约 19 世纪末至 20 世纪初",
+  "indexPlace": "俄罗斯 · 哈巴罗夫斯克边疆区 · 阿纽伊河流域，档案称塔赫萨列村",
+  "place": "哈巴罗夫斯克边疆区 · 阿纽伊河流域，档案称塔赫萨列村",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "棉布、丝线、玻璃纽扣",
+  "short": "浅蓝棉布长袍为宽袖、斜交襟，领口有丝线旋曲饰样，左襟边、袖外段和下摆由数道色带对照围边，裙摆下部有小浅色扣。",
+  "background": "馆藏编号 РЭМ 1871-23。棉质袍服依馆方说明是纳奈女性夏日常服，馆藏记录为中国棉布。与阿纽伊河另件鱼皮袍可作材料对照。",
+  "caveat": "试穿图据馆藏正面配色，内搭、鞋履和背缝未获确证；扣件细部只示其位置。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 纳奈夏季蓝棉袍 РЭМ 1871-23",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/410197"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名女性穿浅蓝斜交襟长袍，深蓝拼袖、数色袖边及下缘，内搭采用素色。"
+  }
+}

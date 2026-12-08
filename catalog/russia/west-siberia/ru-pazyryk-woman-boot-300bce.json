@@ -1,0 +1,43 @@
+{
+  "id": "ru-pazyryk-woman-boot-300bce",
+  "title": "阿尔泰巴泽雷克二号冢的赤褐纹饰女靴",
+  "country": "俄罗斯",
+  "region": "亚洲",
+  "russiaRegion": "西西伯利亚与阿尔泰",
+  "russiaPeriod": "早期考古文化",
+  "date": -295,
+  "yearRange": [
+    -300,
+    -290
+  ],
+  "when": "约公元前 300–290 年",
+  "indexPlace": "俄罗斯 · 阿尔泰共和国 · 巴泽雷克谷地二号冢，出土地",
+  "place": "阿尔泰共和国 · 巴泽雷克谷地二号冢，出土地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土鞋履"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土鞋履",
+  "material": "皮革、织物与金属饰件",
+  "short": "靴筒约 36 厘米。皮面有赤褐色曲线装饰，外底沿周缘和腰部有分区饰线，底心散布浅色小饰点。",
+  "background": "冬宫收藏，华盛顿大学丝绸之路项目以馆藏图像和鲁登科的发掘报告辨识这件长靴。该项目将二号冢约定在公元前 300 至 290 年。出土地是今俄罗斯阿尔泰，时代属于巴泽雷克文化。",
+  "caveat": "复原仅据公开图像演示鞋履，配搭衣裤、左右靴成对的表现和配色为推定。不复现墓葬场景、人物身份或祭礼。",
+  "sources": [
+    [
+      "华盛顿大学丝绸之路项目 · 冬宫藏巴泽雷克女靴及来源",
+      "https://depts.washington.edu/silkroad/museums/shm/shmpazyryk.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名成年人斜坐穿赤褐中筒装饰皮靴，一只轻抬以示细小浅饰点与底边，衣裤从简。"
+  }
+}

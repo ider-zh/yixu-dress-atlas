@@ -1,0 +1,44 @@
+{
+  "id": "ru-moscow-infant-1906",
+  "title": "莫斯科肖像中婴儿浅色衣的镂空肩片",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "莫斯科与欧洲中部",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1906,
+  "yearRange": [
+    1906,
+    1906
+  ],
+  "when": "1906 年",
+  "indexPlace": "俄罗斯 · 莫斯科 · 档案标注的拍摄地",
+  "place": "莫斯科 · 档案标注的拍摄地",
+  "group": [
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆档案照片",
+  "material": "照片所示浅色织物与镂空花边",
+  "short": "婴儿穿浅色衣，领口呈宽圆形。肩部和胸上有镂空花边层片，下面衣料在胸前聚拢，垂至腿部。",
+  "background": "莫斯科多媒体艺术博物馆与莫斯科摄影之家收藏的 1906 年肖像，为帝国晚期城镇婴儿照相装束提供个案。",
+  "caveat": "原照为黑白，裙摆长度、背面开合和纤维成分未详。复原以另一名照护者安全抱扶婴儿，照护者和配搭为演示。",
+  "sources": [
+    [
+      "俄罗斯摄影史 · 1906 年莫斯科婴儿档案照片",
+      "https://russiainphoto.ru/photos/3299/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "另作照护者与着衣婴儿的姿势，保留浅色宽圆领、肩胸镂空花边和下部衣褶。"
+  }
+}

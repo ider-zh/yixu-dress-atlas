@@ -1,0 +1,47 @@
+{
+  "id": "ru-altai-chegedek-1900",
+  "title": "阿尔泰黑色长背心的橙红折带与下摆",
+  "country": "俄罗斯",
+  "region": "亚洲",
+  "russiaRegion": "西西伯利亚与阿尔泰",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1897,
+  "yearRange": [
+    1891,
+    1904
+  ],
+  "when": "约 19 世纪末至 20 世纪初",
+  "indexPlace": "俄罗斯 · 阿尔泰地区 · 历史托木斯克省比斯克县，档案采集区域",
+  "place": "阿尔泰地区 · 历史托木斯克省比斯克县，档案采集区域",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "棉布、棉绒织物、织锦、金属光泽线材、毛线",
+  "short": "黑色长背心（чегедек）无袖，肩胸开口宽阔，沿几乎全黑的衣面可辨橙红与浅黄多层饰带，饰带也沿前襟下段与下摆转折。",
+  "background": "馆藏编号 РЭМ 598-8。阿尔泰生物圈保护区介绍，同名长背心可因场景而有日用、节庆等不同版本，实物所示为比斯克县来源的一件。",
+  "caveat": "主图据背心正面形制演示。内袍、鞋履和侧缝为搭配推定，这件藏品的具体穿用场景未详。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 阿尔泰无袖长背心 РЭМ 598-8",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/240469"
+    ],
+    [
+      "阿尔泰生物圈保护区 · 阿尔泰服饰",
+      "https://altzapovednik.ru/info/kultura/odezda-altaitsev.aspx"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以成年真人呈现黑色无袖长背心和橙金饰边，内层用素色深红长袖。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ru-arkhangelsk-crimson-sbornik",
+  "title": "阿尔汉格尔斯克绯红褶脊头冠",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "西北与欧洲北部",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1875,
+  "yearRange": [
+    1851,
+    1900
+  ],
+  "when": "19 世纪下半叶",
+  "indexPlace": "俄罗斯 · 历史阿尔汉格尔斯克省，馆藏归属",
+  "place": "历史阿尔汉格尔斯克省，馆藏归属",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "头饰"
+  ],
+  "evidence": true,
+  "evidenceType": "头饰",
+  "material": "帆布、绯红纹织缎、棕色印花布衬里、金属线和织带",
+  "short": "贴额宽金边、向前褶脊与半椭圆后片组成头冠。",
+  "background": "俄罗斯民族志博物馆藏 РЭМ 5500-110，记录主体为一整片绯红纹织缎裁成，后缘可抽紧。宽额饰和顶部刺绣使用花叶纹。",
+  "caveat": "复原图的穿戴角度、发式、外衣与具体年龄为示意。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆藏品 РЭМ 5500-110",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/267829"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_volga",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "半侧头肩像清楚呈现贴额金线花纹、低褶脊和圆后片。"
+  }
+}

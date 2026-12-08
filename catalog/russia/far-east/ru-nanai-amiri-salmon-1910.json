@@ -1,0 +1,47 @@
+{
+  "id": "ru-nanai-amiri-salmon-1910",
+  "title": "阿纽伊河纳奈中年妇女的狗鲑皮长袍",
+  "country": "俄罗斯",
+  "region": "亚洲",
+  "russiaRegion": "远东",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1900,
+  "yearRange": [
+    1891,
+    1910
+  ],
+  "when": "约 19 世纪末至 20 世纪初",
+  "indexPlace": "俄罗斯 · 哈巴罗夫斯克边疆区 · 阿纽伊河流域，档案称乌苏里地区科托巴村",
+  "place": "哈巴罗夫斯克边疆区 · 阿纽伊河流域，档案称乌苏里地区科托巴村",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "狗鲑鱼皮、颜料",
+  "short": "长袍（амири）以暖棕鱼皮裁成宽袖与交叠前片。领边、肩、袖口、左前襟边和下摆有蓝黑曲线饰条。下摆另可见横向的暗红调装饰带。",
+  "background": "藏品编号 РЭМ 1871-21。馆方称这是一类背面没有装饰的纳奈长袍（утуцун），资料将它与中年女性穿着联系起来。",
+  "caveat": "复原强调鱼皮接缝和正面饰带。内着与下身搭配为示意，未给穿着者附加其他社群饰件。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 纳奈鱼皮女袍 РЭМ 1871-21",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/410195"
+    ],
+    [
+      "俄罗斯民族志博物馆 · 纳奈鱼皮加工样本",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/738874"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以中年真人演示暖琥珀色多块鱼皮拼合、交叠襟与深红下摆饰条。"
+  }
+}
