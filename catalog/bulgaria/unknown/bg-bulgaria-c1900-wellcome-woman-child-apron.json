@@ -10,19 +10,41 @@
   "bulgariaRegion": "地点未详",
   "indexPlace": "保加利亚 · 拍摄村落未详",
   "place": "馆藏将照片的制作或出版地列为索菲亚。原照场景在乡村，具体村落以及衣物的制作地未详。",
-  "group": ["女性", "儿童"],
+  "group": [
+    "女性",
+    "儿童"
+  ],
   "evidence": true,
   "evidenceType": "历史照片 · Wellcome Collection 编号 526542i",
   "material": "黑白照片可辨浅色宽袖、深色长身外衣、浅色层叠胸饰、几何纹围裙和儿童条纹织物。纤维、染料与胸饰材质未详。",
-  "tags": ["乡村合影", "几何纹围裙", "胸饰", "条纹童装", "历史照片"],
+  "tags": [
+    "乡村合影",
+    "几何纹围裙",
+    "胸饰",
+    "条纹童装",
+    "历史照片"
+  ],
   "short": "取照片中偏右的提桶女性及其右侧的孩子。女性的浅色宽袖外罩深色长衣，胸前饰物呈倒三角形排列，宽腰带下有数列菱形纹。孩子戴深色软帽，露出条纹袖和竖条纹下装。",
   "background": "这件照片由人类学者埃德温·尼科尔·法莱兹旧藏转入 Wellcome 馆。馆藏题名把照片中的服装描述为民间服饰。保加利亚国家历史博物馆说明，不同地区的民间服装会随工种、原料及庆典场合而变化；这张照片的具体场合和两人的关系均无记载。",
-  "caveat": "穿搭复原沿用单色，取原照三人中的两人，并提亮衣服暗部。孩子下装的轮廓、搭接方式及鞋履部分被遮挡，图中作低限度推定。孩子的确切年龄和性别未详。",
+  "caveat": "取原照可见的女性与儿童衣层；孩子下装轮廓、搭接方式和鞋履部分被遮挡，属于示意。具体年龄和性别未详。 新主图为独立 AI 真人风格试穿示意，不是史料影像；依据不足的色泽、织物和未见部位均不作为证据。",
   "sources": [
-    ["Wellcome Collection · 526542i，约 1900 年女性与儿童照片", "https://wellcomecollection.org/works/mg48vh44"],
-    ["保加利亚国家历史博物馆 · 民族志展览，传统服饰的地域差异", "https://historymuseum.org/hall-ethnography-bulgarian-folk-culture-calendar-holidays-folk-costumes/?lang=en"]
+    [
+      "Wellcome Collection · 526542i，约 1900 年女性与儿童照片",
+      "https://wellcomecollection.org/works/mg48vh44"
+    ],
+    [
+      "保加利亚国家历史博物馆 · 民族志展览，传统服饰的地域差异",
+      "https://historymuseum.org/hall-ethnography-bulgarian-folk-culture-calendar-holidays-folk-costumes/?lang=en"
+    ]
   ],
   "reference": "images/bg-bulgaria-c1900-wellcome-woman-child-apron-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Wellcome Collection，526542i，《Two Bulgarian women with a child wearing national dress》。馆方标记公共领域，未裁切，转为 WebP。"
+  "caption": "Wellcome Collection，526542i，《Two Bulgarian women with a child wearing national dress》。馆方标记公共领域，未裁切，转为 WebP。",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-08",
+    "method": "OpenAI 图像生成；根据史料可见服装结构，采用独立真人风格合成模特重新拍摄构图，未使用原照人物或器物主图。",
+    "promptSummary": "约 1900 年宽袖长衣、菱纹围裙与童装的条纹衣层",
+    "reason": "已核验新图中为独立合成的人物穿着；历史细节仍待独立复核。"
+  }
 }

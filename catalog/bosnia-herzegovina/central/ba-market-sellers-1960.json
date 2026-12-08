@@ -26,7 +26,7 @@
   "material": "灰阶照片；纤维未详",
   "short": "图中靠中部坐姿卖家有贴头包裹、过膝外层及在身前叠放的布面。",
   "background": "摄影题为市场里卖袜子的妇女，保存实际工作情境。",
-  "caveat": "主图取正面清楚处、保留摄影灰阶。照片的其他人物与看不到的布背未纳入。",
+  "caveat": "旧主图是参照灰阶档案的人物图。新版仅示意原照可见的裹头、外衣和身前织物；颜色、背面与衣料厚度不能据此断定。 新主图为独立 AI 真人风格试穿示意，不是史料影像；依据不足的色泽、织物和未见部位均不作为证据。",
   "sources": [
     [
       "波兹南大学摄影档案 · Józef Burszta",
@@ -39,5 +39,12 @@
   ],
   "reference": "images/ba-market-sellers-1960-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "Józef Burszta／波兹南大学数字档案 · CC BY-SA 3.0 PL · 缩放、转码"
+  "caption": "Józef Burszta／波兹南大学数字档案 · CC BY-SA 3.0 PL · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-08",
+    "method": "OpenAI 图像生成；根据史料可见服装结构，采用独立真人风格合成模特重新拍摄构图，未使用原照人物或器物主图。",
+    "promptSummary": "市场袜商，贴头裹布、过膝外层、手持布面",
+    "reason": "已核验新图中为独立合成的人物穿着；历史细节仍待独立复核。"
+  }
 }

@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { access, cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 const root = new URL("../", import.meta.url);
 const fromRoot = name => new URL(name, root);
@@ -51,7 +52,7 @@ const countryLabels = new Map();
 const catalogDirectory = new URL("catalog/", root);
 const catalogFiles = await files("catalog/");
 for (const filename of catalogFiles.filter(file => file.endsWith(".json"))) {
-  const relative = path.relative(catalogDirectory.pathname, filename);
+  const relative = path.relative(fileURLToPath(catalogDirectory), filename);
   const [countryFolder, regionFolder, basename] = relative.split(path.sep);
   const entry = await readJSON(filename);
   checkRecord(entry, relative);
