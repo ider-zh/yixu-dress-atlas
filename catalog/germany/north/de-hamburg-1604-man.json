@@ -1,0 +1,47 @@
+{
+  "id": "de-hamburg-1604-man",
+  "title": "汉堡商人肖像的黑开缝紧身衣与白轮褶领",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "北海沿岸与德国北部",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1604,
+  "yearRange": [
+    1604,
+    1604
+  ],
+  "when": "1604 年",
+  "indexPlace": "德国 · 汉堡 · 市民商人肖像所涉地",
+  "place": "汉堡 · 市民商人肖像所涉地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏肖像画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像画",
+  "material": "深衣料和白亚麻状褶领",
+  "short": "紧身衣色深并带密集开缝，围颈有精细八字交叠领褶，领缘宽出肩颈。",
+  "background": "David Kindt 在汉堡绘制商人 Rudolf Amsinck 的肖像，提供城市商人礼服例。",
+  "caveat": "服饰结构与织物色来自画面，领褶中支撑材料和暗部衣层仍需推定。",
+  "sources": [
+    [
+      "主要图证 · 馆藏肖像画",
+      "https://rkd.nl/images/273476"
+    ],
+    [
+      "荷兰艺术史研究所 · 画像背景",
+      "https://masters-of-mobility.rkdstudies.nl/11-david-kindt-c-1580-1652-portrait-painter-in-hamburg/113-portraits/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "紧身衣色深并带密集开缝，围颈有精细八字交叠领褶，领缘宽出肩颈。 服饰结构与织物色来自画面，领褶中支撑材料和暗部衣层仍需推定。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "de-sorbian-elder",
+  "title": "包岑索布女长者的镂花包巾与浅胸饰片",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "萨克森、萨克森－安哈尔特与图林根",
+  "germanyPeriod": "战后重建与两德",
+  "date": 1952,
+  "yearRange": [
+    1952,
+    1952
+  ],
+  "when": "1952 年 9 月 5 日",
+  "indexPlace": "德国 · 萨克森 · 包岑地区为人物关联地，照片摄于柏林",
+  "place": "萨克森 · 包岑地区为人物关联地，照片摄于柏林",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联邦档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联邦档案照片",
+  "material": "镂花织巾与浅上衣",
+  "short": "年长妇人的深色镂花头巾在下颌系住，浅上衣内有细花胸片，边沿深浅分明。",
+  "background": "联邦档案记录来自包岑地区的索布妇女在柏林活动中出现。",
+  "caveat": "地域按人物出处归类。肩以下影像不清，包巾材料和原色未证。",
+  "sources": [
+    [
+      "主要图证 · 联邦档案照片",
+      "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-16209-0002,_Sorbische_B%C3%A4uerin.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "年长妇人的深色镂花头巾在下颌系住，浅上衣内有细花胸片，边沿深浅分明。 地域按人物出处归类。肩以下影像不清，包巾材料和原色未证。"
+  }
+}

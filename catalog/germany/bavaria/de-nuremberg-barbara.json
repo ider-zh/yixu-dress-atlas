@@ -1,0 +1,44 @@
+{
+  "id": "de-nuremberg-barbara",
+  "title": "纽伦堡年长妇女肖像的素色层叠头巾",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "巴伐利亚",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1514,
+  "yearRange": [
+    1514,
+    1514
+  ],
+  "when": "1514 年",
+  "indexPlace": "德国 · 巴伐利亚 · 纽伦堡，绘制人物活动地点",
+  "place": "巴伐利亚 · 纽伦堡，绘制人物活动地点",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏炭笔肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏炭笔肖像",
+  "material": "绘画所示亚麻状头布与素上衣",
+  "short": "覆盖头颈的浅布分层向耳侧和后肩垂下。可见合体上衣宽圆近方的领缘和肩部窄带。",
+  "background": "柏林版画素描馆藏丢勒在母亲晚年所绘肖像，画中人当时 63 岁。",
+  "caveat": "原图为炭笔。布色、胸衣完整裁剪与未画出的下衣属于复原推定。",
+  "sources": [
+    [
+      "主要图证 · 馆藏炭笔肖像",
+      "https://search.smb.museum/object/obj-1048008"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "覆盖头颈的浅布分层向耳侧和后肩垂下。可见合体上衣宽圆近方的领缘和肩部窄带。 原图为炭笔。布色、胸衣完整裁剪与未画出的下衣属于复原推定。"
+  }
+}

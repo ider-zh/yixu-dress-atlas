@@ -1,0 +1,43 @@
+{
+  "id": "de-berlin-cloche",
+  "title": "魏玛时期柏林肖像中的蕾丝拼面贴檐帽",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "魏玛共和国、纳粹统治与战争",
+  "date": 1927,
+  "yearRange": [
+    1927,
+    1927
+  ],
+  "when": "1927 年",
+  "indexPlace": "德国 · 柏林 · Zander & Labisch 摄影机构关联地",
+  "place": "柏林 · Zander & Labisch 摄影机构关联地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案时装肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "档案时装肖像",
+  "material": "帽料、蕾丝状拼片、天鹅绒质感帽带",
+  "short": "帽冠较低而贴头，正面有大片浅斑细织镶片，额前横过深带，左侧折片突出。下方另见深绒状衣领。",
+  "background": "Zander & Labisch 的时期肖像可核对帽冠、幅饰与额线。",
+  "caveat": "图片只见上半身。颜色、帽料纤维与领边是否为毛皮均待证。",
+  "sources": [
+    [
+      "主要图证 · 档案时装肖像",
+      "https://commons.wikimedia.org/wiki/File:Schoenthan_doris_v_1927.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "帽冠较低而贴头，正面有大片浅斑细织镶片，额前横过深带，左侧折片突出。下方另见深绒状衣领。 图片只见上半身。颜色、帽料纤维与领边是否为毛皮均待证。"
+  }
+}

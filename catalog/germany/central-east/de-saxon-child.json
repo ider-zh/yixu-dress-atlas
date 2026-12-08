@@ -1,0 +1,44 @@
+{
+  "id": "de-saxon-child",
+  "title": "萨克森儿童肖像的绿上衣、露衬开缝与羽帽",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "萨克森、萨克森－安哈尔特与图林根",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1509,
+  "yearRange": [
+    1509,
+    1509
+  ],
+  "when": "1509 年",
+  "indexPlace": "德国 · 萨克森宫廷 · 馆方归属，通常联系维滕贝格",
+  "place": "萨克森宫廷 · 馆方归属，通常联系维滕贝格",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏肖像画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像画",
+  "material": "多色外衣、系带，金色链饰",
+  "short": "绿上衣上可见红白相间开缝及露出的红衬，袖以三色带相连。软帽有小结和多色蓬羽。",
+  "background": "英国国家美术馆藏画据相关家族档案识别六岁时的约翰·腓特烈，作品提供确切儿童宫廷例子。",
+  "caveat": "衣物下缘和背部结构未现于原画，原画装饰与独立模特的搭配按图演示。",
+  "sources": [
+    [
+      "主要图证 · 馆藏肖像画",
+      "https://www.nationalgallery.org.uk/paintings/lucas-cranach-the-elder-portrait-of-johann-friedrich-the-magnanimous"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "绿上衣上可见红白相间开缝及露出的红衬，袖以三色带相连。软帽有小结和多色蓬羽。 衣物下缘和背部结构未现于原画，原画装饰与独立模特的搭配按图演示。"
+  }
+}

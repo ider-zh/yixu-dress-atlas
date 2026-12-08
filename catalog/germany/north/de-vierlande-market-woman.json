@@ -1,0 +1,43 @@
+{
+  "id": "de-vierlande-market-woman",
+  "title": "菲尔兰德女装的绿胸衣、红领巾与粉纹围裙",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "北海沿岸与德国北部",
+  "germanyPeriod": "德意志诸邦、工业化与帝国",
+  "date": 1807,
+  "yearRange": [
+    1807,
+    1807
+  ],
+  "when": "1807 年",
+  "indexPlace": "德国 · 汉堡 · 菲尔兰德，着装传统所涉地",
+  "place": "汉堡 · 菲尔兰德，着装传统所涉地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏着色版画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏着色版画",
+  "material": "草编帽、织物围巾与条纹围裙",
+  "short": "成年女子低阔草帽下露深布帽，颈披红巾，绿无袖前开胸衣露浅袖和前饰，腰部有粉条围裙。",
+  "background": "利珀海德服装图像馆藏可参照一大一小两种装束，细节反映当时汉堡近郊服饰。",
+  "caveat": "画史资料可见造型，具体染料、鞋型与罩衣成分未明。",
+  "sources": [
+    [
+      "主要图证 · 馆藏着色版画",
+      "https://uclab.fh-potsdam.de/refa-catalog/s/c/item/17934/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "成年女子低阔草帽下露深布帽，颈披红巾，绿无袖前开胸衣露浅袖和前饰，腰部有粉条围裙。 画史资料可见造型，具体染料、鞋型与罩衣成分未明。"
+  }
+}

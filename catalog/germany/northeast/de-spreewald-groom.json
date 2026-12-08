@@ -1,0 +1,43 @@
+{
+  "id": "de-spreewald-groom",
+  "title": "施普雷瓦尔德婚礼新郎的高礼帽与深三件套",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "魏玛共和国、纳粹统治与战争",
+  "date": 1931,
+  "yearRange": [
+    1931,
+    1931
+  ],
+  "when": "1931 年 4 月",
+  "indexPlace": "德国 · 勃兰登堡 · 施普雷瓦尔德，档案活动地点",
+  "place": "勃兰登堡 · 施普雷瓦尔德，档案活动地点",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联邦档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联邦档案照片",
+  "material": "深色西服、浅手套与细带饰",
+  "short": "最右男子戴黑高礼帽，穿深外衣、马甲和长裤，胸边垂细带或流苏，双手有浅手套。",
+  "background": "这组婚礼照片可并读新人装束。各角色的衣装区分来自具体合照。",
+  "caveat": "服饰原色和细带材质不可从黑白档案确定。",
+  "sources": [
+    [
+      "主要图证 · 联邦档案照片",
+      "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-11632,_Spreewald,_Wenden-Hochzeit.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "最右男子戴黑高礼帽，穿深外衣、马甲和长裤，胸边垂细带或流苏，双手有浅手套。 服饰原色和细带材质不可从黑白档案确定。"
+  }
+}

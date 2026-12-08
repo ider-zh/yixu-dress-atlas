@@ -1,0 +1,47 @@
+{
+  "id": "de-naumburg-mantle",
+  "title": "瑙姆堡雕像的领下包巾与重披风",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "萨克森、萨克森－安哈尔特与图林根",
+  "germanyPeriod": "中世纪诸邦与城市",
+  "date": 1255,
+  "yearRange": [
+    1240,
+    1270
+  ],
+  "when": "约 13 世纪中叶",
+  "indexPlace": "德国 · 萨克森－安哈尔特 · 瑙姆堡主教座堂，雕像所在地",
+  "place": "萨克森－安哈尔特 · 瑙姆堡主教座堂，雕像所在地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "彩绘石雕"
+  ],
+  "evidence": true,
+  "evidenceType": "彩绘石雕",
+  "material": "石雕所示披风与包巾",
+  "short": "乌塔像的浅巾包住下颌，头戴小花饰冠。重披在肩侧形成深折，胸前可辨固定饰片和带状构件。",
+  "background": "主教座堂捐建者群像呈现 13 世纪雕刻者理解的贵族衣着。",
+  "caveat": "雕像制作年代与人物在世年代不同。织物成分、色相、披坠闭合和下衣系结均有推定。",
+  "sources": [
+    [
+      "主要图证 · 彩绘石雕",
+      "https://commons.wikimedia.org/wiki/File:Naumburg-Uta.JPG"
+    ],
+    [
+      "联合国教科文组织 · 瑙姆堡主教座堂",
+      "https://whc.unesco.org/en/list/1470/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "乌塔像的浅巾包住下颌，头戴小花饰冠。重披在肩侧形成深折，胸前可辨固定饰片和带状构件。 雕像制作年代与人物在世年代不同。织物成分、色相、披坠闭合和下衣系结均有推定。"
+  }
+}

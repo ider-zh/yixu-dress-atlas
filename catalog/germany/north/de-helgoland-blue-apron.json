@@ -1,0 +1,43 @@
+{
+  "id": "de-helgoland-blue-apron",
+  "title": "黑尔戈兰岛女装的蓝围裙与赭色下裙",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "北海沿岸与德国北部",
+  "germanyPeriod": "德意志诸邦、工业化与帝国",
+  "date": 1895,
+  "yearRange": [
+    1890,
+    1900
+  ],
+  "when": "约 1890–1900 年",
+  "indexPlace": "德国 · 石勒苏益格－荷尔斯泰因 · 黑尔戈兰岛，照片地点",
+  "place": "石勒苏益格－荷尔斯泰因 · 黑尔戈兰岛，照片地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色石印照片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色石印照片",
+  "material": "印纹衣料、围裙和白包帽",
+  "short": "左侧女子着浅印纹肩饰、深短袖与蓝灰围裙，红褐裙部近底有宽浅饰缘。配白包帽，内层袜未能辨清。",
+  "background": "美国国会图书馆藏黑尔戈兰女性群像保留同地几件差异明显的地方装束。",
+  "caveat": "依据左位衣装。原片低裙边更偏赭黄，复原中的冷色边和浅袜是演示。",
+  "sources": [
+    [
+      "主要图证 · 彩色石印照片",
+      "https://www.loc.gov/pictures/item/2002713873/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "左侧女子着浅印纹肩饰、深短袖与蓝灰围裙，红褐裙部近底有宽浅饰缘。配白包帽，内层袜未能辨清。 依据左位衣装。原片低裙边更偏赭黄，复原中的冷色边和浅袜是演示。"
+  }
+}

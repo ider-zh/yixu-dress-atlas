@@ -1,0 +1,47 @@
+{
+  "id": "de-hamburg-1604-woman",
+  "title": "汉堡移民商妇肖像的红金条纹衣与硬褶领",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "北海沿岸与德国北部",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1604,
+  "yearRange": [
+    1604,
+    1604
+  ],
+  "when": "1604 年",
+  "indexPlace": "德国 · 汉堡 · 商人家庭肖像所涉地",
+  "place": "汉堡 · 商人家庭肖像所涉地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏肖像画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像画",
+  "material": "红色织物、黑绒、白轮褶及金链",
+  "short": "衣袖及前身的红色开缝有金线包缘，胸衣深暗，上方宽大白褶领，白花边小帽与垂件金链同见。",
+  "background": "David Kindt 所绘 Isabeau Amsinck 来自迁入汉堡的商人家族，肖像记录有明确约束条件的精英衣着。",
+  "caveat": "按单件画中表现复原。领撑、金属成分和紧身固定处为推定。",
+  "sources": [
+    [
+      "主要图证 · 馆藏肖像画",
+      "https://rkd.nl/images/273479"
+    ],
+    [
+      "荷兰艺术史研究所 · 画像背景",
+      "https://masters-of-mobility.rkdstudies.nl/11-david-kindt-c-1580-1652-portrait-painter-in-hamburg/113-portraits/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "衣袖及前身的红色开缝有金线包缘，胸衣深暗，上方宽大白褶领，白花边小帽与垂件金链同见。 按单件画中表现复原。领撑、金属成分和紧身固定处为推定。"
+  }
+}

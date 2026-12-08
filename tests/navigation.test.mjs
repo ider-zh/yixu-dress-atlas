@@ -2870,3 +2870,33 @@ test("Jamaica combines geographic, historical and age filters with a stable deta
   assert.equal(result.node("#jamaica-region-filter").hidden, true);
   assert.equal(result.writtenUrl().searchParams.has("jamaicaRegion"), false);
 });
+
+test("Germany retains all eight periods before catalog records are loaded", () => {
+  const atlas = load("?view=time&country=德国",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "德国"))');
+  assert.equal(atlas.node("#heading").textContent, "德国服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 8);
+  assert.equal(atlas.node("#germany-region-filter").hidden, true);
+});
+
+test("Germany combines regions, periods and age with a stable detail link", () => {
+  const atlas = load("?view=time&country=德国");
+  const records = atlas.evaluate("getItems()");
+  const named = new Set(records.map(item => item.germanyRegion).filter(region => region !== "地点未详"));
+  assert.equal(named.size, 7);
+  assert(atlas.node("#period-rail").children.slice(1).every(stage => !stage.disabled));
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified"));
+
+  const params = new URLSearchParams({view: "time", country: "德国",
+    germanyRegion: "萨克森、萨克森－安哈尔特与图林根", period: "宗教改革与近世诸邦", who: "儿童"});
+  const result = load("?" + params + "#de-saxon-child");
+  assert.equal(result.node("#detail").open, true);
+  assert.equal(result.node("#germany-region").value, "萨克森、萨克森－安哈尔特与图林根");
+  assert.deepEqual(Array.from(result.evaluate("getItems()"), item => item.id), ["de-saxon-child"]);
+  result.evaluate('setCountry("牙买加")');
+  assert.equal(result.node("#germany-region-filter").hidden, true);
+  assert.equal(result.writtenUrl().searchParams.has("germanyRegion"), false);
+});

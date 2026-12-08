@@ -1,0 +1,43 @@
+{
+  "id": "de-glauberg-leaf-cap",
+  "title": "格劳贝格凯尔特石雕的双叶状大帽",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "黑森、莱茵兰－普法尔茨与萨尔",
+  "germanyPeriod": "史前聚落与罗马时代",
+  "date": -425,
+  "yearRange": [
+    -450,
+    -400
+  ],
+  "when": "约公元前 420 年",
+  "indexPlace": "德国 · 黑森 · 格劳贝格，出土地",
+  "place": "黑森 · 格劳贝格，出土地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古石雕"
+  ],
+  "evidence": true,
+  "evidenceType": "考古石雕",
+  "material": "石雕所示高帽、颈环及层衣形态",
+  "short": "石像头顶两侧高出宽叶形凸瓣，环饰在颈前可见。雕刻中服饰块面和衣层较清楚。",
+  "background": "格劳贝格凯尔特世界博物馆将石雕与墓地有关的精英表现相联系。",
+  "caveat": "没有这顶帽子的完整织物，帽体结构和原色未证。石雕对应帽形及颈环，复原肩披仅作展示。",
+  "sources": [
+    [
+      "主要图证 · 考古石雕",
+      "https://museum.keltenwelt-glauberg.de/en/mediathek/024-statue-eines-herrschers/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "石像头顶两侧高出宽叶形凸瓣，环饰在颈前可见。雕刻中服饰块面和衣层较清楚。 没有这顶帽子的完整织物，帽体结构和原色未证。石雕对应帽形及颈环，复原肩披仅作展示。"
+  }
+}

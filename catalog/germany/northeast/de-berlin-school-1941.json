@@ -1,0 +1,48 @@
+{
+  "id": "de-berlin-school-1941",
+  "title": "柏林女童入学照的浅印花衫与深背带裙",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "魏玛共和国、纳粹统治与战争",
+  "date": 1941,
+  "yearRange": [
+    1941,
+    1941
+  ],
+  "when": "1941 年",
+  "indexPlace": "德国 · 柏林 · 城市博物馆学校照片集所记地点",
+  "place": "柏林 · 城市博物馆学校照片集所记地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆档案照片",
+  "material": "浅印纹布、深裙料与袜鞋",
+  "short": "原照匿名儿童穿浅色短袖小花衣衫，搭宽深背带和较短裙，配浅短袜和深色鞋带结构。",
+  "background": "柏林城市博物馆以首次上学日为题的档案记录，1941 年的个案照片保留了衣着全貌。",
+  "caveat": "黑白档案仅显示花纹与明暗，裙料与袜的纤维未知。主图的面孔、姿势和环境均另设。",
+  "sources": [
+    [
+      "主要图证 · 博物馆档案照片",
+      "https://ersterschultag.berlin.museum/wp-content/uploads/2017/04/Berlin-1941-Name-unbekannt-Sammlung-Stadtmuseum-447x705.jpg"
+    ],
+    [
+      "柏林城市博物馆 · 主题档案",
+      "https://ersterschultag.berlin.museum/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "原照匿名儿童穿浅色短袖小花衣衫，搭宽深背带和较短裙，配浅短袜和深色鞋带结构。 黑白档案仅显示花纹与明暗，裙料与袜的纤维未知。主图的面孔、姿势和环境均另设。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "de-spreewald-bride",
+  "title": "施普雷瓦尔德婚礼新娘的大幅白头纱与格围裙",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "魏玛共和国、纳粹统治与战争",
+  "date": 1931,
+  "yearRange": [
+    1931,
+    1931
+  ],
+  "when": "1931 年 4 月",
+  "indexPlace": "德国 · 勃兰登堡 · 施普雷瓦尔德，档案活动地点",
+  "place": "勃兰登堡 · 施普雷瓦尔德，档案活动地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联邦档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联邦档案照片",
+  "material": "白纱、深色长袖上装及浅格围裙",
+  "short": "靠右新娘的大白头饰沿脸侧折垂，深色长袖衣合身，浅格围裙遮住深长裙前部。",
+  "background": "联邦档案将合照注明为施普雷瓦尔德索布婚礼，其中新人、陪伴者衣着有别。",
+  "caveat": "颜色按黑白图推定。复原保持外部折幅，下层衣口和鞋型为示意。",
+  "sources": [
+    [
+      "主要图证 · 联邦档案照片",
+      "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-11632,_Spreewald,_Wenden-Hochzeit.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "靠右新娘的大白头饰沿脸侧折垂，深色长袖衣合身，浅格围裙遮住深长裙前部。 颜色按黑白图推定。复原保持外部折幅，下层衣口和鞋型为示意。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "de-vierlande-market-girl",
+  "title": "菲尔兰德女孩的深围裙、红袜与低草帽",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "北海沿岸与德国北部",
+  "germanyPeriod": "德意志诸邦、工业化与帝国",
+  "date": 1807,
+  "yearRange": [
+    1807,
+    1807
+  ],
+  "when": "1807 年",
+  "indexPlace": "德国 · 汉堡 · 菲尔兰德，着装传统所涉地",
+  "place": "汉堡 · 菲尔兰德，着装传统所涉地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏着色版画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏着色版画",
+  "material": "草编帽、绿色衣料、深蓝围布与红袜",
+  "short": "女童低阔草帽压在深布帽外，披红领巾，浅袖外加短绿前襟衣，深围裙与红腿袜相搭。",
+  "background": "与同一版画的成年女性对比，女孩的围裙颜色、袖口和饰件选择有所不同。",
+  "caveat": "配色据版画，颜色饱和度、衣料织法及暗部接缝不明。",
+  "sources": [
+    [
+      "主要图证 · 馆藏着色版画",
+      "https://uclab.fh-potsdam.de/refa-catalog/s/c/item/17934/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "女童低阔草帽压在深布帽外，披红领巾，浅袖外加短绿前襟衣，深围裙与红腿袜相搭。 配色据版画，颜色饱和度、衣料织法及暗部接缝不明。"
+  }
+}

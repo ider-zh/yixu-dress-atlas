@@ -1,0 +1,48 @@
+{
+  "id": "de-kopenick-school-2023",
+  "title": "克佩尼克入学女童的浅长袖、粉纱裙与紫书包",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "统一后的德国",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年",
+  "indexPlace": "德国 · 柏林 · 克佩尼克，城市博物馆档案地点",
+  "place": "柏林 · 克佩尼克，城市博物馆档案地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代博物馆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代博物馆档案照片",
+  "material": "浅色上衣、分层纱及书包布料",
+  "short": "图中浅色长袖贴身，淡粉纱裙分层，配白袜、深带鞋与紫色双肩书包。",
+  "background": "柏林城市博物馆入学日照片档案标记为 2023 年的 Berlin-Köpenick。",
+  "caveat": "依据单一上学日照片，颜色与穿法依照片可见部位。模特另设，校规未见于图证。",
+  "sources": [
+    [
+      "主要图证 · 当代博物馆档案照片",
+      "https://ersterschultag.berlin.museum/wp-content/uploads/2026/10/30-529x705.jpg"
+    ],
+    [
+      "柏林城市博物馆 · 主题档案",
+      "https://ersterschultag.berlin.museum/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "图中浅色长袖贴身，淡粉纱裙分层，配白袜、深带鞋与紫色双肩书包。 依据单一上学日照片，颜色与穿法依照片可见部位。模特另设，校规未见于图证。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "de-berlin-contract-worker",
+  "title": "东柏林工厂越南合同工的浅色翻领工作衫",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "柏林、勃兰登堡与梅前州",
+  "germanyPeriod": "战后重建与两德",
+  "date": 1989,
+  "yearRange": [
+    1989,
+    1989
+  ],
+  "when": "1989 年 3 月",
+  "indexPlace": "德国 · 柏林 · EAB 工厂，摄影地",
+  "place": "柏林 · EAB 工厂，摄影地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联邦档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联邦档案照片",
+  "material": "浅工作衫面料",
+  "short": "照片中的越南女工穿浅翻领工作上衣，领片较宽，上臂有短袖衣缘。",
+  "background": "这份工厂档案提供两德时期合同工现场日常服饰的实例。",
+  "caveat": "源图局限于上身，复原不为下装指定款型，衣料与颜色待证。",
+  "sources": [
+    [
+      "主要图证 · 联邦档案照片",
+      "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0303-020,_Berlin,_vietnamesische_Gastarbeiterin.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照片中的越南女工穿浅翻领工作上衣，领片较宽，上臂有短袖衣缘。 源图局限于上身，复原不为下装指定款型，衣料与颜色待证。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "de-miesbach-elder",
+  "title": "米斯巴赫游行男装的长簇帽饰与深绿马甲",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "巴伐利亚",
+  "germanyPeriod": "统一后的德国",
+  "date": 2004,
+  "yearRange": [
+    2004,
+    2004
+  ],
+  "when": "2004 年",
+  "indexPlace": "德国 · 巴伐利亚 · 米斯巴赫服饰传统，照片摄于慕尼黑",
+  "place": "巴伐利亚 · 米斯巴赫服饰传统，照片摄于慕尼黑",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代照片",
+  "material": "毡状帽、毛簇饰、织背心与皮裤",
+  "short": "成熟男子戴高边深绿帽，帽上簇饰长而向上。白长袖衫上叠深绿马甲，配粉花领带、金属扣链与深皮短裤。",
+  "background": "照片记录一件参加慕尼黑地方服饰游行的上巴伐利亚米斯巴赫装束。",
+  "caveat": "簇饰材质、皮裤局部纹样和穿者确切年龄待证，年龄按可见外观归组。复原省略搭肩外套。",
+  "sources": [
+    [
+      "主要图证 · 当代照片",
+      "https://commons.wikimedia.org/wiki/File:Miesbacher_gebirgstracht_mann.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "成熟男子戴高边深绿帽，帽上簇饰长而向上。白长袖衫上叠深绿马甲，配粉花领带、金属扣链与深皮短裤。 簇饰材质、皮裤局部纹样和穿者确切年龄待证，年龄按可见外观归组。复原省略搭肩外套。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "de-hessian-apron",
+  "title": "黑森乡村女子的暖褐围裙与灰绿色衣裙",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "黑森、莱茵兰－普法尔茨与萨尔",
+  "germanyPeriod": "德意志诸邦、工业化与帝国",
+  "date": 1898,
+  "yearRange": [
+    1898,
+    1898
+  ],
+  "when": "1898 年",
+  "indexPlace": "德国 · 黑森 · 画题所示地区，具体村落未证",
+  "place": "黑森 · 画题所示地区，具体村落未证",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏油画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏油画",
+  "material": "印纹和素色布料",
+  "short": "左侧女子的暖褐浅围裙盖住灰绿长裙，长袖合体，胸领边为深色，有小片暖色巾折。",
+  "background": "与同画右侧长者的全深衣面并读，可见围部、头肩和衣层的差异。",
+  "caveat": "原布成分、围裙背面和原穿着场合未有独立依据。",
+  "sources": [
+    [
+      "主要图证 · 馆藏油画",
+      "https://commons.wikimedia.org/wiki/File:Carl_Bantzer_Hessische_B%C3%A4uerinnen_1898.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "左侧女子的暖褐浅围裙盖住灰绿长裙，长袖合体，胸领边为深色，有小片暖色巾折。 原布成分、围裙背面和原穿着场合未有独立依据。"
+  }
+}

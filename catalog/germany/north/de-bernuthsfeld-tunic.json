@@ -1,0 +1,47 @@
+{
+  "id": "de-bernuthsfeld-tunic",
+  "title": "贝尔努茨费尔德男子的拼缝羊毛长衫",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "北海沿岸与德国北部",
+  "germanyPeriod": "中世纪早期",
+  "date": 727,
+  "yearRange": [
+    680,
+    775
+  ],
+  "when": "约 680–775 年",
+  "indexPlace": "德国 · 下萨克森 · 奥里希附近贝尔努茨费尔德，出土地",
+  "place": "下萨克森 · 奥里希附近贝尔努茨费尔德，出土地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土成衣",
+  "material": "多种羊毛织料",
+  "short": "膝附近长度的上衣由许多大小不一的布片拼缝。袖长而窄，胸前可见较大的格纹片，其他部位多为素片。",
+  "background": "研究将沼泽保存的长衫与约 40–60 岁的穿者联系。拼缝保留了不同织物的真实组合。",
+  "caveat": "现存纤维的埋藏色与初制色未必相同。配套腿部裹扎在复原中为示意。",
+  "sources": [
+    [
+      "主要图证 · 考古出土成衣",
+      "https://nihk.de/forschung/aktuelle-projekte/kleidung-und-lebenswelt-um-700-n-chr-der-mann-von-bernuthsfeld"
+    ],
+    [
+      "东弗里西亚考古 · 断代及穿者",
+      "https://archaeologie.ostfriesischelandschaft.de/denkmale/der-mann-von-bernuthsfeld/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "膝附近长度的上衣由许多大小不一的布片拼缝。袖长而窄，胸前可见较大的格纹片，其他部位多为素片。 现存纤维的埋藏色与初制色未必相同。配套腿部裹扎在复原中为示意。"
+  }
+}

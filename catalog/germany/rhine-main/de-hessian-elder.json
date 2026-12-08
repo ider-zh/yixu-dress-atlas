@@ -1,0 +1,44 @@
+{
+  "id": "de-hessian-elder",
+  "title": "黑森乡村长者的深披巾与贴头帽",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "黑森、莱茵兰－普法尔茨与萨尔",
+  "germanyPeriod": "德意志诸邦、工业化与帝国",
+  "date": 1898,
+  "yearRange": [
+    1898,
+    1898
+  ],
+  "when": "1898 年",
+  "indexPlace": "德国 · 黑森 · 画题所示地区，具体村落未证",
+  "place": "黑森 · 画题所示地区，具体村落未证",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏油画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏油画",
+  "material": "深色披巾、裙料及软帽",
+  "short": "右侧年长女子穿深色上衣，肩上覆盖有密纹的短披巾，裙长，头戴深而贴合的帽。",
+  "background": "Carl Bantzer 对黑森乡村女子的画作显示不同年龄人物相邻时的衣着差别。",
+  "caveat": "此处描述画中视觉年龄。衣着不可据单幅画推断婚姻、节庆或丧服身份。",
+  "sources": [
+    [
+      "主要图证 · 馆藏油画",
+      "https://commons.wikimedia.org/wiki/File:Carl_Bantzer_Hessische_B%C3%A4uerinnen_1898.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "右侧年长女子穿深色上衣，肩上覆盖有密纹的短披巾，裙长，头戴深而贴合的帽。 此处描述画中视觉年龄。衣着不可据单幅画推断婚姻、节庆或丧服身份。"
+  }
+}

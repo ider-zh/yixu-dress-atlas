@@ -1,0 +1,43 @@
+{
+  "id": "de-dresden-silk-suit",
+  "title": "德累斯顿宫廷金色剪缝中衣、外袄与鼓短裤",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "萨克森、萨克森－安哈尔特与图林根",
+  "germanyPeriod": "宗教改革与近世诸邦",
+  "date": 1571,
+  "yearRange": [
+    1567,
+    1575
+  ],
+  "when": "约 1567–1575 年",
+  "indexPlace": "德国 · 萨克森 · 德累斯顿宫廷，服饰关联地点",
+  "place": "萨克森 · 德累斯顿宫廷，服饰关联地点",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "丝、金色织物与深色花边",
+  "short": "册页图可见金黄内层、黑金相间的开衩衣袖以及具有同类开衩的鼓形短裤。",
+  "background": "德累斯顿国家艺术收藏馆记录为萨克森选侯奥古斯特的宫廷服装，提供可比对的多件实物。",
+  "caveat": "腿袜、鞋系及实际穿着小幅调整属于示意。只据馆物还原能核对的缝饰。",
+  "sources": [
+    [
+      "主要图证 · 博物馆成衣",
+      "https://www.skd.museum/fileadmin/userfiles/SKD_allgemein/Publikationen/Jahresberichte/SKD_Jahresbericht_2023.pdf#page=19"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_preindustrial",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "册页图可见金黄内层、黑金相间的开衩衣袖以及具有同类开衩的鼓形短裤。 腿袜、鞋系及实际穿着小幅调整属于示意。只据馆物还原能核对的缝饰。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "de-dresden-olive-dress",
+  "title": "德累斯顿绘画中的橄榄绿长裙与高后腰",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "萨克森、萨克森－安哈尔特与图林根",
+  "germanyPeriod": "德意志诸邦、工业化与帝国",
+  "date": 1822,
+  "yearRange": [
+    1822,
+    1822
+  ],
+  "when": "1822 年",
+  "indexPlace": "德国 · 萨克森 · 德累斯顿，绘画环境关联地",
+  "place": "萨克森 · 德累斯顿，绘画环境关联地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏油画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏油画",
+  "material": "深绿衣料、浅色领缘",
+  "short": "《窗前女子》可见低发髻、领缘浅布，深绿长袖的肩部有泡量，裙背高腰上方收褶并向下展开。",
+  "background": "卡斯帕·大卫·弗里德里希的室内绘画对当时服装背面提供了明确图证。",
+  "caveat": "正面开合和后腰连接被画面部分遮挡，复原采用可见侧背的不同姿势。",
+  "sources": [
+    [
+      "主要图证 · 馆藏油画",
+      "https://id.smb.museum/object/961043"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "《窗前女子》可见低发髻、领缘浅布，深绿长袖的肩部有泡量，裙背高腰上方收褶并向下展开。 正面开合和后腰连接被画面部分遮挡，复原采用可见侧背的不同姿势。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "de-heiligenstadt-teen",
+  "title": "海利根施塔特青少年服装的立领宽袖衫与宽腰带",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "萨克森、萨克森－安哈尔特与图林根",
+  "germanyPeriod": "战后重建与两德",
+  "date": 1988,
+  "yearRange": [
+    1988,
+    1988
+  ],
+  "when": "1988 年 3 月 15 日",
+  "indexPlace": "德国 · 图林根 · 海利根施塔特，企业与照片关联地",
+  "place": "图林根 · 海利根施塔特，企业与照片关联地",
+  "group": [
+    "青少年",
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联邦档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联邦档案照片",
+  "material": "长袖衫布、深裤料及浅腰带",
+  "short": "中间年轻模特着深色立领衫，袖身宽松，下摆束入深裤，腰有显眼的浅宽带。",
+  "background": "档案题注记录艾希斯费尔德童装生产企业展示的服饰。",
+  "caveat": "黑白相片不支持确定原色。腰带图案、裤腿下缘与鞋履待证。",
+  "sources": [
+    [
+      "主要图证 · 联邦档案照片",
+      "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0315-009,_VEB_Eichsfelder_Bekleidungswerke_Heiligenstadt,_Kinderoberbekleidung.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_regions",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "中间年轻模特着深色立领衫，袖身宽松，下摆束入深裤，腰有显眼的浅宽带。 黑白相片不支持确定原色。腰带图案、裤腿下缘与鞋履待证。"
+  }
+}

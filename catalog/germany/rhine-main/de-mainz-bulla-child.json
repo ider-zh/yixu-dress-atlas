@@ -1,0 +1,47 @@
+{
+  "id": "de-mainz-bulla-child",
+  "title": "美因茨墓碑年幼人物的布衣与圆护符",
+  "country": "德国",
+  "region": "欧洲",
+  "germanyRegion": "黑森、莱茵兰－普法尔茨与萨尔",
+  "germanyPeriod": "史前聚落与罗马时代",
+  "date": 30,
+  "yearRange": [
+    1,
+    60
+  ],
+  "when": "约公元 1 世纪上半叶",
+  "indexPlace": "德国 · 莱茵兰－普法尔茨 · 美因茨魏瑟瑙，出土地",
+  "place": "莱茵兰－普法尔茨 · 美因茨魏瑟瑙，出土地",
+  "group": [
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土墓碑浮雕"
+  ],
+  "evidence": true,
+  "evidenceType": "出土墓碑浮雕",
+  "material": "织物形态、圆形金属护符表现",
+  "short": "两位成人后方较小的人物着朴素衣，胸前佩一件两片合成、略鼓起的圆形坠饰 bulla。",
+  "background": "州立博物馆解读这一人物可能属于家庭，实际身份仍有争议。",
+  "caveat": "模型下部服装、佩绳细节和金属原色为示意，按浮雕可见的上部特征演示。",
+  "sources": [
+    [
+      "主要图证 · 出土墓碑浮雕",
+      "https://guide.landesmuseum-mainz.de/erdgeschoss/steinhalle/der-blussus-stein/"
+    ],
+    [
+      "美因茨州立博物馆 · 服饰读图",
+      "https://www.landesmuseum-mainz.de/fileadmin/Landesmuseum_Mainz/UEber_uns/Verein_der_Freunde/5_2024_07_Blussus_final.pdf#page=3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "de_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "两位成人后方较小的人物着朴素衣，胸前佩一件两片合成、略鼓起的圆形坠饰 bulla。 模型下部服装、佩绳细节和金属原色为示意，按浮雕可见的上部特征演示。"
+  }
+}
