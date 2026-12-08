@@ -1,0 +1,48 @@
+{
+  "id": "ca-chatham-regatta-sailor-suit",
+  "title": "查塔姆男童的帆船式套装",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "大西洋沿岸",
+  "canadaPeriod": "联邦建立与工业化",
+  "date": 1892,
+  "yearRange": [
+    1885,
+    1899
+  ],
+  "when": "约 19 世纪末",
+  "indexPlace": "加拿大 · 新不伦瑞克 · 查塔姆，原衣初穿地点",
+  "place": "新不伦瑞克 · 查塔姆，原衣初穿地点",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣与版型研究"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣与版型研究",
+  "material": "原布料成分未见研究注明",
+  "short": "图 2 上排中间的小童套装有宽水手领、左胸小贴袋、低腰窄束带、腕部收褶和裤脚收束，外衣前下摆另有接片。",
+  "background": "新不伦瑞克博物馆原件内有 The Regatta Suit 商标。蒙克顿博物馆为 1990 年纪念活动按历史原衣制作纸样，服装研究发表了图示。",
+  "caveat": "版型图不显示原色，蓝灰配色、鞋与袜为示意。原衣于 19 世纪末首次穿着，研究指出此款式在 1890 年以前亦流行。",
+  "sources": [
+    [
+      "物质文化研究 · 查塔姆成衣来源与重绘方法",
+      "https://journals.lib.unb.ca/index.php/MCR/article/download/17579/22389?inline=1"
+    ],
+    [
+      "研究图 2 · 上排中央",
+      "https://journals.lib.unb.ca/journalimages/MCR/1993/Vol_38/mcr38rr01_fig2.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以图 2 的水手领、小贴袋、低腰束带与收口短裤在匿名男孩身上独立展示。"
+  }
+}

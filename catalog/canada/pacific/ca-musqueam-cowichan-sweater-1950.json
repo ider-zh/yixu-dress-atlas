@@ -1,0 +1,43 @@
+{
+  "id": "ca-musqueam-cowichan-sweater-1950",
+  "title": "马斯奎姆制作的灰褐动物纹考伊琴套衫",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "太平洋沿岸与不列颠哥伦比亚",
+  "canadaPeriod": "战后社会与成衣变迁",
+  "date": 1950,
+  "yearRange": [
+    1948,
+    1952
+  ],
+  "when": "约 1950 年",
+  "indexPlace": "加拿大 · 不列颠哥伦比亚 · 马斯奎姆，馆方标示制作地点",
+  "place": "不列颠哥伦比亚 · 马斯奎姆，馆方标示制作地点",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "羊毛针织",
+  "short": "灰褐厚针织衣上的浅胸带有一对深棕动物形纹样。上胸和袖子的斜列纹带与下部呼应，腕口和下缘有细深色线。",
+  "background": "加拿大公园管理局展示马斯奎姆 Christine Charles 制作的套衫，藏号 Nbz839。与早十年奇利瓦克的另一件实物并看，可以辨认相近衣形中的配色和纹带差异。",
+  "caveat": "实物图未注明穿者、明确场合或领口全部闭合构件。复原男模特与朴素裤装用于演示。",
+  "sources": [
+    [
+      "加拿大公园管理局 · 不列颠哥伦比亚大学人类学博物馆 Nbz839",
+      "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=12991&i=94185"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "依据灰褐实物的奶白胸带含两枚深褐动物形、袖臂斜列纹带与深褐袖边，还原套头粗针织衣。"
+  }
+}

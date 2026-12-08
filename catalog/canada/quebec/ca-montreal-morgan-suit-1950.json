@@ -1,0 +1,47 @@
+{
+  "id": "ca-montreal-morgan-suit-1950",
+  "title": "蒙特利尔摩根百货的灰色日装西服",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "魁北克",
+  "canadaPeriod": "战后社会与成衣变迁",
+  "date": 1950,
+  "yearRange": [
+    1950,
+    1950
+  ],
+  "when": "1950 年",
+  "indexPlace": "加拿大 · 魁北克 · 蒙特利尔，馆藏所列来源地",
+  "place": "魁北克 · 蒙特利尔，馆藏所列来源地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "material": "灰色西装织物",
+  "short": "灰色上装有驳口翻领、单列扣和低置袋盖。长裤裤线笔直，裤脚翻折。",
+  "background": "麦科德·斯图尔特博物馆藏品 M20470.0-2 保存 Henry Morgan & Company 与 Townley Tailors 标签，呈现战后蒙特利尔百货成衣及裁缝业务的一例。",
+  "caveat": "衬衫、领带和鞋依据馆方陈列或同期搭配演示。馆藏公开记录未注明其纤维成分和原穿着者。",
+  "sources": [
+    [
+      "麦科德·斯图尔特博物馆 · M20470.0-2",
+      "https://collections.musee-mccord-stewart.ca/en/objects/8231/no-title"
+    ],
+    [
+      "馆藏照片转载 · 灰色衣身与裤脚",
+      "https://www.pinterest.com/pin/suit--386183736812921661/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "依据成衣照片，以独立真人摄影模型重现单排灰西服、袋盖与翻边长裤。"
+  }
+}

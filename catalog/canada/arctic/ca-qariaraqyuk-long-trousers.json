@@ -1,0 +1,43 @@
+{
+  "id": "ca-qariaraqyuk-long-trousers",
+  "title": "萨默塞特岛木偶所见的双腿长裤",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "北极与因纽特地区",
+  "canadaPeriod": "原住民考古与早期跨洋接触",
+  "date": 1325,
+  "yearRange": [
+    1200,
+    1450
+  ],
+  "when": "约 1200–1450 年",
+  "indexPlace": "加拿大 · 努纳武特 · 萨默塞特岛东南角 Qariaraqyuk 遗址，出土地",
+  "place": "努纳武特 · 萨默塞特岛东南角 Qariaraqyuk 遗址，出土地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "出土木雕"
+  ],
+  "evidence": true,
+  "evidenceType": "出土木雕",
+  "material": "木雕示双腿长裤，原穿着材料不明",
+  "short": "编号 PaJs-2:2900 的细长木偶下部清楚分成两条，到足端附近逐渐收窄。研究将木偶判读为可能的成年男性，并将下部归入长裤类别。",
+  "background": "Qariaraqyuk 的木质人偶提供了早期因纽特身体比例与服装轮廓的信息。推断基于具体遗物和同组资料。",
+  "caveat": "从木偶可判断的是下肢轮廓。演示中的皮料、棕色、上衣、鞋和缝线均是推定；木偶胸前有交叉刻线，演示省去用途有待解释的构件。",
+  "sources": [
+    [
+      "彼得·惠特里奇 · 图 2a 与表 1",
+      "https://www.mun.ca/archaeology/media/production/memorial/academic/faculty-of-humanities-and-social-sciences/archaeology/media-library/people/faculty/pwhitridge/Whitridge%202021%20-%20Wrapping%20the%20body%2C%20Inuit%20dolls%20as%20fields%20of%20real%20and%20metaphorical%20play.pdf#page=3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "从雕刻长腿外形演示狭收双腿长裤，浅棕皮革和素面搭配为推定。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ca-quebec-silk-robe-1724",
+  "title": "魁北克商人家庭女子的丝织外袍与裙层",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "魁北克",
+  "canadaPeriod": "新法兰西与区域贸易",
+  "date": 1724,
+  "yearRange": [
+    1724,
+    1724
+  ],
+  "when": "1724 年",
+  "indexPlace": "加拿大 · 魁北克市 · 遗产清册所涉家庭",
+  "place": "魁北克市 · 遗产清册所涉家庭",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "遗产清册"
+  ],
+  "evidence": true,
+  "evidenceType": "遗产清册",
+  "material": "丝缎、锦纹缎、缎纹花织品与塔夫绸",
+  "short": "遗产清册记录多套由 jupe、manteau、jupon 组成的外袍与裙层，见锦纹丝缎、缎纹花织品及塔夫绸。清册还列丝袜和刺绣鞋。",
+  "background": "1724 年弗朗索瓦丝·勒梅特尔·德·拉莫里耶的遗产清册给出衣料、件数与估价，提供新法兰西城市商业家庭消费的个案。",
+  "caveat": "复原依据同期开襟外袍的衣层关系表现档案所列用料。装饰、色相、头饰与领巾的搭配、腰身以及下裙具体开幅缺乏单件图像，均为示意。",
+  "sources": [
+    [
+      "物质文化研究 · 档案衣料与衣层清册，第 13–14 段",
+      "https://journals.lib.unb.ca/MCR/en/article/download/17897/22044?inline=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "采用相邻时期的缝制层次呈现开襟花织丝外袍、塔夫绸裙及鞋。"
+  }
+}

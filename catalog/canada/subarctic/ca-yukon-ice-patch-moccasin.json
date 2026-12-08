@@ -1,0 +1,51 @@
+{
+  "id": "ca-yukon-ice-patch-moccasin",
+  "title": "育空冰斑出土的三片缝制高帮皮鞋",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "亚寒带内陆",
+  "canadaPeriod": "原住民考古与早期跨洋接触",
+  "date": 600,
+  "yearRange": [
+    500,
+    700
+  ],
+  "when": "距今约 1,400 年",
+  "indexPlace": "加拿大 · 育空西南部 · 克卢恩湖附近格莱斯顿冰斑，出土地",
+  "place": "育空西南部 · 克卢恩湖附近格莱斯顿冰斑，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土鞋履"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土鞋履",
+  "material": "兽皮、筋线、皮条，少量疑似红赭石痕",
+  "short": "三块兽皮用筋线缝合，鞋帮延伸过踝，以皮条缠系。存世鞋头与鞋底均有修补，后跟附近留有少量疑似红赭石的痕迹。",
+  "background": "实物编号 JhVl-1:25。2003 年由香槟与艾希希克第一民族成员科迪·乔在冰斑发现，展开保存以后辨明是皮鞋。当地高帮软皮鞋的传统延续至近现代。",
+  "caveat": "公开报告所列 1430±40 BP 为未经校正的放射性碳测量值，公元世纪只用于浏览。存世品为单只残鞋，颜色、成对穿着、鞋上方配搭和演示者身份均为复原。",
+  "sources": [
+    [
+      "育空政府 · 冰斑皮鞋与结构（第 18 页）",
+      "https://emrlibrary.gov.yk.ca/Tourism/frozen-past-yukon-ice-patches-2011.pdf#page=20"
+    ],
+    [
+      "《Arctic》· 实物编号、测年、修补与图 13",
+      "https://arctic.journalhosting.ucalgary.ca/arctic/index.php/arctic/article/download/4188/4165#page=10"
+    ],
+    [
+      "育空第一民族文化史资料 · 实物照片",
+      "https://static1.squarespace.com/static/6052405d40f9014b81b50800/t/621ed3b42136ec2ee6cc01a0/1646187495103/%28ICER%2B04%29%2BECHO-Ethnographic-Cultural-and-Historical-Overview-of-Yukon039s-First-Peoples-1599759133._print.pdf#page=36"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "着衣真人坐姿，突出三片哑光兽皮、筋线前围、踝部绕系皮条和软底。款式、穿者及上层配搭的推定范围见正文。"
+  }
+}

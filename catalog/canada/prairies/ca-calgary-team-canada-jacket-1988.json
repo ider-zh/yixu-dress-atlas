@@ -1,0 +1,43 @@
+{
+  "id": "ca-calgary-team-canada-jacket-1988",
+  "title": "卡尔加里冬奥会加拿大队红白运动夹克",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "草原三省",
+  "canadaPeriod": "当代加拿大",
+  "date": 1988,
+  "yearRange": [
+    1988,
+    1988
+  ],
+  "when": "1988 年",
+  "indexPlace": "加拿大 · 艾伯塔 · 卡尔加里，赛事使用地点",
+  "place": "艾伯塔 · 卡尔加里，赛事使用地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "正背面照片所示运动衣料与拉链",
+  "short": "白色立领前拉链夹克以鲜红横向下片与宽袋结构分割衣身，袖管保留白色，肩缝一带有短段红条。实物背部另有弧排红字。",
+  "background": "加拿大历史博物馆收藏花样滑冰运动员伊丽莎白·曼利参加 1988 年卡尔加里冬奥会时的队服外衣。",
+  "caveat": "复原主要呈现正面结构，示意中省去队徽、赞助商标和文字，下装也为搭配示意。无意重现具体运动员容貌。",
+  "sources": [
+    [
+      "加拿大历史博物馆 · 曼利队服正背面馆藏图",
+      "https://www.historymuseum.ca/blog/artifactuality-elizabeth-manley"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "依据馆藏正面表现白立领全拉链、白袖、腰以下鲜红拼片与袋盖，略去标志，独立滑冰场过道模特试穿。"
+  }
+}

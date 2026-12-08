@@ -1,0 +1,47 @@
+{
+  "id": "ca-baffin-1577-mans-parka",
+  "title": "弗罗比舍湾男子的灰褐连帽上衣与长靴",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "北极与因纽特地区",
+  "canadaPeriod": "原住民考古与早期跨洋接触",
+  "date": 1577,
+  "yearRange": [
+    1577,
+    1577
+  ],
+  "when": "1577 年衣着，作品晚至 16 世纪末",
+  "indexPlace": "加拿大 · 努纳武特 · 巴芬岛南部弗罗比舍湾，人物原居区域；作画地点未定",
+  "place": "努纳武特 · 巴芬岛南部弗罗比舍湾，人物原居区域；作画地点未定",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏水彩画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏水彩画",
+  "material": "图像释作海豹皮，浅色毛皮或皮条收边",
+  "short": "男子的灰棕套头上衣有紧帽口与圆弧下摆，浅边沿下摆和帽缘绕过，袖部可见浅拼线。灰褐裤腿插入厚缘的浅棕长筒靴。",
+  "background": "编目编号 1906,0509.1.29。水彩表现的是 1577 年被弗罗比舍船队掳往英格兰的一名因纽特男子，和同组母婴图像可对读服装下摆、帽口及靴筒。",
+  "caveat": "画笔所示色泽和结构有限，绘制时间可能晚于 1577 年。搭配与后片为推定，复原移除原画所持物品并使用匿名新模特。",
+  "sources": [
+    [
+      "大英博物馆原作数字图与编目编号",
+      "https://commons.wikimedia.org/wiki/File:John_White_-_Kalicho,_an_Inuk_from_Frobisher_bay;_wearing_sealskin_suit,_holding_a_bow,_1906,0509.1.29.jpg"
+    ],
+    [
+      "大英博物馆 · 原作展签",
+      "https://www.britishmuseum.org/sites/default/files/2020-10/Arctic_culture_and_climate_large_print_exhibition_text.pdf#page=115"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "灰棕海豹皮上衣、浅缘弧形衣摆、窄腿裤与卷口高筒靴，模型与姿态独立于水彩。"
+  }
+}

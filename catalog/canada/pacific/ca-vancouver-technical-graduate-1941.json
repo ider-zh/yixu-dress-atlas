@@ -1,0 +1,44 @@
+{
+  "id": "ca-vancouver-technical-graduate-1941",
+  "title": "温哥华技术学校毕业生的开领衬衫与深色夹克",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "太平洋沿岸与不列颠哥伦比亚",
+  "canadaPeriod": "战间期与第二次世界大战",
+  "date": 1941,
+  "yearRange": [
+    1941,
+    1941
+  ],
+  "when": "1941 年",
+  "indexPlace": "加拿大 · 不列颠哥伦比亚 · 温哥华技术学校，档案摄地",
+  "place": "不列颠哥伦比亚 · 温哥华技术学校，档案摄地",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "学校档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "学校档案照片",
+  "material": "照片所示衬衫、深浅织料及鞋",
+  "short": "前排左起第二位学生穿深色驳领外衣，浅衬衫领敞开，下配色调较浅、裤管宽松的长裤和深鞋。",
+  "background": "加拿大日裔国家博物馆的十二年级毕业合照将该学生辨认为 Koji Goto。合照所见外套、衬衫和裤装组合各异。",
+  "caveat": "黑白原片无法确定颜色与纤维，遮挡处按同类衣形示意。模特没有采用档案人物的容貌与姿态。",
+  "sources": [
+    [
+      "加拿大日裔国家博物馆 · 档案 2011-18-06-017",
+      "https://nikkeimuseum.org/www/item_detail.php?art_id=A30229"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以毕业照左起第二位前排学生的深夹克、敞开浅翻领与宽裤造型作依据，重新设计学生形象和站立场景。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ca-st-thomas-boys-short-dress-1892",
+  "title": "圣托马斯幼龄男孩的深色裙装",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "安大略",
+  "canadaPeriod": "联邦建立与工业化",
+  "date": 1892,
+  "yearRange": [
+    1890,
+    1894
+  ],
+  "when": "约 1892 年",
+  "indexPlace": "加拿大 · 安大略 · 圣托马斯，图 5 标示摄影地",
+  "place": "安大略 · 圣托马斯，图 5 标示摄影地",
+  "group": [
+    "男性",
+    "儿童",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案家庭照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案家庭照片",
+  "material": "照片所示深色织物",
+  "short": "肯普家庭儿童合影左下的小男孩穿高领、长袖、深色的裙装，和画面中年长男孩的浅色穿绳上衣、右侧男孩的短裙套装形成对照。",
+  "background": "服装研究以安大略家庭照片说明 19 世纪后期年幼儿童在换穿短裤前，男孩和女孩均可穿裙装。画中不同年龄的孩子示出同一家庭的层次差异。",
+  "caveat": "原照片为黑白，左下人物坐着遮住部分裙缘，复原的色值、裙长和鞋为示意。幼儿演示者年龄按服装研究所述阶段取值，原孩童确切年龄未知。",
+  "sources": [
+    [
+      "物质文化研究 · 肯普家庭儿童照，图 5",
+      "https://journals.lib.unb.ca/index.php/MCR/article/download/17240/18515/22337#page=6"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "参考约 1892 年安大略家庭照左下幼龄男孩的深色裙装与肩袖轮廓，重新选择幼儿模特或演示姿态。"
+  }
+}

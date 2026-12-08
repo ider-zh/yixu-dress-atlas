@@ -1,0 +1,47 @@
+{
+  "id": "ca-toronto-unicorn-minidress",
+  "title": "多伦多独角兽时装店的姜黄色褶袖迷你裙",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "安大略",
+  "canadaPeriod": "战后社会与成衣变迁",
+  "date": 1969,
+  "yearRange": [
+    1967,
+    1971
+  ],
+  "when": "约 1969 年",
+  "indexPlace": "加拿大 · 安大略 · 多伦多独角兽时装店，设计与零售关联地",
+  "place": "安大略 · 多伦多独角兽时装店，设计与零售关联地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "腈纶绉布",
+  "short": "姜黄色绉布裙有立领、短幅前排扣、收合的腰线和膝上小摆。上臂衣料较平，下半袖由多道竖褶迅速放宽，袖端收回窄袖口。",
+  "background": "安大略皇家博物馆藏品 2017.57.1 为玛丽莲·布鲁克斯为独角兽时装店设计的短裙。该店 1963 年开设于多伦多。",
+  "caveat": "馆方公布正面成衣图，复原的背面闭合与鞋款未获同件史料证实。",
+  "sources": [
+    [
+      "安大略皇家博物馆 · 加拿大现代设计展图 2",
+      "https://www.rom.on.ca/sites/default/files/2025-07/Friends_of_Textiles___Costume_Winter_2023_Newsletter__Accessible_.pdf#page=2"
+    ],
+    [
+      "玛丽莲·布鲁克斯 · 时装店历史",
+      "https://marilynbrooks.com/marilyn-brooks-label/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "真人穿姜黄腈纶绉布立领连衣裙，显示同色前扣、窄腰、膝上小裙摆和下半段扩张的竖褶袖。"
+  }
+}

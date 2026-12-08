@@ -1,0 +1,44 @@
+{
+  "id": "ca-clyde-river-elder-1934",
+  "title": "克莱德河合照中的长者浅色套头衣",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "北极与因纽特地区",
+  "canadaPeriod": "战间期与第二次世界大战",
+  "date": 1934,
+  "yearRange": [
+    1934,
+    1934
+  ],
+  "when": "1934 年 8 月",
+  "indexPlace": "加拿大 · 努纳武特 · 巴芬岛克莱德河 Kanngiqtugaapik，照片地点",
+  "place": "努纳武特 · 巴芬岛克莱德河 Kanngiqtugaapik，照片地点",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白照片所见浅色外衣、深裤与软靴，成分未详",
+  "short": "照片右侧年长男子戴额前有平行浅纹的贴头帽。浅色上衣宽袖，领口较紧，和颜色较深的裤及低口靴相配；膝腿附近可见分层的窄浅带。",
+  "background": "剑桥大学考古与人类学博物馆保存的 P.87771.PAT 家庭合照拍摄于 1934 年 8 月。馆录参考考察报告，称右侧男子约六十岁。",
+  "caveat": "黑白影像不能确定色泽、面料、袖下或衣摆全部细节。复原采用匿名长者站姿，照片中被遮的轮廓以保守方式示意。",
+  "sources": [
+    [
+      "剑桥大学考古与人类学博物馆 · 合照与考察书目",
+      "https://collections.maa.cam.ac.uk/photographs/381042/?page=15663"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "重复浅色宽袖外衣、条纹贴头帽与深腿浅带，使用匿名年长模特和不同姿态。"
+  }
+}

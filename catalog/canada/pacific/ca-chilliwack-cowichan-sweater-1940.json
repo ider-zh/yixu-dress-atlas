@@ -1,0 +1,43 @@
+{
+  "id": "ca-chilliwack-cowichan-sweater-1940",
+  "title": "奇利瓦克考伊琴套衫的灰羊毛与深色横纹",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "太平洋沿岸与不列颠哥伦比亚",
+  "canadaPeriod": "战间期与第二次世界大战",
+  "date": 1940,
+  "yearRange": [
+    1938,
+    1942
+  ],
+  "when": "约 1940 年",
+  "indexPlace": "加拿大 · 不列颠哥伦比亚 · 奇利瓦克，馆方标示制作地点",
+  "place": "不列颠哥伦比亚 · 奇利瓦克，馆方标示制作地点",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "羊毛针织",
+  "short": "厚实灰色套衫带有宽折领。浅色横纹上的小型深色动物形纹样与几何纹带延伸到两袖，袖口与下缘收束。",
+  "background": "加拿大公园管理局展示 Marg Grant 约 1940 年制作的实物，藏号 1247/1。考伊琴织者将萨利希已有的羊毛处理经验用于厚实针织服，形成可御风的衣料。",
+  "caveat": "实物未注明原穿者。试穿模特的裙鞋和发式为示意。",
+  "sources": [
+    [
+      "加拿大公园管理局 · 不列颠哥伦比亚大学人类学博物馆 1247/1",
+      "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?i=94186&id=12991"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "依据馆藏图保留粗针灰色羊毛、折领套头结构和奶白底深纹带，模特及下装由复原补足。"
+  }
+}

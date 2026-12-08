@@ -1,0 +1,44 @@
+{
+  "id": "ca-vancouver-chinatown-family-boy-1920s",
+  "title": "温哥华华埠家庭肖像中的男童双排扣夹克",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "太平洋沿岸与不列颠哥伦比亚",
+  "canadaPeriod": "战间期与第二次世界大战",
+  "date": 1924,
+  "yearRange": [
+    1920,
+    1929
+  ],
+  "when": "约 1920 年代",
+  "indexPlace": "加拿大 · 不列颠哥伦比亚 · 温哥华华埠家族史，照片的拍摄地点未详",
+  "place": "不列颠哥伦比亚 · 温哥华华埠家族史，照片的拍摄地点未详",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家庭档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "家庭档案照片",
+  "material": "摄影所示深色西式衣料",
+  "short": "黄氏家族照片左后方站立男孩穿有窄驳领和两列纽扣的外衣，领内配浅色翻领衬衫与深色短领带。",
+  "background": "加拿大华裔博物馆所载口述家族史追溯该家族自 1899 年定居温哥华华埠的经历。正式家庭合照提供当地华人儿童穿用西式夹克的一个例子。",
+  "caveat": "年代取博物馆图片题签，男童姓名、颜色、成衣纤维未明。照片下半身被遮挡，复原长裤与鞋为示意。",
+  "sources": [
+    [
+      "加拿大华裔博物馆 · Toy Wong 家庭肖像及口述史",
+      "https://www.chinesecanadianmuseum.ca/from-chinatown-roots-to-lasting-legacy-teresa-mews-story/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "仅借用老照片最左侧站立儿童可见的双排扣窄驳领夹克、浅衬衫及深色领带，以不同场景和匿名模特复原。"
+  }
+}

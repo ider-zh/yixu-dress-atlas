@@ -1,0 +1,51 @@
+{
+  "id": "ca-l-anse-aux-meadows-cloak-pin",
+  "title": "纽芬兰诺斯人遗址的环头青铜披风针",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "大西洋沿岸",
+  "canadaPeriod": "原住民考古与早期跨洋接触",
+  "date": 1012,
+  "yearRange": [
+    975,
+    1050
+  ],
+  "when": "约公元 1000 年",
+  "indexPlace": "加拿大 · 纽芬兰大北半岛 · 兰塞奥兹梅多遗址，出土地",
+  "place": "纽芬兰大北半岛 · 兰塞奥兹梅多遗址，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土衣扣"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土衣扣",
+  "material": "青铜；演示披风为羊毛织料",
+  "short": "细直的青铜针杆一端有小圆环。加拿大公园管理局将它识别为固定披风的衣针。同一遗址也发现纺轮和骨针残件。",
+  "background": "出土的衣针是识别该处格陵兰诺斯人活动的材料证据之一。遗址木材的年轮测年证实公元 1021 年有人在该处加工木材。",
+  "caveat": "年轮证据确定的是木材加工年份。披风针的断代采用藏品说明的约公元 1000 年。披风的颜色、衣针佩在何处以及穿者性别均未由实物确定。",
+  "sources": [
+    [
+      "加拿大公园管理局 · 青铜披风针原物照片",
+      "https://artsandculture.google.com/asset/bronze-cloak-pin-found-at-l%E2%80%99anse-aux-meadows-from-province-of-newfoundland-and-labrador-greenland-norse/cgHuW08fCfxoow?hl=en"
+    ],
+    [
+      "加拿大公园管理局 · 衣针、纺轮与遗址",
+      "https://www.parks.canada.ca/lhn-nhs/nl/meadows/activ/decouverte-tours"
+    ],
+    [
+      "《Nature》· 1021 年的遗址木材测年",
+      "https://www.nature.com/articles/s41586-021-03972-8"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "在素色羊毛披风折幅中示范细直小青铜针杆和一端小圆环，另作真人与背景。披风材料、颜色和别针位置均为演示。"
+  }
+}

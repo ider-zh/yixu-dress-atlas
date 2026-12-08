@@ -1,0 +1,43 @@
+{
+  "id": "ca-gwichin-summer-1890",
+  "title": "格威琴男子的尖摆夏衣与连鞋长裤",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "亚寒带内陆",
+  "canadaPeriod": "联邦建立与工业化",
+  "date": 1890,
+  "yearRange": [
+    1885,
+    1895
+  ],
+  "when": "约 1890 年",
+  "indexPlace": "加拿大 · 北育空及马更些河下游的格威琴文化区，地域归属；制作点未详",
+  "place": "北育空及马更些河下游的格威琴文化区，地域归属；制作点未详",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "material": "驯鹿皮、动物筋、豪猪刺、银莓籽",
+  "short": "浅色鞣制驯鹿皮衣的前襟下缘尖长，肩部窄幅多色饰带和细皮流苏呈折角。裤腿延接软鞋，沿腿饰有成列小块纹形；另有独立兜帽、手套与套件配件。",
+  "background": "加拿大历史博物馆以藏品 CMCC VI-I-73 保存这套夏衣，格威琴文化与社会机构及 Vuntut Gwitchin 政府参与展示，长者访谈也解释了细密针工。",
+  "caveat": "确切制作地点和原穿用者未详。复原以衣、裤、帽为重点，姿态和户外光线为示意，馆藏另列的小配件未全部演示。",
+  "sources": [
+    [
+      "加拿大历史博物馆与格威琴文化机构 · 夏装成衣及版型",
+      "https://www.historymuseum.ca/gwichin/artifacts/mans-summer-outfit/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "无毛浅色软皮、尖摆、肩型折角诸色针饰、独立兜帽和连鞋长裤。"
+  }
+}

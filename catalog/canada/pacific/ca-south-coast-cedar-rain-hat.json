@@ -1,0 +1,43 @@
+{
+  "id": "ca-south-coast-cedar-rain-hat",
+  "title": "不列颠哥伦比亚南岸的双层雪松树皮雨帽",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "太平洋沿岸与不列颠哥伦比亚",
+  "canadaPeriod": "联邦建立与工业化",
+  "date": 1887,
+  "yearRange": [
+    1875,
+    1899
+  ],
+  "when": "约 19 世纪末（馆方暂定 1900 年前）",
+  "indexPlace": "加拿大 · 不列颠哥伦比亚 · 南部海岸，馆方按式样归属",
+  "place": "不列颠哥伦比亚 · 南部海岸，馆方按式样归属",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆织物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆织物",
+  "material": "雪松树皮纤维",
+  "short": "低矮锥形帽身以细密的树皮条双层绞编成形，帽顶平缓，无彩绘。内圈托带使帽壁与头部保持间隙。",
+  "background": "不列颠哥伦比亚大学人类学博物馆藏 3318/1 高 16.3 厘米、宽 37 厘米。北美西北海岸南部同类帽用来挡雨。",
+  "caveat": "确切制作地点、年代、作者和原佩戴者未定。年代范围供排序。图中女性与衣服用于演示佩戴位置。",
+  "sources": [
+    [
+      "不列颠哥伦比亚大学人类学博物馆 · 3318/1",
+      "https://collection-online.moa.ubc.ca/search/item?TB_iframe=true&height=580&modal=true&place_made%5B0%5D=62316&place_made%5B1%5D=62109&row=50&startletter=V&tab=more&width=580"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "依据实物复原棕色素面、低锥形帽、无另接外檐的细密双层绞编，素色衣服仅衬托佩戴效果。"
+  }
+}

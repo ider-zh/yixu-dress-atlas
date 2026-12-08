@@ -1,0 +1,47 @@
+{
+  "id": "ca-toronto-adaptive-jacket",
+  "title": "多伦多坐姿适配黑皮夹克的斜拉链与腰带",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "安大略",
+  "canadaPeriod": "当代加拿大",
+  "date": 2014,
+  "yearRange": [
+    2014,
+    2014
+  ],
+  "when": "2014 年展出",
+  "indexPlace": "加拿大 · 安大略 · 多伦多，设计工作室及展出地",
+  "place": "安大略 · 多伦多，设计工作室及展出地",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆展览实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆展览实物",
+  "material": "黑色皮革、金属拉链与腰带扣",
+  "short": "黑皮短夹克在正面有宽翻领、非对称主拉链、两侧带拉链的口袋和有方扣的窄腰带。演示者坐在轮椅上，衣摆在髋部垂落。",
+  "background": "伊齐·卡米莱里的 IZ Adaptive 系列从 2009 年起为长期坐姿的轮椅使用者设计。安大略皇家博物馆 2014 年展览用这件皮夹克等成衣介绍坐姿版型。",
+  "caveat": "2014 年为可证的展出年份。馆方所刊正面图不能确定后身结构，轮椅、配搭与演示者均为另作。",
+  "sources": [
+    [
+      "安大略皇家博物馆 · 2014 年展览及黑色皮夹克图",
+      "https://www.rom.on.ca/news-releases/revolutionary-exhibition-rom-showcases-making-fashion-truly-accessible"
+    ],
+    [
+      "安大略皇家博物馆 · 为坐姿而设计",
+      "https://www.rom.on.ca/whats-on/exhibitions/fashion-follows-form-designs-sitting"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以坐姿真人展示日用黑皮夹克，保留宽翻领、非对称拉链、两侧拉链口袋、方扣腰带和髋部衣摆。"
+  }
+}

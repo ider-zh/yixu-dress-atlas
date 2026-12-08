@@ -1,0 +1,48 @@
+{
+  "id": "ca-dorchester-girl-printed-dress",
+  "title": "多切斯特女孩的印花短裙与宽荷叶领",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "大西洋沿岸",
+  "canadaPeriod": "联邦建立与工业化",
+  "date": 1890,
+  "yearRange": [
+    1885,
+    1895
+  ],
+  "when": "约 1890 年",
+  "indexPlace": "加拿大 · 新不伦瑞克 · 多切斯特附近，原衣据称穿用地",
+  "place": "新不伦瑞克 · 多切斯特附近，原衣据称穿用地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣与版型研究"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣与版型研究",
+  "material": "馆藏版型，图示以印花布演示",
+  "short": "研究图 1 右侧的女孩衣裙使用密小印花，宽荷叶领斜落至胸前，领下收褶。长袖收在腕部，裙身宽松，留出部分腿部。",
+  "background": "凯勒故居博物馆原衣为蒙克顿博物馆纸样项目提供基准。研究人员用两种配料与领饰，在同一件馆藏裙的结构上展示地方照片中的相近样式。",
+  "caveat": "图 1 是 1990 年前后纸样研究的现代成衣试穿。图录复原依据右侧解释性实例，颜色、印花细节和配件不能回推为原衣实况。",
+  "sources": [
+    [
+      "物质文化研究 · 地方成衣来源与版型，图 1",
+      "https://journals.lib.unb.ca/index.php/MCR/article/download/17579/22389?inline=1"
+    ],
+    [
+      "研究照片 · 右位小女孩",
+      "https://journals.lib.unb.ca/journalimages/MCR/1993/Vol_38/mcr38rr01_fig1.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "按晚期维多利亚新不伦瑞克儿童裙的公开研究版型，展示印花、高领宽荷叶片和宽松褶裙。"
+  }
+}
