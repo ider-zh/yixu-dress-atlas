@@ -1,0 +1,48 @@
+{
+  "id": "ru-kremlin-child-kaftan-1682",
+  "title": "克里姆林宫作坊织花童袍",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "莫斯科与欧洲中部",
+  "russiaPeriod": "沙皇国与早期改革",
+  "date": 1682,
+  "yearRange": [
+    1682,
+    1682
+  ],
+  "when": "1682 年",
+  "indexPlace": "俄罗斯 · 今莫斯科，制作地为克里姆林宫作坊",
+  "place": "今莫斯科，制作地为克里姆林宫作坊",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "外袍"
+  ],
+  "evidence": true,
+  "evidenceType": "外袍",
+  "material": "里昂产织花丝与金银线",
+  "short": "长身童袍采用里昂织花丝织物，在莫斯科制作。",
+  "background": "克里姆林宫博物馆藏 Тк-3016，衣长 122 厘米，展开下缘宽 117 厘米。馆方分别标注 17 世纪中叶织料和 1682 年成衣，可见进口面料与本地宫廷制衣的关系。馆方研究提出可能为幼年彼得·阿列克谢耶维奇制作，具体何时穿戴仍待考。",
+  "caveat": "本图用虚构儿童呈现衣袍轮廓。身形、衣料现存颜色的还原、内搭和穿着组合有推定成分。",
+  "sources": [
+    [
+      "莫斯科克里姆林宫博物馆藏品 Тк-3016",
+      "https://collectiononline.kreml.ru/entity/OBJECT/54686"
+    ],
+    [
+      "克里姆林宫博物馆《17 世纪沙皇礼服》研究",
+      "https://new.kreml.ru/storage/mediafiles/files/researches/26043/naykabiblmatisst2sbor26.pdf#page=9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_volga",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "半侧站姿展示宽长丝袍、浅金地大花纹及前襟。"
+  }
+}

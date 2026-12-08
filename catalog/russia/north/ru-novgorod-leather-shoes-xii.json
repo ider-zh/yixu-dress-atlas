@@ -1,0 +1,47 @@
+{
+  "id": "ru-novgorod-leather-shoes-xii",
+  "title": "大诺夫哥罗德束口软皮鞋",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "西北与欧洲北部",
+  "russiaPeriod": "早期罗斯与区域交流",
+  "date": 1200,
+  "yearRange": [
+    1175,
+    1225
+  ],
+  "when": "12 世纪末至 13 世纪初",
+  "indexPlace": "俄罗斯 · 今诺夫哥罗德州大诺夫哥罗德，考古出土地区",
+  "place": "今诺夫哥罗德州大诺夫哥罗德，考古出土地区",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "鞋履"
+  ],
+  "evidence": true,
+  "evidenceType": "鞋履",
+  "material": "皮革、细皮带",
+  "short": "一片皮革对折，在鞋口布置密集穿孔和细皮带。",
+  "background": "考古报告图 17 第 1 号是一只类似树皮编鞋外形的皮鞋。前部以整皮翻折形成，两层结构，细带穿过鞋口开孔后可能继续绕脚踝。报告以 12 世纪末至 13 世纪初的同类鞋作断代对照。",
+  "caveat": "出土鞋从尺寸推测可能属女性或青少年。图只复原鞋形和束口，左右成对穿着、未保存部分及外衣为推定。",
+  "sources": [
+    [
+      "俄罗斯科学院考古研究所《简报》第 17 辑，图 17",
+      "https://archaeolog.ru/media/books_ksia/ksia_017.pdf#page=43"
+    ],
+    [
+      "诺夫哥罗德博物馆古城十至十五世纪鞋履专题",
+      "https://novgorodmuseum.ru/o-muzee-zapovednike/novosti/obuv-drevnego-novgoroda-x-xv-vekov"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_volga",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "中世纪城镇木板台阶边，背景简化，双脚皮鞋近景，圆头、低帮、皮带收束。"
+  }
+}

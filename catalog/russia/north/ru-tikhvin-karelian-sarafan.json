@@ -1,0 +1,43 @@
+{
+  "id": "ru-tikhvin-karelian-sarafan",
+  "title": "季赫温卡累利阿人深蓝萨拉凡",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "西北与欧洲北部",
+  "russiaPeriod": "革命与苏联时期",
+  "date": 1934,
+  "yearRange": [
+    1930,
+    1939
+  ],
+  "when": "1930 年代",
+  "indexPlace": "俄罗斯 · 今列宁格勒州博克西托戈尔斯克区谢利谢村，馆藏归属",
+  "place": "今列宁格勒州博克西托戈尔斯克区谢利谢村，馆藏归属",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "无袖罩裙"
+  ],
+  "evidence": true,
+  "evidenceType": "无袖罩裙",
+  "material": "购得的深蓝色缎、锡与蓝玻璃纽扣",
+  "short": "深蓝无袖罩裙上身紧凑，两侧插片使下摆显著放宽。",
+  "background": "俄罗斯民族志博物馆藏 РЭМ 11203-35，以手缝成衣的圆领、窄袖窿及前三枚扣件为认读重点。馆方辨认其中一枚为锡，两枚为蓝玻璃。",
+  "caveat": "馆方记录罩裙实物。衬衣、鞋子、图中人物年龄与具体穿着场合为示意。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆藏品 РЭМ 11203-35",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/457335"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_volga",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "低饱和写实，近圆领、深蓝罩裙、短扣襟和向下开展衣摆。"
+  }
+}

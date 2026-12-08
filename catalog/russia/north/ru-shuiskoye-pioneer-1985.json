@@ -1,0 +1,44 @@
+{
+  "id": "ru-shuiskoye-pioneer-1985",
+  "title": "舒伊斯科耶五年级女学生校服",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "西北与欧洲北部",
+  "russiaPeriod": "革命与苏联时期",
+  "date": 1985,
+  "yearRange": [
+    1985,
+    1985
+  ],
+  "when": "1985 年",
+  "indexPlace": "俄罗斯 · 今沃洛格达州梅日杜列琴斯基区舒伊斯科耶村，回忆录照片记录地",
+  "place": "今沃洛格达州梅日杜列琴斯基区舒伊斯科耶村，回忆录照片记录地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "校服"
+  ],
+  "evidence": true,
+  "evidenceType": "校服",
+  "material": "深浅织物及领巾，黑白档案未标材质",
+  "short": "深色上装配浅色围裙肩带，领口系少先队领巾。",
+  "background": "沃洛格达州图书馆收录的参赛回忆中，投稿者将照片记为自己 1985 年就读村中学五年级时。衣领、围裙肩带和领巾在黑白照片中可辨。",
+  "caveat": "图中儿童与姿势是独立复原，保留黑白以反映档案。围裙下段、服装材料和配套鞋袜缺少确证。",
+  "sources": [
+    [
+      "沃洛格达州图书馆《我的少先队童年》印刷页 56",
+      "https://www.booksite.ru/forum/knigi/pioner.pdf#page=57"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_volga",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "黑白乡村教室，虚构女孩穿深色校服、宽浅围裙肩带和领巾。"
+  }
+}

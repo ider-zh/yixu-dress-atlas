@@ -1,0 +1,43 @@
+{
+  "id": "ru-moscow-nikon-house-caftan-1655",
+  "title": "莫斯科尼孔家居长袍的深色丝绒与密扣",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "莫斯科与欧洲中部",
+  "russiaPeriod": "沙皇国与早期改革",
+  "date": 1655,
+  "yearRange": [
+    1655,
+    1655
+  ],
+  "when": "1655 年",
+  "indexPlace": "俄罗斯 · 莫斯科 · 馆方所列制作地",
+  "place": "莫斯科 · 馆方所列制作地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "博物馆藏品"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆藏品",
+  "material": "丝绒、缎、棉布与织带",
+  "short": "袍身宽长，立领较短，前襟上段用一排小扣收合，深色丝绒在褶中呈明暗变化。",
+  "background": "克里姆林宫博物馆将此件登记为尼孔的家居长袍。馆藏资料将意大利丝绒的年代与莫斯科的成衣制作日期分别记录。",
+  "caveat": "服饰归属依馆藏登记，复原由匿名模特演示。内层、背面和袖内结构无法从正面馆藏照确认。",
+  "sources": [
+    [
+      "莫斯科克里姆林宫博物馆 · 尼孔家居长袍",
+      "https://collectiononline.kreml.ru/entity/OBJECT/54121"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以深色反光丝绒、宽长袍身、立领和前襟连续小扣复原正面。"
+  }
+}

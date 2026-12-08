@@ -1,0 +1,52 @@
+{
+  "id": "ru-kargopol-elder-soroka",
+  "title": "卡尔戈波尔年长女性索罗卡头饰",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "西北与欧洲北部",
+  "russiaPeriod": "帝国前中期",
+  "date": 1850,
+  "yearRange": [
+    1840,
+    1860
+  ],
+  "when": "19 世纪中叶",
+  "indexPlace": "俄罗斯 · 历史奥洛涅茨省卡尔戈波尔县，今阿尔汉格尔斯克州一带",
+  "place": "历史奥洛涅茨省卡尔戈波尔县，今阿尔汉格尔斯克州一带",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "头饰"
+  ],
+  "evidence": true,
+  "evidenceType": "头饰",
+  "material": "棉布、织带、金线与丝线",
+  "short": "浅地花枝纹头饰有约 7 厘米高的长方形额片，额片上为金线绣纹。",
+  "background": "俄罗斯民族志博物馆藏 РЭМ 641-42，金线额饰可见树形、花果和鸟，头顶及侧部饰葡萄花枝。当地民族志资料记录，19 世纪后半叶至 20 世纪初，年长女性常以索罗卡外罩搭配贴头的谢杰里哈里帽，并可再覆头巾。",
+  "caveat": "年长者标签来自当地民族志记录，馆藏件的原使用者年龄未详。戴法与头巾的遮盖程度是示意。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆藏品 РЭМ 641-42",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/220885"
+    ],
+    [
+      "俄罗斯北方服饰研究，卡尔戈波尔头饰，印刷页 98",
+      "https://www.booksite.ru/fulltext/narkostum/text.pdf#page=98"
+    ],
+    [
+      "卡累利阿国家博物馆馆藏研究，第 11 页",
+      "https://kareliamuseum.ru/upload/iblock/43f/n0qtiwiv1paat687k4kvyw53tkjy7a05.pdf#page=11"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_volga",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "近距离展示一名年长女性戴低轮廓索罗卡，浅色绣花冠头包住发际、金线长方额片和侧后样式可辨。"
+  }
+}

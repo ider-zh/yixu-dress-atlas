@@ -1,0 +1,43 @@
+{
+  "id": "ru-mari-mens-embroidered-shirt",
+  "title": "马里男子刺绣长衫",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "伏尔加河流域与乌拉尔",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1910,
+  "yearRange": [
+    1900,
+    1920
+  ],
+  "when": "20 世纪初",
+  "indexPlace": "俄罗斯 · 今俄罗斯马里埃尔共和国，馆藏地名作马里自治共和国",
+  "place": "今俄罗斯马里埃尔共和国，馆藏地名作马里自治共和国",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "长衫"
+  ],
+  "evidence": true,
+  "evidenceType": "长衫",
+  "material": "布料、羊毛线、丝线",
+  "short": "素色布衣上，绛红色刺绣在领口和前胸形成醒目的装饰。",
+  "background": "俄民族志博物馆藏 РЭМ 6755-8。藏品身长约 104 厘米，保留了衣身比例和绣饰布局。",
+  "caveat": "资料仅记录上衣；裤装、鞋履和穿着姿势属图示搭配。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆｜马里男子衬衣",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/206079"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "长身浅色布衣以绛红色线绣装饰领口和前胸。"
+  }
+}

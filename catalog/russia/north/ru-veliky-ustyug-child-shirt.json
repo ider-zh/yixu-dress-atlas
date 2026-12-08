@@ -1,0 +1,43 @@
+{
+  "id": "ru-veliky-ustyug-child-shirt",
+  "title": "大乌斯秋格细条纹童衫",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "西北与欧洲北部",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1875,
+  "yearRange": [
+    1851,
+    1900
+  ],
+  "when": "19 世纪下半叶",
+  "indexPlace": "俄罗斯 · 今沃洛格达州大乌斯秋格地区，馆档记录的归属",
+  "place": "今沃洛格达州大乌斯秋格地区，馆档记录的归属",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "衬衫"
+  ],
+  "evidence": true,
+  "evidenceType": "衬衫",
+  "material": "条纹织物，馆方未标纤维",
+  "short": "橙锈色的长袖童衫用深边修饰领口、袖口与下缘。",
+  "background": "俄罗斯民族志博物馆藏 РЭМ 6290-95，衣长 34 厘米，宽 37 厘米。短身宽裁让图谱能对照成人款之外的童衫比例。",
+  "caveat": "馆藏分类为童衫。人物具体年龄、内搭和下装是推定，馆档所列行政和集体农庄名为馆藏地域记录。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆藏品 РЭМ 6290-95",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/226648"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_volga",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "幼童主体展示橙褐窄条、短衣身、深色包边与小领口。"
+  }
+}

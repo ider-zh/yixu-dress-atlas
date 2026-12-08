@@ -1,0 +1,47 @@
+{
+  "id": "ru-moscow-elizabeth-coronation-1742",
+  "title": "伊丽莎白加冕礼服的宽裙与银金纹样",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "莫斯科与欧洲中部",
+  "russiaPeriod": "帝国前中期",
+  "date": 1742,
+  "yearRange": [
+    1742,
+    1742
+  ],
+  "when": "1742 年",
+  "indexPlace": "俄罗斯 · 莫斯科 · 加冕仪式所在地",
+  "place": "莫斯科 · 加冕仪式所在地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "博物馆藏品"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆藏品",
+  "material": "金银色织锦、丝与金属线装饰",
+  "short": "贴身上部与横向大幅展开的裙身形成对比，裙面中央有纵褶，浅银灰织地上可辨暖金色装饰。",
+  "background": "克里姆林宫博物馆藏礼服与美国国会图书馆所藏加冕仪式专书，为 1742 年莫斯科宫廷典礼提供两种关联证据。",
+  "caveat": "复原采用匿名模特。正面证据可用来判断裙身轮廓，袖口、内撑、不可见的背面及礼仪配件另需史料。",
+  "sources": [
+    [
+      "莫斯科克里姆林宫博物馆 · 伊丽莎白加冕礼服",
+      "https://collectiononline.kreml.ru/en/entity/OBJECT/51814"
+    ],
+    [
+      "美国国会图书馆 · 伊丽莎白加冕仪式专书",
+      "https://www.loc.gov/resource/gdcwdl.wdl_17156/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "演示银灰裙面、金色植物纹、纵褶和横向展开的宽裙，省略礼仪配件。"
+  }
+}

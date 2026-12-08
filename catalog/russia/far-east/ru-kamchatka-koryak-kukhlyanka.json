@@ -1,0 +1,43 @@
+{
+  "id": "ru-kamchatka-koryak-kukhlyanka",
+  "title": "堪察加科里亚克撞色鹿皮套头衣",
+  "country": "俄罗斯",
+  "region": "亚洲",
+  "russiaRegion": "远东",
+  "russiaPeriod": "革命与苏联时期",
+  "date": 1973,
+  "yearRange": [
+    1970,
+    1976
+  ],
+  "when": "20 世纪 70 年代",
+  "indexPlace": "俄罗斯 · 堪察加边疆区 · 档案合列原科里亚克民族区数处村落，单件地点未细分",
+  "place": "堪察加边疆区 · 档案合列原科里亚克民族区数处村落，单件地点未细分",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "家养驯鹿皮",
+  "short": "衣面整体浅色，肩领、两袖局部、下缘出现深褐毛面拼块。衣口为短开口，前部无通长开襟。下摆深条中间存有若干浅色小点。",
+  "background": "藏品编号 РЭМ 8570-114，馆方将其归为供肩部穿着的科里亚克套头衣（кухлянка）。年代为 1970 年代。",
+  "caveat": "藏品记录没有单列性别。试穿者仅用于演示，下装、鞋靴和动物皮的实际颜色以展示光线为限。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 科里亚克鹿皮套头衣 РЭМ 8570-114",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/157608"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "成年真人穿浅色鹿皮套头衣，短领口、肩袖棕色拼片与近下摆宽深色带保留。"
+  }
+}

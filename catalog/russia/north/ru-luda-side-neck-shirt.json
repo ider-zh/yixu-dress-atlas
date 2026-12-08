@@ -1,0 +1,43 @@
+{
+  "id": "ru-luda-side-neck-shirt",
+  "title": "卢达红白细格斜领男衫",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "西北与欧洲北部",
+  "russiaPeriod": "帝国前中期",
+  "date": 1849,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪",
+  "indexPlace": "俄罗斯 · 今阿尔汉格尔斯克州卢达村，依馆藏归属",
+  "place": "今阿尔汉格尔斯克州卢达村，依馆藏归属",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "衬衫"
+  ],
+  "evidence": true,
+  "evidenceType": "衬衫",
+  "material": "亚麻与棉、白色织带",
+  "short": "红白小格纹男衫在偏左处开襟，以白边提亮领口。",
+  "background": "俄罗斯民族志博物馆藏 РЭМ 2324-16，记录了侧插片、腋下方片与无肩缝做法。前襟偏离中心，立领低，领口和开襟用浅色织带修饰。",
+  "caveat": "来源标为 19 世纪全段，画像中的下装、穿着场合与人物年龄属推定。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆藏品 РЭМ 2324-16",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/392611"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_volga",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "男衫红白细格、近中线偏左白镶边和低领可辨。"
+  }
+}

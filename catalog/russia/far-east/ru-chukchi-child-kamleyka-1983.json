@@ -1,0 +1,47 @@
+{
+  "id": "ru-chukchi-child-kamleyka-1983",
+  "title": "楚科奇儿童的半透明肠膜挡风衣",
+  "country": "俄罗斯",
+  "region": "亚洲",
+  "russiaRegion": "远东",
+  "russiaPeriod": "革命与苏联时期",
+  "date": 1983,
+  "yearRange": [
+    1983,
+    1983
+  ],
+  "when": "1983 年",
+  "indexPlace": "俄罗斯 · 远东楚科奇地区 · 按馆方社群与采集系列归组，单件制作地点未载",
+  "place": "远东楚科奇地区 · 按馆方社群与采集系列归组，单件制作地点未载",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "髯海豹肠膜、驯鹿筋线、棉布、斑海豹皮、棉绳",
+  "short": "浅黄半透明膜片拼接成无前开襟的挡风外衣，袖口收窄，以深色布包边。连帽以很细的深色滚边包覆帽口，颈前还有短系绳。",
+  "background": "俄罗斯民族志博物馆将这件有年份的藏品登记为楚科奇儿童外衣（камлейка），编号 РЭМ 13311-10。馆藏楚科奇照片所述外罩衣层用于保护内层毛皮衣服。",
+  "caveat": "该单件页面未列精确制作地。真人图以素暖衣物作为不透明内层，补足足部穿搭，清楚演示只由实物确定的外罩层。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 1983 年楚科奇儿童外罩衣 РЭМ 13311-10",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/689415"
+    ],
+    [
+      "俄罗斯民族志博物馆 · 馆藏照片所述外罩衣的穿用方式",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/343811"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "连续半透明膜片拼接成套头帽衣，深色帽口绳缘，内搭完全遮身的素色毛衣。"
+  }
+}

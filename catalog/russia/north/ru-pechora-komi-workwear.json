@@ -1,0 +1,43 @@
+{
+  "id": "ru-pechora-komi-workwear",
+  "title": "伯朝拉科米—济良人男子作业服",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "西北与欧洲北部",
+  "russiaPeriod": "帝国前中期",
+  "date": 1850,
+  "yearRange": [
+    1840,
+    1860
+  ],
+  "when": "19 世纪中叶",
+  "indexPlace": "俄罗斯 · 历史沃洛格达省乌斯季瑟索利斯克县伯朝拉乡，馆藏归属",
+  "place": "历史沃洛格达省乌斯季瑟索利斯克县伯朝拉乡，馆藏归属",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "组合服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "组合服饰",
+  "material": "粗织衣料及包腿布，馆方组合照未逐项标明纤维",
+  "short": "馆方复原组合呈现宽松长衣、带子和包腿的搭配。",
+  "background": "俄罗斯民族志博物馆的组合资料依据历史民族志展览，归属伯朝拉乡的科米—济良人。可见腰束长衣、软帽与浅色包腿的层次。",
+  "caveat": "这一组合以馆方展览复原影像为准。衣物个别纤维、穿着者身份和具体活动属推定。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆，科米—济良人男子服饰组合",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/771434"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_volga",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "宽松浅棕长衣、系带、软帽及较浅的包腿，同色系写实。"
+  }
+}

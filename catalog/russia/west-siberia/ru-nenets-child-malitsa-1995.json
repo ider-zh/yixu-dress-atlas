@@ -1,0 +1,43 @@
+{
+  "id": "ru-nenets-child-malitsa-1995",
+  "title": "下瓦尔托夫斯克涅涅茨儿童的绿面连帽玛利察",
+  "country": "俄罗斯",
+  "region": "亚洲",
+  "russiaRegion": "西西伯利亚与阿尔泰",
+  "russiaPeriod": "当代俄罗斯",
+  "date": 1995,
+  "yearRange": [
+    1995,
+    1995
+  ],
+  "when": "1995 年",
+  "indexPlace": "俄罗斯 · 汉特－曼西自治区 · 下瓦尔托夫斯克区，档案来源地",
+  "place": "汉特－曼西自治区 · 下瓦尔托夫斯克区，档案来源地",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "棉布、织带、皮件",
+  "short": "套头外衣的青绿衣面有独立拼片，袖部呈浅色，手端为较深的毛皮覆层。帽口为浅褐色宽毛边，下裾浅色横带接宽深蓝边。",
+  "background": "俄罗斯民族志博物馆将这件具体儿童外衣记为玛利察（малица），编号 РЭМ 12828-12/1。该藏品记录的是西西伯利亚涅涅茨儿童外衣的一个有年份的例子。",
+  "caveat": "展品的已知部位以正面照片为据。鞋、裤和内层衣未确证，主图补以朴素保暖搭配；穿用者具体年龄未载。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆 · 1995 年儿童玛利察 РЭМ 12828-12/1",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/672982"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名儿童套穿青绿罩面、浅袖、圆毛边连帽及深蓝宽下缘的厚冬衣。"
+  }
+}

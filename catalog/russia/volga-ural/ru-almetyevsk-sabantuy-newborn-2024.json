@@ -1,0 +1,49 @@
+{
+  "id": "ru-almetyevsk-sabantuy-newborn-2024",
+  "title": "阿尔梅季耶夫斯克新生儿的萨班图伊节日套装",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "伏尔加河流域与乌拉尔",
+  "russiaPeriod": "当代俄罗斯",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年",
+  "indexPlace": "俄罗斯 · 俄罗斯鞑靼斯坦共和国阿尔梅季耶夫斯克市",
+  "place": "俄罗斯鞑靼斯坦共和国阿尔梅季耶夫斯克市",
+  "group": [
+    "男性",
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代节庆套装"
+  ],
+  "evidence": true,
+  "evidenceType": "当代节庆套装",
+  "material": "深绿色绒面布、浅色衣料、金色装饰线，纤维成分未详",
+  "short": "深绿小圆帽、带金色曲线饰边的背心和同色裤装以浅色长袖作里层。",
+  "background": "当地政府新闻部门供图，《鞑靼通讯社》记录了衣服为 2024 年萨班图伊节期间的新生儿出院活动专门缝制，报道说明男婴搭配小圆帽。",
+  "caveat": "图示取材于报道的绿色套装，采用虚构形象；记录的是一次当代活动的专用服装。",
+  "sources": [
+    [
+      "鞑靼通讯社｜新生儿萨班图伊出院活动",
+      "https://www.tatar-inform.ru/news/v-cest-sabantuya-malysei-iz-roddoma-almetevska-vypisali-v-nacionalnoi-odezde-5949945"
+    ],
+    [
+      "阿尔梅季耶夫斯克区供图｜绿色套装",
+      "https://www.tatar-inform.ru/images/uploads/news/2024/6/14/3775fd73e6f49518f5d6150c102aae45.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "深绿小圆帽与金色曲线饰边背心配浅色长袖和同色裤装。"
+  }
+}

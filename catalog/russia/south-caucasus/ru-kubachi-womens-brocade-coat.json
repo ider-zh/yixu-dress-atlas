@@ -1,0 +1,43 @@
+{
+  "id": "ru-kubachi-womens-brocade-coat",
+  "title": "库巴奇女子织锦外袍",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "南俄罗斯与北高加索",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1887,
+  "yearRange": [
+    1875,
+    1900
+  ],
+  "when": "19 世纪末",
+  "indexPlace": "俄罗斯 · 今俄罗斯达吉斯坦共和国库巴奇村",
+  "place": "今俄罗斯达吉斯坦共和国库巴奇村",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "织锦外袍"
+  ],
+  "evidence": true,
+  "evidenceType": "织锦外袍",
+  "material": "织锦、印花棉布、皮毛",
+  "short": "深底织锦外袍采用短袖，开襟边缘另以浅褐色条饰收边。",
+  "background": "俄民族志博物馆藏 РЭМ 3101-5。衣长 109 厘米，袖长 37 厘米；馆方将其与已婚女性服饰组合一同展出。",
+  "caveat": "图中内衣、裙和头巾属于搭配推定，外袍结构与颜色以实物为依据。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆｜库巴奇织锦长外袍",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/364777"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以深色小花纹织锦、及肘短袖和直线收边塑造外袍。"
+  }
+}

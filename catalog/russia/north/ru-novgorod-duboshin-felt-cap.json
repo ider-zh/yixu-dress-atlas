@@ -1,0 +1,43 @@
+{
+  "id": "ru-novgorod-duboshin-felt-cap",
+  "title": "杜博申考古区双折边毡帽",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "西北与欧洲北部",
+  "russiaPeriod": "诸公国、草原政权与莫斯科兴起",
+  "date": 1359,
+  "yearRange": [
+    1350,
+    1369
+  ],
+  "when": "1350–1360 年代",
+  "indexPlace": "俄罗斯 · 今诺夫哥罗德州大诺夫哥罗德，杜博申 II 考古区",
+  "place": "今诺夫哥罗德州大诺夫哥罗德，杜博申 II 考古区",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "头饰"
+  ],
+  "evidence": true,
+  "evidenceType": "头饰",
+  "material": "厚约 3–4 毫米的毡",
+  "short": "帽冠略向上收窄，帽口有一圈折叠形成的帽边。",
+  "background": "杜博申 II 考古团队在相关地层辨识出三件帽。本图依据第 30-13-14 号，原存毡厚 3–4 毫米，复原帽高约 18–20 厘米，帽边折后约 3–3.5 厘米。",
+  "caveat": "年代来自地层。男性穿戴的归类沿用研究者推断。帽色以出土后色调为参照，搭配衣物和人物属复原。",
+  "sources": [
+    [
+      "俄科学院物质文化史研究所考古学刊 31 辑，图 1 第 1 号",
+      "https://www.old.archeo.ru/doi/av/av-31/16-Tarabardina_et_al.pdf#page=5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_volga",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "近照突出棕色毡面和帽口低调双折带，衣身与木街保持朴素。"
+  }
+}

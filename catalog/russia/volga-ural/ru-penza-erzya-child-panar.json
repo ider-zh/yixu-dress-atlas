@@ -1,0 +1,44 @@
+{
+  "id": "ru-penza-erzya-child-panar",
+  "title": "奔萨埃尔齐亚男童节日长衫",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "伏尔加河流域与乌拉尔",
+  "russiaPeriod": "帝国晚期与工业化",
+  "date": 1892,
+  "yearRange": [
+    1880,
+    1905
+  ],
+  "when": "19 世纪末—20 世纪初",
+  "indexPlace": "俄罗斯 · 旧奔萨省戈罗季谢区 Вяле 村，今俄罗斯奔萨一带",
+  "place": "旧奔萨省戈罗季谢区 Вяле 村，今俄罗斯奔萨一带",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "节庆长衫"
+  ],
+  "evidence": true,
+  "evidenceType": "节庆长衫",
+  "material": "亚麻织物、红色布料、彩色线",
+  "short": "白色小长衫以红布饰斜置领口，衣袖和下摆织有边纹。",
+  "background": "俄民族志博物馆藏 РЭМ 821-10，衣长约 73 厘米。馆方指出，其装饰取法青年男子节日衫，但按儿童比例裁制。",
+  "caveat": "图中儿童的具体年龄与辅配服装为推定，领口和织边以馆藏为依据。",
+  "sources": [
+    [
+      "俄罗斯民族志博物馆｜埃尔齐亚男童衫",
+      "https://collection.ethnomuseum.ru/entity/OBJECT/166232"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ru_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以偏侧短立领的红色包边、蓝白绣线和织纹衣边还原男童节日衣。"
+  }
+}

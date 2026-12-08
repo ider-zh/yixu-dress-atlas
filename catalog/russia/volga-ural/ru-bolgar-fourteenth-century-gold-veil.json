@@ -1,0 +1,47 @@
+{
+  "id": "ru-bolgar-fourteenth-century-gold-veil",
+  "title": "博尔加尔金线缠头与网织披纱",
+  "country": "俄罗斯",
+  "region": "欧洲",
+  "russiaRegion": "伏尔加河流域与乌拉尔",
+  "russiaPeriod": "诸公国、草原政权与莫斯科兴起",
+  "date": 1349,
+  "yearRange": [
+    1300,
+    1399
+  ],
+  "when": "14 世纪",
+  "indexPlace": "俄罗斯 · 今俄罗斯鞑靼斯坦共和国博尔加尔遗址，考古探方 174",
+  "place": "今俄罗斯鞑靼斯坦共和国博尔加尔遗址，考古探方 174",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "缠头与披纱"
+  ],
+  "evidence": true,
+  "evidenceType": "缠头与披纱",
+  "material": "丝织物、镀金银线、丝线",
+  "short": "研究者将出土金线绣片与三角形饰边的丝线网纱复原为叠搭的缠头。",
+  "background": "《伏尔加考古》2017 年刊文发表了丝织物修复结果。金线刺绣可辨花蕾与枝叶构成的循环纹样；图 5 根据考古资料提出一种披纱搭法。",
+  "caveat": "依据考古研究的图 5 呈现一种穿戴推定。丝绸颜色、花纹细部、配衣和人物相貌为示意。",
+  "sources": [
+    [
+      "《伏尔加考古》｜博尔加尔 14 世纪头饰研究，图 5",
+      "https://www.researchgate.net/publication/318555688_Headdress_from_a_Female_Burial_of_14th_Century_in_the_Territory_of_Bolgar_a_turban_with_goldwork_and_a_knit_veil"
+    ],
+    [
+      "《伏尔加考古》｜博尔加尔织物修复研究",
+      "https://cyberleninka.ru/article/n/restavratsiya-i-issledovaniya-arheologicheskogo-tekstilya-perioda-zolotoy-ordy-iz-zahoroneniya-bulgarskoy-zhenschiny-konets-xiv-v"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以图 5 为依据，表现两层斜交的细金边、花蕾金绣和纵向三角饰边的透明丝纱。"
+  }
+}
