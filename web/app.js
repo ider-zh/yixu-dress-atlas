@@ -174,7 +174,7 @@ const coverIds = new Map([
   ["塔吉克斯坦", "tj-hulbuk-lute-garment"],
   ["德国", "de-saxon-elector"],
   ["加拿大", "ca-yukon-ice-patch-moccasin"],
-  ["阿根廷", "ar-buenos-aires-communion-1900"],
+  ["阿根廷", "ar-buenos-aires-immigrant-infant-1912"],
   ["牙买加", "jm-bandana-lou"],
   ["斐济", "fj-nayau-woman"],
   ["缅甸", "mm-bagan-vest"],

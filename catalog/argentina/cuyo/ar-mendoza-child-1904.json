@@ -1,0 +1,44 @@
+{
+  "id": "ar-mendoza-child-1904",
+  "title": "门多萨幼儿肖像的宽蕾丝领与系带鞋",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "库约",
+  "argentinaPeriod": "外贸、移民与城市扩张",
+  "date": 1904,
+  "yearRange": [
+    1904,
+    1904
+  ],
+  "when": "约 1904 年（背题为 12 月 30 日）",
+  "indexPlace": "阿根廷 · 门多萨省门多萨市，照相馆拍摄地",
+  "place": "门多萨省门多萨市，照相馆拍摄地",
+  "group": [
+    "儿童",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "影像档案"
+  ],
+  "evidence": true,
+  "evidenceType": "影像档案",
+  "material": "可见浅色织物与蕾丝；纤维未详",
+  "short": "浅色长袖裙装的肩部有宽阔蕾丝褶边与近似胸兜的层片，袖口饰窄镂空边，胸前可见悬挂的圆环。长袜和带袢鞋在裙摆下露出。",
+  "background": "阿根廷摄影史研究中心藏影像 AR-CIFHA-CDV-PAN-112，出自奥古斯托·施特赖希的门多萨照相馆。卡纸背题写于 1904 年末，是家庭相赠的照片。",
+  "caveat": "日期取自背题，未必等于拍摄日。馆方的描述与背题中的性别称谓不一致，故未予确定。黑白照片只呈深浅，裙装原色与纤维不明。发结和部分下摆镂饰为演示。",
+  "sources": [
+    [
+      "阿根廷摄影史研究中心 · 档案及可下载照片",
+      "https://archivo.cifha.org.ar/index.php/foto-112-3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "幼儿穿浅色宽蕾丝肩领裙、长袖、深色长袜和带袢鞋，保留圆环小坠，独立站姿。"
+  }
+}

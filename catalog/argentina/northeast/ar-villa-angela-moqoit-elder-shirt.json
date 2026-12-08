@@ -1,0 +1,52 @@
+{
+  "id": "ar-villa-angela-moqoit-elder-shirt",
+  "title": "比利亚安赫拉莫科伊特长者的浅色翻领衬衣",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "东北与河间地区",
+  "argentinaPeriod": "大众消费与社会变迁",
+  "date": 1961,
+  "yearRange": [
+    1958,
+    1964
+  ],
+  "when": "约 1958–1964 年，摄影项目时期",
+  "indexPlace": "阿根廷 · 查科省 · 比利亚安赫拉与埃尔帕斯托里尔，摄影辑所列地点",
+  "place": "查科省 · 比利亚安赫拉与埃尔帕斯托里尔，摄影辑所列地点",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "照片可见的浅色平纹织物，纤维未记",
+  "short": "编号 33-C 的黑白近照中，男子穿浅色日用衬衣，衣领柔软呈小尖翻领，可见领下前襟及肩线。",
+  "background": "格蕾特·施特恩为大查科原住民摄影项目走访查科、福尔摩沙和萨尔塔。档案辑把这张近照归入比利亚安赫拉与埃尔帕斯托里尔的莫科伊特（又称莫科维）照片。",
+  "caveat": "日期取摄影项目范围，档案所见白发与面部特征支持长者归类，具体年龄和衣物原色未详。镜头下缘之外的搭配没有复原。",
+  "sources": [
+    [
+      "大查科摄影档案 · 33-C 号近照",
+      "https://chacoindigena.net/wp-content/uploads/2020/07/33-C.jpg"
+    ],
+    [
+      "摄影档案 · 莫科伊特社群相册",
+      "https://chacoindigena.net/fotos/grete-stern-mocovies-villa-angela-pastoril/"
+    ],
+    [
+      "拉里维耶尔基金会 · 摄影项目与年份",
+      "https://www.fundacionlariviere.org/ag/libreria/710-aborigenes-del-gran-chaco-1958-1964.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_andes",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "仅复原长者近照中可见的浅色软翻领、衬衫前襟和肩线，匿名人物、光线与朝向另作，保留灰阶。"
+  }
+}

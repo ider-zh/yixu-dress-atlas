@@ -1,0 +1,43 @@
+{
+  "id": "ar-buenos-aires-plaza-tshirt-1983",
+  "title": "五月广场街拍中的深边圆领短袖",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "布宜诺斯艾利斯市",
+  "argentinaPeriod": "恢复民主后的阿根廷",
+  "date": 1983,
+  "yearRange": [
+    1983,
+    1983
+  ],
+  "when": "1983 年 12 月 10 日",
+  "indexPlace": "阿根廷 · 布宜诺斯艾利斯市 · 五月广场，档案摄地",
+  "place": "布宜诺斯艾利斯市 · 五月广场，档案摄地",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "国家记忆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "国家记忆档案照片",
+  "material": "黑白图可见浅衣身、深色罗纹状衣缘",
+  "short": "照片右前方人物的短袖上衣浅色，圆领和两袖末端为对比明显的深色窄边。原衣胸前另有印图。",
+  "background": "阿莉西亚·桑吉内蒂在劳尔·阿方辛就职当天拍摄了现场人物。本条取人群中的一件日常上衣。",
+  "caveat": "只使用档案右前方人物可见的衣形，保留黑白处理。试穿图省略胸前印图，裤款、鞋履与配件属于演示。",
+  "sources": [
+    [
+      "拉普拉塔国立大学《Aletheia》· 国家记忆档案馆图 3",
+      "https://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.17688/pr.17688.pdf#page=5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "浅色短袖、深圆领边和深袖口的匿名真人日常穿着，略去胸章和原场景。"
+  }
+}

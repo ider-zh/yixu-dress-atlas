@@ -1,0 +1,51 @@
+{
+  "id": "ar-jesus-maria-ivory-chasuble-18c",
+  "title": "赫苏斯马里亚馆藏象牙色吉他形祭披",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "中部",
+  "argentinaPeriod": "殖民城镇与区域贸易",
+  "date": 1750,
+  "yearRange": [
+    1701,
+    1800
+  ],
+  "when": "18 世纪",
+  "indexPlace": "阿根廷 · 科尔多瓦省 · 赫苏斯马里亚，国家耶稣会博物馆收藏地，具体制作地与穿用地未详",
+  "place": "科尔多瓦省 · 赫苏斯马里亚，国家耶稣会博物馆收藏地，具体制作地与穿用地未详",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "象牙色丝织物、丝线、银线、金色饰带",
+  "short": "祭披无袖，肩下两侧向内收，在下半部外展成圆弧。浅色织面保存植物形刺绣与窄饰带，搭配白色长袍可见披面与袖子的分层。",
+  "background": "国家耶稣会博物馆展出 18 世纪西班牙式吉他形祭披及配套祭带。馆藏编号 EJMMJN1002-3 的祭服组记录了象牙色丝织物及丝银线植物纹。",
+  "caveat": "外形依据展柜第二件浅色祭披，馆藏组登记用以参照丝线及饰带。照片展签无法辨认编号，纹样排列与展示所用底层长袍均为复原。",
+  "sources": [
+    [
+      "阿根廷政府 · 赫苏斯马里亚祭服展柜照片",
+      "https://www.argentina.gob.ar/noticias/lo-que-los-jesuitas-nos-dejaron-tres-museos-nacionales-en-cordoba-para-visitar-en-semana"
+    ],
+    [
+      "国家耶稣会博物馆 · 18 世纪吉他形祭服",
+      "https://museojesuitico.cultura.gob.ar/exhibicion/ornamentos-sagrados/"
+    ],
+    [
+      "阿根廷国家藏品数据库 · EJMMJN1002-3",
+      "https://patrimonioargentino.cultura.gob.ar/index.php/Detail/objects/32105"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_andes",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "参照展柜浅色祭披的收腰圆摆轮廓，以新人物展示象牙色丝面、稀疏植物纹与金色饰带，在白袖长袍上复原穿着方式。"
+  }
+}

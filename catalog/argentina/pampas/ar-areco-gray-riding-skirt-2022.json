@@ -1,0 +1,47 @@
+{
+  "id": "ar-areco-gray-riding-skirt-2022",
+  "title": "阿雷科传统节女骑手的蓝灰裙与草帽",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "潘帕斯平原",
+  "argentinaPeriod": "恢复民主后的阿根廷",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年 11 月 13 日",
+  "indexPlace": "阿根廷 · 布宜诺斯艾利斯省 · 圣安东尼奥-德阿雷科，节庆照片现场",
+  "place": "布宜诺斯艾利斯省 · 圣安东尼奥-德阿雷科，节庆照片现场",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "活动纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "活动纪实照片",
+  "material": "草编式帽、白衣与蓝灰色可垂织物；纤维未详",
+  "short": "原图中的骑手戴低冠宽边浅草帽，颈前系细深带。白色长袖上衣腰线处与宽松蓝灰色裙相合，骑乘时裙面形成大幅垂褶。",
+  "background": "2022 年阿雷科传统节参加者穿着各不相同。地方报道拍摄单人彩照 IMG_4088，政府同期报道记为第 83 届庆典；节庆样本说明较新的地域服饰用法。",
+  "caveat": "按照片一名女骑手单独展示衣裙，改作站姿，以免复制原图。裙底全长、上衣内层和鞋款是演示；本人年龄未作为标签。",
+  "sources": [
+    [
+      "《阿雷科日报》· 2022 年现场图组 IMG_4088",
+      "https://diasdeareco.com.ar/se-celebro-una-nueva-edicion-de-la-fiesta-de-la-tradicion/"
+    ],
+    [
+      "阿根廷政府 · 阿雷科第 83 届传统节",
+      "https://www.argentina.gob.ar/noticias/83deg-fiesta-de-la-tradicion-en-san-antonio-de-areco"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_river",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "真人另作站姿，展示蓝灰宽裙与白色有袖褶的上衣、细带和浅宽檐草帽。"
+  }
+}

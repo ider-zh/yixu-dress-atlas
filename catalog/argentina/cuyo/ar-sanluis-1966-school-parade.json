@@ -1,0 +1,48 @@
+{
+  "id": "ar-sanluis-1966-school-parade",
+  "title": "圣路易斯女学生游行的方领背心裙",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "库约",
+  "argentinaPeriod": "大众消费与社会变迁",
+  "date": 1966,
+  "yearRange": [
+    1966,
+    1966
+  ],
+  "when": "1966 年",
+  "indexPlace": "阿根廷 · 圣路易斯省圣路易斯市原省政府大楼前，游行照片地点",
+  "place": "圣路易斯省圣路易斯市原省政府大楼前，游行照片地点",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "教育档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "教育档案照片",
+  "material": "黑白照片可见深浅布料、长袖与褶裙",
+  "short": "近景领队后几名女学生穿同款深色方领背心裙，里面叠浅色高领长袖上衣；低腰接片以下有宽褶，裙长至膝附近。配浅色头饰、胸侧小徽章和深色鞋。",
+  "background": "圣路易斯继续教师培训学院档案将队伍识别为阿莱卢亚学院女学生，并注明是 1966 年独立日游行。",
+  "caveat": "保存的黑白影像不能确认具体颜色与材料，演示的徽章与穿者外貌另作。档案页面题注将活动日期记为 7 月 9 日，图片文件名另含 5 月 25 日，图录仅采用共同可核年代。",
+  "sources": [
+    [
+      "圣路易斯继续教师培训学院 · 图 2，女学生游行",
+      "https://ifdcsanluis-slu.infd.edu.ar/sitio/fotografias-1900-a-1990/"
+    ],
+    [
+      "档案照片 · 队伍全景",
+      "https://ifdcsanluis-slu.infd.edu.ar/sitio/wp-content/uploads/2019/10/25-de-mayo-1966-1-1000x693.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "单人侧身穿深色方领低腰褶裙、浅色长袖内层与浅色头饰，采用黑白照片可支持的明暗关系。"
+  }
+}

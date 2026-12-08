@@ -1,0 +1,47 @@
+{
+  "id": "ar-buenos-aires-orange-vendor-1876",
+  "title": "布宜诺斯艾利斯卖橘者的软帽与浅色长袖衫",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "布宜诺斯艾利斯市",
+  "argentinaPeriod": "国家组建与地方并存",
+  "date": 1876,
+  "yearRange": [
+    1875,
+    1877
+  ],
+  "when": "约 1875–1877 年",
+  "indexPlace": "阿根廷 · 布宜诺斯艾利斯市 · 照片名录所述地点",
+  "place": "布宜诺斯艾利斯市 · 照片名录所述地点",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "国家图书馆照片"
+  ],
+  "evidence": true,
+  "evidenceType": "国家图书馆照片",
+  "material": "黑白或棕褐色图像；可见深软帽和浅色织物",
+  "short": "卖橘者以一顶接近头形的深色扁软帽配浅色褶量宽松的长袖衫。袖深折，下身可见中色长裤。服装的明暗对比在照片中清楚。",
+  "background": "克里斯蒂亚诺·儒尼奥尔为阿根廷风俗摄影册拍摄了多位城市职业者。国家图书馆留存的《El naranjero》（BNA_FO000375_16）是街头零售业服饰的一例。",
+  "caveat": "各馆将照片放在 1870 年代中期，出版与拍摄年份可能不同。试穿图另作站姿及背景，衣料成分、真实颜色、裤脚和鞋的细节未由图证确定。",
+  "sources": [
+    [
+      "萨米恩托历史博物馆 · 国家图书馆原照及档案号",
+      "https://museosarmiento.cultura.gob.ar/media/uploads/site-8/NO%20BORRAR%20-%20PDF/sarmientoenred_versiondigital.pdf#page=37"
+    ],
+    [
+      "摄影册第二卷 · 《El naranjero》原照数字图",
+      "https://commons.wikimedia.org/wiki/File:El_naranjero_by_christiano_junior.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "按档案保留深色扁软帽、浅长袖衫和中色长裤，匿名人物自然站姿。"
+  }
+}

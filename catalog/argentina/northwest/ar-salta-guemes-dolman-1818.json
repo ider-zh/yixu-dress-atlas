@@ -1,0 +1,47 @@
+{
+  "id": "ar-salta-guemes-dolman-1818",
+  "title": "萨尔塔圭梅斯的金绳绿色立领短上衣",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "西北安第斯与山谷",
+  "argentinaPeriod": "五月革命与各省自治",
+  "date": 1819,
+  "yearRange": [
+    1818,
+    1821
+  ],
+  "when": "约 1818–1821 年",
+  "indexPlace": "阿根廷 · 萨尔塔省，原穿者的地方活动区域；制作地未注明",
+  "place": "萨尔塔省，原穿者的地方活动区域；制作地未注明",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "本色羊毛呢、绿天鹅绒、金线和金属扣",
+  "short": "短上衣衣身为乳白本色羊毛呢，正面有多排横向盘绳和金属扣。高立领与袖口为深绿天鹅绒，绣有金线叶纹。",
+  "background": "阿根廷国家历史博物馆藏 MHN 1390 为圭梅斯曾用的多尔曼短外套。馆方认为它可能是贝尔格拉诺在 1818 年安排制作的服装之一。",
+  "caveat": "1818 年订制与现存实物的对应系博物馆推测。复原专注上衣，搭配素色下装并省去持物与武器。",
+  "sources": [
+    [
+      "阿根廷国家历史博物馆 · 展览图录第 270–271 页",
+      "https://museohistoriconacional.cultura.gob.ar/media/uploads/site-6/catalogo_mhn_tiempo_de_revolucion-tiempo_de_provincias_baja.pdf#page=136"
+    ],
+    [
+      "馆方线上展览 · 服装实物与书信",
+      "https://testmhn37.webnode.es/guemes-lider-revolucionario/uniformes-para-guemes/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "独立真人穿乳白短外套，显示多排金绳、深绿天鹅绒立领与袖口金线绣纹。"
+  }
+}

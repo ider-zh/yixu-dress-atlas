@@ -1,0 +1,51 @@
+{
+  "id": "ar-angualasto-banded-tunic",
+  "title": "安瓜拉斯托窄领开口拼彩横带上衣",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "库约",
+  "argentinaPeriod": "原住民考古与早期接触",
+  "date": 1330,
+  "yearRange": [
+    1200,
+    1460
+  ],
+  "when": "约 1200–1460 年（文化分期）",
+  "indexPlace": "阿根廷 · 圣胡安省伊格莱西亚县安瓜拉斯托遗址，出土地",
+  "place": "圣胡安省伊格莱西亚县安瓜拉斯托遗址，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土衣物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土衣物",
+  "material": "深棕色织物，彩色附加纬线",
+  "short": "衣面呈宽矩形，颈部开窄竖口，开口下横置一段窄小彩纹加强带，两端垂橙红散线。织带可见黄、橙、红及暗绿几何单元。",
+  "background": "马里亚诺·甘比耶博物馆的考古实物与智利迪亚吉塔陶绘并列研究，提供了南安第斯地区衣领补强及装饰的实物依据。",
+  "caveat": "时段为安瓜拉斯托文化的区域分期，这件衣物未见单件测年。纤维、穿者身份及下装未确定。真人图以衣物展开形状推演穿着，不复刻原物残损。",
+  "sources": [
+    [
+      "智利考古学会期刊 · 实物图 4–5",
+      "https://boletin.scha.cl/index.php/boletin/article/download/755/699#page=13"
+    ],
+    [
+      "阿根廷政府 · 安瓜拉斯托遗址与纺织品出土",
+      "https://www.argentina.gob.ar/node/417721"
+    ],
+    [
+      "南方双年展馆藏目录 · 安瓜拉斯托文化时段",
+      "https://bienalsur.org/storage/catalogues/files/xIjlcjrIc6AuX3z7pc983aYiynRVDIQWMRGyM8JN.pdf#page=482"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "深棕宽矩形上衣以窄竖口套头，只在上胸置一段窄横带和彩线垂端，素色哑光织面，自然人体比例与垂坠。"
+  }
+}

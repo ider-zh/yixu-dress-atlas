@@ -1,0 +1,43 @@
+{
+  "id": "ar-alumine-mapuche-makun-1970",
+  "title": "阿卢米内马普切单幅羊毛斗篷",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "巴塔哥尼亚与火地岛",
+  "argentinaPeriod": "大众消费与社会变迁",
+  "date": 1970,
+  "yearRange": [
+    1968,
+    1972
+  ],
+  "when": "约 1970 年",
+  "indexPlace": "阿根廷 · 内乌肯 · 阿卢米内拉安戈斯图拉，馆方标明的制作来源地",
+  "place": "内乌肯 · 阿卢米内拉安戈斯图拉，馆方标明的制作来源地",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "绵羊毛、经纱扎染",
+  "short": "深红单幅织面中央开领，两短边留纱穗。白色细条夹着三列宽纹带，各列以左右互为镜像的阶梯折线形成十字形轮廓。",
+  "background": "阿根廷国家艺术基金会所藏 FNA 36 由胡安妮塔·普埃尔用马普切立式织机 witral 织成，目录记录其用途为穿衣御寒，并说明经线先行扎染，平织后成列。",
+  "caveat": "馆方记录织物尺寸约 148×142 厘米。持有人与下层搭配未详。模特的动作、服装垂坠和西装式裤装只演示穿着轮廓。",
+  "sources": [
+    [
+      "阿根廷国家艺术基金会《阿根廷纺织》· FNA 36 及下一页实物图",
+      "https://archivos.fnartes.gob.ar/publicaciones/La-argentina-textil.pdf#page=154"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_river",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "按实物保留酒红羊毛单片、中央小开领、三列阶梯白纹、短边流苏，以独立人物演示。"
+  }
+}

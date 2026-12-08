@@ -1,0 +1,43 @@
+{
+  "id": "ar-mar-del-plata-day-suit-1945",
+  "title": "马德普拉塔海滨男子的浅色日装西服",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "潘帕斯平原",
+  "argentinaPeriod": "工业化与早期庇隆时期",
+  "date": 1945,
+  "yearRange": [
+    1945,
+    1945
+  ],
+  "when": "1945 年，合照题注",
+  "indexPlace": "阿根廷 · 布宜诺斯艾利斯省 · 马德普拉塔海滨，原片题注所记摄地",
+  "place": "布宜诺斯艾利斯省 · 马德普拉塔海滨，原片题注所记摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆展历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "馆展历史照片",
+  "material": "西服面料与原色未详，以黑白影调演示",
+  "short": "拼图中央竖幅中右侧男子穿浅色两件套：西装有翻驳领、胸袋内露浅色方巾，内叠颜色较深的衬衣；长裤带挺直的腿线，配深色鞋。",
+  "background": "阿根廷国家图书馆发行的巡展讯息以一组合影说明漫画作者兰德鲁家族的马德普拉塔度假影像。中间一幅标有海滨城市和 1945 年，可见海滨散步时的城市日装。",
+  "caveat": "选图中右侧男子，原色与纤维看不出。复原采用匿名模特，改换场景姿态；闭合、局部裤线及手持物为补足。",
+  "sources": [
+    [
+      "阿根廷国家图书馆 · 兰德鲁巡展及海滨照片（第 38 页）",
+      "https://www.bn.gob.ar/micrositios/admin_assets/issues/files/8418898fdc41b61c13da0a7e5880bc9b.pdf#page=38"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_river",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "另作黑白真人图，复原浅色宽松西服及驳领、胸袋方巾、深内衫与深鞋。"
+  }
+}

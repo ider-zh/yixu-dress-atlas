@@ -1,0 +1,51 @@
+{
+  "id": "ar-caseros-striped-poncho-1852",
+  "title": "卡塞罗斯条纹丝边浅色斗篷",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "潘帕斯平原",
+  "argentinaPeriod": "五月革命与各省自治",
+  "date": 1852,
+  "yearRange": [
+    1852,
+    1852
+  ],
+  "when": "1852 年，家族所记穿用年",
+  "indexPlace": "阿根廷 · 布宜诺斯艾利斯省 · 卡塞罗斯战役所在地，家族所述的穿用地",
+  "place": "布宜诺斯艾利斯省 · 卡塞罗斯战役所在地，家族所述的穿用地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "浅色呢料与酒红色丝带、丝穗；目录对呢料纤维记载有异",
+  "short": "浅色呢料由两幅沿中央拼合，边角圆收，衣面及周边有酒红色水波纹丝带，外围有近十厘米长的打结流苏。",
+  "background": "阿根廷国家历史博物馆藏 MHNA2964。据乌尔基萨家族捐赠信，该斗篷用于 1852 年卡塞罗斯战役，随后又穿着入布宜诺斯艾利斯。原物宽 164 厘米、长 204 厘米。",
+  "caveat": "数字条目描述两片自然色棉呢，展览图录标作羊毛呢与丝。复原仅示范呢料外观、饰带与丝穗，沿中缝的窄带按博物馆正面照呈现，内衣搭配为图解。",
+  "sources": [
+    [
+      "阿根廷国家历史博物馆 · MHNA2964 藏品记录",
+      "https://patrimonioargentino.cultura.gob.ar/index.php/Detail/objects/76127"
+    ],
+    [
+      "阿根廷国家历史博物馆 · 实物正面照片，第 55 页",
+      "https://museohistoriconacional.cultura.gob.ar/media/uploads/site-6/Catalogos/mhn_catalogo_2_final-web.pdf#page=57"
+    ],
+    [
+      "阿根廷国家历史博物馆 · 《省际时代》展（印刷页 628，附录页 335）",
+      "https://museohistoriconacional.cultura.gob.ar/media/uploads/site-6/catalogo_mhn_tiempo_de_revolucion-tiempo_de_provincias_baja.pdf#page=335"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_river",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "按实物文字描述重现两幅浅色呢拼合的斗篷及酒红丝带、圆缘与长丝穗。人物、内层和场景另作。"
+  }
+}

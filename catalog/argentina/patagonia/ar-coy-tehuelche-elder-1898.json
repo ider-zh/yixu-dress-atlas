@@ -1,0 +1,52 @@
+{
+  "id": "ar-coy-tehuelche-elder-1898",
+  "title": "科伊河附近特维尔切长者的原驼皮披衣",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "巴塔哥尼亚与火地岛",
+  "argentinaPeriod": "外贸、移民与城市扩张",
+  "date": 1898,
+  "yearRange": [
+    1898,
+    1898
+  ],
+  "when": "1898 年 2 月",
+  "indexPlace": "阿根廷 · 巴塔哥尼亚 · 科伊河附近，档案所录摄地",
+  "place": "巴塔哥尼亚 · 科伊河附近，档案所录摄地",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案题名与博物馆图录"
+  ],
+  "evidence": true,
+  "evidenceType": "档案题名与博物馆图录",
+  "material": "原驼皮、多片缝缀、头带",
+  "short": "美国国家人类学档案以题名标注一位长者穿原驼皮披衣、系头带。同期阿奥尼肯克披衣对照照片显示，宽幅披衣在肩前交叠，翻边可见内侧短毛。",
+  "background": "哈彻考察照片档号 04303600，为 1898 年 2 月在科伊河附近记录的穿用个案。博物馆资料说明制作 kai 或 quillango 时常由多张原驼皮拼缀，毛面向内，部分存世件在皮面绘纹。圣克鲁斯省至今有相应传统技艺记录。",
+  "caveat": "档案题名确认穿着类别；另用智利前哥伦布艺术博物馆公开图录同期照片辅助读衣。复原不采绘饰，皮色、拼缝数量及下层配搭为演示，未临摹任何照片中的面貌。",
+  "sources": [
+    [
+      "史密森尼国家人类学档案 · 04303600 长者披衣与头带",
+      "https://www.si.edu/es/object/archives/components/sova-naa-photolot-97-ref3594"
+    ],
+    [
+      "智利前哥伦布艺术博物馆 · 披衣实物与同期穿用图（第 14 页）",
+      "https://museo.precolombino.cl/documents/367/Patagonia-andina.-La-humanidad-humanizada.pdf#page=14"
+    ],
+    [
+      "阿根廷文化遗产 · 圣克鲁斯原驼皮披衣工艺",
+      "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/santa-cruz/la-quillangueria-patagonica"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_river",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "只用朴素头带和毛面朝里的交叠皮披衣说明已知的服饰构造，示范者和场景均独立。"
+  }
+}

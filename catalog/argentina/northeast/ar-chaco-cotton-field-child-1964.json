@@ -1,0 +1,52 @@
+{
+  "id": "ar-chaco-cotton-field-child-1964",
+  "title": "查科埃尔帕斯托里尔儿童的浅头巾与旧针织衫",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "东北与河间地区",
+  "argentinaPeriod": "大众消费与社会变迁",
+  "date": 1964,
+  "yearRange": [
+    1964,
+    1964
+  ],
+  "when": "1964 年 6 月 26 日",
+  "indexPlace": "阿根廷 · 查科省 · 比利亚安赫拉附近埃尔帕斯托里尔，档案摄地",
+  "place": "查科省 · 比利亚安赫拉附近埃尔帕斯托里尔，档案摄地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅色织物头巾、针织状上衣，纤维未记",
+  "short": "照片右侧女孩用浅布巾裹头，两端在下颌附近相系。中灰上衣窄袖，袖口和近腰处可见磨损，浅色花纹下衣从衣摆露出。",
+  "background": "格蕾特·施特恩在 1964 年走访大查科社群期间，拍下埃尔帕斯托里尔棉田中的两位孩子。东北国立大学的研究文献记录了这张照片的日期与地点。",
+  "caveat": "采用照片右侧孩子的衣物，维持黑白；下衣长度和具体花纹不可全辨，场地与姿态独立安排。",
+  "sources": [
+    [
+      "东北国立大学开放库 · 图 7，日期和地点",
+      "https://repositorio.unne.edu.ar/server/api/core/bitstreams/0bbb76fc-2661-430c-aeab-0ccf29b16633/content#page=50"
+    ],
+    [
+      "格蕾特·施特恩摄影辑 · 埃尔帕斯托里尔照片 25-3",
+      "https://chacoindigena.net/wp-content/uploads/2020/07/25-3.jpg"
+    ],
+    [
+      "elDiarioAR · 1964 年棉田中孩子的照片",
+      "https://www.eldiarioar.com/cultura/grete-stern-capturando-suenos-pesadillas-mujeres-siglo-xx_1_13086196.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_andes",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "灰阶复原右侧女孩的下颌系浅头巾、深浅适中的磨旧长袖衫与可见的小花下衣，另设独立人物和站姿。"
+  }
+}

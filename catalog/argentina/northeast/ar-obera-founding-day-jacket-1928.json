@@ -1,0 +1,43 @@
+{
+  "id": "ar-obera-founding-day-jacket-1928",
+  "title": "奥韦拉建城纪念照中的浅色西服与手持帽",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "东北与河间地区",
+  "argentinaPeriod": "外贸、移民与城市扩张",
+  "date": 1928,
+  "yearRange": [
+    1928,
+    1928
+  ],
+  "when": "1928 年 7 月 9 日",
+  "indexPlace": "阿根廷 · 米西奥内斯省 · 奥韦拉，今圣马丁广场，档案照片地点",
+  "place": "米西奥内斯省 · 奥韦拉，今圣马丁广场，档案照片地点",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "照片可见的西服织物，纤维未记",
+  "short": "照片左数第二位站者穿浅色翻领西服与顺直的同色长裤，浅衬衫配领带，低垂的手握着一顶浅帽。",
+  "background": "威克斯特伦收藏的建城合影拍于 1928 年 7 月 9 日。米西奥内斯国立大学的图像研究记录了照片的地点和在场人员。",
+  "caveat": "只据左数第二位持帽者的可见衣形。采用灰阶，衣料色值、背后剪裁及鞋面细节无从证实。",
+  "sources": [
+    [
+      "米西奥内斯国立大学 · 奥韦拉社会生活图像记忆，图 6",
+      "https://indd.adobe.com/view/publication/a71ef720-7f42-4063-8bce-ce86dbd88ca7/nhn3/publication-web-resources/pdf/Fotografias.pdf#page=112"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_andes",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "参照合影左数第二位的浅翻领套装、直裤与手持软帽，改用新人物、站姿和背景，保留灰阶。"
+  }
+}

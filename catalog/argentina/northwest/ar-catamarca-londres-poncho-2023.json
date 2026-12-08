@@ -1,0 +1,47 @@
+{
+  "id": "ar-catamarca-londres-poncho-2023",
+  "title": "卡塔马卡伦德雷斯植物染双色条纹披衣",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "西北安第斯与山谷",
+  "argentinaPeriod": "恢复民主后的阿根廷",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年",
+  "indexPlace": "阿根廷 · 卡塔马卡省贝伦县伦德雷斯，制作地",
+  "place": "卡塔马卡省贝伦县伦德雷斯，制作地",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "展览图录实物"
+  ],
+  "evidence": true,
+  "evidenceType": "展览图录实物",
+  "material": "羊毛，植物染，传统克里奥略织机",
+  "short": "驼棕色羊毛披衣有闭合的 V 形头口。深棕宽条在领口两侧及披缘对称展开，每组宽条外侧另有细深浅条线，保留了细密织面。",
+  "background": "制作者格拉谢拉·萨尔瓦铁拉来自卡塔马卡的伦德雷斯。作品在 2023 年新德里 G20 文化走廊展览登记为约 141 × 216 厘米，采用当地植物染材。",
+  "caveat": "以图录和官方正面实物照为准。关于获奖同款的拼缝说法存在不同记述，因此只呈现可见的领口、条纹和织面，真人穿法为演示。",
+  "sources": [
+    [
+      "阿根廷政府 · G20 展品与实物正面图",
+      "https://www.argentina.gob.ar/noticias/llega-la-18a-cumbre-de-lideres-del-g20"
+    ],
+    [
+      "印度文化部 · G20 文化走廊图录",
+      "https://www.indiaculture.gov.in/sites/default/files/pdf/G20_Digital_Museum_Culture_Corridor_Catalogue_16012024.pdf#page=19"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "真人穿驼棕和棕褐两色披衣，领口对称出现宽条和细条组，保留单独套头的织面与真实垂坠。"
+  }
+}

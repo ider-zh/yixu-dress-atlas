@@ -1,0 +1,47 @@
+{
+  "id": "ar-corrientes-chamame-blouse-2020",
+  "title": "科连特斯查马梅舞女装的白泡袖与钩编饰边",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "东北与河间地区",
+  "argentinaPeriod": "恢复民主后的阿根廷",
+  "date": 2020,
+  "yearRange": [
+    2020,
+    2020
+  ],
+  "when": "2020 年，照片发表",
+  "indexPlace": "阿根廷 · 科连特斯省 · 查马梅传承地，所引舞台照片摄地未详",
+  "place": "科连特斯省 · 查马梅传承地，所引舞台照片摄地未详",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代演出照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代演出照片",
+  "material": "白色织物及钩编状饰边，纤维未记",
+  "short": "演出照左侧舞者着白色衣裙，短泡袖收在上臂，饰以厚白镂空边。腰下有聚褶白幅，底下可见少量粉花纹面料，发辫侧夹粉花。",
+  "background": "查马梅广泛流行于科连特斯省，2020 年被列入联合国教科文组织人类非物质文化遗产代表作名录。阿根廷表演者协会当年文章刊有斯特法妮·特列斯拍摄的舞台服饰照片。",
+  "caveat": "2020 年取照片发表时间；舞台照不完整，裙长、下层剪裁和面料纤维未详。该套衣着代表一次演出中的搭配。",
+  "sources": [
+    [
+      "阿根廷表演者协会 · 查马梅演出照片，2020 年 12 月",
+      "https://www.sagai.org/blog-135-chamame-patrimonio-de-la-humanidad"
+    ],
+    [
+      "联合国教科文组织 · 查马梅传承地与列名记录",
+      "https://ich.unesco.org/en/RL/chamame-01600"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_andes",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "单人示范照片左侧舞者的白色泡袖、厚钩编袖边、白聚褶裙幅及粉花层次，演出姿态、脸及周边空间独立处理。"
+  }
+}

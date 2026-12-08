@@ -1,0 +1,47 @@
+{
+  "id": "ar-jujuy-kolla-resist-shawl-1970",
+  "title": "胡胡伊科利亚酒红圆环扎染羊毛披巾",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "西北安第斯与山谷",
+  "argentinaPeriod": "大众消费与社会变迁",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年",
+  "indexPlace": "阿根廷 · 胡胡伊省，国家艺术基金会藏品来源地，村镇未详",
+  "place": "胡胡伊省，国家艺术基金会藏品来源地，村镇未详",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "羊毛斜纹织物，局部绑扎防染",
+  "short": "披巾为酒红色单幅织物，两行圆环由绑扎防染形成，环带染色不匀而呈多色边。三边有成束捻成的细流苏。",
+  "background": "国家艺术基金会编号 FNA 220，归为科利亚织品，记为胡胡伊 1970 年，尺寸 172 × 84 厘米。布面可见交错纹理，环纹是在染色前绑扎所得。",
+  "caveat": "年代及来源据图录，制作者姓名、历史穿法及穿者未详。演示的年龄、裹法及内层衣物为推定。",
+  "sources": [
+    [
+      "阿根廷国家艺术基金会 · FNA 220 构造与技法",
+      "https://archivos.fnartes.gob.ar/publicaciones/La-argentina-textil.pdf#page=66"
+    ],
+    [
+      "同图录 · FNA 220 实物照片",
+      "https://archivos.fnartes.gob.ar/publicaciones/La-argentina-textil.pdf#page=67"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "长方酒红羊毛披巾围肩，保持多色开口圆圈、防染边缘与三边细流苏。"
+  }
+}

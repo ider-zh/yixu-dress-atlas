@@ -1,0 +1,43 @@
+{
+  "id": "ar-ushuaia-yagan-fur-wrap",
+  "title": "火地岛雅甘女子的深色皮毛包披",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "巴塔哥尼亚与火地岛",
+  "argentinaPeriod": "外贸、移民与城市扩张",
+  "date": 1905,
+  "yearRange": [
+    1897,
+    1913
+  ],
+  "when": "约 1897–1913 年",
+  "indexPlace": "阿根廷 · 火地岛地区，乌斯怀亚为摄影师活动地，具体摄地未定",
+  "place": "火地岛地区，乌斯怀亚为摄影师活动地，具体摄地未定",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "原图可见深色毛皮，具体动物未明",
+  "short": "右侧旧照的女子在双肩与上身包裹深色粗毛披衣，前缘重叠，领口仍由披衣上缘垂落；可辨披衣表面的起伏和厚度。",
+  "background": "乌斯怀亚的摄影者安赫莱斯·桑切斯留下多件雅甘女子与编篮肖像。图录拍摄者说明列出其在乌斯怀亚居住时段。雅甘社群活动分布在跨越现今阿根廷、智利的群岛和海岸。",
+  "caveat": "引用书中第 137 页右侧印本，仅依据其皮毛披裹特征。画中深浅、衣料品种、下层遮身衣裙和室外场景均为演示，原照是摆拍。",
+  "sources": [
+    [
+      "丘布特教育资源 · 桑切斯两张雅甘女性照片（第 137 页）",
+      "https://www.chubuteduca.ar/wp-content/uploads/2023/03/mujeres-en-malvinas-memorias-silenciadas-1764-1833.pdf#page=137"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_river",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "用匿名成年女性另作海岸真人摄影，显示无袖无扣的深色皮毛披裹。内层覆盖衣服为演示。"
+  }
+}
