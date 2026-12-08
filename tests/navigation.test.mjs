@@ -2900,3 +2900,32 @@ test("Germany combines regions, periods and age with a stable detail link", () =
   assert.equal(result.node("#germany-region-filter").hidden, true);
   assert.equal(result.writtenUrl().searchParams.has("germanyRegion"), false);
 });
+
+test("Canada retains seven historical periods before catalogue records are loaded", () => {
+  const atlas = load("?view=time&country=加拿大",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "加拿大"))');
+  assert.equal(atlas.node("#heading").textContent, "加拿大服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+  assert.equal(atlas.node("#canada-region-filter").hidden, true);
+});
+
+test("Canada combines geographic, historical and wearers' filters with stable detail links", () => {
+  const atlas = load("?view=time&country=加拿大");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.canadaRegion)).size, 7);
+  assert(atlas.node("#period-rail").children.slice(1).every(stage => !stage.disabled));
+  assert(records.every(item => item.imageReview?.status === "verified"));
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const params = new URLSearchParams({view: "time", country: "加拿大",
+    canadaRegion: "北极与因纽特地区", period: "原住民考古与早期跨洋接触", who: "儿童"});
+  const result = load("?" + params + "#ca-baffin-1577-amauti");
+  assert.equal(result.node("#detail").open, true);
+  assert.equal(result.node("#canada-region").value, "北极与因纽特地区");
+  assert.deepEqual(Array.from(result.evaluate("getItems()"), item => item.id), ["ca-baffin-1577-amauti"]);
+  result.evaluate('setCountry("德国")');
+  assert.equal(result.node("#canada-region-filter").hidden, true);
+  assert.equal(result.writtenUrl().searchParams.has("canadaRegion"), false);
+});

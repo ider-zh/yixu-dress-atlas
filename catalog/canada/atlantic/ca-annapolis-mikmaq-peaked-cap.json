@@ -1,0 +1,44 @@
+{
+  "id": "ca-annapolis-mikmaq-peaked-cap",
+  "title": "安纳波利斯罗亚尔米克马克长者的尖帽与叠披短衣",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "大西洋沿岸",
+  "canadaPeriod": "英属殖民地与区域扩张",
+  "date": 1855,
+  "yearRange": [
+    1845,
+    1865
+  ],
+  "when": "约 19 世纪中叶",
+  "indexPlace": "加拿大 · 新斯科舍 · 安纳波利斯罗亚尔，档案拍摄地点",
+  "place": "新斯科舍 · 安纳波利斯罗亚尔，档案拍摄地点",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案人像"
+  ],
+  "evidence": true,
+  "evidenceType": "档案人像",
+  "material": "原图可辨帽刺绣、短衣及衣缘",
+  "short": "画中长者戴高尖帽，帽缘有双曲线珠饰。深衬衣外有深袖口短衣，第二件短衣似将袖折入、披在肩头作小披肩。两条背带在前胸以装饰片收口。",
+  "background": "档案辨识画中人为莫莉·缪斯，称她生活至高龄。她采用的叠穿及饰片可与同地区其他人像的帽形比较。",
+  "caveat": "依据 MP0182 单一肖像，馆方对披在肩头的衣物作推断。原图为黑白且下摆未全入镜，复原色相、下裙和鞋均为示意。",
+  "sources": [
+    [
+      "新斯科舍博物馆 · MP0182，安妮堡档案",
+      "https://novascotia.ca/museum/mikmaq/?id=116&period=1850&section=image"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保留尖帽高度、肩部短披、深袖边与前襟两条饰带，重新安排匿名年长模特的服装展示姿态。"
+  }
+}

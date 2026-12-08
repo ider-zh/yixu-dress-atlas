@@ -1,0 +1,44 @@
+{
+  "id": "ca-kainai-girl-ribbon-dress",
+  "title": "凯奈女孩的橙红珠饰缎带裙",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "草原三省",
+  "canadaPeriod": "联邦建立与工业化",
+  "date": 1904,
+  "yearRange": [
+    1900,
+    1909
+  ],
+  "when": "约 20 世纪初",
+  "indexPlace": "加拿大 · 艾伯塔 · 卡尔加里格伦博博物馆展出，具体制衣地未详",
+  "place": "艾伯塔 · 卡尔加里格伦博博物馆展出，具体制衣地未详",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆展品照片"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆展品照片",
+  "material": "布、饰带、玻璃珠",
+  "short": "橙红布裙腰缝下有密褶，裙幅下部排三道浅色饰带，袖边亦有浅色带。肩及上袖的玻璃珠排成起伏曲线，垂下短串饰。",
+  "background": "格伦博博物馆展示的凯奈（Kainai）女孩布衣，是理解草原地区儿童成衣和彩色饰材如何结合的实物个案。",
+  "caveat": "公开照片只显示挂展的一面与局部侧面，穿者年龄、穿着场合、其他面、足部搭配未证。复原衣下缘随模特体型示意。",
+  "sources": [
+    [
+      "维基共享资源 · 格伦博博物馆展品及说明",
+      "https://commons.wikimedia.org/wiki/File:Girl%27s_Cloth_Dress,_Kainai,_early_1900s,_cloth,_ribbon,_glass_beads_-_Glenbow_Museum_-_DSC01015.JPG"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "取格伦博实物的橙红裙、腰部抽褶、灰紫和浅米三道下缘缎带和肩部玻璃珠短垂饰，独立女孩试穿。"
+  }
+}

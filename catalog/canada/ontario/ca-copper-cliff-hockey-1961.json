@@ -1,0 +1,44 @@
+{
+  "id": "ca-copper-cliff-hockey-1961",
+  "title": "科珀克利夫儿童冰球服的吊带与填衬短裤",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "安大略",
+  "canadaPeriod": "战后社会与成衣变迁",
+  "date": 1961,
+  "yearRange": [
+    1961,
+    1961
+  ],
+  "when": "1961 年 3 月刊发",
+  "indexPlace": "加拿大 · 安大略 · 大萨德伯里科珀克利夫，刊物报道地及社区冰球队所在地",
+  "place": "安大略 · 大萨德伯里科珀克利夫，刊物报道地及社区冰球队所在地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "企业档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "企业档案照片",
+  "material": "图像可见针织衣袜、吊带和有填衬的短裤",
+  "short": "封面中央男孩穿浅色圆领上衣。两条深色宽吊带扣在前腹，填衬短裤由腰间的结扣收住，袜筒为深浅相间的横纹。",
+  "background": "大萨德伯里博物馆公开的《Inco Triangle》1961 年 3 月刊以这一组更衣照片报道科珀克利夫社区儿童冰球。封面左右两位男孩的上衣还出现不同的肩和袖部条纹。",
+  "caveat": "选取封面中央儿童的衣物。保留黑白影调，鞋款、原照片未清楚显示的下层护具与上衣纤维均未确定。",
+  "sources": [
+    [
+      "大萨德伯里博物馆 · 1961 年 3 月刊封面及第 4 页报道",
+      "https://museums.greatersudbury.ca/wp-content/themes/museums-spectraone/assets/files/IncoTriangleData/INCOTriangle-19610301.pdf#page=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "独立黑白真人图显示浅色圆领衣、两条深吊带、带腰结的浅色填衬短裤与深浅横纹冰球袜。"
+  }
+}

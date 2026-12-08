@@ -1,0 +1,51 @@
+{
+  "id": "ca-st-johns-cod-yard-1887",
+  "title": "圣约翰斯晾鱼场女工的深色长衣",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "大西洋沿岸",
+  "canadaPeriod": "联邦建立与工业化",
+  "date": 1887,
+  "yearRange": [
+    1887,
+    1887
+  ],
+  "when": "1887 年",
+  "indexPlace": "加拿大 · 纽芬兰岛 · 圣约翰斯，版画题名标示地点",
+  "place": "纽芬兰岛 · 圣约翰斯，版画题名标示地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画与渔业档案"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画与渔业档案",
+  "material": "据文字与图像可辨的深色衣料",
+  "short": "版画晾鱼架上中央一组女工可辨深色长衣轮廓。海事档案结合历史照片，也记录岸上盐鳕鱼生产者常穿深色长衣。",
+  "background": "沿岸渔业中，捕捞和后续腌制晒干由家庭不同成员分担。纽芬兰当时仍为英国殖民地，条目按今日地理归档。",
+  "caveat": "远景版画无法确认具体剪裁、围裙、帽、纽扣与鞋。复原按档案可辨的朴素深色、长裙轮廓，配件与材质均为演示。",
+  "sources": [
+    [
+      "华盛顿大学图档 · N. B. Miller 版画 FMIB 34059",
+      "https://commons.wikimedia.org/wiki/File:FMIB_34059_Curing_Cod_at_Newfoundland.jpeg"
+    ],
+    [
+      "纽芬兰纪念大学海事档案 · 女子渔业劳动",
+      "https://mha.mun.ca/mha/cw/fishery.html"
+    ],
+    [
+      "纽芬兰与拉布拉多遗产网站 · 岸上盐鳕劳动",
+      "https://www.heritage.nf.ca/articles/economy/women-fishery.php"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "仅以深色长衣为图证约束，示意朴素的围裙和头布，用新构图展示当地岸上劳动装。"
+  }
+}

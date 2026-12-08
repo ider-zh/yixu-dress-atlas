@@ -1,0 +1,43 @@
+{
+  "id": "ca-red-river-metis-frock-coat-1820s",
+  "title": "红河梅蒂斯男子的浅色皮长外套",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "草原三省",
+  "canadaPeriod": "英属殖民地与区域扩张",
+  "date": 1822,
+  "yearRange": [
+    1820,
+    1825
+  ],
+  "when": "约 1820 年代初",
+  "indexPlace": "加拿大 · 曼尼托巴 · 红河定居区，馆方关联",
+  "place": "曼尼托巴 · 红河定居区，馆方关联",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "可能为野牛皮，附染色豪猪刺编饰",
+  "short": "长衣合体窄袖，前缘纵贯全长，下摆有宽纹带，肩片的短饰缘与两侧前襟相呼应。浅色皮面上可见灰蓝、淡橙等细纹。",
+  "background": "曼尼托巴博物馆哈德逊湾公司收藏的 115 厘米长外套，反映红河毛皮贸易中欧洲长礼服版型与梅蒂斯装饰工艺的相遇。文章指出同类衣服由梅蒂斯男子穿用，也用于交易。",
+  "caveat": "皮种为馆方推定。馆方指出穿着时可以系编织腰带闭合，复原敞开前襟以展示其边纹，内搭作示意。",
+  "sources": [
+    [
+      "曼尼托巴博物馆供图 · 加拿大历史学会藏品文章",
+      "https://www.canadashistory.ca/explore/fur-trade/metis-frock-coat"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "依据实物正背面，只复原红河浅皮长外套的衣长、袖形、窄前缘纹带、下摆刺编纹带与小肩饰。"
+  }
+}

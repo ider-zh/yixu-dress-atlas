@@ -1,0 +1,43 @@
+{
+  "id": "ca-inuvialuit-bathurst-parka-1900",
+  "title": "巴瑟斯特角男子短摆驯鹿皮外套",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "北极与因纽特地区",
+  "canadaPeriod": "联邦建立与工业化",
+  "date": 1900,
+  "yearRange": [
+    1895,
+    1905
+  ],
+  "when": "约 1900 年",
+  "indexPlace": "加拿大 · 西北地区 · 巴瑟斯特角一带，资料所标衣物来源",
+  "place": "西北地区 · 巴瑟斯特角一带，资料所标衣物来源",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "material": "驯鹿皮、狼獾皮毛饰",
+  "short": "套头上衣下缘较直，兜帽口有暖棕长毛缘。帽下两侧呈浅色 manusinnaq 条纹，因纽维亚卢特资料说明，其形状呼应海象长牙。",
+  "background": "因纽维亚卢特地区机构的视觉史将该男衣同同地女式衣并列，后者前后有更长的圆摆。该短摆衣搭配的是可叠穿的冬衣系统。",
+  "caveat": "制作个体、确切年代及原穿用者未详。画面根据图左男衣演示，腿部配搭采用同图的层次，部分接缝与白纹边界为示意。",
+  "sources": [
+    [
+      "因纽维亚卢特地区机构 · 《Taimani》视觉史第 42 页",
+      "https://irc.inuvialuit.com/wp-content/uploads/2023/10/Taimani%20-%20At%20That%20Time.pdf#page=42"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "依据图左短直摆、自然浅纹与狼獾毛帽口，连接该地冬装分层。"
+  }
+}

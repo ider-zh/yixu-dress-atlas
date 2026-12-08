@@ -1,0 +1,51 @@
+{
+  "id": "ca-toronto-ttc-wartime-driver",
+  "title": "战时多伦多公共汽车女司机的帽绳与制服外套",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "安大略",
+  "canadaPeriod": "战间期与第二次世界大战",
+  "date": 1944,
+  "yearRange": [
+    1943,
+    1945
+  ],
+  "when": "约 1943–1945 年",
+  "indexPlace": "加拿大 · 安大略 · 多伦多，档案拍摄地点",
+  "place": "安大略 · 多伦多，档案拍摄地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案职业照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案职业照片",
+  "material": "照片可辨制服布料、帽绳及帽章",
+  "short": "相片中的汽车司机戴短帽舌的深色帽，帽舌上方有明显的浅色帽绳和中央圆徽。深色翻领外套露一小段浅领，胸袋有扣。",
+  "background": "安大略档案馆收录戈登·鲍利拍摄的 I0002772。多伦多市档案记载，运输委员会于 1943 年聘用首批女性公共汽车司机。",
+  "caveat": "馆藏笼统标作约 1940 年，出版页说明摄于二战。条目按当地女性任职窗口估为 1943–1945 年。配色、长裤和鞋用同期资料示意。",
+  "sources": [
+    [
+      "安大略档案馆 · 加拿大女性战时工作",
+      "https://www.archives.gov.on.ca/exhibition/hidden-histories-in-the-archives-ontario-and-the-world-wars/canadian-women/"
+    ],
+    [
+      "安大略档案馆开放图档 · I0002772",
+      "https://commons.wikimedia.org/wiki/File:Woman_driver,_T.T.C._(Toronto_Transit_Commission)_during_W.W.II_(I0002772).tif"
+    ],
+    [
+      "多伦多市档案馆 · 女性任职日期",
+      "https://www.toronto.ca/explore-enjoy/history-art-culture/online-exhibits/web-exhibits/web-exhibits-transportation/the-ttc-100-years-of-moving-toronto/women-in-the-ttc-workforce/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保留带绳短舌帽、翻领具胸袋制服外套，依据同期变化演示长裤；改为站姿和独立模特。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ca-igloolik-winter-1985",
+  "title": "伊格卢利克深浅拼毛与流苏男子冬装",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "北极与因纽特地区",
+  "canadaPeriod": "当代加拿大",
+  "date": 1985,
+  "yearRange": [
+    1984,
+    1986
+  ],
+  "when": "约 1985 年",
+  "indexPlace": "加拿大 · 努纳武特 · 伊格卢利克岛，藏品征集地及工艺归属",
+  "place": "努纳武特 · 伊格卢利克岛，藏品征集地及工艺归属",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏成衣",
+  "material": "驯鹿皮、海豹皮靴",
+  "short": "深色带帽外衣的袖上有宽浅色拼毛带，外衣下沿有浅色横缘与向下垂流苏。裤腿和靴面也分深浅层；套装内外有两件外衣与两层裤。",
+  "background": "利奥妮·克鲁努特（Leonie Qrunnut）制作的藏品以驯鹿冬衣为主体，海豹皮用于靴子。大英博物馆藏号 Am1986,19.11.a 等。",
+  "caveat": "图像主要呈现外层，内层毛向及穿脱顺序依据策展说明。年代以同一征集群和馆藏时代背景约记，现场与姿势为演示。",
+  "sources": [
+    [
+      "大英博物馆 · 男士冬装，Google Arts & Culture 馆方发布",
+      "https://artsandculture.google.com/asset/man-s-winter-outfit-made-by-leonie-qrunnut/0QHDHVfoKXwsIA"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "深毛外衣、浅色宽袖条和下摆细皮流苏，搭深色裤与海豹皮靴。"
+  }
+}

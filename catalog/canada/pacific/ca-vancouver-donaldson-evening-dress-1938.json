@@ -1,0 +1,43 @@
+{
+  "id": "ca-vancouver-donaldson-evening-dress-1938",
+  "title": "温哥华 Donaldson’s 的浅金色晚礼服",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "太平洋沿岸与不列颠哥伦比亚",
+  "canadaPeriod": "战间期与第二次世界大战",
+  "date": 1938,
+  "yearRange": [
+    1937,
+    1939
+  ],
+  "when": "约 1938 年",
+  "indexPlace": "加拿大 · 不列颠哥伦比亚 · 温哥华，馆方标示商号所在地",
+  "place": "不列颠哥伦比亚 · 温哥华，馆方标示商号所在地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成衣",
+  "material": "有金属光泽的花纹衣料、浅色羽饰",
+  "short": "无袖长裙以浅金色满地大花纹布制成，上身略有斜向折褶，下部宽展。展陈搭配浅色蓬松羽饰。",
+  "background": "温哥华博物馆服饰展将该件标作约 1938 年的晚服，并列出温哥华 Donaldson’s，为城市礼服商业提供一个地方个案。",
+  "caveat": "展页未列纤维、羽毛种类、原穿者或特定场合。复原鞋与羽饰的披法为示意。",
+  "sources": [
+    [
+      "温哥华博物馆 · Dressed for History 展览图录",
+      "https://museumofvancouver.ca/dressed-for-history"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "依据馆照保留浅金色满花纹长裙、宽肩带、斜褶与适量浅羽饰，以独立人体试穿。"
+  }
+}

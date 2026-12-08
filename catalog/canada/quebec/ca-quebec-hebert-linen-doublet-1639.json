@@ -1,0 +1,43 @@
+{
+  "id": "ca-quebec-hebert-linen-doublet-1639",
+  "title": "魁北克市平民的旧紧身短上衣与粗布衬衣",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "魁北克",
+  "canadaPeriod": "新法兰西与区域贸易",
+  "date": 1639,
+  "yearRange": [
+    1639,
+    1639
+  ],
+  "when": "1639 年",
+  "indexPlace": "加拿大 · 魁北克市 · 遗产清册所涉住址",
+  "place": "魁北克市 · 遗产清册所涉住址",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "遗产清册"
+  ],
+  "evidence": true,
+  "evidenceType": "遗产清册",
+  "material": "粗布、富斯蒂安布及鞣制羊皮",
+  "short": "清册列有四件旧短上衣、上下两截腿衣、两件富斯蒂安布轻衫、五件粗布衬衣和一条旧鞣羊皮内裤。",
+  "background": "1639 年吉约姆·埃贝尔的遗产清册同时描述其破败的住宅。这份衣橱记录可与同城富有商人的清册对读，观察布料及衣物新旧的差别。",
+  "caveat": "清单没有图像或颜色，且未说明哪些衣物同时穿用。复原用同期服装结构表现普通的修补、扣合和腿衣系合，头脸与鞋为示意。",
+  "sources": [
+    [
+      "物质文化研究 · 清册与服装术语，第 17 段",
+      "https://journals.lib.unb.ca/MCR/en/article/download/17897/22044?inline=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "按 1639 年清册，以粗布衬衣、朴素短上衣和分段腿衣构成独立模特的魁北克平民衣着。"
+  }
+}

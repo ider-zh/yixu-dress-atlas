@@ -1,0 +1,53 @@
+{
+  "id": "ca-baffin-1577-amauti",
+  "title": "巴芬岛南部照护者的海豹皮背儿外衣",
+  "country": "加拿大",
+  "region": "北美洲",
+  "canadaRegion": "北极与因纽特地区",
+  "canadaPeriod": "原住民考古与早期跨洋接触",
+  "date": 1577,
+  "yearRange": [
+    1577,
+    1577
+  ],
+  "when": "1577 年衣着，作品晚至 16 世纪末",
+  "indexPlace": "加拿大 · 努纳武特 · 巴芬岛南部弗罗比舍湾，人物原居区域；作画地点未定",
+  "place": "努纳武特 · 巴芬岛南部弗罗比舍湾，人物原居区域；作画地点未定",
+  "group": [
+    "女性",
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏水彩画"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏水彩画",
+  "material": "图中衣物释作海豹皮，缝缘与毛皮拼面",
+  "short": "棕色套头外衣有一圈浅缘的椭圆形帽口。背后留有背儿空间，小孩的脸从肩后探出。深色圆头长前襟外有双线浅缘，袖与高筒靴上端以浅色拼面相衬。",
+  "background": "大英博物馆将画中女子与约一岁的孩子识别为 1577 年被弗罗比舍船队从巴芬岛强行带到英格兰的 Arnaq 与 Nutaaq。作品保存的是欧洲观察者记录的穿着个案。",
+  "caveat": "馆藏编号 1906,0509.1.30。图像断代与服饰使用背景分列；制作地点和作画方式未定。复原使用匿名新模特，帽内不可见的托带、后部接缝和搭配为推定。",
+  "sources": [
+    [
+      "大英博物馆 · 北极展签中的服装与 1577 年背景",
+      "https://www.britishmuseum.org/sites/default/files/2020-10/Arctic_culture_and_climate_large_print_exhibition_text.pdf#page=115"
+    ],
+    [
+      "MyLearning · 大英博物馆藏水彩及图像说明",
+      "https://www.mylearning.org/resources/illustration-of-inuit-woman-arnaq-and-baby-nutaaq"
+    ],
+    [
+      "加拿大人物传记辞典 · 约翰·怀特与巴芬岛图像",
+      "https://www.biographi.ca/en/bio/white_john_1577_93_1E.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ca_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "重演棕色海豹皮套头衣、后部背儿袋、浅色缘和圆弧大前襟，另造母婴样貌和姿势。"
+  }
+}
