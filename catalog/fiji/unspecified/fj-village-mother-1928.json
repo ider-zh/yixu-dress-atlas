@@ -1,0 +1,43 @@
+{
+  "id": "fj-village-mother-1928",
+  "title": "村落女性的素色小腿长裹衣",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "地点未详",
+  "fijiPeriod": "英属殖民后期",
+  "date": 1928,
+  "yearRange": [
+    1928,
+    1928
+  ],
+  "when": "1928 年",
+  "indexPlace": "斐济 · 斐济村落 · 档案未注明村名",
+  "place": "斐济村落 · 档案未注明村名",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "平整素布",
+  "short": "怀抱小孩的女子下裹浅色平整围布，长到小腿，脚未着鞋。手臂及孩子遮住上身部分。",
+  "background": "奥克兰图书馆的村落照片留下平素围布在家庭场合的实例。",
+  "caveat": "主图只呈现成人的服饰。胸前覆盖为演示补全，不能据画面断定成人和孩子的关系。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://kura.aucklandlibraries.govt.nz/digital/collection/photos/id/84876/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "怀抱小孩的女子下裹浅色平整围布，长到小腿，脚未着鞋。手臂及孩子遮住上身部分。 主图只呈现成人的服饰。胸前覆盖为演示补全，不能据画面断定成人和孩子的关系。"
+  }
+}

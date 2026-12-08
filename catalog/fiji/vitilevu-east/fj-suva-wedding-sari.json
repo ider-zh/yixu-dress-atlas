@@ -1,0 +1,46 @@
+{
+  "id": "fj-suva-wedding-sari",
+  "title": "苏瓦印度裔婚礼橙纱丽与蓝花金线",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛东部与苏瓦",
+  "fijiPeriod": "独立后的斐济",
+  "date": 1977,
+  "yearRange": [
+    1977,
+    1977
+  ],
+  "when": "1977 年",
+  "indexPlace": "斐济 · 苏瓦 · 结婚时穿着地",
+  "place": "苏瓦 · 结婚时穿着地",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "橙色薄织物、金黄色绣线、亮片",
+  "short": "HT 27006 的橙布上有黄色曲叶、间隔散布的蓝色花团，末端带锯齿形边线。",
+  "background": "维多利亚博物馆登记该纱丽于 1977 年苏瓦婚礼使用，穿着者当时 17 岁。",
+  "caveat": "复原由成年模特演示织物穿法，素色不透明内层和鞋为搭配示意。原历史上衣没有随裙藏入。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://collections.museumsvictoria.com.au/items/1712405"
+    ]
+  ],
+  "reference": "images/fj-suva-wedding-sari-reference.webp",
+  "referenceKind": "证据参考图",
+  "caption": "Museums Victoria，HT 27006，图像已缩放并转为 WebP。授权全文 https://creativecommons.org/licenses/by/4.0/ 授权：CC BY 4.0。",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "HT 27006 的橙布上有黄色曲叶、间隔散布的蓝色花团，末端带锯齿形边线。 复原由成年模特演示织物穿法，素色不透明内层和鞋为搭配示意。原历史上衣没有随裙藏入。"
+  }
+}

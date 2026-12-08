@@ -1,0 +1,43 @@
+{
+  "id": "fj-suva-1970-woman",
+  "title": "苏瓦独立典礼女性的侧开浅衣与深长裹裙",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛东部与苏瓦",
+  "fijiPeriod": "独立后的斐济",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年 10 月 10 日",
+  "indexPlace": "斐济 · 苏瓦 · 阿尔伯特公园，典礼地点",
+  "place": "苏瓦 · 阿尔伯特公园，典礼地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "有光泽的浅布、深围布与串饰",
+  "short": "档案左侧女子下着深色长围裙，上穿浅色圆领短袖合体长衣，侧有开口。配浅色闭尖鞋和浅饰串。",
+  "background": "与同场合深色男礼服对照，可核对上下衣的明暗与长度。",
+  "caveat": "照片为黑白，原色和织料待证，所示首饰和鞋衣细部为演示。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://commons.wikimedia.org/wiki/File:The_Maras_and_Cakobau_1970.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "档案左侧女子下着深色长围裙，上穿浅色圆领短袖合体长衣，侧有开口。配浅色闭尖鞋和浅饰串。 照片为黑白，原色和织料待证，所示首饰和鞋衣细部为演示。"
+  }
+}

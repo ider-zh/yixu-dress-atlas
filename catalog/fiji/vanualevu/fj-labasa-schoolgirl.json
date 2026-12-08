@@ -1,0 +1,44 @@
+{
+  "id": "fj-labasa-schoolgirl",
+  "title": "兰巴萨女孩试穿白色短袖校衫",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "瓦努阿岛与塔韦乌尼",
+  "fijiPeriod": "独立后的斐济",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年 12 月 10 日刊",
+  "indexPlace": "斐济 · 瓦努阿岛 · 兰巴萨，新闻记录地点",
+  "place": "瓦努阿岛 · 兰巴萨，新闻记录地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻照片",
+  "material": "素白织物",
+  "short": "女孩在购物试穿时着浅色略尖翻领短袖上衣，衣身可辨前开与纵向合体线条。",
+  "background": "《Fiji Sun》记录兰巴萨家庭购买开学所需衣物，提供北岛校衫的一个实例。",
+  "caveat": "原照未提供完整下装，复原于腰附近取景，纤维与暗处裁片形状待证。",
+  "sources": [
+    [
+      "主要图证 · 新闻照片",
+      "https://fijisun.com.fj/news/nation/qelo-begins-her-back-to-school-shopping"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "女孩在购物试穿时着浅色略尖翻领短袖上衣，衣身可辨前开与纵向合体线条。 原照未提供完整下装，复原于腰附近取景，纤维与暗处裁片形状待证。"
+  }
+}

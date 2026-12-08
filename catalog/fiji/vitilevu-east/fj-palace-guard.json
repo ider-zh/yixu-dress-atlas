@@ -1,0 +1,43 @@
+{
+  "id": "fj-palace-guard",
+  "title": "苏瓦仪仗制服的红立领与白缺口 sulu",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛东部与苏瓦",
+  "fijiPeriod": "独立后的斐济",
+  "date": 2006,
+  "yearRange": [
+    2006,
+    2006
+  ],
+  "when": "2006 年 1 月 1 日",
+  "indexPlace": "斐济 · 苏瓦 · 宫门外，照片拍摄地",
+  "place": "苏瓦 · 宫门外，照片拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代照片",
+  "material": "军礼制服织物及腰带",
+  "short": "仪仗卫兵红色立领长袖，胸前有章，浅腰带下着白色 sulu，裙前有明显向上三角缺口，脚着深色凉鞋。",
+  "background": "资料记录苏瓦一处宫门的仪仗制服，可对照同城不同场合的 sulu。",
+  "caveat": "仅复原服饰，原图腰部深色暗层、饰章形态和下衣局部细节有所简化。",
+  "sources": [
+    [
+      "主要图证 · 当代照片",
+      "https://commons.wikimedia.org/wiki/File:Fiji_palace_guard.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "仪仗卫兵红色立领长袖，胸前有章，浅腰带下着白色 sulu，裙前有明显向上三角缺口，脚着深色凉鞋。 仅复原服饰，原图腰部深色暗层、饰章形态和下衣局部细节有所简化。"
+  }
+}

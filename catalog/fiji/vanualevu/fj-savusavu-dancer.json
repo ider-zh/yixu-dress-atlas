@@ -1,0 +1,43 @@
+{
+  "id": "fj-savusavu-dancer",
+  "title": "萨武萨武 meke 舞者的黄底花裙与腰间叶束",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "瓦努阿岛与塔韦乌尼",
+  "fijiPeriod": "独立后的斐济",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 7 月",
+  "indexPlace": "斐济 · 瓦努阿岛 · 萨武萨武纳布阿学校，庆典拍摄地",
+  "place": "瓦努阿岛 · 萨武萨武纳布阿学校，庆典拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "机构活动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "机构活动照片",
+  "material": "印花衣料及新鲜植物叶",
+  "short": "右端舞者穿芒果黄底深色花纹短袖长裙，领口呈 V 形，腰头插系叶束，赤足。",
+  "background": "DVIDS 记录纳布阿学校庆祝活动的 meke 舞蹈，同场不同舞者有不同花色裙。",
+  "caveat": "机构照片的日期字段与活动正文有差别，采用月份索引。衣料种类、腰间叶束的系结及发花均为推定。",
+  "sources": [
+    [
+      "主要图证 · 机构活动照片",
+      "https://www.dvidshub.net/image/9897410/pacific-partnership-2026-holds-ribbon-cutting-ceremony-nabua-school-house-savusavu-fiji"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "右端舞者穿芒果黄底深色花纹短袖长裙，领口呈 V 形，腰头插系叶束，赤足。 机构照片的日期字段与活动正文有差别，采用月份索引。衣料种类、腰间叶束的系结及发花均为推定。"
+  }
+}

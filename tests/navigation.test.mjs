@@ -2806,3 +2806,37 @@ test("Myanmar combines period, region and age with a reviewed detail link", () =
   assert.equal(filtered.node("#myanmar-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("myanmarRegion"), false);
 });
+
+test("Fiji retains the six historical stages before records are loaded", () => {
+  const atlas = load("?view=time&country=斐济",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "斐济"))');
+  assert.equal(atlas.node("#heading").textContent, "斐济服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 6);
+  assert.equal(atlas.node("#fiji-region-filter").hidden, true);
+});
+
+test("Fiji combines island region, period and age with stable details", () => {
+  const atlas = load("?view=time&country=斐济");
+  const records = atlas.evaluate("getItems()");
+  const named = new Set(records.map(item => item.fijiRegion).filter(region => region !== "地点未详"));
+  assert.equal(named.size, 7);
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified"));
+  assert.equal(atlas.node("#period-rail").children[1].disabled, true);
+  assert(atlas.node("#period-rail").children.slice(2).every(stage => !stage.disabled));
+
+  const params = new URLSearchParams({view: "time", country: "斐济", fijiRegion: "坎达武与南部岛屿",
+    period: "英属殖民后期", who: "儿童"});
+  const filtered = load("?" + params + "#fj-kadavu-1962");
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#fiji-region").value, "坎达武与南部岛屿");
+  const matches = filtered.evaluate("getItems()");
+  assert(matches.some(item => item.id === "fj-kadavu-1962"));
+  assert(matches.every(item => item.fijiRegion === "坎达武与南部岛屿" &&
+    item.fijiPeriod === "英属殖民后期" && item.group.includes("儿童")));
+  filtered.evaluate('setCountry("缅甸")');
+  assert.equal(filtered.node("#fiji-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("fijiRegion"), false);
+});

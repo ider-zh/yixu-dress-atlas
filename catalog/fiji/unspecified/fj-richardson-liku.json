@@ -1,0 +1,43 @@
+{
+  "id": "fj-richardson-liku",
+  "title": "两道辫带编成的浅缘短流苏裙",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "地点未详",
+  "fijiPeriod": "岛际往来与最早欧洲记录",
+  "date": 1811,
+  "yearRange": [
+    1810,
+    1812
+  ],
+  "when": "1810–1812 年采集",
+  "indexPlace": "斐济 · 斐济群岛 · 采集岛屿待证",
+  "place": "斐济群岛 · 采集岛屿待证",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "木槿韧皮纤维、荸荠属植物纤维",
+  "short": "E5135 的短流苏垂长约 11.5 厘米，深红近黑的纤维与较短的浅缘有明暗对照，一侧系带余出。",
+  "background": "Richardson 于 1810–1812 年间取得该馆藏，研究称其为 liku se droka。早期藏品保留了围幅与编结。",
+  "caveat": "具体穿者年龄和衣裙搭配无直接记录。模特所着素底衣及腰结外观是演示。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://www.sidestone.com/openaccess/9789088908125.pdf#page=71"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_museum",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "E5135 的短流苏垂长约 11.5 厘米，深红近黑的纤维与较短的浅缘有明暗对照，一侧系带余出。 具体穿者年龄和衣裙搭配无直接记录。模特所着素底衣及腰结外观是演示。"
+  }
+}

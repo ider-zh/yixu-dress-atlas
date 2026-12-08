@@ -1,0 +1,43 @@
+{
+  "id": "fj-nausori-cane",
+  "title": "瑙苏里甘蔗业档案的头巾、卷袖衫与裤",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛东部与苏瓦",
+  "fijiPeriod": "英属殖民后期",
+  "date": 1947,
+  "yearRange": [
+    1947,
+    1947
+  ],
+  "when": "1947 年",
+  "indexPlace": "斐济 · 维提岛东部 · 瑙苏里附近 Wainibokasi，照片拍摄地",
+  "place": "维提岛东部 · 瑙苏里附近 Wainibokasi，照片拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "企业档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "企业档案照片",
+  "material": "浅色头布、衫和上工裤",
+  "short": "最右男子戴浅色高裹头巾，长袖衫袖口上卷，着较松的长裤。",
+  "background": "澳大利亚国立大学所藏 CSR 影像记录当地甘蔗业人员着装。照片行列中另有人着帽或短裤。",
+  "caveat": "选择最右一位复原。其具体职务、衣物色值、鞋和纤维不能仅凭图确认。",
+  "sources": [
+    [
+      "主要图证 · 企业档案照片",
+      "https://commons.wikimedia.org/wiki/File:CSR_Company_Limited_in_Fiji,_Indian_people_05.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "最右男子戴浅色高裹头巾，长袖衫袖口上卷，着较松的长裤。 选择最右一位复原。其具体职务、衣物色值、鞋和纤维不能仅凭图确认。"
+  }
+}

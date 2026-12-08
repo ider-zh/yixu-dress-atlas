@@ -1,0 +1,48 @@
+{
+  "id": "fj-kadavu-chief",
+  "title": "坎达武长者档案中的紧包头与宽卷裹布",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "坎达武与南部岛屿",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1879,
+  "yearRange": [
+    1870,
+    1889
+  ],
+  "when": "约 1870–1889 年",
+  "indexPlace": "斐济 · 坎达武 · 人物所属岛屿，拍摄地未确知",
+  "place": "坎达武 · 人物所属岛屿，拍摄地未确知",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "纹样布、腰间深色织物",
+  "short": "Qara-ni-Valu 戴贴头的深色包巾，浅色下围高卷，表面有格线，腰前另垂一截深色织带。",
+  "background": "Francis H. Dufty 的照片记人物为坎达武首领。本条记录人物所属地而非未经证实的影棚地址。",
+  "caveat": "原档案日期范围跨 1874 年，此处按殖民期照片索引。色彩、腰后系法和服饰质地为推定。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://commons.wikimedia.org/wiki/File:Qara-ni-Valu,_blind_chief_of_the_Island_of_Kadavu,_photograph_by_Francis_H._Dufty.jpg"
+    ],
+    [
+      "Alexander Turnbull Library · PA2-0649",
+      "https://natlib.govt.nz/records/22821504"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "Qara-ni-Valu 戴贴头的深色包巾，浅色下围高卷，表面有格线，腰前另垂一截深色织带。 原档案日期范围跨 1874 年，此处按殖民期照片索引。色彩、腰后系法和服饰质地为推定。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "fj-rotuma-oinafa",
+  "title": "奥伊纳法庆典男子的斜披绿叶与红围布",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "罗图马",
+  "fijiPeriod": "独立后的斐济",
+  "date": 1996,
+  "yearRange": [
+    1996,
+    1996
+  ],
+  "when": "1996 年 8 月 24 日",
+  "indexPlace": "斐济 · 罗图马 · 奥伊纳法，照片拍摄地",
+  "place": "罗图马 · 奥伊纳法，照片拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代档案照片",
+  "material": "新鲜叶片与花纹围布",
+  "short": "近前坐着的男子有绿叶从一肩斜披，腰部多层叶子覆在偏深红的花纹围布外，可见小腿和脚。",
+  "background": "Jan Rensel 拍摄庆典现场。不同参与者的叶片长度和披法有区别。",
+  "caveat": "复原只依据近前人物，采用新的站姿，绑扎位置和叶片背面布置为推定。",
+  "sources": [
+    [
+      "主要图证 · 当代档案照片",
+      "https://www.rotuma.net/os/pictalbum/Ki.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "近前坐着的男子有绿叶从一肩斜披，腰部多层叶子覆在偏深红的花纹围布外，可见小腿和脚。 复原只依据近前人物，采用新的站姿，绑扎位置和叶片背面布置为推定。"
+  }
+}

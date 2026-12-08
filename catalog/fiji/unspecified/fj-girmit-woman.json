@@ -1,0 +1,43 @@
+{
+  "id": "fj-girmit-woman",
+  "title": "印度裔女性的覆头纱丽与成叠细镯",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "地点未详",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1899,
+  "yearRange": [
+    1879,
+    1920
+  ],
+  "when": "契约劳工时期档案，拍摄年未明",
+  "indexPlace": "斐济 · 斐济 · 原照未注明定居点",
+  "place": "斐济 · 原照未注明定居点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "覆头织物、额饰、手镯及鼻饰",
+  "short": "画面前景女子以浅布覆头及肩，额中心有坠饰，颈部饰件成层，双腕配多只细镯，鼻饰醒目。",
+  "background": "文献将照片作斐济印度契约劳工史图证，并署斐济博物馆。",
+  "caveat": "拍摄地和确年未明。复原仅展示原照可见衣层，下摆折褶、确切颜色及材质仍有待证。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://documents.adventistarchives.org/ScholarlyJournals/JPAH/Vol7_N1_June%202007.pdf#page=65"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "画面前景女子以浅布覆头及肩，额中心有坠饰，颈部饰件成层，双腕配多只细镯，鼻饰醒目。 拍摄地和确年未明。复原仅展示原照可见衣层，下摆折褶、确切颜色及材质仍有待证。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "fj-indo-girl",
+  "title": "斐济印度裔女孩的花纹短袖与披头布",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "地点未详",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1917,
+  "yearRange": [
+    1900,
+    1935
+  ],
+  "when": "约 1900 年至 20 世纪 30 年代中期",
+  "indexPlace": "斐济 · 斐济 · 档案未注明拍摄地点",
+  "place": "斐济 · 档案未注明拍摄地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "花纹衣布、轻披织物、细镯",
+  "short": "女孩穿深底印花短袖上衣，浅下衣宽松，有一幅浅花纹织物覆头并垂在一侧肩，腕有细镯。",
+  "background": "Auchmuty Library 的 Williamson 照片档案可与同系列男童肖像参读。",
+  "caveat": "原始资料断代跨两个殖民阶段。布料是分件还是相连未能确认，浅深原色也属推定。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://commons.wikimedia.org/wiki/File:Indian_girl,_Fiji_(9623220509).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "女孩穿深底印花短袖上衣，浅下衣宽松，有一幅浅花纹织物覆头并垂在一侧肩，腕有细镯。 原始资料断代跨两个殖民阶段。布料是分件还是相连未能确认，浅深原色也属推定。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "fj-kadavu-1962",
+  "title": "纳卡萨莱卡女孩的浅上衣与肩侧细花纹",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "坎达武与南部岛屿",
+  "fijiPeriod": "英属殖民后期",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年",
+  "indexPlace": "斐济 · 坎达武 · 纳卡萨莱卡，胶片拍摄地",
+  "place": "坎达武 · 纳卡萨莱卡，胶片拍摄地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅色上衣、细纹肩片及细颈饰",
+  "short": "Ans Westra 的 AWC-0062-F 中，观看洗衣的女孩穿浅色无袖上衣，外肩有淡浅碎纹，发侧有小花。",
+  "background": "照片来自坎达武的一组生活记录，提供不同于节庆盛装的儿童衣帽实例。",
+  "caveat": "下衣未显示。主图沿用能判断的上衣和发饰轮廓，肩侧具体缝法及面料未确知。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://natlib.govt.nz/records/40182832"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "Ans Westra 的 AWC-0062-F 中，观看洗衣的女孩穿浅色无袖上衣，外肩有淡浅碎纹，发侧有小花。 下衣未显示。主图沿用能判断的上衣和发饰轮廓，肩侧具体缝法及面料未确知。"
+  }
+}

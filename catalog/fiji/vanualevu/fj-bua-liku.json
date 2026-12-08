@@ -1,0 +1,47 @@
+{
+  "id": "fj-bua-liku",
+  "title": "布阿湾往来档案中的长束系带女裙",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "瓦努阿岛与塔韦乌尼",
+  "fijiPeriod": "岛际往来与最早欧洲记录",
+  "date": 1822,
+  "yearRange": [
+    1822,
+    1823
+  ],
+  "when": "1822 年采集，1823 年入捐记录",
+  "indexPlace": "斐济 · 瓦努阿岛 · 布阿湾一带为采集关联地",
+  "place": "瓦努阿岛 · 布阿湾一带为采集关联地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "深红与浅色植物纤维",
+  "short": "E5367 有深红上带、黑赭环纹和横贯浅流苏。腰侧垂下较长的深红纤维束，与其它短穗形成区别。",
+  "background": "Vanderford 的 1822 年斐济航程主要以布阿湾为活动范围。研究将长束系带与高地位女性的身份联系。",
+  "caveat": "制作岛屿和原有衣裙套装未明。所示底裙和上衣为演示。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://www.sidestone.com/openaccess/9789088908125.pdf#page=18"
+    ],
+    [
+      "采集史 · 布阿湾活动",
+      "https://www.sidestone.com/openaccess/9789088908125.pdf#page=71"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_museum",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "E5367 有深红上带、黑赭环纹和横贯浅流苏。腰侧垂下较长的深红纤维束，与其它短穗形成区别。 制作岛屿和原有衣裙套装未明。所示底裙和上衣为演示。"
+  }
+}

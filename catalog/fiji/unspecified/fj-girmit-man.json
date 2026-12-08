@@ -1,0 +1,43 @@
+{
+  "id": "fj-girmit-man",
+  "title": "斐济印度裔男子的浅长袖衫与短裹衣",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "地点未详",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1899,
+  "yearRange": [
+    1879,
+    1920
+  ],
+  "when": "契约劳工时期档案，拍摄年未明",
+  "indexPlace": "斐济 · 斐济 · 岸边合照，定居点未明",
+  "place": "斐济 · 岸边合照，定居点未明",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅色织物",
+  "short": "站立前景男子穿浅色较简洁长袖衫，短下围留有明显折线，头巾为浅色，赤足。",
+  "background": "文献将照片作契约劳工历史材料，另署 Mitchell Library。群像背景为岸边活动。",
+  "caveat": "照片未证明这个人正在田间劳动。衣料色彩与遮盖的穿结细节为演示。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://documents.adventistarchives.org/ScholarlyJournals/JPAH/Vol7_N1_June%202007.pdf#page=65"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "站立前景男子穿浅色较简洁长袖衫，短下围留有明显折线，头巾为浅色，赤足。 照片未证明这个人正在田间劳动。衣料色彩与遮盖的穿结细节为演示。"
+  }
+}

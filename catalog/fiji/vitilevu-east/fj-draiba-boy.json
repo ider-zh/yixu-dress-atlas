@@ -1,0 +1,48 @@
+{
+  "id": "fj-draiba-boy",
+  "title": "苏瓦德赖姆巴小学男童的白衫与蓝 sulu",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛东部与苏瓦",
+  "fijiPeriod": "独立后的斐济",
+  "date": 2014,
+  "yearRange": [
+    2014,
+    2014
+  ],
+  "when": "2014 年报告所刊",
+  "indexPlace": "斐济 · 苏瓦纳塞塞 · Draiba 小学，照片所示学校",
+  "place": "苏瓦纳塞塞 · Draiba 小学，照片所示学校",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代机构照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代机构照片",
+  "material": "白色衬布与蓝布围裙",
+  "short": "报告中左起第一位男生穿白色翻领短袖校衫及亮蓝围布，校衫胸部有深色校徽。",
+  "background": "同页也记录不同校服款式。学校位置根据教育部资料核对。",
+  "caveat": "无法由页面确定摄影日，按报告出版年归档。复原采用独立面孔，校徽细部和鞋形为推定。",
+  "sources": [
+    [
+      "主要图证 · 当代机构照片",
+      "https://webunwto.s3-eu-west-1.amazonaws.com/s3fs-public/2020-09/fijigreenreport.pdf#page=18"
+    ],
+    [
+      "斐济教育部 · 学校地址",
+      "https://www.education.gov.fj/wp-content/uploads/2025/05/14.-DRAIBA-PRIMARY-SCHOOL.REV2-T2.pdf#page=4"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "报告中左起第一位男生穿白色翻领短袖校衫及亮蓝围布，校衫胸部有深色校徽。 无法由页面确定摄影日，按报告出版年归档。复原采用独立面孔，校徽细部和鞋形为推定。"
+  }
+}

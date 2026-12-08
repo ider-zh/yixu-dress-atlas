@@ -1,0 +1,44 @@
+{
+  "id": "fj-colonial-two-girls",
+  "title": "斐济影棚档案中少女的印花泡袖上衣",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "地点未详",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1900,
+  "yearRange": [
+    1895,
+    1905
+  ],
+  "when": "约 1900 年",
+  "indexPlace": "斐济 · 斐济 · 档案未注明影棚地址",
+  "place": "斐济 · 档案未注明影棚地址",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "印花织物、镶边织物与串饰",
+  "short": "左侧较年长的女孩着深底花纹上衣，短袖蓬松，方圆领边有浅饰，胸前见叠戴串饰。",
+  "background": "Digital Pasifik 的照片是合影棚拍，下衣部分被浅色饰物遮挡。",
+  "caveat": "年龄只按外观大致归类。复原突出上衣，取景与姿态独立，被挡下摆和黑白原色无法还原。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://digitalpasifik.org/items/5012"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "左侧较年长的女孩着深底花纹上衣，短袖蓬松，方圆领边有浅饰，胸前见叠戴串饰。 年龄只按外观大致归类。复原突出上衣，取景与姿态独立，被挡下摆和黑白原色无法还原。"
+  }
+}
