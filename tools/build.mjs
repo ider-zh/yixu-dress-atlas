@@ -27,6 +27,7 @@ async function checkWebP(filename) {
 }
 
 function checkRecord(entry, label) {
+  assert(entry.imageReview?.status !== "needs-regeneration", label + " has no qualified try-on asset; archive or replace it before publishing");
   for (const key of ["id", "title", "when", "region", "place", "era", "short", "caveat"]) {
     assert(typeof entry[key] === "string" && entry[key].trim(), label + " is missing " + key);
   }
