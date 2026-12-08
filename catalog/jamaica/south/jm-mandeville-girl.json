@@ -1,0 +1,44 @@
+{
+  "id": "jm-mandeville-girl",
+  "title": "曼德维尔集市女孩的浅条长裙与草帽",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣伊丽莎白与曼彻斯特",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1904,
+  "yearRange": [
+    1904,
+    1904
+  ],
+  "when": "1904 年",
+  "indexPlace": "牙买加 · 曼彻斯特教区 · 曼德维尔，摄影地点",
+  "place": "曼彻斯特教区 · 曼德维尔，摄影地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅条织物与细编帽",
+  "short": "右前景女孩穿略有浅条的长衣，领边宽圆并有抽褶，裙摆分层至小腿，戴浅色小檐帽，赤足。",
+  "background": "纽约公共图书馆收藏的集市影像可比较不同年龄的穿着。",
+  "caveat": "黑白照片不能证实颜色，上下衣是否分件不清。主图帽料与裙层为演示。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://old-digitalcollections.nypl.org/items/5e66b3e8-74b2-d471-e040-e00a180654d7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "右前景女孩穿略有浅条的长衣，领边宽圆并有抽褶，裙摆分层至小腿，戴浅色小檐帽，赤足。 黑白照片不能证实颜色，上下衣是否分件不清。主图帽料与裙层为演示。"
+  }
+}

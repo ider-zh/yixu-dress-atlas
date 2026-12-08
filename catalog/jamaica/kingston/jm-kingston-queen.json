@@ -1,0 +1,43 @@
+{
+  "id": "jm-kingston-queen",
+  "title": "节庆女王角色的褶领与多色裙面",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "废奴过渡及解放后社会",
+  "date": 1837,
+  "yearRange": [
+    1837,
+    1837
+  ],
+  "when": "1837 年",
+  "indexPlace": "牙买加 · 金斯敦 · 版画描绘地",
+  "place": "金斯敦 · 版画描绘地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "着色历史版画"
+  ],
+  "evidence": true,
+  "evidenceType": "着色历史版画",
+  "material": "帽、羽饰、织物、褶领与丝带状饰物",
+  "short": "宽帽有上翘浅深羽毛，白褶领配深红饰花，泡袖和下裙有红、浅、蓝及绿的块状搭配。",
+  "background": "Belisario 刊印的节庆装束以戏剧性造型标示角色。名称指扮演角色。",
+  "caveat": "实际穿者姓名、年龄和衣料未确知，复原的配色和边缘所见以图像为依据。",
+  "sources": [
+    [
+      "主要图证 · 着色历史版画",
+      "https://www.slaveryimages.org/database/image-result.php?objectid=913"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "宽帽有上翘浅深羽毛，白褶领配深红饰花，泡袖和下裙有红、浅、蓝及绿的块状搭配。 实际穿者姓名、年龄和衣料未确知，复原的配色和边缘所见以图像为依据。"
+  }
+}

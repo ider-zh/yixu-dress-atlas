@@ -1,0 +1,43 @@
+{
+  "id": "jm-devon-fashion",
+  "title": "德文府时装档案的高领佩斯利长裙",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 1974,
+  "yearRange": [
+    1970,
+    1979
+  ],
+  "when": "20 世纪 70 年代",
+  "indexPlace": "牙买加 · 金斯敦 · 德文府，档案拍摄场地",
+  "place": "金斯敦 · 德文府，档案拍摄场地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案时装照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案时装照片",
+  "material": "大面积细纹裙布与浅腰饰",
+  "short": "照片衣裙为高挂颈式无袖设计，腰有宽浅饰带，下摆广阔，深面布满旋涡样纹。",
+  "background": "国家图书馆图像将其定为 1970 年代德文府时装展示。",
+  "caveat": "相片只有明暗，复原的色相和衣里为推定。",
+  "sources": [
+    [
+      "主要图证 · 档案时装照片",
+      "https://nljdigital.nlj.gov.jm/items/show/1807"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照片衣裙为高挂颈式无袖设计，腰有宽浅饰带，下摆广阔，深面布满旋涡样纹。 相片只有明暗，复原的色相和衣里为推定。"
+  }
+}

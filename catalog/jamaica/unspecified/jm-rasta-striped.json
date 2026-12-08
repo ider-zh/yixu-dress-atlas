@@ -1,0 +1,47 @@
+{
+  "id": "jm-rasta-striped",
+  "title": "牙买加拉斯塔法里档案中的纵条开领衫",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 1964,
+  "yearRange": [
+    1930,
+    1999
+  ],
+  "when": "20 世纪档案，确年未详",
+  "indexPlace": "牙买加 · 牙买加 · 档案未标具体摄影地点",
+  "place": "牙买加 · 档案未标具体摄影地点",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "细纵条织物",
+  "short": "国家图书馆辨认的 Ras Mojah 影像中，长袖外衫有密纵条、开领与外翻袖口。",
+  "background": "档案把人物与拉斯塔法里运动早期相联系。另有 1976 年聚会档案记录不同服饰。",
+  "caveat": "人物活动年代与这次拍摄年代不能直接等同。暂置独立后浏览段，不据模特年龄外推原照穿者年龄。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://nljdigital.nlj.gov.jm/items/show/7915"
+    ],
+    [
+      "1976 年独立档案 · 聚会",
+      "https://nljdigital.nlj.gov.jm/items/show/5653"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "国家图书馆辨认的 Ras Mojah 影像中，长袖外衫有密纵条、开领与外翻袖口。 人物活动年代与这次拍摄年代不能直接等同。暂置独立后浏览段，不据模特年龄外推原照穿者年龄。"
+  }
+}

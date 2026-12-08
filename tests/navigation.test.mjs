@@ -2840,3 +2840,33 @@ test("Fiji combines island region, period and age with stable details", () => {
   assert.equal(filtered.node("#fiji-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("fijiRegion"), false);
 });
+
+test("Jamaica retains its seven historical stages before records are loaded", () => {
+  const atlas = load("?view=time&country=牙买加",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "牙买加"))');
+  assert.equal(atlas.node("#heading").textContent, "牙买加服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+  assert.equal(atlas.node("#jamaica-region-filter").hidden, true);
+});
+
+test("Jamaica combines geographic, historical and age filters with a stable detail link", () => {
+  const atlas = load("?view=time&country=牙买加");
+  const records = atlas.evaluate("getItems()");
+  const named = new Set(records.map(item => item.jamaicaRegion).filter(region => region !== "地点未详"));
+  assert.equal(named.size, 7);
+  assert(atlas.node("#period-rail").children.slice(1).every(stage => !stage.disabled));
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified"));
+
+  const params = new URLSearchParams({view: "time", country: "牙买加", jamaicaRegion: "圣凯瑟琳与克拉伦登",
+    period: "独立后的牙买加", who: "儿童"});
+  const result = load("?" + params + "#jm-may-pen-infant");
+  assert.equal(result.node("#detail").open, true);
+  assert.equal(result.node("#jamaica-region").value, "圣凯瑟琳与克拉伦登");
+  assert.deepEqual(Array.from(result.evaluate("getItems()"), item => item.id), ["jm-may-pen-infant"]);
+  result.evaluate('setCountry("斐济")');
+  assert.equal(result.node("#jamaica-region-filter").hidden, true);
+  assert.equal(result.writtenUrl().searchParams.has("jamaicaRegion"), false);
+});

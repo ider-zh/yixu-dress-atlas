@@ -1,0 +1,43 @@
+{
+  "id": "jm-accompong-festival-man",
+  "title": "阿孔蓬节庆男子的棕纹披幅与亮色格围",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣伊丽莎白与曼彻斯特",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 1 月",
+  "indexPlace": "牙买加 · 圣伊丽莎白教区 · 阿孔蓬，活动地点",
+  "place": "圣伊丽莎白教区 · 阿孔蓬，活动地点",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代新闻照片",
+  "material": "格纹围布及棕色动物纹样织物",
+  "short": "前景人物戴浅棕贴头无檐帽，棕花披幅有粗浅边，腰前见黄粉亮格布。",
+  "background": "当地节庆报道记录具体现场搭配，可与早期阿孔蓬影像中的常服对照。",
+  "caveat": "花纹不能据为兽皮凭证。演示所加长袖内层也不是原照中的同一件衣物。",
+  "sources": [
+    [
+      "主要图证 · 当代新闻照片",
+      "https://past.jamaica-gleaner.com/article/lead-stories/20240109/were-being-stonewalled"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "前景人物戴浅棕贴头无檐帽，棕花披幅有粗浅边，腰前见黄粉亮格布。 花纹不能据为兽皮凭证。演示所加长袖内层也不是原照中的同一件衣物。"
+  }
+}

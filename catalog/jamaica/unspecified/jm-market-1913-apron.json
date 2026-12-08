@@ -1,0 +1,43 @@
+{
+  "id": "jm-market-1913-apron",
+  "title": "集市档案中的浅扣衫与横缘围裙",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1913,
+  "yearRange": [
+    1913,
+    1913
+  ],
+  "when": "1913 年印本",
+  "indexPlace": "牙买加 · 牙买加 · 档案未注明集市地点",
+  "place": "牙买加 · 档案未注明集市地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "钮襟衣布、头巾、素围裙",
+  "short": "右侧站立者穿浅扣襟长袖上衣，白围裙外露，底衣在小腿处有窄条纹下缘，配浅布头巾。",
+  "background": "印本把人物置于集市场景。明暗和垂线显示围裙、下裙两个衣层。",
+  "caveat": "1913 年为印本日期，拍摄具体年份和着装者年龄待证。服色为推定。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://old-digitalcollections.nypl.org/items/510d47df-891b-a3d9-e040-e00a18064a99"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "右侧站立者穿浅扣襟长袖上衣，白围裙外露，底衣在小腿处有窄条纹下缘，配浅布头巾。 1913 年为印本日期，拍摄具体年份和着装者年龄待证。服色为推定。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "jm-kingston-band",
+  "title": "金斯敦乐手的靛条纹衫与宽条裤",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "废奴过渡及解放后社会",
+  "date": 1837,
+  "yearRange": [
+    1837,
+    1837
+  ],
+  "when": "1837 年",
+  "indexPlace": "牙买加 · 金斯敦 · 版画描绘地",
+  "place": "金斯敦 · 版画描绘地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "着色历史版画"
+  ],
+  "evidence": true,
+  "evidenceType": "着色历史版画",
+  "material": "条纹织物、织帽与红织带",
+  "short": "图中中央乐手穿靛蓝纵条开领衫，胸前垂细红带，裤腿宽且为深浅条纹，帽檐宽、帽带深。",
+  "background": "Belisario 的城市人物版画包含不同职业和活动服饰，可与售货人物参照。",
+  "caveat": "版画所见红条是否承担固定下衣功能未明。复原以衣形为主。",
+  "sources": [
+    [
+      "主要图证 · 着色历史版画",
+      "https://www.slaveryimages.org/database/image-result.php?objectid=921"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "图中中央乐手穿靛蓝纵条开领衫，胸前垂细红带，裤腿宽且为深浅条纹，帽檐宽、帽带深。 版画所见红条是否承担固定下衣功能未明。复原以衣形为主。"
+  }
+}

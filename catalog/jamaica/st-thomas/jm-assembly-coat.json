@@ -1,0 +1,47 @@
+{
+  "id": "jm-assembly-coat",
+  "title": "议会议员肖像的深翻领外袄与浅细褶前襟",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣托马斯",
+  "jamaicaPeriod": "废奴过渡及解放后社会",
+  "date": 1862,
+  "yearRange": [
+    1860,
+    1865
+  ],
+  "when": "约 1860–1865 年形象，1867 年刊",
+  "indexPlace": "牙买加 · 圣托马斯教区 · 人物所代表选区，肖像绘制地未详",
+  "place": "圣托马斯教区 · 人物所代表选区，肖像绘制地未详",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "深色外袄织物及浅衬衣",
+  "short": "George William Gordon 的版画中，深翻领外袄叠近深色马甲，颈间浅领巾横结，衬衣前有纵褶与扣。",
+  "background": "版画在人物 1865 年身故后出版。这是一位议员的正式肖像衣着。",
+  "caveat": "版画断代与人物在世时间有差。不得从图认定具体布种及原色。",
+  "sources": [
+    [
+      "主要图证 · 历史版画",
+      "https://commons.wikimedia.org/wiki/File:George_William_Gordon.jpg"
+    ],
+    [
+      "牙买加国家图书馆 · 圣托马斯教区史",
+      "https://www.nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf#page=3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "George William Gordon 的版画中，深翻领外袄叠近深色马甲，颈间浅领巾横结，衬衣前有纵褶与扣。 版画断代与人物在世时间有差。不得从图认定具体布种及原色。"
+  }
+}

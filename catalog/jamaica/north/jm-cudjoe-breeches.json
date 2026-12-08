@@ -1,0 +1,51 @@
+{
+  "id": "jm-cudjoe-breeches",
+  "title": "科克皮特山区往事版画中的短檐帽、卷袖与短裤",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣安与特里洛尼",
+  "jamaicaPeriod": "英国殖民前期与奴隶制",
+  "date": 1738,
+  "yearRange": [
+    1738,
+    1739
+  ],
+  "when": "约 1738–1739 年事件，1803 年版画",
+  "indexPlace": "牙买加 · 科克皮特山区 · 图绘所指活动范围",
+  "place": "科克皮特山区 · 图绘所指活动范围",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史追绘版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史追绘版画",
+  "material": "浅色衣料、深色帽与胫部覆盖",
+  "short": "版画中央人物戴短檐深帽与浅后垂头布，浅上衣袖口在肘下堆起，身前有深色衣层，下穿浅短裤，胫部有深色覆盖。",
+  "background": "1803 年版画表现 18 世纪 30 年代末与马龙领袖库乔的相遇。制作年和所绘事件存在年代差。",
+  "caveat": "版画形象只支持轮廓与明暗。服色、衣层的固定方法和靴袜构造为推定。",
+  "sources": [
+    [
+      "主要图证 · 历史追绘版画",
+      "https://digitalcollections.nypl.org/items/510d47da-7152-a3d9-e040-e00a18064a99"
+    ],
+    [
+      "历史研究 · 条约背景",
+      "https://eprints.soton.ac.uk/423482/1/LIBRARY_COPY_After_The_Treaties_Final.pdf#page=54"
+    ],
+    [
+      "条约文本 · 双历日期",
+      "https://slaveryandfreedomlaws.lib.unb.ca/laws/jamaica-1739"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "版画中央人物戴短檐深帽与浅后垂头布，浅上衣袖口在肘下堆起，身前有深色衣层，下穿浅短裤，胫部有深色覆盖。 版画形象只支持轮廓与明暗。服色、衣层的固定方法和靴袜构造为推定。"
+  }
+}

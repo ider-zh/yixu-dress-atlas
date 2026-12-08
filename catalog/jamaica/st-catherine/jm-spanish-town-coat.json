@@ -1,0 +1,48 @@
+{
+  "id": "jm-spanish-town-coat",
+  "title": "西班牙镇学者肖像中的深蓝长衣与金边",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣凯瑟琳与克拉伦登",
+  "jamaicaPeriod": "英国殖民前期与奴隶制",
+  "date": 1758,
+  "yearRange": [
+    1755,
+    1762
+  ],
+  "when": "约 1760 年油画",
+  "indexPlace": "牙买加 · 圣凯瑟琳 · 西班牙镇为人物活动地，绘制地待证",
+  "place": "圣凯瑟琳 · 西班牙镇为人物活动地，绘制地待证",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史肖像油画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像油画",
+  "material": "深蓝外衣、浅蓝灰马甲、白领巾及长袜",
+  "short": "油画可见黄色宽缘深蓝长外衣与浅蓝灰带扣袢马甲相衬，配白颈巾、卷边假发、深膝裤、浅长袜和深鞋。",
+  "background": "V&A 的 P.83-1928 画中人为牙买加作家 Francis Williams，在西班牙镇办学，同时继承并继续占有被奴役者。馆方指出绘制地可能为牙买加或英国。",
+  "caveat": "所画蓝与黄是画面颜色，不推测衣服的染料。复原用独立面孔和姿态，不判断本套为日常上课服。",
+  "sources": [
+    [
+      "主要图证 · 历史肖像油画",
+      "https://www.vam.ac.uk/articles/francis-williams-a-portrait-of-a-writer"
+    ],
+    [
+      "V&A · 收藏品",
+      "https://collections.vam.ac.uk/item/O56347"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "油画可见黄色宽缘深蓝长外衣与浅蓝灰带扣袢马甲相衬，配白颈巾、卷边假发、深膝裤、浅长袜和深鞋。 所画蓝与黄是画面颜色，不推测衣服的染料。复原用独立面孔和姿态，不判断本套为日常上课服。"
+  }
+}

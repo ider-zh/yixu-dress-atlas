@@ -1,0 +1,44 @@
+{
+  "id": "jm-mission-elder-man",
+  "title": "传教档案男长者的浅立领短袄与细条裤",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1907,
+  "yearRange": [
+    1875,
+    1940
+  ],
+  "when": "约 1875–1940 年",
+  "indexPlace": "牙买加 · 牙买加 · 档案未注明教区",
+  "place": "牙买加 · 档案未注明教区",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案染色幻灯片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案染色幻灯片",
+  "material": "浅衣料与细条裤布",
+  "short": "中间白胡须男子的浅长袖扣袄至胯边，下衣为浅灰调细条长裤，鞋面可见系带。",
+  "background": "档案保留 Webster 一家长者的合照，可比较几位人物的衣着。",
+  "caveat": "档案断代跨度较长。浅蓝灰等色来自可能的上色处理，原衣色和纤维待证。",
+  "sources": [
+    [
+      "主要图证 · 档案染色幻灯片",
+      "https://commons.wikimedia.org/wiki/File:Sam,_Annie_and_Kate_Webster,_Jamaica,_ca.1875-ca.1940_(imp-cswc-GB-237-CSWC47-LS11-053).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "中间白胡须男子的浅长袖扣袄至胯边，下衣为浅灰调细条长裤，鞋面可见系带。 档案断代跨度较长。浅蓝灰等色来自可能的上色处理，原衣色和纤维待证。"
+  }
+}

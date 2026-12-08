@@ -1,0 +1,47 @@
+{
+  "id": "jm-lydia-sunday",
+  "title": "星期日盛装档案中的广檐帽、包巾与钟形裙",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "废奴过渡及解放后社会",
+  "date": 1864,
+  "yearRange": [
+    1864,
+    1865
+  ],
+  "when": "约 1864–1865 年",
+  "indexPlace": "牙买加 · 牙买加 · 肖像拍摄地未明",
+  "place": "牙买加 · 肖像拍摄地未明",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片及研究"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片及研究",
+  "material": "编草、头巾、带衬撑的浅色裙布",
+  "short": "Lydia Ann 的肖像里，头巾外叠大编帽，上衣高领收腰，袖从肩到腕收窄，浅裙向外张开。",
+  "background": "Buckridge 对照片的研究将这类穿着与牙买加工人阶层的星期日盛装和活用的撑裙形式联系。",
+  "caveat": "复原脸部和姿态独立。裙撑具体圈数、形状和色彩为推定。",
+  "sources": [
+    [
+      "主要图证 · 档案照片及研究",
+      "https://attachments.are.na/13083945/ff766b050fd8f7ae79db6220f5d1afda.pdf?1631024068=#page=163"
+    ],
+    [
+      "西印度群岛大学出版社 · 《服饰的语言》",
+      "https://www.uwipress.com/9789766401436/the-language-of-dress/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "Lydia Ann 的肖像里，头巾外叠大编帽，上衣高领收腰，袖从肩到腕收窄，浅裙向外张开。 复原脸部和姿态独立。裙撑具体圈数、形状和色彩为推定。"
+  }
+}

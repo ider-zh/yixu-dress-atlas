@@ -1,0 +1,44 @@
+{
+  "id": "jm-halfway-tree-boy",
+  "title": "半路树小学男童的红背心与卡其色毕业服",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 6 月 25 日",
+  "indexPlace": "牙买加 · 金斯敦 · Half-Way-Tree 小学，照片所示学校",
+  "place": "金斯敦 · Half-Way-Tree 小学，照片所示学校",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代机构照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代机构照片",
+  "material": "红色背心料、卡其衫裤",
+  "short": "右侧男生着卡其翻领短袖衫、红无袖背心和浅卡其长裤，胸边有细红饰花。",
+  "background": "牙买加新闻署记录该校离校典礼，可比较同场女生搭配。",
+  "caveat": "校徽及饰花结构经简化，复原使用独立面孔与姿势。",
+  "sources": [
+    [
+      "主要图证 · 当代机构照片",
+      "https://jis.gov.jm/photos-half-way-tree-primary-school-leaving-exercise/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "右侧男生着卡其翻领短袖衫、红无袖背心和浅卡其长裤，胸边有细红饰花。 校徽及饰花结构经简化，复原使用独立面孔与姿势。"
+  }
+}

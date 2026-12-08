@@ -1,0 +1,43 @@
+{
+  "id": "jm-charles-town-dancer",
+  "title": "查尔斯敦马龙节女舞者的洋红上衣与几何围裙",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "波特兰与圣玛丽",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年节庆，2026 年报道刊载",
+  "indexPlace": "牙买加 · 波特兰教区 · 查尔斯敦，活动地点",
+  "place": "波特兰教区 · 查尔斯敦，活动地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代新闻照片",
+  "material": "纯色衫与多色印花布",
+  "short": "右侧舞者着冷洋红短袖衣，下身宽围幅有黄、紫、蓝、绿和红的几何块，头巾用相近纹样。",
+  "background": "报道以查尔斯敦马龙节为题，回顾前一年的节庆影像。",
+  "caveat": "参考右侧一位表演者，只说明这次节庆的具体穿着。",
+  "sources": [
+    [
+      "主要图证 · 当代新闻照片",
+      "https://web4.jamaica-gleaner.com/article/news/20260620/four-days-culture-and-history-charles-town-maroon-festival"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "右侧舞者着冷洋红短袖衣，下身宽围幅有黄、紫、蓝、绿和红的几何块，头巾用相近纹样。 参考右侧一位表演者，只说明这次节庆的具体穿着。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "jm-tryall-gown",
+  "title": "特莱尔时装摄影的浅色长礼服与单肩薄披",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣詹姆斯、汉诺威与韦斯特摩兰",
+  "jamaicaPeriod": "普选、自治与独立进程",
+  "date": 1948,
+  "yearRange": [
+    1948,
+    1948
+  ],
+  "when": "1948 年 10 月",
+  "indexPlace": "牙买加 · 汉诺威教区 · Tryall，照片拍摄地",
+  "place": "汉诺威教区 · Tryall，照片拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案时装照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案时装照片",
+  "material": "挺括衣身及轻薄外裙",
+  "short": "原照女子穿贴腰长礼服，宽裙上有薄表层，一侧肩臂斜搭打褶透薄布面。",
+  "background": "美国国会图书馆藏 Toni Frissell 在 Tryall 的时装摄影，展示特定的时装拍摄情境。",
+  "caveat": "原照为黑白，不能确定原礼服色相。复原有独立模特和新姿态，衣内支撑为推定。",
+  "sources": [
+    [
+      "主要图证 · 档案时装照片",
+      "https://www.loc.gov/item/96506434/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "原照女子穿贴腰长礼服，宽裙上有薄表层，一侧肩臂斜搭打褶透薄布面。 原照为黑白，不能确定原礼服色相。复原有独立模特和新姿态，衣内支撑为推定。"
+  }
+}

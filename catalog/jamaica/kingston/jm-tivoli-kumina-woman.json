@@ -1,0 +1,43 @@
+{
+  "id": "jm-tivoli-kumina-woman",
+  "title": "蒂沃利花园库米纳女子的浅花长衣与宽头巾",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 1975,
+  "yearRange": [
+    1975,
+    1975
+  ],
+  "when": "1975 年",
+  "indexPlace": "牙买加 · 金斯敦 · 团体所在地为蒂沃利花园，照片拍摄地待考",
+  "place": "金斯敦 · 团体所在地为蒂沃利花园，照片拍摄地待考",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案活动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案活动照片",
+  "material": "印花裙布与浅包巾",
+  "short": "靠左后侧人物戴浅宽头巾。身下可见花纹宽布面，随动作向侧展开。",
+  "background": "该场库米纳有并列男、女舞者及不同上、下衣组合。",
+  "caveat": "照片中部分轮廓被遮挡，腰部固定、裙长、袖与颜色由复原补全。",
+  "sources": [
+    [
+      "主要图证 · 档案活动照片",
+      "https://nljdigital.nlj.gov.jm/items/show/11345"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "靠左后侧人物戴浅宽头巾。身下可见花纹宽布面，随动作向侧展开。 照片中部分轮廓被遮挡，腰部固定、裙长、袖与颜色由复原补全。"
+  }
+}

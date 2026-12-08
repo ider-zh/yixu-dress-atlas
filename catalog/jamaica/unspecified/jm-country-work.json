@@ -1,0 +1,43 @@
+{
+  "id": "jm-country-work",
+  "title": "乡间工作服的抽褶白衫与深腰带",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "地点未详",
+  "jamaicaPeriod": "废奴过渡及解放后社会",
+  "date": 1843,
+  "yearRange": [
+    1843,
+    1843
+  ],
+  "when": "1843 年",
+  "indexPlace": "牙买加 · 牙买加乡村 · 版画未标出具体教区",
+  "place": "牙买加乡村 · 版画未标出具体教区",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "素白与深色织物",
+  "short": "后景女子穿浅色宽短袖衫，领缘抽褶，深小腿长裙在腰间收束，配普通头巾，脚未着鞋。",
+  "background": "与同图前景周日装相比，工作人物的衣层与头饰更加简洁。",
+  "caveat": "原图为小幅后景。裁片拼合、衣料、具体缠扎和原佩穿者年龄均待证。",
+  "sources": [
+    [
+      "主要图证 · 历史版画",
+      "https://www.slaveryimages.org/database/image-result.php?objectid=137"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "后景女子穿浅色宽短袖衫，领缘抽褶，深小腿长裙在腰间收束，配普通头巾，脚未着鞋。 原图为小幅后景。裁片拼合、衣料、具体缠扎和原佩穿者年龄均待证。"
+  }
+}

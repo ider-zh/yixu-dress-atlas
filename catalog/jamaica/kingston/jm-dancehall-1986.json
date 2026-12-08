@@ -1,0 +1,43 @@
+{
+  "id": "jm-dancehall-1986",
+  "title": "舞厅档案男子的砖红针织背心与卷袖衫",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "独立后的牙买加",
+  "date": 1986,
+  "yearRange": [
+    1986,
+    1986
+  ],
+  "when": "1986 年",
+  "indexPlace": "牙买加 · 金斯敦 · 舞会照片拍摄地",
+  "place": "金斯敦 · 舞会照片拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "针织背心及浅花衬布",
+  "short": "前中男子砖红系无袖背心压着浅蓝灰有花纹的翻领衬衫，长袖卷起，头戴酒红帽。",
+  "background": "Beth Lesser 记录的照片展示金斯敦舞会的个别着装。",
+  "caveat": "下衣不在复原的主要证据范围，帽材及针织纹路只能据可见上身推定。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://www.nybooks.com/online/2017/10/24/swagger-pomp-jamaicas-dancehall-style/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "前中男子砖红系无袖背心压着浅蓝灰有花纹的翻领衬衫，长袖卷起，头戴酒红帽。 下衣不在复原的主要证据范围，帽材及针织纹路只能据可见上身推定。"
+  }
+}

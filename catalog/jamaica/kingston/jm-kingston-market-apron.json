@@ -1,0 +1,43 @@
+{
+  "id": "jm-kingston-market-apron",
+  "title": "通往金斯敦路上的印花上衣与浅围兜",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "金斯敦与圣安德鲁",
+  "jamaicaPeriod": "直辖殖民时期",
+  "date": 1904,
+  "yearRange": [
+    1904,
+    1904
+  ],
+  "when": "1904 年",
+  "indexPlace": "牙买加 · 金斯敦方向 · 档案所记路线，确切村落未载",
+  "place": "金斯敦方向 · 档案所记路线，确切村落未载",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "印花衣布、围裙料及头垫",
+  "short": "前景妇女紧袖印花上衣收至腰，浅色系结围裙盖住深色踝裙前面，头上垫布托货。",
+  "background": "这张立体摄影记录与金斯敦市场相连的路途穿着。",
+  "caveat": "原图无法确认纤维或原色。主图不带篮，头垫与围裙褶结以可见轮廓复原。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://old-digitalcollections.nypl.org/items/5e66b3e8-984c-d471-e040-e00a180654d7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "前景妇女紧袖印花上衣收至腰，浅色系结围裙盖住深色踝裙前面，头上垫布托货。 原图无法确认纤维或原色。主图不带篮，头垫与围裙褶结以可见轮廓复原。"
+  }
+}

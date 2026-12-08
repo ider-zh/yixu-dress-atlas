@@ -1,0 +1,43 @@
+{
+  "id": "jm-montego-market-1961",
+  "title": "蒙特哥湾集市的印花裙与浅色帽",
+  "country": "牙买加",
+  "region": "美洲",
+  "jamaicaRegion": "圣詹姆斯、汉诺威与韦斯特摩兰",
+  "jamaicaPeriod": "普选、自治与独立进程",
+  "date": 1961,
+  "yearRange": [
+    1961,
+    1961
+  ],
+  "when": "1961 年 1 月",
+  "indexPlace": "牙买加 · 圣詹姆斯教区 · 蒙特哥湾，摄影地点",
+  "place": "圣詹姆斯教区 · 蒙特哥湾，摄影地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "印花布、草帽或织帽",
+  "short": "左前妇女戴浅帽，帽上深带清楚。浅上衣有翻领和小花纹，深裙上层可辨散布的大浅花。",
+  "background": "牙买加国家图书馆藏 1961 年市场照片，记录独立前夕西北城市日常穿着。",
+  "caveat": "色彩及帽材未能由黑白照片确定。布面大花和分层轮廓较清楚。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://nljdigital.nlj.gov.jm/items/show/1332"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "左前妇女戴浅帽，帽上深带清楚。浅上衣有翻领和小花纹，深裙上层可辨散布的大浅花。 色彩及帽材未能由黑白照片确定。布面大花和分层轮廓较清楚。"
+  }
+}
