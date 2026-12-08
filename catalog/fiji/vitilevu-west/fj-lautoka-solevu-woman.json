@@ -1,0 +1,43 @@
+{
+  "id": "fj-lautoka-solevu-woman",
+  "title": "劳托卡 solevu 女式围裙的多重几何横带",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛西部与内陆",
+  "fijiPeriod": "英属殖民后期",
+  "date": 1939,
+  "yearRange": [
+    1939,
+    1939
+  ],
+  "when": "1939 年",
+  "indexPlace": "斐济 · 维提岛 · 劳托卡，庆典拍摄地",
+  "place": "维提岛 · 劳托卡，庆典拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "图案织物与花或叶颈饰",
+  "short": "右排浅装人物右侧的女子穿深调有浅边上衣，戴一圈浅色颈饰。下摆多道浅深交替几何横纹。",
+  "background": "剑桥馆藏照片记录一次 solevu 礼物交换，合照可对比同一场合的多种穿着。",
+  "caveat": "照片为黑白，具体颜色与饰物成分不明。下裙一侧叠合关系由复原演示。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://collections.maa.cam.ac.uk/photographs/409673/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_museum",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "右排浅装人物右侧的女子穿深调有浅边上衣，戴一圈浅色颈饰。下摆多道浅深交替几何横纹。 照片为黑白，具体颜色与饰物成分不明。下裙一侧叠合关系由复原演示。"
+  }
+}

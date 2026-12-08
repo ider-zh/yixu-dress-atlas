@@ -1,0 +1,43 @@
+{
+  "id": "fj-levuka-sash",
+  "title": "莱武卡男子的流苏肩斜带与条纹 isulu",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "洛迈维蒂与莱武卡",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1875,
+  "yearRange": [
+    1875,
+    1876
+  ],
+  "when": "约 1875–1876 年",
+  "indexPlace": "斐济 · 洛迈维蒂 · 奥瓦劳岛莱武卡，档案拍摄地",
+  "place": "洛迈维蒂 · 奥瓦劳岛莱武卡，档案拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "树皮布、流苏及条纹织布",
+  "short": "年轻男子从肩头斜披浅色流苏带，腰间加一幅浅色垂穗布，内层为有条纹的 isulu。",
+  "background": "博物馆对这张棚拍分别辨认了肩部与腰部的树皮布，显示同一材料的不同佩挂方式。",
+  "caveat": "照片为黑白，复原显示三层位置。边缘颜色、流苏纤维及表演场景由画面推定。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://collections.maa.cam.ac.uk/photographs/393218/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_museum",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "年轻男子从肩头斜披浅色流苏带，腰间加一幅浅色垂穗布，内层为有条纹的 isulu。 照片为黑白，复原显示三层位置。边缘颜色、流苏纤维及表演场景由画面推定。"
+  }
+}

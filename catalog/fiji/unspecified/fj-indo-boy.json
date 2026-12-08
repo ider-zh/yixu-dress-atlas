@@ -1,0 +1,44 @@
+{
+  "id": "fj-indo-boy",
+  "title": "斐济印度裔男孩的白包头与深色宽裤",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "地点未详",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1917,
+  "yearRange": [
+    1900,
+    1935
+  ],
+  "when": "约 1900 年至 20 世纪 30 年代中期",
+  "indexPlace": "斐济 · 斐济 · 档案未注明拍摄地点",
+  "place": "斐济 · 档案未注明拍摄地点",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅色织布、深色裤料",
+  "short": "男孩白色布包住头部两侧，长袖窄翻领或开领衫前扣，中下缘有弧线，深裤裤腿宽直。",
+  "background": "Auchmuty Library 所藏 Williamson 照片组记录多个斐济印度裔儿童形象。",
+  "caveat": "照片档案断代跨殖民两段，按时期起点索引。原衣色及鞋履不可确知。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://commons.wikimedia.org/wiki/File:Indian_boy,_Fiji_(9626462770).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "男孩白色布包住头部两侧，长袖窄翻领或开领衫前扣，中下缘有弧线，深裤裤腿宽直。 照片档案断代跨殖民两段，按时期起点索引。原衣色及鞋履不可确知。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "fj-levuka-toko",
+  "title": "莱武卡档案中的斐济汤加女性 vinivoa 与格裙",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "洛迈维蒂与莱武卡",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1875,
+  "yearRange": [
+    1875,
+    1876
+  ],
+  "when": "约 1875–1876 年",
+  "indexPlace": "斐济 · 洛迈维蒂 · 奥瓦劳岛莱武卡，档案拍摄地",
+  "place": "洛迈维蒂 · 奥瓦劳岛莱武卡，档案拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物、格纹布、树皮布与坠饰",
+  "short": "档案所称 Toko 的上衣在肩边下落，格纹 isulu 有流苏，腰另绕树皮布，颈前有结带所系坠饰。",
+  "background": "档案将人物认作斐济与汤加家庭背景的女性，衣物叠穿提供具体的岛际交流个案。",
+  "caveat": "复原使用独立人物，黑白照片未示原色，格纹配色和鞋履为推定。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://collections.maa.cam.ac.uk/photographs/393285/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_museum",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "档案所称 Toko 的上衣在肩边下落，格纹 isulu 有流苏，腰另绕树皮布，颈前有结带所系坠饰。 复原使用独立人物，黑白照片未示原色，格纹配色和鞋履为推定。"
+  }
+}

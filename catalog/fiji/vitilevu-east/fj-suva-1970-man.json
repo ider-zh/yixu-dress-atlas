@@ -1,0 +1,47 @@
+{
+  "id": "fj-suva-1970-man",
+  "title": "苏瓦独立典礼中的深礼服上衣与褶裹裙",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛东部与苏瓦",
+  "fijiPeriod": "独立后的斐济",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年 10 月 10 日",
+  "indexPlace": "斐济 · 苏瓦 · 阿尔伯特公园，典礼地点",
+  "place": "苏瓦 · 阿尔伯特公园，典礼地点",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "深色礼服织物、浅衬衣领带与凉鞋",
+  "short": "档案居中者穿深色翻领礼服及浅领带，前胸有星形章。过膝深色褶式 sulu 下着露趾凉鞋。",
+  "background": "斐济独立典礼的照片显示公务和典礼穿着中，欧式深色上装与围裹下装可并用。",
+  "caveat": "黑白影像无法确定衣物的原色和纤维。复原使用独立人物演示。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://commons.wikimedia.org/wiki/File:The_Maras_and_Cakobau_1970.jpg"
+    ],
+    [
+      "斐济国家档案 · 独立文书典礼影像",
+      "https://commons.wikimedia.org/wiki/File:Instruments_of_Independence_1970.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "档案居中者穿深色翻领礼服及浅领带，前胸有星形章。过膝深色褶式 sulu 下着露趾凉鞋。 黑白影像无法确定衣物的原色和纤维。复原使用独立人物演示。"
+  }
+}

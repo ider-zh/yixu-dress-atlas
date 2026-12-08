@@ -1,0 +1,43 @@
+{
+  "id": "fj-kadavu-seafood",
+  "title": "坎达武岸边劳作妇女的浅领衫与深围布",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "坎达武与南部岛屿",
+  "fijiPeriod": "英属殖民后期",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年",
+  "indexPlace": "斐济 · 坎达武 · 岸边照片拍摄地",
+  "place": "坎达武 · 岸边照片拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色档案照片",
+  "material": "浅色上衣、深色围布",
+  "short": "原图前景劳作者短袖浅上衣领口较宽，领缘带细纹饰。深色衣料包围下身并在近膝处折出下缘，脚未着鞋。",
+  "background": "Ans Westra 记录岸边工作，合照中的女子穿着不同花色上衣和围布。",
+  "caveat": "主图选择最前人物衣着。所见工具未作为服装组成，织料和衣背裁片待证。",
+  "sources": [
+    [
+      "主要图证 · 彩色档案照片",
+      "https://natlib.govt.nz/records/63326228"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "原图前景劳作者短袖浅上衣领口较宽，领缘带细纹饰。深色衣料包围下身并在近膝处折出下缘，脚未着鞋。 主图选择最前人物衣着。所见工具未作为服装组成，织料和衣背裁片待证。"
+  }
+}

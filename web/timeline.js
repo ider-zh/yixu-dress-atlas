@@ -1041,6 +1041,7 @@ const chronologySources = {
     ["《大英百科全书》· 缅甸历史", "https://www.britannica.com/place/Myanmar/History"],
   ],
   "斐济": [
+    ["《太平洋考古学杂志》· 斐济早期拉皮塔聚落测年", "https://pacificarchaeology.org/index.php/journal/article/download/NunnPetchey/NunnPetchey/560#page=1"],
     ["斐济议会 · 政治与独立沿革", "https://www.parliament.gov.fj/our-story/"],
     ["洛杉矶县艺术博物馆 · 19 世纪岛际交流与殖民", "https://www.lacma.org/nah/node/39207"],
     ["罗图马档案 · 割让文书", "https://www.rotuma.net/os/Publications/Island_Legacy/Island_Legacy.pdf#page=217"],

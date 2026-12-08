@@ -1,0 +1,44 @@
+{
+  "id": "fj-suva-elder-market",
+  "title": "苏瓦年长摊贩的珊瑚红短袖与拉链背心",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛东部与苏瓦",
+  "fijiPeriod": "独立后的斐济",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年",
+  "indexPlace": "斐济 · 苏瓦 · 市场照片拍摄地",
+  "place": "苏瓦 · 市场照片拍摄地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻照片",
+  "material": "珊瑚红针织布与灰绿背心",
+  "short": "报道中的摊贩身着珊瑚红短袖衫，叠穿暗灰黄绿色无袖背心，前中有拉链，另有细肩带。",
+  "background": "《Fiji Times》记录这位年长者 88 岁时的日常工作与穿着。",
+  "caveat": "仅呈现照片可核实的上半身。配色可能受照片环境影响。",
+  "sources": [
+    [
+      "主要图证 · 新闻照片",
+      "https://www.fijitimes.com.fj/still-going-strong-at-88/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "报道中的摊贩身着珊瑚红短袖衫，叠穿暗灰黄绿色无袖背心，前中有拉链，另有细肩带。 仅呈现照片可核实的上半身。配色可能受照片环境影响。"
+  }
+}

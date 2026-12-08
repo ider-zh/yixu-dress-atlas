@@ -1,0 +1,45 @@
+{
+  "id": "fj-indo-mother-child",
+  "title": "印度裔女性的黄纱丽与幼童的针织开衫",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "地点未详",
+  "fijiPeriod": "英属殖民后期",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年",
+  "indexPlace": "斐济 · 斐济 · 该单张底片未注明地点",
+  "place": "斐济 · 该单张底片未注明地点",
+  "group": [
+    "女性",
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色档案照片",
+  "material": "薄披织物、针织衣及串珠",
+  "short": "AWC-0006-F_03 的成人斜披黄色纱丽，配浅花短袖上衣。幼童白长袖针织开衫内着浅粉小花裙，前有深色珠串。",
+  "background": "Ans Westra 的这一组底片包含不同地点的记录，幼童及成人着装在其中一个镜头同框。",
+  "caveat": "该单张摄影地点单独待证。采用新人物和抱姿，未从被遮挡部位推定整件成衣尺寸。",
+  "sources": [
+    [
+      "主要图证 · 彩色档案照片",
+      "https://natlib.govt.nz/records/40181994"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "AWC-0006-F_03 的成人斜披黄色纱丽，配浅花短袖上衣。幼童白长袖针织开衫内着浅粉小花裙，前有深色珠串。 该单张摄影地点单独待证。采用新人物和抱姿，未从被遮挡部位推定整件成衣尺寸。"
+  }
+}

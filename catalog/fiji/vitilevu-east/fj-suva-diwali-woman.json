@@ -1,0 +1,43 @@
+{
+  "id": "fj-suva-diwali-woman",
+  "title": "苏瓦排灯节女性的蓝绿纱丽与深蓝金边",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛东部与苏瓦",
+  "fijiPeriod": "独立后的斐济",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年 10 月 25 日",
+  "indexPlace": "斐济 · 苏瓦 · 社区庆典拍摄地",
+  "place": "苏瓦 · 社区庆典拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻照片",
+  "material": "蓝绿织物及亮色纹边",
+  "short": "合照坐排右起第三位女性在身前及肩上披蓝绿织物，可见深蓝及偏金色的装饰边。",
+  "background": "图与同次活动的男式长衣相互补充，记录具体社区节庆搭配。",
+  "caveat": "下围部分由坐姿遮蔽，纱丽整体折叠与内衣不能由单张照片确证，发花是复原时所配。",
+  "sources": [
+    [
+      "主要图证 · 新闻照片",
+      "https://fijivillage.com/news-feature/Fiji-National-Council-for-Disabled-Persons-celebrate-Diwali-for-the-first-time-sk25r9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "合照坐排右起第三位女性在身前及肩上披蓝绿织物，可见深蓝及偏金色的装饰边。 下围部分由坐姿遮蔽，纱丽整体折叠与内衣不能由单张照片确证，发花是复原时所配。"
+  }
+}

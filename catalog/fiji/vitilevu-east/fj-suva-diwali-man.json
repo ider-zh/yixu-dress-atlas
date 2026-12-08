@@ -1,0 +1,43 @@
+{
+  "id": "fj-suva-diwali-man",
+  "title": "苏瓦排灯节男式金绣长衣与酒红披巾",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛东部与苏瓦",
+  "fijiPeriod": "独立后的斐济",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年 10 月 25 日",
+  "indexPlace": "斐济 · 苏瓦 · 社区庆典拍摄地",
+  "place": "苏瓦 · 社区庆典拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻照片",
+  "material": "浅色衫料、金色纹样、酒红织物",
+  "short": "前列右起第二位男子穿奶白长衣，带金色枝叶装饰，披酒红浅边巾，戴浅金色包头。",
+  "background": "照片记录斐济全国残障人士委员会的一次排灯节活动。",
+  "caveat": "依据该位人物的上衣、披巾和包头。下装与饰纹重复方式为复原处理。",
+  "sources": [
+    [
+      "主要图证 · 新闻照片",
+      "https://fijivillage.com/news-feature/Fiji-National-Council-for-Disabled-Persons-celebrate-Diwali-for-the-first-time-sk25r9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "前列右起第二位男子穿奶白长衣，带金色枝叶装饰，披酒红浅边巾，戴浅金色包头。 依据该位人物的上衣、披巾和包头。下装与饰纹重复方式为复原处理。"
+  }
+}

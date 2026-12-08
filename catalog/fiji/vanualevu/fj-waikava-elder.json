@@ -1,0 +1,44 @@
+{
+  "id": "fj-waikava-elder",
+  "title": "怀卡瓦议事会档案中的白树皮布包头",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "瓦努阿岛与塔韦乌尼",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1876,
+  "yearRange": [
+    1876,
+    1876
+  ],
+  "when": "1876 年 11 月",
+  "indexPlace": "斐济 · 瓦努阿岛 · Waikava，档案拍摄地",
+  "place": "瓦努阿岛 · Waikava，档案拍摄地",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "树皮布头巾及浅色围裹织物",
+  "short": "会场照片最右侧坐着的年长男子戴圆形白色 ivauvau，腰部下裹布较浅，没有可确认的纹样。",
+  "background": "剑桥馆藏以 1876 年的大议事会地点著录，照片中多位围坐者着装可以互相比较。",
+  "caveat": "本条仅选最右侧长者，具体身份与照片中未露出的衣物后片待证。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://collections.maa.cam.ac.uk/photographs/393112/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "会场照片最右侧坐着的年长男子戴圆形白色 ivauvau，腰部下裹布较浅，没有可确认的纹样。 本条仅选最右侧长者，具体身份与照片中未露出的衣物后片待证。"
+  }
+}

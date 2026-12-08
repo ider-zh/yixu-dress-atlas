@@ -1,0 +1,47 @@
+{
+  "id": "fj-rotuma-noatau",
+  "title": "诺阿陶档案中女性的深色高领长衣",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "罗图马",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1913,
+  "yearRange": [
+    1913,
+    1914
+  ],
+  "when": "1913–1914 年",
+  "indexPlace": "斐济 · 罗图马 · 诺阿陶，照片拍摄地",
+  "place": "罗图马 · 诺阿陶，照片拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "深色织物，纤维未详",
+  "short": "档案合照中怀抱婴儿的女子身着高领长袖深调上衣，衣摆或下衣垂至近地面，身前布料有褶。",
+  "background": "A.M. Hocart 的照片具有人物与村落档案信息，提供一件殖民期罗图马家庭着装个案。",
+  "caveat": "照片中衣物部分被遮挡，一件式或两件式不能确证。主图只选择女子并以长衣形式演示。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://www.rotuma.net/Images/hocart_web/hocartpages/TalaPhoto0000.htm"
+    ],
+    [
+      "Alexander Turnbull Library · PAColl-1914-373",
+      "https://natlib.govt.nz/records/23036777"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "档案合照中怀抱婴儿的女子身着高领长袖深调上衣，衣摆或下衣垂至近地面，身前布料有褶。 照片中衣物部分被遮挡，一件式或两件式不能确证。主图只选择女子并以长衣形式演示。"
+  }
+}

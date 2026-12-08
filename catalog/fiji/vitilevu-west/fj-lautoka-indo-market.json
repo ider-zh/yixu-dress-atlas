@@ -1,0 +1,43 @@
+{
+  "id": "fj-lautoka-indo-market",
+  "title": "劳托卡印度裔市场照片中的浅衫与膝下围布",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛西部与内陆",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1917,
+  "yearRange": [
+    1900,
+    1935
+  ],
+  "when": "约 1900 年至 20 世纪 30 年代中期",
+  "indexPlace": "斐济 · 维提岛西部 · 劳托卡附近，档案拍摄地",
+  "place": "维提岛西部 · 劳托卡附近，档案拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅色织物",
+  "short": "前景左侧男子穿浅长袖上衫和浅色褶围布。其他人物可辨不同罩衣或覆头裹布。",
+  "background": "Williamson 照片为劳托卡附近市场。站立与交易姿态使部分衣物结构可辨。",
+  "caveat": "按收藏断代起点索引。围布原色、长度精确到何处与鞋履都无法完全判断。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://commons.wikimedia.org/wiki/File:Indian_market_near_Lautoka,_Fiji_(9623225211).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "前景左侧男子穿浅长袖上衫和浅色褶围布。其他人物可辨不同罩衣或覆头裹布。 按收藏断代起点索引。围布原色、长度精确到何处与鞋履都无法完全判断。"
+  }
+}

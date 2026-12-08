@@ -1,0 +1,44 @@
+{
+  "id": "fj-levuka-boy",
+  "title": "莱武卡男孩礼装的斜披流苏与高腰垂幅",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "洛迈维蒂与莱武卡",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1875,
+  "yearRange": [
+    1875,
+    1876
+  ],
+  "when": "约 1875–1876 年",
+  "indexPlace": "斐济 · 洛迈维蒂 · 莱武卡，档案拍摄地",
+  "place": "洛迈维蒂 · 莱武卡，档案拍摄地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "树皮布及深色条状纤维",
+  "short": "浅色流苏斜披带自肩落下，浅色围幅腰位较高，向两侧垂宽布端，外另有深色纤维裙。",
+  "background": "馆藏档案将该个案记为男孩，材料描述把深色外裙与 likuwaloa 联系。",
+  "caveat": "黑白档案未明原色。复原以简单素色内层作演示，腰布折边和深色纤维成分不据照片确定。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://collections.maa.cam.ac.uk/photographs/380618/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_museum",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "浅色流苏斜披带自肩落下，浅色围幅腰位较高，向两侧垂宽布端，外另有深色纤维裙。 黑白档案未明原色。复原以简单素色内层作演示，腰布折边和深色纤维成分不据照片确定。"
+  }
+}

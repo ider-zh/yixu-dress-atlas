@@ -1,0 +1,47 @@
+{
+  "id": "fj-lau-maafu",
+  "title": "劳群岛首领档案中的欧洲式立领条纹衫",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "劳群岛",
+  "fijiPeriod": "传教据点、酋邦与王国",
+  "date": 1872,
+  "yearRange": [
+    1870,
+    1875
+  ],
+  "when": "约 1870–1875 年",
+  "indexPlace": "斐济 · 劳群岛 · 服饰所涉地区，照片为莱武卡档案",
+  "place": "劳群岛 · 服饰所涉地区，照片为莱武卡档案",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "条纹布与树皮布",
+  "short": "档案所示劳群岛首领 Maʻafu 身着立领、带纵向细暗纹的欧式衬衫。来源档案也辨认可见的部分腰布褶。另有下裹衣可能为汤加 ngatu 的馆方描述。",
+  "background": "Maʻafu 出身汤加，活动于劳群岛。着装并置欧式衬衣和岛屿传统布料。",
+  "caveat": "原照跨割让前后，从最早断代编入。主图取上半身，未经验证的下裹衣只由档案文字交代。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://collections.maa.cam.ac.uk/photographs/396841/"
+    ],
+    [
+      "同一人物半身档案",
+      "https://collections.maa.cam.ac.uk/photographs/393133/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_museum",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "档案所示劳群岛首领 Maʻafu 身着立领、带纵向细暗纹的欧式衬衫。来源档案也辨认可见的部分腰布褶。另有下裹衣可能为汤加 ngatu 的馆方描述。 原照跨割让前后，从最早断代编入。主图取上半身，未经验证的下裹衣只由档案文字交代。"
+  }
+}

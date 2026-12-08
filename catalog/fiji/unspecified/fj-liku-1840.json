@@ -1,0 +1,43 @@
+{
+  "id": "fj-liku-1840",
+  "title": "深浅辫织带与流苏短围裙 liku",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "地点未详",
+  "fijiPeriod": "传教据点、酋邦与王国",
+  "date": 1837,
+  "yearRange": [
+    1835,
+    1840
+  ],
+  "when": "约 19 世纪 30 年代，1840 年采集",
+  "indexPlace": "斐济 · 斐济群岛 · 馆藏未注明制作岛屿",
+  "place": "斐济群岛 · 馆藏未注明制作岛屿",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "植物纤维与树皮纤维",
+  "short": "横置实物可见深浅纤维交织成辫带，悬垂流苏较短，两端有较长的带与结束。",
+  "background": "史密森尼馆藏记录于 1840 年斐济采集。LACMA 展览将同批植物纤维裙放在不同年龄及社会身份的女装传统中。",
+  "caveat": "演示以成年模特呈现围裙结构。上衣和素色底裙用于衬托实物，纤维的具体分布和未存搭配待证。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://www.lacma.org/nah/node/39220"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_museum",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "横置实物可见深浅纤维交织成辫带，悬垂流苏较短，两端有较长的带与结束。 演示以成年模特呈现围裙结构。上衣和素色底裙用于衬托实物，纤维的具体分布和未存搭配待证。"
+  }
+}

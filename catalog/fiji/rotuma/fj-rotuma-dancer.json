@@ -1,0 +1,43 @@
+{
+  "id": "fj-rotuma-dancer",
+  "title": "罗图马女子舞衣的红布裙、绿叶覆裙与花环",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "罗图马",
+  "fijiPeriod": "独立后的斐济",
+  "date": 1998,
+  "yearRange": [
+    1970,
+    2026
+  ],
+  "when": "现代档案，拍摄确年待证",
+  "indexPlace": "斐济 · 罗图马 · 照片所涉岛屿",
+  "place": "罗图马 · 照片所涉岛屿",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代档案照片",
+  "material": "红色花布、朱蕉叶与植物花环",
+  "short": "舞者在红花纹 sulu 外加细长绿叶覆层，浅上衣外佩 tefui 花环。",
+  "background": "罗图马数字档案并以文字说明舞者的叶片与红 sulu 组合。",
+  "caveat": "档案网页未见拍摄年。条目按现代记录归档，叶片具体编结、上衣款式和配色依可见图像。",
+  "sources": [
+    [
+      "主要图证 · 当代档案照片",
+      "https://www.rotuma.net/os/pictalbum/WomenDancers.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "舞者在红花纹 sulu 外加细长绿叶覆层，浅上衣外佩 tefui 花环。 档案网页未见拍摄年。条目按现代记录归档，叶片具体编结、上衣款式和配色依可见图像。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "fj-lakeba-mele",
+  "title": "图布村女性上衣的双道波形镶边",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "劳群岛",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1911,
+  "yearRange": [
+    1909,
+    1914
+  ],
+  "when": "约 1909–1914 年",
+  "indexPlace": "斐济 · 劳群岛 · 莱克巴岛图布村，档案拍摄地",
+  "place": "劳群岛 · 莱克巴岛图布村，档案拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "深色衣料与浅色镶边",
+  "short": "原图右侧 Mele Takaivai 的深色上衣领缘有两道明显浅波线，宽短袖近出口也有呼应波线。",
+  "background": "剑桥相关田野档案保存在 Alexander Turnbull Library，可与同一图左侧衣服比较。",
+  "caveat": "原图黑白且以下衣遮挡，复原取上半身，配色与衣片连接细节为推定。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://natlib.govt.nz/records/22769173"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "原图右侧 Mele Takaivai 的深色上衣领缘有两道明显浅波线，宽短袖近出口也有呼应波线。 原图黑白且以下衣遮挡，复原取上半身，配色与衣片连接细节为推定。"
+  }
+}

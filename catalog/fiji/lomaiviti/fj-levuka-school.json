@@ -1,0 +1,44 @@
+{
+  "id": "fj-levuka-school",
+  "title": "莱武卡学校的浅色泡袖长裙与草帽",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "洛迈维蒂与莱武卡",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1900
+  ],
+  "when": "1900 年",
+  "indexPlace": "斐济 · 洛迈维蒂 · 莱武卡公立学校，照片拍摄地",
+  "place": "洛迈维蒂 · 莱武卡公立学校，照片拍摄地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "报刊档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "报刊档案照片",
+  "material": "浅色衣料与编草帽",
+  "short": "照片前排左起第三位学生身着肩袖略鼓的浅裙，裙摆较长，草帽取下置于身前。",
+  "background": "Auckland Weekly News 图像保存在奥克兰图书馆，用作莱武卡公立学校集体衣着记录。",
+  "caveat": "黑白照片中的淡调支持浅色判断，领形、袖口、鞋履和衣料细节为推定。",
+  "sources": [
+    [
+      "主要图证 · 报刊档案照片",
+      "https://kura.aucklandlibraries.govt.nz/digital/collection/photos/id/168093/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照片前排左起第三位学生身着肩袖略鼓的浅裙，裙摆较长，草帽取下置于身前。 黑白照片中的淡调支持浅色判断，领形、袖口、鞋履和衣料细节为推定。"
+  }
+}

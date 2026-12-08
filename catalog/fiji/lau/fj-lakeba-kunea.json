@@ -1,0 +1,43 @@
+{
+  "id": "fj-lakeba-kunea",
+  "title": "图布村女性的深色弧形胸肩片",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "劳群岛",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1911,
+  "yearRange": [
+    1909,
+    1914
+  ],
+  "when": "约 1909–1914 年",
+  "indexPlace": "斐济 · 劳群岛 · 莱克巴岛图布村，档案拍摄地",
+  "place": "劳群岛 · 莱克巴岛图布村，档案拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "明暗相衬的裁片与织物",
+  "short": "原图左侧 Kunea 的上衣有覆盖胸肩的深色曲面围片，片缘一条浅 U 形线。衣身浅并有抽褶，袖量较宽。",
+  "background": "Hocart 在莱克巴的两女档案照片可对照同地女性对领缘的不同处理。",
+  "caveat": "档案只显示上装。复原不设定裙摆，具体原色、肩片缝法与纤维未证。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://natlib.govt.nz/records/22769173"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_regional",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "原图左侧 Kunea 的上衣有覆盖胸肩的深色曲面围片，片缘一条浅 U 形线。衣身浅并有抽褶，袖量较宽。 档案只显示上装。复原不设定裙摆，具体原色、肩片缝法与纤维未证。"
+  }
+}

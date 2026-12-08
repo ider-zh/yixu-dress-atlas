@@ -1,0 +1,44 @@
+{
+  "id": "fj-levuka-elder",
+  "title": "莱武卡老年男子的宽树皮布腰带与围裙",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "洛迈维蒂与莱武卡",
+  "fijiPeriod": "英属殖民早期与契约劳工",
+  "date": 1875,
+  "yearRange": [
+    1875,
+    1876
+  ],
+  "when": "约 1875–1876 年",
+  "indexPlace": "斐济 · 洛迈维蒂 · 奥瓦劳岛莱武卡，档案拍摄地",
+  "place": "洛迈维蒂 · 奥瓦劳岛莱武卡，档案拍摄地",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "树皮布及围裹织物",
+  "short": "坐像中年长男子的腰间有一条宽阔的深调 masi，外形沿腰身折围，垂在较长的 isulu 外。",
+  "background": "剑桥考古与人类学博物馆记录该图拍到殖民初期的一种男子穿法。",
+  "caveat": "黑白照片无法确认腰布色值，照片中上身无袄，复原的浅上衣是衬托。站立褶叠、扎法为推定。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://collections.maa.cam.ac.uk/photographs/380603/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_museum",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "坐像中年长男子的腰间有一条宽阔的深调 masi，外形沿腰身折围，垂在较长的 isulu 外。 黑白照片无法确认腰布色值，照片中上身无袄，复原的浅上衣是衬托。站立褶叠、扎法为推定。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "fj-lautoka-solevu-man",
+  "title": "劳托卡 solevu 男式颈环与长条覆裙",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛西部与内陆",
+  "fijiPeriod": "英属殖民后期",
+  "date": 1939,
+  "yearRange": [
+    1939,
+    1939
+  ],
+  "when": "1939 年",
+  "indexPlace": "斐济 · 维提岛 · 劳托卡，庆典拍摄地",
+  "place": "维提岛 · 劳托卡，庆典拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "条状纤维、颈饰与围布",
+  "short": "照片左侧站立者穿条状腰衣，明暗相间的长条垂至近膝，肩颈饰较厚。",
+  "background": "同一张档案照片也记录有几何线条长裙的女子，提供一次交换仪式中的并置服饰实例。",
+  "caveat": "长条材料与黑白明暗对应的色彩不确定。主图以素色的内围布补全穿着。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://collections.maa.cam.ac.uk/photographs/409673/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_museum",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照片左侧站立者穿条状腰衣，明暗相间的长条垂至近膝，肩颈饰较厚。 长条材料与黑白明暗对应的色彩不确定。主图以素色的内围布补全穿着。"
+  }
+}

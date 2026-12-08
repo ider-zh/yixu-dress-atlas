@@ -1,0 +1,44 @@
+{
+  "id": "fj-nasinu-elder-market",
+  "title": "纳西努摊贩的红蓝圆环印花衣",
+  "country": "斐济",
+  "region": "大洋洲",
+  "fijiRegion": "维提岛东部与苏瓦",
+  "fijiPeriod": "独立后的斐济",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年",
+  "indexPlace": "斐济 · 维提岛东部 · 纳西努，报道地点",
+  "place": "维提岛东部 · 纳西努，报道地点",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻照片",
+  "material": "彩色印花织物",
+  "short": "照片中的年长女子穿圆领短袖衣，红蓝色区内有反复浅圆环，配眼镜及窄饰镯。",
+  "background": "《Fiji Times》报道 71 岁的摊贩在纳西努摆摊的生活。",
+  "caveat": "衣摆未入原照，复原保留上半身印纹和袖型。门襟及面料成分未明。",
+  "sources": [
+    [
+      "主要图证 · 新闻照片",
+      "https://www.fijitimes.com.fj/independent-at-71-apart-from-earning-money-watis-stall-helps-fight-boredom/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "fiji_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照片中的年长女子穿圆领短袖衣，红蓝色区内有反复浅圆环，配眼镜及窄饰镯。 衣摆未入原照，复原保留上半身印纹和袖型。门襟及面料成分未明。"
+  }
+}
