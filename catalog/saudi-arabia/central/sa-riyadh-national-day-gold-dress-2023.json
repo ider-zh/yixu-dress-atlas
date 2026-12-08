@@ -1,0 +1,43 @@
+{
+  "id": "sa-riyadh-national-day-gold-dress-2023",
+  "title": "利雅得国庆影像中的金黄纹裙与黑面覆",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "内志与中部",
+  "saudiPeriod": "石油繁荣以来",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年报道的国庆活动摄影",
+  "indexPlace": "沙特阿拉伯 · 利雅得 · 《Arab News》图片题注",
+  "place": "利雅得 · 《Arab News》图片题注",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "图像所见的金黄纹样织物与黑色薄织物",
+  "short": "右侧人物外罩深色的大幅头肩披布，下垂的半透黑衣层显出内着的金黄色长裙及连续深纹。眼部留窄开口，手腕处可见金黄色袖端。",
+  "background": "《Arab News》报道所附萨利赫·加奈姆的照片，记录了在利雅得国庆活动中穿传统服饰的民众。本条对应画面右侧人物，作为当代节庆重新穿用的实例。",
+  "caveat": "年份依据原报道所载刊发时间及国庆活动语境。织物纤维、具体后身形制及眼部边饰的加工工艺未详。",
+  "sources": [
+    [
+      "《Arab News》· 利雅得国庆活动照片，萨利赫·加奈姆摄",
+      "https://www.arabnews.com/saudi-arabia/charting-the-revival-of-najdi-fashion-and-a-return-to-saudi-arabias-roots-2381461"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "由匿名成年女性另作动作与场景，演示有羽状深纹的金色长裙、黑薄罩衣及眼部露出的黑色面覆。"
+  }
+}

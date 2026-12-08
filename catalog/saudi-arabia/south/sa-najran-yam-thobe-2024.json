@@ -1,0 +1,43 @@
+{
+  "id": "sa-najran-yam-thobe-2024",
+  "title": "纳季兰亚姆女子的尖袖长袍与羊毛头饰",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "阿西尔、吉赞与奈季兰",
+  "saudiPeriod": "石油繁荣以来",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年数字档案公布，实物制作年代未载",
+  "indexPlace": "沙特阿拉伯 · 纳季兰山谷 · 收藏方标注的族群服饰使用地",
+  "place": "纳季兰山谷 · 收藏方标注的族群服饰使用地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "收藏机构成衣图像"
+  ],
+  "evidence": true,
+  "evidenceType": "收藏机构成衣图像",
+  "material": "长袍织物、手编皮带、羊毛头饰",
+  "short": "深色长袍的腰部相对合体，下部宽展开，长袖呈三角形。前胸有细赭黄、蓝色饰线，腰间编带的系端可见，深色羊毛头饰顶部有小饰件。",
+  "background": "曼苏贾特基金会描述亚姆人的衣袖、编皮腰带以及羊毛头饰，指出纳季兰河谷中同一族群的穿搭也存在变化。",
+  "caveat": "仅展示收藏方此件；编年对应图像公布年份。头饰顶部饰件和胸前次级蓝色饰线略作简化，袖内结构及鞋履为演示。纤维、染料和条纹工艺以资料所载为限。",
+  "sources": [
+    [
+      "曼苏贾特基金会 · 亚姆 thobe 藏品正面图",
+      "https://www.mansoojat.org/saudi-tribes/yam-thobe/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_central",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名女性演示深色长袍的尖形长袖、收腰宽裙、细色饰线及羊毛头饰。"
+  }
+}

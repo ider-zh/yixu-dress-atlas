@@ -1,0 +1,48 @@
+{
+  "id": "sa-tihama-child-jacket-1945",
+  "title": "提哈马合影中年少者的斜领短外衣",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "阿西尔、吉赞与奈季兰",
+  "saudiPeriod": "王国建立与社会转型",
+  "date": 1945,
+  "yearRange": [
+    1945,
+    1945
+  ],
+  "when": "1945 年 6 月",
+  "indexPlace": "沙特阿拉伯 · 今沙特境内提哈马南段 · 档案行程地区，画面拍摄村镇未定",
+  "place": "今沙特境内提哈马南段 · 档案行程地区，画面拍摄村镇未定",
+  "group": [
+    "儿童",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片可辨织物，纤维未定",
+  "short": "画面靠左、位于两位身材较高者之间的年少者戴一条很细的浅色额带。外衣领部合拢处略偏，前襟下段分开，露出深色腰层。",
+  "background": "牛津大学皮特里弗斯博物馆将编号 2004.130.31713.1 的照片用作威尔弗雷德·塞西杰 1945 年 6 月提哈马沿海行程的档案图。拍摄行程经过赛比耶、舒盖格和吉赞等地。",
+  "caveat": "年少类别为可见外观判断，精确年龄和性别未载。主图仅演示上身，以原照黑白明暗为参照。原照下缘有遮挡，衣摆长度、后身、下装工艺及确切色彩待证。",
+  "sources": [
+    [
+      "牛津大学皮特里弗斯博物馆 · 提哈马 1945 年行程及档案摄影",
+      "https://web.prm.ox.ac.uk/thesiger/index.php/thesigers-journeys/4-thesigers-journeys-in-arabia-tihamah-saudi-arabia-1945.html"
+    ],
+    [
+      "皮特里弗斯博物馆 · 照片 2004.130.31713.1",
+      "https://web.prm.ox.ac.uk/thesiger/images/stories/2004_130_31713_1-O.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_central",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "黑白上身像据合影中靠左的年少者呈现细额带、略偏领口及分开的下襟。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "sa-al-kharj-irrigator-belted-robe-1947",
+  "title": "内志农工束绳与浅色工作袍",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "内志与中部",
+  "saudiPeriod": "王国建立与社会转型",
+  "date": 1947,
+  "yearRange": [
+    1947,
+    1947
+  ],
+  "when": "1947 年",
+  "indexPlace": "沙特阿拉伯 · 内志地区 · 照片档案地名",
+  "place": "内志地区 · 照片档案地名",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白图像所见的衣袍织物、腰绳和包头巾",
+  "short": "最靠近镜头的右侧农工着浅色长袍，腰部细绳收束，形成上下纵向褶。浅布贴住头部并向颈后下垂；长袖在抬手处可见较充裕的宽度。",
+  "background": "馆方编号 ULPA SONJ_58864 记载内志农工手工清理灌溉沟，以劳动场面补充正式场合礼袍之外的穿着。",
+  "caveat": "复原以右侧人物为衣着依据，姿势、鞋履、纤维和背面为推定；保留灰阶，不由画面推断具体颜色。",
+  "sources": [
+    [
+      "路易斯维尔大学摄影档案 · 内志灌溉沟农工，ULPA SONJ_58864",
+      "https://digital.library.louisville.edu/concern/images/ulpa_sonj_58864?locale=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名男子在新环境演示腰以细绳收束的浅色直身长袍和浅色垂颈包头巾。"
+  }
+}

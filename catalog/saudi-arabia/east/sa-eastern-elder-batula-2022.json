@@ -1,0 +1,44 @@
+{
+  "id": "sa-eastern-elder-batula-2022",
+  "title": "东部省长者的靛色巴图拉面罩",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "哈萨绿洲与海湾东部",
+  "saudiPeriod": "石油繁荣以来",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年刊载，源照拍摄年未详",
+  "indexPlace": "沙特阿拉伯 · 东部省 · 服饰指南的归类地区；具体摄地未详",
+  "place": "东部省 · 服饰指南的归类地区；具体摄地未详",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "服饰研究图版"
+  ],
+  "evidence": true,
+  "evidenceType": "服饰研究图版",
+  "material": "染靛厚布、内衬与金色钱形饰片",
+  "short": "深色面罩留出双眼，窄立片沿鼻梁分隔两开口。额前一排相叠的金币形饰片，黑褐色布在光下呈深靛纹理。",
+  "background": "沙特时尚委员会指南将巴图拉（batula）列作东部一些年长女子使用的面罩，说明厚布染靛并加内衬，额部可饰被称为 riyal 的钱形饰片。",
+  "caveat": "图版与说明支持面罩结构及使用群体。入库标为刊载年。围巾、外衣、露出面罩的衣领及背部系结方法为配搭推定。",
+  "sources": [
+    [
+      "沙特时尚委员会 · 东部省年长女子面罩图版，第 33 页",
+      "https://www.saudibureau.org/files/SAUDI-TRADITIONAL-FASHION.pdf#page=33"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保持覆面双眼开口、鼻梁竖片与连续浅金色钱片，另作匿名年长模特。"
+  }
+}

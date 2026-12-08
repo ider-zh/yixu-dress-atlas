@@ -1,0 +1,43 @@
+{
+  "id": "sa-asir-floral-print-thobe-2024",
+  "title": "阿西尔玫红印花长袍与蓝色腰前横幅",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "阿西尔、吉赞与奈季兰",
+  "saudiPeriod": "石油繁荣以来",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年数字档案公布，实物制作年代未载",
+  "indexPlace": "沙特阿拉伯 · 阿西尔 · 收藏方标注的服饰地区",
+  "place": "阿西尔 · 收藏方标注的服饰地区",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "收藏机构成衣图像"
+  ],
+  "evidence": true,
+  "evidenceType": "收藏机构成衣图像",
+  "material": "印花布与亮色织物饰条；纤维未载",
+  "short": "长袍呈玫红色，有零散蓝绿花纹。两道细浅色线由领附近延伸至腰，腰前有醒目的蓝色横幅；长袖收边比衣身浅。",
+  "background": "曼苏贾特基金会以一件阿西尔印花 thobe 的正面藏品照记录这类长袍。基金会同时介绍该地劳动穿搭可在长袍下另叠围裹布，本条所绘只以图中可见的长袍外层为核心。",
+  "caveat": "编年以藏品数字档案发布日期为据。该件具体穿着场合、确切制作年代和原内搭未载，复原的素色头巾和鞋为演示，拼接和浅色竖饰简化。",
+  "sources": [
+    [
+      "曼苏贾特基金会 · 阿西尔印花长袍藏品图",
+      "https://www.mansoojat.org/articles/asir-floral-printed-thobe/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_central",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "成年匿名女性演示玫红蓝绿印花布、细浅色竖饰及腰前蓝横幅。"
+  }
+}

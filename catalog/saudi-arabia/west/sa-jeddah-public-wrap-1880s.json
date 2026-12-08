@@ -1,0 +1,47 @@
+{
+  "id": "sa-jeddah-public-wrap-1880s",
+  "title": "吉达外出装的条纹披布与浅色头面巾",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "汉志与红海沿岸",
+  "saudiPeriod": "十九世纪与地方政权更迭",
+  "date": 1884,
+  "yearRange": [
+    1880,
+    1888
+  ],
+  "when": "19 世纪 80 年代，1888 年刊印",
+  "indexPlace": "沙特阿拉伯 · 吉达 · 图集题注所指地点",
+  "place": "吉达 · 图集题注所指地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "深浅间条织物与浅色头面巾",
+  "short": "左侧站立者把白条纹深色披布裹过肩身，披布在腰际与下部形成斜褶。浅色头面巾露眼，额前另见一条饰带。",
+  "background": "大英图书馆原件 1781.b.6/60 为讨论室内和街上着装的摆拍，第 25 版面将两类衣式放在同一画面。此处取站立的外出装。",
+  "caveat": "1888 年是图集刊印年。摄影者归属在档案与后续研究间有异；原色、包裹固定方式及披布内的衣物均未确认。",
+  "sources": [
+    [
+      "大英图书馆／卡塔尔数字图书馆 · 吉达室内与外出服照片",
+      "https://www.qdl.qa/en/archive/81055/vdc_100023619120.0x000009"
+    ],
+    [
+      "卡塔尔国家图书馆 · 《麦加图集》麦加和吉达肖像版面",
+      "https://ediscovery.qnl.qa/islandora/object/QNL%3A00010556"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "采用匿名模特表现浅头面巾、横向额饰以及深色条纹披布的裹覆关系。"
+  }
+}

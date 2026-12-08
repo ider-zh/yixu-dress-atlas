@@ -1,0 +1,44 @@
+{
+  "id": "sa-qatif-elder-green-overdress-2024",
+  "title": "卡提夫长者的黄绿薄罩衣与红黑条纹下装",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "哈萨绿洲与海湾东部",
+  "saudiPeriod": "石油繁荣以来",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 10 月刊载",
+  "indexPlace": "沙特阿拉伯 · 东部省 · 卡提夫，照片人物所属地；具体摄地未详",
+  "place": "东部省 · 卡提夫，照片人物所属地；具体摄地未详",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "访问纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "访问纪实照片",
+  "material": "有光泽的黄绿色薄织物、黑色披巾、印花袖层及条纹下装",
+  "short": "照片中黑披巾自头部落向肩胸，里面有带金色反光的黄绿薄层，袖端露出深底小花纹。下段可见红地细黑横纹，颈前与手腕饰小件金饰。",
+  "background": "2024 年《阿拉伯新闻》访问当时 72 岁的卡提夫居民法蒂玛·阿卜杜拉·马利克，记录她公开演示当地服饰与生活技艺。她提到家里世代相传的一件哈希米罩衣。",
+  "caveat": "此条按报道刊年记录照片所见搭配。报道称她收藏世传衣，但未确认照片中正是该件。原照为坐姿；复原里的站立垂坠、材料成分、背面和下装固定方式属推定。",
+  "sources": [
+    [
+      "《阿拉伯新闻》· 卡提夫长者访谈与服饰照片",
+      "https://www.arabnews.pk/saudi-arabia/tech-savvy-qatif-grandmother-keeps-saudi-traditions-alive-for-the-social-media-generation-2575573"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "由匿名长者复现黑头披、黄绿有光薄罩、深色花纹袖与红黑条纹下装，换用站姿。"
+  }
+}

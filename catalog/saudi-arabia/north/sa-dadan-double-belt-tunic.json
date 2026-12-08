@@ -1,0 +1,47 @@
+{
+  "id": "sa-dadan-double-belt-tunic",
+  "title": "达丹砂岩像的双带束腰短衣",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "北部与西北绿洲",
+  "saudiPeriod": "古代绿洲、商路与区域诸国",
+  "date": -301,
+  "yearRange": [
+    -400,
+    -201
+  ],
+  "when": "约公元前 4–3 世纪",
+  "indexPlace": "沙特阿拉伯 · 欧拉省达丹遗址·出土地",
+  "place": "欧拉省达丹遗址·出土地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古雕像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕像",
+  "material": "花白色砂岩表面与衣部灰泥，原衣织物不明",
+  "short": "砂岩人像腰下保留直落至膝上附近的浅色短衣轮廓。腰部两道带子在侧面收结，一端露出。",
+  "background": "欧拉皇家委员会登记的雕像 RCU.2022.275 来自达丹遗址。馆方指出人物可能为利赫扬统治者，也可能是向神庙献像的人。",
+  "caveat": "复原采用委员会目录的断代；卢浮宫登记范围更宽。石像残损，模特头部、上身素衣、背景建筑、原衣纤维和颜色均为演示。",
+  "sources": [
+    [
+      "欧拉皇家委员会 · RCU.2022.275 文字与图版",
+      "https://www.rcu.gov.sa/getContentAsset/bb8af3cf-1d0d-460e-87aa-7a3ab28307a5/c251bdf4-01ab-406a-bb85-93e966a2691d/AlUla-Collections-100-objects.pdf?language=en#page=79"
+    ],
+    [
+      "卢浮宫 · 达丹出土砂岩雕像",
+      "https://collections.louvre.fr/ark:/53355/cl010495321"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以匿名模特演示腰下浅色直筒短衣、侧结双腰带和素色配搭。"
+  }
+}

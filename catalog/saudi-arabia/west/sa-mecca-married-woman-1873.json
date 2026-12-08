@@ -1,0 +1,47 @@
+{
+  "id": "sa-mecca-married-woman-1873",
+  "title": "奥斯曼服饰摄影中的麦加浅纱披覆",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "汉志与红海沿岸",
+  "saudiPeriod": "十九世纪与地方政权更迭",
+  "date": 1873,
+  "yearRange": [
+    1873,
+    1873
+  ],
+  "when": "1873 年",
+  "indexPlace": "沙特阿拉伯 · 麦加 · 服饰图版题注所指式样；棚拍地点与该服饰出处须区分",
+  "place": "麦加 · 服饰图版题注所指式样；棚拍地点与该服饰出处须区分",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服饰图版"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服饰图版",
+  "material": "轻薄透纱与深色长衣",
+  "short": "左侧编号 2 的模特穿深色长衣，细窄饰带横过额头，浅色长纱从头顶盖过单侧肩臂，外缘接近地面。",
+  "background": "帕斯卡尔·塞巴摄影的奥斯曼服饰图版刊于 1873 年。美国国会图书馆将编号 2 释为麦加已婚穆斯林女子，同版的也门和的黎波里装束另有编号。",
+  "caveat": "证据为摆拍，未证实服装在麦加制作或模特来自麦加。配色保留原图层次，面纱的固定方式和织物细目未详。",
+  "sources": [
+    [
+      "美国国会图书馆 · 1873 年汉志、也门与的黎波里服饰摄影",
+      "https://www.loc.gov/item/2004667902/"
+    ],
+    [
+      "维基共享资源 · 美国国会图书馆馆藏原件扫描图",
+      "https://commons.wikimedia.org/wiki/File:Studio_portrait_of_models_wearing_traditional_clothing_from_the_provinces_of_Hedjaz_(Hejaz),_Yemen_and_Tripoli,_Ottoman_Empire_LCCN2004667902.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "由匿名穿着者演示飘垂浅纱、窄额饰与深色内袍之间的构造关系。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "sa-dhariyah-abbasid-beads",
+  "title": "卡西姆达里耶出土珠饰的细珠与间距",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "内志与中部",
+  "saudiPeriod": "早期伊斯兰与中世纪朝觐网络",
+  "date": 850,
+  "yearRange": [
+    750,
+    950
+  ],
+  "when": "阿拔斯时期前段，约 8 世纪中叶至 10 世纪中叶",
+  "indexPlace": "沙特阿拉伯 · 卡西姆地区达里耶（Dhariyah）遗址·出土地",
+  "place": "卡西姆地区达里耶（Dhariyah）遗址·出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰物",
+  "material": "宝石与细小串饰组件",
+  "short": "公布的出土物照片可见细小的红棕、深褐及浅色珠材，有的形状略呈管状，分布在细长的排列上。",
+  "background": "沙特文物主管部门在达里耶遗址发现一批金饰及宝石饰件。该处在阿拔斯时期位于巴士拉至麦加的朝觐与商贸路线上。",
+  "caveat": "目录采用报道所称阿拔斯时期前段作约略索引。照片所示摆放用于观察珠材，复原串长、配衣和佩戴者性别均为演示。",
+  "sources": [
+    [
+      "美国考古学会《Archaeology》· 沙特文物主管部门提供的出土饰物图",
+      "https://archaeology.org/issues/november-december-2026/digs-discoveries/fit-for-a-caliph/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以近景真人佩戴演示一条细珠串，保留不规则间距和红褐色系，不推断原组装方案。"
+  }
+}

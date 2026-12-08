@@ -1,0 +1,47 @@
+{
+  "id": "sa-mecca-bridal-headwear-1880s",
+  "title": "麦加婚礼服中的框形头饰与钱币胸饰",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "汉志与红海沿岸",
+  "saudiPeriod": "十九世纪与地方政权更迭",
+  "date": 1887,
+  "yearRange": [
+    1887,
+    1888
+  ],
+  "when": "1887–1888 年",
+  "indexPlace": "沙特阿拉伯 · 麦加 · 档案肖像所示服饰之地",
+  "place": "麦加 · 档案肖像所示服饰之地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物、绣线与成列的钱币形金属饰片",
+  "short": "头饰先以横带托起额上，再向脸侧垂下带饰。胸前宽阔覆饰包含多层钱币形饰片、织带和成列垂饰。",
+  "background": "卡塔尔数字图书馆将照片归于麦加医生、摄影者阿卜杜勒-加法尔，定为 1887–1888 年，原件为大英图书馆藏 1781.b.6/59。",
+  "caveat": "图像的色阶来自原黑白印相。复原画面聚焦上身，材料、内层及部分小件装饰的细节仍有推定。",
+  "sources": [
+    [
+      "大英图书馆／卡塔尔数字图书馆 · 麦加女子婚礼服肖像",
+      "https://www.qdl.qa/en/archive/81055/vdc_100023619120.0x00000a"
+    ],
+    [
+      "卡塔尔国家图书馆 · 《麦加图集》麦加和吉达肖像版面",
+      "https://ediscovery.qnl.qa/islandora/object/QNL%3A00010556"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "由匿名模特呈现横向框形头饰、垂至脸侧的浅饰带和排布密集的钱币胸饰。"
+  }
+}

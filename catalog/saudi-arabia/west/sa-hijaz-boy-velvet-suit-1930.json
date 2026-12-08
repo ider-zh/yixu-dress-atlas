@@ -1,0 +1,44 @@
+{
+  "id": "sa-hijaz-boy-velvet-suit-1930",
+  "title": "汉志男童的深蓝丝绒绣花套装",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "汉志与红海沿岸",
+  "saudiPeriod": "统一进程与王国建立前夕",
+  "date": 1930,
+  "yearRange": [
+    1925,
+    1935
+  ],
+  "when": "约 1930 年",
+  "indexPlace": "沙特阿拉伯 · 汉志 · 基金会著录的服饰所属地区，城镇未详",
+  "place": "汉志 · 基金会著录的服饰所属地区，城镇未详",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "material": "蓝色丝绒、金色绣线",
+  "short": "及膝上衣与宽腿短裤均用深蓝丝绒，密集金色花叶纹集中在上衣胸前，两侧边缘、袖口和裤脚也有金色饰带。",
+  "background": "曼苏贾特基金会把该实物断为约 1930 年，说明这种式样供幼年男童穿用。它记录的是成对保存的套装。",
+  "caveat": "复原以藏品正面为据。背部结构、系合方式、绣线材料成分及鞋履未由馆方图像确认。",
+  "sources": [
+    [
+      "曼苏贾特基金会 · 汉志男童二件式绣花丝绒衣",
+      "https://www.mansoojat.org/articles/hijaz-boys-two-piece-embroidered-velvet-suit/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "由匿名男童演示，保留胸前花叶纹、短裤的细碎花纹和贴边金色绣带。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "sa-jeddah-bread-seller-1776",
+  "title": "吉达面饼摊贩图中的外罩与窄面纱",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "汉志与红海沿岸",
+  "saudiPeriod": "第一沙特国与区域政权",
+  "date": 1776,
+  "yearRange": [
+    1776,
+    1776
+  ],
+  "when": "1776 年刊图",
+  "indexPlace": "沙特阿拉伯 · 吉达·版画题注所示人物地点",
+  "place": "吉达·版画题注所示人物地点",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史铜版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史铜版画",
+  "material": "版画表现的外层头披和独立面纱，纤维不明",
+  "short": "画上头顶与两侧有深调外罩，另有浅调窄幅面纱横过眼下并向下遮覆。",
+  "background": "尼布尔旅行记 1776 年法语版第一卷图版 LVII 题为《吉达卖面饼的女子》，图上署绘稿人为鲍伦费因。主题为港城日常劳动。",
+  "caveat": "年份是版本的刊年。复原只据图呈现头披和眼下窄面纱，改用站姿和深浅近似布料，内层衣物另作。",
+  "sources": [
+    [
+      "威康收藏 · 尼布尔《阿拉伯等地旅行记》版本资料",
+      "https://wellcomecollection.org/works/yuchjs5f"
+    ],
+    [
+      "铜版画存世印本 · 1776 年图版 LVII 全图",
+      "https://madderandochre.com/print/a-bread-seller-of-jeddah-antique-niebuhr-costume-print-1776"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以真人演示肩侧深调头覆和眼下浅色面纱，衣身为示意。"
+  }
+}

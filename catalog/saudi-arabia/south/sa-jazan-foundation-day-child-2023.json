@@ -1,0 +1,43 @@
+{
+  "id": "sa-jazan-foundation-day-child-2023",
+  "title": "吉赞建国日儿童的细花纹立领上装",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "阿西尔、吉赞与奈季兰",
+  "saudiPeriod": "石油繁荣以来",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 2 月建国日活动",
+  "indexPlace": "沙特阿拉伯 · 吉赞市南海滨长廊 · 报道所列活动地",
+  "place": "吉赞市南海滨长廊 · 报道所列活动地",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻纪实照片",
+  "material": "深色细花纹织物、浅头布，纤维未定",
+  "short": "画面中央儿童的深色上装有密集细碎花纹，前襟两侧各有窄深边和圆点装饰。两道细浅线沿立领居中排布，头部围了浅布，额前和两侧留有折叠端。",
+  "background": "《萨卜克》于 2023 年 2 月 23 日报道吉赞儿童身穿传统衣装参加建国日活动。本条以报道主图的中央儿童上装为据。",
+  "caveat": "本条日期为活动日期，画面记录特定一次节庆穿着。衣长、下装、全套衣装制作来源和纤维未详，匿名儿童以半身展示。",
+  "sources": [
+    [
+      "《萨卜克》 · 2023 年吉赞建国日儿童纪实",
+      "https://sabq.org/article/vL3oWEU"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_central",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名儿童半身着深色细花纹上装、点饰深边和浅色折叠头布。"
+  }
+}

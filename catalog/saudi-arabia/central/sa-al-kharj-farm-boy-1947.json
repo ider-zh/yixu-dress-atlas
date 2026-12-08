@@ -1,0 +1,44 @@
+{
+  "id": "sa-al-kharj-farm-boy-1947",
+  "title": "哈季实验农场男童的短筒花帽与长袍",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "内志与中部",
+  "saudiPeriod": "王国建立与社会转型",
+  "date": 1947,
+  "yearRange": [
+    1947,
+    1947
+  ],
+  "when": "1947 年 8 月",
+  "indexPlace": "沙特阿拉伯 · 哈季实验农场（Al Kharj）· 路易斯维尔大学档案摄地",
+  "place": "哈季实验农场（Al Kharj）· 路易斯维尔大学档案摄地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白图像所见的织物长袍与植物纹样短筒便帽",
+  "short": "男童着一件直垂的宽松长袍，袖口接近手腕，头顶戴有规则图案的短筒帽。帽顶平缓，围帽纹理在画面中对比明显。",
+  "background": "摄影师哈罗德·科尔西尼为当时的农场及人物留下多张照片。馆方将编号 ULPA SONJ_58897 的照片人物注明为实验农场农民之子。",
+  "caveat": "复原保留原照的灰阶。帽面织绣精细结构、衣袍下层、鞋履和纤维未由原照证实。",
+  "sources": [
+    [
+      "路易斯维尔大学摄影档案 · 哈季农民之子，ULPA SONJ_58897",
+      "https://digital.library.louisville.edu/concern/images/ulpa_sonj_58897?locale=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名男童在新场景展示灰阶直身长袍、略有垂褶的袖与有纹样的短筒帽。"
+  }
+}

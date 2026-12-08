@@ -1,0 +1,47 @@
+{
+  "id": "sa-thaj-camp-outer-robe-1911",
+  "title": "塔季营地中的男子深色开襟罩袍",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "哈萨绿洲与海湾东部",
+  "saudiPeriod": "统一进程与王国建立前夕",
+  "date": 1911,
+  "yearRange": [
+    1911,
+    1911
+  ],
+  "when": "1911 年 3 月 11 日",
+  "indexPlace": "沙特阿拉伯 · 东部省 · 塔季附近，档案摄地",
+  "place": "东部省 · 塔季附近，档案摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "原照见深浅织物层次，纤维未详",
+  "short": "合影左起第二位站立者穿深色开襟外披，前襟边缘有浅色狭长衣带，露出更浅的长衣，头巾垂至双肩，由暗色头箍固定。",
+  "background": "威廉·莎士比亚（William Shakespear）在塔季水井附近拍摄阿卜杜勒阿齐兹·伊本·沙特与近亲。档案题注将本条取衣对象识别为萨阿德·本·阿卜杜勒拉赫曼。它记录这一场合的外袍层次与头巾，未说明衣物制作地。",
+  "caveat": "照片为黑白，颜色只按灰阶处理。原图下段受坐姿人物遮挡，罩袍衣长、鞋与配色深浅为演示。复原另取匿名男子，移除原来的随身物与人物。",
+  "sources": [
+    [
+      "英国皇家地理学会影像 · 1911 年塔季合影",
+      "https://www.gettyimages.dk/detail/news-photo/abd-al-aziz-ibn-saud-with-brothers-and-sons-near-thaj-saudi-news-photo/980062408"
+    ],
+    [
+      "Mohammed Almana《Arabia Unified》· 同一档案照片图版",
+      "https://mohamedalmana.me/files/Arabia_Unified_Book_en.pdf#page=95"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名成人穿暗罩袍、狭浅边、浅下层长袍、浅披巾和黑头箍，改变姿态与场景。"
+  }
+}

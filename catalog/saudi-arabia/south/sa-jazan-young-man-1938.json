@@ -1,0 +1,47 @@
+{
+  "id": "sa-jazan-young-man-1938",
+  "title": "吉赞青年男子的浅上衣与横纹围裙",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "阿西尔、吉赞与奈季兰",
+  "saudiPeriod": "王国建立与社会转型",
+  "date": 1938,
+  "yearRange": [
+    1938,
+    1939
+  ],
+  "when": "1938–1939 年",
+  "indexPlace": "沙特阿拉伯 · 吉赞 · 档案所识别的人物来源，精确摄影地点未定",
+  "place": "吉赞 · 档案所识别的人物来源，精确摄影地点未定",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片可辨织物，纤维未定",
+  "short": "正中央青年男子着浅色长袖上衣和脚踝附近收边的围裹下装，围裹布下端数道横纹清晰，另有织物搭在单侧肩头。",
+  "background": "艾伦·维利尔斯拍摄的国家海事博物馆藏摄影 PM5363-25，档案题注将该青年发式及衣着与沙特阿拉伯阿西尔提哈马沿海地带相联系。两人同框，本条取画面中央站立的年轻男子。",
+  "caveat": "按原照片用黑白色阶，面料色彩、纤维、背部及固定方式未详。腰部饰配简化，人物、背景与姿态重新设计。",
+  "sources": [
+    [
+      "英国国家海事博物馆图像档案 · PM5363-25",
+      "https://prints.rmg.co.uk/products/portrait-of-a-young-jizani-man-pm5363-25"
+    ],
+    [
+      "国家海事博物馆授权图像档案 · 摄影年代",
+      "https://www.bridgemanimages.com/en/villiers/portrait-of-a-young-jizani-man-1938-39-photo/photograph/asset/7341493"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_central",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "按黑白照片表现浅长袖、单肩织物和围裹下装近底部横纹，另作匿名人物。"
+  }
+}

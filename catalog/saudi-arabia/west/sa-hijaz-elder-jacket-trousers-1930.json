@@ -1,0 +1,44 @@
+{
+  "id": "sa-hijaz-elder-jacket-trousers-1930",
+  "title": "汉志长者头巾与裁缝式短外套",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "汉志与红海沿岸",
+  "saudiPeriod": "统一进程与王国建立前夕",
+  "date": 1930,
+  "yearRange": [
+    1928,
+    1932
+  ],
+  "when": "约 1930 年",
+  "indexPlace": "沙特阿拉伯 · 汉志 · 档案题注所列地区，具体地点未载",
+  "place": "汉志 · 档案题注所列地区，具体地点未载",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "照片可辨浅深织物、剪裁外套与皮革鞋",
+  "short": "照片中居中坐者的浅色头巾垂过双肩，额部以多道深浅交错的窄带固定。他穿深色翻领短外套、长裤和系带鞋。",
+  "background": "Press Illustrating Service 的照片由 Getty/FPG 档案收录，图注辨识坐者为长者，地点为汉志，年代约 1930 年。同画面人物的袍装与长者的短外套长裤形成对照。",
+  "caveat": "服饰复原取中间老年男子一人。黑白原照下配色仅据明暗，织物材质、坐姿遮挡处和衣下层为推定。",
+  "sources": [
+    [
+      "Getty／FPG Archive Photos · 约 1930 年汉志长者与家庭成员",
+      "https://www.gettyimages.dk/detail/news-photo/an-elderly-man-and-his-household-in-the-kingdom-of-hejaz-news-photo/2194886932?slot=3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名长者换姿势，演示双肩垂挂的有纹头巾、翻领短外套、长裤与系带鞋。"
+  }
+}

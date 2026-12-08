@@ -1,0 +1,43 @@
+{
+  "id": "sa-najran-red-shirt-wrap-2023",
+  "title": "纳季兰男子的红短袖与蓝白横带围裹下装",
+  "country": "沙特阿拉伯",
+  "region": "亚洲",
+  "saudiRegion": "阿西尔、吉赞与奈季兰",
+  "saudiPeriod": "石油繁荣以来",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 2 月影像",
+  "indexPlace": "沙特阿拉伯 · 纳季兰 · 照片标注地区",
+  "place": "纳季兰 · 照片标注地区",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片可辨织物和植物；纤维未定",
+  "short": "红色短袖上衣叠入深蓝围裹下装，围裹布近下缘有两条浅色横带，最底可见较窄的多色边，头上有绿色叶环。",
+  "background": "2023 年上传至 Wikimedia Commons 的摄影题注标为纳季兰传统穿着。图录记录的是具体摄影中的衣装，定年依据该文件所列拍摄时间。",
+  "caveat": "原照从远处拍摄，细纹、扣件和系合无法确认。复原只在匿名模特上还原从照片可辨的颜色、轮廓和层次，省略腰间配件。",
+  "sources": [
+    [
+      "Wikimedia Commons · 纳季兰传统服饰摄影",
+      "https://commons.wikimedia.org/wiki/File:Southern_of_Saudi_Arabia_culture.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sa_central",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名成人穿红短袖、深蓝围裹下装与绿色叶环，突出下装近底部横带。"
+  }
+}
