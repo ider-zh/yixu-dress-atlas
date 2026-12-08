@@ -1,0 +1,43 @@
+{
+  "id": "ar-cordoba-ilasa-worker-1965",
+  "title": "科尔多瓦 ILASA 工厂女工的粗格纹外搭",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "中部",
+  "argentinaPeriod": "大众消费与社会变迁",
+  "date": 1964,
+  "yearRange": [
+    1964,
+    1965
+  ],
+  "when": "约 1964–1965 年，1965 年刊出",
+  "indexPlace": "阿根廷 · 科尔多瓦省 · ILASA 工厂，档案摄地",
+  "place": "科尔多瓦省 · ILASA 工厂，档案摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "企业档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "企业档案照片",
+  "material": "照片可见格纹织料与深色长袖衣，纤维未记",
+  "short": "工位照片里，格纹外搭肩部与大臂相接处有浅色边缘，下叠深色长袖。格纹由几条宽深带和浅色经纬线构成。",
+  "background": "照片刊于汽车制造企业 IKA 的十周年出版物。它由研究科尔多瓦工业劳动史的罗多尔福·劳费尔转录，显示 1960 年代女工的工作环境。",
+  "caveat": "档案为黑白近景，只能判别局部衣层与格纹，外搭开襟、下半身、具体织物及是否统一发放均未记。",
+  "sources": [
+    [
+      "科尔多瓦国立大学历史学期刊 · ILASA 女工，图 2",
+      "https://condor-atlanta.org/wp-content/uploads/2024/02/42-Clase-y-genero-en-la-Cordoba-combativa.pdf#page=7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_andes",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "据图 2 的格纹肩部外搭、浅包边和深长袖制作独立灰阶工作服照片，人物、机台与下层衣摆另作。"
+  }
+}

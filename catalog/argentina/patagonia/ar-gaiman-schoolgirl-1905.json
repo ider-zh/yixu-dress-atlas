@@ -1,0 +1,44 @@
+{
+  "id": "ar-gaiman-schoolgirl-1905",
+  "title": "盖曼学校女孩的浅色短袖罩裙",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "巴塔哥尼亚与火地岛",
+  "argentinaPeriod": "外贸、移民与城市扩张",
+  "date": 1905,
+  "yearRange": [
+    1905,
+    1905
+  ],
+  "when": "1905 年",
+  "indexPlace": "阿根廷 · 丘布特省 · 盖曼国立学校，照片题注明示地点",
+  "place": "丘布特省 · 盖曼国立学校，照片题注明示地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "照片仅能辨认深浅与衣物结构，纤维未详",
+  "short": "前排略偏右侧的女孩穿一件浅色及膝罩裙，圆领、短突袖，下面露出较深的内袖和袜。衣腰宽松，裙身自然垂落。",
+  "background": "亨利·鲍曼拍摄的盖曼国立学校班级照由丘布特当地刊物刊出。画面中孩子穿衣各异，可用作单个学生衣装的图像例证。",
+  "caveat": "据前排中央小男孩右侧浅衣女孩演示；因原片色彩与纤维不明，保持黑白色阶。手持物、鞋型、背面和钮扣未见详细记录。",
+  "sources": [
+    [
+      "《丘布特之声》· 亨利·鲍曼所摄 1905 年盖曼学校合影",
+      "https://lavozdechubut.com/imagenes-de-la-educacion-en-chubut-a-comienzos-del-siglo-pasado-1-parte/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_river",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "独立黑白人物摄影，显示浅圆领罩裙、肘部下方较深的内袖、深袜及简素鞋。"
+  }
+}

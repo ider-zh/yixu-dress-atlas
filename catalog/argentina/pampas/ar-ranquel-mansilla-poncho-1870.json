@@ -1,0 +1,51 @@
+{
+  "id": "ar-ranquel-mansilla-poncho-1870",
+  "title": "兰克尔赠礼的三带深蓝羊毛斗篷",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "潘帕斯平原",
+  "argentinaPeriod": "国家组建与地方并存",
+  "date": 1867,
+  "yearRange": [
+    1865,
+    1870
+  ],
+  "when": "约 1870 年有交赠记录",
+  "indexPlace": "阿根廷 · 拉潘帕省 · 莱乌武科附近，赠礼及文化关联地区；原织造地点未详",
+  "place": "拉潘帕省 · 莱乌武科附近，赠礼及文化关联地区；原织造地点未详",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "羊毛；中央与两侧纹带",
+  "short": "一幅深蓝色织面以三列纹带组织。中央一带为红、原白、棕色的几何纹。两侧见蓝与粉、绿与黄的窄带和小十字纹，头部织口外围另缝黑色带。",
+  "background": "阿根廷国家历史博物馆藏 MHNA4545。卢西奥·维克托里奥·曼西利亚在 1870 年游访兰克尔社群后描述这件赠礼；1909 年信中称其为首领马里亚诺·罗萨斯的妻子所织，并注明自己为防散脱添补了部分边饰。",
+  "caveat": "以布宜诺斯艾利斯 PROA 展柜组图左件为轮廓依据，以博物馆文字核对颜色和纹样。真人内层及各纹样比例为解释性重建。",
+  "sources": [
+    [
+      "阿根廷国家历史博物馆 · MHNA4545 实物与捐赠信",
+      "https://patrimonioargentino.cultura.gob.ar/index.php/Detail/objects/77689"
+    ],
+    [
+      "PROA 基金会 · 潘帕斯展览，组图左侧实物",
+      "https://proa.org/esp/exhibition-las-pampas-obras-sala-4-4.php"
+    ],
+    [
+      "博物馆实物正面图 · 第 40 页",
+      "https://museohistoriconacional.cultura.gob.ar/media/uploads/site-6/Catalogos/mhn_catalogo_2_final-web.pdf#page=42"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_river",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "重现深蓝单幅披衣、三列彩色纹样、单一黑色窄边领口及自然下垂的轮廓。模特与场景独立。"
+  }
+}

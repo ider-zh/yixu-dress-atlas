@@ -1,0 +1,43 @@
+{
+  "id": "ar-mendoza-portrait-1906",
+  "title": "门多萨女士肖像的高领与层叠肩褶",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "库约",
+  "argentinaPeriod": "外贸、移民与城市扩张",
+  "date": 1906,
+  "yearRange": [
+    1906,
+    1906
+  ],
+  "when": "约 1906 年（背题为 11 月）",
+  "indexPlace": "阿根廷 · 门多萨省门多萨市，照相馆拍摄地",
+  "place": "门多萨省门多萨市，照相馆拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "影像档案"
+  ],
+  "evidence": true,
+  "evidenceType": "影像档案",
+  "material": "可见浅色织物、暗色领饰；纤维未详",
+  "short": "浅色上衣领口紧立，有窄道横线和深色小领饰；胸前饰纵向褶线，肩部裁片和袖头层叠，形成柔和的体积。",
+  "background": "阿根廷摄影史研究中心藏相卡 AR-CIFHA-CDV-PAN-104。照片背题为玛格丽塔·奥罗 1906 年 11 月赠友，卡纸印有奥古斯托·施特赖希门多萨照相馆标识。",
+  "caveat": "取照相馆半身照片可见的上衣轮廓。衣色、纤维、隐藏闭合、裙身和制作地点均未确定。",
+  "sources": [
+    [
+      "阿根廷摄影史研究中心 · 档案及可下载照片",
+      "https://archivo.cifha.org.ar/index.php/foto-104-3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "单人半身另作姿势，以黑白层次呈浅色紧立领、暗色小领饰、袖头褶层和纵向胸褶。"
+  }
+}

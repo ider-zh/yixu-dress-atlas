@@ -1,0 +1,47 @@
+{
+  "id": "ar-tucuman-zavalia-1787",
+  "title": "图库曼地方家族肖像中的粉色长外套与双排扣背心",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "西北安第斯与山谷",
+  "argentinaPeriod": "殖民城镇与区域贸易",
+  "date": 1787,
+  "yearRange": [
+    1787,
+    1787
+  ],
+  "when": "1787 年原画所示；现存摹本 1945 年",
+  "indexPlace": "阿根廷 · 图库曼省，肖像与家族的关联地；原画绘于波托西（今玻利维亚）",
+  "place": "图库曼省，肖像与家族的关联地；原画绘于波托西（今玻利维亚）",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏肖像摹本"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏肖像摹本",
+  "material": "丝绸外衣与袜、白色蕾丝、毡帽",
+  "short": "粉色长外套边缘带浅色线饰，内叠有大翻领的浅色双排扣背心及白色蕾丝胸饰，配象牙色及膝短裤、浅袜与带金色宽扣的黑鞋。头部有假发与黑色双角毡帽。",
+  "background": "佩德罗·安东尼奥·德·萨瓦利亚－安迪亚于 1787 年在波托西委托绘制肖像赠予未婚妻，之后参与图库曼地方市政。图据独立纪念馆藏科尔瓦兰 1945 年所作摹本，反映跨安第斯地区精英服装的流通。",
+  "caveat": "图库曼为画像去向及人物关联地。绘画是郑重的肖像装束，色调与服装裁片以摹本为据，复原省去持物并采用独立真人。",
+  "sources": [
+    [
+      "图库曼独立纪念馆 · 肖像摹本与服饰说明",
+      "https://commons.wikimedia.org/wiki/File:Retrato_de_Pedro_Antonio_de_Zaval%C3%ADa_y_And%C3%ADa_01_(C.H.I).jpg"
+    ],
+    [
+      "图库曼历史研究会 · 1816 年地方生活与肖像来历",
+      "https://repositorio.anh.org.ar/bitstream/anh/738/1/Los%20D%C3%ADas%20y%20la%20Gente.%20Tucum%C3%A1n%201816%20-%20JEHT.pdf#page=6"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "真人穿浅粉色丝绸长外套、翻领双排扣背心、白蕾丝胸饰及膝裤，配双角帽和扣鞋，省去肖像持物。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ar-cafayate-red-black-poncho-1930s",
+  "title": "卡法亚特黑底红边双幅羊毛披衣",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "西北安第斯与山谷",
+  "argentinaPeriod": "工业化与早期庇隆时期",
+  "date": 1934,
+  "yearRange": [
+    1930,
+    1939
+  ],
+  "when": "1930 年代",
+  "indexPlace": "阿根廷 · 萨尔塔省卡法亚特，出版图录登记的来源地",
+  "place": "萨尔塔省卡法亚特，出版图录登记的来源地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "出版图录实物"
+  ],
+  "evidence": true,
+  "evidenceType": "出版图录实物",
+  "material": "绵羊毛，红色织带及毛线流苏",
+  "short": "深黑色织物披衣由两幅织物拼合。头口有深红缘带与结饰，拼合处用红线缝饰；下部有一道对比色红带，边缘收约 8 厘米深红流苏。",
+  "background": "豪尔赫·比尔希略·努涅斯在《萨尔塔披衣》图录记录了比尔希略·普拉萨－莫雷诺所用的这件披衣，尺寸约 157 × 136 厘米。实物与当地常见的红底黑边款形成颜色对照。",
+  "caveat": "所有者与来源据出版图录，实物属私人收藏。复原的内层衣裤、穿者外貌和环境为演示。",
+  "sources": [
+    [
+      "《萨尔塔披衣》· 第 81 页，私人藏品图与尺寸",
+      "https://www.edisalta.ar/libros/vina.pdf#page=74"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "正面显示深黑两幅羊毛基底、深红领边小结及同色纵缝、边带和流苏。"
+  }
+}

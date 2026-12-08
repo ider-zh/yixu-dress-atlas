@@ -1,0 +1,47 @@
+{
+  "id": "ar-entrerrios-urquiza-poncho-1858",
+  "title": "恩特雷里奥斯乌尔基萨旧藏蓝白条纹羊毛披衣",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "东北与河间地区",
+  "argentinaPeriod": "国家组建与地方并存",
+  "date": 1858,
+  "yearRange": [
+    1858,
+    1858
+  ],
+  "when": "约 1858 年，转赠记录",
+  "indexPlace": "阿根廷 · 恩特雷里奥斯省 · 省立历史博物馆藏、乌尔基萨的政治活动与居住关联地，织造地未详",
+  "place": "恩特雷里奥斯省 · 省立历史博物馆藏、乌尔基萨的政治活动与居住关联地，织造地未详",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "羊毛",
+  "short": "棕色长方幅羊毛披衣由中央开口套头，侧缘敞开，织幅两端各有蓝、白、蓝并列条带。",
+  "background": "玫瑰宫博物馆公布这件省立馆藏的图片与沿革，记载乌尔基萨于 1858 年将它赠给曼努埃尔·加列戈斯上尉。",
+  "caveat": "1858 年为转赠时间。展品在展柜内折铺，站姿垂落方式、衣下搭配和所示演示者均为推定。",
+  "sources": [
+    [
+      "玫瑰宫博物馆 · 1858 年披衣藏品与条带说明",
+      "https://www.argentina.gob.ar/secretariageneral/museo-casa-rosada/poncho-del-gral-justo-jose-de-urquiza"
+    ],
+    [
+      "恩特雷里奥斯省文化部门 · 出借与修复记录",
+      "https://www.entrerios.gov.ar/cultura/entre-rios-organiza-junto-al-museo-de-casa-rosada-una-muestra-sobre-el-general-urquiza/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_andes",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名成年男性用套头方式示范长方羊毛披衣，保留棕色织面、中央领孔与两端蓝白蓝边带。"
+  }
+}

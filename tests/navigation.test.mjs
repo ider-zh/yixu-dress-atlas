@@ -2929,3 +2929,33 @@ test("Canada combines geographic, historical and wearers' filters with stable de
   assert.equal(result.node("#canada-region-filter").hidden, true);
   assert.equal(result.writtenUrl().searchParams.has("canadaRegion"), false);
 });
+
+test("Argentina retains all eight historical periods before records are loaded", () => {
+  const atlas = load("?view=time&country=阿根廷",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "阿根廷"))');
+  assert.equal(atlas.node("#heading").textContent, "阿根廷服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 8);
+  assert.equal(atlas.node("#argentina-region-filter").hidden, true);
+});
+
+test("Argentina combines region, period and age with a reviewed detail link", () => {
+  const atlas = load("?view=time&country=阿根廷");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.argentinaRegion)).size, 7);
+  assert(atlas.node("#period-rail").children.slice(1).every(stage => !stage.disabled));
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified"));
+
+  const params = new URLSearchParams({view: "time", country: "阿根廷",
+    argentinaRegion: "布宜诺斯艾利斯市", period: "外贸、移民与城市扩张", who: "儿童"});
+  const result = load("?" + params + "#ar-buenos-aires-immigrant-infant-1912");
+  assert.equal(result.node("#detail").open, true);
+  assert.equal(result.node("#argentina-region").value, "布宜诺斯艾利斯市");
+  assert.deepEqual(Array.from(result.evaluate("getItems()"), item => item.id),
+    ["ar-buenos-aires-immigrant-infant-1912"]);
+  result.evaluate('setCountry("加拿大")');
+  assert.equal(result.node("#argentina-region-filter").hidden, true);
+  assert.equal(result.writtenUrl().searchParams.has("argentinaRegion"), false);
+});

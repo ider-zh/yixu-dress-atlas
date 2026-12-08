@@ -1,0 +1,43 @@
+{
+  "id": "ar-buenos-aires-colonial-women",
+  "title": "拉普拉塔总督区女装的长裙、合身外衣与轻罩巾",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "布宜诺斯艾利斯市",
+  "argentinaPeriod": "殖民城镇与区域贸易",
+  "date": 1792,
+  "yearRange": [
+    1776,
+    1809
+  ],
+  "when": "1776–1809 年清册",
+  "indexPlace": "阿根廷 · 布宜诺斯艾利斯市 · 遗产清册所涉住户",
+  "place": "布宜诺斯艾利斯市 · 遗产清册所涉住户",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "遗产清册研究"
+  ],
+  "evidence": true,
+  "evidenceType": "遗产清册研究",
+  "material": "清册记载多种衣料；复原选用素色衣料与轻纱",
+  "short": "清册记有长裙（pollera）与外衣（casaca）等搭配，也记有可覆头、肩及胸前的轻罩巾（rebozo）。研究辨认出衣层逐渐拉长、上身合体而腰下宽展的穿法。",
+  "background": "Marschoff 与 Salerno 汇总拉普拉塔总督区时期的布宜诺斯艾利斯遗产清册，用衣件的组合比较当时女装的不同轮廓。外衣与长裙组合是文中讨论的一种。",
+  "caveat": "这幅试穿图按清册中反复出现的衣层重构一种穿法。具体布纹、色彩、纽扣、易变的领口及各件的确切同穿关系无法归到某位可识别的人。",
+  "sources": [
+    [
+      "《Dos Puntas》· 遗产清册、女装分类与前后期比较",
+      "https://dospuntas.facso.unsj.edu.ar/wp-content/uploads/2025/05/2_puntas-16-2017.pdf#page=135"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "演示披头轻罩巾、内衬衣、合身的棕色外衣与及踝长裙。领口、袖口和色值从简处理。"
+  }
+}

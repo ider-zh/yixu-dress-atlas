@@ -1,0 +1,44 @@
+{
+  "id": "ar-centeno-guardapolvo-1938",
+  "title": "圣菲省森特诺家政学校女生的白色罩衣",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "中部",
+  "argentinaPeriod": "工业化与早期庇隆时期",
+  "date": 1938,
+  "yearRange": [
+    1938,
+    1938
+  ],
+  "when": "1938 年 11 月，校档案图注",
+  "indexPlace": "阿根廷 · 圣菲省 · 森特诺，家政学校档案合影地点",
+  "place": "圣菲省 · 森特诺，家政学校档案合影地点",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "校档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "校档案照片",
+  "material": "白色织物，纤维未记",
+  "short": "1938 年合照中多位女生身着白色长袖罩衣，盖及大腿或膝周。在几处能看见深色的裙摆或鞋袜。",
+  "background": "森特诺家政学校于 1938 年开设，设有裁缝、刺绣等课程。校档案合影经国立罗萨里奥大学研究者整理后刊出。",
+  "caveat": "依据照片中学生整体共见的白衣外观；各人的翻领、钮扣数量、里衣与鞋形无法逐一辨认。",
+  "sources": [
+    [
+      "国立罗萨里奥大学开放库 · 森特诺学校档案，图 1",
+      "https://rephip.unr.edu.ar/server/api/core/bitstreams/20364ed1-a586-4140-baec-725a0e77fac4/content#page=11"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_andes",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "独立人物在教室外自然行走，以白色长袖前开罩衣、深裙与朴素鞋款示范群像中共见的校服轮廓。"
+  }
+}

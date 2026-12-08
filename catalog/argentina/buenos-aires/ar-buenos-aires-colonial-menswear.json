@@ -1,0 +1,43 @@
+{
+  "id": "ar-buenos-aires-colonial-menswear",
+  "title": "总督区男子的开襟长外套、马甲与及膝裤",
+  "country": "阿根廷",
+  "region": "南美洲",
+  "argentinaRegion": "布宜诺斯艾利斯市",
+  "argentinaPeriod": "殖民城镇与区域贸易",
+  "date": 1792,
+  "yearRange": [
+    1776,
+    1809
+  ],
+  "when": "1776–1809 年清册",
+  "indexPlace": "阿根廷 · 布宜诺斯艾利斯市 · 遗产清册所涉住户",
+  "place": "布宜诺斯艾利斯市 · 遗产清册所涉住户",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "遗产清册研究"
+  ],
+  "evidence": true,
+  "evidenceType": "遗产清册研究",
+  "material": "清册有棉衬衣、丝或羊毛长袜及多种外衣织料",
+  "short": "衬衣外可叠露至腰间的无袖马甲，再穿前襟敞开、衣摆近膝的长外套。及膝裤下接长袜。记录也显示后期出现了更宽松的长裤和其他外衣。",
+  "background": "清册研究记录了 casaca 或 chupa、马甲与 calzón 同时出现的组合，并比较较晚的长裤搭配。",
+  "caveat": "图中布料的暖深色、扣型、织物颜色和鞋面是演示。记录不能将这一整套细节归到某一位具体穿着者。",
+  "sources": [
+    [
+      "《Dos Puntas》· 遗产清册、男子衣层和长裤的变化",
+      "https://dospuntas.facso.unsj.edu.ar/wp-content/uploads/2025/05/2_puntas-16-2017.pdf#page=135"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ar_review_own",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以素色相近的开襟近膝外衣、短马甲、及膝裤和浅长袜演示有据的衣物关系。"
+  }
+}
