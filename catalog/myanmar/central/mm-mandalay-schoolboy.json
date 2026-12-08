@@ -1,0 +1,44 @@
+{
+  "id": "mm-mandalay-schoolboy",
+  "title": "曼德勒男学生的白衫与深绿笼基",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "伊洛瓦底江中游与曼德勒",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年 11 月 18 日",
+  "indexPlace": "缅甸 · 曼德勒 · 第 16 基础教育高中，照片拍摄地",
+  "place": "曼德勒 · 第 16 基础教育高中，照片拍摄地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代照片",
+  "material": "白布衬衫、深绿布与凉鞋",
+  "short": "画面右侧男童穿白翻领校衫、中央收结的深绿长笼基与凉鞋；同框也有着长裤的学生。",
+  "background": "照片记录该校 2019 年的校服穿法，可与同时期其他学校和地区实例对照。",
+  "caveat": "复原为独立人物。未从画面推定面料成分，也未将该校穿法扩展到所有学校。",
+  "sources": [
+    [
+      "主要图证 · 当代照片",
+      "https://commons.wikimedia.org/wiki/File:Myanmar_Basic_Education_Students_in_Uniform.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "画面右侧男童穿白翻领校衫、中央收结的深绿长笼基与凉鞋；同框也有着长裤的学生。 复原为独立人物。未从画面推定面料成分，也未将该校穿法扩展到所有学校。"
+  }
+}

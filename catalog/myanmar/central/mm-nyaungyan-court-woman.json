@@ -1,0 +1,43 @@
+{
+  "id": "mm-nyaungyan-court-woman",
+  "title": "瑞波壁画女性的束髻与背披织物",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "伊洛瓦底江中游与曼德勒",
+  "myanmarPeriod": "东吁时期",
+  "date": 1740,
+  "yearRange": [
+    1740,
+    1740
+  ],
+  "when": "约 1740 年",
+  "indexPlace": "缅甸 · 瑞波 · Saungtamo 石窟，壁画所在地",
+  "place": "瑞波 · Saungtamo 石窟，壁画所在地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史壁画",
+  "material": "颜料壁画；纤维不详",
+  "short": "大野徹对图 6 的记述中，女性上束头发后有垂梢，胸下的围裹层贴身，肩背披一幅无缝布至胯间。",
+  "background": "该壁画是近世宫廷角色的图像记录，可与同一场景男性套衫的长短分层并读。",
+  "caveat": "壁画留存有限，披巾与底衣的色彩、材质和不可见结构为示意。",
+  "sources": [
+    [
+      "主要图证 · 历史壁画",
+      "https://www.jstage.jst.go.jp/article/tak/14/2/14_KJ00000133034/_pdf#page=13"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "大野徹对图 6 的记述中，女性上束头发后有垂梢，胸下的围裹层贴身，肩背披一幅无缝布至胯间。 壁画留存有限，披巾与底衣的色彩、材质和不可见结构为示意。"
+  }
+}

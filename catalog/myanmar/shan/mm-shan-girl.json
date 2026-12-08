@@ -1,0 +1,44 @@
+{
+  "id": "mm-shan-girl",
+  "title": "掸族女孩的宽袖上衣与拼色裹裙",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "掸邦与克耶山地",
+  "myanmarPeriod": "英属缅甸与战时过渡",
+  "date": 1900,
+  "yearRange": [
+    1899,
+    1902
+  ],
+  "when": "约 1900 年，1902 年已刊",
+  "indexPlace": "缅甸 · 掸地 · 原图未注明具体村镇",
+  "place": "掸地 · 原图未注明具体村镇",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "织物、串饰；纤维不详",
+  "short": "最右女孩戴低式布包头，穿浅色宽袖上衣，宽领沿有串饰，深裙有横线及浅色矩形拼块。",
+  "background": "Ferrars 的同一照片可对照妇女和女孩的头饰、裹裙和佩饰。",
+  "caveat": "参考右侧女孩。照片为黑白，配色和受遮挡位置的缝合方式为推定。",
+  "sources": [
+    [
+      "主要图证 · 历史照片",
+      "https://commons.wikimedia.org/wiki/File:Frauen_und_M%C3%A4dchen_vom_Stamme_der_Shan.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "最右女孩戴低式布包头，穿浅色宽袖上衣，宽领沿有串饰，深裙有横线及浅色矩形拼块。 参考右侧女孩。照片为黑白，配色和受遮挡位置的缝合方式为推定。"
+  }
+}

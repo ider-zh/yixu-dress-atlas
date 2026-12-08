@@ -1,0 +1,43 @@
+{
+  "id": "mm-court-ferrars",
+  "title": "缅甸宫廷式女装的花髻与横纹长裙",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "伊洛瓦底江中游与曼德勒",
+  "myanmarPeriod": "英属缅甸与战时过渡",
+  "date": 1886,
+  "yearRange": [
+    1886,
+    1886
+  ],
+  "when": "约 1886 年",
+  "indexPlace": "缅甸 · 上缅甸 · 宫廷传统，照片未详具体地点",
+  "place": "上缅甸 · 宫廷传统，照片未详具体地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "深浅花纹织物、层叠项饰",
+  "short": "照片左侧年轻女子高髻簪花，花纹长袖短袄的前襟分开，可见纹样胸布，下裹衣有横纹，颈前可见重叠串饰。",
+  "background": "Ferrars 的照片拍于政权过渡前后，保存当时所示的宫廷式装束，便于与村落照片对照。",
+  "caveat": "颜色按图版明暗补全，穿着者身份、具体织造与图版服饰是否为日常宫中使用均未确知。",
+  "sources": [
+    [
+      "主要图证 · 历史照片",
+      "https://commons.wikimedia.org/wiki/File:Hoftracht_in_Birma._%28Phot._M._Ferrars.%29.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照片左侧年轻女子高髻簪花，花纹长袖短袄的前襟分开，可见纹样胸布，下裹衣有横纹，颈前可见重叠串饰。 颜色按图版明暗补全，穿着者身份、具体织造与图版服饰是否为日常宫中使用均未确知。"
+  }
+}

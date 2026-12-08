@@ -1,0 +1,47 @@
+{
+  "id": "mm-pyu-stele-wrap",
+  "title": "室利差呾罗石碑人物的层叠头饰与下裹衣",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "下缅甸三角洲与勃固",
+  "myanmarPeriod": "史前聚落与骠人诸城",
+  "date": 150,
+  "yearRange": [
+    1,
+    300
+  ],
+  "when": "可能为公元 1–3 世纪",
+  "indexPlace": "缅甸 · 卑谬附近 · 室利差呾罗，出土地",
+  "place": "卑谬附近 · 室利差呾罗，出土地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古石刻"
+  ],
+  "evidence": true,
+  "evidenceType": "考古石刻",
+  "material": "石刻；衣料未见实物",
+  "short": "石碑正面中央人物裸露上身，颈前有粗环，头饰高起，层层带状结构可辨，下身裹布。",
+  "background": "石碑的表现方式与象征性身份仍有讨论，断代参考专门研究。室利差呾罗是骠人古城遗址之一。",
+  "caveat": "主图展示一位假想穿着者。石刻的身份、部分雕刻线条和配色不能外推为骠人日常服。",
+  "sources": [
+    [
+      "主要图证 · 考古石刻",
+      "https://whc.unesco.org/uploads/nominations/1444.pdf#page=107"
+    ],
+    [
+      "研究 · John Guy",
+      "https://thesiamsociety.org/wp-content/uploads/1997/03/JSS_085_0g_Guy_WarriorRulerSteleFromSriKsetra.pdf"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "石碑正面中央人物裸露上身，颈前有粗环，头饰高起，层层带状结构可辨，下身裹布。 主图展示一位假想穿着者。石刻的身份、部分雕刻线条和配色不能外推为骠人日常服。"
+  }
+}

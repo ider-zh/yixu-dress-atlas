@@ -1,0 +1,47 @@
+{
+  "id": "mm-haka-lopuan",
+  "title": "哈卡高地男性的靛蓝条格礼披",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "钦山与西部高地",
+  "myanmarPeriod": "英属缅甸与战时过渡",
+  "date": 1920,
+  "yearRange": [
+    1900,
+    1940
+  ],
+  "when": "约 1900–1940 年",
+  "indexPlace": "缅甸 · 钦山 · 哈卡地区，馆藏记录产地",
+  "place": "钦山 · 哈卡地区，馆藏记录产地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "深靛色粗织物",
+  "short": "费城馆 2006-57-1 为厚阔矩形披布，细条纹遍及布面，三组双浅线把布面分为四区。",
+  "background": "馆藏作 canlopuan，归为哈卡高地男子礼服。其他馆藏也记录相近的哈卡披布。",
+  "caveat": "馆藏确定披布本身，底衣、下裹方式和确切使用仪式待证。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://press.philamuseum.org/art-of-the-zo-textiles-from-myanmar-india-and-bangladesh/"
+    ],
+    [
+      "展签 · 第 12 页",
+      "https://pmalibrary.org/exhibitionlabels/wp-content/uploads/2018/09/ArtoftheZoFINALmaterialsrev11-27-15_000013744.pdf#page=12"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "费城馆 2006-57-1 为厚阔矩形披布，细条纹遍及布面，三组双浅线把布面分为四区。 馆藏确定披布本身，底衣、下裹方式和确切使用仪式待证。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mm-lisu-girl",
+  "title": "克钦地区傈僳女孩的珠穗帽、背心与褶裙",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "克钦与实皆北部",
+  "myanmarPeriod": "英属缅甸与战时过渡",
+  "date": 1924,
+  "yearRange": [
+    1920,
+    1929
+  ],
+  "when": "20 世纪 20 年代",
+  "indexPlace": "缅甸 · 克钦地区 · 阿布塔村，照片拍摄地",
+  "place": "克钦地区 · 阿布塔村，照片拍摄地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物、珠饰与大环耳饰",
+  "short": "WA0109 最右女孩头饰垂短珠穗，浅长袖交叠衫外穿深背心，下着褶裙，佩多层颈饰、环耳饰，赤足。",
+  "background": "James Henry Green 摄影收藏注明四位为阿布塔村的傈僳女孩。",
+  "caveat": "档案为黑白，衣服颜色和遮挡部位补全；仅由照片确定人物所属群体与大致年纪。",
+  "sources": [
+    [
+      "主要图证 · 档案照片",
+      "https://brightonmuseums.org.uk/about-us/our-collections/james-henry-green-collection/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "WA0109 最右女孩头饰垂短珠穗，浅长袖交叠衫外穿深背心，下着褶裙，佩多层颈饰、环耳饰，赤足。 档案为黑白，衣服颜色和遮挡部位补全；仅由照片确定人物所属群体与大致年纪。"
+  }
+}

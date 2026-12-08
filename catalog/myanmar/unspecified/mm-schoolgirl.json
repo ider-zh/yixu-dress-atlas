@@ -1,0 +1,44 @@
+{
+  "id": "mm-schoolgirl",
+  "title": "女学生的格纹罩衫、绿裹裙与流苏肩巾",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "地点未详",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 2012,
+  "yearRange": [
+    2012,
+    2012
+  ],
+  "when": "2012 年 12 月 4 日",
+  "indexPlace": "缅甸 · 缅甸 · 照片未注明市镇",
+  "place": "缅甸 · 照片未注明市镇",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代照片",
+  "material": "格纹织物、素布、青绿流苏织带",
+  "short": "照片右前方女孩白翻领外罩紫白格纹长袖衫，着纯绿裹裙与夹趾凉鞋，斜肩处垂青绿流苏织带。",
+  "background": "原图提供校装与个人外穿搭配的具体例子。",
+  "caveat": "织带用途与衣料成分未明。主图还原可见搭配，并采用新人物、姿势和场景。",
+  "sources": [
+    [
+      "主要图证 · 当代照片",
+      "https://commons.wikimedia.org/wiki/File:School_longyi.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照片右前方女孩白翻领外罩紫白格纹长袖衫，着纯绿裹裙与夹趾凉鞋，斜肩处垂青绿流苏织带。 织带用途与衣料成分未明。主图还原可见搭配，并采用新人物、姿势和场景。"
+  }
+}

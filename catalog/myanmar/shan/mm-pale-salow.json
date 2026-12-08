@@ -1,0 +1,47 @@
+{
+  "id": "mm-pale-salow",
+  "title": "德昂 Palé 女性的红缘银菱短外衣",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "掸邦与克耶山地",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 1985,
+  "yearRange": [
+    1980,
+    1990
+  ],
+  "when": "约 1980–1990 年",
+  "indexPlace": "缅甸 · 掸邦德昂相关地区 · 馆藏归属",
+  "place": "掸邦德昂相关地区 · 馆藏归属",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "深色织布、彩绣及银色金属饰",
+  "short": "3587/49 是黑色短身长袖外衣，红色衣缘两侧各列银色金属菱片，腕、肩、下摆还有彩绣和小亮饰。",
+  "background": "馆藏登记名为 salow，归入德昂 Palé 支系，也可参看该馆另藏同支系筒裙。",
+  "caveat": "主图仅以上衣为确定实物。素色内衣及下衣为配合演示，未作为同一套出藏服装。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://collection-online.moa.ubc.ca/search/item?place_made%5B0%5D=68324&tab=more&row=57"
+    ],
+    [
+      "同支系参照筒裙",
+      "https://collection-online.moa.ubc.ca/search/item?place_made%5B0%5D=68324&tab=more&row=70"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "3587/49 是黑色短身长袖外衣，红色衣缘两侧各列银色金属菱片，腕、肩、下摆还有彩绣和小亮饰。 主图仅以上衣为确定实物。素色内衣及下衣为配合演示，未作为同一套出藏服装。"
+  }
+}

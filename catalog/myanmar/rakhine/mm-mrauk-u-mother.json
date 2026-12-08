@@ -1,0 +1,47 @@
+{
+  "id": "mm-mrauk-u-mother",
+  "title": "妙乌石刻女性的高髻与多层裙边",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "若开沿海",
+  "myanmarPeriod": "东吁时期",
+  "date": 1571,
+  "yearRange": [
+    1571,
+    1571
+  ],
+  "when": "约 1571 年",
+  "indexPlace": "缅甸 · 若开 · 妙乌 Htukkanthein 寺，石刻所在地",
+  "place": "若开 · 妙乌 Htukkanthein 寺，石刻所在地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "建筑石刻"
+  ],
+  "evidence": true,
+  "evidenceType": "建筑石刻",
+  "material": "石刻；纤维、配色不详",
+  "short": "持莲并伴有孩子的女性浮雕，头饰圆叠，耳饰为宽环，肩部饰边成层，裙边折叠带竖向几何边。",
+  "background": "该寺建于 1571 年。若开妙乌王国与东吁部分时段并行，按共同时间索引归入此段。",
+  "caveat": "上衣覆盖、色彩和织物为演示。浮雕属于宗教建筑装饰，未推定为当代日常穿法。",
+  "sources": [
+    [
+      "主要图证 · 建筑石刻",
+      "https://commons.wikimedia.org/wiki/File:Htuk_Kant_Thein-Mrauk_U-28-Frau_mit_Kind_und_Lotos-gje.jpg"
+    ],
+    [
+      "研究 · 寺院年代",
+      "https://doi.org/10.3390/rel15060719"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "持莲并伴有孩子的女性浮雕，头饰圆叠，耳饰为宽环，肩部饰边成层，裙边折叠带竖向几何边。 上衣覆盖、色彩和织物为演示。浮雕属于宗教建筑装饰，未推定为当代日常穿法。"
+  }
+}

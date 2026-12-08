@@ -1,0 +1,47 @@
+{
+  "id": "mm-konbaung-queen-jacket",
+  "title": "苏帕雅拉王后影像中的花边上衣与宫廷裹裙",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "伊洛瓦底江中游与曼德勒",
+  "myanmarPeriod": "贡榜时期",
+  "date": 1882,
+  "yearRange": [
+    1880,
+    1884
+  ],
+  "when": "约 1882 年",
+  "indexPlace": "缅甸 · 曼德勒宫廷 · 原照片所涉地区",
+  "place": "曼德勒宫廷 · 原照片所涉地区",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "浅色上衣、深色胸衣、裹裙及金属质感饰件",
+  "short": "照片可辨浅色合身长袖衣、波边前襟、深色胸布和腰带、带纹裹裙、叠项饰与上梳头发的花饰。",
+  "background": "此图为贡榜末期王后的肖像衣着。另一张肖像展示相近的服装结构，也有饰件区别。",
+  "caveat": "主图为独立人物，颜色和裙缘被遮处推定，据较早的单人照片选取主体结构。",
+  "sources": [
+    [
+      "主要图证 · 历史照片",
+      "https://commons.wikimedia.org/wiki/File:Queen_Supayalat.jpg"
+    ],
+    [
+      "参照 · 另一张王后肖像",
+      "https://commons.wikimedia.org/wiki/File:Queen_Supayalat_of_Burma.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "照片可辨浅色合身长袖衣、波边前襟、深色胸布和腰带、带纹裹裙、叠项饰与上梳头发的花饰。 主图为独立人物，颜色和裙缘被遮处推定，据较早的单人照片选取主体结构。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mm-rawang-jacket",
+  "title": "拉旺男式立领长袖棉外套",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "克钦与实皆北部",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 1970,
+  "yearRange": [
+    1960,
+    1980
+  ],
+  "when": "约 1960–1980 年",
+  "indexPlace": "缅甸 · 克钦邦 · UBC 馆藏记录产地",
+  "place": "克钦邦 · UBC 馆藏记录产地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "棉织物",
+  "short": "3587/4 米白衣身布满深灰六边单元和少量红点，袖子改用四点菱形散花，边沿为灰色双道。",
+  "background": "馆藏把 sangpon bulaq 登记为拉旺男式外套，织纹随衣身部位改变。",
+  "caveat": "外套按原件处理。下衣、鞋和其他搭配没有随藏品记录，为示意。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://collection-online.moa.ubc.ca/search/item?place_made%5B0%5D=68324&tab=more&row=19"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "3587/4 米白衣身布满深灰六边单元和少量红点，袖子改用四点菱形散花，边沿为灰色双道。 外套按原件处理。下衣、鞋和其他搭配没有随藏品记录，为示意。"
+  }
+}

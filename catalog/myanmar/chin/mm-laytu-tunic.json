@@ -1,0 +1,47 @@
+{
+  "id": "mm-laytu-tunic",
+  "title": "Laytu 男式红靛无袖衫与侧缘贝饰",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "钦山与西部高地",
+  "myanmarPeriod": "英属缅甸与战时过渡",
+  "date": 1930,
+  "yearRange": [
+    1920,
+    1940
+  ],
+  "when": "约 1920–1940 年",
+  "indexPlace": "缅甸 · 钦山与若开交界 · 馆藏记录归属地",
+  "place": "钦山与若开交界 · 馆藏记录归属地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "织布及贝壳",
+  "short": "2006-1-18 深红和靛黑织成细格，前领纵开较长，下部侧缘有浅色海贝。",
+  "background": "馆藏记为 Laytu 男式衫，地点可跨今钦邦及若开邦一带。",
+  "caveat": "现图下衣仅为演示。展签记原穿法可配窄腰裹布，具体制作村落待证。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://press.philamuseum.org/art-of-the-zo-textiles-from-myanmar-india-and-bangladesh/"
+    ],
+    [
+      "展签 · 第 27 页",
+      "https://pmalibrary.org/exhibitionlabels/wp-content/uploads/2018/09/ArtoftheZoFINALmaterialsrev11-27-15_000013744.pdf#page=27"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "2006-1-18 深红和靛黑织成细格，前领纵开较长，下部侧缘有浅色海贝。 现图下衣仅为演示。展签记原穿法可配窄腰裹布，具体制作村落待证。"
+  }
+}

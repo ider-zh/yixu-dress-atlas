@@ -1,0 +1,47 @@
+{
+  "id": "mm-bagan-vest",
+  "title": "阿贝亚达纳寺壁画的叶形冠与斜披圣线",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "伊洛瓦底江中游与曼德勒",
+  "myanmarPeriod": "蒲甘时期",
+  "date": 1085,
+  "yearRange": [
+    1070,
+    1100
+  ],
+  "when": "约 11 世纪末",
+  "indexPlace": "缅甸 · 蒲甘 · 明卡巴阿贝亚达纳寺，壁画所在地",
+  "place": "蒲甘 · 明卡巴阿贝亚达纳寺，壁画所在地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "宗教壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "宗教壁画",
+  "material": "颜料壁画；服料不详",
+  "short": "壁画立姿菩萨形象可见三叶形尖冠、饰件、斜披的 S 形圣线及不等长的折叠下裹衣。",
+  "background": "阿贝亚达纳寺与蒲甘晚 11 世纪的宗教艺术有关。图中两位立姿菩萨的下衣纹样各有区别。",
+  "caveat": "主图是宗教图像服饰演示。褪色部位、织物质地及穿着者的年龄和性别为示意。",
+  "sources": [
+    [
+      "主要图证 · 宗教壁画",
+      "https://seaarts.sac.or.th/artwork/697?lang=en"
+    ],
+    [
+      "遗址 · UNESCO",
+      "https://whc.unesco.org/en/list/1588/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_early",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "壁画立姿菩萨形象可见三叶形尖冠、饰件、斜披的 S 形圣线及不等长的折叠下裹衣。 主图是宗教图像服饰演示。褪色部位、织物质地及穿着者的年龄和性别为示意。"
+  }
+}

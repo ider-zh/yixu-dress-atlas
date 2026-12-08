@@ -1,0 +1,43 @@
+{
+  "id": "mm-mon-festival",
+  "title": "孟族日女表演者的红白舞衣与花髻",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "孟邦、克伦与德林达依",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 2018,
+  "yearRange": [
+    2018,
+    2018
+  ],
+  "when": "2018 年",
+  "indexPlace": "缅甸 · 孟族服饰传统 · 照片摄于仰光人民公园",
+  "place": "孟族服饰传统 · 照片摄于仰光人民公园",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代新闻照片",
+  "material": "白布长袖、红色舞衣及金色饰件",
+  "short": "画面右近景表演者白长袖外罩红色短无袖衣，胸前金饰，红纹笼基长至踝部，头发上束并簪花。",
+  "background": "照片记录第 71 届孟族日庆祝活动。按孟族传统归入东南索引，同时保留仰光作为拍摄地。",
+  "caveat": "舞台光线会改变颜色；此为特定节庆表演着装。",
+  "sources": [
+    [
+      "主要图证 · 当代新闻照片",
+      "https://aseandigest.net/2018/02/02/mon-national-day-celebration-in-yangon-myanmar/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "画面右近景表演者白长袖外罩红色短无袖衣，胸前金饰，红纹笼基长至踝部，头发上束并簪花。 舞台光线会改变颜色；此为特定节庆表演着装。"
+  }
+}

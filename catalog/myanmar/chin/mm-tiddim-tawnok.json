@@ -1,0 +1,43 @@
+{
+  "id": "mm-tiddim-tawnok",
+  "title": "蒂丁钦女性婚礼披布的宽色带",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "钦山与西部高地",
+  "myanmarPeriod": "英属缅甸与战时过渡",
+  "date": 1915,
+  "yearRange": [
+    1900,
+    1930
+  ],
+  "when": "约 1900–1930 年",
+  "indexPlace": "缅甸 · 钦山 · 蒂丁地区，馆藏记录产地",
+  "place": "钦山 · 蒂丁地区，馆藏记录产地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "多幅条纹织布",
+  "short": "2014-70-28 披布为暗红、绿与近黑横宽带，细黄线分隔，也可辨竖向的织幅接缝。",
+  "background": "馆方记为蒂丁 tawnok 婚礼披布，提供婚礼场合的特定衣料例子。",
+  "caveat": "只复原披布。底衣和具体佩披固定点为演示。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://press.philamuseum.org/art-of-the-zo-textiles-from-myanmar-india-and-bangladesh/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "2014-70-28 披布为暗红、绿与近黑横宽带，细黄线分隔，也可辨竖向的织幅接缝。 只复原披布。底衣和具体佩披固定点为演示。"
+  }
+}

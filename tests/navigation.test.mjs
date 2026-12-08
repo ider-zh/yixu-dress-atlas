@@ -2776,3 +2776,33 @@ test("Non-wearable archival records are excluded from the try-on site", () => {
     assert.equal(evaluate("regionalComparisons.some(group => group.ids.includes(" + JSON.stringify(id) + "))"), false, id);
   }
 });
+
+test("Myanmar keeps seven historical stages without catalogue records", () => {
+  const atlas = load("?view=time&country=缅甸",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "缅甸"))');
+  assert.equal(atlas.node("#heading").textContent, "缅甸服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+  assert.equal(atlas.node("#myanmar-region-filter").hidden, true);
+});
+
+test("Myanmar combines period, region and age with a reviewed detail link", () => {
+  const atlas = load("?view=time&country=缅甸");
+  const records = atlas.evaluate("getItems()");
+  const namedRegions = records.map(item => item.myanmarRegion).filter(region => region !== "地点未详");
+  assert.equal(new Set(namedRegions).size, 7);
+  assert(atlas.node("#period-rail").children.slice(1).every(stage => !stage.disabled));
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified"));
+
+  const query = new URLSearchParams({view: "time", country: "缅甸",
+    myanmarRegion: "伊洛瓦底江中游与曼德勒", period: "独立后与当代缅甸", who: "儿童"});
+  const filtered = load("?" + query + "#mm-mandalay-schoolboy");
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#myanmar-region").value, "伊洛瓦底江中游与曼德勒");
+  assert.deepEqual(Array.from(filtered.evaluate("getItems()"), item => item.id), ["mm-mandalay-schoolboy"]);
+  filtered.evaluate('setCountry("老挝")');
+  assert.equal(filtered.node("#myanmar-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("myanmarRegion"), false);
+});

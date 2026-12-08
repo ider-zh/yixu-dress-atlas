@@ -1,0 +1,44 @@
+{
+  "id": "mm-bamar-elder-man",
+  "title": "村中长者的布包头、浅袄与下裹衣",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "地点未详",
+  "myanmarPeriod": "英属缅甸与战时过渡",
+  "date": 1897,
+  "yearRange": [
+    1895,
+    1900
+  ],
+  "when": "约 1900 年，1900 年已刊",
+  "indexPlace": "缅甸 · 缅族村落 · 照片未注明村名",
+  "place": "缅族村落 · 照片未注明村名",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "浅色布、下裹织物；纤维不详",
+  "short": "图 372 记录五位村中长者。浅袄袖口宽松，布包头打结，下衣可见素布和带纹样织物。",
+  "background": "Ferrars 以村落议事人为题，记录了成年晚期男性的衣着与配色明暗。",
+  "caveat": "主图选取一位浅袄、浅头巾和素色下衣的长者作综合演示。色彩与局部细节据照片推定。",
+  "sources": [
+    [
+      "主要图证 · 历史照片",
+      "https://archive.org/details/burmaferrars00ferr/page/164/mode/2up"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_arch",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "图 372 记录五位村中长者。浅袄袖口宽松，布包头打结，下衣可见素布和带纹样织物。 主图选取一位浅袄、浅头巾和素色下衣的长者作综合演示。色彩与局部细节据照片推定。"
+  }
+}

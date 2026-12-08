@@ -1,0 +1,43 @@
+{
+  "id": "mm-yangon-chinlon",
+  "title": "仰光藤球运动中提扎笼基的男子",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "下缅甸三角洲与勃固",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 2011,
+  "yearRange": [
+    2011,
+    2011
+  ],
+  "when": "2011 年 2 月 11 日",
+  "indexPlace": "缅甸 · 仰光 · 社区场地，照片拍摄地",
+  "place": "仰光 · 社区场地，照片拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代照片",
+  "material": "背心、灰绿裹布与藤编球",
+  "short": "其中一名男子穿白色无袖衫，把灰绿笼基向上提扎到大腿上，赤脚活动。",
+  "background": "传统藤球 chinlon 的实景照片亦记录其他人用不同颜色笼基或上衣，裹布穿法适应身体活动。",
+  "caveat": "主图重现衣物的提扎关系。原图看不清结内折叠，个别结构和色差为推定。",
+  "sources": [
+    [
+      "主要图证 · 当代照片",
+      "https://commons.wikimedia.org/wiki/File:Chinlon_hkadaung_kyaik.JPG"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "其中一名男子穿白色无袖衫，把灰绿笼基向上提扎到大腿上，赤脚活动。 主图重现衣物的提扎关系。原图看不清结内折叠，个别结构和色差为推定。"
+  }
+}

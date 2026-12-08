@@ -1,0 +1,43 @@
+{
+  "id": "mm-laitu-top",
+  "title": "南钦 Laitu 方裁短上衣的红珠与贝饰",
+  "country": "缅甸",
+  "region": "亚洲",
+  "myanmarRegion": "钦山与西部高地",
+  "myanmarPeriod": "独立后与当代缅甸",
+  "date": 1969,
+  "yearRange": [
+    1960,
+    1979
+  ],
+  "when": "约 1960–1979 年",
+  "indexPlace": "缅甸 · 南钦 · UBC 馆藏记录产地",
+  "place": "南钦 · UBC 馆藏记录产地",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "织布、红珠、贝壳",
+  "short": "3587/17 是方裁无袖的红褐短上衣，下半有网格交叉红珠，侧边为有规律成簇的浅色贝饰。",
+  "background": "馆藏记族群为南钦 Asho 的 Laitu 或 Laito 支系，并登记名称 khran in。",
+  "caveat": "模特、下装及颜色光线为演示，条目所据为单件上衣。",
+  "sources": [
+    [
+      "主要图证 · 博物馆实物",
+      "https://collection-online.moa.ubc.ca/search/item?place_made%5B0%5D=68324&tab=more&row=22"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mm_recent",
+    "generatedAt": "2026-12-09",
+    "method": "OpenAI 图像生成；依据馆藏或史料另作人物、姿势和光线，由另一位审查者与图证逐件核对。",
+    "promptSummary": "3587/17 是方裁无袖的红褐短上衣，下半有网格交叉红珠，侧边为有规律成簇的浅色贝饰。 模特、下装及颜色光线为演示，条目所据为单件上衣。"
+  }
+}
