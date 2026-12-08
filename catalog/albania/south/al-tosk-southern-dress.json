@@ -26,7 +26,7 @@
   "material": "浅色褶衣、腰间衣层、深色背心；纤维未详",
   "short": "取左侧成年男子，腰间有宽带；浅色褶裙、窄小腿衣、深浅短衣层沿身分开。",
   "background": "达勒姆的图版并列记录两名成年男子，以南部托斯克服装作为题名。",
-  "caveat": "源图为印本线画；轮廓可辨，光泽、染色与密小饰边只能近似。主图仅示左侧服装。",
+  "caveat": "源图为印本线画；轮廓可辨，光泽、染色与密小饰边只能近似。主图仅示左侧服装。 新主图为独立合成试穿，不是史料。只复原左侧男子可辨的主体衣形，未复原交叉带与附件；纹样、光泽和染色为示意。",
   "sources": [
     [
       "FolIA 研究文章 · 达勒姆的南部服饰图版",
@@ -43,5 +43,12 @@
   ],
   "reference": "images/al-tosk-southern-dress-reference.webp",
   "referenceKind": "证据参考图",
-  "caption": "M. Edith Durham · 公共领域 · 缩放、转码"
+  "caption": "M. Edith Durham · 公共领域 · 缩放、转码",
+  "imageReview": {
+    "status": "pending-review",
+    "generatedAt": "2026-12-08",
+    "method": "独立生成写实摄影式 AI 试穿示意，虚构模特，不复刻史料人物、姿势或构图。",
+    "promptSummary": "成年男子浅色密褶裙、窄小腿衣、宽腰带和深色短背心",
+    "reason": "复原图初筛通过；等待独立对照复核。"
+  }
 }
