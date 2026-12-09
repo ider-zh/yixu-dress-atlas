@@ -3253,3 +3253,13 @@ test("Jordan combines region, period and infant filters with a stable detail lin
   assert.equal(atlas.node("#jordan-region-filter").hidden, true);
   assert.equal(atlas.writtenUrl().searchParams.has("jordanRegion"), false);
 });
+
+test("Lebanon shows nine historical periods before catalogue records are loaded", () => {
+  const atlas = load("?view=time&country=黎巴嫩",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "黎巴嫩"))');
+  assert.equal(atlas.node("#heading").textContent, "黎巴嫩服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 9);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#lebanon-region-filter").hidden, true);
+});
