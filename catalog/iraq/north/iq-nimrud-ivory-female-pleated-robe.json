@@ -1,0 +1,43 @@
+{
+  "id": "iq-nimrud-ivory-female-pleated-robe",
+  "title": "尼姆鲁德象牙板女子形象的细褶及踝衣",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "北部平原与库尔德山地",
+  "iraqPeriod": "古代两河诸王国",
+  "date": -801,
+  "yearRange": [
+    -900,
+    -701
+  ],
+  "when": "约公元前 9–前 8 世纪",
+  "indexPlace": "伊拉克 · 尼姆鲁德·撒缦以色堡库房，象牙板出土地",
+  "place": "尼姆鲁德·撒缦以色堡库房，象牙板出土地",
+  "group": [
+    "女性"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "象牙雕刻人物图像"
+  ],
+  "evidence": true,
+  "evidenceType": "象牙雕刻人物图像",
+  "material": "象牙；所绘衣物的材质未确知",
+  "short": "站姿女子的衣摆及踝，细纵褶成排并在前侧斜向收合，外缘为细流苏。头侧垂下数层整齐的卷发形假发。",
+  "background": "纽约大都会艺术博物馆藏 62.269.6 原为家具饰板，出土于尼姆鲁德的撒缦以色堡。馆方将其归入南叙利亚式，辨认出服装细褶与长卷假发所反映的埃及趣味。",
+  "caveat": "这里按器物的伊拉克出土地收录。图像不能证明当地女性普遍如此穿着，亦不能确定饰板的生产地。衣色、肩部残缺处、布料触感与脚部遮挡区均有推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 62.269.6，尼姆鲁德出土象牙人物家具饰板",
+      "https://www.metmuseum.org/art/collection/search/325567"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_central_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "呈现及踝细褶、前方斜交与窄流苏，配与象牙形制相符的层叠长卷发。"
+  }
+}

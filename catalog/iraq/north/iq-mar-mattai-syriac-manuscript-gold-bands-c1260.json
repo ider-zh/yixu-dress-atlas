@@ -1,0 +1,55 @@
+{
+  "id": "iq-mar-mattai-syriac-manuscript-gold-bands-c1260",
+  "title": "马尔马泰修道院读经书里的蓝袍与金色袖带",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "北部平原与库尔德山地",
+  "iraqPeriod": "后阿拔斯诸政权",
+  "date": 1260,
+  "yearRange": [
+    1220,
+    1260
+  ],
+  "when": "13 世纪（约 1220 或约 1260 年，断代有争议）",
+  "indexPlace": "伊拉克 · 摩苏尔近郊·代尔马尔马泰修道院，手稿抄制地",
+  "place": "摩苏尔近郊·代尔马尔马泰修道院，手稿抄制地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "叙利亚文手稿人物图像"
+  ],
+  "evidence": true,
+  "evidenceType": "叙利亚文手稿人物图像",
+  "material": "原页墨彩与装金；画中衣料实物未存",
+  "short": "以 223v 叶十字架左方的君士坦丁形象为据。蓝底卷叶纹长衣有浅金色门襟、宽上臂带与底边，配低矮冠，另有金色布幅斜落于身前。",
+  "background": "梵蒂冈宗座图书馆藏叙利亚文读经书 Vat. sir. 559 出自摩苏尔附近的代尔马尔马泰修道院。此页在基督教图像中画君士坦丁与海伦分立十字架两侧，服装由当地抄本画师表现。",
+  "caveat": "手稿题记曾被读作 1219–1220 年，另有研究支持 1260 年。时间线暂以 1260 年索引，不视作定论。此衣服是 13 世纪手稿中的历史人物图像，不能当成 4 世纪罗马的服装实录；织纹工艺、背面和斜垂布幅的连接方式为推定。",
+  "sources": [
+    [
+      "PICRYL · Vat. Syr. 559 叶 223v，君士坦丁衣饰局部",
+      "https://picryl.com/media/vat-syr-559-folio-223v-925db1"
+    ],
+    [
+      "梵蒂冈宗座图书馆 · Vat. sir. 559 数字手稿",
+      "https://digi.vatlib.it/view/MSS_Vat.sir.559"
+    ],
+    [
+      "史密森学会馆藏研究文献 · 马尔马泰修道院归属与断代争议",
+      "https://repository.si.edu/bitstream/handle/10088/19550/fsg_Julian%20Raby_%202012%20Mosul_watermarked.pdf?isAllowed=y&sequence=1#page=45"
+    ],
+    [
+      "比萨大学学术档案 · P. G. Borbone，叶 223v 人物与图像语境",
+      "https://arpi.unipi.it/retrieve/e0d6c930-3af8-fcf8-e053-d805fe0aa794/Borbone%202020%20History%20of%20MY%20and%20RS%20e_book.pdf#page=35"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_central_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以不同面貌和姿态展示低冠、蓝卷叶长袍、双上臂横带、门襟及独立斜垂金色布幅。"
+  }
+}

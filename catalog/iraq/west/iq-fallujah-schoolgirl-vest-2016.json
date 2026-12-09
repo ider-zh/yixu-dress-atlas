@@ -1,0 +1,44 @@
+{
+  "id": "iq-fallujah-schoolgirl-vest-2016",
+  "title": "费卢杰小学女生的浅蓝长袖衫与深色背心",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "安巴尔与西部河谷",
+  "iraqPeriod": "2003 年以来的伊拉克",
+  "date": 2016,
+  "yearRange": [
+    2016,
+    2016
+  ],
+  "when": "2016 年",
+  "indexPlace": "伊拉克 · 安巴尔省费卢杰·萨尔萨比勒女子小学，照片摄地",
+  "place": "安巴尔省费卢杰·萨尔萨比勒女子小学，照片摄地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有档案号的彩色纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "有档案号的彩色纪实照片",
+  "material": "浅蓝织物衬衫、深蓝织物背心，实际纤维未详",
+  "short": "联合国儿童基金会照片的最前一排右侧，小学生穿浅蓝长袖翻领衫，深色无袖背心露出浅色领和袖。胸前有一处亮蓝饰带。",
+  "background": "2016 年 UNICEF 记录安巴尔省费卢杰的复课，小学临时教室画面可见若干近似的浅衫深背心搭配。此条依据照片 UN043610 的单个人物衣着。",
+  "caveat": "档案未公开这一女孩的具体年龄。原图桌面遮挡下装；试穿换置人物、发式和场景，仅示意上身衣层，不能认定饰带为全校统一配置。",
+  "sources": [
+    [
+      "联合国儿童基金会 · 费卢杰复课，萨尔萨比勒小学照片 UN043610",
+      "https://www.unicef.org/stories/after-years-conflict-schools-reopen-and-hope-returns-fallujah"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "重构浅蓝翻领长袖配深蓝背心和小蓝饰，不保留原人的面容、姿态和画面。"
+  }
+}

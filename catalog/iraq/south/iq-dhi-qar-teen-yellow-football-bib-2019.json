@@ -1,0 +1,44 @@
+{
+  "id": "iq-dhi-qar-teen-yellow-football-bib-2019",
+  "title": "济加尔青少年女足的黄色训练背心",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "南部冲积平原、沼泽与海湾",
+  "iraqPeriod": "2003 年以来的伊拉克",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年（图文刊发年）",
+  "indexPlace": "伊拉克 · 伊拉克南部·济加尔省，侯赛因社区体育场馆",
+  "place": "伊拉克南部·济加尔省，侯赛因社区体育场馆",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "照片见黄色、白色和深色包边，具体纤维未详。",
+  "short": "原图的 13 岁队员外套宽肩无袖黄色训练背心，领口与袖窿包深色细边，内层白色上衣呈短袖和外翻领。",
+  "background": "联合国儿童基金会 2019 年走访济加尔省的侯赛因社区体育场馆，记录本地青少年女队的训练服和运动条件。此条以更衣区域内的单人队员图为依据。",
+  "caveat": "原照未见全长下装，也无法确认纤维。本图去除品牌标志，裤装和场馆内的动作属于演示，人物并非原参赛者。",
+  "sources": [
+    [
+      "联合国儿童基金会伊拉克办事处 · 济加尔女足纪实及 13 岁队员单人照片",
+      "https://www.unicef.org/iraq/stories/meeting-some-iraqs-best-and-youngest-football-pitch-southern-iraq"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留黄色背心、细深滚边和白翻领短袖层；去除标志、更换匿名穿者和场景。"
+  }
+}

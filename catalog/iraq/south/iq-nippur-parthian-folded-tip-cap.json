@@ -1,0 +1,47 @@
+{
+  "id": "iq-nippur-parthian-folded-tip-cap",
+  "title": "尼普尔帕提亚陶骑手的翻尖帽与耳覆",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "南部冲积平原、沼泽与海湾",
+  "iraqPeriod": "阿契美尼德至萨珊时期",
+  "date": -12,
+  "yearRange": [
+    -247,
+    224
+  ],
+  "when": "公元前 247 年–公元 224 年（馆方帕提亚时期断代）",
+  "indexPlace": "伊拉克 · 卡迪西亚省·尼普尔（努法尔），出土地",
+  "place": "卡迪西亚省·尼普尔（努法尔），出土地",
+  "group": [
+    "男性"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古陶像图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古陶像图像",
+  "material": "证据为陶制骑手像，帽材和颜色不明",
+  "short": "骑手帽体高而窄，帽尖翻折，侧片沿耳部向下，颈后留下一小段垂片。陶像能读出帽体外廓，缝边、软硬程度和穿戴顺序未见。",
+  "background": "宾夕法尼亚大学博物馆 B15473 号帕提亚陶骑手出自尼普尔。发掘图录详细指出帽尖、耳覆和后垂片，适合与后世在不同地方出现的尖顶帽分辨。",
+  "caveat": "穿着图只复原骑手帽，不复原马具。具体帽材与染色未知，朴素织物、衣领和颈后垂片的细部由演示推定。",
+  "sources": [
+    [
+      "宾夕法尼亚大学博物馆 · 尼普尔骑手陶像 B15473 登记与原图",
+      "https://collections.penn.museum/collections/object/287508"
+    ],
+    [
+      "伊拉克常驻联合国教科文组织代表团 · 尼普尔遗址地理条目",
+      "https://whc.unesco.org/en/tentativelists/6173"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_mid_period",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "试戴聚焦高窄翻尖帽、护耳侧片、短后垂片，改用无马无道具的真人半身姿势。"
+  }
+}

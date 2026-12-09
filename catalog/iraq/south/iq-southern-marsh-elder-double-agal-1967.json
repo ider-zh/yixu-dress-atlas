@@ -1,0 +1,48 @@
+{
+  "id": "iq-southern-marsh-elder-double-agal-1967",
+  "title": "伊拉克南部沼泽年长男性的双环头箍",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "南部冲积平原、沼泽与海湾",
+  "iraqPeriod": "共和国前期",
+  "date": 1967,
+  "yearRange": [
+    1967,
+    1967
+  ],
+  "when": "1967 年（摄影者记录）",
+  "indexPlace": "伊拉克 · 伊拉克南部沼泽；具体聚落未见摄影者图注",
+  "place": "伊拉克南部沼泽；具体聚落未见摄影者图注",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色摄影记录"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色摄影记录",
+  "material": "白底黑格头巾、黑头箍、浅色衣领及深色外层；纤维未详。",
+  "short": "黑白网格方巾沿耳旁落至肩侧，头顶有两道粗黑箍，白立领以一枚圆扣收合。深色 V 形衣层和肩头的一片棕色衣面可从近景辨认。",
+  "background": "托尔·艾格兰的 1967 年南部沼泽系列收录这张男子近景，与同组男童以单层头布松包的画面并列，提供同一时期包头方式差异的直接图证。",
+  "caveat": "年代和南部来源据摄影者图组。年长分类基于原照外貌，确切年龄、衣物背面和棕色衣片的构造未详。",
+  "sources": [
+    [
+      "托尔·艾格兰 · 1967 年南部沼泽摄影原图组",
+      "https://www.toreigeland.com/marsh-arabs-of-iraq"
+    ],
+    [
+      "《国家地理》· 摄影者访谈及 1967 年拍摄背景",
+      "https://www.nationalgeographic.com/photography/article/photos-from-1967-reveal-a-lost-culture-in-iraq"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "表现黑白网格、两道游离黑箍、圆扣白立领和深色领口；更换头像、动作、景别及环境。"
+  }
+}

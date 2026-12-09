@@ -1,0 +1,48 @@
+{
+  "id": "iq-baghdad-elder-izar-wrap-1900",
+  "title": "巴格达年长犹太女性的浅绢披裹衣与马尾网面帘",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "巴格达、迪亚拉与中部河谷",
+  "iraqPeriod": "奥斯曼时期与一战后过渡",
+  "date": 1902,
+  "yearRange": [
+    1890,
+    1915
+  ],
+  "when": "19 世纪末至 20 世纪初",
+  "indexPlace": "伊拉克 · 巴格达·馆方所载衣组制作与穿用地",
+  "place": "巴格达·馆方所载衣组制作与穿用地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有馆藏号的服装实物"
+  ],
+  "evidence": true,
+  "evidenceType": "有馆藏号的服装实物",
+  "material": "带镀金属线的丝织披裹衣、带银线条带的马尾网面帘",
+  "short": "乳白披裹衣 izar 从头部向身前落下，紫线沿边延展，浅色短穗下覆下裙，小簇花纹分列衣面。面前有上端饰银线带的深色马尾细网 khilliya，与 fez u-tassa 头盖搭配。",
+  "background": "展签将此组认作巴格达犹太织工梅纳舍·伊扎克·萨阿特的制作，收于以色列博物馆。馆方指出至 20 世纪初，巴格达仍使用此式披裹衣的主要是年长的犹太和基督徒妇女，二者面部是否覆盖有所区别。",
+  "caveat": "馆藏示范装由三件组合；复原仅演示这一种年长犹太妇女的穿法。原持有者、复杂织纹与帘后面容不由展品确定。",
+  "sources": [
+    [
+      "纽约犹太博物馆 · 以色列博物馆披裹衣、头盖与面帘三件组，展览清单第 2 页",
+      "https://s3.amazonaws.com/tjmassets/exhibition_pdfs/Veiled_Meanings_Exhibition_Checklist.pdf#page=2"
+    ],
+    [
+      "纽约犹太博物馆 · 展签全文与年长穿着者资料",
+      "https://thejewishmuseum.getanchor.io/wp-content/uploads/2025/06/VeiledMeanings_Large_Print_FINAL.pdf#page=9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "老年真人着乳白紫缘丝披裹衣、竖行花簇、短穗和带上饰的深色半透马尾网帘。"
+  }
+}

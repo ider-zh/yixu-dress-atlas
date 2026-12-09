@@ -1,0 +1,52 @@
+{
+  "id": "iq-ur-puabi-gold-leaf-headdress",
+  "title": "乌尔王陵普阿比的金叶、花饰与金梳头饰",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "南部冲积平原、沼泽与海湾",
+  "iraqPeriod": "古代两河诸王国",
+  "date": -2525,
+  "yearRange": [
+    -2600,
+    -2450
+  ],
+  "when": "公元前 2600–前 2450 年",
+  "indexPlace": "伊拉克 · 济加尔省·乌尔王家墓地 PG 800，出土地",
+  "place": "济加尔省·乌尔王家墓地 PG 800，出土地",
+  "group": [
+    "女性",
+    "王室"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "金、青金石、红玉髓、贝壳与镶嵌材料",
+  "short": "窄金带跨过发顶，前侧宽金叶覆叠，上缘密列配有蓝色嵌片的花饰。金叶、彩珠与列花组成相邻层次，脑后另插向上展开的花叶金梳。",
+  "background": "乌尔王家墓地 PG 800 葬有皇家女性普阿比，随葬印章留下她的名字。宾夕法尼亚大学博物馆分别记录几组头环、金带和花叶金梳。展陈照片展示了这些独立首饰组合时的相对形态。",
+  "caveat": "可据出土实物确认叶片、花形和金带。试戴参考博物馆对整套头饰的组合陈列，发型、层次间距和衣肩为演示推定。叶片及花梳细枝的数量作了简化。",
+  "sources": [
+    [
+      "宾夕法尼亚大学博物馆 · 普阿比头饰组合与图版",
+      "https://collections.penn.museum/collections/highlights/neareast/puabi.php"
+    ],
+    [
+      "宾夕法尼亚大学博物馆 · 柳叶花环 B17711，早王朝时期断代",
+      "https://collections.penn.museum/collections/object/108736"
+    ],
+    [
+      "纽约大学古代世界研究所 · 普阿比头饰及各部件登录号",
+      "https://isaw.nyu.edu/exhibitions/aesthetics/highlights/headdress-of-puabi"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_mid_period",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "试戴照突出交叉窄金带、前侧叠叶、花形嵌饰和脑后花梳，发型、人物和衣肩重新演示。"
+  }
+}

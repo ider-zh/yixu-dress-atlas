@@ -1,0 +1,48 @@
+{
+  "id": "iq-southern-marsh-boy-grid-headwrap-1967",
+  "title": "伊拉克南部沼泽男童的网格头巾",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "南部冲积平原、沼泽与海湾",
+  "iraqPeriod": "共和国前期",
+  "date": 1967,
+  "yearRange": [
+    1967,
+    1967
+  ],
+  "when": "1967 年（摄影者记录）",
+  "indexPlace": "伊拉克 · 伊拉克南部沼泽；具体聚落未见照片图注",
+  "place": "伊拉克南部沼泽；具体聚落未见照片图注",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色摄影记录"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色摄影记录",
+  "material": "白底黑格头巾、蓝灰条状边缘及淡色上衣；纤维未详。",
+  "short": "织有黑色菱格的白布在头顶松覆，额际留出少量头发，侧边在下巴与颈前交合。颈前宽条深浅交替，下方可见前襟带暗红细条的浅上衣。",
+  "background": "摄影记者托尔·艾格兰于 1967 年走访伊拉克南部沼泽。他的相册与《国家地理》均收录了这个近景男童肖像。男童头布不见固定头箍，与同组成年男子照片呈现不同的使用方式。",
+  "caveat": "男童身份与具体地点未详；照片只见上半身，袖口、下装及背面绕法不作定论。",
+  "sources": [
+    [
+      "托尔·艾格兰 · 1967 年摄影师原图组",
+      "https://www.toreigeland.com/marsh-arabs-of-iraq"
+    ],
+    [
+      "《国家地理》· 1967 年伊拉克沼泽照片及男童图注",
+      "https://www.nationalgeographic.com/photography/article/photos-from-1967-reveal-a-lost-culture-in-iraq"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留白底黑菱格、颈前蓝灰条边及无头箍的松包法，更换孩子容貌、发式、视角和场景。"
+  }
+}

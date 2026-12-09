@@ -1,0 +1,43 @@
+{
+  "id": "iq-ur-ubaid-high-bitumen-coiffure",
+  "title": "乌尔欧贝德时期陶像的深色高耸发式或头饰",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "南部冲积平原、沼泽与海湾",
+  "iraqPeriod": "古代两河诸王国",
+  "date": -4250,
+  "yearRange": [
+    -4500,
+    -4000
+  ],
+  "when": "约公元前 4500–前 4000 年",
+  "indexPlace": "伊拉克 · 济加尔省·乌尔 PFG/J 区，出土地",
+  "place": "济加尔省·乌尔 PFG/J 区，出土地",
+  "group": [
+    "女性"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古陶像图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古陶像图像",
+  "material": "陶像为陶土，头部有沥青痕迹，实际发式或头饰的材料未知",
+  "short": "陶像头顶有单束收窄、顶端略圆的竖向突起，馆方称这一外形可能是高耸发式或头饰，并报告原有沥青覆盖。",
+  "background": "宾夕法尼亚大学博物馆 31-16-734 号陶像来自乌尔欧贝德时期地层。头顶形态与其他同类图像可比较，实际是束发、假发还是戴具仍无定论。",
+  "caveat": "沥青为陶像上用于表现深色外形的材料，无法据此判断真实头饰也使用沥青。复原只演示由陶像可辨的头顶剪影；发丝结构、人物面孔和衣层另设，不复原原陶像身体。",
+  "sources": [
+    [
+      "宾夕法尼亚大学博物馆 · 乌尔欧贝德陶像 31-16-734 登记与照片",
+      "https://collections.penn.museum/collections/object/136420"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_mid_period",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "真人局部演示单束直立、圆端收窄的深色头顶外形，省去陶偶非写实五官，素衣仅作演示。"
+  }
+}

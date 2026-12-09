@@ -1,0 +1,44 @@
+{
+  "id": "iq-fallujah-learning-centre-pullover-2026",
+  "title": "费卢杰学习中心女孩的深色圆点袖衫",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "安巴尔与西部河谷",
+  "iraqPeriod": "2003 年以来的伊拉克",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年（图片署年）",
+  "indexPlace": "伊拉克 · 安巴尔省·费卢杰，摄影报道所示学习中心",
+  "place": "安巴尔省·费卢杰，摄影报道所示学习中心",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会摄影报道"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会摄影报道",
+  "material": "照片可见深色衣面、袖部浅色圆斑及肩领处浅边，面料成分未详。",
+  "short": "取加速学习班照片里在白板前写画的女孩。她穿宽松的深色长袖上衣，袖上有间隔排列的浅色圆斑，肩领附近有一条较细的浅边。",
+  "background": "联合国儿童基金会伊拉克办事处在 2026 年摄影报道中记录了费卢杰儿童重返课堂的过程。配图给出该学习中心一名女孩的日常装束。",
+  "caveat": "原摄影从后侧拍摄，前襟、衣料成分和下装大部分未见。复原采用匿名模特与另设坐姿，裤子与正面结构为示意。没有资料确认服装属于学校制服。",
+  "sources": [
+    [
+      "联合国儿童基金会伊拉克办事处 · 2026 年费卢杰摄影报道与学习班照片",
+      "https://www.unicef.org/iraq/stories/now-she-draws-peace-instead-war"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留深底、宽松长袖、袖上浅圆斑和肩领浅边，另设人物、服装前面和教室构图。"
+  }
+}

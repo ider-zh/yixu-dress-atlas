@@ -1,0 +1,44 @@
+{
+  "id": "iq-mosul-chaldean-elder-turban-loose-coat-1895",
+  "title": "摩苏尔迦勒底长者的深裹帽与浅披衣",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "北部平原与库尔德山地",
+  "iraqPeriod": "奥斯曼时期与一战后过渡",
+  "date": 1895,
+  "yearRange": [
+    1895,
+    1895
+  ],
+  "when": "1895 年（照片档案）",
+  "indexPlace": "伊拉克 · 摩苏尔·档案所载地点",
+  "place": "摩苏尔·档案所载地点",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案肖像照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案肖像照片",
+  "material": "黑白照片可见深浅布料，纤维未知",
+  "short": "老人戴一顶深色低圆裹帽，浅色宽衣前开，两侧在胸前松松折叠，胸部露出更暗的一层。袖身宽大，褶线顺着前臂下垂。",
+  "background": "《伊拉克影像记忆》所藏 IM-1895-0001 是摩苏尔一位年长迦勒底男子的肖像。其档案题名与说明提供地点、时间和长者身份。",
+  "caveat": "照片未显示下摆全长，也不足以判定帽与外衣的织法和原色。图谱按可见结构复原背面垂坠，采用不同年龄相近的示范者与姿态。",
+  "sources": [
+    [
+      "伊拉克影像记忆 · 摩苏尔迦勒底老人肖像 IM-1895-0001",
+      "https://iraqmemory.net/en/%D8%B5%D9%88%D8%B1%D8%A9/IM-1895-0001"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_central_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "演示深色低圆裹头、小面积深色内搭和浅色宽袖前开衣，不复制手杖、面貌和原姿势。"
+  }
+}

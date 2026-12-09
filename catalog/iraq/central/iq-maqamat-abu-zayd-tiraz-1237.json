@@ -1,0 +1,52 @@
+{
+  "id": "iq-maqamat-abu-zayd-tiraz-1237",
+  "title": "《哈里里玛卡梅》长者的蓝绿长衣与金色上臂纹带",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "巴格达、迪亚拉与中部河谷",
+  "iraqPeriod": "伊斯兰早期与阿拔斯时期",
+  "date": 1236,
+  "yearRange": [
+    1236,
+    1237
+  ],
+  "when": "公元 1236–1237 年（抄本纪年）",
+  "indexPlace": "伊拉克 · 两河地区·常归为巴格达传统，抄本制作城市未定",
+  "place": "两河地区·常归为巴格达传统，抄本制作城市未定",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "写本彩绘原页"
+  ],
+  "evidence": true,
+  "evidenceType": "写本彩绘原页",
+  "material": "画中所见白缠巾、蓝绿衣、金褐与红线纹带。原衣纤维不详。",
+  "short": "第 51 叶画中白须骑者穿蓝绿衣，上臂环有金褐色纹带，内夹细红线。淡巾宽褶团绕顶端，一条带尾从头后落下。",
+  "background": "法国国家图书馆藏 Arabe 5847，由叶海亚·瓦西提抄绘。第 51 叶的白须人物为文学角色阿布·宰德。抄本用不同袖带、缠巾和衣色区分人物身份与场景。",
+  "caveat": "此为文学插画。地点按抄本艺术归属索引，不能据此确定画中行旅发生地或所有服饰产地。纹带具体字符和下身衣长未能确认，图中袖纹与面料为简化演示。",
+  "sources": [
+    [
+      "法国国家图书馆 · 藏本 Arabe 5847 目录",
+      "https://catalogue.bnf.fr/ark:/12148/cb14533657j"
+    ],
+    [
+      "法国国家图书馆原叶扫描 · 第 51 叶",
+      "https://commons.wikimedia.org/wiki/File:Har%C3%AEr%C3%AE_Schefer_-_BNF_Ar5847_f.51.jpg"
+    ],
+    [
+      "法国国立艺术史研究所 · 手抄本定年与制作地讨论",
+      "https://agorha.inha.fr/ark:/54721/c13b90e8-9656-4950-a20f-407a633a3e95"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "表现白缠巾及其带尾、蓝绿上衣和上臂窄金褐纹带，以匿名长者示范。"
+  }
+}

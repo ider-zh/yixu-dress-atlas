@@ -1,0 +1,47 @@
+{
+  "id": "iq-lalish-yazidi-festival-layered-pendants-1944",
+  "title": "拉利什节庆影像中的雅兹迪女子叠珠与圆坠",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "北部平原与库尔德山地",
+  "iraqPeriod": "英国委任统治与王国时期",
+  "date": 1944,
+  "yearRange": [
+    1944,
+    1944
+  ],
+  "when": "1944 年（摄影档案）",
+  "indexPlace": "伊拉克 · 拉利什·谢赫阿迪圣地，摄影档案所载地点",
+  "place": "拉利什·谢赫阿迪圣地，摄影档案所载地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "节庆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "节庆档案照片",
+  "material": "黑白照片可见珠串、金属感圆坠和深浅衣层，具体材料未知",
+  "short": "画面中年轻女子包低矮深色头巾，肩覆浅巾并在胸口打结，深色长袖短衣下以几折宽浅布收腰。领胸叠戴多道珠串，较大圆坠垂落胸前。",
+  "background": "安东尼·克尔斯廷于 1944 年到伊拉克北部拍摄。科陶德艺术学院康韦图书馆保管此照，其研究说明将拍摄语境追溯到拉利什谢赫阿迪圣地的雅兹迪节庆。",
+  "caveat": "照片标签没有人物姓名或精确年龄，珠饰组成和衣色未确知。图谱以不同示范者、背景和姿态重构衣层，省略原照人物面部标记，并简化部分小珠和坠饰。",
+  "sources": [
+    [
+      "科陶德艺术学院康韦图书馆 · 1944 年拉利什女子摄影与研究记述",
+      "https://sites.courtauld.ac.uk/digitalmedia/2020/03/27/brittany-ellis-north-iraq-a-yezidi-girl-memory-and-forgetting-in-the-kersting-photographic-archive/"
+    ],
+    [
+      "科陶德艺术学院 · 克尔斯廷 1940 年代库尔德地区摄影展",
+      "https://courtauld.ac.uk/whats-on/kurdistan-in-the-1940s/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_central_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "示范低头裹、浅巾前结、腰间多折浅布、密排短珠和分层圆坠。"
+  }
+}

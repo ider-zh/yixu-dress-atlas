@@ -1,0 +1,48 @@
+{
+  "id": "iq-nimrud-ashurnasirpal-conical-crown",
+  "title": "尼姆鲁德亚述王浮雕的尖顶冠与绣边叠衣",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "北部平原与库尔德山地",
+  "iraqPeriod": "古代两河诸王国",
+  "date": -871,
+  "yearRange": [
+    -883,
+    -859
+  ],
+  "when": "约公元前 883–前 859 年",
+  "indexPlace": "伊拉克 · 尼姆鲁德·古卡尔胡西北宫，浮雕原址",
+  "place": "尼姆鲁德·古卡尔胡西北宫，浮雕原址",
+  "group": [
+    "男性",
+    "王室"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "石刻人物图像"
+  ],
+  "evidence": true,
+  "evidenceType": "石刻人物图像",
+  "material": "石膏雪花石膏浮雕；织料、颜色与饰件实际材料未确知",
+  "short": "画面左方君王戴一顶上窄下宽的截锥冠，冠心突起小尖，后有长带。长衣外有斜向重叠的绣边，并配耳坠、珠串、上臂镯与花结形手镯。",
+  "background": "纽约大都会艺术博物馆藏尼姆鲁德浮雕 32.143.4，描绘一位君王与侍者。馆方认为君王很可能是亚述纳西尔帕二世，并指出衣饰细线是已失落彩绘之外尚能辨认的刺绣细节。",
+  "caveat": "以左方君王为服饰对象。石面曾彩绘，但现已无法据此确定原色。复原省略手持物和随身装备，布料、纹样配色与帽后垂带的质地为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 32.143.4，西北宫亚述君王浮雕",
+      "https://www.metmuseum.org/art/collection/search/322611"
+    ],
+    [
+      "大都会艺术博物馆 · 近东艺术教师图册，第 19 项原件图与冠服说明",
+      "https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/art-of-the-ancient-near-east.pdf#page=91"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_central_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立真人呈现截锥帽、中央尖顶、后垂长带、斜向绣边与腕臂饰件。"
+  }
+}
