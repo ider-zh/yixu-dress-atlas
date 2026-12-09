@@ -1,0 +1,49 @@
+{
+  "id": "af-akbarnama-kabul-gold-rosette-robe",
+  "title": "《阿克巴纪》喀布尔场景中的团花外袍",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "喀布尔与东部山谷",
+  "afghanistanPeriod": "萨法维、莫卧儿与霍塔基时期",
+  "date": 1588,
+  "yearRange": [
+    1586,
+    1590
+  ],
+  "when": "1586–1590 年绘制，画中事件为 1504 年",
+  "indexPlace": "阿富汗 · 喀布尔（描绘地），印度莫卧儿宫廷（画稿制作地）",
+  "place": "喀布尔（描绘地），印度莫卧儿宫廷（画稿制作地）",
+  "group": [
+    "男性",
+    "成人",
+    "宫廷形象"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "纸本宫廷细密画"
+  ],
+  "evidence": true,
+  "evidenceType": "纸本宫廷细密画",
+  "material": "原件为不透明水彩、墨与金；所绘服料未详",
+  "short": "画幅左侧红垫前的坐者穿暗地金色团花外袍，宽圆短袖露出赭黄内袍的长袖。腰前有浅色系带，冠帽两翼翘起，帽基缠紫布。",
+  "background": "史密森尼亚洲艺术博物馆 F1945.27 著录为马赫什与巴萨万约 1586–1590 年绘制的《阿克巴纪》一页，主人公为巴布尔。条目按插图制作年代登记。",
+  "caveat": "画稿追绘近一个世纪前的故事。复原依据晚 16 世纪宫廷绘画呈现的叠穿关系，衣料、长袍后身、冠帽内部和鞋为示意，未复刻历史人物面貌与画中坐姿。",
+  "sources": [
+    [
+      "史密森尼国立亚洲艺术博物馆 · F1945.27 馆藏图像与著录",
+      "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1945.27/"
+    ],
+    [
+      "史密森尼国立亚洲艺术博物馆 · 画稿语境与服饰说明",
+      "https://asia-archive.si.edu/learn/discovering-baburs-gardens/writing-my-truth-the-mughal-emperor-babur/making-the-baburnama/a-place-in-history/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "新模特站姿展示团花暗地外袍、赭黄内层、浅腰系带与紫布环基的双翘冠。"
+  }
+}

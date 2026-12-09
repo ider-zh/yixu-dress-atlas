@@ -1,0 +1,45 @@
+{
+  "id": "af-faizabad-school-black-shirt-dress",
+  "title": "费扎巴德小学生的深色翻领校服",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "巴达赫尚与帕米尔",
+  "afghanistanPeriod": "2021 年以来的阿富汗",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年供应报告所载，照片摄期未标",
+  "indexPlace": "阿富汗 · 巴达赫尚省·费扎巴德哈利玛萨迪亚小学（拍摄地）",
+  "place": "巴达赫尚省·费扎巴德哈利玛萨迪亚小学（拍摄地）",
+  "group": [
+    "女性",
+    "儿童",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国机构报告照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国机构报告照片",
+  "material": "黑色衣料与亮蓝织物书包，纤维未详",
+  "short": "院中正面的女学生穿深色翻领前开校服。前胸有带盖扣袋，正面下端自然张开，肩背亮蓝双肩包。",
+  "background": "联合国儿童基金会《2025 年供应年报》第 4 张 PDF 页面题注指明拍摄地为费扎巴德哈利玛萨迪亚小学，条目采用画面正中的孩子。",
+  "caveat": "照片有其他学生手臂遮挡，鞋履与衣摆以下的搭配不清楚。复原采用独立站姿、素色下装和无标识书包；单张图像仅记录该校所见。",
+  "sources": [
+    [
+      "联合国儿童基金会 · 2025 年供应年报，费扎巴德学校照片",
+      "https://www.unicef.org/supply/media/25326/file#page=4"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立女孩模特展示深色尖领前开衣、翻盖胸袋和亮蓝书包带。"
+  }
+}

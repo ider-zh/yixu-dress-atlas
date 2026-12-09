@@ -1,0 +1,49 @@
+{
+  "id": "af-kabul-dancer-dark-top-pale-trousers-1879",
+  "title": "喀布尔舞者的深色扣襟衫与浅色阔裤",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "喀布尔与东部山谷",
+  "afghanistanPeriod": "杜兰尼王朝与阿富汗埃米尔国",
+  "date": 1879,
+  "yearRange": [
+    1879,
+    1879
+  ],
+  "when": "1879 年",
+  "indexPlace": "阿富汗 · 喀布尔市（组照摄制地）",
+  "place": "喀布尔市（组照摄制地）",
+  "group": [
+    "女性",
+    "成年",
+    "表演者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "约翰·伯克摄影，单色印相"
+  ],
+  "evidence": true,
+  "evidenceType": "约翰·伯克摄影，单色印相",
+  "material": "衣物纤维及原色未详",
+  "short": "组照前排右侧舞者的深色扣襟长袖衣与极宽的浅裤反差明显。条纹头布一端搭至肩上，颈间密排浅色串珠，手腕戴数枚环饰。",
+  "background": "摄影师约翰·伯克于 1879 年随英国军队进入喀布尔，在当地拍摄城景和居民。英国国家陆军博物馆把此照中的数位女性记为职业舞者。",
+  "caveat": "原照为单色且人物坐姿，服装真实原色、裤腰版型、头饰材质和鞋履难以确认。复原使用独立站姿和示意配色，保留深浅对照。",
+  "sources": [
+    [
+      "英国国家陆军博物馆 · NAM. 1955-04-40-60，《喀布尔舞者》",
+      "https://collection.nam.ac.uk/detail.php?acc=1955-04-40-60"
+    ],
+    [
+      "约翰·伯克 1879 年摄影，数字副本，前排右侧舞者",
+      "https://commons.wikimedia.org/wiki/File:Nautch_girls_of_Kabul.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以与档案不同的斜向站姿表现扣襟深衫、堆褶浅宽裤、条纹头布和近颈串珠。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "af-hadda-donor-red-checked-tunic-and-skirt",
+  "title": "哈达一带女供养像的红格纹上衣与裙",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "喀布尔与东部山谷",
+  "afghanistanPeriod": "晚期古代与佛教山谷",
+  "date": 420,
+  "yearRange": [
+    300,
+    499
+  ],
+  "when": "公元 4–5 世纪",
+  "indexPlace": "阿富汗 · 阿富汗东部·犍陀罗文化范围（馆方推测可能出自哈达）",
+  "place": "阿富汗东部·犍陀罗文化范围（馆方推测可能出自哈达）",
+  "group": [
+    "女性",
+    "年龄未详",
+    "供养像"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "带颜料痕迹的灰泥人物雕塑"
+  ],
+  "evidence": true,
+  "evidenceType": "带颜料痕迹的灰泥人物雕塑",
+  "material": "史料为灰泥及颜料，原衣料未详",
+  "short": "跪姿女像穿上衣叠裙，衣上留有红色格纹颜料痕迹。肩颈可见盘绕的衣缘或披布，前臂另有细横褶。",
+  "background": "纽约亚洲协会博物馆藏 1979.004。馆方按供物与抬头姿态解读为可能与佛像同组的女性供养人，并将其置于今日阿富汗境内的犍陀罗地区，哈达为推测地点。",
+  "caveat": "使用独立站姿模特展示上衣与裙的区分。红格纹有颜料佐证，格距、底色、肩布的具体披法、袖口的层次、裙长和鞋履为示意。",
+  "sources": [
+    [
+      "亚洲协会博物馆 · 跪姿女像 1979.004（含三视图）",
+      "https://asiasociety.qi-cms.com/web/museum/collection/explore/1979-004-kneeling-figure/1994-002-shiva-and-parvati-uma-maheshvara/2014-002-the-disappointment/images/play.png"
+    ],
+    [
+      "亚洲协会博物馆 · 跪姿女像 1979.004 正视图",
+      "https://asiasociety.qi-cms.com/media/h640/imported/1979.004-view-a.jpg"
+    ],
+    [
+      "AMICA Library · 1979.004 馆方供稿",
+      "https://luna.davidrumsey.com/amico12231-10457.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立站姿成年女模穿浅红格上衣与分开的长裙，另用浅肩颈披布和内袖表现雕像可见的衣缘与前臂细褶。"
+  }
+}

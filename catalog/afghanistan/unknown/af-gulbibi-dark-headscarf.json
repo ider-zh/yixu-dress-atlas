@@ -1,0 +1,44 @@
+{
+  "id": "af-gulbibi-dark-headscarf",
+  "title": "年长女性的深靛细红边头巾",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "地点未详",
+  "afghanistanPeriod": "过渡政府与伊斯兰共和国",
+  "date": 2018,
+  "yearRange": [
+    2018,
+    2018
+  ],
+  "when": "2018 年简报所载，照片摄期未标",
+  "indexPlace": "阿富汗 · 题注记本人从昆都士迁居喀布尔（照片地点未标）",
+  "place": "题注记本人从昆都士迁居喀布尔（照片地点未标）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国难民署简报照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国难民署简报照片",
+  "material": "深色布、细红缘与少量花点，纤维未详",
+  "short": "头巾以深靛近黑的厚折从额侧覆下，外折边可见一根细红饰线及稀疏小花点。",
+  "background": "联合国难民署 2018 年 3 月维也纳简报第 9 页引 S. Rich 摄影，题注记录所摄女性为 70 岁。地方归属用来说明当事人的迁居经历，拍摄地缺项。",
+  "caveat": "影像只有头肩，整件头巾尺寸、饰花工艺和衣身内层均无法核实。复原采用不具识别性的不同面容与侧向姿势。",
+  "sources": [
+    [
+      "联合国难民署 · 2018 年阿富汗国际保护需求简报，第 9 页",
+      "https://fln.dk/media/5b3nl0fy/afgh827.pdf#page=9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "还原深色头巾覆额层次、细红边和少量花饰，使用独立年长模特。"
+  }
+}

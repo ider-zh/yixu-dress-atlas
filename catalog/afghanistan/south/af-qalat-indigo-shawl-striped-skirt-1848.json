@@ -1,0 +1,49 @@
+{
+  "id": "af-qalat-indigo-shawl-striped-skirt-1848",
+  "title": "卡拉特路旁妇女的深蓝披巾与条纹下衣",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "坎大哈、赫尔曼德与南部",
+  "afghanistanPeriod": "杜兰尼王朝与阿富汗埃米尔国",
+  "date": 1848,
+  "yearRange": [
+    1847,
+    1848
+  ],
+  "when": "约 1847–1848 年刊行图版",
+  "indexPlace": "阿富汗 · 扎布尔省·卡拉特吉尔扎伊（版画所绘地点）",
+  "place": "扎布尔省·卡拉特吉尔扎伊（版画所绘地点）",
+  "group": [
+    "女性",
+    "成年",
+    "旅途场景"
+  ],
+  "era": "近现代",
+  "tags": [
+    "罗伯特·卡里克据詹姆斯·拉特雷所制着色石版画"
+  ],
+  "evidence": true,
+  "evidenceType": "罗伯特·卡里克据詹姆斯·拉特雷所制着色石版画",
+  "material": "纤维与织造方式未详",
+  "short": "画面左下坐者组中，最右侧女子以深蓝大巾覆头并交叠于胸前，口鼻一带有深色细节；露出的下衣有细密橄榄色竖条，衣缘另排红、绿横饰带。",
+  "background": "韦尔科姆收藏编目的卡拉特吉尔扎伊景观把一组妇女与骆驼置于据点外。图中相邻人物分别使用浅蓝、深色和白色披巾，本条取前排深蓝披巾配长条纹下衣的一位。",
+  "caveat": "配色、条纹方向和披绕轮廓依据石版着色。原图人物坐姿，图版中的口鼻小件看不清结构，复原省去难辨的深色细节，并以站姿表现下衣；下摆长度、具体剪法和鞋履为示意。",
+  "sources": [
+    [
+      "韦尔科姆收藏 · 30400i，卡拉特吉尔扎伊景观，前景女子",
+      "https://wellcomecollection.org/works/e3smuuy9"
+    ],
+    [
+      "韦尔科姆收藏公开数字图版",
+      "https://wellcomecollection.org/works/e3smuuy9/images?id=xayn7cm6"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用独立站姿展开深蓝头肩披巾、橄榄色细竖条与下缘横向红绿饰边，披巾和下衣都保留照片式织物细节。"
+  }
+}

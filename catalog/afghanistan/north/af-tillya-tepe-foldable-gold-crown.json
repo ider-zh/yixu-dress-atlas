@@ -1,0 +1,49 @@
+{
+  "id": "af-tillya-tepe-foldable-gold-crown",
+  "title": "蒂拉泰佩六号墓的树形折叠金冠",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "巴尔赫、朱兹詹与北部平原",
+  "afghanistanPeriod": "古代巴克特里亚与贵霜诸时期",
+  "date": 35,
+  "yearRange": [
+    -100,
+    100
+  ],
+  "when": "公元前 1 世纪至公元 1 世纪",
+  "indexPlace": "阿富汗 · 朱兹詹省·蒂拉泰佩（Tillya Tepe）六号墓（出土地）",
+  "place": "朱兹詹省·蒂拉泰佩（Tillya Tepe）六号墓（出土地）",
+  "group": [
+    "女性",
+    "年龄未详",
+    "随葬服饰"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬出土金饰"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬出土金饰",
+  "material": "金片；部分花心原镶绿松石",
+  "short": "环底以花形金片相接，底缘串挂小圆片。五片树枝镂空薄金片插入金管，枝上也悬圆片，其中四片树饰带小鸟。冠饰可拆开收存。",
+  "background": "阿富汗国家博物馆藏 04.40.50。西澳博物馆展览记录将其列为一位地位较高的女性墓葬随葬品，展图署名吉美国立亚洲艺术博物馆与摄影师 Thierry Ollivier。",
+  "caveat": "墓中留存的是头饰，日常佩戴场合与完整衣身无法据此判定。试穿图用独立成年模特及素色底服演示，冠身相对头部的比例、枝片角度和坠片位置作近似展示。",
+  "sources": [
+    [
+      "西澳博物馆 · 蒂拉泰佩折叠金冠展览照片与说明",
+      "https://museum.wa.gov.au/museums/perth/afghanistan-hidden-treasures/exhibition-highlights/index.html"
+    ],
+    [
+      "阿富汗国家博物馆合作图录 · 金冠 No. 30（04.40.50）",
+      "https://www.academia.edu/143004494/Stein_Gil_Alejandro_Gallego_Lopez_and_M_Fahim_Rahimi_2022_A_History_of_Afghanistan_in_100_Objects_Treasures_from_the_National_Museum_of_Afghanistan_London_UK_Scala_Arts_and_Heritage_Publishers_Ltd_e_book_English_edition_"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立女模配素色底衣，展示密排花饰冠带、底缘垂片和相邻的镂空枝冠。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "af-badakhshan-plum-gathered-dress-1973",
+  "title": "巴达赫尚展示服的紫红束腰衣与红底印花披布",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "巴达赫尚与帕米尔",
+  "afghanistanPeriod": "独立后的王国与第一共和国",
+  "date": 1973,
+  "yearRange": [
+    1973,
+    1973
+  ],
+  "when": "1973 年",
+  "indexPlace": "阿富汗 · 巴达赫尚（月历标注的服装地区）",
+  "place": "巴达赫尚（月历标注的服装地区）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "航空公司月历彩色宣传照"
+  ],
+  "evidence": true,
+  "evidenceType": "航空公司月历彩色宣传照",
+  "material": "紫红长衣、蓝裤、红底有图案披布，面料纤维未核",
+  "short": "紫红衣身在深色腰束上下形成密褶，裤脚露蓝色。红底大披布的暖色花形散布于头顶和背后，鞋头也有多色装饰。",
+  "background": "1973 年阿里亚纳阿富汗航空月历把一位站于山地的女性模特标注作 Local Dress of Badakhshan。画面同时给出了收束衣身的腰际轮廓和披布在风中展开时的布幅。",
+  "caveat": "复原将随风披布改自然披垂。扫描未提供拍摄的确切山谷、材质，腰束细部和鞋的绣纹仅作示意。 图像记录的是一场为月历摆拍的地方服装展示。",
+  "sources": [
+    [
+      "阿里亚纳阿富汗航空 · 1973 年月历扫描",
+      "https://www.flickr.com/photos/ifl/5297725192"
+    ],
+    [
+      "Photo Archives and the Idea of Nation · 阿富汗旅游月历的服装展示分析",
+      "https://dokumen.pub/photo-archives-and-the-idea-of-nation-9783110331837-9783110331813-j-8603730.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用另一位模特、平地影棚和下垂的披布呈现紫红衣、深腰束、蓝裤脚与红花披布。"
+  }
+}

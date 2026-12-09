@@ -1,0 +1,44 @@
+{
+  "id": "af-teen-navy-head-cover-red-sleeves-2026",
+  "title": "青少年的深蓝覆肩头巾与红衣袖",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "地点未详",
+  "afghanistanPeriod": "2021 年以来的阿富汗",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年",
+  "indexPlace": "阿富汗 · 阿富汗境内（报告未标照片省份）",
+  "place": "阿富汗境内（报告未标照片省份）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国机构报告照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国机构报告照片",
+  "material": "深蓝色带细密纹理的头巾与红色面料，纤维未详",
+  "short": "照片中的少女戴深蓝头巾，巾幅从头侧延伸到肩胸。下层红衣露出较松的长袖，袖臂处有层次褶纹。",
+  "background": "联合国儿童基金会《Water Under Fire》第 4 卷第 11 页注明照片由 Azizi 摄于 2026 年的阿富汗，题注确认受摄者为 14 岁。",
+  "caveat": "原照采取俯身姿态，照片不足以确认头巾固定方式与红衣的全长。复原以独立无可识别的模特侧站，衣长、身侧褶量与布料为示意。",
+  "sources": [
+    [
+      "联合国儿童基金会 · Water Under Fire 第 4 卷，第 11 页，图号 UNI961949",
+      "https://www.unicef.org/media/185391/file/water-under-fire-volume-4.pdf.pdf#page=11"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "青少年独立试穿展示深蓝覆肩布与亮红长袖的对比，并改变背景、场景与姿势。"
+  }
+}

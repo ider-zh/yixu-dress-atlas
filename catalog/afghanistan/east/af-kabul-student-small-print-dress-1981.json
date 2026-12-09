@@ -1,0 +1,49 @@
+{
+  "id": "af-kabul-student-small-print-dress-1981",
+  "title": "喀布尔学生的浅底细纹衬衫裙",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "喀布尔与东部山谷",
+  "afghanistanPeriod": "民主共和国、内战与首个塔利班政权",
+  "date": 1981,
+  "yearRange": [
+    1981,
+    1981
+  ],
+  "when": "1981 年",
+  "indexPlace": "阿富汗 · 喀布尔（图片题注）",
+  "place": "喀布尔（图片题注）",
+  "group": [
+    "女性",
+    "成人",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "黑白新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "黑白新闻照片",
+  "material": "浅底细纹衣料，纤维与配色未详",
+  "short": "画面前排居中、右肩挎深包的学生身穿浅色细纹衬衫裙，尖领、较宽衣袖及收腰后的纵向褶纹清晰。",
+  "background": "Qantara 的阿富汗历史摄影回顾注明照片摄于 1981 年喀布尔，图源为 AFP/Getty Images。条目选择前排居中靠右的女学生。",
+  "caveat": "黑白照片看不出原色与印花种类，裙摆以下没有入镜。复原采用灰调、独立侧站、朴素肩包和示意裙长。",
+  "sources": [
+    [
+      "Qantara · Afghanistan’s modern past，1981 年喀布尔学生照片",
+      "https://qantara.de/en/photo-essay/afghanistans-modern-past"
+    ],
+    [
+      "Qantara / AFP / Getty Images · 照片",
+      "https://qantara.de/sites/default/files/import/2015-08/62450-5_afghan-students-in-81-getty-images-afp.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立女青年模特呈现尖领、浅底小纹样、收腰褶与深色挎包。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "af-kandahar-market-boys-close-round-cap-1881",
+  "title": "坎大哈市集男孩的贴头浅圆帽",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "坎大哈、赫尔曼德与南部",
+  "afghanistanPeriod": "杜兰尼王朝与阿富汗埃米尔国",
+  "date": 1881,
+  "yearRange": [
+    1880,
+    1881
+  ],
+  "when": "约 1880–1881 年",
+  "indexPlace": "阿富汗 · 坎大哈市·市集（摄制地）",
+  "place": "坎大哈市·市集（摄制地）",
+  "group": [
+    "男性",
+    "儿童",
+    "市集场景"
+  ],
+  "era": "近现代",
+  "tags": [
+    "本杰明·辛普森摄影，蛋白银盐印相"
+  ],
+  "evidence": true,
+  "evidenceType": "本杰明·辛普森摄影，蛋白银盐印相",
+  "material": "帽、衣裤的纤维与原色未详",
+  "short": "辛普森第 47 号照片前景右侧的小个站立者，戴贴头浅圆帽，短袖衣前襟简短，下身的深色布料宽松压褶，赤足。",
+  "background": "英国图书馆把底片署名“B. Simpson 47”的照片记作坎大哈市集中的群像。前景右侧近镜、双臂交叉者的帽型和衣裤明暗很清楚，可与同照片左侧穿深外衣和浅裤的成年人对照。",
+  "caveat": "儿童身份和年龄段据图中体态和相对尺度估计，档案未给姓名与年龄。单色照片未注明裤式内结构、面料和原色，复原采用独立站姿及示意配色。",
+  "sources": [
+    [
+      "英国图书馆 · Photo 752/1(24)，辛普森坎大哈市集照片",
+      "https://searcharchives.bl.uk/catalog/041-003103496"
+    ],
+    [
+      "辛普森照片第 47 号数字副本，前景近右站者",
+      "https://commons.wikimedia.org/wiki/File:Kandahar_photo_number_47_by_Benjamin_Simpson-cropped.tif"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以原创儿童模特自然站姿呈现小圆帽、简单短袖衫、宽松深裤与赤足。"
+  }
+}
