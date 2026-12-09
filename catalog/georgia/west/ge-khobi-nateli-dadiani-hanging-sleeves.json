@@ -1,0 +1,52 @@
+{
+  "id": "ge-khobi-nateli-dadiani-hanging-sleeves",
+  "title": "霍比家族壁画中纳泰莉的垂袖长衣",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "基督教王国与统一时代",
+  "date": 1260,
+  "yearRange": [
+    1200,
+    1320
+  ],
+  "when": "13 世纪至 14 世纪初（壁画断代有分歧）",
+  "indexPlace": "格鲁吉亚 · 萨梅格列罗 · 霍比圣母修道院，原壁画所在地",
+  "place": "萨梅格列罗 · 霍比圣母修道院，原壁画所在地",
+  "group": [
+    "女性",
+    "贵族"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "家族供养人壁画的历史图版"
+  ],
+  "evidence": true,
+  "evidenceType": "家族供养人壁画的历史图版",
+  "material": "黑白图版显示两列纹饰与织物轮廓，金属线与小珍珠见馆方释读",
+  "short": "画面右侧的纳泰莉（Nateli Dadiani）身着深色舒长裙，胸部到下摆排列两道植物纹。手臂穿在贴身袖内，长袖片另垂至衣摆附近。头部有薄布巾和额饰。",
+  "background": "霍比修道院一度是统治奥迪希的达迪亚尼家族墓地。家族像来自礼拜堂南壁下层，所据图版保留了人物衣装轮廓。艺术宫图录将纳泰莉的头布称为 mandili，并描述布巾上细珍珠及宝石额饰。",
+  "caveat": "格鲁吉亚艺术宫将其列为 13 世纪，凯特万·米克拉泽将相关绘画断作 13 至 14 世纪之交，以所见区间索引。黑白图版和残损壁画无法确认底布色与织纤，复原图的衣色、衣缝、头饰形状与位置作了取舍。",
+  "sources": [
+    [
+      "沙尔瓦·阿米拉纳什维利《格鲁吉亚艺术史》（1971）· 霍比全幅黑白图版，定位右侧成人",
+      "https://commons.wikimedia.org/wiki/File:The_Dadiani_family_(Khobi_fresco).jpg"
+    ],
+    [
+      "格鲁吉亚艺术宫《Textile from Georgia》第一卷，第 64–65 页",
+      "https://www.artpalace.ge/_files/ugd/7b8b9f_a69ab006b86048beb5291edac0812f61.pdf#page=64"
+    ],
+    [
+      "凯特万·米克拉泽 · 供养人画原位置、现存壁画及断代",
+      "https://www.atinati.com/news/666f1e1cf443e100433bb114"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "再现衣身两道植物纹、贴袖与下垂袖片及薄头布，底色和额饰佩法为推定。"
+  }
+}

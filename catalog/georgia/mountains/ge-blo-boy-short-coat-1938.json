@@ -1,0 +1,48 @@
+{
+  "id": "ge-blo-boy-short-coat-1938",
+  "title": "布洛村男童的绒帽与三角纹前襟短袍",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "大高加索山地",
+  "georgiaPeriod": "民主共和国与苏维埃初期",
+  "date": 1938,
+  "yearRange": [
+    1938,
+    1938
+  ],
+  "when": "1938 年（民族志照片）",
+  "indexPlace": "格鲁吉亚 · 赫夫苏列季 · 布洛村（档案摄影地点）",
+  "place": "赫夫苏列季 · 布洛村（档案摄影地点）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志档案照片",
+  "material": "深色织物、绒面帽，纤维未详",
+  "short": "照片右侧身量较小的男童戴深色蓬松无檐帽，腰带束住及膝短袍。前摆开口两侧向下勾出窄长方框，下端有浅色三角纹，脚下是深色长裤和低帮鞋。",
+  "background": "民族志学者叶夫根尼·希林采集的影片记录了两名布洛儿童的地方装束。此条聚焦右侧男孩，衣襟饰边、腰线和靴鞋与同村照片所见女装可作对照。",
+  "caveat": "原照为黑白，确切纤维、色相及被手持物挡住的上身边饰未详。复原省去人物手持物，以便观看衣襟结构。",
+  "sources": [
+    [
+      "彼得大帝人类学与民族志博物馆照片复制图 · 1789-81 / 3710452",
+      "https://www.batsav.com/images/grabbed/kunstkamera-khevsur21.jpg"
+    ],
+    [
+      "Batsav · 复制图片编号及地点、日期索引",
+      "https://www.batsav.com/pages/photographs-of-daily-life-in-khevsureti-in-the-early-twentieth-century.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "匿名儿童试穿深色绒面帽、三角纹短袍、束腰和低帮鞋。"
+  }
+}

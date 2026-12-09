@@ -1,0 +1,45 @@
+{
+  "id": "ge-tbilisi-2016-infant-denim-overalls",
+  "title": "第比利斯四个月婴儿的牛仔背带裤",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "georgiaPeriod": "独立与当代",
+  "date": 2016,
+  "yearRange": [
+    2016,
+    2016
+  ],
+  "when": "2016 年（报道配图摄年）",
+  "indexPlace": "格鲁吉亚 · 第比利斯郊区·家庭照片摄地",
+  "place": "第比利斯郊区·家庭照片摄地",
+  "group": [
+    "男性",
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "照片可见靛蓝牛仔外观的面料、深色针织内层和浅色袜，纤维成分未详。",
+  "short": "报道首图右侧、坐在照护者怀中的婴儿，穿深蓝背带裤，裤管有浅色压线和小片彩饰。内搭深蓝图案长袖，袖口窄而浅，足套浅色袜。",
+  "background": "联合国儿童基金会格鲁吉亚办事处 2016 年的家庭纪实，记下城市边缘住户的育儿日常。配图中三位儿童的着装各有不同，此条只取其中四个月大的婴儿穿着。",
+  "caveat": "照片的照护者手臂挡住部分胸襟和扣件。正面裤线、织纹及细小的彩饰在试穿图中简化，足部仅示意浅袜，原照鞋袜层有所简化，人物、姿势与背景另拟。",
+  "sources": [
+    [
+      "联合国儿童基金会 · 2016 年第比利斯家庭纪实及首图",
+      "https://www.unicef.org/stories/mother-three-georgia-struggles-make-ends-meet"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以半露胸襟的靛蓝背带裤、长袖浅袖口、裤边小彩饰和浅袜为可见依据，换置人物与背景。"
+  }
+}

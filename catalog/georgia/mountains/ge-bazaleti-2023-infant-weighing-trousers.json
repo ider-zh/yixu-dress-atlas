@@ -1,0 +1,48 @@
+{
+  "id": "ge-bazaleti-2023-infant-weighing-trousers",
+  "title": "巴扎莱季乡村诊所服务区的婴儿蓝色称重裤",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "大高加索山地",
+  "georgiaPeriod": "独立与当代",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年（报道配图摄年）",
+  "indexPlace": "格鲁吉亚 · 姆茨赫塔－姆季阿涅季州·杜舍季市镇巴扎莱季诊所服务区，家庭拍摄村落未具名",
+  "place": "姆茨赫塔－姆季阿涅季州·杜舍季市镇巴扎莱季诊所服务区，家庭拍摄村落未具名",
+  "group": [
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "画面及正文可确认蓝色织物称重裤，织物纤维未详。",
+  "short": "照护者扶住画面右侧的五个月大婴儿。蓝色称重裤以布兜环绕身体下部，两腿从下方伸出，上提的宽条带与秤钩相连。",
+  "background": "2023 年，联合国儿童基金会格鲁吉亚办事处记录了巴扎莱季家庭医生用远程问诊跟进婴儿生长的过程。配图和正文记录了家庭借用诊所秤具时采用的可穿戴布兜。",
+  "caveat": "试穿以原照片中的蓝色布兜、裤口和上提带为依据。内搭、支撑方式和室内场景为演示，照片未确认纤维或背面缝线，家庭所在村落未具名。",
+  "sources": [
+    [
+      "联合国儿童基金会格鲁吉亚办事处 · 2023 年乡村远程照护图文及蓝称重裤配图",
+      "https://www.unicef.org/georgia/stories/remote-care-how-telemedicine-transforming-rural-health-care-georgia"
+    ],
+    [
+      "格鲁吉亚空间与城市发展署 · 杜舍季市镇巴扎莱季规划，第 21 页",
+      "https://suda.gov.ge/uploads/axalifolderi/b1_spatial-and-urban-plans--in-georgia.pdf#page=21"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "匿名照护者始终托扶婴儿，演示纯蓝布兜及宽提带，并换置人物和场景。"
+  }
+}

@@ -1500,6 +1500,18 @@ test("Georgia combines its regions, chronology and ages with direct details", ()
   assert.equal(elder.writtenUrl().searchParams.has("georgiaRegion"), false);
 });
 
+test("Georgia combines its infant filter with region, period and a direct detail", () => {
+  const params = new URLSearchParams({ view: "time", country: "格鲁吉亚",
+    georgiaRegion: "第比利斯与卡尔特利", period: "独立与当代", who: "婴幼儿" });
+  const atlas = load("?" + params + "#ge-tbilisi-2016-infant-denim-overalls");
+  assert.equal(atlas.node("#detail").open, true);
+  const entries = atlas.evaluate("getItems()");
+  assert(entries.some(item => item.id === "ge-tbilisi-2016-infant-denim-overalls"
+    && item.imageReview?.status === "verified"));
+  assert(entries.every(item => item.group.includes("婴幼儿")
+    && item.georgiaRegion === "第比利斯与卡尔特利" && item.georgiaPeriod === "独立与当代"));
+});
+
 test("Bulgaria lists its seven historical stages before catalog entries are available", () => {
   const atlas = load("?view=time&country=保加利亚", `
     for (let index = catalog.length - 1; index >= 0; index--) {
