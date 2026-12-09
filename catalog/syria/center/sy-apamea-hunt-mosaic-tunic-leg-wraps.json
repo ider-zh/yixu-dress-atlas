@@ -1,0 +1,53 @@
+{
+  "id": "sy-apamea-hunt-mosaic-tunic-leg-wraps",
+  "title": "阿帕米亚狩猎马赛克的短衣、颈巾与绑腿",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "中部河谷与巴尔米拉",
+  "syriaPeriod": "希腊化、罗马与东罗马时期",
+  "date": 462,
+  "yearRange": [
+    400,
+    525
+  ],
+  "when": "约公元 5 世纪，亦有延至 6 世纪初的断代",
+  "indexPlace": "叙利亚 · 哈马省·阿帕米亚宴厅遗址，出土地，布鲁塞尔皇家艺术与历史博物馆展藏",
+  "place": "哈马省·阿帕米亚宴厅遗址，出土地，布鲁塞尔皇家艺术与历史博物馆展藏",
+  "group": [
+    "男性",
+    "成人",
+    "户外活动"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "地面马赛克图像"
+  ],
+  "evidence": true,
+  "evidenceType": "地面马赛克图像",
+  "material": "原作为石质镶嵌画，衣料纤维与织造方式未详",
+  "short": "前景左下男子穿浅赭红束腰短袖衣、白颈巾和灰绿裤，膝部有暗黄色护垫，棕色绑腿外见深色交叉系带。",
+  "background": "阿帕米亚宴厅的大狩猎马赛克用不同组合刻画多名户外活动者。比利时皇家博物馆的介绍归于 5 世纪，马里兰大学服饰研究给出 5 世纪中期至 6 世纪初的分析，并列出左下两犬旁男子的各衣层。",
+  "caveat": "服装色块及配套层次据图像与服饰研究概括。显示色、系结长度、膝垫材料和鞋面结构为演示推定。马赛克是厅堂图像，不能据一例推定所有地区的户外服装。",
+  "sources": [
+    [
+      "Wikimedia Commons · Rjdeadly 拍摄的镶嵌画全景，前景左下为参照，CC BY-SA 4.0",
+      "https://commons.wikimedia.org/wiki/File:Great_Hunt_mosaic,_Apamea.jpg"
+    ],
+    [
+      "比利时皇家美术博物馆 · 阿帕米亚狩猎镶嵌画展览介绍与断代",
+      "https://fine-arts-museum.be/uploads/news/files/museum_life_n_7_255x353mm_web.pdf#page=13"
+    ],
+    [
+      "马里兰大学论文库 · 阿帕米亚狩猎马赛克逐人服饰研究，第 56 页",
+      "https://api.drum.lib.umd.edu/server/api/core/bitstreams/1067d540-31aa-4959-bee5-34e6c7a2232a/content#page=71"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "由独立男模自然站立展示浅赭红短衣、白颈巾、膝部色块和深线系扎的绑腿。"
+  }
+}

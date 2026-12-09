@@ -3191,6 +3191,16 @@ test("Syria renders nine historical periods before catalogue records are loaded"
 });
 
 test("Syria combines region, period and infant filters with a stable detail link", () => {
+  const countryPage = load("?view=time&country=叙利亚");
+  const records = countryPage.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.syriaPeriod)).size, 9);
+  assert.equal(new Set(records.map(item => item.syriaRegion)).size, 6);
+  assert(countryPage.node("#period-rail").children.slice(1).every(period => !period.disabled));
+  assert(records.every(item => item.imageReview?.status === "verified"));
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
   const params = new URLSearchParams({ view: "time", country: "叙利亚",
     syriaRegion: "幼发拉底河流域与东北部", period: "2011 年以来的叙利亚", who: "婴幼儿" });
   const atlas = load("?" + params + "#sy-deir-toddler-cream-pile-2023");

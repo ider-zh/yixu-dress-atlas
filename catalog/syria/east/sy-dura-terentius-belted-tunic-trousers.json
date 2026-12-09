@@ -1,0 +1,45 @@
+{
+  "id": "sy-dura-terentius-belted-tunic-trousers",
+  "title": "杜拉欧罗波斯特伦提乌斯的浅圆领短袍与深裤",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "幼发拉底河流域与东北部",
+  "syriaPeriod": "希腊化、罗马与东罗马时期",
+  "date": 240,
+  "yearRange": [
+    235,
+    245
+  ],
+  "when": "约公元 239 年",
+  "indexPlace": "叙利亚 · 代尔祖尔省·杜拉欧罗波斯帕尔米拉诸神神庙，出土地",
+  "place": "代尔祖尔省·杜拉欧罗波斯帕尔米拉诸神神庙，出土地",
+  "group": [
+    "男性",
+    "成人",
+    "祭礼场合"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "灰泥壁画图像"
+  ],
+  "evidence": true,
+  "evidenceType": "灰泥壁画图像",
+  "material": "壁画为灰泥设色，服装织物未保存",
+  "short": "队列前左方浅衣男子的圆领袍及膝，腰系红褐条带，下穿深色裤。衣摆在前身成褶，便于辨认袍裤分层。",
+  "background": "耶鲁大学美术馆 1931.386 的拉丁文题记标出祭礼委托者尤利乌斯·特伦提乌斯。纽约大学图录指出他是当地罗马指挥官。条目仅以图中前方主持仪式的浅衣男子为例。",
+  "caveat": "壁画支持浅袍、腰带和深裤的配色关系。衣料、缝制、靴鞋和残画难辨的侧搭形状以简朴方式补足。单件仪式画面无法确定城区日常着装。",
+  "sources": [
+    [
+      "纽约大学古代世界研究所 · 特伦提乌斯祭礼壁画、铭文与耶鲁馆藏照片",
+      "https://isaw.nyu.edu/exhibitions/edge-of-empires/highlights/sacrifice"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立真人自然站姿示范圆领浅短袍、腰上红褐横带和深色裤的相邻关系。"
+  }
+}

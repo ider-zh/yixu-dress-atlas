@@ -1,0 +1,44 @@
+{
+  "id": "sy-tabqa-olive-robe-dark-jacket-1985",
+  "title": "塔卜卡乡村男子的橄榄长袍与黑短外套",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "幼发拉底河流域与东北部",
+  "syriaPeriod": "共和国社会与服饰",
+  "date": 1985,
+  "yearRange": [
+    1985,
+    1985
+  ],
+  "when": "1985 年（档案照片纪年）",
+  "indexPlace": "叙利亚 · 拉卡省·塔卜卡附近村落（档案所记摄地）",
+  "place": "拉卡省·塔卜卡附近村落（档案所记摄地）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "叙利亚文化遗产档案彩色照片 EasyDB 50563"
+  ],
+  "evidence": true,
+  "evidenceType": "叙利亚文化遗产档案彩色照片 EasyDB 50563",
+  "material": "可见橄榄色衣料、浅色领襟饰纹、黑色外套与红白格头布，纤维未详。",
+  "short": "选四人合影中最右侧的男子。橄榄绿长袍立领下有细长浅色饰襟，外罩敞开的黑短衣，红白小格头布垂至肩头并以深色头箍压住。",
+  "background": "安德烈亚斯·贝克尔曼 1985 年摄于塔卜卡一带的照片显示，四名男子都戴了红白格头布，而长衣、外套及头布的垂挂方式各不相同。这一条聚焦右侧人物的具体搭配。",
+  "caveat": "档案地点精确至塔卜卡周边，未给出村名。照片下缘不见鞋和完整袍摆，复原用类似布色续接并另拟鞋；其余人物未入图。",
+  "sources": [
+    [
+      "叙利亚文化遗产档案 · 1985 年塔卜卡乡村男子传统着装，Beckermann，50563",
+      "https://syrian-heritage.org/manner-in-ihren-traditionellen-trachten-in-den-dorfern-bei-at-tabqa/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_ottoman",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以原照最右男子的橄榄立领长袍、浅色饰襟、敞开黑短衣和短垂红白格头布为依据。"
+  }
+}
