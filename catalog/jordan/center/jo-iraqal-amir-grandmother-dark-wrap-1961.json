@@ -1,0 +1,44 @@
+{
+  "id": "jo-iraqal-amir-grandmother-dark-wrap-1961",
+  "title": "伊拉克阿米尔祖母汉娜的深色披衣与贴头布巾",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "中部高地、安曼与死海沿岸",
+  "jordanPeriod": "独立初期与约旦两岸",
+  "date": 1961,
+  "yearRange": [
+    1961,
+    1961
+  ],
+  "when": "1961 年",
+  "indexPlace": "约旦 · 安曼省·伊拉克阿米尔村，档案所记拍摄地",
+  "place": "安曼省·伊拉克阿米尔村，档案所记拍摄地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家族彩色档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "家族彩色档案照片",
+  "material": "深色披衣与软头布，织物纤维未鉴定",
+  "short": "祖母的深蓝近黑披衣盖到腿部，体积宽松，折层较长。低包的深棕红头布贴着头顶，颌下可见较窄的棕红边。",
+  "background": "档案 NL_J_2_S_35_022 的最右侧人物被拉普家族档案标作祖母汉娜。她抱住一名幼儿，披衣随坐姿落在膝前。此图与同张相片中的幼儿衣装可互读。",
+  "caveat": "照片无法确认披衣裁片、长度、鞋子、头布背面或深蓝的精确色值；复原仅补全衣身外轮廓。",
+  "sources": [
+    [
+      "美国研究中心 · 拉普档案 NL_J_2_S_35_022",
+      "https://archives.acorjordan.org/s/acor/item/104502"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用独立年长模特在室内长凳上演示近黑披衣和低包深棕红头布，省去原照花草和怀抱幼儿。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "jo-wadi-rum-man-keffiyeh-white-thawb-2004",
+  "title": "瓦迪拉姆青年男子的红白头巾与浅色长袍",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "南部高地、佩特拉与亚喀巴",
+  "jordanPeriod": "1967 年以来的约旦",
+  "date": 2004,
+  "yearRange": [
+    2004,
+    2004
+  ],
+  "when": "2004 年",
+  "indexPlace": "约旦 · 亚喀巴省·瓦迪拉姆，原照拍摄地",
+  "place": "亚喀巴省·瓦迪拉姆，原照拍摄地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有时间地点的彩色摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "有时间地点的彩色摄影",
+  "material": "梭织格纹头巾、黑色绳箍与浅色梭织袍，具体纤维未详",
+  "short": "红白小格头巾由黑色头箍固定；浅色直身袍有小立领、短门襟和胸口贴袋。着装用于野外日常活动。",
+  "background": "尼克·弗雷泽在 2004 年拍摄一名年轻的贝都因男子于瓦迪拉姆生火。原照能够辨认头巾用色、额前固定和长袍的上半身结构。",
+  "caveat": "坐姿和火堆遮住袍脚、鞋与部分袖口；直立轮廓和鞋是复原补全。代表照片所见个体着装。",
+  "sources": [
+    [
+      "尼克·弗雷泽 · 2004 年瓦迪拉姆原照与拍摄说明",
+      "https://commons.wikimedia.org/wiki/File:Bedouinnasserwadirum.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以另设站姿还原小格红白头巾、黑色头箍、浅色小立领长袍和胸袋。"
+  }
+}

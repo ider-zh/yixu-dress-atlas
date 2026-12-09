@@ -1,0 +1,48 @@
+{
+  "id": "jo-dohaleh-black-yellow-glass-bangle",
+  "title": "多哈莱出土黑地绕黄螺纹玻璃镯",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "北部山地、伊尔比德与北段约旦河谷",
+  "jordanPeriod": "十字军诸国、阿尤布与马穆鲁克",
+  "date": 1348,
+  "yearRange": [
+    1179,
+    1517
+  ],
+  "when": "约 12 世纪末至 16 世纪初（墓地考古断代）",
+  "indexPlace": "约旦 · 伊尔比德东南·多哈莱遗址（发掘地点）",
+  "place": "伊尔比德东南·多哈莱遗址（发掘地点）",
+  "group": [
+    "佩戴者未详",
+    "墓葬"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古实物",
+  "material": "黑色玻璃细杆，附黄色玻璃螺线",
+  "short": "黑玻璃镯弧的截面为圆形，外面沿环身连续绕一股较粗的黄玻璃丝。原物残断，研究归为有接缝玻璃镯。",
+  "background": "多哈莱位于今约旦北部。发掘团队依据陶片与钱币，将墓地断在阿尤布至马穆鲁克时期。样品 Doh15（Doh90.A.C4.001.4(44)）刊于成分研究表 1，伴有原件照片与剖面和正视图。研究者比较了此地不同手镯的成型和上色方式。",
+  "caveat": "博物复原将残弧补成闭环。此片的精确制作年份、使用者的身份和服装均未知，图中模特、穿搭和完整环径为演示。",
+  "sources": [
+    [
+      "伦敦大学学院开放档案 · 多哈莱玻璃饰物成分研究",
+      "https://discovery.ucl.ac.uk/id/eprint/10158925/"
+    ],
+    [
+      "研究手稿 · 表 1 的 Doh15 原件照片与结构图",
+      "https://discovery.ucl.ac.uk/id/eprint/10158925/2/Freestone_Composition%20of%20glass%20bracelets%20and%20rings%20from%20the%20Ayyubid-Mamluk%20cemetery%20at%20Dohaleh%2C%20north%20Jordan_AAM2.pdf#page=15"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_mid",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "写实模特佩戴细黑玻璃闭环，保留单股较宽黄色绕线与圆截面，服装和断部环径为示意。"
+  }
+}
