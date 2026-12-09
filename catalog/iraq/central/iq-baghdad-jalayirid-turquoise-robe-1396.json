@@ -1,0 +1,55 @@
+{
+  "id": "iq-baghdad-jalayirid-turquoise-robe-1396",
+  "title": "贾拉伊尔宫廷画卷中的浅绿白缘长袍",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "巴格达、迪亚拉与中部河谷",
+  "iraqPeriod": "后阿拔斯诸政权",
+  "date": 1396,
+  "yearRange": [
+    1396,
+    1396
+  ],
+  "when": "1396 年",
+  "indexPlace": "伊拉克 · 巴格达·手稿抄绘地，画中场景属于文学故事",
+  "place": "巴格达·手稿抄绘地，画中场景属于文学故事",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "有明确纪年的宫廷手绘插图"
+  ],
+  "evidence": true,
+  "evidenceType": "有明确纪年的宫廷手绘插图",
+  "material": "画中见浅绿色衣面和浅色边饰，实物纤维未详",
+  "short": "《胡马伊与胡马雍的婚礼》画页中部偏右，阶梯顶上的人物披一件浅绿色长袍。浅色窄带自颈边沿开襟下垂，袖形收窄，头上有小深帽。",
+  "background": "波斯诗人赫瓦朱·克尔马尼作品集于 1396 年在贾拉伊尔王朝的巴格达抄成。婚礼画页存画家朱奈德的签署，具体人物的服装以手稿画面为直接证据。",
+  "caveat": "这是巴格达所绘文学婚礼，不能推断该人物的生活地点、身份或街头穿用情况；衣料质地、长袍里层和立体剪裁为复原推定。",
+  "sources": [
+    [
+      "大英图书馆 · Add MS 18113 书目与纪年",
+      "https://searcharchives.bl.uk/catalog/032-002028608"
+    ],
+    [
+      "英国图书馆藏婚礼细密画第 45 叶背面 · 画页图像",
+      "https://commons.wikimedia.org/wiki/File:Junaid_002.jpg"
+    ],
+    [
+      "伊斯兰博物馆 · 1396 年巴格达制作地与画家",
+      "https://www.islam.museum/en/object/khamsa-khvaju-kirmani-bl-add-18113/"
+    ],
+    [
+      "耶鲁大学出版社 Blair、Bloom · 婚礼画页著录",
+      "https://aaeportal.com/images/18557/the-wedding-of-humay-and-humayun"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留阶梯顶端人物的浅绿及踝衣、沿开襟的浅色细边和深色小帽，另设素墙、人物与姿势。"
+  }
+}

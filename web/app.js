@@ -181,7 +181,7 @@ const coverIds = new Map([
   ["加拿大", "ca-yukon-ice-patch-moccasin"],
   ["阿根廷", "ar-buenos-aires-immigrant-infant-1912"],
   ["阿曼", "om-muscat-said-turban-1855"],
-  ["伊拉克", "bce-west-2"],
+  ["伊拉克", "iq-ur-puabi-gold-leaf-headdress"],
   ["古巴", "cu-maisi-big-wall-shell-pendant"],
   ["沙特阿拉伯", "sa-dadan-double-belt-tunic"],
   ["俄罗斯", "ru-moscow-infant-1906"],

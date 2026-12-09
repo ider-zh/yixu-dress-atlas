@@ -1,0 +1,48 @@
+{
+  "id": "iq-nineveh-queen-garden-fringe",
+  "title": "尼尼微王后宴饮浮雕上的流苏长衣与叠披",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "北部平原与库尔德山地",
+  "iraqPeriod": "古代两河诸王国",
+  "date": -643,
+  "yearRange": [
+    -645,
+    -640
+  ],
+  "when": "约公元前 645–前 640 年（图像断代）",
+  "indexPlace": "伊拉克 · 尼尼微·库云吉克北宫，浮雕原址",
+  "place": "尼尼微·库云吉克北宫，浮雕原址",
+  "group": [
+    "女性",
+    "王室"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "石刻人物图像"
+  ],
+  "evidence": true,
+  "evidenceType": "石刻人物图像",
+  "material": "石膏浮雕；衣物纤维、底色与圆饰材质未确知",
+  "short": "画中坐于宴席前方的王后戴城垛状冠。长衣袖端与下缘排有细流苏，外披垂向身侧。长衣和外披均见成列圆饰。",
+  "background": "英国博物馆所藏花园宴饮浮雕 BM 124920 来自亚述巴尼拔在尼尼微的北宫。研究者将宴席主宾之一认作王后莉巴利·沙拉特，并以这一图像讨论王后在新亚述宫廷的地位。",
+  "caveat": "石刻不显示织物原色。圆饰是织入、刺绣或金属缀件仍有讨论，衣料、站立时的垂坠及无法直接观察的冠后细节均为试穿推定。",
+  "sources": [
+    [
+      "《古代近东史杂志》· 英国博物馆浮雕 BM 124920，图 7 王后局部",
+      "https://www.degruyterbrill.com/document/doi/10.1515/janeh-2024-0003/html"
+    ],
+    [
+      "《The Art of Queenship in the Hellenistic World》· 尼尼微北宫宴饮浮雕照片与图注",
+      "https://assets.cambridge.org/97810095/02122/excerpt/9781009502122_excerpt.pdf#page=5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_central_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用独立站姿演示低城垛冠、垂披、袖口和下摆的细流苏以及成列圆饰。"
+  }
+}

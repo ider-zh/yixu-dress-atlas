@@ -1,0 +1,43 @@
+{
+  "id": "iq-baghdad-ottoman-red-brocade-1905",
+  "title": "巴格达犹太富裕家庭的红花织锦裙与白泡袖",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "巴格达、迪亚拉与中部河谷",
+  "iraqPeriod": "奥斯曼时期与一战后过渡",
+  "date": 1909,
+  "yearRange": [
+    1900,
+    1919
+  ],
+  "when": "20 世纪初",
+  "indexPlace": "伊拉克 · 巴格达·馆藏服装使用者原居和该套衣服著录地",
+  "place": "巴格达·馆藏服装使用者原居和该套衣服著录地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆馆藏服装实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆馆藏服装实物",
+  "material": "提花丝、蕾丝、细网、奥斯曼金属箔线绣 tel",
+  "short": "深红底的小花连续覆盖裙面，宽吊带从腰节向两肩外张，内搭高圆领白上衣。白袖向外鼓起，胸口可见几道叠饰与镂空边。",
+  "background": "巴比伦犹太遗产中心展出这套巴格达富裕家族留存的服装。馆方指出，面料、金属箔线绣与剪裁分别体现东亚织物、当地奥斯曼绣法和欧洲式样的联系。",
+  "caveat": "展签仅定为 20 世纪初；未确定具体年份。馆方展示可核对衣色与结构，如何穿系、裙背、发式和鞋履仅供示意。",
+  "sources": [
+    [
+      "巴比伦犹太遗产中心 · 20 世纪初巴格达女装及馆藏照片",
+      "https://www.bjhcenglish.com/post/woman-s-outfit-a-special-exhibit"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留红花织锦的宽吊带、白高领内层与蓬袖，将馆藏展品独立重构为真人试穿照片。"
+  }
+}

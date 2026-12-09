@@ -1,0 +1,48 @@
+{
+  "id": "iq-girsu-urnanshe-sons-wrap",
+  "title": "吉尔苏乌尔南舍浮雕中儿子的层叠绺纹短围裙",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "南部冲积平原、沼泽与海湾",
+  "iraqPeriod": "古代两河诸王国",
+  "date": -2480,
+  "yearRange": [
+    -2495,
+    -2465
+  ],
+  "when": "约公元前 2495–前 2465 年（馆方登记）",
+  "indexPlace": "伊拉克 · 济加尔省·吉尔苏（泰洛）K 丘，祭献浮雕出土地",
+  "place": "济加尔省·吉尔苏（泰洛）K 丘，祭献浮雕出土地",
+  "group": [
+    "男性",
+    "王室"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古浮雕图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古浮雕图像",
+  "material": "浮雕为灰岩，衣料纤维与原色未详",
+  "short": "以石板左部上层靠中央圆孔的一位小人物为准。衣块自腰间覆到膝部附近，裙身刻有层叠的短绺纹。与右方国王较长的绺纹裙在比例上有别。",
+  "background": "卢浮宫藏穿孔浮雕 AO 2345 纪念拉伽什统治者乌尔南舍主持建庙。馆方识读右侧国王和随从、四位儿子，并记录衣面上的人名铭刻。",
+  "caveat": "子嗣关系见馆方释读，人物大小也受主从构图影响，实际年龄不明。试穿由青少年外观模特示范围裙比例，素色短袖内搭属于演示，颜色、纤维和腰结为推定。",
+  "sources": [
+    [
+      "卢浮宫 · 乌尔南舍建庙穿孔浮雕 AO 2345 登记与原图",
+      "https://collections.louvre.fr/en/ark:/53355/cl010121763"
+    ],
+    [
+      "芝加哥大学古代文化研究所 · 文物图版及随行子嗣说明，PDF 第 81 页",
+      "https://isac-assets.s3.amazonaws.com/isac-publications/sumerians.pdf?VersionId=uz4oGrMGRZ5wEhNBEr6TNUvfaMl8wQFo#page=81"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_mid_period",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "取上层近中孔小人物的约及膝层叠绺纹围裙，素色内搭仅为展示，另设人物及姿态。"
+  }
+}

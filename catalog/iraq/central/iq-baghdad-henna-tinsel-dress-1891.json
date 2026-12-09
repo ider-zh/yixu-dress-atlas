@@ -1,0 +1,43 @@
+{
+  "id": "iq-baghdad-henna-tinsel-dress-1891",
+  "title": "巴格达犹太婚礼染手礼的细砂色绸裙",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "巴格达、迪亚拉与中部河谷",
+  "iraqPeriod": "奥斯曼时期与一战后过渡",
+  "date": 1891,
+  "yearRange": [
+    1891,
+    1891
+  ],
+  "when": "1891 年",
+  "indexPlace": "伊拉克 · 巴格达·馆刊所载地点",
+  "place": "巴格达·馆刊所载地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有馆藏号的服装实物"
+  ],
+  "evidence": true,
+  "evidenceType": "有馆藏号的服装实物",
+  "material": "丝缎、丝与蕾丝缎带、金属箔线刺绣，网纱金属线绣内衣",
+  "short": "棕砂色细竖纹面料垂为长裙。胸前网纱片以深蓝皱褶带框出，袖口明显外展，腰节与下裙各饰一圈带浅边的蓝色细波纹。",
+  "background": "纽约犹太博物馆《Veiled Meanings》展览刊载以色列博物馆的巴格达染手礼服 B83.0099、B82.00935。细绸与金属线刺绣可与同地后出的红织锦长裙对读。",
+  "caveat": "馆藏图保留正面织纹与边饰；穿戴者、发式、后背闭合与鞋履未由正面照片确定，模型采用简化姿态与装饰。",
+  "sources": [
+    [
+      "纽约犹太博物馆 · 以色列博物馆藏 1891 年染手礼服，展览清单第 6 页",
+      "https://s3.amazonaws.com/tjmassets/exhibition_pdfs/Veiled_Meanings_Exhibition_Checklist.pdf#page=6"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以成人展示细竖纹棕砂色丝裙、蓝皱带框白网纱胸片、下摆蓝细波纹和宽袖口。"
+  }
+}

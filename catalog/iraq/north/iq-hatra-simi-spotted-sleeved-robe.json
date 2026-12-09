@@ -1,0 +1,51 @@
+{
+  "id": "iq-hatra-simi-spotted-sleeved-robe",
+  "title": "哈特拉西米公主像的圆点纹袖与放射形颈饰",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "北部平原与库尔德山地",
+  "iraqPeriod": "阿契美尼德至萨珊时期",
+  "date": 150,
+  "yearRange": [
+    101,
+    200
+  ],
+  "when": "公元 2 世纪",
+  "indexPlace": "伊拉克 · 尼尼微省·哈特拉，出土地",
+  "place": "尼尼微省·哈特拉，出土地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "石雕人物像"
+  ],
+  "evidence": true,
+  "evidenceType": "石雕人物像",
+  "material": "伊拉克博物馆石雕上所见圆点纹衣、头冠、披纱及颈饰。",
+  "short": "配对展出的两尊女像中，较小的左像戴高圆冠与垂纱。短坠在领口呈放射状排列，袖面排列细圆纹，腰际斜褶过渡至下摆竖褶。",
+  "background": "展示资料将小像辨认为西米公主、较大者为她的母亲多沙弗丽。两像出自哈特拉并由伊拉克博物馆保管。这一条记录西米像上可见的袖纹、垂褶与颈饰。",
+  "caveat": "雕像相对较小无法确定人物年龄。服装颜色、袖纹材质、纱线、鞋履和褶裥的完整组织未能核验。示范者使用成人模特，动作和场景另拟。",
+  "sources": [
+    [
+      "伊拉克博物馆展品实物照 · 母女并列展陈",
+      "https://commons.wikimedia.org/wiki/File:Statues_of_princess_Doshafri_and_her_daughter_princess_Simi,_form_Hatra,_Iraq._2nd_century_CE._Iraq_Museum.jpg"
+    ],
+    [
+      "拉菲代因博物馆数字图录 · 多沙弗丽和西米的年代与归属",
+      "https://www.rafidainiraq.com/en/museum/x_doshafri/"
+    ],
+    [
+      "《世界历史百科》· 西米公主像",
+      "https://www.worldhistory.org/image/10858/statue-of-princess-simi-from-hatra/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "依较小的左侧原像展示圆冠、落纱、放射坠饰、圆点袖纹和下摆竖褶。"
+  }
+}

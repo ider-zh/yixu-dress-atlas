@@ -1,0 +1,51 @@
+{
+  "id": "iq-samarra-dancer-blue-robed-abbasid",
+  "title": "萨迈拉宫廷壁画右侧舞者的蓝旋纹长衣",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "巴格达、迪亚拉与中部河谷",
+  "iraqPeriod": "伊斯兰早期与阿拔斯时期",
+  "date": 864,
+  "yearRange": [
+    836,
+    892
+  ],
+  "when": "公元 9 世纪，萨迈拉作为阿拔斯宫廷中心时期",
+  "indexPlace": "伊拉克 · 萨拉赫丁省·萨迈拉焦萨克·哈卡尼宫，壁画出土地",
+  "place": "萨拉赫丁省·萨迈拉焦萨克·哈卡尼宫，壁画出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "壁画残迹与考古彩色图版"
+  ],
+  "evidence": true,
+  "evidenceType": "壁画残迹与考古彩色图版",
+  "material": "壁画表现浅色帽、霜蓝与深蓝曲线纹衣和暖浅色斜褶；衣料纤维未知。",
+  "short": "右侧舞者穿蓝色长袖长衣，胸腹可见近同心的旋纹，下摆的弯线沿垂褶延伸。浅色披布弧垂前胸，另有长端从两臂旁下落。浅圆帽与长辫构成头部轮廓。",
+  "background": "该图出自萨迈拉宫苑墙面，与赫茨费尔德早期发掘资料有关。柏林国家博物馆留有彩色影像，完整图案可与发掘者的彩色摹本相参。",
+  "caveat": "人物常被称为女舞者，也有研究解读为男性青年，所以性别不作判断。色彩依留存壁画和赫茨费尔德彩色摹本近似处理，织物组织、原衣裁法及披布固定结构未详。",
+  "sources": [
+    [
+      "柏林国家博物馆 · 萨迈拉双舞者彩色档案，2769753",
+      "https://id.smb.museum/object/2769753"
+    ],
+    [
+      "赫茨费尔德考古彩色复原图 · 1927 年《萨迈拉壁画》",
+      "https://commons.wikimedia.org/wiki/File:Dancers_fresco_(copy),_Samarra,_Jawsaq_al-Khaqani_palace,_9th_century.jpg"
+    ],
+    [
+      "盖蒂保护研究所论文集 · 萨迈拉建筑与装饰，印刷图版讨论",
+      "https://d2aohiyo3d3idm.cloudfront.net/publications/virtuallibrary/0892368500.pdf#page=29"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "真人演示右侧舞者的蓝旋纹长衣、浅弧披布、长带端与长辫，另拟静立姿态。"
+  }
+}

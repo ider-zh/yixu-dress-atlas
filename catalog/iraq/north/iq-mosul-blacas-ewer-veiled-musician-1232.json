@@ -1,0 +1,47 @@
+{
+  "id": "iq-mosul-blacas-ewer-veiled-musician-1232",
+  "title": "摩苏尔布拉卡水壶上的蒙面女乐师衣装",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "北部平原与库尔德山地",
+  "iraqPeriod": "伊斯兰早期与阿拔斯时期",
+  "date": 1232,
+  "yearRange": [
+    1232,
+    1232
+  ],
+  "when": "公元 1232 年（器物铭文纪年）",
+  "indexPlace": "伊拉克 · 摩苏尔·布拉卡水壶制作地",
+  "place": "摩苏尔·布拉卡水壶制作地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "镶嵌金工人物图像"
+  ],
+  "evidence": true,
+  "evidenceType": "镶嵌金工人物图像",
+  "material": "器物为黄铜嵌银、铜；图中衣料纤维、颜色未知",
+  "short": "选取图 38 镶嵌场景右方的拨弦女乐师。她头戴边缘贴近眉上、两侧下垂的头覆布，鼻口另以面巾遮挡，胸前为一条横边，较宽的衣袖可见卷叶状装饰。",
+  "background": "布拉卡水壶由舒贾·伊本·马纳署名，铭文标明 1232 年制作于摩苏尔。大都会艺术博物馆图录将这一画面识别为蒙面的弹琴者，属于壶体所绘的宫廷人物场景。",
+  "caveat": "银、铜与黄铜的色差属于金工媒材，不能用来确定布料颜色。试穿将器物上可见的遮覆范围、衣袖轮廓与装饰转为独立穿着摄影，搭接方式与下身衣层为推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 《Court and Cosmos》，图 38 布拉卡水壶女乐师局部",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Court_and_Cosmos.pdf#page=90"
+    ],
+    [
+      "英国博物馆 · 1866,1229.61，布拉卡水壶实物、铭文年代与制作地",
+      "https://islamicworld.britishmuseum.org/collection/RRM9747/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_central_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用不同姿态展示贴眉头覆、遮鼻口面巾、直宽袖部卷叶纹和胸前横边，不复制人物面貌及琴姿。"
+  }
+}

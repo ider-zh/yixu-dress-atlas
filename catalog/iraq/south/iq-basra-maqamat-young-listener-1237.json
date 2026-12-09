@@ -1,0 +1,48 @@
+{
+  "id": "iq-basra-maqamat-young-listener-1237",
+  "title": "《哈里里玛卡梅》巴士拉听讲少年淡蓝衣与袖带",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "南部冲积平原、沼泽与海湾",
+  "iraqPeriod": "伊斯兰早期与阿拔斯时期",
+  "date": 1236,
+  "yearRange": [
+    1236,
+    1237
+  ],
+  "when": "公元 1236–1237 年（抄本纪年）",
+  "indexPlace": "伊拉克 · 巴士拉·文学画面所指地点，抄本制作城市未定",
+  "place": "巴士拉·文学画面所指地点，抄本制作城市未定",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "写本彩绘原页"
+  ],
+  "evidence": true,
+  "evidenceType": "写本彩绘原页",
+  "material": "手抄本颜料表现浅蓝衣、深色上臂带和暗红褐色帽巾，实际织物质地不详。",
+  "short": "第 164 叶背面栏杆后最左侧的无须小像穿浅蓝衣，长袖上臂横有深色宽纹带。帽巾是暗红至褐色的低圆轮廓，紧贴额侧。",
+  "background": "法国国家图书馆以「阿布·宰德在巴士拉清真寺」编目这一页，也为画面标注了儿童和织纹袖带。此图录选取靠近栏杆的最左一位较年少形象。",
+  "caveat": "来源为故事插画，不能据原图确定具体年龄、姓名或精确染料。左侧栏杆遮挡下装，复原聚焦上衣、袖带和帽巾，书本与可见正面缝线为演示。绘制地与故事设定地分别记录。",
+  "sources": [
+    [
+      "法国国家图书馆 Mandragore · 巴士拉清真寺原叶 f. 164v",
+      "https://mandragore.bnf.fr/ark:/12148/cgfbt5394p"
+    ],
+    [
+      "法国国家图书馆原叶扫描 · 第 50 幕巴士拉",
+      "https://commons.wikimedia.org/wiki/File:Folio_164b,_Maqama_no.50_of_Basra.png"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "选取栏杆旁年轻听者，复原淡蓝上衣、上臂深带和暗红褐帽巾，人物和场景另拟。"
+  }
+}
