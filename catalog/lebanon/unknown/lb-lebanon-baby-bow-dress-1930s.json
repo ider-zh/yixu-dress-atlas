@@ -1,0 +1,45 @@
+{
+  "id": "lb-lebanon-baby-bow-dress-1930s",
+  "title": "黎巴嫩育儿肖像中幼儿的肩结与斜叠裙衣",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "地点未详",
+  "lebanonPeriod": "奥斯曼撤出与法国委任统治",
+  "date": 1935,
+  "yearRange": [
+    1930,
+    1940
+  ],
+  "when": "约 1930–1940 年",
+  "indexPlace": "黎巴嫩 · 黎巴嫩，档案未注明城市或村镇",
+  "place": "黎巴嫩，档案未注明城市或村镇",
+  "group": [
+    "儿童",
+    "幼儿",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家庭档案肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "家庭档案肖像",
+  "material": "织物与丝带状饰件，纤维及原色未录",
+  "short": "照中被抱幼儿的胸前是细密纹样衣片，两边肩上缀浅色大结，长结带垂下。外层浅布斜垂在裙前，裙下缘见深色密纹；额前另戴浅色窄带。",
+  "background": "阿拉伯图像基金会 Marianne Khoury 收藏 0046kh00005 编为年轻照护者抱孩子，年代约 1930 至 1940 年，地点仅列黎巴嫩。背景有摄影道具与婴儿车。本条取照片右上方孩子所穿，一套独立示范。",
+  "caveat": "影像不能判定幼儿确切年龄、性别、胸饰工艺、鞋或原色。复原加用低饱和浅布和坐姿，以示衣料层次。",
+  "sources": [
+    [
+      "阿拉伯图像基金会 · 照护者与幼儿肖像 0046kh00005",
+      "https://arabimagefoundation.org/collections/0046kh/0046kh00005"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用独立、着装完整的幼儿模特保留双肩浅缎结、密纹胸片和前襟斜叠垂布，不再现场景或人物面貌。"
+  }
+}

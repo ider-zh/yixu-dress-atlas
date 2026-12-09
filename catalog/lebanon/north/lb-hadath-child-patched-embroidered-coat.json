@@ -1,0 +1,43 @@
+{
+  "id": "lb-hadath-child-patched-embroidered-coat",
+  "title": "哈达特出土蓝缘与格布补片童外衣",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "北部山地、的黎波里与阿卡尔",
+  "lebanonPeriod": "十字军诸国、阿尤布与马穆鲁克",
+  "date": 1275,
+  "yearRange": [
+    1201,
+    1300
+  ],
+  "when": "公元 13 世纪",
+  "indexPlace": "黎巴嫩 · 黎巴嫩北部·卡迪沙河谷阿西哈达特洞穴（出土地）",
+  "place": "黎巴嫩北部·卡迪沙河谷阿西哈达特洞穴（出土地）",
+  "group": [
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古纺织品"
+  ],
+  "evidence": true,
+  "evidenceType": "考古纺织品",
+  "material": "棉、亚麻、丝线刺绣",
+  "short": "淡色童外衣的一侧内襟及领边有窄蓝边。近肩的衣料可见红褐与深色的密集绣纹，内侧下摆缝入格纹补片，补强磨损的织物。",
+  "background": "阿贝格基金会展示的黎巴嫩文物总局 116360 号童外衣，属于阿西哈达特洞穴保留的中世纪衣料。实物反面的补缀提供了反复维修和再利用旧布的证据。",
+  "caveat": "馆照将前片向外翻开，不能据此确定穿着时的扣合方式。复原以敞口展示边缘与修补逻辑，内搭、裤、鞋及原穿着者性别未定。",
+  "sources": [
+    [
+      "阿贝格基金会 · Assi el-Hadath 洞穴展览，黎巴嫩文物总局 116360 号童外衣",
+      "https://abegg-stiftung.ch/en/ausstellungen/das-letzte-gewand-grabfunde-aus-der-hohle-assi-el-hadath-im-libanon"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立儿童模特试穿淡色外衣，强调低调窄蓝边、红褐与深色肩部绣纹；格布补片来自外衣内侧，衣长、鞋与服装扣合方式据实说明。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "lb-sidon-sarcophagus-mourner-veil",
+  "title": "西顿哭女石棺上的包头披巾与垂褶长衣",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "南部沿海与高地",
+  "lebanonPeriod": "青铜时代、腓尼基与波斯时期",
+  "date": -355,
+  "yearRange": [
+    -360,
+    -350
+  ],
+  "when": "约公元前 360–350 年",
+  "indexPlace": "黎巴嫩 · 南部省·赛达（古西顿），王家墓地（出土地）",
+  "place": "南部省·赛达（古西顿），王家墓地（出土地）",
+  "group": [
+    "女性",
+    "成人",
+    "丧礼图像"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "大理石石棺镂刻"
+  ],
+  "evidence": true,
+  "evidenceType": "大理石石棺镂刻",
+  "material": "石棺为大理石，织物材料未详",
+  "short": "短边三位女性最右侧的形象以一整幅披料罩至头顶并围住肩背，腰际有多道叠褶，襟片中下部在身侧垂落。里层长衣、低垂衣摆及脚部在像下端可见。",
+  "background": "伊斯坦布尔考古博物馆 368 号石棺在西顿王家墓地出土，柱间女子的多种裹披与哀悼姿态构成棺身图像。本条取所示侧面中靠转角的短边女性。作品的表现手法同时联系到希腊雕刻与东地中海丧仪，未必反映同地所有女性的习惯。",
+  "caveat": "浮雕可见覆盖范围、内外两层和腰间布褶，不能确认针脚及织物材料。实物有少量残留色，试穿的颜色与褶数为推定。",
+  "sources": [
+    [
+      "Livius · 西顿王家墓地哭女石棺及原件全景",
+      "https://www.livius.org/pictures/lebanon/saida-sidon/sidon-royal-tombs/sidon-royal-tombs-chamber-1-sarcophagus-of-the-mourning-women/"
+    ],
+    [
+      "土耳其文化资产与博物馆总局数字馆 · 哭女石棺",
+      "https://artsandculture.google.com/asset/the-sarcophagus-of-mourning-women/2QFG3GZr44K07Q"
+    ],
+    [
+      "Museum With No Frontiers · 博物馆合作目录",
+      "https://sharinghistory.museumwnf.org/database_item.php?id=object%3BAWE%3Btr%3B184%3Ben"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用另设面貌与站姿的人展示头披与裙衣两层、腰际横褶、长下摆和赤足。"
+  }
+}

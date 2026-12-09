@@ -1,0 +1,48 @@
+{
+  "id": "lb-arqa-bronze-ribbed-garment-pin",
+  "title": "泰勒阿尔卡中期青铜时代墓中的瓜棱头铜针",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "北部山地、的黎波里与阿卡尔",
+  "lebanonPeriod": "青铜时代、腓尼基与波斯时期",
+  "date": -1688,
+  "yearRange": [
+    -1850,
+    -1525
+  ],
+  "when": "约公元前 1850–前 1525 年（泰勒阿尔卡出土层位范围）",
+  "indexPlace": "黎巴嫩 · 阿卡尔省·泰勒阿尔卡遗址 13.76 号墓（出土地）",
+  "place": "阿卡尔省·泰勒阿尔卡遗址 13.76 号墓（出土地）",
+  "group": [
+    "佩戴者未详",
+    "墓葬"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "出土金属实物考古图"
+  ],
+  "evidence": true,
+  "evidenceType": "出土金属实物考古图",
+  "material": "青铜",
+  "short": "01/342.1 号针头呈有棱瓣的圆鼓形，顶视图可见放射状轮廓。针头下半段密布横纹，往下收细，末段为平滑细杆。",
+  "background": "法国泰勒阿尔卡发掘队在遗址第 13 层的 13.76 号墓找到此针，同处还出有带折腹的陶碗与小壶。墓葬资料图中的最左器物即该青铜针，局地分期据该遗址层位研究。",
+  "caveat": "报告确定其为墓中针状器物，没有出土织物、固定位置或使用者性别的结论。图中以它固定肩巾属于有根据的穿用示意，不能证明原来的搭法；织物和模特均另设。",
+  "sources": [
+    [
+      "Hanan Charaf · 泰勒阿尔卡 13.76 号墓随葬品考古原图",
+      "https://www.academia.edu/figures/8818549/figure-14-tomb-discovered-in-in-level-mb-ii-at-tell-arqa"
+    ],
+    [
+      "格罗宁根大学档案 · 泰勒阿尔卡第 13 层中期青铜时代分期",
+      "https://pure.rug.nl/ws/portalfiles/portal/698646960/Hermann_Genz_Baal_21.pdf#page=37"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用独立真人展示从肩巾中露出的瓜棱形青铜顶部及上段横纹，同时提示使用位置属于推定。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lb-akkar-child-striped-shirt-2016",
+  "title": "阿卡尔女孩的粉黑横纹圆领短袖",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "北部山地、的黎波里与阿卡尔",
+  "lebanonPeriod": "1991 年以来的黎巴嫩",
+  "date": 2016,
+  "yearRange": [
+    2016,
+    2016
+  ],
+  "when": "2016 年 8 月 24 日",
+  "indexPlace": "黎巴嫩 · 阿卡尔省·摄影师记作 054 的安置点，原照拍摄地",
+  "place": "阿卡尔省·摄影师记作 054 的安置点，原照拍摄地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有准确拍摄日期和地点的彩色摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "有准确拍摄日期和地点的彩色摄影",
+  "material": "针织短袖 T 恤；织物纤维未见记录",
+  "short": "粉底与黑色横纹均匀排布，衣身和短袖纹向连续；圆领用近珊瑚粉素色细带收口。",
+  "background": "摄影师马萨拉·米卡蒂刊载一张摄于 2016 年 8 月 24 日的彩色画面，说明为阿卡尔安置点一名女孩抱幼儿。本条取画面右方女孩的粉黑条纹短袖，作为在黎巴嫩北部居住的叙利亚难民家庭日常穿着个案。",
+  "caveat": "原照片只见上身，具体年龄未知，裤装、衣摆和精确针织结构是复原补充；不可由单一照片代表阿卡尔或叙利亚服饰习惯。",
+  "sources": [
+    [
+      "摄影师 Massarah Mikati · 2016 年 8 月 24 日阿卡尔照片（页面作品组，编号 DSC00927）",
+      "https://www.massarahmikati.com/"
+    ],
+    [
+      "摄影师公布的该图原件",
+      "https://images.squarespace-cdn.com/content/v1/57a508af893fc0f0fd8442ea/1479218606774-H08XZ3RWQ5DPDCX08A04/DSC00927.JPG"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用新儿童模特在中性室内独坐表现粉底黑横纹及粉色圆领边，不复制拥抱、背景和面貌。"
+  }
+}

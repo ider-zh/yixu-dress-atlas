@@ -1,0 +1,48 @@
+{
+  "id": "lb-tripoli-embroidered-open-coat-1830s",
+  "title": "的黎波里女子的缘绣开襟长外衣与宽腰巾",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "北部山地、的黎波里与阿卡尔",
+  "lebanonPeriod": "奥斯曼时期",
+  "date": 1835,
+  "yearRange": [
+    1830,
+    1840
+  ],
+  "when": "1830–1840 年服饰（20 世纪 60 年代回顾图）",
+  "indexPlace": "黎巴嫩 · 北黎巴嫩·的黎波里，图注所指服饰地点",
+  "place": "北黎巴嫩·的黎波里，图注所指服饰地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "国立旅游委员会回顾性服饰线描"
+  ],
+  "evidence": true,
+  "evidenceType": "国立旅游委员会回顾性服饰线描",
+  "material": "图为黑白线描，实衣纤维、原色与绣线未标注",
+  "short": "深浅相间的两道饰边沿深色长外衣开襟延伸至下摆。里面是浅色上衣及裤口收束的宽腿下衣。腰部缠宽巾，头上叠戴小饰帽和背垂长纱。",
+  "background": "贝鲁特美国大学保存黎巴嫩国立旅游委员会在 20 世纪 60 年代制作的传统服饰画。所用图题为「1830–1840 年北黎巴嫩的黎波里女子」，表现开襟外衣、低垂围腰与浅色宽腿下衣的组合。",
+  "caveat": "依据为后世回顾线描，1830–1840 年是图注所标服饰年代，原图绘于 20 世纪 60 年代。线描衣缘为细密环纹，复原稍扩宽并用植物金纹示意；衣色、绣线材质、鞋与后幅结构同属推定。",
+  "sources": [
+    [
+      "贝鲁特美国大学图书馆 · Traditional Lebanese Costume Collection，的黎波里女子回顾线描",
+      "https://online-exhibit.aub.edu.lb/exhibits/show/voices-of-influence--women-sha/social-customs-and-rites-colle/traditional-lebanese-costume-c"
+    ],
+    [
+      "贝鲁特美国大学图书馆 · 1960 年代服饰藏品编目及各图标题",
+      "https://www.aub.edu.lb/Libraries/asc/Collections/Documents/FindingAids/TraditionalLebaneseCostumeCollectionFA.pdf"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立人物演示绘图的深色饰边开襟长衣、浅色宽腿衣、三叠腰巾与透纱，色彩和材质为示意。"
+  }
+}

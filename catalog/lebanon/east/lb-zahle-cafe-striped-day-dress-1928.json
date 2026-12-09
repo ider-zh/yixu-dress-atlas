@@ -1,0 +1,44 @@
+{
+  "id": "lb-zahle-cafe-striped-day-dress-1928",
+  "title": "扎赫勒咖啡馆照中女子的横竖换纹连衣裙",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "贝卡谷地与东部山麓",
+  "lebanonPeriod": "奥斯曼撤出与法国委任统治",
+  "date": 1928,
+  "yearRange": [
+    1928,
+    1928
+  ],
+  "when": "1928 年 9 月 28 日",
+  "indexPlace": "黎巴嫩 · 贝卡省·扎赫勒 Kraitime 咖啡馆，档案与照片题记所载摄地",
+  "place": "贝卡省·扎赫勒 Kraitime 咖啡馆，档案与照片题记所载摄地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家庭档案合照"
+  ],
+  "evidence": true,
+  "evidenceType": "家庭档案合照",
+  "material": "织物，纤维、织法与原色未录",
+  "short": "合照左侧女子穿浅色长袖内衣，外裙胸前有宽横条；裙身沿低腰向下改为深浅相间的宽竖条。侧边另点缀浅色小点纹。",
+  "background": "阿拉伯图像基金会 Marianne Khoury 收藏 0046kh00006，是扎赫勒 Kraitime 咖啡馆的一张合照。原相纸下方写有扎赫勒与 1928 年 9 月 28 日。左侧女子的条纹裙和照片中其他人的正装共同记录了当时扎赫勒一次社交场合的穿着。",
+  "caveat": "照片为单色。横竖条纹转换、落腰轮廓和长袖层次可见，原色、面料、背部开合和鞋细节均为复原推定。",
+  "sources": [
+    [
+      "阿拉伯图像基金会 · 扎赫勒咖啡馆合照 0046kh00006",
+      "https://www.arabimagefoundation.org/collections/0046kh/0046kh00006"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "不同人物与站姿呈现胸前横条、裙身竖条、浅袖和低腰轮廓；不用原照咖啡馆与人物群。"
+  }
+}

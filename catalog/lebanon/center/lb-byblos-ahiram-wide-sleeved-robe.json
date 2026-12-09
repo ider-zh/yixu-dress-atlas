@@ -1,0 +1,53 @@
+{
+  "id": "lb-byblos-ahiram-wide-sleeved-robe",
+  "title": "比布鲁斯阿希拉姆石棺上的宽短袖长衣",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "贝鲁特与黎巴嫩山",
+  "lebanonPeriod": "青铜时代、腓尼基与波斯时期",
+  "date": -990,
+  "yearRange": [
+    -1300,
+    -975
+  ],
+  "when": "铭文约公元前 1000–975 年，石棺年代或更早",
+  "indexPlace": "黎巴嫩 · 黎巴嫩山省·比布鲁斯王家墓地五号墓（出土地）",
+  "place": "黎巴嫩山省·比布鲁斯王家墓地五号墓（出土地）",
+  "group": [
+    "男性",
+    "成人",
+    "王室形象"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "石棺浮雕"
+  ],
+  "evidence": true,
+  "evidenceType": "石棺浮雕",
+  "material": "石棺为石灰岩，衣物纤维未详",
+  "short": "浮雕左侧坐者上衣的袖幅宽，袖口在上臂至肘前。袍料覆盖躯干和膝部，近身衣褶靠边部和斜线表现。",
+  "background": "贝鲁特国家博物馆 2086 号石棺出土于比布鲁斯王家墓地第五号墓。Jessica L. Nitschke 将坐姿男性识作王者，在论文图 10 中以其宽短袖长衣作为腓尼基艺术中袍服的实例。石刻有奉献及宴饮图像，所见属于纪念性的王室形象。",
+  "caveat": "短宽袖和坐姿衣褶可见。领口、全身衣长、布料本色、腰际固定、窄头带和鞋均为复原推定。王者身份来自场景和墓葬归属，历史人物面貌无从确定。石棺和铭文可能并非同年制作，排序以铭文年代为参照。",
+  "sources": [
+    [
+      "意大利国家研究委员会 · Nitschke 腓尼基服饰研究，图 10（贝鲁特国家博物馆 2086）",
+      "https://open.rstfen.cnr.it/index.php/rsf/article/download/313/125/1482#page=21"
+    ],
+    [
+      "俄亥俄州立大学 DEAPS · 阿希拉姆石棺铭文释读与断代",
+      "https://deaps.osu.edu/text_objects/11441"
+    ],
+    [
+      "密歇根大学文献库 · 石棺可能早于铭文的断代意见",
+      "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/58435/1/jfletcha_1.pdf#page=161"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立真人站姿展示宽短袖与长袍的比例，布色、站姿衣褶、鞋与发带仅作示意。"
+  }
+}

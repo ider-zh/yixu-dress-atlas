@@ -1,0 +1,44 @@
+{
+  "id": "lb-beqaa-camp-white-blouse-dark-skirt-1982",
+  "title": "贝卡谷地营地访谈中的浅色翻领衫与深裙",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "贝卡谷地与东部山麓",
+  "lebanonPeriod": "内战时期",
+  "date": 1982,
+  "yearRange": [
+    1982,
+    1982
+  ],
+  "when": "1982 年",
+  "indexPlace": "黎巴嫩 · 贝卡谷地·营地（原图说明未记具体营名），档案所记拍摄地",
+  "place": "贝卡谷地·营地（原图说明未记具体营名），档案所记拍摄地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "收藏发表的黑白纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "收藏发表的黑白纪实照片",
+  "material": "浅色短袖衬衣与深色裙装；面料成分与实物色值未记",
+  "short": "短袖浅衬衣有小翻领，上衣和深色宽松裙装在腰部形成明显反差。原照有坐姿褶，裙面向腿部铺开。",
+  "background": "黎巴嫩圣约瑟夫大学《Regards》刊载的莫妮卡·毛雷尔照片资料，标明 1982 年贝卡谷地难民营的访谈场景。左侧是毛雷尔，本条取右侧的受访女子。该个案保存了营地生活中普通浅衬衣与深色下装的穿用关系。",
+  "caveat": "右侧人物身份、年龄及黑白影像中的实际颜色和纤维未记。裙长受坐姿遮挡，复原所见深色平底鞋和站立衣长是填补。",
+  "sources": [
+    [
+      "黎巴嫩圣约瑟夫大学《Regards》· 莫妮卡·毛雷尔照片收藏，第 123 页，照片下半",
+      "https://journals.usj.edu.lb/regards/en/article/download/1597/1252/2341#page=16"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用独立站姿模特复原浅色小翻领、卷起的短袖、深色宽松裙装和原件的明暗搭配，鞋履和衣长另作示意。"
+  }
+}

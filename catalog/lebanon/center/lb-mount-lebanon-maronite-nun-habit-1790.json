@@ -1,0 +1,53 @@
+{
+  "id": "lb-mount-lebanon-maronite-nun-habit-1790",
+  "title": "黎巴嫩山马龙派修女的青蓝颈巾与深色罩袍",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "贝鲁特与黎巴嫩山",
+  "lebanonPeriod": "奥斯曼时期",
+  "date": 1790,
+  "yearRange": [
+    1787,
+    1790
+  ],
+  "when": "约 1787–1790 年刊行",
+  "indexPlace": "黎巴嫩 · 黎巴嫩山（德法双语版画标明的服饰地点）",
+  "place": "黎巴嫩山（德法双语版画标明的服饰地点）",
+  "group": [
+    "女性",
+    "成人",
+    "宗教服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "手工设色服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "手工设色服饰版画",
+  "material": "版画表现深色罩布、青蓝色包颈和褐色长袍，纤维未知",
+  "short": "版画女子将青蓝色布巾包至下颌，深色罩袍由头顶覆至背后和地面。前襟敞开，褐袍从胸上起纵褶，长袖围住手腕。",
+  "background": "曼海姆 C. F. Schwan 刊行的德法双语服饰版画把该人物题作黎巴嫩山的马龙派修女。鲁昂市立图书馆藏 Montbret g 2614-2 第 38 图由法国国家图书馆 Gallica 提供数字副本。配图供识别修服样式，不能据此判断某名修女的个人服装。",
+  "caveat": "设色是版画记录，未必等同于衣物实色。衣料、衣身缝合方式、罩袍具体固定法及底层鞋履为试穿推定；图像不描绘确定的历史人物或具体修院。",
+  "sources": [
+    [
+      "Gallica · 鲁昂市立图书馆藏黎巴嫩山马龙派修女版画 btv1b100507968",
+      "https://gallica.bnf.fr/ark:/12148/btv1b100507968"
+    ],
+    [
+      "PICRYL · 同一版画数字图与刊年、印行者、馆藏编号",
+      "https://picryl.com/media/maronitische-klosterfrau-vom-berge-libanon-religieuse-maronite-au-mont-libanon-f1302d"
+    ],
+    [
+      "Anna Hager · 2025 年 ICO 第 109 期第 14 页同一版画图证及说明",
+      "https://www.kaoe.at/dl/KrtKJKJKMlMoMJqx4KJK/ICO-Zeitung_109_v09_FINAL_Webqualita_t_pdf#page=14"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年模特试穿青蓝色贴颈布巾、带帽深罩袍与垂地褐色长衣，另设双臂自然放松的姿势；衣料与后部裁片属推定。"
+  }
+}

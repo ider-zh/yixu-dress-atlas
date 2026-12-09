@@ -1,0 +1,44 @@
+{
+  "id": "lb-baalbek-roman-double-diadem",
+  "title": "巴勒贝克罗马时期女像的双层头冠",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "贝卡谷地与东部山麓",
+  "lebanonPeriod": "希腊化、罗马与东罗马时期",
+  "date": 212,
+  "yearRange": [
+    200,
+    225
+  ],
+  "when": "约公元 200–225 年",
+  "indexPlace": "黎巴嫩 · 巴勒贝克—希尔米勒省·巴勒贝克（出土地）",
+  "place": "巴勒贝克—希尔米勒省·巴勒贝克（出土地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "大理石雕像残件"
+  ],
+  "evidence": true,
+  "evidenceType": "大理石雕像残件",
+  "material": "雕像为大理石，真实头冠材质未详",
+  "short": "一件低宽冠形头饰从中分波浪发式后方立起，宽弧上片下方有较窄的第二道弧边。耳部和头发上的孔提示雕像曾另装饰物。",
+  "background": "卢浮宫 MNC 1100（MA 2660）号女性雕像头部出自巴勒贝克，馆方将其断在公元三世纪第一季度。现存雕像只及头颈，馆录明确记有双层冠及波浪发式。",
+  "caveat": "上片边沿局部缺失，双冠原色、面板厚薄与发饰的真实材料不明。图中金属质感、单坠耳饰、上衣与发冠背面接合方式属于试穿推定。",
+  "sources": [
+    [
+      "卢浮宫 · 巴勒贝克女像 MNC 1100 / MA 2660",
+      "https://collections.louvre.fr/en/ark:/53355/cl010123244"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留双弧冠的轮廓与下缘、中分波浪发式；面貌、衣服和颜色另设。"
+  }
+}

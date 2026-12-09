@@ -1,0 +1,49 @@
+{
+  "id": "lb-mount-lebanon-druze-tall-veiled-headdress-1889",
+  "title": "黎巴嫩山德鲁兹女子的高锥冠与长罩纱",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "贝鲁特与黎巴嫩山",
+  "lebanonPeriod": "奥斯曼时期",
+  "date": 1889,
+  "yearRange": [
+    1889,
+    1889
+  ],
+  "when": "1889 年",
+  "indexPlace": "黎巴嫩 · 黎巴嫩山，原照片题名所指人物地域",
+  "place": "黎巴嫩山，原照片题名所指人物地域",
+  "group": [
+    "女性",
+    "成人",
+    "德鲁兹社群"
+  ],
+  "era": "近现代",
+  "tags": [
+    "蛋白相纸肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "蛋白相纸肖像",
+  "material": "长纱、织物和挺立饰冠，纤维与冠材未注明",
+  "short": "额前宽饰带上立尖端较窄的高锥冠。浅薄罩纱顺冠尖分向两侧，一边垂直，一边斜展到肩与腰。深衣胸前有一列细窄竖饰，腰际可见浅色束线。",
+  "background": "美国国会图书馆藏坦克雷德·迪马蛋白照片第 2080 号（LC-DIG-ppmsca-04420），题作「黎巴嫩山德鲁兹女子」。原像由高冠到腰下仍可见衣料，支持高冠、罩纱和深色衣身的组合。馆目没有提供具体村落或摄地。",
+  "caveat": "单色像支持明暗、锥形与罩纱走向。复原的金属色冠、棕黑衣色、鞋和裙摆为示意，不能由这张照片认定材质或所有德鲁兹妇女的日常穿着。",
+  "sources": [
+    [
+      "美国国会图书馆 · 迪马 1889 年照片 LC-DIG-ppmsca-04420",
+      "https://www.loc.gov/pictures/item/2004670420/"
+    ],
+    [
+      "贝鲁特美国大学 · 黎巴嫩传统服饰藏品和 tantour 头饰图",
+      "https://online-exhibit.aub.edu.lb/exhibits/show/voices-of-influence--women-sha/social-customs-and-rites-colle/traditional-lebanese-costume-c"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用独立人物示范饰带上的窄高冠、两侧薄罩纱、深色上衣和腰部浅绳，改变人物面貌、姿势与场景。"
+  }
+}

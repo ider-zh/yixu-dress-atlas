@@ -1,0 +1,47 @@
+{
+  "id": "lb-hadath-child-green-silk-overgarment",
+  "title": "卡迪沙河谷哈达特洞穴的童式绿丝无袖外衣",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "北部山地、的黎波里与阿卡尔",
+  "lebanonPeriod": "十字军诸国、阿尤布与马穆鲁克",
+  "date": 1275,
+  "yearRange": [
+    1201,
+    1300
+  ],
+  "when": "公元 13 世纪",
+  "indexPlace": "黎巴嫩 · 黎巴嫩北部·卡迪沙河谷阿西哈达特洞穴（出土地）",
+  "place": "黎巴嫩北部·卡迪沙河谷阿西哈达特洞穴（出土地）",
+  "group": [
+    "儿童"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古纺织品"
+  ],
+  "evidence": true,
+  "evidenceType": "考古纺织品",
+  "material": "绿色丝质面料、未染底衬、红色编绳饰边",
+  "short": "无袖外衣现存绿色丝料残片，圆领前中开一条窄口，领口与深袖窿缝有红色编绳。底衬较完整，接缝与局部修补仍可辨。",
+  "background": "这件童衣属黎巴嫩文物总局。1988 至 1993 年间，洞穴调查队在卡迪沙河谷阿西哈达特洞穴发现它和其他 13 世纪纺织品。阿贝格基金会和伯尔尼应用科学大学的保护工作同时考察了裁片、缝合顺序及使用中的修补。",
+  "caveat": "实际使用者的身份和性别未确定。原物没有下摆，复原图的长度、内穿素衣和鞋是示意。",
+  "sources": [
+    [
+      "阿贝格基金会 · A Child’s Garment from Lebanon，原件与保护复原展览",
+      "https://abegg-stiftung.ch/en/ausstellungen/ein-kindergewand-aus-dem-libanon"
+    ],
+    [
+      "Jelena Miloradić · 哈达特童衣纺织品保护硕士项目海报，原件正面与保护后状态",
+      "https://cdn.prod.website-files.com/66fe5098eed401c223e61f1a/6836fd5fb1d81c11418d742a_Poster_MA-Thesis_Jelena-Miloradic-komprimiert.pdf"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以独立儿童模特穿着绿丝无袖外衣，强调圆领短开口、深袖窿及红编绳边饰；内搭与下摆属于推定。"
+  }
+}

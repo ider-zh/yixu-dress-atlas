@@ -1,0 +1,44 @@
+{
+  "id": "lb-beirut-relief-boy-waistband-1922",
+  "title": "救济棚档案中男童的长袖衣与浅腰边长裤",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "贝鲁特与黎巴嫩山",
+  "lebanonPeriod": "奥斯曼撤出与法国委任统治",
+  "date": 1922,
+  "yearRange": [
+    1921,
+    1923
+  ],
+  "when": "约 1921–1923 年",
+  "indexPlace": "黎巴嫩 · 推定贝鲁特，原馆录地点注明 Probably Beirut",
+  "place": "推定贝鲁特，原馆录地点注明 Probably Beirut",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "救济历史档案摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "救济历史档案摄影",
+  "material": "深色织物，纤维与原色未详",
+  "short": "照片左前方男童穿深色长袖上衣。上衣下缘与较直的长裤之间露出一线浅色横边，裤腿至踝边略收窄。",
+  "background": "洛克菲勒档案中心近东基金会记录保存内莉·米勒·曼的救济工作照片。近东救济历史学会将妇女儿童在救济棚旁等候的这张照片暂定位为贝鲁特；本条只取栏杆左侧、背身朝右的幼童衣裤。",
+  "caveat": "档案地点为推定；男童并无姓名或准确年龄记录。浅腰边可能是腰带、腰口包边或衬层，正面结构、鞋形、原色均不详。衣着属于该影像所见个体，不能推为住民或难民的通用服式。",
+  "sources": [
+    [
+      "近东救济历史学会 · 洛克菲勒档案中心收藏的救济棚照片 79262",
+      "https://neareastrelief.org/asset/79262/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立儿童模特展示朴素长袖、腰部浅横线及窄长裤，面目、色泽、鞋与场景另设。"
+  }
+}

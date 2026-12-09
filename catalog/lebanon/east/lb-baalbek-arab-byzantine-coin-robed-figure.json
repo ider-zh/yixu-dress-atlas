@@ -1,0 +1,53 @@
+{
+  "id": "lb-baalbek-arab-byzantine-coin-robed-figure",
+  "title": "巴勒贝克阿拉伯—拜占庭式铜币上的帝王披衣",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "贝卡谷地与东部山麓",
+  "lebanonPeriod": "伊斯兰早期与区域王朝",
+  "date": 687,
+  "yearRange": [
+    685,
+    690
+  ],
+  "when": "约 685–690 年（同类铜币断代）",
+  "indexPlace": "黎巴嫩 · 贝卡谷地·巴勒贝克（铜币铸造地）",
+  "place": "贝卡谷地·巴勒贝克（铜币铸造地）",
+  "group": [
+    "男性形象",
+    "成年形象",
+    "王室形象"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "铜币图像"
+  ],
+  "evidence": true,
+  "evidenceType": "铜币图像",
+  "material": "铜合金币面。衣物的纤维、颜色与结构不可据此确定",
+  "short": "钱币正面的左侧帝王像有低冠轮廓，肩胸处的隆线呈浅弧，弧线之下连着较狭长的衣身。原币为并立双人图。",
+  "background": "剑桥菲茨威廉博物馆将双站像铜币 CM.PG.5480-2006 编为巴勒贝克铸造，正面沿用拜占庭的希拉克略型图像，反面保留大写 M。复原参考保存较清楚的 CNG 第 611 场第 1188 号同类币左像，币型在伍麦叶时期改革前流通。两枚不是同一件实物。",
+  "caveat": "服饰来自钱币上的帝王图像。褶线的实际裁剪、衣料、鞋、冠的金属和装饰均无法由币面确定，复原另设单人模特，省去手持物。",
+  "sources": [
+    [
+      "菲茨威廉博物馆 · 巴勒贝克双站像铜币 CM.PG.5480-2006",
+      "https://data.fitzmuseum.cam.ac.uk/id/object/104385"
+    ],
+    [
+      "CNG 第 611 场第 1188 号 · 同类铜币正反面及断代",
+      "https://www.cngcoins.com/Lot.aspx?LOT_ID=199390"
+    ],
+    [
+      "Aziz Al-Azmeh · 早期伊斯兰铸币与巴勒贝克双像币的断代",
+      "https://almuslih.org/wp-content/uploads/2024/11/Azmeh-A-al-The-Emergence-of-Islam-in-Late-Antiquity.pdf#page=531"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在独立模特身上模拟左像低冠、胸肩浅弧披覆和狭长袍身，以素色面料呈现币面所见轮廓。"
+  }
+}
