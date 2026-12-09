@@ -1,0 +1,48 @@
+{
+  "id": "lb-beirut-manara-fisherman-striped-tee-2019",
+  "title": "曼纳拉港年长渔民的细横条 T 恤与浅色渔夫帽",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "贝鲁特与黎巴嫩山",
+  "lebanonPeriod": "1991 年以来的黎巴嫩",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "至迟 2019 年（展览年）",
+  "indexPlace": "黎巴嫩 · 贝鲁特·曼纳拉渔港，展览所记地点",
+  "place": "贝鲁特·曼纳拉渔港，展览所记地点",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有展览与港口地点的彩色摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "有展览与港口地点的彩色摄影",
+  "material": "浅软帽、细条纹针织上衣、深色裤装，纤维未见记录",
+  "short": "浅米色圆顶软帽有柔软外翻帽檐。短袖青绿 T 恤布满浅色细横条，左胸有同色贴袋，下搭深色裤子。",
+  "background": "贝鲁特美国大学社区项目保存了摄影师马尔万·纳阿马尼的《拉斯贝鲁特渔民》展览图册。原展签标明人物为 76 岁的曼纳拉港渔民 Khodor Shehab，2019 年影像节展出，于彩色肖像中可直接对看帽檐、条纹和胸袋。",
+  "caveat": "2019 年为已核的公开展出年份，单张照片拍摄日和精确颜色未记。原图仅及大腿上部，复原的裤腿细节不用来作证。原照胸袋为近素面，复原延用衣身细条纹。",
+  "sources": [
+    [
+      "贝鲁特美国大学 · 《拉斯贝鲁特渔民》彩色展签，第 17 页",
+      "https://www.aub.edu.lb/Neighborhood/Documents/Seaside%20Banners%20_Web%20Version%20LR_compressed.pdf#page=17"
+    ],
+    [
+      "贝鲁特美国大学 2019 影像节展览记录",
+      "https://www.aub.edu.lb/Neighborhood/Pages/TheFishermenofRasBeirutbyMarwanNaamani.aspx"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在中性外景中以独立年长模特的三分之二转身演示浅帽、浅青绿细横条和同色胸袋，衣长取原片可见范围。"
+  }
+}

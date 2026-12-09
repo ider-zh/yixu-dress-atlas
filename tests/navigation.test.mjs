@@ -3263,3 +3263,30 @@ test("Lebanon shows nine historical periods before catalogue records are loaded"
   assert(periods.every(period => period.disabled));
   assert.equal(atlas.node("#lebanon-region-filter").hidden, true);
 });
+
+test("Lebanon combines region, period and infant filters with a stable detail link", () => {
+  const countryPage = load("?view=time&country=黎巴嫩");
+  const records = countryPage.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.lebanonPeriod)).size, 9);
+  assert.equal(new Set(records.map(item => item.lebanonRegion)
+    .filter(region => region !== "地点未详")).size, 4);
+  assert(countryPage.node("#period-rail").children.slice(1).every(period => !period.disabled));
+  assert(records.every(item => item.imageReview?.status === "verified"));
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const params = new URLSearchParams({ view: "time", country: "黎巴嫩",
+    lebanonRegion: "北部山地、的黎波里与阿卡尔", period: "1991 年以来的黎巴嫩", who: "婴幼儿" });
+  const atlas = load("?" + params + "#lb-akkar-newborn-pink-wrap-2024");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#lebanon-region").value, "北部山地、的黎波里与阿卡尔");
+  assert.equal(atlas.node("#who").value, "婴幼儿");
+  const filtered = atlas.evaluate("getItems()");
+  assert(filtered.some(item => item.id === "lb-akkar-newborn-pink-wrap-2024"));
+  assert(filtered.every(item => item.lebanonRegion === "北部山地、的黎波里与阿卡尔"
+    && item.lebanonPeriod === "1991 年以来的黎巴嫩" && item.group.includes("婴幼儿")));
+  atlas.evaluate('setCountry("约旦")');
+  assert.equal(atlas.node("#lebanon-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("lebanonRegion"), false);
+});

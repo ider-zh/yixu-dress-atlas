@@ -1,0 +1,49 @@
+{
+  "id": "lb-jnah-shepherd-short-tunic-cloak",
+  "title": "杰纳地坪镶嵌画中年轻牧者的短衣与偏肩披布",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "贝鲁特与黎巴嫩山",
+  "lebanonPeriod": "希腊化、罗马与东罗马时期",
+  "date": 490,
+  "yearRange": [
+    475,
+    525
+  ],
+  "when": "约公元 5 世纪末至 6 世纪初",
+  "indexPlace": "黎巴嫩 · 贝鲁特近郊·杰纳（Jnah），地坪画出土地",
+  "place": "贝鲁特近郊·杰纳（Jnah），地坪画出土地",
+  "group": [
+    "男性",
+    "成人",
+    "寓意图像"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "地坪马赛克实物"
+  ],
+  "evidence": true,
+  "evidenceType": "地坪马赛克实物",
+  "material": "地坪为嵌片拼成，原衣纤维无法辨认",
+  "short": "画面上部偏中的男像袍身浅，细衣纹向下延至膝上；一侧肩部至臂边有一片较深的垂布。小腿露出，足踝可见线条勾勒的鞋带。",
+  "background": "现藏于贝鲁特国家博物馆的残存地坪上，多个动物围绕一位年轻牧者。Arabella Cortese 据此前研究介绍出土地和五世纪末断代，并明确指出人物身穿短衫和披布。单条取其可见的衣服层次，寓意图像不能直接当成当时农牧人群的服饰统计。",
+  "caveat": "嵌片颜色不能直接代表原织物，袖口、背部、布片固定细节未详。试穿采用灰蓝和锈褐示意浅深对比，腰带与鞋制作细节属推定。",
+  "sources": [
+    [
+      "贝鲁特国家博物馆所陈杰纳牧者镶嵌画 · Steve Slack 原件照片",
+      "https://www.steveslack.co.uk/calendar/2018/10/8/mosaic-of-the-good-shepherd-national-museum-of-lebanon-beirut"
+    ],
+    [
+      "Arabella Cortese · 古代晚期地坪马赛克研究，第 39 页场景和服饰说明",
+      "https://dergipark.org.tr/en/download/issue-full-file/87799#page=45"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "原创站姿人物展示膝上浅短衣、单侧锈色短披与细带鞋，避开原作牧杖、抬脚与动物场景。"
+  }
+}

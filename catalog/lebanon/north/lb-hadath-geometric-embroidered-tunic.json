@@ -1,0 +1,43 @@
+{
+  "id": "lb-hadath-geometric-embroidered-tunic",
+  "title": "哈达特洞穴丝绣几何胸幅棉长衣",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "北部山地、的黎波里与阿卡尔",
+  "lebanonPeriod": "十字军诸国、阿尤布与马穆鲁克",
+  "date": 1275,
+  "yearRange": [
+    1201,
+    1300
+  ],
+  "when": "公元 13 世纪",
+  "indexPlace": "黎巴嫩 · 黎巴嫩北部·卡迪沙河谷阿西哈达特洞穴（出土地）",
+  "place": "黎巴嫩北部·卡迪沙河谷阿西哈达特洞穴（出土地）",
+  "group": [
+    "佩戴者未详"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古纺织品"
+  ],
+  "evidence": true,
+  "evidenceType": "考古纺织品",
+  "material": "底布为棉，纹样为丝绣",
+  "short": "浅色长衣在圆领短开口两侧留出大片矩形胸幅，黑褐、暗红与粉红几何纹成横带，边缘有小三角和竖向窄条。两袖的绣带也以密集平行几何纹构成。",
+  "background": "阿贝格基金会在《最后的衣服》展览中展示黎巴嫩文物总局所藏 116369 号长衣。洞中墓葬保留多件有穿用与修补痕迹的衣服，馆方据此区分生前实际穿着的衣服与专为下葬制作的裹物。",
+  "caveat": "原衣下半部破损。用成年女性试穿只为示清胸幅和绣袖，不据这张照片确认原穿着者性别或年龄，衣长及鞋履属推定。",
+  "sources": [
+    [
+      "阿贝格基金会 · Assi el-Hadath 洞穴展览，黎巴嫩文物总局 116369 号实物",
+      "https://abegg-stiftung.ch/en/ausstellungen/das-letzte-gewand-grabfunde-aus-der-hohle-assi-el-hadath-im-libanon"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立模特试穿浅色长衣，保留圆领短开口、上胸多色横带与双袖环带，不还原遗体、原物破损或图册摄影构图。"
+  }
+}
