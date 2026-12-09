@@ -1,0 +1,44 @@
+{
+  "id": "sy-muhardah-embroidered-dress-1930",
+  "title": "穆哈达靛蓝棉布红绣节庆长裙",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "中部河谷与巴尔米拉",
+  "syriaPeriod": "奥斯曼撤出与委任统治时期",
+  "date": 1930,
+  "yearRange": [
+    1930,
+    1930
+  ],
+  "when": "约 1930 年（展览报道断代）",
+  "indexPlace": "叙利亚 · 哈马地区·穆哈达，报道所载来源地",
+  "place": "哈马地区·穆哈达，报道所载来源地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物展览照片"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物展览照片",
+  "material": "靛染棉布，丝线十字绣，实物展开尺寸约 122 × 136 厘米。",
+  "short": "衣身宽松，深靛底布衬出前胸成对的狭长彩绣带和垂至下摆的宽红绣带。两袖靠近袖口各有一条红边，下摆一侧还有一小段曲折纹。",
+  "background": "巴黎凯布朗利博物馆馆藏照片随展览报道刊载，实物被标作来自哈马地区穆哈达的女子节庆长裙。绣面集中在前胸、裙前和袖端。",
+  "caveat": "依据展平实物辨认纹样，照片中的微小针脚作概括。穿着时的头布、鞋与下垂形态没有实物之外的配套记录。",
+  "sources": [
+    [
+      "Gazette Drouot International · 2011 年 3 月展览报道，第 59 页，凯布朗利馆藏实物及图注",
+      "https://www.antiquekeeper.ca/largedocs/lagazette/March%202011Gazette-inter-v4-srgb.pdf#page=59"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以靛蓝宽袖、胸前窄彩绣、裙前宽红绣和袖边红带为依据，将展平长裙落实为真人着装。"
+  }
+}

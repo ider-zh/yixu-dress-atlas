@@ -1,0 +1,44 @@
+{
+  "id": "sy-khan-shaykhun-black-thwab-amw003-1950",
+  "title": "汗谢洪的黑棉彩绣托布",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "西北部与阿勒颇",
+  "syriaPeriod": "独立初期与阿拉伯联合共和国",
+  "date": 1950,
+  "yearRange": [
+    1950,
+    1950
+  ],
+  "when": "1950 年（馆藏卡片登记）",
+  "indexPlace": "叙利亚 · 伊德利卜省·汗谢洪（馆藏卡片所列地点）",
+  "place": "伊德利卜省·汗谢洪（馆藏卡片所列地点）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "Mending Threads 项目藏品目录图 AMW.003"
+  ],
+  "evidence": true,
+  "evidenceType": "Mending Threads 项目藏品目录图 AMW.003",
+  "material": "黑棉布，多色花卉与几何刺绣。",
+  "short": "AMW.003 为长至地面的黑棉托布（thwab）。藏品图中袍身正中留出大片黑布，裙部两侧绣有偏暗红的纵向纹样，上胸与袖边也可辨细线。",
+  "background": "《Mending Threads》用该件服饰的电子目录卡片举例，显示档号、1950 年断代、汗谢洪地点，以及棉布与多色刺绣信息。",
+  "caveat": "地点来自目录标签，穿用者、穿着场合、绣线纤维和背面形制未详。复原采用图示的正面分布，头巾另拟。",
+  "sources": [
+    [
+      "《Mending Threads》图 7 · AMW.003 托布档案卡",
+      "https://jps.library.utoronto.ca/index.php/ijidi/article/download/47692/35081#page=22"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_ottoman",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "复原 AMW.003 落地黑棉袍，突出裙部两侧低调彩绣、黑色裙心和窄绣胸线。"
+  }
+}

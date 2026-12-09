@@ -1,0 +1,44 @@
+{
+  "id": "sy-latakia-child-1930",
+  "title": "拉塔基亚明信片上儿童的浅包头与长袖上衣",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "地中海沿岸",
+  "syriaPeriod": "奥斯曼撤出与委任统治时期",
+  "date": 1930,
+  "yearRange": [
+    1930,
+    1930
+  ],
+  "when": "约 1930 年（明信片目录年份）",
+  "indexPlace": "叙利亚 · 叙利亚海岸·拉塔基亚，明信片目录所在地",
+  "place": "叙利亚海岸·拉塔基亚，明信片目录所在地",
+  "group": [
+    "儿童",
+    "阿拉维"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史明信片照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史明信片照片",
+  "material": "单色照片可见浅色包头和较浅长袖上衣。纤维成分与原色未详。",
+  "short": "选取历史照片前景最右侧体型较小的儿童。浅色头布环绕头部，躯干为较浅长袖上衣，衣前有较深区域。",
+  "background": "Hoan 摄影明信片的原题使用当时按社群归类的名称。它与拉塔基亚其他明信片一同归档，保留一例儿童与成人同场的穿戴影像。",
+  "caveat": "照片未逐一注明人物姓名、年龄或性别。原图较小，下装和鞋部分被遮挡，复原以素色补足。年份与地点依目录标注。",
+  "sources": [
+    [
+      "Geneanet 明信片档案 · Types Alaouites，Hoan 摄",
+      "https://www.geneanet.org/cartes-postales/view/7573070"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "依据右前景儿童浅色软头布、宽松长袖及衣面深浅关系复原，全身姿态、裤鞋和布色另设。"
+  }
+}

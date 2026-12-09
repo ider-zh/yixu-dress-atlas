@@ -1,0 +1,44 @@
+{
+  "id": "sy-tartous-denim-bow-top-2018",
+  "title": "塔尔图斯儿童活动中心的蝴蝶结牛仔上衣",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "地中海沿岸",
+  "syriaPeriod": "2011 年以来的叙利亚",
+  "date": 2018,
+  "yearRange": [
+    2018,
+    2018
+  ],
+  "when": "2018 年（摄影署年）",
+  "indexPlace": "叙利亚 · 塔尔图斯省乡村·幼儿保育和教育中心（报道摄地）",
+  "place": "塔尔图斯省乡村·幼儿保育和教育中心（报道摄地）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会摄影报道"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会摄影报道",
+  "material": "原图可见蓝色牛仔外观织物、红色圆钮及红底白点贴饰，纤维成分未详。",
+  "short": "报道首图中的四岁女孩穿无袖蓝色上衣，低圆领与门襟有浅边。穿着者左胸纵向点缀红底白点蝴蝶结，正中可见一枚暖红色扣。",
+  "background": "联合国儿童基金会 2018 年的纪实照片记录了塔尔图斯乡村幼儿教育中心的活动，给出一例沿海儿童的日常穿着。",
+  "caveat": "桌边遮住上衣下缘与下装，衣长和下装为复原推定。照片中的人物外貌和辅具从复原中另拟。",
+  "sources": [
+    [
+      "联合国儿童基金会叙利亚办事处 · 塔尔图斯乡村幼儿中心摄影报道",
+      "https://www.unicef.org/syria/stories/unicef-supports-early-childhood-care-and-education-centre-rural-tartous-syria"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_ottoman",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以无袖牛仔圆领、正中暖红纽扣及左胸三枚红底白点蝴蝶结为主，另设匿名儿童和站姿。"
+  }
+}

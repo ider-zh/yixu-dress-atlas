@@ -1,0 +1,43 @@
+{
+  "id": "sy-raqqa-pearl-filigree-earring-1100",
+  "title": "由拉卡入藏的红绿宝石镂丝金耳坠",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "地点未详",
+  "syriaPeriod": "十字军诸国、阿尤布与马穆鲁克",
+  "date": 1100,
+  "yearRange": [
+    1001,
+    1200
+  ],
+  "when": "约公元 11–12 世纪（馆方定年）",
+  "indexPlace": "叙利亚 · 由拉卡入藏，制作地与出土地点未定",
+  "place": "由拉卡入藏，制作地与出土地点未定",
+  "group": [
+    "佩戴者未详"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏首饰实物",
+  "material": "编织金丝、珍珠、红宝石与祖母绿；全高约 5 厘米，圆盘宽约 2 厘米。",
+  "short": "一对耳坠留存其中一件。金丝圆盘有放射边，串珠沿边围列，盘中两颗红宝石与一颗祖母绿呈三角形。耳钩与圆盘之间还有穿孔金珠和宝石组件。",
+  "background": "大马士革国家博物馆 1949 年从拉卡购入此件。馆方将它列入法蒂玛时期的埃及与叙利亚金工背景，相关中心包括阿勒颇与开罗。",
+  "caveat": "购藏地点只说明它与拉卡的收藏联系。耳坠来自何处、由谁佩戴均无记载；模特、衣着与发式是独立示意。",
+  "sources": [
+    [
+      "大马士革国家博物馆 · 一对耳坠之一，馆藏 ع 5880",
+      "https://islamicart.museumwnf.org/database_item.php?id=object%3BISL%3Bsy%3BMus01%3B16%3Bde"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_bronze",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "近景示范单枚耳坠穿过耳垂悬挂的位置，强调放射形小盘、珍珠边与红绿石。"
+  }
+}

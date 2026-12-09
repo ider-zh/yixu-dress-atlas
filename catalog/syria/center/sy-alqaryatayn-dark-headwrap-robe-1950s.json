@@ -1,0 +1,44 @@
+{
+  "id": "sy-alqaryatayn-dark-headwrap-robe-1950s",
+  "title": "盖尔亚廷妇女的深色裹头与宽摆长袍",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "中部河谷与巴尔米拉",
+  "syriaPeriod": "独立初期与阿拉伯联合共和国",
+  "date": 1954,
+  "yearRange": [
+    1950,
+    1959
+  ],
+  "when": "1950 年代（档案图注）",
+  "indexPlace": "叙利亚 · 霍姆斯省·盖尔亚廷（图注所记摄地）",
+  "place": "霍姆斯省·盖尔亚廷（图注所记摄地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "阿拉伯影像基金会 / 诺尔玛·贾布尔档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "阿拉伯影像基金会 / 诺尔玛·贾布尔档案照片",
+  "material": "黑白照片可见深色布料、长袖与宽袍摆，纤维和原色未详。",
+  "short": "取《Home Works II》第 163 页左栏第三张贾布尔照片中从右数第二位妇女。深色布包住头发，面部露出，长袖外衣往下展开，袍摆近地。",
+  "background": "文献记录马努格和吉卜拉伊勒·贾布尔于 1950 年代在盖尔亚廷拍摄这组照片，其中一幅以五名头顶或肩扛容器的妇女为主体。",
+  "caveat": "复制件为低分辨率黑白图像，无法辨认织物组织、准确颜色及隐藏的系结。复原用炭黑表达影像明度，另设人物和姿态。",
+  "sources": [
+    [
+      "Ashkal Alwan · 《Home Works II》第 163 页，贾布尔照片及图注",
+      "https://ashkalalwan.org/uploads/HW-II-Publication-ENG.pdf#page=163"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_ottoman",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以第三张档案照片从右数第二人的深色包头、长袖和宽摆为依据，另设不持容器的站姿。"
+  }
+}

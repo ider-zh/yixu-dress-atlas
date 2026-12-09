@@ -1,0 +1,45 @@
+{
+  "id": "sy-latakia-elder-male-1930",
+  "title": "拉塔基亚明信片上的老人浅包头与深色外衣",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "地中海沿岸",
+  "syriaPeriod": "奥斯曼撤出与委任统治时期",
+  "date": 1930,
+  "yearRange": [
+    1930,
+    1930
+  ],
+  "when": "约 1930 年（明信片目录年份）",
+  "indexPlace": "叙利亚 · 叙利亚海岸·拉塔基亚，明信片目录所在地",
+  "place": "叙利亚海岸·拉塔基亚，明信片目录所在地",
+  "group": [
+    "男性",
+    "老年",
+    "阿拉维"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史明信片照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史明信片照片",
+  "material": "单色照片可见浅色包头、深色外衣和多褶的浅色下层。纤维成分与原色未详。",
+  "short": "选取图题为《两位阿拉维老人》的明信片左侧长须老人。浅布缠围头顶，颈前露出浅色窄布。外衣较深，浅色下层宽松，在膝前形成多层褶。",
+  "background": "明信片署有摄影者 Hoan，目录归档于拉塔基亚，记录了叙利亚沿海阿拉维社群人物摄影中的一组衣着。",
+  "caveat": "明信片图题称两位人物为百岁老人，确切年龄和拍摄村落无从核实。复原保留单色照片所见深浅，站姿、鞋和下摆展开方式为推设。",
+  "sources": [
+    [
+      "Geneanet 明信片档案 · Deux centenaires alaouites，Hoan 摄",
+      "https://www.geneanet.org/cartes-postales/view/7573067"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "根据左侧老人的低缠浅色头布、深色宽松外层和浅色多褶下层复原，改用独立模特与站姿。"
+  }
+}

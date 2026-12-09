@@ -1,0 +1,44 @@
+{
+  "id": "sy-damascus-citadel-leather-helmet-1275",
+  "title": "大马士革城堡第四塔出土的深色圆顶皮盔",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "大马士革与南部高地",
+  "syriaPeriod": "十字军诸国、阿尤布与马穆鲁克",
+  "date": 1274,
+  "yearRange": [
+    1250,
+    1299
+  ],
+  "when": "公元 13 世纪中后期（马穆鲁克早期）",
+  "indexPlace": "叙利亚 · 大马士革·城堡第四塔，考古出土",
+  "place": "大马士革·城堡第四塔，考古出土",
+  "group": [
+    "军事服饰",
+    "佩戴者未详"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土头部防护实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土头部防护实物",
+  "material": "硬化皮革或生皮，照片所见外表深棕色；现存变色与原色的关系未详。",
+  "short": "现存皮盔呈紧凑的低圆锥帽形，冠顶圆钝微鼓，侧边较低。照片同时记录帽外表和开口，便于识别其皮质、轮廓与佩戴方向。",
+  "background": "大卫·尼科尔在《马穆鲁克研究评论》中公布了大马士革城堡第四塔出土的 2001/22/137 号实物，由叙利亚文物部门保管。",
+  "caveat": "边缘部分破损，原配衬布与系带情况未详。示意选择匿名成年模特，服装与原使用者的身份、军阶无关。",
+  "sources": [
+    [
+      "David Nicolle · 《马穆鲁克研究评论》第 19 卷，图版 30–31（CC BY 4.0）",
+      "https://knowledge.uchicago.edu/records/9hze7-4jy50/files/MSR_XIX_2016_Nicolle.pdf?download=1#page=42"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_bronze",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "把圆钝低帽顶、略下落的帽缘与深棕皮面戴到真人头上，以素色衣衫为衬。"
+  }
+}

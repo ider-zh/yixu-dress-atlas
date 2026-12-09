@@ -1,0 +1,44 @@
+{
+  "id": "sy-alhol-training-jacket-2019",
+  "title": "霍勒学习中心少年的黑底钴蓝拼接外衣",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "幼发拉底河流域与东北部",
+  "syriaPeriod": "2011 年以来的叙利亚",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年（摄影署年）",
+  "indexPlace": "叙利亚 · 哈塞克省·霍勒营地学习中心（配图摄地）",
+  "place": "哈塞克省·霍勒营地学习中心（配图摄地）",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会摄影报道"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会摄影报道",
+  "material": "照片显示深色衣面、蓝色领片及肩胸拼片，胸部带浅色小字样，纤维成分未详。",
+  "short": "白板前的十四岁少年穿一件近黑的拉链长袖外衣，翻领和肩胸上部用钴蓝布拼接。穿着者左胸可见两处不起眼的浅色标记。",
+  "background": "联合国儿童基金会记录霍勒营地学习中心的课程，第二张照片显示一名少年在白板前答题。记录地点是霍勒，并按照片而非报道人物原居地登记。",
+  "caveat": "原图只显示头部和上身，下摆与裤装为复原推定。外衣标记形状为示意，原字样及原人物相貌均未复制。",
+  "sources": [
+    [
+      "联合国儿童基金会叙利亚办事处 · 霍勒学习中心报道与白板前配图",
+      "https://www.unicef.org/syria/stories/husain-returns-learning-after-years-displacement"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_ottoman",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留黑色衣身、蓝色翻领、肩胸拼片和轻微浅色胸饰，另拟匿名少年站像。"
+  }
+}

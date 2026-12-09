@@ -1,0 +1,44 @@
+{
+  "id": "sy-raqqa-bowl-cupbearer-cap-1200",
+  "title": "拉卡彩釉碗中持杯人物的小帽与花纹衣",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "幼发拉底河流域与东北部",
+  "syriaPeriod": "十字军诸国、阿尤布与马穆鲁克",
+  "date": 1180,
+  "yearRange": [
+    1101,
+    1259
+  ],
+  "when": "公元 12 至 13 世纪中叶（比较定年）",
+  "indexPlace": "叙利亚 · 幼发拉底河中游·拉卡地区窑业",
+  "place": "幼发拉底河中游·拉卡地区窑业",
+  "group": [
+    "成年形象",
+    "性别未详"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "釉下彩陶人物纹"
+  ],
+  "evidence": true,
+  "evidenceType": "釉下彩陶人物纹",
+  "material": "彩绘釉下陶。碗内显示浅底、蓝黑红绿棕等色，所绘服装的织物和染料未详。",
+  "short": "碗内人物戴小帽，举一只杯，衣上有卷曲的植物纹。馆方把这些纹样解读为程式化刺绣，用青蓝与深色等画出疏密层次。",
+  "background": "大马士革国家博物馆把器物归入拉卡一带的阿尤布时期窑业。配色和人物图式受波斯米奈陶影响，画工仍采用当地熟悉的釉下彩绘工艺。",
+  "caveat": "馆方认为男女难判。图像体现跨地区陶绘程式，具体穿戴者、服装纤维、准确配色与下半身样式均无从确认。",
+  "sources": [
+    [
+      "大马士革国家博物馆 · 阿尤布时期拉卡彩釉碗 4510",
+      "https://islamicart.museumwnf.org/database_item.php?id=object%3BISL%3Bsy%3BMus01%3B27%3Bde"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_bronze",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "让另一位成年模特戴低小帽、穿疏布植物纹长袖衣，手持小杯，配色取自碗上可见色彩。"
+  }
+}

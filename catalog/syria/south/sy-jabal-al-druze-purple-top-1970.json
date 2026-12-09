@@ -1,0 +1,44 @@
+{
+  "id": "sy-jabal-al-druze-purple-top-1970",
+  "title": "德鲁兹山女孩的紫色圆领上衣",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "大马士革与南部高地",
+  "syriaPeriod": "共和国社会与服饰",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年（幻灯片卡套原注）",
+  "indexPlace": "叙利亚 · 苏韦达省·德鲁兹山（档案组所记摄地）",
+  "place": "苏韦达省·德鲁兹山（档案组所记摄地）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "Solange Ory 幻灯片档案 hal-05042461"
+  ],
+  "evidence": true,
+  "evidenceType": "Solange Ory 幻灯片档案 hal-05042461",
+  "material": "彩色幻灯片显示淡紫与深紫交织的衣面，纤维和染料未详。",
+  "short": "女孩穿一件紫色上衣，浅圆领有同色布边，肩部可见细微深浅相间的花纹，领前有细褶。",
+  "background": "法国地中海人文科学馆保存的幻灯片卡套写有 1970 年与「德鲁兹女孩」。同一夹页收录该摄影者在德鲁兹山拍摄的图像。",
+  "caveat": "原图只见头肩、领口和部分上胸，袖长、衣长和下装未明。复原保持上身构图，另拟人物与站姿。",
+  "sources": [
+    [
+      "法国地中海人文科学馆 · Solange Ory 德鲁兹山女孩肖像 hal-05042461",
+      "https://media.hal.science/hal-05042461"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_ottoman",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "依据原片紫色微花纹、同料圆领布边和领褶，另拟匿名儿童上身摄影。"
+  }
+}
