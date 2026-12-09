@@ -31,7 +31,7 @@ function load(query = "", catalogFixture) {
     if (!nodes.has(key)) nodes.set(key, new Element());
     return nodes.get(key);
   };
-  node("#who").options = ["全部人群", "男性", "女性", "儿童", "青少年", "年长者", "未限定"].map(value => ({value}));
+  node("#who").options = ["全部人群", "男性", "女性", "婴幼儿", "儿童", "青少年", "年长者", "未限定"].map(value => ({value}));
   node("#feature-image").append(new Element());
   node("#detail").append(new Element());
   let url;

@@ -1,0 +1,43 @@
+{
+  "id": "ge-tbilisi-jewish-green-coat-c1900",
+  "title": "第比利斯犹太女性的橄榄绿罩衣与红色长衣",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1900,
+  "yearRange": [
+    1890,
+    1910
+  ],
+  "when": "19 世纪末至 20 世纪初",
+  "indexPlace": "格鲁吉亚 · 第比利斯（馆藏服饰的历史穿用地）",
+  "place": "第比利斯（馆藏服饰的历史穿用地）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰实物",
+  "material": "馆藏所见橄榄绿和深红织物、浅色面纱和胸前金色饰件",
+  "short": "橄榄绿色罩衣由腰线收束，腰下展开，前缘敞开，露出深红色通长内衣。罩袖的开口可见红色里缘，前襟缀一列浅金色扣饰，头后覆浅色半透明布。",
+  "background": "耶路撒冷以色列博物馆把这套衣物列为第比利斯妇女装束，置于格鲁吉亚犹太人服饰的展陈中。收腰的外衣剪裁与邻近社群也有共同之处。",
+  "caveat": "以馆藏组合陈列所见色彩与剪裁为据。内层系扣、罩衣下摆与鞋履部分因真人姿态而简化，展陈图未标明衣物原属哪一位穿着者。",
+  "sources": [
+    [
+      "耶路撒冷以色列博物馆 · 格鲁吉亚女性装束",
+      "https://artsandculture.google.com/asset/georgian-woman-s-attire/JwEBGjTXH38mGw"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "橄榄绿开襟外衣、窄红缘、红内衣、浅面纱和短列胸前扣饰。"
+  }
+}

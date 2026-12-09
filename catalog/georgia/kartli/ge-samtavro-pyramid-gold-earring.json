@@ -1,0 +1,51 @@
+{
+  "id": "ge-samtavro-pyramid-gold-earring",
+  "title": "姆茨赫塔萨姆塔夫罗墓地的金粒锥形耳饰",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "georgiaPeriod": "基督教王国与统一时代",
+  "date": 599,
+  "yearRange": [
+    500,
+    699
+  ],
+  "when": "公元 6–7 世纪",
+  "indexPlace": "格鲁吉亚 · 姆茨赫塔·萨姆塔夫罗墓地，出土地",
+  "place": "姆茨赫塔·萨姆塔夫罗墓地，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "金合金",
+  "short": "一根光细金线围成开口耳环，下端焊接由小金粒堆成的倒锥形体，再伸出短细杆。馆藏所量全长约 2.6 厘米。",
+  "background": "格鲁吉亚国家博物馆藏品编号 8-02/170/1795。研究者把它与萨姆塔夫罗、日因瓦利及贝尔布基墓葬所见同类型耳饰比较，将该式定在公元 6–7 世纪。",
+  "caveat": "藏品原始墓位与佩戴者未详，年代来自类型比较。实物开口环已有变形，示范按可穿戴的平滑圆环处理，金粒数、服装和脸部为示意。",
+  "sources": [
+    [
+      "格鲁吉亚国家博物馆早期藏品目录 · 萨姆塔夫罗金耳饰 8-02/170/1795 原图",
+      "https://dspace.nplg.gov.ge/bitstream/1234/472564/1/DzvirfasiLitonebisFondisPirveliKoleqciebiKavkasiisMuzeumidan.pdf#page=19"
+    ],
+    [
+      "Christine Shavlakadze · 高加索博物馆早期金耳饰研究，比较年代和图 2",
+      "https://www.academia.edu/113212390/GOLD_EARRINGS_FROM_THE_FIRST_COLLECTIONS_OF_THE_MUSEUM_CAUCASICUM_1"
+    ],
+    [
+      "《历史、考古、民族学》 · 期刊论文原记录",
+      "https://sciencejournals.ge/index.php/HAE/article/view/446"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在耳垂近景表现纤细开口金环、倒锥排列金粒及底部短杆，不加宝石。"
+  }
+}

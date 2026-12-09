@@ -1,0 +1,51 @@
+{
+  "id": "ge-vani-sanctuary-figurine-gold-adornments",
+  "title": "瓦尼仪式铜像所佩的金项圈、耳环与腕镯",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "史前、科尔基斯与伊比利亚",
+  "date": -251,
+  "yearRange": [
+    -300,
+    -201
+  ],
+  "when": "公元前 3 世纪",
+  "indexPlace": "格鲁吉亚 · 伊梅列季·瓦尼第一圣所附近，出土地",
+  "place": "伊梅列季·瓦尼第一圣所附近，出土地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古首饰与雕塑"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰与雕塑",
+  "material": "随铜像留存的金饰",
+  "short": "细环贴近颈根，两侧耳环下有细小垂件，腕镯叠在腕部。首饰固定在小型青铜人物上，佩戴位置仍可辨认。",
+  "background": "格鲁吉亚国家博物馆所藏铜像（1-2007:1）在瓦尼上城祭祀区附近两片陶瓦间出土。史密森学会把它描述为装饰金首饰的男性人物，菲茨威廉博物馆亦讨论了它与当地墓葬饰件的相似性。",
+  "caveat": "佩饰实体与位置以铜像可见细节为依据。复原仅演示颈、耳、腕三处金饰，人物面容、衣料、姿势、首饰比例及具体环数为推定。",
+  "sources": [
+    [
+      "剑桥菲茨威廉博物馆 · 第一圣所铜像原照与仪式介绍",
+      "https://golden-fleece.fitzmuseum.cam.ac.uk/explore/ritual"
+    ],
+    [
+      "剑桥菲茨威廉博物馆 · 格鲁吉亚国家博物馆 1-2007:1 借展记录",
+      "https://fitz-cms-images.s3.eu-west-2.amazonaws.com/vani_immunity_seizure.pdf#page=135"
+    ],
+    [
+      "史密森学会国立亚洲艺术博物馆 · 瓦尼公元前 3 世纪男铜像",
+      "https://asia-archive.si.edu/exhibition/wine-worship-and-sacrifice-the-golden-graves-of-ancient-vani-exhibition-highlights/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "换用真人与素色衣料，突出窄金项圈、环形耳饰和薄腕镯，色彩、姿势区别于铜像。"
+  }
+}

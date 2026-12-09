@@ -1,0 +1,47 @@
+{
+  "id": "ge-vani-tomb11-turtle-necklace",
+  "title": "瓦尼十一号墓的龟形金坠项链",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "史前、科尔基斯与伊比利亚",
+  "date": -451,
+  "yearRange": [
+    -500,
+    -401
+  ],
+  "when": "公元前 5 世纪",
+  "indexPlace": "格鲁吉亚 · 伊梅列季·瓦尼十一号墓，出土地",
+  "place": "伊梅列季·瓦尼十一号墓，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "金、玻璃",
+  "short": "一枚较大的龟形金坠置中，周围串有三十枚小龟坠。龟背以金粒布成纹带，小龟眼部镶玻璃，中央大龟的眼部为金。",
+  "background": "这件科尔基斯饰品出土于古代瓦尼十一号墓，现藏格鲁吉亚国家博物馆（10-975:56），曾由史密森学会展出。龟壳的微粒纹饰保留了古代首饰的造粒工艺。",
+  "caveat": "馆藏图片聚焦正面数件坠饰。原佩戴者、整串的实际挂落位置和衣层未由此图确定。试戴示意省略部分小坠及眼部微小镶嵌。",
+  "sources": [
+    [
+      "史密森学会国立亚洲艺术博物馆 · 瓦尼十一号墓龟形项链",
+      "https://asia-archive.si.edu/exhibition/wine-worship-and-sacrifice-the-golden-graves-of-ancient-vani-exhibition-highlights/"
+    ],
+    [
+      "剑桥菲茨威廉博物馆借展清单 · 古代瓦尼金饰",
+      "https://fitz-cms-images.s3.eu-west-2.amazonaws.com/vani_immunity_seizure.pdf"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用真人近景呈现中央大龟与两侧小龟的比例、壳面金粒和圆珠间隔，配平素衣领。"
+  }
+}

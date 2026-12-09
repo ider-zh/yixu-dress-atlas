@@ -1,0 +1,49 @@
+{
+  "id": "ge-martvili-otia-child-red-coat-1680",
+  "title": "马尔特维利供养人画中奥蒂亚的红上衣与腰束",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "王国分立与帝国之间",
+  "date": 1681,
+  "yearRange": [
+    1673,
+    1689
+  ],
+  "when": "17 世纪 70–80 年代（原壁画断代范围）",
+  "indexPlace": "格鲁吉亚 · 萨梅格列罗 · 马尔特维利圣母安息大教堂，原壁画所在地",
+  "place": "萨梅格列罗 · 马尔特维利圣母安息大教堂，原壁画所在地",
+  "group": [
+    "男性",
+    "儿童",
+    "贵族"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "国家博物馆所藏 1937 年壁画摹本"
+  ],
+  "evidence": true,
+  "evidenceType": "国家博物馆所藏 1937 年壁画摹本",
+  "material": "摹本显示浅红布衣与窄色带，衣料种类与底层未明",
+  "short": "取摹本父母之间身形矮小的奥蒂亚·奇克瓦尼（Otia Chikvani）。他戴暗色小帽，红色长袖衣在腰间以窄带束合，腰线下衣料略展开，可辨浅色细纹。",
+  "background": "马尔特维利大教堂北侧保存奇克瓦尼家族供养人图像。论文辨认这组三人为吉奥尔吉·利帕尔蒂亚尼、配偶塞乌迪亚·米克拉泽及孩子奥蒂亚。国家博物馆馆刊刊有梅里·米克拉泽-巴格拉季奥尼 1937 年的临摹。",
+  "caveat": "研究将原像断为 1673–1681 年，国家博物馆馆刊图版列 17 世纪 80 年代，采用覆盖两种断代的范围。试穿图中色彩取自后世摹本，衣料、小帽顶形及模特外观年龄未能由原作确认，腰束细纹有所简化。",
+  "sources": [
+    [
+      "格鲁吉亚国家博物馆馆刊 2013 年第 4 期 · 梅里·米克拉泽-巴格拉季奥尼摹本，图 7",
+      "https://dspace.nplg.gov.ge/bitstream/1234/142800/1/Saqartvelos_Erovnuli_Muzeumis_Moambe_2013_N4.pdf#page=273"
+    ],
+    [
+      "《近东与格鲁吉亚》2021 年第 13 期，第 361 页 · 供养人身份及断代",
+      "https://dspace.nplg.gov.ge/bitstream/1234/387915/1/Axlo_Agmosavleti_Da_Saqartvelo_2021_N13.pdf#page=362"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以匿名儿童演示摹本中央人物的红长袖衣、细腰带和暗色小帽，鞋履留作未知。"
+  }
+}

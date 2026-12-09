@@ -1,0 +1,51 @@
+{
+  "id": "ge-tusheti-ermakov-3990-long-veil",
+  "title": "图舍季女子的垂长深巾与串饰衣襟",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "大高加索山地",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1896,
+  "yearRange": [
+    1896,
+    1896
+  ],
+  "when": "不晚于 1896 年（影集著录年）",
+  "indexPlace": "格鲁吉亚 · 图舍季（馆方以被摄人服饰归类；拍摄地点不详）",
+  "place": "图舍季（馆方以被摄人服饰归类；拍摄地点不详）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案民族志照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案民族志照片",
+  "material": "深头布、厚织物、串饰及粗绒状布片，材质未核实",
+  "short": "采用照片最左侧女子。深色头巾覆住头顶，沿双侧垂落，内戴低平额层。胸襟上串饰竖向分布，腰下裙料褶垂，侧边另见较浅的粗纹长片。",
+  "background": "格鲁吉亚议会国家图书馆著录为季米特里·叶尔马科夫所摄图舍季女子，照片上印有 3990。1896 年印行的照片目录可按同号核对。",
+  "caveat": "档案以图舍季服饰说明人物，拍照村镇、职业与个体年龄无载。丝毛等纤维、颜色、侧垂浅片是衣缘还是分离搭配均未确定。示意搭配不采用原照地毯的菱纹。",
+  "sources": [
+    [
+      "格鲁吉亚议会国家图书馆 ·《图舍季女子》叶尔马科夫照片 3990",
+      "https://dspace.nplg.gov.ge/handle/1234/134990?locale=ka"
+    ],
+    [
+      "格鲁吉亚议会国家图书馆 · 原件图像",
+      "https://dspace.nplg.gov.ge/bitstream/1234/134990/3/Levan_Taqtaqishvili-1118.jpg"
+    ],
+    [
+      "叶尔马科夫 1896 年摄影目录 · 3990 号条",
+      "https://upload.wikimedia.org/wikipedia/commons/c/cc/Ermakov_katalog_I_-_1896.pdf#page=132"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "还原深巾双侧垂落、胸前串饰、深腰缘、纵褶衣身与一侧粗纹浅片。"
+  }
+}

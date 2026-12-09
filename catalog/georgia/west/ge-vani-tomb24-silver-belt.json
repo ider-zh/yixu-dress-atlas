@@ -1,0 +1,43 @@
+{
+  "id": "ge-vani-tomb24-silver-belt",
+  "title": "瓦尼二十四号墓的宴饮纹样银腰带片",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "史前、科尔基斯与伊比利亚",
+  "date": -351,
+  "yearRange": [
+    -400,
+    -301
+  ],
+  "when": "公元前 4 世纪",
+  "indexPlace": "格鲁吉亚 · 伊梅列季·瓦尼二十四号墓，出土地",
+  "place": "伊梅列季·瓦尼二十四号墓，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古服饰实物",
+  "material": "银；馆方据缝孔推定皮革或织物为底",
+  "short": "银片上排布宴饮人物，边沿围以圆纹和缝孔。中央斜倚者侧面戴帽举杯，服装表现为带袖内衣和垂叠外袍，此旁还有侍者。",
+  "background": "格鲁吉亚国家博物馆所藏银腰带片（24-2006:28）来自科尔基斯古城瓦尼。史密森学会说明，银片原应缝在皮革或织物底材上，并指出宴饮人物戴有波斯式帽。",
+  "caveat": "腰带片上的人物衣层属于图案证据。试戴使用复原腰带配置和素色衣料，银片的残缺边缘、局部纹样和腰带接合方式有所简化。",
+  "sources": [
+    [
+      "史密森学会国立亚洲艺术博物馆 · 瓦尼二十四号墓银腰带片原件及说明",
+      "https://asia-archive.si.edu/exhibition/wine-worship-and-sacrifice-the-golden-graves-of-ancient-vani-exhibition-highlights/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在真人腰部展示缝附的薄银带片、成列圆纹和浅浮雕人物；保持贴合衣物，服装为示意。"
+  }
+}

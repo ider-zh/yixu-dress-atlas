@@ -1,0 +1,48 @@
+{
+  "id": "ge-ubisi-naruob-veiled-sash-16c",
+  "title": "乌比西圣像内门中娜鲁奥布的斜搭披衣",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "王国分立与帝国之间",
+  "date": 1574,
+  "yearRange": [
+    1550,
+    1599
+  ],
+  "when": "16 世纪下半叶（圣像金属内饰年代）",
+  "indexPlace": "格鲁吉亚 · 伊梅列季 · 乌比西修道院，三联圣像的历史关联地",
+  "place": "伊梅列季 · 乌比西修道院，三联圣像的历史关联地",
+  "group": [
+    "女性",
+    "贵族"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "圣像金属内饰供养人浮雕"
+  ],
+  "evidence": true,
+  "evidenceType": "圣像金属内饰供养人浮雕",
+  "material": "金属浮雕可读衣褶，原衣的织物材质和颜色不详",
+  "short": "跪姿女供养人头覆贴头布片。前臂显出收窄袖和数道横向褶线，肩胸到腰髋处有交斜的披搭衣层。",
+  "background": "格鲁吉亚国家博物馆馆刊刊登了乌比西三联圣像内门中的娜鲁奥布（Naruob），图录将她记作埃夫斯塔特·阿巴希泽的配偶。作者把她紧贴身侧的披衣归入对晚期中世纪无袖式披衣的讨论。",
+  "caveat": "浮雕以金属光泽显示起伏，不能用来断定实际衣装是金色。试穿图的头布厚度、衣料、色调、肩部披搭与腰部固定方式和站姿为推定，跪姿遮挡的衣摆不作断定。",
+  "sources": [
+    [
+      "格鲁吉亚国家博物馆馆刊 2013 年第 4 期 · 尼诺·达图纳什维利，图 3",
+      "https://dspace.nplg.gov.ge/bitstream/1234/142800/1/Saqartvelos_Erovnuli_Muzeumis_Moambe_2013_N4.pdf#page=271"
+    ],
+    [
+      "格鲁吉亚国家博物馆馆刊 · 文中解释披衣类型和供养人身份",
+      "https://dspace.nplg.gov.ge/bitstream/1234/142800/1/Saqartvelos_Erovnuli_Muzeumis_Moambe_2013_N4.pdf#page=259"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "演示斜搭披衣、贴身袖的横褶与头布轮廓，采用中性无金属光泽布料。"
+  }
+}
