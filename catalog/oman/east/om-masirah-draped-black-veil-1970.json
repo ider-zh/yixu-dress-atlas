@@ -1,0 +1,47 @@
+{
+  "id": "om-masirah-draped-black-veil-1970",
+  "title": "马西拉岛女性的深色罩布与长衣",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "东部、苏尔与马西拉",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1971
+  ],
+  "when": "1970–1971 年（档案摄期）",
+  "indexPlace": "阿曼 · 南东部省 · 马西拉岛，档案摄地",
+  "place": "南东部省 · 马西拉岛，档案摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案彩照"
+  ],
+  "evidence": true,
+  "evidenceType": "档案彩照",
+  "material": "深色不透明织物，纤维未详",
+  "short": "原照中央女性用近黑色布从头顶垂罩至肩胸，遮住面部，下面露出深色长衣，以布层和垂褶形成轮廓。",
+  "background": "阿尔·罗兰（Al Rowland）在岛上拍下几名女性和儿童。研究者指出，照片里女性的遮面程度各异，本条取其中遮盖较多的中央人物。",
+  "caveat": "原照处在阴影中，针脚、衣摆和精确色相难辨。根据当时所见布层演示，腰下长度、鞋履及姿势均另拟。",
+  "sources": [
+    [
+      "《International Journal of Conservation Science》· 马西拉档案照片，图 7",
+      "https://ijcs.ro/public/IJCS-25-si_15_Nadolny.pdf#page=7"
+    ],
+    [
+      "RAF Masirah 影像档案 · 照片目录",
+      "https://raf-masirah.weebly.com/archive-photo-galleries.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_interior",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "根据中央人物的近黑罩布、肩胸垂褶与深色底衣重构一个着装实例。"
+  }
+}

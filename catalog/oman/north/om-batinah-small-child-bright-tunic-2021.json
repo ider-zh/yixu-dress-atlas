@@ -1,0 +1,44 @@
+{
+  "id": "om-batinah-small-child-bright-tunic-2021",
+  "title": "巴提奈幼童的绿头巾与红衣",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "马斯喀特、巴提奈与穆桑代姆",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年刊本图像",
+  "indexPlace": "阿曼 · 巴提奈地区（专题刊物）",
+  "place": "巴提奈地区（专题刊物）",
+  "group": [
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地区服饰调查刊图"
+  ],
+  "evidence": true,
+  "evidenceType": "地区服饰调查刊图",
+  "material": "红、绿、深蓝织物，金色缘饰；纤维未注明",
+  "short": "幼儿穿红橙色长衣，衣袖有小金色点，前襟可见绿饰，下搭深蓝裤口。绿色头巾额前有金色缘饰。",
+  "background": "巴提奈专题的刊图把孩子与数位较大人物摄入同一画面，保留幼童的亮色衣着实例。",
+  "caveat": "2021 年标记刊本；年龄据照片外观看为幼儿，照片无姓名、拍摄日期和具体县镇。",
+  "sources": [
+    [
+      "英阿协会 · Rahma Said Al-Kalbani《阿曼传统服饰》，PDF 第 10 页",
+      "https://britishomani.org/uploads/downloads/Al%20Batinah%20Brochure%284%29.pdf#page=10"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "绿头巾金边、红橙色点纹衣与深蓝裤口。"
+  }
+}

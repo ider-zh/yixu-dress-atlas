@@ -1,0 +1,51 @@
+{
+  "id": "om-eastern-region-stamp-purple-drape",
+  "title": "东部省女装邮票上的蓝紫披衣与绿纹裤脚",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "东部、苏尔与马西拉",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 1989,
+  "yearRange": [
+    1989,
+    1989
+  ],
+  "when": "1989 年 8 月 26 日（邮票发行）",
+  "indexPlace": "阿曼 · 东部地区（Al Sharqiyah），邮票题名",
+  "place": "东部地区（Al Sharqiyah），邮票题名",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "邮票图像"
+  ],
+  "evidence": true,
+  "evidenceType": "邮票图像",
+  "material": "印刷图可辨蓝紫、红、绿及金色层次，织物及饰件材质未详",
+  "short": "蓝紫色披衣遮头并在身侧堆褶，内侧可见红底竖纹衣，下方露出绿纹束口裤脚。胸前叠有数串圆片状金色饰物。",
+  "background": "阿曼女装系列中的 40 贝萨邮票，票面以英文标记东部地区。海湾邮学目录将女装系列列在 1989 年 8 月 26 日的发行项下。",
+  "caveat": "复原依据设计者的彩色图案。复原以布褶表现印刷明暗，胸前灰绿花纹转作偏暖色，首饰细部简化。织物、首饰材质及穿用场合仍待实物或档案照片证实。",
+  "sources": [
+    [
+      "Arab Postal Stamps · 阿曼东部女装 40 贝萨票图",
+      "https://oman.arabpostalstamps.com/timbre_detail.php?id=255"
+    ],
+    [
+      "Gulf Philately · 1989 年阿曼女装常用邮票发行记录",
+      "https://gulfphilately.com/timline/1989-08-26/1989-08-26/stamp?country=T21hbg%3D%3D&title=The+1989+Definitive+Issue+%E2%80%93+Omani+Costumes+for+Women"
+    ],
+    [
+      "Solbery · 东部女装单票 1989 年著录",
+      "https://solbery.com/catalog/s365711"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_interior",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "用蓝紫披衣、红竖纹内衣、绿纹裤脚和金色圆片转译邮票中的服装层次。"
+  }
+}

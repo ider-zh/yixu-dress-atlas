@@ -1,0 +1,55 @@
+{
+  "id": "om-hallaniyah-fish-shaped-stone-ring",
+  "title": "哈拉尼耶岛出土的疑似鱼形石环",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "佐法尔与南部沿海",
+  "omanPeriod": "伊斯兰早期与中世纪港口",
+  "date": 1503,
+  "yearRange": [
+    1503,
+    1503
+  ],
+  "when": "制于 1503 年之前（馆方给出的年代上限）",
+  "indexPlace": "阿曼 · 佐法尔省 · 哈拉尼耶岛附近海域，出土地",
+  "place": "佐法尔省 · 哈拉尼耶岛附近海域，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "带天然橙、白和褐色纹带的石料",
+  "short": "素抛光石料围成宽圆环。一侧有短突起，另一侧形成带凹口的双尖轮廓，馆方认为整件可能雕成鱼形。橙白纹带顺着石环延伸。",
+  "background": "阿曼国家博物馆据哈拉尼耶岛出土背景将石环定为 1503 年之前，并将制作地列为不明。海域发掘辨认出 1503 年失事的葡萄牙船只；同行评议研究也记录了当地沉船遗物中的同类石质环、珠，反映印度洋航线流转的饰物。",
+  "caveat": "图谱以 1503 年的出土背景年代索引，石环确切制作时间与原佩戴者不明。试戴图用手指演示圆环，戒指比例、佩戴位置、袖口及环下缘缺口的补合为推定。",
+  "sources": [
+    [
+      "阿曼国家博物馆 · 哈拉尼耶岛疑似鱼形石环原件及说明",
+      "https://www.nm.gov.om/en/collection/gift/archaeological-findings#nmmodal143"
+    ],
+    [
+      "阿曼国家博物馆 · 石环原件正面图",
+      "https://www.nm.gov.om/UploadsAll/CollectionImages/143-1.jpg"
+    ],
+    [
+      "Tânia Manuel Casimiro · 印度洋船载石饰与里斯本石戒比较，印刷页 7",
+      "https://research.unl.pt/ws/portalfiles/portal/18214190/Globalization_trade_and_material_culture_Portugals_role_in_the_making_of_a_multicultural_Europe_1415_1806.pdf#page=8"
+    ],
+    [
+      "海洋考古发掘报告 · 哈拉尼耶岛 1503 年沉船",
+      "https://eprints.bournemouth.ac.uk/23370/13/Mearns_et_al-2016-International_Journal_of_Nautical_Archaeology-1.pdf#page=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "用素袖和匿名手模演示天然橙白纹带的圆形石环、两侧小尖与缺口鱼尾。"
+  }
+}

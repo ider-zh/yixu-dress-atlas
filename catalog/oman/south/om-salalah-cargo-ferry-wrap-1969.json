@@ -1,0 +1,43 @@
+{
+  "id": "om-salalah-cargo-ferry-wrap-1969",
+  "title": "萨拉拉运货船工的短衫、围布与束头巾",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "佐法尔与南部沿海",
+  "omanPeriod": "马斯喀特与阿曼时期",
+  "date": 1969,
+  "yearRange": [
+    1969,
+    1969
+  ],
+  "when": "1969 年（摄年）",
+  "indexPlace": "阿曼 · 佐法尔 · 萨拉拉海岸，档案摄地",
+  "place": "佐法尔 · 萨拉拉海岸，档案摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案彩照"
+  ],
+  "evidence": true,
+  "evidenceType": "档案彩照",
+  "material": "浅米色上衣、腰围布、红纹头布，原件成分未详",
+  "short": "前景靠左、手臂搭在船沿的浅衣男子穿浅色短袖宽衫，下身另围同色及膝布，头缠有红纹的浅色头布，赤足在水边作业。",
+  "background": "查尔斯·巴特的 1969 年彩照记录萨拉拉用木船运货上岸的一刻。船员各自穿短袖上衣、围布或束头巾，照片提供了海岸劳动穿着的实例。",
+  "caveat": "按所选船工调色并推断水面下的足部与围布全形。身份、姿态及具体船只另作。",
+  "sources": [
+    [
+      "库珀联盟《Three Views of Oman》· Charles Butt，萨拉拉货渡上岸",
+      "https://cooper.edu/project/three-views-oman"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "海边匿名船工穿两层浅米衣布和红纹小头巾，突出套头短衫与围布的分体构造。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "om-dhofar-national-museum-thawb-late-20c",
+  "title": "佐法尔靛染棉拖裾长衣",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "佐法尔与南部沿海",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 1987,
+  "yearRange": [
+    1975,
+    2000
+  ],
+  "when": "20 世纪末（馆方断代）",
+  "indexPlace": "阿曼 · 佐法尔省 · 阿曼国家博物馆藏品的产地",
+  "place": "佐法尔省 · 阿曼国家博物馆藏品的产地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆藏服饰",
+  "material": "靛染棉、刺绣与银饰",
+  "short": "宽松上衣使用靛染深色棉布，前侧双列浅色几何纹之间有细长彩条。前摆较短，后部伸出落地拖裾；展图搭配黑色点纹披巾和几何面饰。",
+  "background": "阿曼国家博物馆将展品标作 20 世纪末的佐法尔 thawb。馆方指出，后长前短的剪裁让行走时能看见下层衣物和足部。",
+  "caveat": "面饰、披巾和鞋沿用馆方同一展图的陈列搭配。不同场合如何使用这些配件，需另看有具体穿着场景的资料。",
+  "sources": [
+    [
+      "阿曼国家博物馆《Oman Heritage》· 佐法尔服饰图版",
+      "https://www.nm.gov.om/uploadsall/Publications/eb1fe436-d9b7-435c-8a21-e0c6def7063e.pdf#page=2"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保留靛紫棉面、几何绣边和彩色竖线，侧身展示前短后长的拖裾和馆方陈列附件。"
+  }
+}

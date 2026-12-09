@@ -1,0 +1,44 @@
+{
+  "id": "om-batinah-young-striped-gold-dress-2021",
+  "title": "巴提奈女孩的多色条衣与额缘饰",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "马斯喀特、巴提奈与穆桑代姆",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年刊本图像",
+  "indexPlace": "阿曼 · 巴提奈地区（专题刊物）",
+  "place": "巴提奈地区（专题刊物）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地区服饰调查刊图"
+  ],
+  "evidence": true,
+  "evidenceType": "地区服饰调查刊图",
+  "material": "多色条纹织物、金色线饰；纤维未注明",
+  "short": "红、绿、赭等细竖条贯穿衣体，胸前并排金色饰线。金色额缘饰与有浅色纹样的头巾相叠。",
+  "background": "Rahma Said Al-Kalbani 在巴提奈专题中讨论不同来源与穿着用途的当地装束，篇首照片保留一例条纹色彩与头饰搭配。",
+  "caveat": "2021 年标记刊本，照片日期、具体县镇及女孩年龄未载。文章讨论多类装束，照片无逐件题注。",
+  "sources": [
+    [
+      "英阿协会 · Rahma Said Al-Kalbani《阿曼传统服饰》，PDF 第 8 页",
+      "https://britishomani.org/uploads/downloads/Al%20Batinah%20Brochure%284%29.pdf#page=8"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保留衣上多色细条、胸前金线和额上细流苏。"
+  }
+}

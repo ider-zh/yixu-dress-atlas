@@ -1,0 +1,48 @@
+{
+  "id": "om-jiddat-harasiis-older-man-1982",
+  "title": "杰达高原年长男子的棕色裹巾与浅褐长袍",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "内陆绿洲与哈杰尔山区",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 1982,
+  "yearRange": [
+    1982,
+    1982
+  ],
+  "when": "1982 年",
+  "indexPlace": "阿曼 · 中部省 · 杰达哈拉西高原（Jiddat al-Harasiis，档案摄地）",
+  "place": "中部省 · 杰达哈拉西高原（Jiddat al-Harasiis，档案摄地）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野档案着装"
+  ],
+  "evidence": true,
+  "evidenceType": "田野档案着装",
+  "material": "浅褐素织物、棕色条纹裹巾；纤维未记录",
+  "short": "照片左起第二位长者裹暖棕色细条纹头巾，顶部有叠结，穿浅褐长袍，近圆领下有一段狭窄门襟，宽袖到腕部。",
+  "background": "Dawn Chatty 田野档案的 1982 年杰达营地照片保留了两位男性头巾裹法的差异。图谱取其中外观年长的人物衣着，具体年龄未记载。",
+  "caveat": "演示头巾折层、头顶结与长袍门襟；裁片全貌和织物纤维未记录。",
+  "sources": [
+    [
+      "Dawn Chatty · 杰达 1982 年档案照片 027",
+      "https://www.nomadsinoman.com/photo-gallery/slideshows/adaptation-i/SLIDE_027_1982_JIDDA_DC_0092.jpg"
+    ],
+    [
+      "Nomads in Oman · Adaptation I 影像档案",
+      "https://www.nomadsinoman.com/photo-gallery/slideshows/adaptation-i.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "从侧前方呈现深浅棕条纹裹头、短门襟和素褐宽袖。"
+  }
+}

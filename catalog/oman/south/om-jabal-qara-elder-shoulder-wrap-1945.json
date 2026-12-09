@@ -1,0 +1,47 @@
+{
+  "id": "om-jabal-qara-elder-shoulder-wrap-1945",
+  "title": "卡拉山男子的横褶肩布与浅色围裳",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "佐法尔与南部沿海",
+  "omanPeriod": "马斯喀特与阿曼时期",
+  "date": 1945,
+  "yearRange": [
+    1945,
+    1945
+  ],
+  "when": "1945 年 10 月 14 日至 11 月 4 日（系列摄期）",
+  "indexPlace": "阿曼 · 佐法尔 · 卡拉山，档案摄地",
+  "place": "佐法尔 · 卡拉山，档案摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "原照为浅色肩布和腰布，纤维未详",
+  "short": "山地坐像中的男子露出头发，浅色矩形肩布斜覆上身，颈下堆有数道横褶。膝前是另层浅色围裳。",
+  "background": "塞西杰拍摄的坐像记录卡拉山旷地里的一套披裹衣着。照片保留肩布与下围布的层次，也可与同一档案中的深色花纹斜披比较。",
+  "caveat": "按灰阶保留原照明暗关系。年龄、带纹织法、下摆的完整形状与鞋履难从小幅原版确定，由匿名人物演示。",
+  "sources": [
+    [
+      "牛津大学皮特·里弗斯博物馆 · 照片 2004.130.31.1",
+      "https://photographs.prm.ox.ac.uk/jpeg_120s/2004_130_31_1-O.jpg"
+    ],
+    [
+      "皮特·里弗斯博物馆 · 卡拉山 1945 年摄影系列",
+      "https://web.prm.ox.ac.uk/thesiger/index.php/thesigers-journeys/6-thesigers-journeys-in-arabia-jabal-qara-mountains-oman-1945.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以浅色起褶肩布和腰围布复原一位黑白山地坐像，人物与视角重新设计。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "om-sharqiya-elder-fruit-seller-dishdasha",
+  "title": "东部市集年长果商的素白长袍与灰褐缠巾",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "东部、苏尔与马西拉",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2018,
+  "yearRange": [
+    2018,
+    2018
+  ],
+  "when": "至迟 2018 年（讲义发布，照片摄年未详）",
+  "indexPlace": "阿曼 · 东部地区（Al Sharqiyah），资料未标市镇",
+  "place": "东部地区（Al Sharqiyah），资料未标市镇",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地理教学资料所收照片"
+  ],
+  "evidence": true,
+  "evidenceType": "地理教学资料所收照片",
+  "material": "白色袍料与灰褐花纹织布，纤维未详",
+  "short": "穿着近白色宽袖长袍，领口垂有细装饰，灰褐花纹缠巾贴头形成低圆轮廓。",
+  "background": "英国皇家地理学会《Life in Sharqiya》采用 Mahmood Al-Yousif 拍摄的果商彩照。源图左前方为水果货摊，右边坐着年长果商，提供东部市集日常穿着的实例。",
+  "caveat": "2018 年是教学资料所见日期。人物年龄和衣料成分未载，衣摆和鞋履因坐姿遮挡而作补足，头布小花纹简化。",
+  "sources": [
+    [
+      "英国皇家地理学会 ·《Life in Sharqiya》，果商图版",
+      "https://www.rgs.org/media/gqseytxy/lesson4resources.pdf#page=28"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_interior",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "由匿名年长者演示果商的近白色日常长衣、低缠的灰褐花头巾与领前垂饰。"
+  }
+}

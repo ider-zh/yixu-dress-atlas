@@ -1,0 +1,43 @@
+{
+  "id": "om-eastern-bedouin-waris-robe",
+  "title": "东部沙地男子的瓦里斯植物染长袍",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "东部、苏尔与马西拉",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2010,
+  "yearRange": [
+    2001,
+    2019
+  ],
+  "when": "21 世纪初（馆方断代，2019 年已刊载）",
+  "indexPlace": "阿曼 · 阿曼东部 · 阿曼国家博物馆藏品的产地著录",
+  "place": "阿曼东部 · 阿曼国家博物馆藏品的产地著录",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆藏服饰",
+  "material": "瓦里斯（waris）染色未漂白棉布",
+  "short": "长袍通身呈浓金黄至橙赭色，长袖，领前为短开口，下摆少装饰，棉布自然垂至足踝。",
+  "background": "阿曼国家博物馆记录以植物油、丁香、豆蔻和油溶性的瓦里斯色料染棉袍。馆方指出，染液赋予色泽和气味，油也帮助布面抵挡尘土与汗水。",
+  "caveat": "以馆方陈列照为准表现主袍，头布与鞋沿用陈列的色调作简化，省去腰带和其他随身物。馆方只给出东部地区，未列具体绿洲或聚落。",
+  "sources": [
+    [
+      "阿曼国家博物馆《Oman Heritage》· Desert dishdăshah 图版",
+      "https://www.nm.gov.om/uploadsall/Publications/4d489b4d-28f6-4296-b8e1-4ca9b8eaf39c.pdf#page=3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_interior",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "自然光下表现未漂白棉上浓金橙色的植物染和简洁的袍身。"
+  }
+}

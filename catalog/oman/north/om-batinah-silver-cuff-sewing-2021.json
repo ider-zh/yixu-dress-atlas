@@ -1,0 +1,43 @@
+{
+  "id": "om-batinah-silver-cuff-sewing-2021",
+  "title": "巴提奈女装的宽银色菱纹袖口",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "马斯喀特、巴提奈与穆桑代姆",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年刊本图像",
+  "indexPlace": "阿曼 · 巴提奈地区（专题刊物）",
+  "place": "巴提奈地区（专题刊物）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地区服饰调查刊图"
+  ],
+  "evidence": true,
+  "evidenceType": "地区服饰调查刊图",
+  "material": "红色细条织物、银色线饰及花纹头巾；纤维未注明",
+  "short": "红底细竖条的衣袖接宽银白袖口，带内排较深的菱格；覆头深巾散有浅点和较大的多色纹样。",
+  "background": "服饰调查插图近距离记录缝作姿势，可比较细条纹衣袖、宽幅袖口及不同尺度的头巾纹样。",
+  "caveat": "2021 年标记刊本；照片未注明具体县镇，也未标注银色线的真实材质。",
+  "sources": [
+    [
+      "英阿协会 · Rahma Said Al-Kalbani《阿曼传统服饰》，PDF 第 9 页",
+      "https://britishomani.org/uploads/downloads/Al%20Batinah%20Brochure%284%29.pdf#page=9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "对比窄红条衣袖与宽银白菱纹袖口，深色头巾散饰彩点。"
+  }
+}

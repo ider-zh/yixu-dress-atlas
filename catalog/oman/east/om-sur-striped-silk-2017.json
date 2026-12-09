@@ -1,0 +1,47 @@
+{
+  "id": "om-sur-striped-silk-2017",
+  "title": "苏尔彩条丝质长衣与绣边束脚裤",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "东部、苏尔与马西拉",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2017,
+  "yearRange": [
+    2017,
+    2017
+  ],
+  "when": "约 2017 年（藏品断代）",
+  "indexPlace": "阿曼 · 南东部省 · 苏尔，The Zay Initiative 馆藏著录",
+  "place": "南东部省 · 苏尔，The Zay Initiative 馆藏著录",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服装实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服装实物",
+  "material": "条纹丝绸、棉、金属光泽绳线与彩色纱线",
+  "short": "长衣圆领，红、黄、白、紫等细纵条贯穿衣身。袖口收窄并绣入金属光泽及彩线，深色套裤的织绣集中在小腿到脚踝。",
+  "background": "The Zay Initiative 将这一套服装标为苏尔制式。馆藏还记录长衣袖口内衬印花棉，以及套裤膝上棉料和膝下丝料的分段构造。",
+  "caveat": "依同套衣、裤实物照片组合。头巾、鞋履为复原搭配，金属绣线的精细图案作简化。",
+  "sources": [
+    [
+      "The Zay Initiative · 苏尔条纹丝质长衣 ZI2018.500246 OMAN",
+      "https://stg.thezay.org/zi2018500246-oman-embellished-and-woven-silk-tunic-oman/"
+    ],
+    [
+      "The Zay Initiative · 同套棉丝绣裤 ZI2018.500246b OMAN",
+      "https://stg.thezay.org/zi2018500246b-oman-embellished-cotton-and-silk-trousers-oman/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_interior",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以明暖细纵条区分衣身与多彩银亮袖口，以深色套裤脚踝处的成层织绣作对应。"
+  }
+}

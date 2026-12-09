@@ -1,0 +1,44 @@
+{
+  "id": "om-salalah-schoolgirl-2023",
+  "title": "塞拉莱十一年级学生的白头巾与黑长衣",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "佐法尔与南部沿海",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年",
+  "indexPlace": "阿曼 · 佐法尔·塞拉莱",
+  "place": "佐法尔·塞拉莱",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "照片所见白色头巾与黑色长袖衣",
+  "short": "照片中央学生以白布包住头发并在颈前叠拢，下着宽松的黑色长袖外衣。腰线下布料连续垂落，衣摆和鞋履在画面之外。",
+  "background": "联合国儿童基金会阿曼办事处记录两地学生与当地政府官员会面。佐法尔场配图和正文注明，中央领证的学生来自塞拉莱萨阿达学校十一年级。照片记录的是她在公共活动中的一套穿着。",
+  "caveat": "根据活动照片可见的衣层复原。织物纤维、衣摆长度和背部结构未详，图中的暗扣为示意，是否为学校制服未获证实。人物、手持物、姿势及背景为另设。",
+  "sources": [
+    [
+      "联合国儿童基金会阿曼办事处 · 佐法尔学生座谈报道与十一年级学生领证照片",
+      "https://www.unicef.org/oman/stories/young-omani-students-meet-government-officials-dhofar-and-north-al-batina"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "用匿名学生演示颈前叠拢的白头巾和宽松黑长袖衣，衣摆留在画面外。"
+  }
+}

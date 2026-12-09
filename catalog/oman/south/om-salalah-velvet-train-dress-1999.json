@@ -1,0 +1,47 @@
+{
+  "id": "om-salalah-velvet-train-dress-1999",
+  "title": "萨拉拉黑丝绒拖裾礼服与印花头巾",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "佐法尔与南部沿海",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 1999,
+  "yearRange": [
+    1999,
+    1999
+  ],
+  "when": "1999 年（有记录的购藏年）",
+  "indexPlace": "阿曼 · 佐法尔 · 萨拉拉，礼服购得地",
+  "place": "佐法尔 · 萨拉拉，礼服购得地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服装保育记录"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服装保育记录",
+  "material": "黑色丝绒（显微分析为人造长丝纱）、绣花、仿宝石与印花平纹布",
+  "short": "黑丝绒礼服的领缘、袖口及下摆饰有窄绣边和仿宝石，后摆延长。图示配深蓝印花头布，金黄色小花排列成边带。",
+  "background": "爱荷华州立大学纺织收藏的保育报告记录了这件 1999 年购得的佐法尔拖裾礼服。来源文件称，印花头巾可能和礼服一起买来作婚礼等场合的配件，送捐时仍无使用痕迹。",
+  "caveat": "图中的配套穿法和头巾披法是依据论文提出的用途进行的演示。具体制作年、衣主人和原来的搭配均未确证。",
+  "sources": [
+    [
+      "《Egyptian Journal of Archaeological and Restoration Studies》· 黑丝绒礼服与服装来历",
+      "https://ejars.sohag-univ.edu.eg/docs/26/Top%20Final/7.pdf#page=3"
+    ],
+    [
+      "同篇 · 深蓝印花头巾的实物与纤维检测",
+      "https://ejars.sohag-univ.edu.eg/docs/26/Top%20Final/7.pdf#page=4"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "黑丝绒礼服用窄绣边提亮领袖与拖裾，配深蓝底黄花头巾，完整展示后摆。"
+  }
+}

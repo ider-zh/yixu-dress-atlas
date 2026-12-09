@@ -1,0 +1,47 @@
+{
+  "id": "om-mukhaizan-harasiis-face-mask-1988",
+  "title": "穆海赞哈拉西女性的棕色面罩和靛蓝长衣",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "内陆绿洲与哈杰尔山区",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 1988,
+  "yearRange": [
+    1988,
+    1988
+  ],
+  "when": "1988 年",
+  "indexPlace": "阿曼 · 中部省 · 穆海赞（Mukhaizan，档案摄地）",
+  "place": "中部省 · 穆海赞（Mukhaizan，档案摄地）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野档案着装"
+  ],
+  "evidence": true,
+  "evidenceType": "田野档案着装",
+  "material": "深色头巾与蓝色长衣；面罩材质未记录",
+  "short": "深色头巾整幅覆发并落在两肩，中央露出棕色面罩的斜边与深色脊，宽松的靛蓝衣身在腿前成褶。",
+  "background": "Dawn Chatty 于 1988 年在穆海赞拍摄的田野照片记录一位哈拉西女性在营地作业时的着装，可见同一衣着的相邻角度。",
+  "caveat": "依据可见侧面再现面罩轮廓。染料、材质、面罩背面和固定方法未见档案说明。",
+  "sources": [
+    [
+      "Dawn Chatty · 穆海赞 1988 年档案照片 037",
+      "https://www.nomadsinoman.com/photo-gallery/slideshows/adaptation-i/SLIDE_037_1988_MUKHAIZAN_DC_0013.jpg"
+    ],
+    [
+      "Nomads in Oman · Adaptation I 影像档案",
+      "https://www.nomadsinoman.com/photo-gallery/slideshows/adaptation-i.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "深色头巾包围棕色折脊面罩，下衬蓝色宽身长衣，从侧前方展示。"
+  }
+}

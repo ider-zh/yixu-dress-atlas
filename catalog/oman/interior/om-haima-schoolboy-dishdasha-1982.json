@@ -1,0 +1,48 @@
+{
+  "id": "om-haima-schoolboy-dishdasha-1982",
+  "title": "海马男童上学时的浅色长袍与裹巾",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "内陆绿洲与哈杰尔山区",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 1982,
+  "yearRange": [
+    1982,
+    1982
+  ],
+  "when": "1982 年",
+  "indexPlace": "阿曼 · 中部省 · 海马学校（Haima，档案摄地）",
+  "place": "中部省 · 海马学校（Haima，档案摄地）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野档案着装"
+  ],
+  "evidence": true,
+  "evidenceType": "田野档案着装",
+  "material": "浅色素织物；纤维未记录",
+  "short": "前景男童穿宽松的浅色长袍，圆领下是细长门襟与垂线，头顶以白色窄褶织物环绕交叠。",
+  "background": "Dawn Chatty 于 1982 年拍摄的海马学校照片中，有戴平顶帽与戴裹巾的儿童。此条对照前景左侧抱书男童的穿着。",
+  "caveat": "照片记录一名学生的着装实例。服装的纤维与校方对衣着的要求未见记录。",
+  "sources": [
+    [
+      "Dawn Chatty · 海马学校 1982 年档案照片 045",
+      "https://www.nomadsinoman.com/photo-gallery/slideshows/adaptation-i/SLIDE_045_1982_HAIMA_SCHOOL_DC_0011.jpg"
+    ],
+    [
+      "Nomads in Oman · Adaptation I 影像档案",
+      "https://www.nomadsinoman.com/photo-gallery/slideshows/adaptation-i.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "抱书的学龄儿童穿浅色长袍，展示细门襟、垂线与环绕层叠的白头巾。"
+  }
+}

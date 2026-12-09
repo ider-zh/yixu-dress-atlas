@@ -1,0 +1,47 @@
+{
+  "id": "om-qalhat-b94-carnelian-beads",
+  "title": "盖勒哈特 B94 房屋出土的红玉髓珠",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "东部、苏尔与马西拉",
+  "omanPeriod": "葡萄牙沿岸据点与雅鲁巴时期",
+  "date": 1550,
+  "yearRange": [
+    1501,
+    1600
+  ],
+  "when": "约 16 世纪（据伴出陶器推定的沉积年代）",
+  "indexPlace": "阿曼 · 南东部省 · 盖勒哈特古城 B94 房屋 Q 室，出土地",
+  "place": "南东部省 · 盖勒哈特古城 B94 房屋 Q 室，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "红玉髓；演示用素绳",
+  "short": "发掘图版上排六枚珠呈橙红和红棕色，圆珠之间夹有略长的圆柱状珠，右端有一枚细长椭圆珠。",
+  "background": "发掘队在 B94 房屋 Q 室第三期的一处木构造下记录这一组珠饰，发掘单位为 UF1767。同一层位有断代为 16 世纪的陶器，提供了珠饰沉积的时间线索。",
+  "caveat": "六枚珠的排列以发掘图版为依据。原有穿法、串线及穿用者未获确认；项链穿法、人物和衬衣都是演示推定。",
+  "sources": [
+    [
+      "盖勒哈特考古项目 · 2013 年发掘报告，B94 Q 室 UF1767、图 47（印刷页 48）",
+      "https://www.academia.edu/77933851/The_Qalh%C3%A2t_Development_Project_First_season_January_21st_April_21st_2013_Final_Report_of_Excavations_at_Buildings_B19_B20_B21_and_B94"
+    ],
+    [
+      "2013 年发掘报告 · B94 红玉髓珠图版原照",
+      "https://www.academia.edu/figures/21669457/figure-46-structure-of-unknown-function-the-associated"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "把图版上排六枚大小不同的橙红珠置于素绳和素衣前，演示各珠形状与尺寸差。"
+  }
+}

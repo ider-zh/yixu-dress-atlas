@@ -1,0 +1,48 @@
+{
+  "id": "om-ibra-market-brown-khimar-2009",
+  "title": "伊卜拉女市年长摊贩的褐纹头肩巾",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "东部、苏尔与马西拉",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2009,
+  "yearRange": [
+    2009,
+    2009
+  ],
+  "when": "2009 年 12 月 16 日（摄日）",
+  "indexPlace": "阿曼 · 北东部省 · 伊卜拉女市，摄地",
+  "place": "北东部省 · 伊卜拉女市，摄地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "褐底细纹布巾、深色长衣，纤维未详",
+  "short": "褐底细纹布巾贴头包裹，自颈侧叠落到胸肩，发际露出一道深色内巾；下穿近黑色宽松长衣。",
+  "background": "埃里克·拉福尔格（Eric Lafforgue）拍摄了售卖缝饰材料的伊卜拉市场商贩。1997 年的独立市场报道也记载当地女性在这个集市佩戴长披巾，以及有些人另配遮面具。",
+  "caveat": "原照未注明摊贩年龄，年长外观仅作图谱分类。所取人物露面、着褐巾，衣摆受坐姿及货品遮挡，由演示补足。",
+  "sources": [
+    [
+      "Eric Lafforgue · Ibra women souk，照片与摄日",
+      "https://www.flickr.com/photos/mytripsmypics/5612143743/"
+    ],
+    [
+      "L’Orient-Le Jour · 1997 年伊卜拉女市报道",
+      "https://www.lorientlejour.com/article/241110/Ibra%252C_souk_exclusivement_reserve_aux_femmes_%2528photos%2529.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_interior",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "借匿名年长女性的日常着装展示伊卜拉市场照中的褐纹肩巾、黑内巾和素长衣。"
+  }
+}

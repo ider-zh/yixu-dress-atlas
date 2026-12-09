@@ -1,0 +1,48 @@
+{
+  "id": "om-muscat-said-turban-1855",
+  "title": "赛义德·本·苏丹肖像中的高缠头巾与深浅衣层",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "马斯喀特、巴提奈与穆桑代姆",
+  "omanPeriod": "布赛义德早期与印度洋贸易",
+  "date": 1855,
+  "yearRange": [
+    1855,
+    1855
+  ],
+  "when": "约 1855 年",
+  "indexPlace": "阿曼 · 马斯喀特·肖像人物的阿曼统治关联地，制作地未详",
+  "place": "马斯喀特·肖像人物的阿曼统治关联地，制作地未详",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史油画肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史油画肖像",
+  "material": "图中所见蓝绿色缠巾、浅衣与深色外层",
+  "short": "肖像以蓝绿深浅条布高缠头部，侧垂一段带浅边的布尾。深色开襟罩衣露出交叠的浅色内衣。",
+  "background": "塞勒姆皮博迪博物馆早期目录将肖像定为约 1855 年，登记画者为林奇中尉，另记录一件摹本。目录以桑给巴尔苏丹介绍这位同时统治马斯喀特与桑给巴尔的统治者，衣层置于印度洋往来背景下理解。",
+  "caveat": "以肖像的可见衣层和头布纹向为依据，绘制地、织物纤维和完整后侧缠法未证实。复原使用匿名模特，年龄外观、布尾方位、姿势与背景均为演示。",
+  "sources": [
+    [
+      "塞勒姆皮博迪博物馆旧目录 · 图版与人物登记",
+      "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Marine_room_of_the_Peabody_Museum_of_Salem_%28IA_marineroomofpeab00robirich%29.pdf#page=217"
+    ],
+    [
+      "维基共享资源 · 赛义德·本·苏丹彩色肖像图",
+      "https://commons.wikimedia.org/wiki/File:Said_bin_Sultan.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保留浅条蓝绿头巾、侧垂布尾、近黑外层和浅色交叠内衣。"
+  }
+}
