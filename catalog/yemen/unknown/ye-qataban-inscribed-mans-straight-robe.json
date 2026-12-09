@@ -1,0 +1,44 @@
+{
+  "id": "ye-qataban-inscribed-mans-straight-robe",
+  "title": "卡塔班铭文男像的及膝直袍",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "地点未详",
+  "yemenPeriod": "古代南阿拉伯诸王国",
+  "date": -150,
+  "yearRange": [
+    -200,
+    -101
+  ],
+  "when": "约公元前 2 世纪",
+  "indexPlace": "也门 · 也门·卡塔班文化范围（出土地未详）",
+  "place": "也门·卡塔班文化范围（出土地未详）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "方解石铭文立像"
+  ],
+  "evidence": true,
+  "evidenceType": "方解石铭文立像",
+  "material": "立像为方解石，原衣纤维未详",
+  "short": "男像穿贴肩短袖直袍，衣身无明显束腰，平整的下摆到膝下，露出小腿。",
+  "background": "史密森尼国立亚洲艺术博物馆藏 S1986.514。馆方将作品归于卡塔班王国，记录产地为也门。铭文在足下基座，可据实物观察袍服的简洁轮廓。",
+  "caveat": "石面只能辨认衣物基本比例。试穿的浅圆领、素布及凉鞋为示意，实际材质和颜色无从确定。",
+  "sources": [
+    [
+      "史密森尼国立亚洲艺术博物馆 · 卡塔班铭文男像 S1986.514",
+      "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_S1986.514/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年男性展示贴肩、短袖、无束腰和及膝略下的平直下摆。"
+  }
+}

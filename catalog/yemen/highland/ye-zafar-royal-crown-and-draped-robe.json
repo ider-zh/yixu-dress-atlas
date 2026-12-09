@@ -1,0 +1,49 @@
+{
+  "id": "ye-zafar-royal-crown-and-draped-robe",
+  "title": "宰法尔高冠男像的多褶外衣",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "萨那、扎马尔与中南部高地",
+  "yemenPeriod": "希木叶尔后期、阿克苏姆与萨珊",
+  "date": 533,
+  "yearRange": [
+    525,
+    543
+  ],
+  "when": "约公元 525–543 年（考古研究推测）",
+  "indexPlace": "也门 · 伊卜省·宰法尔遗址石构建筑（原址）",
+  "place": "伊卜省·宰法尔遗址石构建筑（原址）",
+  "group": [
+    "男性",
+    "成人",
+    "王室形象"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "遗址高浮雕"
+  ],
+  "evidence": true,
+  "evidenceType": "遗址高浮雕",
+  "material": "浮雕为石，衣料和冠材未详",
+  "short": "高筒冠饰成排方格和圆形凸饰。浮雕胸部刻出两条垂坠项饰，外衣层叠下垂，身前另有饰叶形十字纹的方衣片。",
+  "background": "海德堡大学宰法尔考古队在石构建筑发现原址浮雕 Z607，2010 年进行三维扫描。考古学家 Paul Yule 依据图像、建筑和南阿拉伯史推测，这是公元 6 世纪上半叶的基督教王室形象。",
+  "caveat": "雕刻保留双足赤裸及衣褶。原始布色和衣料未详，人物身份和具体年代属研究推测，冠纹与衣褶按浮雕轮廓试穿。复原省略图像手中的场景性物件。",
+  "sources": [
+    [
+      "海德堡大学宰法尔考古队与 Linden Soft · 浮雕三维扫描海报",
+      "https://www.lindensoft.de/pdf/Poster_A2_2011_07_08-English.pdf"
+    ],
+    [
+      "《Antiquity》· Paul Yule 的遗址与浮雕研究",
+      "https://www.cambridge.org/core/journals/antiquity/article/abs/late-antique-christian-king-from-zafar-southern-arabia/1CE7AEAEB7E0D4209B2F0159E5CCDE0B"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立中年偏年长男模展示高筒冠、两道项饰、装饰性前衣片和及踝外袍的层叠垂褶。"
+  }
+}

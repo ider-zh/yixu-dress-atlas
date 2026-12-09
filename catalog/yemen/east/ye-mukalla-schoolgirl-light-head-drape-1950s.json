@@ -1,0 +1,49 @@
+{
+  "id": "ye-mukalla-schoolgirl-light-head-drape-1950s",
+  "title": "穆卡拉女学生的浅色披头巾",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "马里卜、哈德拉毛与迈赫拉",
+  "yemenPeriod": "北部穆塔瓦基利亚王国与英属亚丁",
+  "date": 1954,
+  "yearRange": [
+    1950,
+    1957
+  ],
+  "when": "1950–1957 年",
+  "indexPlace": "也门 · 哈德拉毛·穆卡拉学校（照片题注）",
+  "place": "哈德拉毛·穆卡拉学校（照片题注）",
+  "group": [
+    "女性",
+    "儿童",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "Eva Hoeck 历史黑白照片"
+  ],
+  "evidence": true,
+  "evidenceType": "Eva Hoeck 历史黑白照片",
+  "material": "软织物外观，纤维未详",
+  "short": "教室照片右侧的女学生以浅色布松覆头部，边缘落过肩头；袖子与披巾分层可见，脸侧从布边露出。",
+  "background": "Joachim Gierlichs 在《Jemen-Report》原刊第 84 页并列刊出穆卡拉男生和女生教室的照片；以该页下半幅女校教室右侧较清楚的学生为参照。",
+  "caveat": "黑白原照无法确认白色层次、面料和具体固定方式。桌子遮挡下半身，复原画面只展示头肩、袖和上身大致层次。",
+  "sources": [
+    [
+      "Joachim Gierlichs · 《Jemen-Report》52 卷第 84 页，穆卡拉女校教室照片",
+      "https://das-bild-des-orients.info/images/PDF/JR_52_2021_Joachim_Gierlichs.pdf#page=9"
+    ],
+    [
+      "Das Bild des Orients · Eva Hoeck 也门档案",
+      "https://das-bild-des-orients.info/en/historical-images/event/Archiv_Eva_Hoeck_Jemen"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以独立侧转上身的儿童模特呈现素浅披头巾和分层袖口。"
+  }
+}

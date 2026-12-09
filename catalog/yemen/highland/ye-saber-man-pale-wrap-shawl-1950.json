@@ -1,0 +1,49 @@
+{
+  "id": "ye-saber-man-pale-wrap-shawl-1950",
+  "title": "萨比尔山男子的浅色裹裙与横肩披巾",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "萨那、扎马尔与中南部高地",
+  "yemenPeriod": "北部穆塔瓦基利亚王国与英属亚丁",
+  "date": 1950,
+  "yearRange": [
+    1948,
+    1952
+  ],
+  "when": "约 1950 年（档案目录估年）",
+  "indexPlace": "也门 · 塔伊兹省·萨比尔山路（档案拍摄地）",
+  "place": "塔伊兹省·萨比尔山路（档案拍摄地）",
+  "group": [
+    "男性",
+    "成人",
+    "乡村日常"
+  ],
+  "era": "近现代",
+  "tags": [
+    "法国学术机构收藏的档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "法国学术机构收藏的档案照片",
+  "material": "裹裙、披巾、外衣与条纹内层的纤维未鉴定",
+  "short": "合影左侧男子束高包头，在浅外衣和横纹内搭外横披一幅浅巾。腰间的浅色布裙前幅重叠，下缘过膝，脚穿露趾凉鞋。",
+  "background": "法国地中海人文科学之家举办的也门童年档案展采用克洛迪·法延收藏 CF-24-TR-45，图注为约 1950 年的萨比尔山。照片下手写题记把两名人物描述为塔伊兹附近萨比尔山路上的农民。本条只取左侧人物。",
+  "caveat": "黑白照片未保存实际衣色、纤维和内搭完整形制。复原沿用可见明暗关系，单人服装试穿另设步态、面貌与背景，省略手中物件。",
+  "sources": [
+    [
+      "法国地中海人文科学之家 · 法延约 1950 年萨比尔山图版（幻灯第 6 图）",
+      "https://www.mmsh.fr/expos/enfances-yemen/diaporama-look.html"
+    ],
+    [
+      "该展陈图版 CF-24-TR-45 与原照片题记",
+      "https://www.mmsh.fr/expos/enfances-yemen/assets/images/cf-24-tr-45-797x1024-797x1024.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立人物穿高包头、浅横肩巾、开襟外衣、深浅横纹内搭、过膝裹裙和凉鞋。"
+  }
+}

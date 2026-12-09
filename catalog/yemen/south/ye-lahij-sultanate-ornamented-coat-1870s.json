@@ -1,0 +1,45 @@
+{
+  "id": "ye-lahij-sultanate-ornamented-coat-1870s",
+  "title": "拉赫季苏丹家族的饰边外袍",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "亚丁、拉赫季与南部陆地",
+  "yemenPeriod": "奥斯曼统治、卡西姆王朝与亚丁港",
+  "date": 1875,
+  "yearRange": [
+    1870,
+    1879
+  ],
+  "when": "约 1870 年代",
+  "indexPlace": "也门 · 拉赫季·旧苏丹国（图录归属）",
+  "place": "拉赫季·旧苏丹国（图录归属）",
+  "group": [
+    "男性",
+    "成年",
+    "王室家族形象"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家族合影的蛋白银盐照片"
+  ],
+  "evidence": true,
+  "evidenceType": "家族合影的蛋白银盐照片",
+  "material": "纤维、装饰工艺未详",
+  "short": "合影前排中央偏右的坐者穿深色外袍，袖与膝前两片缀有排成斜格的密集浅点，旁接曲线纹与多道细饰边；衣前束带，头部缠叠巾。",
+  "background": "Daniel Crouch Rare Books 的《Asala Collection》图录第 55 项将右页合影编目为约 1870 年代的拉赫季苏丹与儿子及亲属。左页是同批编目的另一张名片式照片，本条仅依据右页群像前排。",
+  "caveat": "照片为单色；配色、工艺、外袍完整下摆和站姿衣褶为复原推定。试穿将点纹规整化，省去原照胸前的挂饰。模特选择较年长的成年男性，图录未确认该位原照人物的年龄与身份；随身器物省略。",
+  "sources": [
+    [
+      "Daniel Crouch Rare Books · Asala Collection，第 55 项右页家族合影",
+      "https://crouchrarebooks.com/wp-content/uploads/2025/03/DCRB_Asala_Collection.pdf#page=101"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以年长成年男子的独立站姿呈现深色开襟外袍、点状斜格、曲线饰边及层叠头巾。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ye-sanaa-rassid-flame-ikat-cloth",
+  "title": "萨那靛蓝束染条纹金铭织片",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "萨那、扎马尔与中南部高地",
+  "yemenPeriod": "伊斯兰早期与区域王朝",
+  "date": 950,
+  "yearRange": [
+    901,
+    1000
+  ],
+  "when": "公元 10 世纪",
+  "indexPlace": "也门 · 萨那（馆藏归属地）",
+  "place": "萨那（馆藏归属地）",
+  "group": [
+    "穿着者未详",
+    "纺织品"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "实物提拉兹织片"
+  ],
+  "evidence": true,
+  "evidenceType": "实物提拉兹织片",
+  "material": "棉、金箔，经线束染和平纹",
+  "short": "米白布底上的细蓝经条多条并行。变宽变窄的淡灰蓝渗边呈焰形，端部靠流苏有一道深色勾边的残缺金铭。",
+  "background": "克利夫兰艺术博物馆的实物 1950.524 编为萨那、拉西德诸伊玛目时期。染匠先在经线上按图案扎束并防染，再织造出所见条纹。馆方说明金箔铭文字形为库法体，残损过重，无法连续释读。",
+  "caveat": "实物不是完整衣件，穿着者、布幅完整宽度、披搭和原始蓝色色度无法确定。图中以另设模特示范一种上身披覆的可能性，铭纹为图形示意。",
+  "sources": [
+    [
+      "克利夫兰艺术博物馆 · 提拉兹 1950.524，实物图和经线束染说明",
+      "https://www.clevelandart.org/art/1950.524"
+    ],
+    [
+      "纺织研究文献档案 · 十世纪也门铭文束染棉布研究",
+      "https://digitalcommons.unl.edu/textileresearch/57/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "使用另设人物，以肩披布展示原件蓝灰细经条、羽化染缘、狭窄金铭与布端流苏。"
+  }
+}

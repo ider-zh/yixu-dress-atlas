@@ -1,0 +1,44 @@
+{
+  "id": "ye-socotra-layered-ear-neck-wrist-jewelry-1950s",
+  "title": "索科特拉女子的垂耳饰与叠镯",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "索科特拉与海岛",
+  "yemenPeriod": "北部穆塔瓦基利亚王国与英属亚丁",
+  "date": 1956,
+  "yearRange": [
+    1944,
+    1967
+  ],
+  "when": "1944–1967 年档案组，单幅年代未定",
+  "indexPlace": "也门 · 索科特拉岛（照片档案组归属，岛内地点未详）",
+  "place": "索科特拉岛（照片档案组归属，岛内地点未详）",
+  "group": [
+    "女性",
+    "成年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片，2009 年专题刊载"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片，2009 年专题刊载",
+  "material": "金属成分、头巾纤维未详",
+  "short": "右栏历史照片可见深色披巾松覆头部，耳畔垂挂多股细饰，颈间排列扁圆坠子，一腕叠戴多枚光素圆镯。",
+  "background": "Miranda Morris 为索科特拉民俗博物馆和公共图书馆收集旧照片，在《Tayf》2009 年第 12 页发表档案过程，并列出 1944、1956、1964–1965 和 1967 年照片来源。采用该页右侧大幅单人影像。",
+  "caveat": "文章未给这张单人照另列拍摄年。1944–1967 为文中所列汇编范围；示意把亮饰表现为银色，成分未知。复原中的衣长、配色及耳坠细部均有限于原照范围。",
+  "sources": [
+    [
+      "Friends of Soqotra · 《Tayf》2009 年第 12 页，右栏档案影像",
+      "https://www.friendsofsoqotra.org/Activities/pdfs/Tayf%20May%202009.pdf#page=12"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用新的上半身姿态与背景呈现松覆头巾、垂耳饰、圆坠短项饰和一腕叠镯。"
+  }
+}

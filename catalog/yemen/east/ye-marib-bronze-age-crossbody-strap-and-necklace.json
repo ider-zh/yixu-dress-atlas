@@ -1,0 +1,48 @@
+{
+  "id": "ye-marib-bronze-age-crossbody-strap-and-necklace",
+  "title": "马里卜青铜时代女像的斜带与项链",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "马里卜、哈德拉毛与迈赫拉",
+  "yemenPeriod": "古代南阿拉伯诸王国",
+  "date": -2500,
+  "yearRange": [
+    -3000,
+    -2001
+  ],
+  "when": "公元前 3 千纪",
+  "indexPlace": "也门 · 马里卜省·马里卜附近（发现地）",
+  "place": "马里卜省·马里卜附近（发现地）",
+  "group": [
+    "女性",
+    "年龄未详"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "砂岩女像"
+  ],
+  "evidence": true,
+  "evidenceType": "砂岩女像",
+  "material": "雕像为砂岩及石英岩，配饰原材料未详",
+  "short": "石像以简化的线面表现颈部项链和斜跨身体的带子。实物保留的是配饰之间的相对位置。",
+  "background": "大都会艺术博物馆现编号 L.2023.22.1，旧编号 1998.380。馆方称作品于 1984 年在马里卜附近发现，2023 年归还也门，现由也门出借至大都会艺术博物馆。",
+  "caveat": "项链和带子的材料、用途及实际穿法未详。本图额外采用素色覆盖衣，作为展示颈饰与斜带的底服。它不提供青铜时代成衣或历史年龄证据。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 青铜时代项链斜带女像 L.2023.22.1",
+      "https://www.metmuseum.org/art/collection/search/327544"
+    ],
+    [
+      "大都会艺术博物馆 · 文物发现与归还说明",
+      "https://www.metmuseum.org/press-releases/yemen-agreement-2023-news"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年女模在素色底服上展示颈部的细项链及跨身斜带。"
+  }
+}

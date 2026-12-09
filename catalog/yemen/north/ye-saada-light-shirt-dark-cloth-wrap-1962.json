@@ -1,0 +1,45 @@
+{
+  "id": "ye-saada-light-shirt-dark-cloth-wrap-1962",
+  "title": "萨达集会照片中的浅短袖与深围布",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "萨达、阿姆兰与焦夫",
+  "yemenPeriod": "南北也门时期",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1963
+  ],
+  "when": "1962–1963 年，照片题注",
+  "indexPlace": "也门 · 萨达·北部高地（照片标注）",
+  "place": "萨达·北部高地（照片标注）",
+  "group": [
+    "男性",
+    "成年",
+    "街头场景"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色照片",
+  "material": "薄织物外观，纤维未详",
+  "short": "画面中央下段走着一名浅色短袖男子，素深色布从腰际围至膝下，并以宽腰束固定，头上缠小幅浅色织物。",
+  "background": "原照片题注将拍摄地标为萨达，年代为 1962–1963 年。原景中的腰布、缠头与长袍有多种颜色和体量，本条侧重中央穿浅短袖与深围布的单个人物。",
+  "caveat": "远景颗粒和阴影使布料、绑结细节、鞋与颜色难辨，复原保留明暗关系及衣长的近似比例。人物身份未详。",
+  "sources": [
+    [
+      "维基共享资源 · 萨达 1962–1963 年彩色照片，原图与题注",
+      "https://commons.wikimedia.org/wiki/File:Sa%27dah_1962_1963.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立站姿展示浅圆领短袖、深色膝下围布、较宽腰束及小幅缠头。"
+  }
+}
