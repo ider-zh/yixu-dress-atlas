@@ -1,0 +1,43 @@
+{
+  "id": "ge-samegrelo-spotted-skirt-1899",
+  "title": "萨梅格列洛女子的浅色头布与深底点纹裙",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1900
+  ],
+  "when": "1899–1900 年间刊载",
+  "indexPlace": "格鲁吉亚 · 萨梅格列洛（刊物题注所指群体，具体拍摄地未载）",
+  "place": "萨梅格列洛（刊物题注所指群体，具体拍摄地未载）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史刊物档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史刊物档案照片",
+  "material": "浅色头布和上衣、深底浅点裙；具体材料未知",
+  "short": "同框左侧女子的浅色头布从头顶绕到颌下，浅衣袖身宽松而袖口收窄，深色长裙由腰部展开，布面散布浅色圆点。",
+  "background": "这是《高加索画报》第 6 期相关文章配图之左下摄影中的左侧女子。并立的另一位女子服装和首饰另有不同，表明同一图版记录了不同搭法。",
+  "caveat": "刊期为年代索引，实际拍摄年月未知。照片只支持明暗与纹样分布，颜色、头布结法、背部和鞋履为示意。",
+  "sources": [
+    [
+      "格鲁吉亚议会国家图书馆 · 《高加索画报》第 6 期第 12 页左下照片",
+      "https://dspace.nplg.gov.ge/bitstream/1234/192535/1/Le_Caucase_Illustre_1899-1900_N06.pdf#page=14"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_highlands",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "颌下浅头布、宽袖、收袖口、深底浅点及长裙廓形。"
+  }
+}

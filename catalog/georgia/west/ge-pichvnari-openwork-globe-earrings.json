@@ -1,0 +1,47 @@
+{
+  "id": "ge-pichvnari-openwork-globe-earrings",
+  "title": "皮奇夫纳里墓地的球笼形金耳饰",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "史前、科尔基斯与伊比利亚",
+  "date": -451,
+  "yearRange": [
+    -500,
+    -401
+  ],
+  "when": "公元前 5 世纪",
+  "indexPlace": "格鲁吉亚 · 阿扎尔·科布列季近郊皮奇夫纳里希腊墓地，出土地",
+  "place": "阿扎尔·科布列季近郊皮奇夫纳里希腊墓地，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "金",
+  "short": "细长环下托镂空球体，球壳由六条纵向饰带与中部横带组成；中心金杆从环下穿过球体，露在底部的一端饰金粒堆成的锥形小坠。",
+  "background": "巴统考古博物馆所藏金耳饰（编号 1:12-3）由当地发掘所得，实物约 7.0 × 3.7 厘米。馆方将其与瓦尼等地同类金饰比较，指出皮奇夫纳里这例的环端套入小圆筒，是可辨认的结构差异。",
+  "caveat": "博物馆网页标公元前 5 世纪后半叶，馆藏图录第 20 页标同世纪第二个四分期，本条按整个世纪索引。真人试戴演示金环和球笼的关系，镂空球体的相对宽度和颗粒纹饰有所简化，佩戴者及配衣未证实。",
+  "sources": [
+    [
+      "巴统考古博物馆馆藏图录 · 第 20 页，图 15 的实物",
+      "https://ajaramuseums.ge/assets/uploads/batumi.pdf#page=20"
+    ],
+    [
+      "阿扎尔博物馆 · 编号 1:12-3 与结构说明",
+      "https://ajaramuseums.ge/en/museums/arch/Earrings%20Second%20half%20of%20the%205th%20century%20BC"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在匿名真人耳侧展示细长环、小扣筒、纵向金丝肋与横环围成的开放球体，底端保留金粒锥形。"
+  }
+}

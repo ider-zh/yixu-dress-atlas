@@ -1,0 +1,47 @@
+{
+  "id": "ge-pshavi-katibi-fragment-19c",
+  "title": "普沙维女子外衣的双枝十字与三角纹绣片",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "大高加索山地",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1850,
+  "yearRange": [
+    1801,
+    1899
+  ],
+  "when": "19 世纪（馆藏目录定年）",
+  "indexPlace": "格鲁吉亚 · 普沙维（馆藏目录所列地域；现藏杜舍季地方博物馆）",
+  "place": "普沙维（馆藏目录所列地域；现藏杜舍季地方博物馆）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志馆藏实物",
+  "material": "深色织物、彩线和圆形装饰；纤维未载",
+  "short": "馆藏残片以大片素黑衬托几何边饰。深蓝饰片上有并排的两枚浅线枝端十字，外围用浅绿和粉红细带构成连续三角纹，边侧另有窄带、小菱形和圆形饰件。",
+  "background": "格鲁吉亚地方博物馆图录将实物著录为 19 世纪普沙维卡蒂比外衣残件，藏于杜舍季地方博物馆。普沙维服饰研究将卡蒂比列为穿在女性内层衣裙外的衣种。",
+  "caveat": "目录仅展示残件的一面，衣片前后及固定方式、袖长、边带补合和完整衣长均不能从实物照片确定。试穿图所示短外袖、下裙和头巾搭法为复原安排。",
+  "sources": [
+    [
+      "格鲁吉亚博物馆图录 · 杜舍季地方博物馆普沙维卡蒂比残件，印刷页 136",
+      "https://proficollege.ge/PDF/eBooks/Gidi/8Gidi.pdf#page=134"
+    ],
+    [
+      "高加索环境 NGO 网络 · 普沙维传统工艺研究，卡蒂比及其搭配",
+      "https://environment.cenn.org/app/uploads/2023/03/CENN-ADA-SFMRD_Plant-derived-Dyes-in-Traditional-Pshavian-Crafts_compressed-1.pdf#page=101"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用黑底大面积衣片衬托双浅线十字和窄三角镶边，残件组装与配衣从简。"
+  }
+}

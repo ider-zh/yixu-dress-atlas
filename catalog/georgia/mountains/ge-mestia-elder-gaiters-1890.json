@@ -1,0 +1,48 @@
+{
+  "id": "ge-mestia-elder-gaiters-1890",
+  "title": "梅斯蒂亚长者的条纹内衣与浅色裹腿",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "大高加索山地",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1890,
+  "yearRange": [
+    1890,
+    1890
+  ],
+  "when": "1890 年（档案摄年）",
+  "indexPlace": "格鲁吉亚 · 上斯瓦涅季 · 梅斯蒂亚（摄影题名）",
+  "place": "上斯瓦涅季 · 梅斯蒂亚（摄影题名）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实档案照片",
+  "material": "深色织物、条纹织物、浅色脚套；纤维未详",
+  "short": "老人戴低圆帽，深色外衣在身前敞开，露出竖细条纹内层。腿上的浅色织物从踝部包至膝下，低帮缝合鞋作收束。",
+  "background": "维托里奥·塞拉于 1890 年在梅斯蒂亚为一家三代拍下分立肖像，基金会将这张著录为猎人的年长父亲。腿部可与同一组少年肖像中的短深色护腿对读。",
+  "caveat": "原照为黑白。帽边、背部裁法和脚套的卷缠次序未有确证，复原重新安排人物、姿势和光线。",
+  "sources": [
+    [
+      "塞拉基金会 · 梅斯蒂亚猎人的年长父亲，CS-904",
+      "https://www.fondazionesella.org/wp-content/uploads/2020/12/CS-904.jpg"
+    ],
+    [
+      "塞拉基金会 · 高加索摄影目录及题名",
+      "https://www.fondazionesella.org/fondi-fotografici/sella-vittorio-2/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "浅裹腿和缝合鞋、深色敞外衣与窄竖条内层，配独立年长模特。"
+  }
+}
