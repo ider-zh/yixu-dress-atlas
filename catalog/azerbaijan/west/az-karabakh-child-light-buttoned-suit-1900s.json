@@ -1,0 +1,45 @@
+{
+  "id": "az-karabakh-child-light-buttoned-suit-1900s",
+  "title": "卡拉巴赫儿童的浅衣裤与深色短靴",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "占贾、卡拉巴赫与西部",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1907,
+  "yearRange": [
+    1900,
+    1914
+  ],
+  "when": "20 世纪初",
+  "indexPlace": "阿塞拜疆 · 卡拉巴赫（图录为母子合照所标地区）",
+  "place": "卡拉巴赫（图录为母子合照所标地区）",
+  "group": [
+    "婴幼儿",
+    "儿童",
+    "性别未详"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆刊旧肖像照片"
+  ],
+  "evidence": true,
+  "evidenceType": "馆刊旧肖像照片",
+  "material": "浅、深织物与靴，原纤维未详",
+  "short": "图 14 左侧小童着浅色长袖前襟上衣和同色宽裤，裤脚收入深色靴筒。两片尖角宽翻领、前部扣合与上衣浅色外缘在单色照片中仍可辨。",
+  "background": "阿塞拜疆国家历史博物馆服饰图录第 25 页下图标注为 20 世纪初卡拉巴赫妇女与幼儿。这里记录大人托扶的小童身上可见的衣裤和靴。",
+  "caveat": "原照没有注明年龄或性别，也不能判断颜色与具体纤维。试穿改用新模特坐姿，裤口收束、鞋底与扣线材质为示意。",
+  "sources": [
+    [
+      "阿塞拜疆国家历史博物馆 · 传统服饰图录第 25 页，图 14",
+      "https://azhistorymuseum.gov.az/uploads/books/files/2022/04/azhistorymuseum.gov.az_597_gozellik2020.pdf#page=25"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_archive",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立浅衣裤幼儿站坐均可，突出宽翻领与前襟、收靴筒裤脚和深浅相间的搭配。"
+  }
+}

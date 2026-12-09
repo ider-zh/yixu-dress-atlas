@@ -1,0 +1,44 @@
+{
+  "id": "az-lankaran-sitting-musicians-striped-jacket-1890s",
+  "title": "连科兰音乐聚会男子的细条西式外套",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "连科兰与塔雷什",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1889,
+  "yearRange": [
+    1880,
+    1899
+  ],
+  "when": "19 世纪末",
+  "indexPlace": "阿塞拜疆 · 连科兰（旧照刊载题注）",
+  "place": "连科兰（旧照刊载题注）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "音乐聚会群像照片"
+  ],
+  "evidence": true,
+  "evidenceType": "音乐聚会群像照片",
+  "material": "条纹外套与裤，纤维和实际颜色未详",
+  "short": "最前排最左持乐器者着细竖条短外套和同样的条纹长裤，翻领下露少量浅色衬领，肩部与裤腿较为松缓。",
+  "background": "Azerhistory 的连科兰、阿斯塔拉早期照片选辑将原照标注为 19 世纪末连科兰音乐聚会。条目选最前排左侧留短胡须的男子，配搭与同排其他人的长外衣不同。",
+  "caveat": "照片不能确认颜色、面料、内层以及鞋的完整形状。复原不复刻聚会或人物身份，也不以一张照片推断当地普遍穿法。",
+  "sources": [
+    [
+      "Azerhistory · 连科兰音乐聚会历史原照刊载页",
+      "https://azerhistory.com/?p=38066"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成人站姿穿低对比细竖条翻领短衣与直筒裤，演示宽松版型。"
+  }
+}

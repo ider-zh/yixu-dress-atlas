@@ -1,0 +1,44 @@
+{
+  "id": "az-baku-child-vest-polo-1961",
+  "title": "巴库家庭照中男孩的 V 领背心与翻领衫",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "巴库与阿布歇隆半岛",
+  "azerbaijanPeriod": "民主共和国与苏维埃时期",
+  "date": 1961,
+  "yearRange": [
+    1961,
+    1961
+  ],
+  "when": "1961 年 9 月",
+  "indexPlace": "阿塞拜疆 · 巴库哈加尼街（拍摄地）",
+  "place": "巴库哈加尼街（拍摄地）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家庭相册黑白照片"
+  ],
+  "evidence": true,
+  "evidenceType": "家庭相册黑白照片",
+  "material": "浅、深两层织物；成分与颜色未详",
+  "short": "合影前景男孩以浅色无袖 V 领背心叠穿深色短袖衫，衬衫的翻领有较浅窄边，前中短襟可见一颗浅扣。",
+  "background": "《照片中的俄罗斯历史》家庭档案将照片地点记为巴库哈加尼街，摄于 1961 年 9 月。",
+  "caveat": "画面未展示下装。复原以独立站姿和低饱和配色呈现可见叠穿，纤维、纽扣总数和裤款不作档案定式。",
+  "sources": [
+    [
+      "《照片中的俄罗斯历史》 · 《幸福的家庭》，照片 370677",
+      "https://russiainphoto.ru/photos/370677/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立儿童模特展示浅 V 领无袖背心、深短袖翻领衫和窄浅滚边。"
+  }
+}

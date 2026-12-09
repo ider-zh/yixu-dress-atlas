@@ -1,0 +1,45 @@
+{
+  "id": "az-shollar-engineer-coated-leather-1933",
+  "title": "绍拉尔—巴库项目踏勘人员的翻襟长衣",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "地点未详",
+  "azerbaijanPeriod": "民主共和国与苏维埃时期",
+  "date": 1933,
+  "yearRange": [
+    1933,
+    1933
+  ],
+  "when": "1933 年",
+  "indexPlace": "阿塞拜疆 · 绍拉尔—巴库供水线路项目（合影拍摄点未标）",
+  "place": "绍拉尔—巴库供水线路项目（合影拍摄点未标）",
+  "group": [
+    "男性",
+    "成人",
+    "劳动场景"
+  ],
+  "era": "近现代",
+  "tags": [
+    "国家博物馆馆藏黑白照片"
+  ],
+  "evidence": true,
+  "evidenceType": "国家博物馆馆藏黑白照片",
+  "material": "衣料呈略有光泽的表面，材质未由图注给出",
+  "short": "下方合影中前排正中、双手交叠的男子戴软檐便帽，着长及膝下的宽翻襟外衣。外衣前片叠合，袖面起折，衣身侧前部可见斜开口。",
+  "background": "阿塞拜疆国家历史博物馆出版的绍拉尔—巴库供水史第 120 个 PDF 页面刊有该馆保存的 1933 年项目踏勘人员合影，所录仅为前排中央人物。",
+  "caveat": "原照未记录外套纤维、配色和穿着者具体职务。图中光泽允许以柔软皮质示意，也可能是其他处理布料。复原另选独立站姿，裤与鞋仅作底搭。",
+  "sources": [
+    [
+      "阿塞拜疆国家历史博物馆 · 绍拉尔—巴库供水史，1933 年合影",
+      "https://azhistorymuseum.gov.az/uploads/books/files/2021/03/azhistorymuseum.gov.az_433_Shollar_Baki_su_kemerinin_tarixinden.pdf#page=120"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立站姿展示长外衣的宽翻襟、交叠前片、斜袋和软檐帽。"
+  }
+}

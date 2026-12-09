@@ -1,0 +1,49 @@
+{
+  "id": "az-sheki-mans-shaggy-kurk-1800s",
+  "title": "舍基男子的厚毛缘冬外衣",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "舍基、库巴与北部山地",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1850,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪",
+  "indexPlace": "阿塞拜疆 · 舍基（实物服装归属地）",
+  "place": "舍基（实物服装归属地）",
+  "group": [
+    "男性",
+    "成人",
+    "冬服"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服装实物图版"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服装实物图版",
+  "material": "民族志图版标为毛皮大衣，单色照片未记录原色",
+  "short": "素面外片宽幅搭合，衣身下部前缘与下摆露出长毛，颈围毛层丰厚，双袖外侧素净。",
+  "background": "《阿塞拜疆民族服装》图集中这件舍基 19 世纪外衣题为 курк（kürk），标注为男士冬季外衣。Azerhistory 公开保留了图集的正面实物照。",
+  "caveat": "图版未说明毛皮品种、背面缝合、搭扣以及搭配服装。浅皮面、深色内搭和鞋为复原示意。",
+  "sources": [
+    [
+      "Azerhistory · 19 世纪舍基毛皮大衣（Кюрк），《阿塞拜疆民族服装》图版",
+      "https://azerhistory.com/?p=28057"
+    ],
+    [
+      "阿塞拜疆历史博物馆 · 民族志收藏分类",
+      "https://azhistorymuseum.gov.az/en/fond/5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以新男模呈现冬大衣宽搭襟、大毛领、前内侧长毛及素长袖。"
+  }
+}

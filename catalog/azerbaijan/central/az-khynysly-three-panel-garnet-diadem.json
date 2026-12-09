@@ -1,0 +1,45 @@
+{
+  "id": "az-khynysly-three-panel-garnet-diadem",
+  "title": "希内斯雷石棺出土的三片镶石额饰",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "希尔万与库拉河中游",
+  "azerbaijanPeriod": "高加索阿尔巴尼亚后期与萨珊时期",
+  "date": 400,
+  "yearRange": [
+    301,
+    500
+  ],
+  "when": "公元 4–5 世纪",
+  "indexPlace": "阿塞拜疆 · 沙马基·希内斯雷（Xınıslı，石棺出土地）",
+  "place": "沙马基·希内斯雷（Xınıslı，石棺出土地）",
+  "group": [
+    "性别未详",
+    "年龄未详",
+    "随葬配饰"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬出土三片式额饰"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬出土三片式额饰",
+  "material": "青铜底板、薄金片、石榴石，另有疑似祖母绿的镶石",
+  "short": "三片长方青铜底板覆薄金片，中央一片较高并延伸出三叶凸头，两侧为横向板。金片有细双线边，金地上密排小颗镶石。",
+  "background": "阿塞拜疆国家历史博物馆藏 XF 118，1967 年由贾·哈利洛夫在希内斯雷石棺墓发现。图录将其列为额饰或冠饰，三片最长各约 12、12、6.5 厘米，中央最高处约 6.6 厘米；条目以高加索阿尔巴尼亚时期所在地点归档。",
+  "caveat": "薄金片及小石的排列有实物支撑。图录以问号说明用途识别有保留。头上排列、支持底布及完整佩戴角度属于展示推定，具体穿着者身份未详。",
+  "sources": [
+    [
+      "阿塞拜疆国家历史博物馆 · 《阿塞拜疆考古金银器》 · 图录第 4 号 XF 118，含实物照片",
+      "https://azhistorymuseum.gov.az/uploads/books/files/2022/04/azhistorymuseum.gov.az_854_Azrbaycanin_arxeoloji_qizil_v_gumus_s.pdf#page=17"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_archive",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在素衣独立模特额前展示双侧横向窄片与较突出的三叶中央片，细小暗红点石须密排。"
+  }
+}

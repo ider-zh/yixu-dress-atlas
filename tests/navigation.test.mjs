@@ -3361,3 +3361,37 @@ test("Afghanistan combines region, period and age filters with a stable detail l
   assert.equal(filtered.node("#afghanistan-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("afghanistanRegion"), false);
 });
+
+test("Azerbaijan shows eight historical periods before catalogue records are loaded", () => {
+  const atlas = load("?view=time&country=阿塞拜疆",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "阿塞拜疆"))');
+  assert.equal(atlas.node("#heading").textContent, "阿塞拜疆服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#azerbaijan-region-filter").hidden, true);
+});
+
+test("Azerbaijan combines its region, period and infant filters with a stable detail link", () => {
+  const atlas = load("?view=time&country=阿塞拜疆");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.azerbaijanPeriod)).size, 8);
+  assert.equal(new Set(records.map(item => item.azerbaijanRegion)
+    .filter(region => region !== "地点未详")).size, 6);
+  assert(records.every(item => item.imageReview?.status === "verified"));
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const params = new URLSearchParams({ view: "time", country: "阿塞拜疆",
+    azerbaijanRegion: "巴库与阿布歇隆半岛", period: "1991 年以来的阿塞拜疆", who: "婴幼儿" });
+  const filtered = load("?" + params + "#az-baku-newborn-folded-cap-2024");
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#azerbaijan-region").value, "巴库与阿布歇隆半岛");
+  assert.equal(filtered.node("#who").value, "婴幼儿");
+  assert.deepEqual(Array.from(filtered.evaluate("getItems().map(item => item.id)")),
+    ["az-baku-newborn-folded-cap-2024"]);
+  filtered.evaluate('setCountry("阿富汗")');
+  assert.equal(filtered.node("#azerbaijan-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("azerbaijanRegion"), false);
+});

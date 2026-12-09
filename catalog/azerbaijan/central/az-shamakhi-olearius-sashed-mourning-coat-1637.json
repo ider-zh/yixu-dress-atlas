@@ -1,0 +1,49 @@
+{
+  "id": "az-shamakhi-olearius-sashed-mourning-coat-1637",
+  "title": "奥莱阿里乌斯旅行版画里的沙马基束腰长衣",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "希尔万与库拉河中游",
+  "azerbaijanPeriod": "萨法维时期",
+  "date": 1637,
+  "yearRange": [
+    1637,
+    1637
+  ],
+  "when": "1637 年纪事；1647 年刊印",
+  "indexPlace": "阿塞拜疆 · 沙马基城外（版画所绘地点）",
+  "place": "沙马基城外（版画所绘地点）",
+  "group": [
+    "男性",
+    "成年形象",
+    "礼仪场景"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "铜版旅行纪事"
+  ],
+  "evidence": true,
+  "evidenceType": "铜版旅行纪事",
+  "material": "单色铜版印图；原衣料与颜色未详",
+  "short": "画面下缘偏左的队列中，从左向右第二名举托小物的背向人物穿长袖束腰衣，腰间细带将下部收成略张的裙摆形，衣缘有两道起伏细线，膝下腿部仍可见。",
+  "background": "亚当·奥莱阿里乌斯记载 1637 年在沙马基见到纪念阿里逝世的仪式。1647 年首次出版的旅行记配图为铜版刻印，雕版归属克里斯蒂安·罗特吉瑟并未确定。布兰卡福尔特的图像研究复刊此版并核明地点、事件及图版版本。",
+  "caveat": "取前景衣缘与束腰轮廓做展示，单色印图不能证明该人物配色。复原正面、缠头、裤靴及细节为示意，省略仪式器物及现场动作。不能由单幅旅行插图推及当地普遍服制。",
+  "sources": [
+    [
+      "1647 年奥莱阿里乌斯旅行记 · 沙马基仪式图（布兰卡福尔特第 6.4 图，原件藏沃尔芬比特尔奥古斯特公爵图书馆）",
+      "https://www.researchgate.net/figure/Depiction-of-the-commemoration-of-Alis-death-in-Shamakhi-by-Christian-Rothgiesser-in_fig3_333086106"
+    ],
+    [
+      "伯尔尼大学图书馆 · 1647 年版数字化书目",
+      "https://www.e-rara.ch/bes_1/content/titleinfo/25294291"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立男模特正侧身站立，示意及膝开摆长袖袍、窄双绕腰带与两道边线，不重现队列场面。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "az-sheki-child-rose-pleated-coat-1900s",
+  "title": "舍基儿童的低圆帽与腰褶外衣",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "舍基、库巴与北部山地",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1910,
+  "yearRange": [
+    1900,
+    1920
+  ],
+  "when": "20 世纪初的舍基童装",
+  "indexPlace": "阿塞拜疆 · 舍基（服装归属地）",
+  "place": "舍基（服装归属地）",
+  "group": [
+    "儿童",
+    "男性",
+    "地域童装"
+  ],
+  "era": "近现代",
+  "tags": [
+    "服饰图集穿着图版"
+  ],
+  "evidence": true,
+  "evidenceType": "服饰图集穿着图版",
+  "material": "红褐衣料及有纹圆帽；纤维在图版说明中未详",
+  "short": "服饰前后照片可见浅底密纹低圆帽、短立领长袖外衣。外衣腰线下聚褶向外展，配深裤和花纹软袜靴。",
+  "background": "《阿塞拜疆民族服装》图集曾将同一套服装的正反穿法分别刊出，Azerhistory 转录题注为「舍基儿童服装，20 世纪初」。该时期修饰的是图集服装记录。",
+  "caveat": "图集本身为后来的图录展示，照片拍摄日、着衣儿童的身份和年龄不可由服装年代反推。试穿件的钮眼和袜底做法为近似细节。",
+  "sources": [
+    [
+      "Azerhistory · 《阿塞拜疆民族服装》舍基历史服饰图版（童装正、背面）",
+      "https://azerhistory.com/?p=28057"
+    ],
+    [
+      "阿塞拜疆服饰图集索引 · 第 11 项舍基儿童套装",
+      "https://www.azerbaijans.com/content_1684_en.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以新儿童试穿模特正侧站位展示纹边低圆帽、暖红褐腰褶外衣与花纹足衣。"
+  }
+}

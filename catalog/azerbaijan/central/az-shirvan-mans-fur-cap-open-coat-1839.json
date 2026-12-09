@@ -1,0 +1,48 @@
+{
+  "id": "az-shirvan-mans-fur-cap-open-coat-1839",
+  "title": "希尔万男子的高帽与开敞长外衣",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "希尔万与库拉河中游",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1839,
+  "yearRange": [
+    1839,
+    1839
+  ],
+  "when": "1839 年刊行图版",
+  "indexPlace": "阿塞拜疆 · 希尔万（图版所绘地区）",
+  "place": "希尔万（图版所绘地区）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "19 世纪旅行图版"
+  ],
+  "evidence": true,
+  "evidenceType": "19 世纪旅行图版",
+  "material": "版画以单色印刷，衣料、毛皮品种和染色不详",
+  "short": "头部戴暗色收顶高帽。浅色长外衣前幅敞开，露出深色窄袖及腰间束带，腰带一端垂下。宽裤至下腿收束。",
+  "background": "图版原题为《Tartare du Chirvan》，刊于埃里埃斯编《亚洲与非洲风光旅行汇编》第一卷第 354 至 355 页附近，以当时欧洲图版名称标示希尔万人物。藏书扫描见田野博物馆图书馆。",
+  "caveat": "1839 年是此图版本的刊行年，不等于图中穿法首次记录的年份。配色、鞋料及外衣内层均为推定，省略原版旁随物品。",
+  "sources": [
+    [
+      "田野博物馆图书馆 · 埃里埃斯旅行汇编第一卷（1839）",
+      "https://archive.org/details/voyagepittoresqu01eyri/page/354/mode/2up"
+    ],
+    [
+      "维基共享资源 · 希尔万人物原版图样与卷页",
+      "https://commons.wikimedia.org/wiki/File:Azerbaijani_man_from_shamakhi.JPG"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立站姿复原高毛帽、敞怀素衣、收拢的内袖与垂尾腰带。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "az-baku-elder-brim-hat-1961",
+  "title": "巴库海边年长男子的软檐帽与套装",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "巴库与阿布歇隆半岛",
+  "azerbaijanPeriod": "民主共和国与苏维埃时期",
+  "date": 1961,
+  "yearRange": [
+    1961,
+    1961
+  ],
+  "when": "1961 年 5 月",
+  "indexPlace": "阿塞拜疆 · 巴库滨海大道（拍摄地）",
+  "place": "巴库滨海大道（拍摄地）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家庭相册黑白照片"
+  ],
+  "evidence": true,
+  "evidenceType": "家庭相册黑白照片",
+  "material": "套装与软面帽，纤维及颜色未详",
+  "short": "海边矮墙上的祖父戴中等宽檐软帽，帽冠略收，帽檐微向上翻，穿同色系夹克与挺括长裤。",
+  "background": "《照片中的俄罗斯历史》收录的亚历山大·邦金家庭档案将照片地点记为巴库滨海大道，日期列 1961 年 5 月，题名说明男子是孩子的祖父。",
+  "caveat": "源照为侧影，外衣的扣合与背面、帽材和颜色未详。复原以独立侧站模特强调可见形制。",
+  "sources": [
+    [
+      "《照片中的俄罗斯历史》 · 《与祖父在大道上》，照片 370676",
+      "https://russiainphoto.ru/photos/370676/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "对照软帽围檐、收冠和中灰外套长裤，改为独立站立姿势。"
+  }
+}

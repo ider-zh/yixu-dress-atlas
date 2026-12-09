@@ -1,0 +1,45 @@
+{
+  "id": "az-astara-fish-worker-long-plain-coat-1900s",
+  "title": "阿斯塔拉渔工的深色工作外衣",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "连科兰与塔雷什",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1904,
+  "yearRange": [
+    1900,
+    1909
+  ],
+  "when": "20 世纪初",
+  "indexPlace": "阿塞拜疆 · 阿斯塔拉区·加拉达赫纳村（Galadakhna，旧照题注）",
+  "place": "阿斯塔拉区·加拉达赫纳村（Galadakhna，旧照题注）",
+  "group": [
+    "性别未详",
+    "成人",
+    "劳动场景"
+  ],
+  "era": "近现代",
+  "tags": [
+    "渔获加工照片"
+  ],
+  "evidence": true,
+  "evidenceType": "渔获加工照片",
+  "material": "深色布衣，料性未详",
+  "short": "棚下靠近照片中心偏左的人着深色素面长外衣，窄袖覆盖手臂。低矮贴头的深色帽状覆盖物与暗衣相接，未见显著饰边。",
+  "background": "Azerhistory 选辑将此照题为加拉达赫纳村处理渔获，年代为 20 世纪初，并将本组渔业图归于一名意大利旅行者。此处仅记录棚下前景人物的穿着。",
+  "caveat": "原照明暗反差大且人物坐着，人物性别、衣襟、帽体结构、下摆长度、腰以下与鞋均不清楚。试穿按朴素轮廓示意，省去加工场景及遮挡物。",
+  "sources": [
+    [
+      "Azerhistory · 阿斯塔拉加拉达赫纳渔工历史原照刊载页",
+      "https://azerhistory.com/?p=38066"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_archive",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年男模穿暗色长工作衣，展示窄长袖与低暗帽，简化不明部位。"
+  }
+}

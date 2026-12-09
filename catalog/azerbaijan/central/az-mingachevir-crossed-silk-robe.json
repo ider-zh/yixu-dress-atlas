@@ -1,0 +1,49 @@
+{
+  "id": "az-mingachevir-crossed-silk-robe",
+  "title": "明盖恰乌尔出土的交襟丝质袍",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "希尔万与库拉河中游",
+  "azerbaijanPeriod": "蒙古诸政权与希尔万沙赫后期",
+  "date": 1225,
+  "yearRange": [
+    1201,
+    1400
+  ],
+  "when": "馆录：13 世纪初；墓葬断为 13–14 世纪",
+  "indexPlace": "阿塞拜疆 · 明盖恰乌尔（Mingəçevir，墓葬出土地）",
+  "place": "明盖恰乌尔（Mingəçevir，墓葬出土地）",
+  "group": [
+    "男性",
+    "成年形象",
+    "长袍"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古丝袍残片与馆方修复实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古丝袍残片与馆方修复实物",
+  "material": "丝绸；馆藏修复加承托衬层",
+  "short": "馆藏修复展示图中，袍身以宽边斜交，细长袖在肘部附近形成可见开口，下垂袖幅叠在胳膊两侧。赭黄布面仍见疏落的暗绿色纹样痕迹。",
+  "background": "阿塞拜疆国家历史博物馆藏 AF 3020。馆方说明同一袍的两块残片来自明盖恰乌尔 13–14 世纪墓葬，20 世纪 50 年代由埃尔米塔日修复部门处理后加衬。馆方推测是当地裁制，并有蒙古时期服装元素。单件登记时间从馆录的 13 世纪初标签。",
+  "caveat": "颜色依据修复与现存状态，不反推新制色。原样全领、花纹缺失部位和下摆长度仅以修复展示图示意，内层简素模拟。",
+  "sources": [
+    [
+      "阿塞拜疆国家历史博物馆 · AF 3020 蒙古时期丝袍",
+      "https://azhistorymuseum.gov.az/en/exhibit/57"
+    ],
+    [
+      "YOCOCU 会议摘要 · Khalilli 馆藏考古纺织品保存研究",
+      "https://www.yococu.com/wp-content/uploads/2022/10/FINALE.pdf#page=85"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_archive",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用独立成年男模特展示交襟、斜襟边、宽袍身与可垂落的窄长袖，原件暗花残痕保守处理。"
+  }
+}
