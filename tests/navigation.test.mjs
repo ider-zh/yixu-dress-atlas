@@ -3290,3 +3290,13 @@ test("Lebanon combines region, period and infant filters with a stable detail li
   assert.equal(atlas.node("#lebanon-region-filter").hidden, true);
   assert.equal(atlas.writtenUrl().searchParams.has("lebanonRegion"), false);
 });
+
+test("Yemen shows its eight historical periods before catalogue records are loaded", () => {
+  const atlas = load("?view=time&country=也门",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "也门"))');
+  assert.equal(atlas.node("#heading").textContent, "也门服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#yemen-region-filter").hidden, true);
+});
