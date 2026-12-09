@@ -1,0 +1,49 @@
+{
+  "id": "mz-ibo-biconical-gold-bead",
+  "title": "伊博岛早期斯瓦希里地层的双锥形金珠",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "德尔加杜角与楠普拉",
+  "mozambiquePeriod": "印度洋港口与内陆贸易网络",
+  "date": 1150,
+  "yearRange": [
+    1072,
+    1227
+  ],
+  "when": "公元 1072–1227 年（出土地层校正年代）",
+  "indexPlace": "莫桑比克 · 德尔加杜角省·基林巴斯群岛伊博村（Ibo，C-300 探方出土地）",
+  "place": "德尔加杜角省·基林巴斯群岛伊博村（Ibo，C-300 探方出土地）",
+  "group": [
+    "性别未详",
+    "年龄未详",
+    "穿孔珠饰"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "斯瓦希里聚落出土穿孔金珠"
+  ],
+  "evidence": true,
+  "evidenceType": "斯瓦希里聚落出土穿孔金珠",
+  "material": "金合金（原件小碎片化验含银等元素）",
+  "short": "单枚金珠呈两端削平的双锥状，中央隆起处轻微转折，贯通的圆孔较宽，表面留有细小凹点。",
+  "background": "鲁伊斯-加尔韦斯等研究的金珠来自伊博村 C-300 探方第 303 单位第 1 层。论文以这一早期层位的放射性碳测年讨论基林巴斯群岛在印度洋贸易中的位置。",
+  "caveat": "这是出土材料的年代范围。论文指出孔缘未见显著线绳磨损，金珠可能没有实际佩戴过。试穿图仅以单枚珠穿绳示意孔道和比例，绳、衣或佩戴习惯均未经证实；图版同时展示的红玉髓珠与本件分开。",
+  "sources": [
+    [
+      "鲁伊斯-加尔韦斯等 · 伊博岛金珠的考古与材料研究",
+      "https://doi.org/10.1016/j.jasrep.2021.102985"
+    ],
+    [
+      "考古研究图 6 · 金与红玉髓珠实物图",
+      "https://www.academia.edu/figures/7365150/figure-6-gold-and-carnelian-beads-in-order-to-access-the"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_colonial",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "素色上衣为底，一个毫米级小金珠单独穿系，突出低折线双锥体与贯通孔。"
+  }
+}

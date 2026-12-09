@@ -1,0 +1,46 @@
+{
+  "id": "mz-tete-long-veil-teen-wedding-dress-1916",
+  "title": "太特葡裔少女的长披纱婚礼服",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "太特与马尼卡",
+  "mozambiquePeriod": "殖民扩张与特许公司时期",
+  "date": 1916,
+  "yearRange": [
+    1916,
+    1916
+  ],
+  "when": "1916 年 1 月杂志所载",
+  "indexPlace": "莫桑比克 · 太特（杂志照片题注）",
+  "place": "太特（杂志照片题注）",
+  "group": [
+    "女性",
+    "青少年",
+    "婚礼服饰",
+    "葡裔社群"
+  ],
+  "era": "近现代",
+  "tags": [
+    "杂志纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "杂志纪实照片",
+  "material": "浅色衣料与轻薄披纱，材质和色值未见著录",
+  "short": "上幅合影居中偏左的少女穿浅色长礼裙，腰线略收，轻薄浅纱以头顶为起点，宽幅覆盖两肩并向下延伸，面部外露。",
+  "background": "里斯本市历史期刊档案《Ilustração Portuguesa》518 号第127页顶部记录太特一场葡裔婚礼。同页原题注明确注明图中少女为17岁。",
+  "caveat": "黑白合影限制了披纱边缘和领袖结构的识别。试穿用不同人物、独立姿势，以浅色内衣、简洁束褶与雾面长披纱示意原照层次。",
+  "sources": [
+    [
+      "里斯本市历史期刊档案 · 1916 年《Ilustração Portuguesa》第518号127页顶部",
+      "https://hemerotecadigital.cm-lisboa.pt/obras/ilustracaoport/1916/N518/N518_master/N518.pdf#page=32"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_colonial",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立17岁模特展示遮肩长披纱、收束轻裙和正面无遮视线的白色层次。"
+  }
+}

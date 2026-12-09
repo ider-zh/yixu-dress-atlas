@@ -1,0 +1,47 @@
+{
+  "id": "mz-island-blue-collared-shirt-shorts-1968",
+  "title": "莫桑比克岛街头男子的浅蓝短衫和棕短裤",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "德尔加杜角与楠普拉",
+  "mozambiquePeriod": "殖民集权与独立前夕",
+  "date": 1968,
+  "yearRange": [
+    1967,
+    1969
+  ],
+  "when": "1960 年代末",
+  "indexPlace": "莫桑比克 · 楠普拉省 · 莫桑比克岛",
+  "place": "楠普拉省 · 莫桑比克岛",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "日常衬衫与短裤"
+  ],
+  "evidence": true,
+  "evidenceType": "日常衬衫与短裤",
+  "material": "浅蓝与棕色织物，纤维未确认",
+  "short": "档案照片左后方行人穿宽松的浅蓝短袖翻领衬衫，下摆外放，配有细碎纹理的黄棕短裤和浅色贴头小帽。",
+  "background": "摄影师以马库阿女子为主角，同时记录了另一位莫桑比克岛街头行人的日常搭配。浅蓝上衣和短裤与前景印花围布同处一个街景。",
+  "caveat": "左后方人物未具名。其年龄、帽子结构、衬衫各粒钮扣、鞋款和纤维均无法从背景判定。试穿采用较年长成年模特，年份为年代定位用的代表值。",
+  "sources": [
+    [
+      "曼努埃尔·奥古斯托·马丁斯·戈麦斯摄影档案，MMG_N_DJ_014，@zebmgomes 整理",
+      "https://eusouporquetufoste.blogspot.com/2024/10/ilha-de-mocambique-nas-decadas-de-196070.html"
+    ],
+    [
+      "联合国教科文组织世界遗产中心《莫桑比克岛》",
+      "https://whc.unesco.org/en/list/599/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立站姿表现浅蓝短袖翻领、外放衣摆、短棕裤与浅色小帽。"
+  }
+}

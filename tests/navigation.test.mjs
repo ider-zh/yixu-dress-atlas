@@ -3395,3 +3395,37 @@ test("Azerbaijan combines its region, period and infant filters with a stable de
   assert.equal(filtered.node("#azerbaijan-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("azerbaijanRegion"), false);
 });
+
+test("Mozambique shows seven historical periods before catalogue records are loaded", () => {
+  const atlas = load("?view=time&country=莫桑比克",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "莫桑比克"))');
+  assert.equal(atlas.node("#heading").textContent, "莫桑比克服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 7);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#mozambique-region-filter").hidden, true);
+});
+
+test("Mozambique combines its region, period and infant filters with a stable detail link", () => {
+  const atlas = load("?view=time&country=莫桑比克");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.mozambiquePeriod)).size, 7);
+  assert.equal(new Set(records.map(item => item.mozambiqueRegion)
+    .filter(region => region !== "地点未详")).size, 6);
+  assert(records.every(item => item.imageReview?.status === "verified"));
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const params = new URLSearchParams({ view: "time", country: "莫桑比克",
+    mozambiqueRegion: "太特与马尼卡", period: "1992 年以来的莫桑比克", who: "婴幼儿" });
+  const filtered = load("?" + params + "#mz-tete-infant-blue-shirt-crossbody-cloth-2022");
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#mozambique-region").value, "太特与马尼卡");
+  assert.equal(filtered.node("#who").value, "婴幼儿");
+  assert.deepEqual(Array.from(filtered.evaluate("getItems().map(item => item.id)")),
+    ["mz-tete-infant-blue-shirt-crossbody-cloth-2022"]);
+  filtered.evaluate('setCountry("阿塞拜疆")');
+  assert.equal(filtered.node("#mozambique-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("mozambiqueRegion"), false);
+});

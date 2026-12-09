@@ -1,0 +1,46 @@
+{
+  "id": "mz-tete-infant-blue-shirt-crossbody-cloth-2022",
+  "title": "太特省婴幼儿的蓝上衣与斜系抱布",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "太特与马尼卡",
+  "mozambiquePeriod": "1992 年以来的莫桑比克",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年摄影",
+  "indexPlace": "莫桑比克 · 太特省（联合国儿童基金会封面题注）",
+  "place": "太特省（联合国儿童基金会封面题注）",
+  "group": [
+    "性别未详",
+    "婴幼儿",
+    "儿童",
+    "照料场景"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国机构纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国机构纪实照片",
+  "material": "蓝色织物与暖棕花纹抱布，纤维未详",
+  "short": "婴幼儿上身露出蓝色短袖衣。抱布密布暖棕、赭黄和浅色小纹，从成人胸前斜过并在肩处打出褶结。",
+  "background": "联合国儿童基金会《2023 年人道行动》莫桑比克分册封面采用 Bruno Pedro 的 2022 年照片。题注记录照片中的母子在太特省，复原依据蓝衣与抱布的可见叠层。",
+  "caveat": "衣领、布料成分、两件衣物完整剪裁与孩子性别未见著录。复原更换模特及场景，抱布与结的位置采用反向排列，配色与纹样依照片近似呈现。",
+  "sources": [
+    [
+      "联合国儿童基金会 · Mozambique Humanitarian Action for Children 2023 封面",
+      "https://www.unicef.org/media/131906/file/2023-HAC-Mozambique.pdf#page=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "呈现独立婴幼儿和成人的蓝短袖、暖棕印花斜系布、肩部褶结与托抱关系。"
+  }
+}

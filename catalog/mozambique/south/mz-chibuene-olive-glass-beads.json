@@ -1,0 +1,53 @@
+{
+  "id": "mz-chibuene-olive-glass-beads",
+  "title": "奇布埃内早期橄榄绿玻璃珠",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "伊尼扬巴内与加扎",
+  "mozambiquePeriod": "早期居民与沿岸聚落",
+  "date": 750,
+  "yearRange": [
+    601,
+    800
+  ],
+  "when": "约公元 7–8 世纪（类型与早期地层推断）",
+  "indexPlace": "莫桑比克 · 伊尼扬巴内省·维兰库洛斯附近奇布埃内（Chibuene，出土地）",
+  "place": "伊尼扬巴内省·维兰库洛斯附近奇布埃内（Chibuene，出土地）",
+  "group": [
+    "性别未详",
+    "年龄未详",
+    "串饰材料"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "沿海聚落出土玻璃珠"
+  ],
+  "evidence": true,
+  "evidenceType": "沿海聚落出土玻璃珠",
+  "material": "植物灰助熔的钠钙玻璃（考古化学分类 v-Na 3）",
+  "short": "橄榄绿、黄绿至灰绿色小珠中有扁圆环与短柱形，个别短柱经复热后端口圆钝，中心留孔。图版标尺为毫米。",
+  "background": "伍德等人的考古报告将这种玻璃珠命名为奇布埃内系列。较早文化层的原位发现与同类串珠的分布，支持当地在公元一千纪后半叶已参与跨海交换；一部分年代证据来自遗址地层和类型比较。",
+  "caveat": "考古报告以散珠为单位，无法确定原来的串次、数量、佩戴部位或穿着者。试穿图用单根短绳和素衣展示可行尺度，串绳与衣物不据实物复原。",
+  "sources": [
+    [
+      "伍德等 · 奇布埃内玻璃考古报告（图 4B）",
+      "https://www.researchgate.net/publication/265050510_Glass_finds_from_Chibuene_a_6th_to_17th_century_AD_port_in_southern_Mozambique"
+    ],
+    [
+      "伍德 · 乌普萨拉大学研究图版 1B（玻璃珠实物彩照）",
+      "https://www.academia.edu/figures/4900594/figure-31-plate-modern-beads-and-shards-na-glass-beads-all"
+    ],
+    [
+      "UNESCO 世界遗产预备名录 · 曼伊凯尼与奇布埃内",
+      "https://whc.unesco.org/en/tentativelists/919/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_colonial",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "新摄成人独立试穿，素衣上展示毫米级扁环与短柱橄榄色玻璃珠的实验串连。"
+  }
+}

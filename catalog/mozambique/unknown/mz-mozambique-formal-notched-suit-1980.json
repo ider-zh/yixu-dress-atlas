@@ -1,0 +1,45 @@
+{
+  "id": "mz-mozambique-formal-notched-suit-1980",
+  "title": "独立初期会议照片里的深色翻领西装与斜纹领带",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "地点未详",
+  "mozambiquePeriod": "独立建国与内战时期",
+  "date": 1980,
+  "yearRange": [
+    1980,
+    1980
+  ],
+  "when": "1980 年 6 月报纸所载",
+  "indexPlace": "莫桑比克 · 莫桑比克（新闻所记会议；图版未标具体拍摄点）",
+  "place": "莫桑比克（新闻所记会议；图版未标具体拍摄点）",
+  "group": [
+    "男性",
+    "成人",
+    "正式场合"
+  ],
+  "era": "近现代",
+  "tags": [
+    "报纸档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "报纸档案照片",
+  "material": "深色西装面料、浅衬衫和斜纹领带；原色、纤维未详",
+  "short": "报道版面下方男子穿深色平驳领西装，浅色衬衫尖领与较宽的斜条纹领带在胸前交叠。",
+  "background": "1980 年 6 月 12 日《Notícias》在会议报道中刊发外交部长若阿金·希萨诺的照片。本条只记录这张报刊图像可辨的正式服装。",
+  "caveat": "复原改用匿名模特和独立侧身姿势，衣料原色、扣数、下装与领带条纹的确切间距未由印刷照片确认。",
+  "sources": [
+    [
+      "《Notícias》1980 年 6 月 12 日剪报 · Mozambique History Net",
+      "https://www.mozambiquehistory.net/people/chissano/speeches_and_interviews/19800612_chissano_discurso_abertura_amasp.pdf#page=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立模特展示深色平驳领外套、浅尖领、明暗相间斜条领带。"
+  }
+}

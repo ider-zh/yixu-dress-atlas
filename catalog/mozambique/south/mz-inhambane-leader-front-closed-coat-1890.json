@@ -1,0 +1,49 @@
+{
+  "id": "mz-inhambane-leader-front-closed-coat-1890",
+  "title": "伊尼扬巴内所摄加扎统治者的合襟长衣",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "伊尼扬巴内与加扎",
+  "mozambiquePeriod": "殖民扩张与特许公司时期",
+  "date": 1890,
+  "yearRange": [
+    1890,
+    1891
+  ],
+  "when": "1890–1891 年相册",
+  "indexPlace": "莫桑比克 · 伊尼扬巴内（原档案相册题名）",
+  "place": "伊尼扬巴内（原档案相册题名）",
+  "group": [
+    "男性",
+    "成人",
+    "政要肖像"
+  ],
+  "era": "近现代",
+  "tags": [
+    "相册照片"
+  ],
+  "evidence": true,
+  "evidenceType": "相册照片",
+  "material": "深浅布料及有纹垂幅，纤维未见著录",
+  "short": "坐者戴贴头深帽，长袖外衣在前中合襟，袖口和腰际色调有层次，腿前带一块纹样明显的垂布。",
+  "background": "葡萄牙东非勘界相册第三册的照片以带方括号的识别称谓［古恩古尼亚纳］编目；巴西国家图书馆数字著录与弗卢米嫩塞联邦大学研究所引图 19 指向同一档案。",
+  "caveat": "原证为低对比度坐姿单色照片。人物身份沿用档案题名的有条件识别；下摆长度、帽与门襟结构、纤维和色彩为示意，试穿另设站姿且省去手持物。",
+  "sources": [
+    [
+      "巴西国家图书馆 · 东非勘界相册，伊尼扬巴内肖像",
+      "https://bdlb.bn.gov.br/acervo/handle/20.500.12156.3/172608"
+    ],
+    [
+      "弗卢米嫩塞联邦大学研究 · 同一肖像图19",
+      "https://www.historia.uff.br/academico/media/aluno/2520/projeto/Marcus_Vinicius_de_Oliveira_Tese.pdf#page=95"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_colonial",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年男模呈现素色合襟长衣、贴头帽和前部纹样垂幅；省去手杖。"
+  }
+}

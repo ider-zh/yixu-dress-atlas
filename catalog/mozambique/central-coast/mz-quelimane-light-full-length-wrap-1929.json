@@ -1,0 +1,45 @@
+{
+  "id": "mz-quelimane-light-full-length-wrap-1929",
+  "title": "克利马内女子的浅色高围长布",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "赞比西亚与索法拉",
+  "mozambiquePeriod": "殖民扩张与特许公司时期",
+  "date": 1929,
+  "yearRange": [
+    1929,
+    1929
+  ],
+  "when": "1929 年相册所载",
+  "indexPlace": "莫桑比克 · 克利马内区（原相册题注）",
+  "place": "克利马内区（原相册题注）",
+  "group": [
+    "女性",
+    "成人",
+    "日常服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史摄影相册"
+  ],
+  "evidence": true,
+  "evidenceType": "历史摄影相册",
+  "material": "浅色织物，面料成分未见著录",
+  "short": "相册页左图的人物以浅布从胸上围下，直落到踝，外层纵向一边交叠，头前可见平窄布带。",
+  "background": "鲁菲诺《莫桑比克殖民地摄影及描述相册》卷十第66页的左侧照片，现由圣保罗州立大学研究图6复载原图。",
+  "caveat": "使用左侧户外全身照，资料未说明布的纤维、系法及真实颜色。试穿用浅色有袖内衣打底，头部窄带、长布叠边和肩部细节为示意。",
+  "sources": [
+    [
+      "圣保罗州立大学研究 · 鲁菲诺相册卷十第66页图6复载",
+      "https://repositorio.unesp.br/server/api/core/bitstreams/2da3e64e-1b2c-4f02-bfc0-3c7833ea9cc9/content#page=72"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年女模新姿势展示浅色高围布、踝长垂线和窄头布。"
+  }
+}

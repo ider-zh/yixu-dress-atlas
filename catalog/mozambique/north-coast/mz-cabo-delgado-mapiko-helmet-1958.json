@@ -1,0 +1,47 @@
+{
+  "id": "mz-cabo-delgado-mapiko-helmet-1958",
+  "title": "德尔加杜角马孔德利皮科头盔面具",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "德尔加杜角与楠普拉",
+  "mozambiquePeriod": "殖民集权与独立前夕",
+  "date": 1958,
+  "yearRange": [
+    1900,
+    1958
+  ],
+  "when": "1958 年采集",
+  "indexPlace": "莫桑比克 · 德尔加杜角省 · 马孔德高原",
+  "place": "德尔加杜角省 · 马孔德高原",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "仪式头盔面具"
+  ],
+  "evidence": true,
+  "evidenceType": "仪式头盔面具",
+  "material": "木、人发",
+  "short": "木面为饱满前额、细长眼孔、扁阔鼻与窄唇，耳侧刻出耳廓；深色发层贴着头顶，太阳穴制有一列浅色小圆圈饰。",
+  "background": "葡萄牙国家民族学博物馆藏品 MNE AA.025 来自莫桑比克德尔加杜角马孔德高原。若热·迪亚斯和玛尔戈特·迪亚斯于 1958 年在田野工作中采集。Lipiko 舞者在男子成年礼 Mapiko 表演中戴此类头盔。",
+  "caveat": "馆方定制作日期为 20 世纪；1958 是采集年。浅圆饰工艺未见目录说明。面具覆面是实际佩戴方式；中性深色上衣仅支撑佩戴示意，照片不复原其仪式全套装束。",
+  "sources": [
+    [
+      "葡萄牙国家民族学博物馆，木面具 MNE AA.025",
+      "https://artsandculture.google.com/asset/mask-of-mapiko/DgENjE3eBqkZZw"
+    ],
+    [
+      "迪宗博物馆馆员 Motsane Getrude Seabela《Mapiko 面具》",
+      "https://ditsong.org.za/en/show-item/the-mapiko-masks/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在新模特身上示意完整木头盔稍向后倾覆面的佩戴法，可见深色发层与浅圆饰。"
+  }
+}

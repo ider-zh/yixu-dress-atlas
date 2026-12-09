@@ -1,0 +1,47 @@
+{
+  "id": "mz-island-makhuwa-red-medallion-wrap-1968",
+  "title": "马库阿女子的红底圆章印花卡普拉纳",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "德尔加杜角与楠普拉",
+  "mozambiquePeriod": "殖民集权与独立前夕",
+  "date": 1968,
+  "yearRange": [
+    1967,
+    1969
+  ],
+  "when": "1960 年代末",
+  "indexPlace": "莫桑比克 · 楠普拉省 · 莫桑比克岛",
+  "place": "楠普拉省 · 莫桑比克岛",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "腰围布与头巾"
+  ],
+  "evidence": true,
+  "evidenceType": "腰围布与头巾",
+  "material": "印花织物，纤维未确认",
+  "short": "前景马库阿女子穿密集小花纹短袖衫，腰间高围一块红色卡普拉纳，中央大浅色圆章内有一对重叠的深色器物状纹样。红浅相间的布巾在头侧系结。",
+  "background": "彩照摄于莫桑比克岛。原图注把她面部所敷的浅色膏称为 mussiro；此处聚焦腰布、短衫和头巾的搭配。",
+  "caveat": "1968 是年代定位用的代表值，档案只标 1960 年代末。图样按可见大轮廓重绘，具体印制工艺、腰布固定方式、纤维与人物年龄均未确认。试穿省略面膏和手持篮。",
+  "sources": [
+    [
+      "曼努埃尔·奥古斯托·马丁斯·戈麦斯摄影档案，MMG_N_DJ_014，@zebmgomes 整理",
+      "https://eusouporquetufoste.blogspot.com/2024/10/ilha-de-mocambique-nas-decadas-de-196070.html"
+    ],
+    [
+      "联合国教科文组织世界遗产中心《莫桑比克岛》",
+      "https://whc.unesco.org/en/list/599/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_colonial",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以新模特展示红底大圆双器物纹腰围布、密花短袖及红浅头巾。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "mz-mozambique-print-womans-gathered-wrap-1726",
+  "title": "1726 年版画所绘女子的斜披束腰衣",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "地点未详",
+  "mozambiquePeriod": "印度洋贸易、地方政权与葡萄牙据点",
+  "date": 1726,
+  "yearRange": [
+    1726,
+    1726
+  ],
+  "when": "1726 年（版画刊行）",
+  "indexPlace": "莫桑比克 · 莫桑比克（原版题名，所描绘港口未确证）",
+  "place": "莫桑比克（原版题名，所描绘港口未确证）",
+  "group": [
+    "女性",
+    "成人",
+    "历史版画形象"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "阿姆斯特丹刊行雕版画"
+  ],
+  "evidence": true,
+  "evidenceType": "阿姆斯特丹刊行雕版画",
+  "material": "纸本雕版画；原衣料未详",
+  "short": "版面右侧女子的浅色织物斜覆上身，在一肩聚成短幅，腰际束拢。腰下垂褶斜叠，衣摆约在膝边，侧视时前后缘长度不一。",
+  "background": "荷兰国立博物馆藏 RP-P-OB-83.036-252 为 1726 年欧洲画册中的第 490 版。此条仅提取图版右侧成人身上清楚的斜覆织物、束腰和垂叠裙幅。",
+  "caveat": "单色版画从后侧绘人，不能确定内层裁片、布端实际相连方式、材料或颜色。试穿为全新侧前视角，补素色底层并省略原图人物手持物及陪同人物。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 《莫桑比克居民》版画 RP-P-OB-83.036-252",
+      "https://www.rijksmuseum.nl/en/collection/object/Inwoners-van-Mozambique-1726--45b5ee016abb6a40de47d3783be1cb34"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_colonial",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立站姿女模以素底层展示一肩斜披聚褶、腰际束拢和及膝斜叠裙幅。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "mz-island-orange-blouse-trousers-1972",
+  "title": "莫桑比克岛合影中的橙色长袖上衣和浅色长裤",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "德尔加杜角与楠普拉",
+  "mozambiquePeriod": "殖民集权与独立前夕",
+  "date": 1972,
+  "yearRange": [
+    1970,
+    1974
+  ],
+  "when": "1970 年代初",
+  "indexPlace": "莫桑比克 · 楠普拉省 · 莫桑比克岛",
+  "place": "楠普拉省 · 莫桑比克岛",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "腰带短上衣与直筒裤"
+  ],
+  "evidence": true,
+  "evidenceType": "腰带短上衣与直筒裤",
+  "material": "小图案织物与浅色裤料，纤维未确认",
+  "short": "合影最右人物穿细密卷纹的橙色长袖翻领上衣，胸前可见带盖口袋，腰际有深色横带，裤腿浅色、近直筒，裤脚到踝边。",
+  "background": "照片显示同一岛上日常社交场景里，并存花头巾与围布、腰带上衣和浅裤等不同穿法。",
+  "caveat": "外衣门襟细节、深色腰带的材料与固定方式、裤料及实际鞋款未能确认；1972 是年代定位用的代表值。试穿选独立站姿与新模特。",
+  "sources": [
+    [
+      "曼努埃尔·奥古斯托·马丁斯·戈麦斯摄影档案，MMG_A_079，@zebmgomes 整理",
+      "https://eusouporquetufoste.blogspot.com/2024/10/ilha-de-mocambique-nas-decadas-de-196070.html"
+    ],
+    [
+      "联合国教科文组织世界遗产中心《莫桑比克岛》",
+      "https://whc.unesco.org/en/list/599/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以橙色卷纹长袖翻领、横黑腰带和浅直筒长裤展示原照主要轮廓。"
+  }
+}

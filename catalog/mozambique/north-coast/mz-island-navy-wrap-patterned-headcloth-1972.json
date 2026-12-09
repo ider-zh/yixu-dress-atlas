@@ -1,0 +1,47 @@
+{
+  "id": "mz-island-navy-wrap-patterned-headcloth-1972",
+  "title": "莫桑比克岛抱孩女子的深色围布与花头巾",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "德尔加杜角与楠普拉",
+  "mozambiquePeriod": "殖民集权与独立前夕",
+  "date": 1972,
+  "yearRange": [
+    1970,
+    1974
+  ],
+  "when": "1970 年代初",
+  "indexPlace": "莫桑比克 · 楠普拉省 · 莫桑比克岛",
+  "place": "楠普拉省 · 莫桑比克岛",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "围布与头巾"
+  ],
+  "evidence": true,
+  "evidenceType": "围布与头巾",
+  "material": "深色织物与印花布，纤维未确认",
+  "short": "合影中抱孩子的成人穿深蓝浅点短袖，长深色围布从腰至踝，腰折里垂出浅色有纹的布条，头巾以暗红、黑浅几何小花纹组成。",
+  "background": "家族摄影档案的岛上合影提供了成人和孩子同框的样本。深色围布与浅纹布条的搭配和同一画面右侧的橙色短上衣与浅裤形成对照。",
+  "caveat": "抱孩者身份与族属无记录。腰部浅纹布条究竟为独立部件、衬布或外折未能辨明；1972 为年代定位值。试穿单人站姿，以并置的浅色布条呈现视觉关系。",
+  "sources": [
+    [
+      "曼努埃尔·奥古斯托·马丁斯·戈麦斯摄影档案，MMG_A_079，@zebmgomes 整理",
+      "https://eusouporquetufoste.blogspot.com/2024/10/ilha-de-mocambique-nas-decadas-de-196070.html"
+    ],
+    [
+      "联合国教科文组织世界遗产中心《莫桑比克岛》",
+      "https://whc.unesco.org/en/list/599/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以深蓝浅点短袖、深色垂地围布、浅色有纹腰折及高扎头巾试穿。"
+  }
+}

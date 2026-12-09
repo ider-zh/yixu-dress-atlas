@@ -1,0 +1,45 @@
+{
+  "id": "mz-maputo-market-open-jacket-1900",
+  "title": "马普托市场男子的开襟外套与浅色裤",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "马普托湾与南端",
+  "mozambiquePeriod": "殖民扩张与特许公司时期",
+  "date": 1900,
+  "yearRange": [
+    1897,
+    1903
+  ],
+  "when": "约 1900 年",
+  "indexPlace": "莫桑比克 · 马普托旧称洛伦索-马贵斯市场内部（档案原题名）",
+  "place": "马普托旧称洛伦索-马贵斯市场内部（档案原题名）",
+  "group": [
+    "男性",
+    "成人",
+    "城市服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "市场纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "市场纪实照片",
+  "material": "深色外套与浅色里衣、下装，面料未见著录",
+  "short": "画面正中略偏右、近下缘的独行男子戴有檐软帽。深色外衣敞开，露出浅色衣面及腰部深带，下装也是浅色。",
+  "background": "惠康收藏馆编号578145i，约1900年的马普托市场内部照。条目取下部偏右单人站位，不使用右侧近景背向人物。",
+  "caveat": "原照单色且在下缘裁断裤脚；复原只展示到大腿，帽材、上衣领扣和具体颜色为示意。",
+  "sources": [
+    [
+      "惠康收藏馆 · 马普托市场内部照，578145i",
+      "https://wellcomecollection.org/works/wvtbjtvw"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立男模另转身，突出软垂檐帽、开襟暗色外衣、浅上装及裤身。"
+  }
+}
