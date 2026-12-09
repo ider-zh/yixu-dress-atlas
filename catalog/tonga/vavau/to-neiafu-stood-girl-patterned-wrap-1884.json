@@ -1,0 +1,43 @@
+{
+  "id": "to-neiafu-stood-girl-patterned-wrap-1884",
+  "title": "内亚富儿童的细纹短袖衣与粗线纹围布",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "瓦瓦乌群岛",
+  "tongaPeriod": "宪政王国初期",
+  "date": 1884,
+  "yearRange": [
+    1884,
+    1884
+  ],
+  "when": "1884 年 7 月（档案拍摄月）",
+  "indexPlace": "汤加 · 瓦瓦乌群岛·内亚富，档案摄地",
+  "place": "瓦瓦乌群岛·内亚富，档案摄地",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "照片可见上衣细条和围布上醒目的浅线，纤维未详。",
+  "short": "取大树下群像最右侧、坐姿女孩身旁的站立儿童。短袖上衣有细密浅深竖纹；腰以下是宽浅线形成的大纹样围布，长度自腰盖过膝部。",
+  "background": "伯顿兄弟的玻璃底片给出内亚富地点和 1884 年 7 月。照片中儿童与成年女性同在户外，影像呈现儿童日常衣层的一个实例。",
+  "caveat": "不推定儿童身份、具体年龄或性别。黑白片不说明原配色；围布侧面与接缝遮挡，纹样按可辨的比例和走向简化。",
+  "sources": [
+    [
+      "新西兰国立博物馆 Te Papa · C.017489，瓦瓦乌内亚富",
+      "https://collections.tepapa.govt.nz/object/22913"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_outer",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留偏灰细条短袖和围衣的大浅线走向，采用独立匿名儿童与新的站姿环境。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "to-salote-coronation-fur-trim-cloak-1918",
+  "title": "萨洛特图普三世加冕长披风与宽毛饰衣缘",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "汤加塔布岛群",
+  "tongaPeriod": "英国保护关系时期",
+  "date": 1918,
+  "yearRange": [
+    1918,
+    1918
+  ],
+  "when": "1918 年 10 月 11 日（肖像标注加冕日）",
+  "indexPlace": "汤加 · 汤加塔布岛·努库阿洛法，加冕活动地点",
+  "place": "汤加塔布岛·努库阿洛法，加冕活动地点",
+  "group": [
+    "女性",
+    "王室"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "照片可见深色披风、浅色毛状饰缘、浅色长裙、斜授带及冠饰；纤维未鉴定。",
+  "short": "浅色长衣外披深色拖地披风。肩覆宽软毛饰，披风前缘和下摆绕浅边。胸跨深授带，并佩冠、颈饰和垂穗结绳。",
+  "background": "1918 年 10 月 11 日加冕肖像的数字版本见奥克兰图书馆馆藏老照片。活动照片另见同馆藏。冠、斜带和毛饰披风共同形成这次王室仪式的装束。",
+  "caveat": "黑白照片不能确认实际颜色、毛料种类或每一条绳的穿系位置。复原采用中性色，冠前星形、花纹、毛饰斑点和绳结均作简化。新人物不模拟女王面貌。",
+  "sources": [
+    [
+      "维基共享资源 · 奥克兰图书馆 601-2964E 的历史肖像（未上色）",
+      "https://commons.wikimedia.org/wiki/File:Salote_Tupou_III_of_Tonga_in_coronation_robe-crop.jpg"
+    ],
+    [
+      "Digital Pasifik／奥克兰图书馆 · 1918 年加冕活动档案",
+      "https://digitalpasifik.org/items/878227"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_outer",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留宽白毛肩、深色披风与浅裙、斜授带、冠和垂穗，使用匿名模特与不同站姿。"
+  }
+}

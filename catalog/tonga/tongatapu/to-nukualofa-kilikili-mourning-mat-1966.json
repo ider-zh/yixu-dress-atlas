@@ -1,0 +1,47 @@
+{
+  "id": "to-nukualofa-kilikili-mourning-mat-1966",
+  "title": "努库阿洛法六个月纪丧仪式的黑衣与折褶腰席",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "汤加塔布岛群",
+  "tongaPeriod": "英国保护关系时期",
+  "date": 1966,
+  "yearRange": [
+    1966,
+    1966
+  ],
+  "when": "1966 年 6 月 15 日（图文所记仪式）",
+  "indexPlace": "汤加 · 汤加塔布岛·努库阿洛法王室墓园，照片摄地",
+  "place": "汤加塔布岛·努库阿洛法王室墓园，照片摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色历史纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色历史纪实照片",
+  "material": "黑色织物与本色编席（taʻovala），报告称为编织纤维。",
+  "short": "照片取最右侧男子，深色长袖衣与围布形成黑色底层。浅色编席在腰上呈折叠叠裹，一侧斜展，边缘与黑底层清楚分开。",
+  "background": "《国家地理》1968 年 10 月刊刊出这张汤加塔布照片并叙述 1966 年 6 月 15 日的纪丧仪式。参加者在黑色衣物外束编席，作为女王 Sālote 去世半年后纪丧活动的衣着。",
+  "caveat": "席子在坐姿中的折层可见，背面、立姿中的外缘长度和斜边及席边系结无法全见。影像复原采用匿名站姿，展开程度与略不可见的鞋履为演示。",
+  "sources": [
+    [
+      "《国家地理》1968 年 10 月号，第 459 页：彩色照片",
+      "https://www.cuttersguide.com/pdf/National-Geographic/1968-10.pdf#page=37"
+    ],
+    [
+      "同刊第 466 页：仪式日期与腰席穿法",
+      "https://www.cuttersguide.com/pdf/National-Geographic/1968-10.pdf#page=44"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_outer",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "表现黑色长袖上衣与黑围衣、米金色腰席的双面折层，不重现原合影。"
+  }
+}

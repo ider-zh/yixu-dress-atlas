@@ -1,0 +1,47 @@
+{
+  "id": "to-talasiu-sk14-urchin-spine-ornament",
+  "title": "塔拉休 Sk14 男性墓境的细长海胆刺饰件",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "汤加塔布岛群",
+  "tongaPeriod": "拉皮塔聚落与波利尼西亚早期",
+  "date": -700,
+  "yearRange": [
+    -700,
+    -700
+  ],
+  "when": "约公元前 700 年（塔拉休墓地约 2650 校正年前）",
+  "indexPlace": "汤加 · 汤加塔布岛塔拉休遗址，出土地",
+  "place": "汤加塔布岛塔拉休遗址，出土地",
+  "group": [
+    "男性"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "经加工的海胆刺；原有连接材料未存。",
+  "short": "对照图 6A，较完整的右侧一件细长，一端保留较窄的凸钮，另一端逐渐收细。表面见深浅不均。",
+  "background": "调查把加工海胆刺与 Sk14 男性个体的墓境联系起来，并列入同址出土饰件的图版。",
+  "caveat": "既无完整串组，也未确认它是否在生前悬佩。试戴照用细绳临时环住较粗端以展示比例；色泽、系法、素色衣物和佩戴位置均为演示选择。",
+  "sources": [
+    [
+      "《Antiquity》原始发掘研究论文，图 6",
+      "https://doi.org/10.15184/aqy.2020.89"
+    ],
+    [
+      "发掘论文原图 6 · 塔拉休墓葬随葬饰件",
+      "https://www.academia.edu/figures/10151308/figure-6-examples-of-ornaments-associated-with-talasiu"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_contact",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "取原图右侧较长的深褐钙质海胆刺；细绳系细钮、尖端自然下垂，不复制同图的碎件。"
+  }
+}
