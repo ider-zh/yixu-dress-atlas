@@ -1,0 +1,44 @@
+{
+  "id": "cu-havana-infant-knit-2025",
+  "title": "哈瓦那婴儿的浅色短袖针织衫",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "哈瓦那都会区",
+  "cubaPeriod": "特殊时期以来",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年资料发表",
+  "indexPlace": "古巴 · 哈瓦那·报道所示家庭居住及摄制地点",
+  "place": "哈瓦那·报道所示家庭居住及摄制地点",
+  "group": [
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "照片所示浅冷色上衣与深色柔软下装",
+  "short": "照片中趴伏的婴儿穿浅色短袖衫，肩袖自然贴合，衣领靠近颈部。深色下装与上衣明度相差明显。",
+  "background": "联合国儿童基金会古巴办事处发布的影像记录了哈瓦那一户人家的照护日常，说明所摄婴儿为七个月大。",
+  "caveat": "索引使用报道发表年份。原照未表现下装完整结构及衣物纤维。示意改用匿名婴儿、照护者和不同场景。",
+  "sources": [
+    [
+      "联合国儿童基金会古巴办事处 · 带七个月大婴儿图注的家庭影像",
+      "https://www.unicef.org/cuba/historias/criar-con-amor-lactancia-materna-y-familia"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_havana",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保留浅色短袖上衣和深色软下装，采用不同人物和抱姿。"
+  }
+}

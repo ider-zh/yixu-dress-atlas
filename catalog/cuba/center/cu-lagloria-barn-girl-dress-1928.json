@@ -1,0 +1,44 @@
+{
+  "id": "cu-lagloria-barn-girl-dress-1928",
+  "title": "拉格洛里亚农户女孩的浅色衣裙",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "马坦萨斯至卡马圭",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1928,
+  "yearRange": [
+    1928,
+    1928
+  ],
+  "when": "1928 年",
+  "indexPlace": "古巴 · 卡马圭省拉格洛里亚 · 摄影地点",
+  "place": "卡马圭省拉格洛里亚 · 摄影地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片所见浅色织物和深袜，原色不明",
+  "short": "照片左前方的儿童穿浅色连衣裙，领区简洁，两臂袖料与裙身宽松，下配深色袜。",
+  "background": "迈阿密大学所藏照片背注记录为 1928 年在本地一户移民家庭的谷仓前摄制，衣裙的明暗与成人外衣存在差异。",
+  "caveat": "照片的局部较小，衣裙材质、缝线、原色和鞋履细节未确认。另作模特和场景。",
+  "sources": [
+    [
+      "迈阿密大学古巴遗产馆 · 1928 年谷仓前家族照片",
+      "https://digitalcollections.library.miami.edu/digital/collection/chc5209/id/115/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "用自然站姿表现浅色素裙和深袜，避免添加装饰图案。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cu-guines-festival-fiber-fringe-1840",
+  "title": "圭内斯广场节庆版画中的密束草纤维状腰饰",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "西部与比那尔德里奥",
+  "cubaPeriod": "殖民港口、糖业与奴隶制",
+  "date": 1840,
+  "yearRange": [
+    1840,
+    1840
+  ],
+  "when": "1840 年 7 月刊图",
+  "indexPlace": "古巴 · 今马亚韦克省圭内斯 · 版画图题地点",
+  "place": "今马亚韦克省圭内斯 · 版画图题地点",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史节庆石版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史节庆石版画",
+  "material": "图像与学者描述所见纤维状条束，具体材质不明",
+  "short": "取版画右前景面向同伴的人物，其窄身上衣之下，腰际以下有许多向外垂落的细束，动作时形成散开的轮廓。",
+  "background": "费德里科·米亚尔海的《圭内斯教堂与广场》属于《Isla de Cuba pintoresca》，研究将该图记于 1840 年 7 月第五批。图像记录古巴黑人节庆乐舞的部分装束，学者对具体庆典日及所绘参与者的解读并不完全一致。",
+  "caveat": "从画面和图像学资料可辨腰际的长条纤维轮廓；人物性别与年龄、纤维种类、捆扎、制法、内层和原色未明，复原人物、头巾和动作另作。此为节庆图像个案。",
+  "sources": [
+    [
+      "《Opus Habana》· 米亚尔海《圭内斯教堂与广场》及题注",
+      "https://sos-de-fra-1.exo.io/patria-libros/books/Revista_Opus/Revista_Opus_Habana-2015-2016-Vol_XVI-Num_3.pdf#page=37"
+    ],
+    [
+      "《Textures》期刊 · 米亚尔海风俗图像研究及 1840 年 7 月刊行记载",
+      "https://publications-prairial.fr/textures/index.php?file=1&id=105#page=5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "从右前景人物演示腰部明显外散的条束饰层，衣下和配色仅示意。"
+  }
+}

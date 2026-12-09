@@ -178,7 +178,7 @@ const coverIds = new Map([
   ["德国", "de-saxon-elector"],
   ["加拿大", "ca-yukon-ice-patch-moccasin"],
   ["阿根廷", "ar-buenos-aires-immigrant-infant-1912"],
-  ["古巴", "cu-cagueybe-shell-pendant"],
+  ["古巴", "cu-maisi-big-wall-shell-pendant"],
   ["沙特阿拉伯", "sa-dadan-double-belt-tunic"],
   ["俄罗斯", "ru-moscow-infant-1906"],
   ["牙买加", "jm-bandana-lou"],

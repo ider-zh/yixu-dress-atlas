@@ -1,0 +1,43 @@
+{
+  "id": "cu-street-floral-collar-1959",
+  "title": "哈瓦那街头照片中的高密度印花翻领衫",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "哈瓦那都会区",
+  "cubaPeriod": "革命后的社会转型",
+  "date": 1959,
+  "yearRange": [
+    1959,
+    1959
+  ],
+  "when": "1959 年 1 月 1 日",
+  "indexPlace": "古巴 · 哈瓦那 · 摄影中心所标摄地",
+  "place": "哈瓦那 · 摄影中心所标摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻档案摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻档案摄影",
+  "material": "浅地深纹开领上衣，纤维与原色不详",
+  "short": "相片左侧人物所穿的开领衫底色浅，圆曲小花纹布满衣面，有尖翻领和中前襟。",
+  "background": "伯特·格林的街头记录由国际摄影中心收藏。主体为母子重遇，本条只取照片左侧另一名男士的日常上装。",
+  "caveat": "照片仅能清楚看到上衣领口及部分衣身，衣长、袖长和裤装为演示。独立复原另用人物及地点。",
+  "sources": [
+    [
+      "国际摄影中心 · 1959 年哈瓦那街景，伯特·格林档案",
+      "https://www.icp.org/browse/archive/objects/mother-finds-her-rebel-son-in-havana-demonstrations-they-had-not-seen-each"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以浅色衫密布小尺度深花纹，演示再现领口和开襟。"
+  }
+}

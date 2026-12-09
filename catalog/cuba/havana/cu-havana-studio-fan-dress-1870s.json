@@ -1,0 +1,43 @@
+{
+  "id": "cu-havana-studio-fan-dress-1870s",
+  "title": "哈瓦那持扇肖像中的浅色披肩与深裙",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "哈瓦那都会区",
+  "cubaPeriod": "独立战争与殖民统治末期",
+  "date": 1874,
+  "yearRange": [
+    1870,
+    1879
+  ],
+  "when": "19 世纪 70 年代",
+  "indexPlace": "古巴 · 哈瓦那蒙特街 · 原相纸所印照相馆地址",
+  "place": "哈瓦那蒙特街 · 原相纸所印照相馆地址",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "照相馆档案肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "照相馆档案肖像",
+  "material": "浅色上装、深色长裙与中灰披布，原纤维不详",
+  "short": "照片所示女子穿浅色圆领上装，领肩向外展，下见手腕浅袖。深长裙上方的披布横向收向一侧。",
+  "background": "原相纸印有 J. Ondina 摄影工作室位于哈瓦那蒙特街的地址。迈阿密大学馆藏将照片编入 19 世纪 70 年代。",
+  "caveat": "黑白相片确定深浅和层次，服装的实际染色和固定方式不详；复原仅依据衣层关系，省去手扇。",
+  "sources": [
+    [
+      "迈阿密大学古巴遗产馆藏 · 哈瓦那非裔古巴女性持扇肖像",
+      "https://digitalcollections.library.miami.edu/digital/collection/chc5252/id/1557/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以新姿态展示上衣披肩、浅袖、深裙与腰际的侧收织物。"
+  }
+}

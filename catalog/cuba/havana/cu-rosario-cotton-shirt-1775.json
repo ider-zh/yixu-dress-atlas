@@ -1,0 +1,47 @@
+{
+  "id": "cu-rosario-cotton-shirt-1775",
+  "title": "罗萨里奥教堂画中男子的浅色宽袖衫",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "哈瓦那都会区",
+  "cubaPeriod": "殖民港口、糖业与奴隶制",
+  "date": 1775,
+  "yearRange": [
+    1770,
+    1780
+  ],
+  "when": "约 1775 年",
+  "indexPlace": "古巴 · 哈瓦那圣玛丽亚德尔罗萨里奥教堂·作品原陈设地点",
+  "place": "哈瓦那圣玛丽亚德尔罗萨里奥教堂·作品原陈设地点",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "殖民时期油画"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民时期油画",
+  "material": "画面所见浅色织物，纤维成分未定",
+  "short": "三角画下方男子穿浅色松身上衣，上臂有宽松褶量。近肘部的袖片和肩褶可见。",
+  "background": "何塞·尼古拉斯·德·埃斯卡莱拉约 1775 年绘制的《卡萨巴约纳伯爵一家》保存在圣玛丽亚德尔罗萨里奥教堂。研究用全图和局部图讨论了画中身着浅衣的黑人男子在殖民奴隶制社会图像中的位置。",
+  "caveat": "历史材料为受委托的绘画。复原只演示局部图可见的浅衣轮廓，未确定面料、真实衣色、领口完整结构或原内搭。模特、背景与站姿另作。",
+  "sources": [
+    [
+      "《Revista de Estudios Sociales》 · 约 1775 年原画及局部，图 3 与图 4",
+      "https://biblat.unam.mx/hevila/RevistadeestudiossocialesBogota/2012/no43/6.pdf#page=16"
+    ],
+    [
+      "耶鲁大学出版社艺术与建筑电子门户 · 画作图录",
+      "https://aaeportal.com/images/212647/the-family-of-the-count-of-casas-bayona"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_havana",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "使用中性浅色面料，上衣宽松、袖料收在肘边；配衣与站姿为演示。"
+  }
+}

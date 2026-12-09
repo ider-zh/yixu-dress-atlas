@@ -1,0 +1,44 @@
+{
+  "id": "cu-marcos-vasquez-elder-light-dress-1965",
+  "title": "马科斯·巴斯克斯乡间年长女性的浅色衬领裙装",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "西部与比那尔德里奥",
+  "cubaPeriod": "革命后的社会转型",
+  "date": 1965,
+  "yearRange": [
+    1965,
+    1965
+  ],
+  "when": "1965 年",
+  "indexPlace": "古巴 · 比那尔德里奥省马科斯·巴斯克斯 · 家庭照拍摄地",
+  "place": "比那尔德里奥省马科斯·巴斯克斯 · 家庭照拍摄地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家庭影像档案"
+  ],
+  "evidence": true,
+  "evidenceType": "家庭影像档案",
+  "material": "黑白照片所见浅色织物，纤维不详",
+  "short": "照片右侧女士穿有浅色翻领及短袖的衣装，肩背上部明暗较碎，腰以下为平整浅色裙身，裙摆过膝。",
+  "background": "佛罗里达大学古巴研究馆公布家庭照片，出处明确记载由西尔维娅·苏亚雷斯·德尔比利亚尔于 1965 年在马科斯·巴斯克斯拍摄。右侧的妮卡在当地农家庭院工作多年。",
+  "caveat": "年份与地点按档案，人物年龄仅依影像判断。过曝使浅色衣料接缝和花纹不易辨认，连裁与配鞋仅作示范。",
+  "sources": [
+    [
+      "佛罗里达大学古巴研究 · 《妮卡和我家的故事》及 1965 年家庭照片",
+      "https://cubanstudies.history.ufl.edu/gems-of-the-archive/nica-and-my-familys-story/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保留短袖、浅翻领和过膝裙形，独立设计匿名人物及室内姿态。"
+  }
+}

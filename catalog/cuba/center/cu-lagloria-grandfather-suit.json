@@ -1,0 +1,48 @@
+{
+  "id": "cu-lagloria-grandfather-suit",
+  "title": "拉格洛里亚家族照中长辈的领带与深西装",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "马坦萨斯至卡马圭",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1926,
+  "yearRange": [
+    1901,
+    1952
+  ],
+  "when": "20 世纪上半叶（档案未定具体年）",
+  "indexPlace": "古巴 · 卡马圭省拉格洛里亚 · 摄影地点",
+  "place": "卡马圭省拉格洛里亚 · 摄影地点",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "原照片所见深色西装面料，纤维不明",
+  "short": "右侧长辈身穿深色翻驳领西装，高处露出浅色圆边衬衫领，深领带在领口正中垂下。",
+  "background": "照片背面写有“父亲、我和孩子们”，馆方指出长辈与女儿和外孙女同框。以该馆拉格洛里亚照片组的时间范围作约略检索。",
+  "caveat": "照片只清楚表现上半身，马甲、纽扣和下装并未完整显露；由另一位匿名长者示意，不从亲属关系推出具体年龄。",
+  "sources": [
+    [
+      "迈阿密大学古巴遗产馆 · 男子与女儿及外孙女合照",
+      "https://digitalcollections.library.miami.edu/digital/collection/chc5209/id/130/"
+    ],
+    [
+      "古巴遗产档案摄影指南 · 拉格洛里亚相册 1901–1952",
+      "https://digitalcollections.library.miami.edu/digital/custom/cuban-photographs-guide"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "仅演示上半身深色驳领与浅衬衫圆边领、深领带。"
+  }
+}

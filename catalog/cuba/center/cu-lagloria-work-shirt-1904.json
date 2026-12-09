@@ -1,0 +1,43 @@
+{
+  "id": "cu-lagloria-work-shirt-1904",
+  "title": "拉格洛里亚整地工人的深色衬衫",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "马坦萨斯至卡马圭",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1904,
+  "yearRange": [
+    1904,
+    1904
+  ],
+  "when": "1904 年 12 月",
+  "indexPlace": "古巴 · 卡马圭省拉格洛里亚 · 摄影地点",
+  "place": "卡马圭省拉格洛里亚 · 摄影地点",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白、棕褐色阶照片所见织物，原色与成分未详",
+  "short": "合照左前、浅衣男性斜后方的男子穿深色小领、长袖扣襟衫，较浅的直腿长裤腰位偏高，配深色鞋。",
+  "background": "迈阿密大学古巴遗产档案保存的照片背面记有 1904 年 12 月。照片拍下拉格洛里亚美国移民聚落为校舍平整用地的人群。",
+  "caveat": "照片提供一位参与者的衣着，无法据此推定当地其他群体的装束。帽、鞋和内在裁片为近似。",
+  "sources": [
+    [
+      "迈阿密大学古巴遗产馆 · 拉格洛里亚学校用地整备合照",
+      "https://digitalcollections.library.miami.edu/digital/collection/chc5209/id/113/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "用独立步姿还原深上衣、浅直裤及小浅扣的组合。"
+  }
+}

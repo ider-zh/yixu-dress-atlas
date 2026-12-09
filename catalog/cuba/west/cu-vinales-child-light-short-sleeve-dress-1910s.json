@@ -1,0 +1,47 @@
+{
+  "id": "cu-vinales-child-light-short-sleeve-dress-1910s",
+  "title": "比尼亚莱斯儿童的浅色收褶短袖裙",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "西部与比那尔德里奥",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1917,
+  "yearRange": [
+    1917,
+    1917
+  ],
+  "when": "1917 年 5 月 27 日刊",
+  "indexPlace": "古巴 · 比那尔德里奥省比尼亚莱斯 · 画报报道的人物居住地，摄地未另注明",
+  "place": "比那尔德里奥省比尼亚莱斯 · 画报报道的人物居住地，摄地未另注明",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "画报档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "画报档案照片",
+  "material": "照片所见浅色织物，纤维不详",
+  "short": "以照片最前方中间的儿童为例，浅色短袖衣在领口和腰部有收拢的纹理，腰下呈褶状扩开的裙形。",
+  "background": "《La Política Cómica》1917 年 5 月 27 日第 598 期刊登比尼亚莱斯四胞胎家庭照片，图像记录孩童与成年人的日常穿着。",
+  "caveat": "原报道说明四胞胎有三女一男，未逐一对应照片中站位。复原由一位匿名儿童演示。裙长、领线、面料及色调依黑白印刷近似。",
+  "sources": [
+    [
+      "佛罗里达大学数字收藏 · 《La Política Cómica》第 598 期，合订本第 77 页",
+      "https://ufdcimages.uflib.ufl.edu/AA/00/06/85/88/00005/AA00068588_00005.pdf#page=77"
+    ],
+    [
+      "同一期刊头 · 合订本第 73 页",
+      "https://ufdcimages.uflib.ufl.edu/AA/00/06/85/88/00005/AA00068588_00005.pdf#page=73"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "另拟坐姿演示前方中间人物浅衣的短袖、腰部收褶和裙形。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cu-tobacco-worker-plate-1881",
+  "title": "雪茄工图版中的浅工衫与高腰长裤",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "哈瓦那都会区",
+  "cubaPeriod": "独立战争与殖民统治末期",
+  "date": 1881,
+  "yearRange": [
+    1881,
+    1881
+  ],
+  "when": "1881 年图版",
+  "indexPlace": "古巴 · 哈瓦那 · 1881 年图册刊地，工种与城市行业关联",
+  "place": "哈瓦那 · 1881 年图册刊地，工种与城市行业关联",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "风俗服饰图版"
+  ],
+  "evidence": true,
+  "evidenceType": "风俗服饰图版",
+  "material": "浅上衣、浅裤和深鞋，纤维不详",
+  "short": "左侧站立工作者着素面长袖，袖料在窄袖口处聚拢。浅色直落裤脚接深色低鞋，衣裤分界靠近自然腰线。",
+  "background": "《古巴岛风俗》的《雪茄工》图版描绘两名制烟工作者，本条选左侧站立人。哈瓦那烟草制造的后续图像可见于美国国会图书馆。",
+  "caveat": "图版未标出具体工场，时间按原书刊年。原色、衣料、扣法和卷烟用具不据图推定；复原省略用具。",
+  "sources": [
+    [
+      "《古巴岛风俗》原版扫描 · 《雪茄工》图版",
+      "https://upload.wikimedia.org/wikipedia/commons/0/0c/Coleccion_de_articulos%2C_tipos_y_costumbres_de_la_isla_de_Cuba_-_por_los_mejores_autores_de_este_genero._%28IA_colecciondeartic00bach%29.pdf#page=183"
+    ],
+    [
+      "美国国会图书馆 · 哈瓦那雪茄制造图证",
+      "https://www.loc.gov/item/00650283/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "依照左侧工人的素面工衫、袖口与高腰浅裤制作独立穿着图。"
+  }
+}

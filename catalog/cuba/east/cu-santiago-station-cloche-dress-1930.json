@@ -1,0 +1,43 @@
+{
+  "id": "cu-santiago-station-cloche-dress-1930",
+  "title": "圣地亚哥车站浅礼裙与钟形帽",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "东方省旧辖区与东部",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1930,
+  "yearRange": [
+    1930,
+    1930
+  ],
+  "when": "1930 年 5 月 18 日刊影",
+  "indexPlace": "古巴 · 圣地亚哥市 · 刊载照片题注所指车站",
+  "place": "圣地亚哥市 · 刊载照片题注所指车站",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "报刊档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "报刊档案照片",
+  "material": "浅色织物、窄帽檐，未详本色",
+  "short": "右前方女子穿浅色连衣裙，腰缝以下可见细长竖褶，帽冠贴头，短帽檐略向下压。",
+  "background": "《Carteles》圣地亚哥社交照片所见。题注记载该团体在圣地亚哥迎接歌唱者珍妮特·弗里兰，所取对象是照片右前方浅着女子，其身份未能辨认。",
+  "caveat": "采用原刊黑白明暗关系；领型细线、裙长与鞋不清楚，独立重建中为演示。",
+  "sources": [
+    [
+      "佛罗里达大学数字馆藏 · Carteles 1930 年 5 月 18 日增刊",
+      "https://ufdcimages.uflib.ufl.edu/AA/00/06/51/93/00201/Carteles_no20_1930_05_18_PDF.pdf#page=77"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_center",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以浅色腰缝连衣裙、竖褶和钟形帽表现，不予复刻合影人物。"
+  }
+}

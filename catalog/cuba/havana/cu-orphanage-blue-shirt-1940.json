@@ -1,0 +1,44 @@
+{
+  "id": "cu-orphanage-blue-shirt-1940",
+  "title": "哈瓦那孤儿院合影中的浅蓝短袖有领衫",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "哈瓦那都会区",
+  "cubaPeriod": "共和国后期",
+  "date": 1940,
+  "yearRange": [
+    1940,
+    1940
+  ],
+  "when": "1940 年",
+  "indexPlace": "古巴 · 哈瓦那 · 照片档案所示地点",
+  "place": "哈瓦那 · 照片档案所示地点",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案彩色幻灯片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案彩色幻灯片",
+  "material": "档案照片可辨的蓝织物与深色束带",
+  "short": "画面右前方身形较高的少年穿浅蓝色短袖衫，宽折领向两侧开，胸前可见口袋，腰间深色束带分隔上下衣层。",
+  "background": "迈阿密大学图书馆所藏 Tom Pohrt 摄影档案把这张彩色幻灯片定为 1940 年，题注记为哈瓦那孤儿院儿童。",
+  "caveat": "年龄按可见体貌分组；衣服颜色随幻灯片显色条件而变。照片未完整展示裤管、鞋和胸袋标记，复原从简。",
+  "sources": [
+    [
+      "迈阿密大学古巴遗产馆藏 · 哈瓦那孤儿院儿童",
+      "https://digitalcollections.library.miami.edu/digital/collection/chc5252/id/1381/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以一名匿名少年展示浅蓝短袖衫、开领、胸袋与束腰。"
+  }
+}

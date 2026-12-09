@@ -1,0 +1,43 @@
+{
+  "id": "cu-trinidad-fruit-vendor-1956",
+  "title": "特立尼达果贩的浅短袖衫与草色帽",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "马坦萨斯至卡马圭",
+  "cubaPeriod": "共和国后期",
+  "date": 1956,
+  "yearRange": [
+    1956,
+    1956
+  ],
+  "when": "1956 年",
+  "indexPlace": "古巴 · 圣斯皮里图斯省特立尼达 · 摄影地点",
+  "place": "圣斯皮里图斯省特立尼达 · 摄影地点",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色历史幻灯片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色历史幻灯片",
+  "material": "照片所见浅色布、深蓝色下装及草色织帽",
+  "short": "人物戴浅草色圆帽，着开翻领短袖薄衫，裤腿色深，与浅衫形成对比。肩区有暗带。",
+  "background": "中佛罗里达大学保存的古巴旅行幻灯片将此场叙为特立尼达的水果商贩与驮畜，记录一个街头交易场合。",
+  "caveat": "拍摄时裤腰、鞋及暗带用途被驮畜遮挡或不明。复原只按明暗和配件恢复衣形，改为单人步姿。",
+  "sources": [
+    [
+      "中佛罗里达大学特藏 · 1956 年特立尼达街头水果商贩",
+      "https://stars.library.ucf.edu/bwi-slides-cuba/41/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以另一位男模保留草色圆帽、浅开领短袖衫和深长裤，省去驮畜。"
+  }
+}

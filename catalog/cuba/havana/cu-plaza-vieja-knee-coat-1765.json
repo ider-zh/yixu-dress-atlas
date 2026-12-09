@@ -1,0 +1,47 @@
+{
+  "id": "cu-plaza-vieja-knee-coat-1765",
+  "title": "哈瓦那市集版画中的长外套与及膝裤",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "哈瓦那都会区",
+  "cubaPeriod": "殖民港口、糖业与奴隶制",
+  "date": 1765,
+  "yearRange": [
+    1765,
+    1765
+  ],
+  "when": "1765 年刊刻",
+  "indexPlace": "古巴 · 哈瓦那老城集市 · 版画所绘地点",
+  "place": "哈瓦那老城集市 · 版画所绘地点",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史铜版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史铜版画",
+  "material": "版画可辨长外套、及膝裤与软料袜，原织物未详",
+  "short": "画面近处右侧男子戴有收起帽檐的帽，外套长至大腿与膝上之间，腿部呈现短裤下缘与长袜的层次。",
+  "background": "伊莱亚斯·邓福德绘图，由 C. Canot 与 T. Morris 在伦敦刊刻。市集图近处不同人物的衣身比例互有差异，本条取前景靠右的单一男性。",
+  "caveat": "铜刻线条可辨整体剪影和长短关系；衣料、帽的精确折边、扣件与颜色为示意。年代沿牙买加藏本目录；美国国会图书馆藏同题版本约于 1768 年刊行。",
+  "sources": [
+    [
+      "牙买加国家图书馆 · 1765 年邓福德市集版画",
+      "https://nljdigital.nlj.gov.jm/items/show/8207"
+    ],
+    [
+      "美国国会图书馆 · 同版画藏品",
+      "https://www.loc.gov/item/2009633664/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以匿名男子演示外套及膝裤的层次和帽形，改用走姿。"
+  }
+}

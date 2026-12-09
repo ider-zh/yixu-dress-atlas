@@ -1,0 +1,47 @@
+{
+  "id": "cu-epiphany-green-dress-19c",
+  "title": "哈瓦那主显节画中的绿裙与浅色领边",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "哈瓦那都会区",
+  "cubaPeriod": "独立战争与殖民统治末期",
+  "date": 1869,
+  "yearRange": [
+    1850,
+    1889
+  ],
+  "when": "19 世纪后半叶",
+  "indexPlace": "古巴 · 哈瓦那老城 · 油画所绘节庆场景",
+  "place": "哈瓦那老城 · 油画所绘节庆场景",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史油画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史油画",
+  "material": "绿地服装，浅饰边与深色腰部色块",
+  "short": "画面近处靠左的女子着大幅绿裙。上衣领口横向展开，浅色领边与袖边突出，裙摆分层，腰部聚拢。",
+  "background": "兰达卢塞的油画《哈瓦那主显节》描绘殖民时期哈瓦那的一次节庆街头聚会，原作由古巴国家美术馆收藏。",
+  "caveat": "画中人物为节庆场景的一部分。仅取前景绿裙人物；看不见的背面、纤维、层褶连接方式为演示。油画风俗题材有作者的观看角度，不能由单件推断所有参与者衣着。",
+  "sources": [
+    [
+      "Museums of the World · 古巴国家美术馆藏《哈瓦那主显节》",
+      "https://museumsbycity.com/art/mnbac-epiphany-in-havana/"
+    ],
+    [
+      "可汗学院 · 同画作的艺术史解读",
+      "https://www.khanacademy.org/humanities/art-americas/latin-america-after-independence/xf20f462f:art-of-the-caribbean-in-the-19th-century/a/victor-patricio-landaluze-three-kings-day-in-havana"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "新人物穿深绿层裙，保留肩部浅饰、束腰和多层裙身。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cu-calesero-tailcoat-1881",
+  "title": "哈瓦那马车夫的镶边短衣与翻口长靴",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "哈瓦那都会区",
+  "cubaPeriod": "独立战争与殖民统治末期",
+  "date": 1881,
+  "yearRange": [
+    1881,
+    1881
+  ],
+  "when": "1881 年图版",
+  "indexPlace": "古巴 · 哈瓦那 · 图版主题与同卷文字所指街区职业",
+  "place": "哈瓦那 · 图版主题与同卷文字所指街区职业",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "风俗服饰图版"
+  ],
+  "evidence": true,
+  "evidenceType": "风俗服饰图版",
+  "material": "深外衣、浅色及膝裤、带翻沿的深靴",
+  "short": "帽冠高而帽檐窄，深色短外衣在门襟、袖口有对比饰线。浅色及膝裤与高筒黑靴相接，靴口翻开。",
+  "background": "兰达卢塞绘、塔韦拉制版的《马车夫》收录于 1881 年在哈瓦那刊行的《古巴岛风俗》。职业服的显眼配件也见于哈瓦那城市史研究。",
+  "caveat": "这是带有作者立场的风俗图样。精确织物、配扣和鞋革未经实物核实，复原省去执具；图版出版日期作时间线索引。",
+  "sources": [
+    [
+      "《古巴岛风俗》原版扫描 · 《马车夫》图版",
+      "https://upload.wikimedia.org/wikipedia/commons/0/0c/Coleccion_de_articulos%2C_tipos_y_costumbres_de_la_isla_de_Cuba_-_por_los_mejores_autores_de_este_genero._%28IA_colecciondeartic00bach%29.pdf#page=127"
+    ],
+    [
+      "Paul Niell · 十九世纪哈瓦那的广场、步道与街道",
+      "https://www.academia.edu/166054497/Plaza_Paseo_and_Street_Urban_Palimpsests_of_Nineteenth_Century_Havana"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以匿名模特呈现大礼帽、深镶边衣、浅及膝裤和高翻靴口。"
+  }
+}

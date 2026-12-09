@@ -1,0 +1,43 @@
+{
+  "id": "cu-baracoa-oversize-scalloped-collar-1919",
+  "title": "巴拉科阿女装的宽圆角肩领与束腰",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "东方省旧辖区与东部",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1919,
+  "yearRange": [
+    1919,
+    1919
+  ],
+  "when": "1919 年",
+  "indexPlace": "古巴 · 关塔那摩省 · 巴拉科阿附近，档案摄地",
+  "place": "关塔那摩省 · 巴拉科阿附近，档案摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "浅色素面织物，纤维和彩色未定",
+  "short": "照片中央成年女子着浅色长袖上衣，前肩覆盖两片宽大的圆角领片，中心露出圆领与门襟，下段在腰前收拢。",
+  "background": "马克·雷蒙德·哈灵顿于巴拉科阿一带拍摄。史密森尼介绍将成年女性谨慎识别为可能的路易莎·盖因萨。本条只记录照片中的衣装。",
+  "caveat": "使用原片明暗关系。纽扣、背面、完整下装和原穿着者年龄未确认。图中为另设匿名模特、场景与站姿。",
+  "sources": [
+    [
+      "史密森尼杂志 · 1919 年巴拉科阿地区影像",
+      "https://www.smithsonianmag.com/smithsonian-institution/bringing-taino-peoples-back-history-180967637/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_center",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保留两片宽圆角领片、浅色长袖与收拢腰部，使用独立站姿。"
+  }
+}

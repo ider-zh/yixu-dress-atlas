@@ -1,0 +1,47 @@
+{
+  "id": "cu-holguin-maita-guanine-beaded-ornament",
+  "title": "奥尔金马伊塔遗址的梯形金合金饰片与穿孔珠",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "东方省旧辖区与东部",
+  "cubaPeriod": "接触、征服与早期殖民",
+  "date": 1525,
+  "yearRange": [
+    1500,
+    1550
+  ],
+  "when": "约 1500–1550 年（遗址年代）",
+  "indexPlace": "古巴 · 奥尔金省 · 埃尔乔罗德马伊塔遗址，出土地",
+  "place": "奥尔金省 · 埃尔乔罗德马伊塔遗址，出土地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰物",
+  "material": "金铜银合金（guanín）、珊瑚及石质珠饰",
+  "short": "图 12 展示与第 57 号个体相关的穿孔圆柱形白珠和带小孔的薄金属片。本条取其中一件梯形饰片和相邻白珠。",
+  "background": "材料分析论文将这些饰件与一位原住民女性联系，提出可能曾组成项饰。后续年代研究支持该遗址的早期殖民时期断代。",
+  "caveat": "原件摆位并不等同于串法。只示范金属片形制和珠材比例，串绳、排列、佩戴高度与配衣均为推定；角色匿名。",
+  "sources": [
+    [
+      "伦敦大学学院开放存档 · 马伊塔遗址第 57 号伴出饰件图 12",
+      "https://discovery.ucl.ac.uk/id/eprint/1361950/1/1361950.pdf#page=8"
+    ],
+    [
+      "剑桥大学出版社 · 早期殖民时期马伊塔遗址分期",
+      "https://doi.org/10.1017/laq.2019.103"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_center",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "素色织物上突出约两厘米的梯形金合金薄片和充足的穿孔浅色短柱珠。"
+  }
+}

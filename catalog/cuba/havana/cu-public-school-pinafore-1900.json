@@ -1,0 +1,44 @@
+{
+  "id": "cu-public-school-pinafore-1900",
+  "title": "哈瓦那公立学校合影中的深围胸与浅领",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "哈瓦那都会区",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1900
+  ],
+  "when": "约 1900 年",
+  "indexPlace": "古巴 · 哈瓦那 · 合影题注所示地点",
+  "place": "哈瓦那 · 合影题注所示地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "政府报告档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "政府报告档案照片",
+  "material": "浅色衣身与深色围胸层，原纤维未辨",
+  "short": "合影前排靠左的小女孩身上浅色领口宽展，深色围胸从上胸延续到腰，浅衣袖和裙面和深围胸形成对照。",
+  "background": "题为《哈瓦那某公立学校学生》的合影刊在截至 1900 年 6 月财政年度的古巴民政报告，报告印于 1901 年。",
+  "caveat": "照片未注拍摄日。按报告年度登记约 1900 年；个别学生的搭配有差异，不能据此认定全校有统一校服。站姿和衣下层为演示。",
+  "sources": [
+    [
+      "美国政府出版局 · 《古巴军政府民政报告》，哈瓦那公立学校图版",
+      "https://www.govinfo.gov/content/pkg/SERIALSET-04083_00_00-001-0002-0000/pdf/SERIALSET-04083_00_00-001-0002-0000.pdf#page=161"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "独立姿势演示图中女孩的宽浅领、深围胸层和浅色衣袖。"
+  }
+}
