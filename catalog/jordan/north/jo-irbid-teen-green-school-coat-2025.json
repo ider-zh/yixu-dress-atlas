@@ -1,0 +1,45 @@
+{
+  "id": "jo-irbid-teen-green-school-coat-2025",
+  "title": "伊尔比德女学生的绿校服、细领带与白头巾",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "北部山地、伊尔比德与北段约旦河谷",
+  "jordanPeriod": "1967 年以来的约旦",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年 3 月公开",
+  "indexPlace": "约旦 · 伊尔比德省一小镇的学校，原报道拍摄地",
+  "place": "伊尔比德省一小镇的学校，原报道拍摄地",
+  "group": [
+    "女性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实摄影",
+  "material": "学校制服面料、薄头巾、浅色裤料；具体纤维未详",
+  "short": "深绿色翻领长衣及大腿下段，搭浅蓝灰色裤。白头巾从颈部垂在胸前，其旁露出窄深色领带，领口另有小红结。",
+  "background": "联合国儿童基金会约旦办事处 2025 年 3 月 29 日报道伊尔比德一名十六岁女学生组织校园节水活动。封面与教室照为同一学生，近景及长衣轮廓互相印证。",
+  "caveat": "报道未列学校名称及拍摄日；年代取公开报道月份。鞋和长衣未露出的结构、纤维为复原中补设。",
+  "sources": [
+    [
+      "联合国儿童基金会约旦办事处 · 伊尔比德校园节水报道及两张照片",
+      "https://www.unicef.org/jordan/stories/raneem-leading-change-her-school-and-community-save-every-drop-water"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "对照教室照和近景，另设站姿、室内背景和不同面孔，示意深绿长衣、窄领带、小红结与白头巾。"
+  }
+}
