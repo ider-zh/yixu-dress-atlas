@@ -1,0 +1,48 @@
+{
+  "id": "sy-tell-halaf-seated-figure-dress",
+  "title": "泰勒哈拉夫大型墓像的素面长衣轮廓",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "幼发拉底河流域与东北部",
+  "syriaPeriod": "古代城邦、青铜与铁器时代",
+  "date": -900,
+  "yearRange": [
+    -1000,
+    -800
+  ],
+  "when": "公元前 10–前 9 世纪",
+  "indexPlace": "叙利亚 · 哈塞克省·泰勒哈拉夫（古古扎纳），墓葬出土地",
+  "place": "哈塞克省·泰勒哈拉夫（古古扎纳），墓葬出土地",
+  "group": [
+    "女性形象",
+    "墓葬"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古墓雕图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古墓雕图像",
+  "material": "原雕为玄武岩；参照图为 1913 年原像状态的石膏翻模，纤维及原衣色未知",
+  "short": "墓像的衣身表面平阔，沿腿部向下延伸。两绺长发垂在前胸，衣面上难见独立饰带。",
+  "background": "大型坐像覆盖在古扎纳墓井上。马尔堡大学保存了其 1913 年状态的翻模，后用来协助修复在 1943 年被毁的原像。柏林国家博物馆为雕像断代在公元前 10 至 9 世纪，马尔堡大学主要据发式推测其为女性形象。",
+  "caveat": "图像仅提供长衣轮廓与垂发线索。试穿简化了石像裙脚的窄条缘带。短袖、直身的立姿效果、衣领、织料和颜色均属推定，模型姿态另行演示。",
+  "sources": [
+    [
+      "马尔堡大学宗教史藏品 · 大型坐像翻模 Bm 005",
+      "https://www.uni-marburg.de/de/relsamm/sammlung/besondere-exponate/monumentalfigur-aus-tell-halaf"
+    ],
+    [
+      "柏林国家博物馆 · 原雕 TH B 0001 和断代",
+      "https://search.smb.museum/object/obj-2068201"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_classical",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "原创成年女子站立演示深色素面长衣和前垂双辫。"
+  }
+}

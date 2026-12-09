@@ -1,0 +1,44 @@
+{
+  "id": "sy-syrian-iron-age-long-dress-figurine",
+  "title": "叙利亚铁器时代孕妇陶像的长裙",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "地点未详",
+  "syriaPeriod": "古代城邦、青铜与铁器时代",
+  "date": -600,
+  "yearRange": [
+    -700,
+    -500
+  ],
+  "when": "公元前 700–前 500 年",
+  "indexPlace": "叙利亚 · 卢浮宫登记出土地为叙利亚，具体地点未详",
+  "place": "卢浮宫登记出土地为叙利亚，具体地点未详",
+  "group": [
+    "女性",
+    "孕期形象"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古陶像图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古陶像图像",
+  "material": "双模成型彩绘陶；衣料种类及原衣色未详",
+  "short": "陶像表现身穿覆腿长裙的坐姿孕妇，裙身沿腹部曲面延伸，手置于隆起处。",
+  "background": "卢浮宫记录编号 AO 25949 的陶像具有埃及化特征，年代约公元前 7 至 6 世纪。长裙和孕态是陶像呈现的视觉信息，可用于观察当时如何表现身着长裙的孕期人物。",
+  "caveat": "陶像的坐姿提供的裁剪信息有限。试穿采用站姿，领口、衣袖、披搭层、面料和衣色均为推定。这一形象不足以推定特定孕装款式或普遍穿着习惯。",
+  "sources": [
+    [
+      "卢浮宫 · 叙利亚孕妇陶像 AO 25949",
+      "https://collections.louvre.fr/en/ark:/53355/cl010126343"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_classical",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "原创孕期人物穿素色及踝长裙，腹部完整覆盖，站姿显示长裙轮廓。"
+  }
+}

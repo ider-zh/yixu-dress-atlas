@@ -1,0 +1,43 @@
+{
+  "id": "sy-ugarit-minet-el-beida-faience-pendant",
+  "title": "乌加里特港墓的釉质女面垂饰",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "地中海沿岸",
+  "syriaPeriod": "古代城邦、青铜与铁器时代",
+  "date": -1175,
+  "yearRange": [
+    -1200,
+    -1150
+  ],
+  "when": "公元前 1200–前 1150 年",
+  "indexPlace": "叙利亚 · 拉塔基亚省·米奈特贝达（乌加里特港）第 VI 号墓，出土地",
+  "place": "拉塔基亚省·米奈特贝达（乌加里特港）第 VI 号墓，出土地",
+  "group": [
+    "佩戴者未详"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "埃及彩陶式釉质材料（faïence），白釉、黄釉，嵌料有残留",
+  "short": "约 7.5 厘米高、6 厘米宽的浅色垂饰中央突起一张女性面孔，眉眼、穿孔耳部与浅黄色点饰有层次。垂饰背面平滑内凹。",
+  "background": "卢浮宫将登记号 AO 15731 的人面饰定为坠饰，来自乌加里特港米奈特贝达第 VI 号墓。釉面黄点提示画像本身的额饰及颈饰。",
+  "caveat": "现存实物支持女面浮雕、外廓和釉色。试戴的悬挂方式、绳材、挂在胸前的高度、底衣和穿戴者为演示推定。",
+  "sources": [
+    [
+      "卢浮宫 · 米奈特贝达女面垂饰 AO 15731",
+      "https://collections.louvre.fr/ark:/53355/cl010120040"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_classical",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在素色衣肩前试戴一块浅色矩形浮雕人面垂饰，保留黄点。"
+  }
+}

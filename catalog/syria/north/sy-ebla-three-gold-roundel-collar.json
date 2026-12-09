@@ -1,0 +1,51 @@
+{
+  "id": "sy-ebla-three-gold-roundel-collar",
+  "title": "埃卜拉王墓的三圆垂饰金项圈",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "西北部与阿勒颇",
+  "syriaPeriod": "古代城邦、青铜与铁器时代",
+  "date": -1750,
+  "yearRange": [
+    -1750,
+    -1750
+  ],
+  "when": "约公元前 1750 年",
+  "indexPlace": "叙利亚 · 伊德利卜省·埃卜拉（泰勒马尔迪赫）西王宫下「山羊之主墓」，出土地",
+  "place": "伊德利卜省·埃卜拉（泰勒马尔迪赫）西王宫下「山羊之主墓」，出土地",
+  "group": [
+    "王室"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "金；细丝及金粒装饰",
+  "short": "三块横向金牌各悬一枚圆垂饰，外侧金牌有圆弧端头。每枚圆饰以金粒排出六芒图案，饰边环列金粒。博物馆记载组合尺寸为 10.3 × 4.4 × 2.5 厘米。",
+  "background": "项圈出自埃卜拉西王宫下的王室墓葬，墓名来自墓中一件带山羊头像装饰的座椅。带伊梅亚名字的银杯是墓主身份的线索。金项圈现登记为阿勒颇国家博物馆 M 10783。",
+  "caveat": "三金牌和圆垂饰的位置参照图录。原固定构件、配套服装和具体佩戴者无法确定。试戴使用素色织物和简单系绳，细纹为近似演示。",
+  "sources": [
+    [
+      "叙利亚虚拟博物馆 · 阿勒颇国家博物馆藏金项圈 M 10783",
+      "https://virtual-museum-syria.org/aleppo/golden-necklace-treasure-of-ebla/"
+    ],
+    [
+      "大都会艺术博物馆学刊 · The Dilbat Hoard，图 32a",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/The_Dilbat_Hoard_The_Metropolitan_Museum_Journal_v_29_1994.pdf#page=17"
+    ],
+    [
+      "Ibrahim Ahmad · 叙利亚青铜时代金工，图 26",
+      "https://doi.org/10.13128/asiana-815"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_classical",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "成年男子胸口展示一组三块金牌、三个六芒金粒圆垂饰的金项圈。"
+  }
+}
