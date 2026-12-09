@@ -1,0 +1,47 @@
+{
+  "id": "om-samad-gold-double-row-beads",
+  "title": "萨马德沙恩女性墓出土的双排金珠饰",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "东部、苏尔与马西拉",
+  "omanPeriod": "史前、青铜时代与古代海贸",
+  "date": 50,
+  "yearRange": [
+    -300,
+    400
+  ],
+  "when": "约公元前 300 年至公元 400 年（馆藏断代）",
+  "indexPlace": "阿曼 · 北东部省 · 萨马德沙恩，出土地",
+  "place": "北东部省 · 萨马德沙恩，出土地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "金",
+  "short": "馆方将金珠排成内外两道弧线，内排为细密的小珠，外排为较大的球状珠，大小相间，珠面有规则的起伏。",
+  "background": "阿曼国家博物馆将金珠归入萨马德晚期铁器时代。金珠出自一座随葬品丰富的女性墓葬，馆方将伊朗列为可能的制作地。",
+  "caveat": "双排、串线及现有珠序按馆方展示组合演示。人物是匿名示意，具体佩戴位置、衬衣和发型是推定，墓葬所见无法说明日常穿戴习惯。",
+  "sources": [
+    [
+      "阿曼国家博物馆 · 考古发现金珠原图与藏品说明",
+      "https://www.nm.gov.om/en/collection/gift/archaeological-findings"
+    ],
+    [
+      "Paul Yule · 萨马德晚期铁器时代金珠研究",
+      "https://archiv.ub.uni-heidelberg.de/propylaeumdok/4931/1/Yule_Gold_beads_2020.pdf#page=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "在匿名人物的素色衬衣前演示细密内排与较大球珠外排，按馆方陈列保留两排比例。"
+  }
+}

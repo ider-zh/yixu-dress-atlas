@@ -1,0 +1,51 @@
+{
+  "id": "om-muscat-ahmad-diplomatic-coat-1840",
+  "title": "马斯喀特使节肖像的金边外套与蓝橙缠巾",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "马斯喀特、巴提奈与穆桑代姆",
+  "omanPeriod": "布赛义德早期与印度洋贸易",
+  "date": 1840,
+  "yearRange": [
+    1840,
+    1840
+  ],
+  "when": "1840 年",
+  "indexPlace": "阿曼 · 马斯喀特·人物出使地；肖像绘于纽约",
+  "place": "马斯喀特·人物出使地；肖像绘于纽约",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史油画肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史油画肖像",
+  "material": "图中所见金色衣缘、深色布面、浅色背心和彩条头巾",
+  "short": "深色外套前缘为双道金色细饰，肩部宽金纹格外醒目。内层浅背心露出扣列，蓝灰与赭橙条带高缠头部，束腰布也可辨浅绿和暖色条纹。",
+  "background": "爱德华·路德洛·穆尼于 1840 年在纽约为马斯喀特使节艾哈迈德·本·纳阿曼画像。图像记录了阿曼使节在海外场合展现的服饰，与马斯喀特的出使关系明确。",
+  "caveat": "图像证据来自当地肖像所呈现的礼服个案。画家的色彩处理、面料成分和外套后部未由图像确定。人物和构图重新演示。",
+  "sources": [
+    [
+      "皮博迪埃塞克斯博物馆 · 穆尼所绘使节彩色肖像",
+      "https://customprints.pem.org/detail/504858/mooney-portrait-of-ahmad-bin-naaman-1840"
+    ],
+    [
+      "塞勒姆皮博迪博物馆旧目录 · 图版与人物登记",
+      "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Marine_room_of_the_Peabody_Museum_of_Salem_%28IA_marineroomofpeab00robirich%29.pdf#page=217"
+    ],
+    [
+      "史密森学会国家肖像馆 · 作品著录",
+      "https://npg.si.edu/object/npg_NY850067"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "用匿名模特演示金绣肩缘、浅背心、条纹缠头和双色束腰，不重画历史人物的脸。"
+  }
+}

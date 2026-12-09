@@ -1,0 +1,43 @@
+{
+  "id": "om-nizwa-market-burqa-2006",
+  "title": "尼兹瓦市集女性的黑色硬面罩与蓝花袖",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "内陆绿洲与哈杰尔山区",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2006,
+  "yearRange": [
+    2006,
+    2006
+  ],
+  "when": "2006 年（刊载）",
+  "indexPlace": "阿曼 · 内地省 · 尼兹瓦市集（照片说明所载）",
+  "place": "内地省 · 尼兹瓦市集（照片说明所载）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "期刊刊载的市场照片"
+  ],
+  "evidence": true,
+  "evidenceType": "期刊刊载的市场照片",
+  "material": "黑色面罩、深色头披、浅色花袖；纤维未记录",
+  "short": "黑色面罩在鼻前成折角，面罩之外为垂到肩背的深色头披。前臂露出乳白袖，袖腕处有蓝花纹样。",
+  "background": "《Geografisk Orientering》2006 年第 6 期第 683 页图 5 的说明记录尼兹瓦牲畜市集上的女性。此图展示其中一位戴面罩的参与者。",
+  "caveat": "光线较暗且照片只显示侧面上身。眼部开口的精确形状、面罩背面和袍身下段据此无法判定。",
+  "sources": [
+    [
+      "《Geografisk Orientering》2006 年第 6 期，第 683 页图 5",
+      "https://geografforbundet.dk/media/2106/go62006.pdf#page=51"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "侧前方展现深头披、黑色有角面罩和浅色袖的蓝花腕饰。"
+  }
+}

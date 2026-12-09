@@ -1,0 +1,48 @@
+{
+  "id": "om-muscat-boys-button-front-1900",
+  "title": "马斯喀特男童的前扣上衣与筒帽",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "马斯喀特、巴提奈与穆桑代姆",
+  "omanPeriod": "苏丹国分立与地方社会",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1900
+  ],
+  "when": "1900 年书中照片",
+  "indexPlace": "阿曼 · 马斯喀特省 · 马斯喀特（图注）",
+  "place": "马斯喀特省 · 马斯喀特（图注）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "早期印本档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "早期印本档案照片",
+  "material": "浅色素织物、深色帽；纤维未记录",
+  "short": "孩子们穿浅色圆领长袖上衣，前胸有短排扣，搭浅色长裤；部分戴深色无檐筒帽。",
+  "background": "Samuel M. Zwemer 书中的合照把地点标为马斯喀特。图注说明孩子曾遭奴役、获救后住在当地。",
+  "caveat": "1900 年为美国国会图书馆所录出版年。原图为黑白，着色只表达明暗差别；所见衣着属于合照中的特定群体。",
+  "sources": [
+    [
+      "Samuel M. Zwemer《Arabia: the Cradle of Islam》· 面向第 400 页的照片",
+      "https://www.gutenberg.org/files/63928/63928-h/63928-h.htm#THE_RESCUED_SLAVE_BOYS_AT_MUSCAT"
+    ],
+    [
+      "美国国会图书馆 · 1900 年版书目",
+      "https://www.loc.gov/item/00005629/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "低圆领前扣上衣、素裤和深色无檐高帽。"
+  }
+}

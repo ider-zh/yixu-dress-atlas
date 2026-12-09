@@ -1,0 +1,47 @@
+{
+  "id": "om-ibri-emerald-married-woman",
+  "title": "伊卜里已婚女性的翠色衣与金链额饰",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "内陆绿洲与哈杰尔山区",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2009,
+  "yearRange": [
+    2009,
+    2009
+  ],
+  "when": "2009 年（展览图录刊载）",
+  "indexPlace": "阿曼 · 扎希拉省 · 伊卜里（Ibri，图录标注服装归属）",
+  "place": "扎希拉省 · 伊卜里（Ibri，图录标注服装归属）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "展览图录服饰照片"
+  ],
+  "evidence": true,
+  "evidenceType": "展览图录服饰照片",
+  "material": "亮面绿织物、黑色头巾、金银色饰件；纤维与金属成分未注",
+  "short": "有光泽的翠绿色衣身，在领缘和袖缘收细条银金色边。黑色头巾紧绕面缘与下巴，外覆多道细金色链，额前一圈悬小圆片。",
+  "background": "Gillian Vogelsang-Eastwood 撰写的《Omani Dress》刊载于 2009 年阿姆斯特丹 De Nieuwe Kerk 展览图录。照片说明将这套衣着标为伊卜里已婚女性的服装。",
+  "caveat": "照片未注明拍摄年月，断代使用刊载年。近景只再现头巾、额饰与上身所见细节，衣摆、首饰材质和使用场合未记录。",
+  "sources": [
+    [
+      "Gillian Vogelsang-Eastwood · 《Omani Dress》原照及说明",
+      "https://www.indianoceanhistory.org/assets/Site_18/files/Oman%20-%20A%20multicultural%20legacy%20%28IOWH%20lesson%20plan%20OR%29.pdf#page=24"
+    ],
+    [
+      "展览图录《Oman》书目",
+      "https://catalog.sqcc.org/cgi-bin/koha/opac-detail.pl?biblionumber=2127"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "翠绿色衣的金银色边、黑色裹巾和覆盖于头顶的网状细链，额缘下方垂小圆片。"
+  }
+}

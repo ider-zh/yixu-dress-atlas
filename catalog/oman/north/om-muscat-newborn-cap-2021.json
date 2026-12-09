@@ -1,0 +1,44 @@
+{
+  "id": "om-muscat-newborn-cap-2021",
+  "title": "马斯喀特新生儿的浅色软帽与襁褓",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "马斯喀特、巴提奈与穆桑代姆",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年 11 月",
+  "indexPlace": "阿曼 · 马斯喀特都会区·报道医院所在地区",
+  "place": "马斯喀特都会区·报道医院所在地区",
+  "group": [
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻纪实照片",
+  "material": "照片所见浅灰针织软帽和浅色裹布",
+  "short": "报道首页人物怀中的新生儿戴浅灰软帽，帽面可辨细小织纹。身体以在肩边收叠的淡奶白布包裹。",
+  "background": "《阿曼时报》报道马斯喀特都会区两家医院于 2021 年国庆日迎来的四名新生儿，配图给出一个当代婴儿穿着个案。",
+  "caveat": "照片为报道首页的一名婴儿，页面无单独拍摄地点图注，按马斯喀特都会区索引。复原使用匿名人物与另设场景，布料成分及背面收法未详。",
+  "sources": [
+    [
+      "《阿曼时报》 · 2021 年国庆日新生儿照片",
+      "https://cdn-3.timesofoman.com/article/109686-four-national-day-babies-add-to-the-joy-of-celebrations-at-nmc"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "显示浅灰软帽与奶白色衣层，另作照护者和场景。"
+  }
+}

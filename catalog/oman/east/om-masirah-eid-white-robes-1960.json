@@ -1,0 +1,47 @@
+{
+  "id": "om-masirah-eid-white-robes-1960",
+  "title": "马西拉岛开斋节男子的白长袍与赭色头布",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "东部、苏尔与马西拉",
+  "omanPeriod": "马斯喀特与阿曼时期",
+  "date": 1959,
+  "yearRange": [
+    1959,
+    1960
+  ],
+  "when": "1959–1960 年（档案摄期）",
+  "indexPlace": "阿曼 · 南东部省 · 马西拉岛，档案摄地",
+  "place": "南东部省 · 马西拉岛，档案摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案彩照"
+  ],
+  "evidence": true,
+  "evidenceType": "档案彩照",
+  "material": "浅色袍料和赭褐头布，纤维未详",
+  "short": "画面右半、持鼓者穿近白色长袖宽身长袍，头布为赭褐色，贴头裹缠并在颈后收住。",
+  "background": "戴夫·怀特（Dave White）在马西拉岛拍下开斋节活动。当地男子在节日聚集，影像留下长袍和缠头布的一个组合实例。",
+  "caveat": "原照远摄有遮挡，衣摆及鞋履作必要补足。复原省去乐器与随身物，另拟人物和站姿。",
+  "sources": [
+    [
+      "《International Journal of Conservation Science》· 马西拉档案照片，图 8",
+      "https://ijcs.ro/public/IJCS-25-si_15_Nadolny.pdf#page=8"
+    ],
+    [
+      "RAF Masirah 影像档案 · 照片目录",
+      "https://raf-masirah.weebly.com/archive-photo-galleries.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_interior",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "白色宽袍配赭褐色贴头缠巾，着重呈现岛上开斋节档案照的衣着层次。"
+  }
+}

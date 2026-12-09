@@ -3058,3 +3058,36 @@ test("Cuba combines region, period and age with a reviewed detail link", () => {
   assert.equal(result.node("#cuba-region-filter").hidden, true);
   assert.equal(result.writtenUrl().searchParams.has("cubaRegion"), false);
 });
+
+test("Oman retains seven historical periods before records are loaded", () => {
+  const atlas = load("?view=time&country=阿曼",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "阿曼"))');
+  assert.equal(atlas.node("#heading").textContent, "阿曼服饰时间线");
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+  assert.equal(atlas.node("#oman-region-filter").hidden, true);
+});
+
+test("Oman combines region, period and age with a reviewed detail link", () => {
+  const atlas = load("?view=time&country=阿曼");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.omanRegion)).size, 4);
+  assert(atlas.node("#period-rail").children.slice(1).every(stage => !stage.disabled));
+  assert(records.every(item => item.imageReview?.status === "verified"));
+
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const params = new URLSearchParams({ view: "time", country: "阿曼",
+    omanRegion: "马斯喀特、巴提奈与穆桑代姆", period: "1970 年以来的阿曼", who: "儿童" });
+  const result = load("?" + params + "#om-muscat-newborn-cap-2021");
+  assert.equal(result.node("#detail").open, true);
+  assert.equal(result.node("#oman-region").value, "马斯喀特、巴提奈与穆桑代姆");
+  const filtered = result.evaluate("getItems()");
+  assert(filtered.some(item => item.id === "om-muscat-newborn-cap-2021"));
+  assert(filtered.every(item => item.omanRegion === "马斯喀特、巴提奈与穆桑代姆"
+    && item.omanPeriod === "1970 年以来的阿曼" && item.group.includes("儿童")));
+  result.evaluate('setCountry("古巴")');
+  assert.equal(result.node("#oman-region-filter").hidden, true);
+  assert.equal(result.writtenUrl().searchParams.has("omanRegion"), false);
+});

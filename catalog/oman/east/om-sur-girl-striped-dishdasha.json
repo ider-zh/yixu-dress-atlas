@@ -1,0 +1,48 @@
+{
+  "id": "om-sur-girl-striped-dishdasha",
+  "title": "苏尔女孩的彩条长衣与粉绿边披巾",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "东部、苏尔与马西拉",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2020,
+  "yearRange": [
+    2020,
+    2020
+  ],
+  "when": "2020 年 3 月（刊行）",
+  "indexPlace": "阿曼 · 南东部省 · 苏尔，报道所记服装",
+  "place": "南东部省 · 苏尔，报道所记服装",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "官方杂志彩照"
+  ],
+  "evidence": true,
+  "evidenceType": "官方杂志彩照",
+  "material": "彩条织物、饰边，纤维未详",
+  "short": "女童外衣呈暖红底细竖条，浅亮领饰与深色袖口形成对比，披巾上可见粉色、绿色和深色相间的边带，额前另饰小金色垂件。",
+  "background": "皇家警察儿童杂志报道苏尔长袍可用于儿童生日、婚礼、开斋节等聚会。本图取女童照片，展示彩条与披巾组合。",
+  "caveat": "照片下缘被裁切，鞋履、裤脚及精确衣长为补足。报道未单独标出此件针法或照片所摄活动，复原省去原照背景和其他摆设。",
+  "sources": [
+    [
+      "阿曼皇家警察 · 儿童刊物第 55 期《Suri Dishdasha》",
+      "https://www.rop.gov.om/pdfs/kidsmagazine/kidsmagazine_55en.pdf#page=3"
+    ],
+    [
+      "阿曼教育部 · 儿童刊物第 55 期日期著录",
+      "https://home.moe.gov.om/ar/library/32"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_interior",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保留红和彩细竖条、亮领饰以及披巾粉绿边带，重新演示一名女童的完整衣着。"
+  }
+}

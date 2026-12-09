@@ -1,0 +1,43 @@
+{
+  "id": "om-nizwa-embroidered-trouser-cuffs-2010",
+  "title": "尼兹瓦的金属线刺绣女裤裤口",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "内陆绿洲与哈杰尔山区",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2010,
+  "yearRange": [
+    2010,
+    2010
+  ],
+  "when": "2010 年",
+  "indexPlace": "阿曼 · 内地省 · 尼兹瓦（制作地）",
+  "place": "内地省 · 尼兹瓦（制作地）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰实物",
+  "material": "棉布、金属线、拉链",
+  "short": "收窄的裤口密绣连排菱格，以银金色线为主并嵌浅蓝色线；侧边饰有红、绿、黑的编带。",
+  "background": "馆藏两件裤口样品于 2010 年在尼兹瓦制作，绣片采用印花棉布作底，可装到宽松的 sirwal 裤脚，侧边有拉链。",
+  "caveat": "馆藏只保存裤口样品；复原取左侧样品的纹样，裤身的颜色和上衣边缘为展示选择。",
+  "sources": [
+    [
+      "大英博物馆 · 藏品 2011-6003-52-a-b",
+      "https://www.britishmuseum.org/collection/object/W_2011-6003-52-a-b"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以踝部近景呈现收窄裤口的浅蓝菱心及银金密绣，以及窄幅红绿缀边。"
+  }
+}

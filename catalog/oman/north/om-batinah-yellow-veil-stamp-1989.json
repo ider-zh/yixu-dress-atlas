@@ -1,0 +1,47 @@
+{
+  "id": "om-batinah-yellow-veil-stamp-1989",
+  "title": "巴提奈女装的黄色流苏长披巾",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "马斯喀特、巴提奈与穆桑代姆",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 1989,
+  "yearRange": [
+    1989,
+    1989
+  ],
+  "when": "1989 年邮票",
+  "indexPlace": "阿曼 · 巴提奈地区（邮票题名）",
+  "place": "巴提奈地区（邮票题名）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史邮票图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史邮票图像",
+  "material": "织物、彩色穗饰；纤维未注明",
+  "short": "暖黄长披巾从头和双肩垂至近膝，巾缘有多色短穗，红色长衣前中见窄条纹，下方露出收踝的淡蓝花裤。",
+  "background": "1989 年阿曼服饰系列 50 比萨邮票题名为 Batinah Region，呈现长披巾、内衣与裤脚三层色彩。",
+  "caveat": "日期是邮票发行年，原图为绘制形象。票面无法确定材料、精确剪裁和服装用途。",
+  "sources": [
+    [
+      "Stamp Digest · 50 比萨邮票图像",
+      "https://stampdigest.in/2018/09/02/costumes-of-sultanate-of-oman-1989/oman-costumes3/"
+    ],
+    [
+      "ArabPostalStamps · 巴提奈服饰邮票目录",
+      "https://oman.arabpostalstamps.com/timbre_detail.php?id=256"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "黄披巾的彩穗边、红衣窄竖饰与露出的蓝花窄裤脚。"
+  }
+}

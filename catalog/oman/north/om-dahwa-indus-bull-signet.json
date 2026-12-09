@@ -1,0 +1,51 @@
+{
+  "id": "om-dahwa-indus-bull-signet",
+  "title": "达赫瓦出土的银质公牛纹印戒",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "马斯喀特、巴提奈与穆桑代姆",
+  "omanPeriod": "史前、青铜时代与古代海贸",
+  "date": -2250,
+  "yearRange": [
+    -2500,
+    -2000
+  ],
+  "when": "约公元前 2500–2000 年（乌姆安纳尔时期墓葬断代）",
+  "indexPlace": "阿曼 · 北巴提奈省 · 萨哈姆附近达赫瓦 DH7-001，出土地",
+  "place": "北巴提奈省 · 萨哈姆附近达赫瓦 DH7-001，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "银",
+  "short": "窄圆箍的顶端有一枚扁平的小方形印面。印面照片显示一头面朝右的牛，上方可辨数个印记。",
+  "background": "出自达赫瓦乌姆安纳尔时期的墓葬。考古团队将方形印面上的牛与文字形记号同印度河文明的印章比较，银的同位素分析则指向安纳托利亚一带。",
+  "caveat": "手模、佩戴指位和袖口为演示推定。复原图仅供观察戴在手上的戒圈和印面比例，印记细部应以考古照片核对。",
+  "sources": [
+    [
+      "阿曼遗产与旅游部 · 印面显微照片及发掘说明",
+      "https://mht.gov.om/en/media-center/news/5000-year-old-silver-jewelry-from-a-tomb-in-dahwa-al-batinah/"
+    ],
+    [
+      "天普大学 · 达赫瓦银戒原图及发掘报道",
+      "https://now.temple.edu/news/2023-02-07/temple-professor-discovers-5000-year-old-silver-jewelry-oman"
+    ],
+    [
+      "欧洲南亚考古与艺术协会会议 · 达赫瓦墓 DH7-001 断代",
+      "https://eventum.upf.edu/_files/_event/_73388/_editorFiles/file/25th-EASAA-Book-of-Abstracts.pdf#page=93"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "近距离演示窄圆银箍、小方印面和素色袖口，只保留印面上的简化牛纹和记号。"
+  }
+}

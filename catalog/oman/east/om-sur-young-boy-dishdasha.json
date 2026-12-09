@@ -1,0 +1,48 @@
+{
+  "id": "om-sur-young-boy-dishdasha",
+  "title": "苏尔男孩的奶白长袍与深纹库玛帽",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "东部、苏尔与马西拉",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2020,
+  "yearRange": [
+    2020,
+    2020
+  ],
+  "when": "2020 年 3 月（刊行）",
+  "indexPlace": "阿曼 · 南东部省 · 苏尔，报道所记服装",
+  "place": "南东部省 · 苏尔，报道所记服装",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "官方杂志彩照"
+  ],
+  "evidence": true,
+  "evidenceType": "官方杂志彩照",
+  "material": "淡色织物与绣线，纤维未详",
+  "short": "幼童穿奶白长袍，领前集中有竖向绳绣，窄袖口有细装饰，配平顶筒形库玛（kumma）布帽，帽面黑白密纹。",
+  "background": "阿曼皇家警察儿童杂志的工艺专栏记录苏尔长袍的男、女童及成人穿着，列出不同针法和节日穿着场合。原照是专题中的男童样例。",
+  "caveat": "报道未给照片中长袍逐件标出针法，具体年龄、摄日与鞋履不详。用站姿表现取自坐照的版型和配饰。",
+  "sources": [
+    [
+      "阿曼皇家警察 · 儿童刊物第 55 期《Suri Dishdasha》",
+      "https://www.rop.gov.om/pdfs/kidsmagazine/kidsmagazine_55en.pdf#page=3"
+    ],
+    [
+      "阿曼教育部 · 儿童刊物第 55 期日期著录",
+      "https://home.moe.gov.om/ar/library/32"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_interior",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "用奶白长袍、领前淡金细窄绳绣和黑白密纹的平顶筒帽对应苏尔的童装照片。"
+  }
+}

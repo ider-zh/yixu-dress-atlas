@@ -1,0 +1,47 @@
+{
+  "id": "om-muscat-blue-ensemble-stamp-1989",
+  "title": "马斯喀特女装的蓝色披巾与圆坠",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "马斯喀特、巴提奈与穆桑代姆",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 1989,
+  "yearRange": [
+    1989,
+    1989
+  ],
+  "when": "1989 年邮票",
+  "indexPlace": "阿曼 · 马斯喀特地区（邮票题名）",
+  "place": "马斯喀特地区（邮票题名）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史邮票图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史邮票图像",
+  "material": "织物、圆形坠饰；材料未注明",
+  "short": "一身同色系蓝衣包括长上衣、脚踝处露出的窄裤腿和长披巾。胸前可见深色圆坠，长衣印有浅蓝纹样。",
+  "background": "1989 年阿曼服饰系列采用不同面值表现各地女装，150 比萨票面印有 Muscat Region。",
+  "caveat": "日期是邮票发行年，票图为绘制形象。坠饰材质、纤维及使用场合均未注明。",
+  "sources": [
+    [
+      "Stamp Digest · 150 比萨邮票图像",
+      "https://stampdigest.in/2018/09/02/costumes-of-sultanate-of-oman-1989/oman-costumes2/"
+    ],
+    [
+      "ArabPostalStamps · 马斯喀特服饰邮票目录",
+      "https://oman.arabpostalstamps.com/timbre_detail.php?id=259"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_south",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "湖蓝纹样长衣、青蓝披巾、窄脚口与居中的圆形坠饰。"
+  }
+}

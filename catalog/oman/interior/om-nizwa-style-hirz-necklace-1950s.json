@@ -1,0 +1,43 @@
+{
+  "id": "om-nizwa-style-hirz-necklace-1950s",
+  "title": "尼兹瓦一带的盒形护符银项链",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "内陆绿洲与哈杰尔山区",
+  "omanPeriod": "马斯喀特与阿曼时期",
+  "date": 1954,
+  "yearRange": [
+    1950,
+    1959
+  ],
+  "when": "1950 年代",
+  "indexPlace": "阿曼 · 内地省 · 尼兹瓦（馆方列为可能的制作地）",
+  "place": "内地省 · 尼兹瓦（馆方列为可能的制作地）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆首饰实物",
+  "material": "银、金箔",
+  "short": "多股银链悬挂宽约十厘米的长方形银盒，盒面金色叶形纹夹在两侧卷草之间，盒底垂挂多股细链与小坠。",
+  "background": "大英博物馆将这件 hirz 护符盒项链断为二十世纪中期，并给出阿曼北部、可能是尼兹瓦的制作归属。",
+  "caveat": "按馆藏外观演示佩挂方式。模特年龄、配衣颜色及护符盒是否贴身属于复原选择。",
+  "sources": [
+    [
+      "大英博物馆 · 藏品 2009-6023-232",
+      "https://www.britishmuseum.org/collection/object/W_2009-6023-232"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "长方银盒中央压浅金叶形纹，盒底成列垂链，粗细不同的银链搭在素袍前胸。"
+  }
+}

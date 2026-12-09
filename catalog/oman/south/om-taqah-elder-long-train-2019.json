@@ -1,0 +1,44 @@
+{
+  "id": "om-taqah-elder-long-train-2019",
+  "title": "塔卡年长女性的红花肩巾、条纹衣与面纱",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "佐法尔与南部沿海",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年 3 月（田野调查）",
+  "indexPlace": "阿曼 · 佐法尔 · 塔卡，田野调查地点",
+  "place": "佐法尔 · 塔卡，田野调查地点",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "实地调查照片"
+  ],
+  "evidence": true,
+  "evidenceType": "实地调查照片",
+  "material": "酒红印花披巾、条纹布衣和不透明面纱，纤维未详",
+  "short": "宽酒红包花肩巾从头顶裹到胸前，露出下方橙红、赭黄相间的竖纹衣。深色不透明面纱遮至眼下。",
+  "background": "2019 年阿曼国家博物馆与大英博物馆等机构的调查记录塔卡年过八旬的银匠图富勒（Tuful bint Ramadan Awadh Bimkhalef）。报告特别注明，这一张公开合影使用面纱是她本人为拍摄所作的选择。",
+  "caveat": "按具体拍摄装束呈现。这一身不能代表她在工作室日常总戴面纱，也不能据此给整个地区的年长女性设定着装惯例。拖裾走向与坐姿另拟。",
+  "sources": [
+    [
+      "英阿学会 2019 年刊 · Fahmida Suleman，佐法尔女性银匠，页 58",
+      "https://www.ao-soc.org/uploads/downloads/AOS-Review-2019-LR.pdf#page=58"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名高龄女性以红花肩巾、橙赭条纹长衣和纯深色面纱呈现塔卡田野照中的布料层次。"
+  }
+}

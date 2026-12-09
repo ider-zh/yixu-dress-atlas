@@ -1,0 +1,44 @@
+{
+  "id": "om-taqah-girl-silver-festival-2019",
+  "title": "塔卡女孩示穿的节庆银套饰",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "佐法尔与南部沿海",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年 3 月（田野调查）",
+  "indexPlace": "阿曼 · 佐法尔 · 塔卡，田野调查地点",
+  "place": "佐法尔 · 塔卡，田野调查地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "实地调查照片"
+  ],
+  "evidence": true,
+  "evidenceType": "实地调查照片",
+  "material": "黑织物、银牌饰、珊瑚色间珠与金色额饰",
+  "short": "黑衣靠下摆的一圈细对比边分出轮廓。银饰由多条项链、牌坠、耳侧垂饰和踝饰叠成，宽银片之间穿插珊瑚色珠。",
+  "background": "在 2019 年的塔卡调查中，银匠图富勒请孙女穿戴自己保存的节庆首饰，给调查团队展示各件如何佩在头、颈、手和脚踝。",
+  "caveat": "照片是由孩子演示节庆佩法的记录，首饰也可用于成年女性。照片无法确认示范者年龄和单件的制造年月。姿态、面貌另拟，耳侧饰片、若干链节和手足小件作了简化。",
+  "sources": [
+    [
+      "英阿学会 2019 年刊 · 塔卡女孩穿戴银饰图及说明，页 59",
+      "https://www.ao-soc.org/uploads/downloads/AOS-Review-2019-LR.pdf#page=59"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "按田野照保留黑色裙身、头带、银牌项圈、珊瑚色间珠和踝饰，用新的站姿展示整套配饰。"
+  }
+}

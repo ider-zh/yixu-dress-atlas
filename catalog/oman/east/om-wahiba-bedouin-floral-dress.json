@@ -1,0 +1,43 @@
+{
+  "id": "om-wahiba-bedouin-floral-dress",
+  "title": "瓦希巴沙地女子的赭黄花衣与桃色披巾",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "东部、苏尔与马西拉",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 2018,
+  "yearRange": [
+    2018,
+    2018
+  ],
+  "when": "至迟 2018 年（讲义发布，照片摄年未详）",
+  "indexPlace": "阿曼 · 东部地区 · 瓦希巴沙地，资料所记社群",
+  "place": "东部地区 · 瓦希巴沙地，资料所记社群",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地理教学资料所收照片"
+  ],
+  "evidence": true,
+  "evidenceType": "地理教学资料所收照片",
+  "material": "橙赭花纹衣料、桃色布巾及黑色面饰，纤维未详",
+  "short": "原照左侧人物穿橙黄近赭的红花长衣，红金密纹在露出的袖端形成对比，桃色宽巾披至胸臂，深边随巾缘下垂，眼周露于黑面饰外。",
+  "background": "英国皇家地理学会瓦希巴贝都因专题收录了约瑟夫·卡尔（Joseph Carr）拍摄的两名女性。画面右侧人物另穿钴蓝色装束，照片记录同场并见的两种穿搭。",
+  "caveat": "2018 年为教学资料所见日期。花枝位置、边饰细纹和鞋履由复原适度简化，动作、背景与人物重新安排。",
+  "sources": [
+    [
+      "英国皇家地理学会《Life in Sharqiya》· Joseph Carr，瓦希巴照片",
+      "https://www.rgs.org/media/gqseytxy/lesson4resources.pdf#page=17"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_interior",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以橙赭红花长衣、桃色披巾、黑面饰和红金袖端演示档案照左侧的着装。"
+  }
+}

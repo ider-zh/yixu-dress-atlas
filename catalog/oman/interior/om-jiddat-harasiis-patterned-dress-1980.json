@@ -1,0 +1,47 @@
+{
+  "id": "om-jiddat-harasiis-patterned-dress-1980",
+  "title": "杰达高原哈拉西女性的棕底纹样长衣",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "内陆绿洲与哈杰尔山区",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 1980,
+  "yearRange": [
+    1980,
+    1980
+  ],
+  "when": "1980 年",
+  "indexPlace": "阿曼 · 中部省 · 杰达哈拉西高原（Jiddat al-Harasiis，档案摄地）",
+  "place": "中部省 · 杰达哈拉西高原（Jiddat al-Harasiis，档案摄地）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野档案着装"
+  ],
+  "evidence": true,
+  "evidenceType": "田野档案着装",
+  "material": "深色印花织物与头巾；纤维未记录",
+  "short": "照片中央人物穿棕底曳地长衣，衣身布满面积较大的赭色弧形纹；覆发的深色头巾有密集小浅纹，脸部盖着留出眼部的带脊面罩。",
+  "background": "Dawn Chatty 田野档案的 1980 年杰达照片里，三人同框且各有不同织物组合。此条依据中央成年人的穿法。",
+  "caveat": "照片支持纹样的颜色和相对大小。衣服纤维、刺绣或印花工艺、具体场合均未记录。",
+  "sources": [
+    [
+      "Dawn Chatty · 杰达 1980 年档案照片 010",
+      "https://www.nomadsinoman.com/photo-gallery/slideshows/adaptation-i/SLIDE_010_1980_JIDDA_DC_0002.jpg"
+    ],
+    [
+      "Nomads in Oman · Adaptation I 影像档案",
+      "https://www.nomadsinoman.com/photo-gallery/slideshows/adaptation-i.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "棕底大赭纹长衣、细浅纹深头巾和带棕色中脊的面罩。"
+  }
+}

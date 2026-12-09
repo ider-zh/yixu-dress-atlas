@@ -1,0 +1,47 @@
+{
+  "id": "om-sahma-harasiis-children-indigo-1989",
+  "title": "萨赫马哈拉西儿童的蓝衣与白色围巾",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "内陆绿洲与哈杰尔山区",
+  "omanPeriod": "1970 年以来的阿曼",
+  "date": 1989,
+  "yearRange": [
+    1989,
+    1989
+  ],
+  "when": "1989 年",
+  "indexPlace": "阿曼 · 中部省 · 萨赫马（Sahma，档案摄地）",
+  "place": "中部省 · 萨赫马（Sahma，档案摄地）",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野档案着装"
+  ],
+  "evidence": true,
+  "evidenceType": "田野档案着装",
+  "material": "蓝色素织物、白色围巾；纤维未记录",
+  "short": "档案照片左侧儿童穿蓝色宽袖衣，白色围巾松松围颈，两端留在胸前。衣袖前臂处折起数道横褶。",
+  "background": "Dawn Chatty 1989 年拍摄的萨赫马档案照片中，两名儿童穿蓝衣在牧群空地活动。此条依据左侧系白围巾的儿童。",
+  "caveat": "原照坐姿且被动物遮挡衣服下部。演示保留白围巾和蓝色宽袖，照片未见处的长度与裁剪为推定。",
+  "sources": [
+    [
+      "Dawn Chatty · 萨赫马 1989 年档案照片 039",
+      "https://www.nomadsinoman.com/photo-gallery/slideshows/adaptation-i/SLIDE_039_1989_SAHMA_DC_0006.jpg"
+    ],
+    [
+      "Nomads in Oman · Adaptation I 影像档案",
+      "https://www.nomadsinoman.com/photo-gallery/slideshows/adaptation-i.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "om_north",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "儿童穿蓝色宽袖衣，白色软围巾系在颈下，留两个短端。"
+  }
+}

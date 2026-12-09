@@ -1,0 +1,43 @@
+{
+  "id": "om-ras-al-hamra-chlorite-shell-necklace",
+  "title": "拉斯哈姆拉出土的绿泥石与贝壳项链",
+  "country": "阿曼",
+  "region": "亚洲",
+  "omanRegion": "马斯喀特、巴提奈与穆桑代姆",
+  "omanPeriod": "史前、青铜时代与古代海贸",
+  "date": -4000,
+  "yearRange": [
+    -4000,
+    -4000
+  ],
+  "when": "约公元前 4000 年（馆藏断代）",
+  "indexPlace": "阿曼 · 马斯喀特省 · 古尔姆拉斯哈姆拉遗址，出土地",
+  "place": "马斯喀特省 · 古尔姆拉斯哈姆拉遗址，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "绿泥石与贝壳",
+  "short": "深色环珠与短管珠间穿浅色隔珠，两端各有一枚长管形珠。中央的浅色垂饰表面有圈点纹，两侧各有一枚小浅色垂饰。",
+  "background": "阿曼国家博物馆藏品 2012,887，馆方记录总长 19 厘米、重 25 克。这件饰物为阿曼湾海岸新石器晚期的人身装饰保留了实物证据。",
+  "caveat": "珠序以馆藏现状为依据。绳线、佩戴高度、人物性别和素色衬衣为演示推定；现有资料未说明持有者及原来的穿搭。",
+  "sources": [
+    [
+      "阿曼国家博物馆与 Museum With No Frontiers · 藏品 2012,887 原图及说明",
+      "https://islamicart.museumwnf.org/database_item.php?id=object%3BEPM%3Bon%3BMus21%3B6%3Ben"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "素色底衣前演示深色绿泥石短珠、浅隔珠、两端长管和浅色圈点纹贝壳垂饰。"
+  }
+}
