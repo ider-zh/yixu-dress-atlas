@@ -1,0 +1,45 @@
+{
+  "id": "lb-beqaa-villager-shirwal-short-abaya-1800s",
+  "title": "贝卡谷地村民的束踝宽裤与斜叠腰布",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "贝卡谷地与东部山麓",
+  "lebanonPeriod": "奥斯曼时期",
+  "date": 1850,
+  "yearRange": [
+    1801,
+    1900
+  ],
+  "when": "19 世纪服饰（当代回顾图）",
+  "indexPlace": "黎巴嫩 · 贝卡谷地，藏品图注所指服饰归属地",
+  "place": "贝卡谷地，藏品图注所指服饰归属地",
+  "group": [
+    "男性",
+    "成人",
+    "乡村"
+  ],
+  "era": "近现代",
+  "tags": [
+    "回顾性服饰线描"
+  ],
+  "evidence": true,
+  "evidenceType": "回顾性服饰线描",
+  "material": "目录据原型指出棉和丝；图中每件衣料的成分未单列",
+  "short": "浅色宽腿裤在踝部收拢；外衣边缘有窄饰线，一块交叉纹腰布横斜铺在髋部，肩外覆片下垂。浅色头布之上另叠小帽形束头件。",
+  "background": "无疆界博物馆（Museum With No Frontiers）将该图编为黎巴嫩贝卡谷地 19 世纪村民服饰，原图属 Papou Lahoud Couture。目录描述随季节调整的 shirwal 宽裤，以及衬衣或马甲、短刺绣外衣和头布的叠穿。",
+  "caveat": "依据为当代回顾图。形制以图中腰布与宽裤的轮廓为限；冬夏原色、裤裆与腰布的系法、鞋形与布质为演示推定。",
+  "sources": [
+    [
+      "无疆界博物馆 · 贝卡谷地传统村民服饰图，馆目 LB 117",
+      "https://sharinghistory.museumwnf.org/database_item.php?id=object%3BAWE%3Blb%3B100%3Ben"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用独立真人显示收踝宽裤、髋部斜垂条纹腰布、浅肩布与小帽叠头布，以低彩度衣料呈现。"
+  }
+}
