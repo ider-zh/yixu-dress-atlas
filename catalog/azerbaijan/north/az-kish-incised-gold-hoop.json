@@ -1,0 +1,45 @@
+{
+  "id": "az-kish-incised-gold-hoop",
+  "title": "基什土葬墓出土的斜刻纹小金耳环",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "舍基、库巴与北部山地",
+  "azerbaijanPeriod": "伊斯兰早期与希尔万诸王朝",
+  "date": 950,
+  "yearRange": [
+    801,
+    1100
+  ],
+  "when": "公元 9–11 世纪",
+  "indexPlace": "阿塞拜疆 · 舍基·基什（Kiş，土葬墓出土地）",
+  "place": "舍基·基什（Kiş，土葬墓出土地）",
+  "group": [
+    "性别未详",
+    "年龄未详",
+    "耳饰"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬出土单件耳环"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬出土单件耳环",
+  "material": "金银铜等合金，铸后锻修、磨削与刻纹",
+  "short": "小金环直径约 1.5 厘米，环口有小缺隙，较宽的环身表面可见斜线装饰，无悬坠。",
+  "background": "阿塞拜疆国家历史博物馆藏 XF 273，由考古学家瓦·卡里莫夫于 2009 年在基什村土葬墓发现。图录列此件重约 3.4 克，并化验金约占 65%。",
+  "caveat": "仅存一件。试穿呈单侧佩戴及合适尺度，佩戴配对习惯、衣物与穿着者身份均未由本件证明。",
+  "sources": [
+    [
+      "阿塞拜疆国家历史博物馆 · 《阿塞拜疆考古金银器》 · 图录第 58 号 XF 273（第 49 页上方）",
+      "https://azhistorymuseum.gov.az/uploads/books/files/2022/04/azhistorymuseum.gov.az_854_Azrbaycanin_arxeoloji_qizil_v_gumus_s.pdf#page=49"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_archive",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立模特单耳戴约 1.5 厘米小金环，保留原件上端小开口和环身斜刻纹，不添吊坠。"
+  }
+}

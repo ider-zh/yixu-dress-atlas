@@ -1,0 +1,45 @@
+{
+  "id": "az-ganja-armenian-forehead-band-belled-cuffs",
+  "title": "占贾亚美尼亚女子的珠额带与阔袖口",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "占贾、卡拉巴赫与西部",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1889,
+  "yearRange": [
+    1880,
+    1899
+  ],
+  "when": "19 世纪末",
+  "indexPlace": "阿塞拜疆 · 占贾（又称甘扎克，档案标注城市）",
+  "place": "占贾（又称甘扎克，档案标注城市）",
+  "group": [
+    "女性",
+    "成人",
+    "亚美尼亚社群"
+  ],
+  "era": "近现代",
+  "tags": [
+    "旧肖像照片"
+  ],
+  "evidence": true,
+  "evidenceType": "旧肖像照片",
+  "material": "暗色披巾与长衣，纤维和实际配色未见著录",
+  "short": "右侧坐者的覆头披巾经肩颈折叠，窄额带露一排浅珠；袖端向外张开并有浅饰边，腰部束宽带，下接深色长裙。",
+  "background": "Mer Patmutyuny 照片档案编号 0103 将两位女子标为 19 世纪末占贾的亚美尼亚人。条目依据画面右侧人物，展示城市中不同社群的服饰。",
+  "caveat": "照片为单色，深浅关系比色相更可靠，鞋履与袖里纤维也未见于原照。试穿采用另择模特和站姿，省去念珠等手持物。",
+  "sources": [
+    [
+      "Mer Patmutyuny 照片档案 · 0103 占贾亚美尼亚妇女",
+      "https://merpatmutyuny.am/en/item/103/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_archive",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成熟年龄女模展示覆头巾、珠额带、宽腰束、外张饰边袖与落地长裙。"
+  }
+}

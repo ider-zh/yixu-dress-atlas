@@ -1,0 +1,44 @@
+{
+  "id": "az-karabakh-burgundy-floral-arkhalig-skirt",
+  "title": "卡拉巴赫的酒红绒面散花短袄与裙",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "占贾、卡拉巴赫与西部",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1889,
+  "yearRange": [
+    1880,
+    1899
+  ],
+  "when": "19 世纪末",
+  "indexPlace": "阿塞拜疆 · 卡拉巴赫（馆藏图集归组）",
+  "place": "卡拉巴赫（馆藏图集归组）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "两件馆藏服装实物"
+  ],
+  "evidence": true,
+  "evidenceType": "两件馆藏服装实物",
+  "material": "丝绒、丝绸、印花棉布（图录）",
+  "short": "深酒红短袄开阔袖口露出浅里，下缘有紧密的花枝带。配套绒裙收褶，裙身散布红花，靠底边的涡卷花带连成一圈。",
+  "background": "阿塞拜疆国家历史博物馆卡拉巴赫图录第 112 页，民族志藏品 EF 9776、9777 同页展示，分别标为 arxalıq 与 tuman。",
+  "caveat": "两件并陈可对照色彩与纹样，身体上的接合位置由试穿示意。领前浅布、头部与鞋履需分别看作展示处理，花簇具体位置有适度简化。",
+  "sources": [
+    [
+      "阿塞拜疆国家历史博物馆 · 卡拉巴赫藏品图录，EF 9776、9777",
+      "https://www.azhistorymuseum.gov.az/uploads/books/files/2026/10/azhistorymuseum.gov.az_518_Qarabag_inc_sayt_web.pdf#page=112"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_archive",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "新模特完整展现短袄的浅里大袖、酒红绒面、成组散花和裙脚边纹。"
+  }
+}

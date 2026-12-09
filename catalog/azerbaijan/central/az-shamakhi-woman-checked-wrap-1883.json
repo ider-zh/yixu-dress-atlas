@@ -1,0 +1,49 @@
+{
+  "id": "az-shamakhi-woman-checked-wrap-1883",
+  "title": "沙马基年轻女子的方格披幅与竖纹长裙",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "希尔万与库拉河中游",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1883,
+  "yearRange": [
+    1883,
+    1883
+  ],
+  "when": "1883 年",
+  "indexPlace": "阿塞拜疆 · 沙马基（原照人物归属）",
+  "place": "沙马基（原照人物归属）",
+  "group": [
+    "女性",
+    "成人",
+    "青年女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志档案照片",
+  "material": "原图为单色，方格与竖纹可见，纤维未详",
+  "short": "大幅方格布从头顶覆下并绕于胸肩，向一侧下垂成斜边。披布以下露出及踝的窄竖纹褶裙。",
+  "background": "照片公开副本的题录为「来自沙马基的年轻阿塞拜疆女子」，日期为 1883 年，源自彼得大帝人类学与民族学博物馆的高加索女性历史摄影展。",
+  "caveat": "人物的具体年龄、婚姻身份、配色与披幅接缝无确切记录。复原以灰紫与米白示意黑白照片的反差，保留面部外露。",
+  "sources": [
+    [
+      "维基共享资源 · 1883 年沙马基年轻女子与原博物馆出处",
+      "https://commons.wikimedia.org/wiki/File:Azerbaijani_from_Shemakha.jpg"
+    ],
+    [
+      "阿塞拜疆服饰史 · 沙马基服饰图录",
+      "https://azerhistory.com/?p=28132"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以独立成年站姿展示整幅格纹外披、斜垂边及露出的及踝竖纹褶裙。"
+  }
+}

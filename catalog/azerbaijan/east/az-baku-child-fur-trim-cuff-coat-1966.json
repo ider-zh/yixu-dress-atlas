@@ -1,0 +1,44 @@
+{
+  "id": "az-baku-child-fur-trim-cuff-coat-1966",
+  "title": "巴库公园儿童的条纹帽与毛饰袖口外套",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "巴库与阿布歇隆半岛",
+  "azerbaijanPeriod": "民主共和国与苏维埃时期",
+  "date": 1965,
+  "yearRange": [
+    1965,
+    1966
+  ],
+  "when": "1965–1966 年",
+  "indexPlace": "阿塞拜疆 · 巴库公园（拍摄地）",
+  "place": "巴库公园（拍摄地）",
+  "group": [
+    "儿童",
+    "性别未详"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆馆藏黑白照片"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆馆藏黑白照片",
+  "material": "浅色衣面、深色蓬松袖口及斜纹帽；纤维未详",
+  "short": "合影最左前方的孩子戴斜向深浅条纹帽，身穿浅色中长外套，较宽的深色毛绒状袖口与浅袜相衬。",
+  "background": "莫斯科多媒体艺术博物馆档案的这组巴库公园合影编为 1965–1966 年。本条取最左侧独立站着的儿童作为图证。",
+  "caveat": "照片为黑白，袖口材料与外衣扣合不明，无法确认儿童年龄与性别。复原保留浅深关系，帽纹带数、鞋款和衣身缝制为示意。",
+  "sources": [
+    [
+      "《照片中的俄罗斯历史》 · 巴库《公园里的成人与孩子》，照片 177753",
+      "https://russiainphoto.ru/photos/177753/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "新模特全身照展示斜条纹织帽、浅身外套、深毛饰袖口和浅色长袜。"
+  }
+}

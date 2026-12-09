@@ -1,0 +1,49 @@
+{
+  "id": "az-budugh-boys-striped-leg-wraps-1900s",
+  "title": "布杜格村儿童的圆毛帽与条带裹腿",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "舍基、库巴与北部山地",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1905,
+  "yearRange": [
+    1895,
+    1916
+  ],
+  "when": "约 19 世纪末至 20 世纪初",
+  "indexPlace": "阿塞拜疆 · 库巴山区布杜格村（原照所记归属）",
+  "place": "库巴山区布杜格村（原照所记归属）",
+  "group": [
+    "儿童",
+    "男性",
+    "村落服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志合影"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志合影",
+  "material": "原图为黑白，帽有密绒样外观，衣裤与裹腿纤维不详",
+  "short": "合影中排左起第二位儿童穿短束腰衣、宽而向下收的裤子及横向深浅相间的下腿裹扎，戴宽而低圆的暗帽。",
+  "background": "埃尔马科夫所摄《布杜格村男子与男孩》由阿塞拜疆历史博物馆保管，照片编号 FCI NMIA 225/19。达达绍夫公布照片与馆藏归年范围 1895 至 1916 年。",
+  "caveat": "照片未标男孩的实际年龄、针织或包缠工艺；试穿以独立站姿保留裹腿横纹的视觉关系，色调和腰束细节为近似。",
+  "sources": [
+    [
+      "埃尔明·达达绍夫 · 图 22，埃尔马科夫《布杜格村男子与男孩》，FCI NMIA 225/19",
+      "https://www.academia.edu/figures/50920623/figure-22-dmitri-ermakov-men-and-boys-of-the-village-budugh"
+    ],
+    [
+      "埃尔明·达达绍夫 · 阿塞拜疆历史博物馆摄影档案研究",
+      "https://www.academia.edu/19263018/Photographs_of_XIX_and_early_XX_centuries_as_a_source_of_study_of_societal_groups_in_Azerbaijan_based_on_materials_of_NAHM_in_English_"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "使用独立儿童站姿展示低圆毛帽、小立领外衣、深浅间隔裹腿和软鞋。"
+  }
+}

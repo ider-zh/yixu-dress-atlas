@@ -1,0 +1,44 @@
+{
+  "id": "az-nakhchivan-green-velvet-gold-cuff-arkhalig",
+  "title": "纳希切万的绿绒金绣袖端短外衣",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "纳希切万",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1849,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪",
+  "indexPlace": "阿塞拜疆 · 纳希切万（馆录所载衣物来源）",
+  "place": "纳希切万（馆录所载衣物来源）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏外衣实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏外衣实物",
+  "material": "丝绒、缎、金属线刺绣（馆录）",
+  "short": "短外衣面料深绿，前边和下摆有细金线。袖口上方以金线绣叶枝和窄几何带，开襟内侧可见深红色缎面。",
+  "background": "阿塞拜疆国家历史博物馆卡拉巴赫图录第 41 页下图为 EF 8788。图录记载它由纳希切万经亲族姻亲关系赠给诗人胡尔希德巴努·娜塔万。",
+  "caveat": "图证是平展的短外衣，复原采用敞开穿法展示红色内侧。内衣、裙、鞋和头部配搭仅用于承托衣形。",
+  "sources": [
+    [
+      "阿塞拜疆国家历史博物馆 · 卡拉巴赫藏品图录，第 41 页下图 EF 8788",
+      "https://www.azhistorymuseum.gov.az/uploads/books/files/2026/10/azhistorymuseum.gov.az_518_Qarabag_inc_sayt_web.pdf#page=41"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_archive",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立女模穿深绿短袄，保留袖端金叶枝、细金袍缘和红内层。"
+  }
+}

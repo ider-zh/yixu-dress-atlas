@@ -1,0 +1,45 @@
+{
+  "id": "az-baku-shirvanshah-floral-gold-pin",
+  "title": "巴库希尔万沙王陵出土的镶石花形金针",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "巴库与阿布歇隆半岛",
+  "azerbaijanPeriod": "蒙古诸政权与希尔万沙赫后期",
+  "date": 1450,
+  "yearRange": [
+    1401,
+    1500
+  ],
+  "when": "公元 15 世纪",
+  "indexPlace": "阿塞拜疆 · 巴库·希尔万沙王陵（出土地）",
+  "place": "巴库·希尔万沙王陵（出土地）",
+  "group": [
+    "性别未详",
+    "年龄未详",
+    "衣饰针"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬出土带针金饰"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬出土带针金饰",
+  "material": "金合金、绿松石、红宝石",
+  "short": "花形小头约 1.5 厘米，中央镶绿松石，薄金分隔成六瓣，边缘保留红石，下面接细直针茎。针长约 3.8 厘米。",
+  "background": "阿塞拜疆国家历史博物馆藏 XF 16，1946 年由 N. V. 明凯维奇－穆斯塔法耶娃在巴库希尔万沙王陵发现。图录着录一枚石子已失。",
+  "caveat": "馆方著录为金针，原别法及用途没有定论。试穿只演示以少量针茎穿入布面，衣料颜色、别针位置和穿着者属于示意。",
+  "sources": [
+    [
+      "阿塞拜疆国家历史博物馆 · 《阿塞拜疆考古金银器》 · 图录第 88 号 XF 16（第 66 页上方）",
+      "https://azhistorymuseum.gov.az/uploads/books/files/2022/04/azhistorymuseum.gov.az_854_Azrbaycanin_arxeoloji_qizil_v_gumus_s.pdf#page=66"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年模特及素披衣，按实际尺度保留小花头、绿心六瓣红石缘，模拟细针穿入柔软织物。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "az-nadir-era-embroidered-diamond-lattice-chapkan",
+  "title": "纳迪尔沙时期男子的菱格花枝绣恰普肯",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "地点未详",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1740,
+  "yearRange": [
+    1700,
+    1749
+  ],
+  "when": "18 世纪上半叶（纳迪尔沙宫廷归属）",
+  "indexPlace": "阿塞拜疆 · 阿塞拜疆（馆录来源，具体地点未注明）",
+  "place": "阿塞拜疆（馆录来源，具体地点未注明）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏男式外衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏男式外衣",
+  "material": "深色丝绒，多色丝线与金属捻线（馆录）",
+  "short": "衣身以细线构成密集菱格，各格绣出小花枝；偏襟与不对称领缘有宽饰带，袖下开口露出浅暖色花纹里层。衣长约 80 厘米。",
+  "background": "阿塞拜疆国家历史博物馆民族志藏品 EF 3571 著录为纳迪尔沙时期贵族男子使用的恰普肯（çəpkən），制作年代标为 18 世纪上半叶。此处以实物正面为图证。",
+  "caveat": "馆录未确定背面装饰、下装和头饰。试穿保留密菱格、偏襟和开袖，花格颜色的位置以及鞋裤为示意；年代栏按馆方宫廷归属呈现。",
+  "sources": [
+    [
+      "阿塞拜疆国家历史博物馆 · 恰普肯 EF 3571",
+      "https://azhistorymuseum.gov.az/az/exhibit/9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_archive",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年男子三分之二侧立，展示菱格小花、偏襟宽饰带与明暗相对的开袖内里。"
+  }
+}

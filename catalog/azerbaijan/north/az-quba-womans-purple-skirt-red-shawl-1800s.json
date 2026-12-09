@@ -1,0 +1,48 @@
+{
+  "id": "az-quba-womans-purple-skirt-red-shawl-1800s",
+  "title": "库巴女子套装中的红披幅与紫蓝长裙",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "舍基、库巴与北部山地",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1850,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪",
+  "indexPlace": "阿塞拜疆 · 库巴（服装归属）；巴库历史博物馆（陈列地）",
+  "place": "库巴（服装归属）；巴库历史博物馆（陈列地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史服装套组陈列照"
+  ],
+  "evidence": true,
+  "evidenceType": "历史服装套组陈列照",
+  "material": "纤维和饰件成分不详；陈列照片可见红、黄、紫蓝与金色",
+  "short": "大块红色披幅纵向垂于身侧，间见宽黄带，紫蓝长裙有浅小花样。胸前弧形串饰及腰间宽金色饰片形成醒目对照。",
+  "background": "维基共享资源保存 2013 年摄于巴库阿塞拜疆历史博物馆的陈列照片，题注将套装标为来自库巴的 19 世纪服饰。",
+  "caveat": "展柜反光遮挡颈部和若干串饰，原有配穿场合及前襟细节无法确认。照片记录的是陈列布置，复原对披幅固定法、胸颈细节作示意。",
+  "sources": [
+    [
+      "维基共享资源 · 阿塞拜疆历史博物馆 19 世纪库巴套装陈列照（摄影 Interfase）",
+      "https://commons.wikimedia.org/wiki/File:Azerbaijan_national_costume_from_Guba.jpg"
+    ],
+    [
+      "阿塞拜疆历史博物馆 · 民族志收藏分类",
+      "https://azhistorymuseum.gov.az/en/fond/5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立模特试穿突出带宽黄条的垂落红披幅、弧形胸饰、宽饰腰和小花紫蓝长裙。"
+  }
+}

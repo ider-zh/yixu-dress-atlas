@@ -1,0 +1,50 @@
+{
+  "id": "az-baku-newborn-folded-cap-2024",
+  "title": "巴库新生儿的浅布帽与米白织裹巾",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "巴库与阿布歇隆半岛",
+  "azerbaijanPeriod": "1991 年以来的阿塞拜疆",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 1 月 1 日",
+  "indexPlace": "阿塞拜疆 · 巴库 Yeni Klinika（新闻图注与卫生报道对应）",
+  "place": "巴库 Yeni Klinika（新闻图注与卫生报道对应）",
+  "group": [
+    "女性",
+    "婴幼儿",
+    "婴儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色医疗新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色医疗新闻照片",
+  "material": "浅粉白帽面与米白纹理织物，纤维未详",
+  "short": "照片右侧婴儿的浅色贴头帽在额头有一圈平直折缘；外面裹厚米白织物，绕过肩部后在头侧翻成宽幅边。",
+  "background": "APA 刊发了该媒体报道中的照片，发稿日期为 2024 年 1 月 1 日。Aztibb 同日援引卫生机构新闻，注明此位女婴出生于 Yeni Klinika。",
+  "caveat": "新闻图只提供软帽可见额缘与包布叠放的形状，帽顶、缝线、材料与精确织法未详。复原另选独立侧卧模特与背景。",
+  "sources": [
+    [
+      "APA · 2024 跨年新生儿新闻原照",
+      "https://en.apa.az/social/azerbaijan-welcomes-first-child-of-2024-photo-421743"
+    ],
+    [
+      "Aztibb · Yeni Klinika 地点与日期报道",
+      "https://aztibb.az/az/news/30980-2024-cu-ilin-ilk-korpesi-yeni-klinikada-dunyaya-gelib"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "新生儿独立演示浅帽折缘及米白织围巾的较高宽边，不复制医院现场姿态。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "az-lankaran-linked-gold-forehead-ornament",
+  "title": "连科兰希哈卡兰的细链花缘额饰",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "连科兰与塔雷什",
+  "azerbaijanPeriod": "萨法维时期",
+  "date": 1700,
+  "yearRange": [
+    1601,
+    1800
+  ],
+  "when": "约 17–18 世纪（图录断代）",
+  "indexPlace": "阿塞拜疆 · 连科兰区·希哈卡兰（Şıxakəran，发现地）",
+  "place": "连科兰区·希哈卡兰（Şıxakəran，发现地）",
+  "group": [
+    "性别未详",
+    "年龄未详",
+    "额饰"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古出土金额饰"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土金额饰",
+  "material": "黄金合金，带珐琅与镶座残迹",
+  "short": "一段约 26 厘米的细金链连接四枚较大的花瓣缘石座与十二枚较小石座，部分大件背面见植物花纹和珐琅；原镶石均失。",
+  "background": "阿塞拜疆国家历史博物馆藏 XF 280，2009 年偶得于希哈卡兰。馆方图录定为 17–18 世纪，断代跨越萨法维政权终结前后。",
+  "caveat": "额前系戴依据馆方品类，以 1700 年作时间线代表值。现有图录无法断定确切年代、原石颜色、当时系法及穿着者身份。独立复原沿用缺石外观和梭节关系，头巾为素料示意。",
+  "sources": [
+    [
+      "阿塞拜疆国家历史博物馆 · 《阿塞拜疆考古金银器》 · 图录第 7 号 XF 280（第 19 页上方）",
+      "https://azhistorymuseum.gov.az/uploads/books/files/2022/04/azhistorymuseum.gov.az_854_Azrbaycanin_arxeoloji_qizil_v_gumus_s.pdf#page=19"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_archive",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "不同模特额前佩挂细链，显示花瓣形扁平大石座和分隔小镶座，保持无原石的残存形貌。"
+  }
+}

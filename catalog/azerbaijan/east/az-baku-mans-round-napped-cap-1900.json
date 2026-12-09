@@ -1,0 +1,49 @@
+{
+  "id": "az-baku-mans-round-napped-cap-1900",
+  "title": "巴库老城男子的圆顶高帽与浅腰束",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "巴库与阿布歇隆半岛",
+  "azerbaijanPeriod": "地方汗国与俄罗斯帝国时期",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1900
+  ],
+  "when": "1900 年",
+  "indexPlace": "阿塞拜疆 · 巴库老城（照片所示拍摄地）",
+  "place": "巴库老城（照片所示拍摄地）",
+  "group": [
+    "男性",
+    "成人",
+    "城市服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "旅行档案摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "旅行档案摄影",
+  "material": "档案为单色照片，帽外有绒状纹理，衣料未详",
+  "short": "男子戴圆顶高帽，领间露出浅衫，深色交叠衣襟在浅色宽腰布上方形成深 V。外肩松披一件素色大衣，前幅不束合。",
+  "background": "法国旅行者约瑟夫·德贝伊摄于 1900 年。凯布朗利博物馆的关联底片题作巴库两位宗教人士；可公开核对的数字副本突出其中一位。",
+  "caveat": "照片的构图未展示下衣，辨不出原色、帽绒品种或披衣裁片。独立真人仅复原可见的帽、交领、腰束和披衣比例。",
+  "sources": [
+    [
+      "维基共享资源 · 德贝伊 1900 年巴库照片（馆藏副本与出处）",
+      "https://commons.wikimedia.org/wiki/File:Azerbaijani_man_in_Baku_Old_city,_1900.jpg"
+    ],
+    [
+      "法国凯布朗利博物馆 · 德贝伊巴库照片档案 1143012",
+      "https://www.quaibranly.fr/en/explore-collections/base/Work/action/show/notice/1143012-bakou-deux-personnages-ecclesiastiques-qui-se-promenaient-ensemble"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用新男模侧身展示圆顶高帽、浅衫、深交领、浅宽腰束和松披素外衣。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "az-school-pale-blue-polo-2023",
+  "title": "巴库学童的浅蓝长袖翻领衫",
+  "country": "阿塞拜疆",
+  "region": "南亚、西亚与高加索",
+  "azerbaijanRegion": "巴库与阿布歇隆半岛",
+  "azerbaijanPeriod": "1991 年以来的阿塞拜疆",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年文章所载",
+  "indexPlace": "阿塞拜疆 · 巴库（报道所记就学地）",
+  "place": "巴库（报道所记就学地）",
+  "group": [
+    "女性",
+    "儿童",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会课堂照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会课堂照片",
+  "material": "浅蓝织物，袖末见深色浅条纹叠层，纤维未详",
+  "short": "画面右方女孩穿浅蓝长袖翻领衫，胸前有短扣襟，双腕可见深色底、细浅条的袖末叠层。",
+  "background": "联合国儿童基金会 2023 年 12 月 3 日发布的照片呈现一所巴库学校的课堂穿着。报道注明穿着者为 11 岁。",
+  "caveat": "原照为坐姿，袖末浅条纹的具体层次、套头衫布料及校服规定均不清楚。复原用独立站姿，素色下装为示意。",
+  "sources": [
+    [
+      "联合国儿童基金会 · Sara’s story，2023 年巴库学校照片",
+      "https://www.unicef.org/eca/stories/saras-story"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "az_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立学龄模特展示粉蓝长袖，平翻领、短扣襟及深底浅纹的袖口。"
+  }
+}
