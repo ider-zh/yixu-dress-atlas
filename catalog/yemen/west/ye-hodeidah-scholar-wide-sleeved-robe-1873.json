@@ -1,0 +1,49 @@
+{
+  "id": "ye-hodeidah-scholar-wide-sleeved-robe-1873",
+  "title": "荷台达学者的阔袖浅袍",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "提哈马与红海沿岸",
+  "yemenPeriod": "奥斯曼统治、卡西姆王朝与亚丁港",
+  "date": 1873,
+  "yearRange": [
+    1873,
+    1873
+  ],
+  "when": "1873 年图版",
+  "indexPlace": "也门 · 荷台达·红海沿岸（图版标注的服饰归属地）",
+  "place": "荷台达·红海沿岸（图版标注的服饰归属地）",
+  "group": [
+    "男性",
+    "成年",
+    "学者形象"
+  ],
+  "era": "近现代",
+  "tags": [
+    "帕斯卡尔·塞巴摄影图版"
+  ],
+  "evidence": true,
+  "evidenceType": "帕斯卡尔·塞巴摄影图版",
+  "material": "纤维未详；图版为棕调印相",
+  "short": "图版左侧人物头缠浅色布巾，外袍袖身肥大，近腕处仍宽，腰间绕数匝织带，袍摆落在小腿下段。",
+  "background": "1873 年《奥斯曼帝国民间服饰》图版 XLI 呈现三套服饰，图说将此人称作荷台达的 A’alim，即伊斯兰宗教学者。此图为有意编排的服饰图版。",
+  "caveat": "袍袖宽度、缠头形状和浅深对比依据照片。纤维、原色和具体穿法为推定；图说记录服饰归属地，照片的摄制地点依图版本身难以确认。",
+  "sources": [
+    [
+      "《奥斯曼帝国民间服饰》1873 年图版 XLI 原页，左侧人物",
+      "https://commons.wikimedia.org/wiki/File:Les_costumes_populaires_de_la_Turquie_en_1873_-_Partie_3_-_Planche_041.jpg"
+    ],
+    [
+      "美国国会图书馆 · 摄影印相 2004667904",
+      "https://www.loc.gov/pictures/item/2004667904/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以独立三分之二转身站姿展示阔袖浅袍、大缠头与平织腰带。"
+  }
+}

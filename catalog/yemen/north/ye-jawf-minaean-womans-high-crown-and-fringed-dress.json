@@ -1,0 +1,53 @@
+{
+  "id": "ye-jawf-minaean-womans-high-crown-and-fringed-dress",
+  "title": "米奈文女像的高筒冠与饰边裙",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "萨达、阿姆兰与焦夫",
+  "yemenPeriod": "古代南阿拉伯诸王国",
+  "date": 1,
+  "yearRange": [
+    -300,
+    299
+  ],
+  "when": "公元前 3 世纪至公元 3 世纪（服式参照范围）",
+  "indexPlace": "也门 · 焦夫省一带（依铭文语言推测）",
+  "place": "焦夫省一带（依铭文语言推测）",
+  "group": [
+    "女性",
+    "成人",
+    "供奉像"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "米奈文青铜立像"
+  ],
+  "evidence": true,
+  "evidenceType": "米奈文青铜立像",
+  "material": "像为青铜，帽料、衣料和裙缘用料未详",
+  "short": "年轻女像戴无外伸帽檐的高筒冠，发辫收在耳后。衣服呈开领、长袖、收腰轮廓，裙摆约及膝下至小腿中段，沿边一圈饰珠状纹。",
+  "background": "Maraqten-Minaic 1 像为伦敦私人收藏。裙上五行米奈文记录一名父亲献女参与阿塔尔神庙侍奉。Maraqten 依铭文语言推测作品来自焦夫，论文第 11 至 13 图刊出立像正反面及服饰细节。",
+  "caveat": "无考古出土记录，焦夫产地属推测。前 3 至后 3 世纪是论文将衣着与南阿拉伯同类风格比较的范围，年份仅供筛选。帽料、布色和裙摆的实际宽度未详。复原用连续细饰缘表现铜像上的珠状装饰，裙前铭文原见于铜像，未作为衣料装饰。",
+  "sources": [
+    [
+      "《Athīrat》· Maraqten 古也门女性铭文研究，图 11",
+      "https://athirat.hbmhc.com/uploads/1/4/9/8/149862716/athr-article-p300_17.pdf#page=20"
+    ],
+    [
+      "《Athīrat》· 冠形与连续珠纹衣缘特写，图 12、13",
+      "https://athirat.hbmhc.com/uploads/1/4/9/8/149862716/athr-article-p300_17.pdf#page=21"
+    ],
+    [
+      "Brill · 期刊论文与永久标识",
+      "https://doi.org/10.1163/30504880-12340017"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年女性展示平顶筒冠、耳后发辫、开领长袖、收腰与小腿裙缘，人物赤足。"
+  }
+}

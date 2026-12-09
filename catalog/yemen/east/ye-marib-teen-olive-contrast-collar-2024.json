@@ -1,0 +1,45 @@
+{
+  "id": "ye-marib-teen-olive-contrast-collar-2024",
+  "title": "马里卜男学生的橄榄绿黑翻领长袖",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "马里卜、哈德拉毛与迈赫拉",
+  "yemenPeriod": "1990 年以来的也门",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年",
+  "indexPlace": "也门 · 马里卜省 · 苏韦达营地（Al-Sowaida）",
+  "place": "马里卜省 · 苏韦达营地（Al-Sowaida）",
+  "group": [
+    "男性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会刊载的教室纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会刊载的教室纪实照片",
+  "material": "橄榄绿和黑色相拼的长袖布衣，纤维未注明",
+  "short": "衣身和衣袖为橄榄绿色，黑色宽尖翻领接同色前门襟，袖口收成一圈黑色，胸前配方形贴袋。",
+  "background": "联合国儿童基金会 2024 年 3 月发布的报道刊出一位 14 岁男学生在马里卜临时教室上课的照片 UNI530321。条目记录他在教室的日常穿着。",
+  "caveat": "照片只清楚呈现上身及袖口。未见学校对服装的规定，也无织物成分记录。复原省略贴袋前的小标识与桌椅背景。",
+  "sources": [
+    [
+      "联合国儿童基金会也门 · 马里卜课堂照片 UNI530321",
+      "https://www.unicef.org/yemen/stories/story-success-and-struggle-14-year-old-boy-yemen"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立少年模特站姿演示橄榄绿长袖上衣、黑色宽尖领和窄门襟、黑袖口与胸前方贴袋。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "ye-shibam-young-woman-printed-shawl-1950s",
+  "title": "希巴姆青年女学员的印花披巾",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "马里卜、哈德拉毛与迈赫拉",
+  "yemenPeriod": "北部穆塔瓦基利亚王国与英属亚丁",
+  "date": 1955,
+  "yearRange": [
+    1950,
+    1957
+  ],
+  "when": "1950–1957 年",
+  "indexPlace": "也门 · 哈德拉毛·希巴姆（档案叙事地点）",
+  "place": "哈德拉毛·希巴姆（档案叙事地点）",
+  "group": [
+    "女性",
+    "青年",
+    "医护学员"
+  ],
+  "era": "近现代",
+  "tags": [
+    "Eva Hoeck 历史彩色照片"
+  ],
+  "evidence": true,
+  "evidenceType": "Eva Hoeck 历史彩色照片",
+  "material": "照片可见轻薄印花织物；纤维、染料未详",
+  "short": "两帧室内照片中，着橄榄绿的学员以细密印花软巾覆头裹肩，下身露出浅底疏花的宽松衣料。",
+  "background": "Joachim Gierlichs 在《Jemen-Report》刊出 Eva Hoeck 的希巴姆档案，原刊第 87 页的照片题为 Maryam & Su‘ad。两人曾就读穆卡拉的学校，后在希巴姆协助诊所。档案拍摄时段为 1950–1957 年。",
+  "caveat": "照片为坐姿，衣摆、下装是裙或裤、鞋与具体套穿形式均难确认。色相按老照片近似处理；复原模特站立只是辅助观察布层。",
+  "sources": [
+    [
+      "Joachim Gierlichs · 《Jemen-Report》52 卷第 87 页，Maryam & Su‘ad 两帧照片",
+      "https://das-bild-des-orients.info/images/PDF/JR_52_2021_Joachim_Gierlichs.pdf#page=12"
+    ],
+    [
+      "Das Bild des Orients · Eva Hoeck 也门档案",
+      "https://das-bild-des-orients.info/en/historical-images/event/Archiv_Eva_Hoeck_Jemen"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立模特展示罩住头肩的橄榄绿细花软巾和浅底疏花的宽松下层。"
+  }
+}

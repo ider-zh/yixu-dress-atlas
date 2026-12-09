@@ -1,0 +1,49 @@
+{
+  "id": "ye-sanaa-married-womens-hood-and-mantle-1873",
+  "title": "萨那已婚女子的遮面头衣、斜披巾与长衣",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "萨那、扎马尔与中南部高地",
+  "yemenPeriod": "奥斯曼统治、卡西姆王朝与亚丁港",
+  "date": 1873,
+  "yearRange": [
+    1873,
+    1873
+  ],
+  "when": "1873 年（图版刊年）",
+  "indexPlace": "也门 · 萨那（所示服装归属地，影棚合影）",
+  "place": "萨那（所示服装归属地，影棚合影）",
+  "group": [
+    "女性",
+    "成人",
+    "已婚"
+  ],
+  "era": "近现代",
+  "tags": [
+    "奥斯曼服饰档案影棚照片"
+  ],
+  "evidence": true,
+  "evidenceType": "奥斯曼服饰档案影棚照片",
+  "material": "原图未标明衣料纤维，浅色凉鞋可见",
+  "short": "图版中央女子的罩头布沿眼周收紧，盖住口鼻。宽披巾斜绕上身，长衣前垂一窄幅有浅边的布条，衣摆下露窄腿衣和浅色系带鞋。",
+  "background": "帕斯卡尔·塞巴摄影的 1873 年奥斯曼服饰志第 XLI 版，将萨那穆斯林已婚女性与两位荷台达男性并列陈列。本条依据中央人物的服装，可与两侧的海滨男装对照。",
+  "caveat": "照片为服饰展览所作的影棚展示，人物并非经身份核实的当地生活个案。棕褐影印未保存准确衣色，绕裹与被遮挡下层按可见轮廓示意。",
+  "sources": [
+    [
+      "美国国会图书馆 · 帕斯卡尔·塞巴的也门服饰图版与人物著录",
+      "https://www.loc.gov/item/2004667904/"
+    ],
+    [
+      "1873 年奥斯曼服饰志 · 第 XLI 版图原图高清扫描",
+      "https://commons.wikimedia.org/wiki/File:Les_costumes_populaires_de_la_Turquie_en_1873_-_Partie_3_-_Planche_041.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以新人物和步态展示沿眼收拢的罩头遮面布、斜绕披巾、浅边前垂巾、长衣与浅色开口凉鞋。"
+  }
+}

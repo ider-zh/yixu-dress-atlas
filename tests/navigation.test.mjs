@@ -3300,3 +3300,30 @@ test("Yemen shows its eight historical periods before catalogue records are load
   assert(periods.every(period => period.disabled));
   assert.equal(atlas.node("#yemen-region-filter").hidden, true);
 });
+
+test("Yemen combines region, period and infant filters with a stable detail link", () => {
+  const countryPage = load("?view=time&country=也门");
+  const records = countryPage.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.yemenPeriod)).size, 8);
+  assert.equal(new Set(records.map(item => item.yemenRegion)
+    .filter(region => region !== "地点未详")).size, 6);
+  assert(countryPage.node("#period-rail").children.slice(1).every(period => !period.disabled));
+  assert(records.every(item => item.imageReview?.status === "verified"));
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const params = new URLSearchParams({ view: "time", country: "也门",
+    yemenRegion: "萨那、扎马尔与中南部高地", period: "1990 年以来的也门", who: "婴幼儿" });
+  const atlas = load("?" + params + "#ye-sanaa-infant-lavender-knit-cap-2019");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#yemen-region").value, "萨那、扎马尔与中南部高地");
+  assert.equal(atlas.node("#who").value, "婴幼儿");
+  const filtered = atlas.evaluate("getItems()");
+  assert(filtered.some(item => item.id === "ye-sanaa-infant-lavender-knit-cap-2019"));
+  assert(filtered.every(item => item.yemenRegion === "萨那、扎马尔与中南部高地"
+    && item.yemenPeriod === "1990 年以来的也门" && item.group.includes("婴幼儿")));
+  atlas.evaluate('setCountry("黎巴嫩")');
+  assert.equal(atlas.node("#yemen-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("yemenRegion"), false);
+});

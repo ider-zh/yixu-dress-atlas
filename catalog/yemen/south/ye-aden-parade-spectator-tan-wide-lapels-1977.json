@@ -1,0 +1,44 @@
+{
+  "id": "ye-aden-parade-spectator-tan-wide-lapels-1977",
+  "title": "亚丁巡游观众的驼色宽翻领外套",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "亚丁、拉赫季与南部陆地",
+  "yemenPeriod": "南北也门时期",
+  "date": 1977,
+  "yearRange": [
+    1977,
+    1977
+  ],
+  "when": "约 1977 年",
+  "indexPlace": "也门 · 亚丁 · 摄影档案所记的巡游地点",
+  "place": "亚丁 · 摄影档案所记的巡游地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "摄影档案所刊的彩色街头纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "摄影档案所刊的彩色街头纪实照片",
+  "material": "驼色外套与黑色高领内搭，纤维未注明",
+  "short": "驼色外套的翻领宽阔，领片圆弧明显，前襟露出浅色纽扣。黑色高领内搭覆盖颈部，在两片大翻领之间形成深色层次。",
+  "background": "摄影师约翰·布尔默约于 1977 年在亚丁拍下观看巡游的妇女与儿童。条目取画面右侧成人观众的外套及内搭，当时为南也门时期。",
+  "caveat": "群像只保留此人上身与前襟的一部分。下摆、全套纽扣数量和面料构成为示意，省略胸前圆形徽记。",
+  "sources": [
+    [
+      "Getty Images 摄影档案 · 约翰·布尔默／Popperfoto，照片 112513168",
+      "https://www.gettyimages.co.uk/detail/news-photo/women-and-girls-watching-a-parade-in-aden-south-yemen-circa-news-photo/112513168"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在独立试穿人像中呈现宽圆领片、驼色单排前襟和黑色高领内搭。"
+  }
+}

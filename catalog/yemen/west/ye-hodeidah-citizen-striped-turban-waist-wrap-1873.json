@@ -1,0 +1,49 @@
+{
+  "id": "ye-hodeidah-citizen-striped-turban-waist-wrap-1873",
+  "title": "荷台达市民的条纹缠头与腰围布",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "提哈马与红海沿岸",
+  "yemenPeriod": "奥斯曼统治、卡西姆王朝与亚丁港",
+  "date": 1873,
+  "yearRange": [
+    1873,
+    1873
+  ],
+  "when": "1873 年图版",
+  "indexPlace": "也门 · 荷台达·红海沿岸（图版标注的服饰归属地）",
+  "place": "荷台达·红海沿岸（图版标注的服饰归属地）",
+  "group": [
+    "男性",
+    "成年",
+    "城市居民形象"
+  ],
+  "era": "近现代",
+  "tags": [
+    "帕斯卡尔·塞巴摄影图版"
+  ],
+  "evidence": true,
+  "evidenceType": "帕斯卡尔·塞巴摄影图版",
+  "material": "纤维未详；图版为棕调印相",
+  "short": "图版右侧人物以有明暗条纹的长布缠头，紧袖上衣的胸前和袖腕有浅色饰线，宽腰束固定近踝的深色围布。",
+  "background": "1873 年《奥斯曼帝国民间服饰》图版 XLI 将此人称为荷台达的 bourgeois，可译作城镇市民。与图版另一位阔袖浅袍学者并看，可以分辨同一港口两种不同的层叠与装饰方法。",
+  "caveat": "围裹轮廓与饰线取自图版，原色、纤维和针法为推定。原照手持物与腰侧佩件不在试穿图表现范围内。服饰记录的归属地与实际拍摄地分别看待。",
+  "sources": [
+    [
+      "《奥斯曼帝国民间服饰》1873 年图版 XLI 原页，右侧人物",
+      "https://commons.wikimedia.org/wiki/File:Les_costumes_populaires_de_la_Turquie_en_1873_-_Partie_3_-_Planche_041.jpg"
+    ],
+    [
+      "美国国会图书馆 · 摄影印相 2004667904",
+      "https://www.loc.gov/pictures/item/2004667904/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "展示斜条纹缠头、饰线窄袖上衣、宽腰束和不带饰纹的长围布。"
+  }
+}
