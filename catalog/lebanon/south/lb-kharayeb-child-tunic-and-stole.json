@@ -1,0 +1,48 @@
+{
+  "id": "lb-kharayeb-child-tunic-and-stole",
+  "title": "哈拉耶卜男孩陶俑的长衣与搭肩巾",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "南部沿海与高地",
+  "lebanonPeriod": "希腊化、罗马与东罗马时期",
+  "date": -175,
+  "yearRange": [
+    -332,
+    -31
+  ],
+  "when": "希腊化时期，约公元前 4 世纪末至前 1 世纪",
+  "indexPlace": "黎巴嫩 · 南部省·提尔以北哈拉耶卜祭祀遗址（出土地）",
+  "place": "南部省·提尔以北哈拉耶卜祭祀遗址（出土地）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "出土陶俑"
+  ],
+  "evidence": true,
+  "evidenceType": "出土陶俑",
+  "material": "陶俑为烧土，衣服材质未详",
+  "short": "图 24 左起第二尊童俑的衣身长，肩际有另搭的布料，沿胸前下行；长衣下段可见垂直褶。",
+  "background": "Marianna Castiglione 将图 24 中左起第二尊小像释为着长衣和披巾的男孩。它来自提尔北面的哈拉耶卜祭祀遗址，属该址大量表现孩童的希腊化时代陶俑。",
+  "caveat": "衣纹与披巾的大致层次可辨，色彩、锁边、鞋履、背后固定与穿着者精确年龄未详。考古断代是图像时期的范围，图录中值只用于排序。",
+  "sources": [
+    [
+      "意大利国家研究委员会 · Castiglione〈古代黎凡特的妇女与儿童〉，图 24 第二尊",
+      "https://www.cnr.it/sites/default/files/public/media/attivita/editoria/collana_TCM/9788880806882_6899_testo2_22sett2025_compressed.pdf#page=74"
+    ],
+    [
+      "联合国教科文组织 · 哈拉耶卜考古遗址资料",
+      "https://www.unesco.org/sites/default/files/medias/fichiers/2026/10/Cultural%20Properties%20Under%20Enhanced%20Protection%20THE%20BOOK_compressed.pdf#page=123"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用独立儿童模特表现朴素窄褶长衣与左肩对角搭巾，袖口、配色和鞋为推定。"
+  }
+}

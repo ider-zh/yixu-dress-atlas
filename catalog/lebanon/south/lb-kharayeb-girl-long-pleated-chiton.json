@@ -1,0 +1,48 @@
+{
+  "id": "lb-kharayeb-girl-long-pleated-chiton",
+  "title": "哈拉耶卜女孩陶俑的密褶长基同",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "南部沿海与高地",
+  "lebanonPeriod": "希腊化、罗马与东罗马时期",
+  "date": -175,
+  "yearRange": [
+    -332,
+    -31
+  ],
+  "when": "希腊化时期，约公元前 4 世纪末至前 1 世纪",
+  "indexPlace": "黎巴嫩 · 南部省·提尔以北哈拉耶卜祭祀遗址（出土地）",
+  "place": "南部省·提尔以北哈拉耶卜祭祀遗址（出土地）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "出土陶俑"
+  ],
+  "evidence": true,
+  "evidenceType": "出土陶俑",
+  "material": "陶俑为烧土，衣服材质未详",
+  "short": "图 24 最左侧的无首小俑身穿长基同。上身衣褶向腰间聚拢，腰下衣褶大体纵向到达衣摆。",
+  "background": "Castiglione 把图 24 左首残俑解读为穿长基同的女孩。器物来自哈拉耶卜乡村祭祀遗址。其衣服沿袭希腊化造型语汇，俑在当地使用并不能证明原型面料、生产地或某个特定年龄的日常衣着。",
+  "caveat": "陶俑头部缺失，现存状态未保存衣料、鞋履与确切色彩。模型保留上下身褶向，头发、领口细节与鞋属于演示。",
+  "sources": [
+    [
+      "意大利国家研究委员会 · Castiglione〈古代黎凡特的妇女与儿童〉，图 24 最左俑",
+      "https://www.cnr.it/sites/default/files/public/media/attivita/editoria/collana_TCM/9788880806882_6899_testo2_22sett2025_compressed.pdf#page=74"
+    ],
+    [
+      "意大利国家研究委员会 · 哈拉耶卜早期服饰陶俑研究",
+      "https://iris.cnr.it/handle/20.500.14243/362839.2"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立儿童模特展示收腰前襟与纵褶长裙，使用无纹浅织布，不复现陶俑手姿。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lb-byblos-yehawmilk-elbow-cape",
+  "title": "比布鲁斯耶哈乌米尔克王碑上的平顶帽与肘长披肩",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "贝鲁特与黎巴嫩山",
+  "lebanonPeriod": "青铜时代、腓尼基与波斯时期",
+  "date": -450,
+  "yearRange": [
+    -475,
+    -425
+  ],
+  "when": "约公元前 450 年",
+  "indexPlace": "黎巴嫩 · 黎巴嫩山省·比布鲁斯（石碑出土地）",
+  "place": "黎巴嫩山省·比布鲁斯（石碑出土地）",
+  "group": [
+    "男性",
+    "成人",
+    "王室形象"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "石碑浮雕"
+  ],
+  "evidence": true,
+  "evidenceType": "石碑浮雕",
+  "material": "石碑为石灰岩，真实衣帽用料未详",
+  "short": "男像戴收顶帽，肩上是一片展开至肘际的披覆。主衣下缘收成长垂褶，短披覆和长身正衣的长度明显不同。",
+  "background": "卢浮宫 AO 22368 号石碑刻有腓尼基文奉献铭文。馆方指出右侧是向比布鲁斯女主人奉献的耶哈乌米尔克，并将其衣着概括为波斯式。Nitschke 比对了版图内的袍服传统，特别指出该肘长无袖肩衣与常见阿契美尼德朝服版式的差别。",
+  "caveat": "石面风化，短披服的连接方式、内衣确切袖长与颜色不明。试穿的鞋履、布色及套穿细节为示意，帽形以论文图可见的截顶轮廓为准。",
+  "sources": [
+    [
+      "卢浮宫 · 比布鲁斯耶哈乌米尔克王碑 AO 22368",
+      "https://collections.louvre.fr/en/ark:/53355/cl010120347"
+    ],
+    [
+      "Nitschke 研究论文，图 12 局部和服装分析",
+      "https://open.rstfen.cnr.it/index.php/rsf/article/download/313/125/1482#page=22"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立模特展示帽顶截平、肘际的宽无袖肩披与下方长直衣形。"
+  }
+}

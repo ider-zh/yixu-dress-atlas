@@ -1,0 +1,44 @@
+{
+  "id": "lb-saida-boy-red-knit-floral-collar-1978",
+  "title": "西顿男孩的红针织套衫与碎花尖领",
+  "country": "黎巴嫩",
+  "region": "南亚、西亚与高加索",
+  "lebanonRegion": "南部沿海与高地",
+  "lebanonPeriod": "内战时期",
+  "date": 1978,
+  "yearRange": [
+    1978,
+    1978
+  ],
+  "when": "1978 年 3 月 25 日",
+  "indexPlace": "黎巴嫩 · 南部省·西顿（联合国档案标注的街头摄地）",
+  "place": "南部省·西顿（联合国档案标注的街头摄地）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国彩色档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国彩色档案照片",
+  "material": "红色针织上衣、印花织物衬衫，纤维未鉴定",
+  "short": "照片左前方低头的男孩穿红色素面圆领针织衫。领口翻出浅底密花尖领，袖口也露出窄条浅色印花布。",
+  "background": "联合国摄影师约翰·艾萨克记录了 1978 年西顿的黎巴嫩和巴勒斯坦儿童群像（UN7727407）。本条取画面左前方靠近边缘、穿红针织衫且低头的人物。原照片留存了鲜色套衫与印花衬衫叠穿的日常实例。",
+  "caveat": "编目未给出该男孩的个体身份和实际年龄，无法判断在群体中具体属于哪一来源。原图没有显示鞋，复原另设模特、站姿、背景与鞋款。",
+  "sources": [
+    [
+      "联合国摄影档案 · 西顿儿童群像 UN7727407（John Isaac）",
+      "https://dam.media.un.org/CS.aspx?DocRID=2AM9LO30190T&PN=9&VBID=&VP3=DamView"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "lb_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立模特着实色红圆领针织衫与浅底小碎花翻领，保留袖端浅色印花，去除原图场景及原人物姿态。"
+  }
+}
