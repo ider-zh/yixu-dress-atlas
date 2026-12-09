@@ -1,0 +1,48 @@
+{
+  "id": "ye-aden-ensemble-teal-striped-blouse-1984",
+  "title": "亚丁表演者的青绿立领竖纹上衣",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "亚丁、拉赫季与南部陆地",
+  "yemenPeriod": "南北也门时期",
+  "date": 1984,
+  "yearRange": [
+    1984,
+    1984
+  ],
+  "when": "1984 年",
+  "indexPlace": "也门 · 亚丁 · 原图所记拍摄地",
+  "place": "亚丁 · 原图所记拍摄地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "摄影师发表的彩色演出照片"
+  ],
+  "evidence": true,
+  "evidenceType": "摄影师发表的彩色演出照片",
+  "material": "青绿、浅色与赭色条纹织物，纤维未注明",
+  "short": "立领用青绿色布收口，衣身是青灰、米白与赭黄色相间的细长竖条，袖上的条纹斜行。领下另垂宽平条纹饰片，下方露出深色腰际。",
+  "background": "摄影师加布里的图录把这组画面注明为 1984 年亚丁演出现场。画面中几人穿着相近，条目以右侧人物的可见领口、胸前装饰和袖纹作示例。",
+  "caveat": "相片对下装仅保留腰际与部分轮廓。复原裁到大腿附近，黑色下装的版型、纤维与装饰连接方法由试穿比例示意。",
+  "sources": [
+    [
+      "隆德大学研究资料库 · 亚丁演出照片，第 31 页",
+      "https://lucris.lub.lu.se/ws/portalfiles/portal/55362187/Photographs_and_Film_for_Freedom_and_Democracy_in_Yemen_.pdf#page=31"
+    ],
+    [
+      "隆德大学研究资料库 · 亚丁地点与年代图注，第 30 页",
+      "https://lucris.lub.lu.se/ws/portalfiles/portal/55362187/Photographs_and_Film_for_Freedom_and_Democracy_in_Yemen_.pdf#page=30"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年女性模特演示青绿窄立领、单颗浅纽扣、窄竖条上衣、斜条袖与平直胸前条纹饰片。"
+  }
+}

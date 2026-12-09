@@ -1,0 +1,48 @@
+{
+  "id": "ye-yemen-interior-checked-womens-outfit-1760s",
+  "title": "尼布尔版画中也门内陆女子的格纹套装与珠串",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "萨那、扎马尔与中南部高地",
+  "yemenPeriod": "奥斯曼统治、卡西姆王朝与亚丁港",
+  "date": 1763,
+  "yearRange": [
+    1762,
+    1763
+  ],
+  "when": "约 1762–1763 年，1792 年英译本收载",
+  "indexPlace": "也门 · 也门内陆高地（版画主题地，未注明城镇）",
+  "place": "也门内陆高地（版画主题地，未注明城镇）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "18 世纪服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "18 世纪服饰版画",
+  "material": "衣料、染色及饰品具体材质未详",
+  "short": "画中右侧女子穿细密方格衣，宽袖在前臂收窄，下身外露同类格纹裤脚。腰部收束，胸前叠戴珠串，较高的头部覆盖物前端有数道横线。",
+  "background": "卡斯滕·尼布尔的游记所附版画绘有两位也门内陆女子。此条取右侧人物，其衣身、袖和裤腿均画出格纹，衣身前有一方形边框。尼布尔所在的丹麦考察队在 1762–1763 年游历也门。",
+  "caveat": "版画是欧洲游记的图像记录，不能据此判断内陆各群体均如此穿着。未着色的原版不能确认实际色彩及纹样工艺。衣腰、补片用法、内衣构造和珠饰材质亦为示意。",
+  "sources": [
+    [
+      "Source Library · 尼布尔游记 1792 年英译本所载内陆两女子版画",
+      "https://sourcelibrary.org/gallery/image/69a99cd96c7545e2236e1252-0?gcollection=collection-theology"
+    ],
+    [
+      "The IK Foundation · 尼布尔的阿拉伯纺织品观察与考察活动纪年",
+      "https://www.ikfoundation.org/itextilis/carsten-niebuhrs-textile-observations.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留细格纹衣裤、宽袖与收口、方框装饰和多层颈饰，另设独立人物、站姿及环境。"
+  }
+}

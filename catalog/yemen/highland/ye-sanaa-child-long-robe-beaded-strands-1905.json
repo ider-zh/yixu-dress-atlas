@@ -1,0 +1,48 @@
+{
+  "id": "ye-sanaa-child-long-robe-beaded-strands-1905",
+  "title": "萨那犹太儿童的长衣与串饰",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "萨那、扎马尔与中南部高地",
+  "yemenPeriod": "奥斯曼统治、卡西姆王朝与亚丁港",
+  "date": 1905,
+  "yearRange": [
+    1901,
+    1909
+  ],
+  "when": "20 世纪初，约 1909 年",
+  "indexPlace": "也门 · 萨那·高地城市（照片标注）",
+  "place": "萨那·高地城市（照片标注）",
+  "group": [
+    "儿童",
+    "犹太社群"
+  ],
+  "era": "近现代",
+  "tags": [
+    "赫尔曼·布尔夏特归属照片"
+  ],
+  "evidence": true,
+  "evidenceType": "赫尔曼·布尔夏特归属照片",
+  "material": "黑白照片；衣料与串饰原材未详",
+  "short": "合影前排略偏左的一名儿童身着深色直身长袖长衣，衣长至小腿下段至近踝；胸前垂 U 形浅色串饰，两侧各有一列细小浅点。",
+  "background": "照片题注为约 1909 年的萨那犹太儿童群像，署名归于赫尔曼·布尔夏特。群像中不同儿童的领饰、头部装束和胸前纹样有别。",
+  "caveat": "影像无法判明儿童性别及帽形、串饰原材与衣料颜色；复原衣长接近脚踝，帽和配色均为示意。独立模特并非原照儿童。",
+  "sources": [
+    [
+      "布尔夏特归属照片 · 萨那犹太儿童（约 1909 年），原始照片扫描",
+      "https://commons.wikimedia.org/wiki/File:Jewish_children_in_Sana%27a,_Yemen,_circa_1909.jpg"
+    ],
+    [
+      "以色列国家图书馆 · 布尔夏特的也门犹太人照片档案",
+      "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997010362364305171/NLI"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "展示素色直身长衣、U 形浅色串饰及胸前两列点状饰纹。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ye-sanaa-early-tiraz-lozenge-shawl",
+  "title": "萨那作坊的羊毛绣菱带棉披巾",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "萨那、扎马尔与中南部高地",
+  "yemenPeriod": "伊斯兰早期与区域王朝",
+  "date": 820,
+  "yearRange": [
+    701,
+    900
+  ],
+  "when": "公元 8–9 世纪",
+  "indexPlace": "也门 · 萨那（铭文所记制作地）",
+  "place": "萨那（铭文所记制作地）",
+  "group": [
+    "穿着者未详",
+    "纺织品"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "实物披巾残片"
+  ],
+  "evidence": true,
+  "evidenceType": "实物披巾残片",
+  "material": "棉底、羊毛刺绣",
+  "short": "棉织底的可见部分以淡赭为主，单道横向装饰带用相套菱形和夹在其间的蓝褐纹组成。菱带下方可见深色铭文和数条窄线，残边留有细线。",
+  "background": "大都会艺术博物馆 31.106.23 号藏品被归为披巾残片。馆方释读指出，菱形带下方的阿拉伯字铭文提到萨那的提拉兹作坊。这里的提拉兹既指带铭文的织物，也可指制作织物的作坊。",
+  "caveat": "现存底色会受老化影响，完整长度、披搭方式与穿着者无从确认。以另设人物和朴素内衣展示残片可见的织纹，铭文形状仅为示意，不作转录依据。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 31.106.23 实物图、材质和萨那铭文",
+      "https://www.metmuseum.org/art/collection/search/448599"
+    ],
+    [
+      "大都会艺术博物馆 · 早期伊斯兰提拉兹专题",
+      "https://www.metmuseum.org/it/essays/tiraz-inscribed-textiles-from-the-early-islamic-period"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以单带菱纹和细深色铭文带为焦点，使用虚构人物展示肩披方式，保留大片素色棉底。"
+  }
+}

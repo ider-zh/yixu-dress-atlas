@@ -1,0 +1,45 @@
+{
+  "id": "ye-khawkhah-purple-studded-school-scarf-2026",
+  "title": "胡赫镇小学女生的紫色珠饰头巾",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "提哈马与红海沿岸",
+  "yemenPeriod": "1990 年以来的也门",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年",
+  "indexPlace": "也门 · 荷台达省 · 胡赫镇（Al Khawkhah）",
+  "place": "荷台达省 · 胡赫镇（Al Khawkhah）",
+  "group": [
+    "女性",
+    "儿童",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会刊载的学校纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会刊载的学校纪实照片",
+  "material": "紫色不透明头巾、小型亮色装饰、深色衣服，面料成分未注明",
+  "short": "紫色头巾沿额头排一线小亮饰，侧边带同色布花和细带，布料向肩部垂下，内穿深色上衣。",
+  "background": "联合国儿童基金会在 2026 年 4 月发布胡赫镇的学校纪实报道。照片 UNI973067 所示女孩为六岁一年级学生。条目以她在校园环境中的穿着为一例。",
+  "caveat": "摄影记录支持个人在校园的穿着，学校整体着装规范和头巾纤维未见记载。复原省去书包与校园布景，布花及珠饰细节依照片可见范围示意。",
+  "sources": [
+    [
+      "联合国儿童基金会也门 · 胡赫镇校园照片 UNI973067",
+      "https://www.unicef.org/yemen/stories/school-bags-carrying-school-items-and-childrens-dreams"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立儿童模特演示覆盖发丝的紫头巾、额前小亮饰、侧布花与深色内搭。"
+  }
+}

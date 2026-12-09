@@ -1,0 +1,44 @@
+{
+  "id": "ye-sanaa-infant-lavender-knit-cap-2019",
+  "title": "萨那新生儿的淡紫线帽",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "萨那、扎马尔与中南部高地",
+  "yemenPeriod": "1990 年以来的也门",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年末报告所载",
+  "indexPlace": "也门 · 萨那市 · 萨比因医院（Al Sabeen）",
+  "place": "萨那市 · 萨比因医院（Al Sabeen）",
+  "group": [
+    "男性",
+    "婴儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会年终报告所载的纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会年终报告所载的纪实照片",
+  "material": "淡紫与白色相间的线帽，纤维未注明",
+  "short": "贴近额头的小圆帽呈淡紫色，帽缘可见较粗线圈与浅色混线，帽顶没有显眼的球饰或系带。",
+  "background": "联合国儿童基金会也门 2019 年末形势报告第 8 页载有萨那萨比因医院的婴儿照片，展示包覆新生儿头部的线帽。",
+  "caveat": "此件帽子见于一则医院照片，纤维、织法和戴用范围均未注明。复原采用穿戴线帽的新生儿肖像，肩部白布为布景，省去医护器具。",
+  "sources": [
+    [
+      "联合国儿童基金会也门 · 2019 年末形势报告，第 8 页",
+      "https://www.unicef.org/media/77606/file/Yemen-SitRep-Year-End-2019.pdf#page=8"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立婴儿服饰示意用淡紫与白色交错线圈呈现圆帽的形状及帽缘。"
+  }
+}

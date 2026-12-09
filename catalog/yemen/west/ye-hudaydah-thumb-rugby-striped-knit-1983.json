@@ -1,0 +1,44 @@
+{
+  "id": "ye-hudaydah-thumb-rugby-striped-knit-1983",
+  "title": "荷台达跃跳运动中的蓝条短袖与短裤",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "提哈马与红海沿岸",
+  "yemenPeriod": "南北也门时期",
+  "date": 1983,
+  "yearRange": [
+    1983,
+    1983
+  ],
+  "when": "1983 年",
+  "indexPlace": "也门 · 荷台达省·摄影师标注的活动地点",
+  "place": "荷台达省·摄影师标注的活动地点",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "摄影师发表的彩色纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "摄影师发表的彩色纪实照片",
+  "material": "深蓝短袖运动上衣与短裤，纤维未注明",
+  "short": "跳跃者穿有领的深蓝短袖，两道浅蓝宽竖条带细格纹。深色短裤配赤足，构成一身可自由运动的衣着。",
+  "background": "摄影师阿卜杜勒·拉赫曼·加布里将照片说明为 1983 年荷台达省的 Al Mebiad Alzaranik 运动。条目取画面中跃起的男性，衣服保留了运动姿态下横向拉伸与竖条的视觉线索。",
+  "caveat": "以正常站姿展示衣服。条纹的细格尺度、短裤内侧的剪裁与面料纤维按影像密度示意。",
+  "sources": [
+    [
+      "隆德大学研究资料库 · 加布里运动现场照片，第 30 页",
+      "https://lucris.lub.lu.se/ws/portalfiles/portal/55362187/Photographs_and_Film_for_Freedom_and_Democracy_in_Yemen_.pdf#page=30"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用另一个成年模特及单人平视站姿，呈现两道浅蓝竖带深蓝领衫、及膝上短裤与赤足。"
+  }
+}

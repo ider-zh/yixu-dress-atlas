@@ -1,0 +1,49 @@
+{
+  "id": "ye-sanaa-niebuhr-elite-wide-sleeved-coat-1763",
+  "title": "尼布尔所记也门礼服的阔袖外衣与宽束带",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "萨那、扎马尔与中南部高地",
+  "yemenPeriod": "奥斯曼统治、卡西姆王朝与亚丁港",
+  "date": 1763,
+  "yearRange": [
+    1763,
+    1763
+  ],
+  "when": "1763 年旅行所记，1776 年法译本图版",
+  "indexPlace": "也门 · 萨那（访问及所记服饰传统）",
+  "place": "萨那（访问及所记服饰传统）",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "18 世纪服饰版画"
+  ],
+  "evidence": true,
+  "evidenceType": "18 世纪服饰版画",
+  "material": "原版未着色，衣料未详",
+  "short": "阔袖外衣从肩部披下，正面敞开。内侧是有零星花枝图案的长袍，腰缠多层宽带，下缘可见另层布边，头缠浅色多褶头巾。",
+  "background": "尼布尔日记在 1763 年 7 月 26 日记载，伊玛目送给他的服装与也门上层人群所穿式样相近。他指向第 LXXI 版图。这里据 1776 年法语版的同一图式，版画由 Brun 绘、C. F. Fritsch 刻。",
+  "caveat": "版画原图有手持物和随身配件，展示图仅复原各层衣物。未经着色的原图不能辨识实际面料和色彩，不能据该纪念性图样概括当地平民穿着。",
+  "sources": [
+    [
+      "The IK Foundation · 日记 1763 年 7 月 26 日与第 LXXI 图的关联",
+      "https://www.ikfoundation.org/itextilis/carsten-niebuhrs-textile-observations.html"
+    ],
+    [
+      "尼布尔 1776 年法译本第 LXXI 图原版及书目",
+      "https://maps-prints.com/antique-fashion-costumes-prints/dress-of-the-arabs-of-distinction-in-yemen-antique-print-1776.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "另设人物不复刻原图姿势，保留大包头、阔斜袖外衣、点状花枝内袍与多折腰带。"
+  }
+}

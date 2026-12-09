@@ -1,0 +1,48 @@
+{
+  "id": "ye-saber-girl-orange-head-tie-1978",
+  "title": "萨比尔山少女的橘黄结巾、钉绣上衣与圆垂饰",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "萨那、扎马尔与中南部高地",
+  "yemenPeriod": "南北也门时期",
+  "date": 1978,
+  "yearRange": [
+    1978,
+    1978
+  ],
+  "when": "1978 年（档案著录）",
+  "indexPlace": "也门 · 塔伊兹省·萨比尔山（档案拍摄地）",
+  "place": "塔伊兹省·萨比尔山（档案拍摄地）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色服饰档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色服饰档案照片",
+  "material": "橘黄织巾、钉绣织物、银白色串珠及金色圆垂饰，材质成分未鉴定",
+  "short": "橘黄夹蓝纹的头巾在头顶结成双角，后幅下垂。深色上身布面密布浅色花叶，肩胸沿两路位置压浅蓝辫带，颈部戴短串珠和一片大圆垂饰。",
+  "background": "索朗日·奥里 1978 年在塔伊兹及附近地区拍摄的档案图像，现收录于法国地中海人文科学之家的也门童年虚拟展。该图为上身肖像，提供同一地点相较 1950 年代黑白档案更清楚的配色和饰物证据。",
+  "caveat": "照片未标注姓名、年龄与活动性质，年龄分组据图像约估，拍摄画幅只及上身。垂饰的实际金属、后身剪裁与完整领口结构未确认。独立模特另设站姿与环境。",
+  "sources": [
+    [
+      "法国地中海人文科学之家 · 奥里档案萨比尔山 1978 年（幻灯第 14 图）",
+      "https://www.mmsh.fr/expos/enfances-yemen/diaporama-look.html"
+    ],
+    [
+      "该展陈图版 SO-YE-04-101",
+      "https://www.mmsh.fr/expos/enfances-yemen/assets/images/fr-mmsh-mdq-icn-so-ye-04-101-683x1024-683x1024.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "复原橙蓝结巾、深色花叶上衣、浅蓝肩胸辫带、颈边串珠与黄圆垂饰。"
+  }
+}

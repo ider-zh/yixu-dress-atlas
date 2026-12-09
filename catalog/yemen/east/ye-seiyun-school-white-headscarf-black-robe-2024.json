@@ -1,0 +1,45 @@
+{
+  "id": "ye-seiyun-school-white-headscarf-black-robe-2024",
+  "title": "赛文女生的白色三角头巾与黑长衣",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "马里卜、哈德拉毛与迈赫拉",
+  "yemenPeriod": "1990 年以来的也门",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 12 月",
+  "indexPlace": "也门 · 哈德拉毛省 · 赛文（Sayun／Seiyun）",
+  "place": "哈德拉毛省 · 赛文（Sayun／Seiyun）",
+  "group": [
+    "女性",
+    "儿童",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会刊载的校园集体照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会刊载的校园集体照片",
+  "material": "不透明浅色头巾与深色长衣，纤维未注明",
+  "short": "照片中多名女生的白巾在胸前形成三角形，黑色长衣沿身垂下。部分人穿着其他颜色，照片同时保留了穿着变化。",
+  "background": "联合国儿童基金会发布拍摄于 2024 年 12 月的哈德拉毛赛文学校照片 UNI708834，记录当地一所学校的校园集体场景。图谱采用可见人数较多的黑白搭配作为单人演示。",
+  "caveat": "档案是远景集体照，不能辨认每位学生年龄、鞋履、每件长衣开合或纤维。复原的收口和鞋履为示意。",
+  "sources": [
+    [
+      "联合国儿童基金会也门 · 赛文校园照片 UNI708834",
+      "https://www.unicef.org/yemen/stories/fresh-start-building-future-through-education"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用一名当代女学生模特呈现白巾的胸前三角面与朴素松垂的黑色长衣。"
+  }
+}

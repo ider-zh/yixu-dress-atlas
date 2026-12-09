@@ -1,0 +1,49 @@
+{
+  "id": "ye-mahra-school-ceremonial-aqua-dress-2013",
+  "title": "迈赫拉校内传统服饰展的青绿色少女长衣",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "马里卜、哈德拉毛与迈赫拉",
+  "yemenPeriod": "1990 年以来的也门",
+  "date": 2013,
+  "yearRange": [
+    2013,
+    2013
+  ],
+  "when": "2013 年",
+  "indexPlace": "也门 · 迈赫拉省（展览档案的拍摄地域，学校名称未详）",
+  "place": "迈赫拉省（展览档案的拍摄地域，学校名称未详）",
+  "group": [
+    "女性",
+    "青少年",
+    "节庆展示"
+  ],
+  "era": "近现代",
+  "tags": [
+    "学术展览收藏的彩色活动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "学术展览收藏的彩色活动照片",
+  "material": "有光泽的青绿色衣料与浅色饰带，织物纤维未鉴定",
+  "short": "合影从左数居中的青绿长衣少女，胸前有醒目浅色横育克，裙身大面积保留纯色，近下摆以一条浅色几何纹宽带收边。",
+  "background": "法蒂玛·拜达尼收藏记录了 2013 年迈赫拉地区学校的传统服饰展示。参照相片前排右半边青绿色长衣人物，她身处中央金色配饰人物与右侧深色长衣人物之间。此为校内展示中的一次穿着记录。",
+  "caveat": "年龄组据展情和人物形象约估。照片未注明精确衣料、内搭与背面构造。缝合、替代鞋款与舞台以外的场景为独立重构。",
+  "sources": [
+    [
+      "法国地中海人文科学之家 · 拜达尼收藏，迈赫拉校园展示（幻灯第 1 图）",
+      "https://www.mmsh.fr/expos/enfances-yemen/diaporama-look.html"
+    ],
+    [
+      "该展陈的迈赫拉校园照片原图",
+      "https://www.mmsh.fr/expos/enfances-yemen/assets/images/223-identif-dfil-costumes-traditionnels-cole-mahra-1024x685-800x535.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "模拟青绿色长衣、胸部大幅浅色横饰、下摆浅色几何纹宽带，改用独立人物及站姿。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ye-socotra-dark-dress-leaf-headcloth-2004",
+  "title": "索科特拉妇女的深色长衣与浅叶纹头巾",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "索科特拉与海岛",
+  "yemenPeriod": "1990 年以来的也门",
+  "date": 2004,
+  "yearRange": [
+    2004,
+    2004
+  ],
+  "when": "2004 年 5 月刊发（摄影日期未详）",
+  "indexPlace": "也门 · 索科特拉岛（刊物标明的地域，具体地点未详）",
+  "place": "索科特拉岛（刊物标明的地域，具体地点未详）",
+  "group": [
+    "女性",
+    "成人",
+    "岛屿日常"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方服饰观察及黑白照片"
+  ],
+  "evidence": true,
+  "evidenceType": "地方服饰观察及黑白照片",
+  "material": "素面长衣、浅色叶形纹织巾，照片未标明纤维",
+  "short": "照片中的女子以深底浅叶纹布绕头侧，余幅卷过肩胸。深色袖口紧收，裙身布幅宽松，人物坐姿遮住腰部结构。",
+  "background": "索科特拉之友 2004 年 5 月通讯 Tayf 第 9 页刊载地方妇女照片与维塔利·瑙姆金有关 halaq 长衣的观察。文中记录较长的后衣片如何绕向臀部与前腰，以及银线条纹在部分衣物上的用法。照片提供深色衣身与有纹头巾搭配的穿用实例。",
+  "caveat": "照片未标定摄年、衣料与原色。报道所述束带和银线并不都能在图中看见。模特、站姿、被遮挡的裙身和下摆长度为独立示意。",
+  "sources": [
+    [
+      "索科特拉之友 · Tayf 2004 年 5 月号，第 9 页原始照片与 halaq 记录",
+      "https://www.friendsofsoqotra.org/Activities/pdfs/Tayf%20May%202004.pdf#page=9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "单人站姿复原深色宽松长衣及沿面部收拢、披至肩胸的深底浅叶纹长头巾。"
+  }
+}

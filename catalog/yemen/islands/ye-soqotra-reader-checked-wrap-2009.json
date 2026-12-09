@@ -1,0 +1,44 @@
+{
+  "id": "ye-soqotra-reader-checked-wrap-2009",
+  "title": "索科特拉岛年长读者的浅格头巾与翻领衫",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "索科特拉与海岛",
+  "yemenPeriod": "1990 年以来的也门",
+  "date": 2009,
+  "yearRange": [
+    2009,
+    2009
+  ],
+  "when": "2009 年 3 月",
+  "indexPlace": "也门 · 索科特拉岛 · Tayf 所记捐赠照片活动地点",
+  "place": "索科特拉岛 · Tayf 所记捐赠照片活动地点",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "索科特拉研究团体刊载的当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "索科特拉研究团体刊载的当代纪实照片",
+  "material": "浅色细格织物头巾、浅色翻领衫与浅色下身裹布，纤维未注明",
+  "short": "小格纹浅头巾沿额头折裹数层，翻领衫的上扣敞开。下身可见较宽的浅色布料在坐姿中覆盖腿部。",
+  "background": "《Tayf》2009 年 5 月刊第 12 页刊出三位兄弟在当年 3 月观看获赠照片的画面。条目取左侧读者，原图留下浅格头巾、前开翻领与衣料层次。",
+  "caveat": "年长为画面可见的形象，来源未注明实际年龄。照片里下身被坐姿与其他布料部分遮挡，复原裹法与颜色明度为示意。",
+  "sources": [
+    [
+      "Friends of Soqotra · Tayf 2009 年 5 月刊，第 12 页",
+      "https://www.friendsofsoqotra.org/Activities/pdfs/Tayf%20May%202009.pdf#page=12"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用不同年长模特的独立站姿呈现额前浅格包巾、淡色纽扣翻领与浅色下身布料。"
+  }
+}

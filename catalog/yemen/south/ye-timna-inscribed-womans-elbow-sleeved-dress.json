@@ -1,0 +1,44 @@
+{
+  "id": "ye-timna-inscribed-womans-elbow-sleeved-dress",
+  "title": "提姆纳铭文女像的肘袖直身裙",
+  "country": "也门",
+  "region": "南亚、西亚与高加索",
+  "yemenRegion": "亚丁、拉赫季与南部陆地",
+  "yemenPeriod": "古代南阿拉伯诸王国",
+  "date": 1,
+  "yearRange": [
+    -100,
+    99
+  ],
+  "when": "公元前 1 世纪至公元 1 世纪",
+  "indexPlace": "也门 · 舍卜沃省·拜汉谷地提姆纳（出土地）",
+  "place": "舍卜沃省·拜汉谷地提姆纳（出土地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "青铜立像"
+  ],
+  "evidence": true,
+  "evidenceType": "青铜立像",
+  "material": "肖像为青铜，原衣纤维未详",
+  "short": "女像穿一件领口较浅、袖口及肘的连身衣，裙身顺直，衣摆垂至小腿。发绺由耳旁落至肩侧。",
+  "background": "史密森尼国立亚洲艺术博物馆藏 S2013.2.357。馆方记录像于拜汉谷地的提姆纳出土。提姆纳为卡塔班王国都城。同类有铭供奉像为服饰轮廓提供了线索。",
+  "caveat": "青铜表面磨损，衣料、颜色、接缝、领口细部和脚部无从确定。复原使用素色布、补足双手和足部，裙长按雕像保留的下缘估计。",
+  "sources": [
+    [
+      "史密森尼国立亚洲艺术博物馆 · 提姆纳铭文青铜女像 S2013.2.357",
+      "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_S2013.2.357/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ye_middle",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立真人重现浅领、及肘袖及小腿长度的直身裙，素色布与裸足为试穿示意。"
+  }
+}
