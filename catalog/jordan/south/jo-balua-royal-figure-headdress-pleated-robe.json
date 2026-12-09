@@ -1,0 +1,61 @@
+{
+  "id": "jo-balua-royal-figure-headdress-pleated-robe",
+  "title": "巴卢阿石碑中央男性的贴头帽与横竖褶礼袍",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "南部高地、佩特拉与亚喀巴",
+  "jordanPeriod": "史前至铁器时代与波斯时期",
+  "date": -1225,
+  "yearRange": [
+    -1325,
+    -1100
+  ],
+  "when": "公元前 14 世纪末至前 12 世纪后半叶（风格估年）",
+  "indexPlace": "约旦 · 卡拉克省·巴卢阿遗址，地表发现地",
+  "place": "卡拉克省·巴卢阿遗址，地表发现地",
+  "group": [
+    "男性形象",
+    "成年形象",
+    "礼仪"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "晚青铜时代石碑浮雕"
+  ],
+  "evidence": true,
+  "evidenceType": "晚青铜时代石碑浮雕",
+  "material": "玄武岩碑；帽和衣料的原始材料、颜色无存",
+  "short": "中央人物的头饰在额前压低，冠顶略拱，后缘贴头。长礼袍一侧排列细横褶，另一侧的纵褶延至下摆。",
+  "background": "约旦卡拉克高原的巴卢阿石碑下格有三人，中央人物面向左方。本条只取这一位。沃德与马丁把长衣与埃及晚青铜时代礼袍比较，并将头饰与埃及画中常被归为沙苏的头饰类比。后续研究指出，浮雕风格支持前 14 世纪末至前 12 世纪后半叶的宽断代。",
+  "caveat": "石碑没有明确的出土层位，铭文至今未释读，中央人物的身份不能单凭服饰认定。浮雕较浅，衣物内外层、下摆裁法、纤维与颜色须推定。新图着重比较贴头轮廓与横纵褶的方向。",
+  "sources": [
+    [
+      "美国考古研究中心档案 · 巴卢阿三人像石碑的出土地及年代",
+      "https://archives.acorjordan.org/s/acor/item/95586"
+    ],
+    [
+      "圣经考古学会 · 巴卢阿石碑正面照片及说明",
+      "https://library.biblicalarchaeology.org/images/bsba420603300ljpg/"
+    ],
+    [
+      "《圣经考古评论》· 巴卢阿石碑正面图 7",
+      "https://www.academia.edu/figures/8972310/figure-7-balua-stele-the-balua-steleusually-dated-to-the"
+    ],
+    [
+      "约旦文物局年刊 · 沃德与马丁对头饰、礼袍与铭文的研究",
+      "https://publication.doa.gov.jo/uploads/publications/56/ADAJ_1964_8_9-5-29.pdf#page=12"
+    ],
+    [
+      "布鲁斯与卡罗琳·劳特利奇 · 巴卢阿石碑断代与图像再研究",
+      "https://www.academia.edu/6079620/The_Balua_Stele_Revisited"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_mid",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "真人静立展示低贴头帽与衣身横纵褶的区别，略带色差的头布和浅色衣料属于推定。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "jo-karak-matraga-double-drape-1950s",
+  "title": "卡拉克 Matraga 黑长衣的侧绣条与蓝饰下摆",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "南部高地、佩特拉与亚喀巴",
+  "jordanPeriod": "独立初期与约旦两岸",
+  "date": 1955,
+  "yearRange": [
+    1950,
+    1959
+  ],
+  "when": "约 1950 年代（图录断代）",
+  "indexPlace": "约旦 · 卡拉克省·卡拉克，维达德·卡瓦尔藏衣的归属地点",
+  "place": "卡拉克省·卡拉克，维达德·卡瓦尔藏衣的归属地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有原件图的服装图录"
+  ],
+  "evidence": true,
+  "evidenceType": "有原件图的服装图录",
+  "material": "原件图可辨深色底布和彩线；纤维、染料配方及腰带原配未详",
+  "short": "长衣大面留黑，胸中有数条窄彩绣，袖根近胸与裙侧另分布纵条。低处蓝边与更细的彩绣沿下摆横走。",
+  "background": "Folkglory 服饰史图录曾并展维达德·卡瓦尔所藏卡拉克衣与马安大衣，本条只取图片左侧的一件黑色 Matraga（亦见转写 matraqa）。图录说明卡拉克衣与萨尔特双折兜式长衣存在穿法联系，节庆款会使用十字绣。",
+  "caveat": "原件未穿着；复原让衣身借腰带收起一折，并保留部分侧绣位置。腰带、内搭、鞋和精细针数未由单张图确定。",
+  "sources": [
+    [
+      "Folkglory · 维达德·卡瓦尔所藏卡拉克 Matraga 照片及衣型说明",
+      "https://www.folkglory.com/jordan"
+    ],
+    [
+      "提拉兹 · 中部、卡拉克与河谷的双折兜式裙腰带实物说明",
+      "https://app.tirazcentre.org/area/10"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用新模特把长衣收折于腰部，保留左侧藏品所见黑底、纵彩线、收束后放开的裙身及藏蓝色下边。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "jo-petra-hayyan-laurel-brow-crown",
+  "title": "佩特拉哈扬奉献碑上女神的叶形额冠",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "南部高地、佩特拉与亚喀巴",
+  "jordanPeriod": "希腊化、纳巴泰、罗马与东罗马",
+  "date": 30,
+  "yearRange": [
+    1,
+    50
+  ],
+  "when": "公元 1 世纪前半叶（佩特拉博物馆断代）",
+  "indexPlace": "约旦 · 马安省·佩特拉翼狮神庙，出土地",
+  "place": "马安省·佩特拉翼狮神庙，出土地",
+  "group": [
+    "女性图像",
+    "成年形象",
+    "宗教形象"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "纳巴泰奉献碑石刻"
+  ],
+  "evidence": true,
+  "evidenceType": "纳巴泰奉献碑石刻",
+  "material": "馆录为砂岩，额冠实际用材与颜色未详",
+  "short": "石碑眉上有一条低扁的叶形额饰，细叶由中心沿额横向展开，正中留下一个圆凹位。",
+  "background": "佩特拉博物馆将翼狮神庙出土的哈扬奉献碑断在公元 1 世纪前半叶。铭文记载哈扬及其父名，未写出女神本名。大都会艺术博物馆展录提供同一编号 JP 13483，把年代列到 1–2 世纪。",
+  "caveat": "圆凹位可能曾嵌饰，具体材料无法确认。叶带之外的边框属于石碑构图，未作为服饰复原。额饰材质、发型与肩衣是演示推定；神庙女神图像不能直接代表日常穿戴。",
+  "sources": [
+    [
+      "佩特拉博物馆 · 纳巴泰展厅、哈扬奉献碑和出土背景",
+      "https://petramuseum.jo/en-us/exhibitions/active-nabataeans/"
+    ],
+    [
+      "约旦艺术目的地 · 奉献碑 JP 13483 展示照片与冠饰解释",
+      "https://universes.art/en/art-destinations/jordan/petra/winged-lions-temple/view-2"
+    ],
+    [
+      "大都会艺术博物馆 · 公元 1–2 世纪佩特拉石刻展览图册",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_A_Picture_Album.pdf#page=48"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_mid",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立真人演示眉上低平叶纹额带和中间圆形凹位，现代模特面貌、冠材、发式与肩衣另设。"
+  }
+}

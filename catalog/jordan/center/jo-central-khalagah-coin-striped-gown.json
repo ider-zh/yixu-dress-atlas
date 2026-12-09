@@ -1,0 +1,44 @@
+{
+  "id": "jo-central-khalagah-coin-striped-gown",
+  "title": "约旦中部 Khalagah 黑长衣的垂角袖、银币与蓝边",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "中部高地、安曼与死海沿岸",
+  "jordanPeriod": "奥斯曼时期",
+  "date": 1897,
+  "yearRange": [
+    1880,
+    1915
+  ],
+  "when": "19 世纪末至 20 世纪初（馆录断代）",
+  "indexPlace": "约旦 · 约旦中部（馆录归为中部式样，具体制作地点未详）",
+  "place": "约旦中部（馆录归为中部式样，具体制作地点未详）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服装实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服装实物",
+  "material": "中国棉布、银币；机织、机绣，依馆录",
+  "short": "深色长衣前开口，前胸有纵向细线与银币，宽大长袖生出下垂尖角，裙脚两道蓝横边。馆录原件长三米，穿用时可借腰带调节衣身长度。",
+  "background": "约旦服饰与首饰博物馆 71.087 藏品以极长衣身、垂角袖、细长的装饰行和奥斯曼钱币区分。这些特点由实物图可观。馆录也记载长袖可牵过头带。",
+  "caveat": "形制、布色、钱币和蓝边依据馆藏。复原保留双袖垂下，未将其跨系于头带；衣长束折、腰带、贴身层次和鞋以示意补足。馆方仅登记来源为约旦。",
+  "sources": [
+    [
+      "约旦服饰与首饰博物馆／无国界博物馆 · Khalagah 71.087 实物、材质及穿法",
+      "https://sharinghistory.museumwnf.org/database_item.php?id=object;AWE;jo;2;en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_mod",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "新模特展示黑底、细红绣线、胸前银币、极宽尖垂长袖及两道蓝边，用腰间收挽呈现可着用的长度。"
+  }
+}

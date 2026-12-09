@@ -1,0 +1,52 @@
+{
+  "id": "jo-qazone-child-purple-pinstripe-tunic",
+  "title": "死海南端卡宗墓地有紫色细织条的儿童衣片",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "中部高地、安曼与死海沿岸",
+  "jordanPeriod": "希腊化、纳巴泰、罗马与东罗马",
+  "date": 175,
+  "yearRange": [
+    1,
+    300
+  ],
+  "when": "约公元 1–3 世纪",
+  "indexPlace": "约旦 · 卡拉克省·死海南端希尔拜特卡宗墓地，出土地",
+  "place": "卡拉克省·死海南端希尔拜特卡宗墓地，出土地",
+  "group": [
+    "儿童",
+    "性别未详"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "发掘出土服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "发掘出土服饰实物",
+  "material": "古代织物残片，存紫色细织条；底布纤维未详",
+  "short": "儿童衣片保留袖形及腋下走向，领口边缘仍见细紫条纹和织饰。碎片因入葬时改作裹布而留有纵向压折。",
+  "background": "大英博物馆保护人员哈里森与斯莫利发表的修复报告图 4 登记这件短衣为 2004,0910.8（Tex. 36）。报告所见宽约 34、长约 71 厘米，按仍有折痕的残片量取。墓地中相当一部分原有衣物在入葬前拆开作包裹。",
+  "caveat": "残片可以确认衣袖腋下的形状和紫色织条。完整衣长、底布初始色、左右纹饰对称性、鞋履及儿童具体年龄不能从这一件残片确定。展示图使用短幅织饰和膝下衣摆说明衣物关系。",
+  "sources": [
+    [
+      "大英博物馆保护人员论文 · 儿童衣片 2004,0910.8 的图 4",
+      "https://www.academia.edu/figures/45158453/figure-4-net-overlay-fabric-was-extended-to-the-tunics"
+    ],
+    [
+      "哈里森、斯莫利 · 卡宗纺织品的保存研究与纤维界定",
+      "https://www.academia.edu/38173626/The_care_conservation_and_study_of_archaeological_textiles_from_Jordan_and_Sudan_with_particular_reference_to_the_Fourth_Nile_Cataract_mummies"
+    ],
+    [
+      "约旦文物局 · 卡宗发掘与服装保存环境报告",
+      "https://publication.doa.gov.jo/uploads/publications/208/SHAJ_2019_13_-433-446.pdf"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_mid",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以儿童真人演示短袖与腋下构形、领缘有限的紫色细条和宽直衣身，补出衣摆与鞋。"
+  }
+}

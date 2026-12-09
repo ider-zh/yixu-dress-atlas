@@ -1,0 +1,49 @@
+{
+  "id": "jo-zaatari-youth-orange-football-vest-2025",
+  "title": "扎阿塔里营地女学生的橙色足球训练背心",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "东部荒漠与绿洲",
+  "jordanPeriod": "1967 年以来的约旦",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年 3 月公开",
+  "indexPlace": "约旦 · 马夫拉克省·扎阿塔里难民营，原报道学校球场",
+  "place": "马夫拉克省·扎阿塔里难民营，原报道学校球场",
+  "group": [
+    "女性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实摄影",
+  "material": "橙背心与灰色条料、深色校服与长裤；纤维未详",
+  "short": "黑色头巾搭深青绿翻领校服，外套亮橙色背心。背心有两道横向银灰色反光条，配深色长裤和白运动鞋。",
+  "background": "联合国儿童基金会约旦办事处 2025 年 3 月 20 日的报道记录扎阿塔里难民营的一名十三岁女生上体育课。第二张运动照居中的黑头巾女生与首张肖像互证，显示体育活动如何在校服外加穿识别背心。",
+  "caveat": "报道日期可查，拍摄日和织物成分未提供。所示背心是该次活动用衣，不代表一般在地校服。",
+  "sources": [
+    [
+      "联合国儿童基金会约旦办事处 · 扎阿塔里营地球场报道及照片",
+      "https://www.unicef.org/jordan/stories/school-sports-fields-provide-leen-place-play"
+    ],
+    [
+      "联合国难民署 · 扎阿塔里营地所在地",
+      "https://data.unhcr.org/en/situations/syria/location/53"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "按照片复原绿翻领制服、黑头巾、双反光条橙背心与裤鞋，以全新人物在室内站姿呈现。"
+  }
+}

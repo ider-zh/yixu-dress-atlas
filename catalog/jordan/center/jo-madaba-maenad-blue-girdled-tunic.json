@@ -1,0 +1,48 @@
+{
+  "id": "jo-madaba-maenad-blue-girdled-tunic",
+  "title": "马达巴酒神行列镶嵌画的蓝色系腰长衣",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "中部高地、安曼与死海沿岸",
+  "jordanPeriod": "希腊化、纳巴泰、罗马与东罗马",
+  "date": 525,
+  "yearRange": [
+    500,
+    550
+  ],
+  "when": "约公元 6 世纪前半叶",
+  "indexPlace": "约旦 · 马达巴省·马达巴卫城南坡住宅地面，出土地",
+  "place": "马达巴省·马达巴卫城南坡住宅地面，出土地",
+  "group": [
+    "女性图像",
+    "成年形象"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "东罗马地面镶嵌画"
+  ],
+  "evidence": true,
+  "evidenceType": "东罗马地面镶嵌画",
+  "material": "以石质镶嵌表示蓝衣和暖色细节；原衣纤维未详",
+  "short": "画面左侧的女崇拜者穿带长纵褶的蓝衣，腰间有细暖色线，转身时下摆形成展开的弧线。",
+  "background": "马达巴博物馆现存的一幅酒神行列地面镶嵌画来自古城南坡住宅，画面左侧的迈那得斯与右侧的萨堤尔为希腊罗马神话人物。米凯莱·皮奇里洛按同城镶嵌画作坊与风格，把这片地面大致系于 6 世纪前半叶。",
+  "caveat": "蓝色衣身、腰际暖色细线和长褶为图像线索。舞姿与地面损缺遮住一部分衣服，具体袖法、领式及衣料无从判定。试穿取静立姿势并补出鞋，神话画面对日常服饰只提供间接证据。",
+  "sources": [
+    [
+      "马达巴考古博物馆展品 · 酒神行列镶嵌画局部照片及断代",
+      "https://universes.art/en/art-destinations/jordan/madaba/archaeological-museum/bacchic-procession-3"
+    ],
+    [
+      "美国考古研究中心 · 马达巴与当地东罗马镶嵌画的考古背景",
+      "https://acorjordan.org/madaba/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_mid",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "真人使用静立姿态展示蓝灰色长衣、暖色细腰带与多道垂褶，局部肩袖、面料与鞋作演示推定。"
+  }
+}

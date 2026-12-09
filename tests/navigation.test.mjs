@@ -3216,3 +3216,40 @@ test("Syria combines region, period and infant filters with a stable detail link
   assert.equal(atlas.node("#syria-region-filter").hidden, true);
   assert.equal(atlas.writtenUrl().searchParams.has("syriaRegion"), false);
 });
+
+test("Jordan shows its eight historical periods before catalogue records are loaded", () => {
+  const atlas = load("?view=time&country=约旦",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "约旦"))');
+  assert.equal(atlas.node("#heading").textContent, "约旦服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#jordan-region-filter").hidden, true);
+});
+
+test("Jordan combines region, period and infant filters with a stable detail link", () => {
+  const countryPage = load("?view=time&country=约旦");
+  const records = countryPage.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.jordanPeriod)).size, 8);
+  assert.equal(new Set(records.map(item => item.jordanRegion)
+    .filter(region => region !== "地点未详")).size, 4);
+  assert(countryPage.node("#period-rail").children.slice(1).every(period => !period.disabled));
+  assert(records.every(item => item.imageReview?.status === "verified"));
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const params = new URLSearchParams({ view: "time", country: "约旦",
+    jordanRegion: "中部高地、安曼与死海沿岸", period: "独立初期与约旦两岸", who: "婴幼儿" });
+  const atlas = load("?" + params + "#jo-iraqal-amir-infant-patchwork-cap-1961");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#jordan-region").value, "中部高地、安曼与死海沿岸");
+  assert.equal(atlas.node("#who").value, "婴幼儿");
+  const filtered = atlas.evaluate("getItems()");
+  assert(filtered.some(item => item.id === "jo-iraqal-amir-infant-patchwork-cap-1961"));
+  assert(filtered.every(item => item.jordanRegion === "中部高地、安曼与死海沿岸"
+    && item.jordanPeriod === "独立初期与约旦两岸" && item.group.includes("婴幼儿")));
+  atlas.evaluate('setCountry("叙利亚")');
+  assert.equal(atlas.node("#jordan-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("jordanRegion"), false);
+});

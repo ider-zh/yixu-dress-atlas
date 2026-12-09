@@ -1,0 +1,48 @@
+{
+  "id": "jo-azraq-girl-layered-floral-top-2016",
+  "title": "阿兹拉克营地女孩的红巾与圆点碎花叠穿",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "东部荒漠与绿洲",
+  "jordanPeriod": "1967 年以来的约旦",
+  "date": 2016,
+  "yearRange": [
+    2016,
+    2016
+  ],
+  "when": "2016 年 2–3 月",
+  "indexPlace": "约旦 · 扎尔卡省·阿兹拉克难民营，影像拍摄地",
+  "place": "扎尔卡省·阿兹拉克难民营，影像拍摄地",
+  "group": [
+    "儿童",
+    "女孩"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有时间地点的纪实视频"
+  ],
+  "evidence": true,
+  "evidenceType": "有时间地点的纪实视频",
+  "material": "两层头巾与印花浅色织物，纤维成分未详",
+  "short": "画面中间女孩额前露出绿色内帽，酒红头巾垂到胸前。浅底短袖衣印有黑点、粉色花朵，叠穿玫红长袖。",
+  "background": "约翰·格林于 2016 年拍摄约旦阿兹拉克营地中的叙利亚难民家庭。影像记录了迁徙背景下有明确时间和地点的日常穿着。",
+  "caveat": "此条记录叙利亚女孩在约旦营地的穿用情景。下身与鞋未完整入镜，复原仅用于补全轮廓；照片不能判定面料。",
+  "sources": [
+    [
+      "2016 年阿兹拉克营地影像，原视频 02:16 帧",
+      "https://commons.wikimedia.org/wiki/File:Azraq_Refugee_Camp_John_Green_2016_17.png"
+    ],
+    [
+      "联合国难民署 · 2016 年阿兹拉克营地资料与拍摄地所在省份",
+      "https://data.unhcr.org/en/documents/details/43339"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "另设儿童模特、站姿与场景，仅比对绿色额前内帽、酒红巾、圆点花卉外衣和玫红内袖。"
+  }
+}

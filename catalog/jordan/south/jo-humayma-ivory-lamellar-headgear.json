@@ -1,0 +1,44 @@
+{
+  "id": "jo-humayma-ivory-lamellar-headgear",
+  "title": "胡迈迈象牙板男子的分片帽盔与弧纹胸部覆层",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "南部高地、佩特拉与亚喀巴",
+  "jordanPeriod": "伊斯兰早期与区域王朝",
+  "date": 725,
+  "yearRange": [
+    701,
+    750
+  ],
+  "when": "公元 8 世纪上半叶",
+  "indexPlace": "约旦 · 马安省·胡迈迈遗址，发掘地",
+  "place": "马安省·胡迈迈遗址，发掘地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "经考古发掘的象牙浮雕"
+  ],
+  "evidence": true,
+  "evidenceType": "经考古发掘的象牙浮雕",
+  "material": "原件为象牙，人体服装和护层的材料与色彩未详",
+  "short": "男性侧首上戴略尖的帽盔，帽面刻数列细片，头侧和颌旁有下垂片。身体正面有多列相叠的圆弧轮廓。",
+  "background": "亚喀巴考古博物馆的象牙板出自胡迈迈阿拔斯家族早年居住的宫邸，馆录按层位和伴出陶器定为倭马亚时期。雕片可能曾借小孔固定在柜门，制作地无从确定。馆录将所戴帽饰辨为军用头具。",
+  "caveat": "可辨的是帽盔边线、细片、脸侧垂片和胸部弧形纹，雕板残处不支持完整护层的构造判断。复原的金属或皮革质感、颜色、下装和鞋均为推定。浮雕服饰未必是当地常服。",
+  "sources": [
+    [
+      "亚喀巴考古博物馆／无国界博物馆 · 胡迈迈象牙板原件、出土地与断代",
+      "https://islamicart.museumwnf.org/database_item.php?id=object;isl;jo;mus01_d;15;en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_mod",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "模特不持浮雕物件，以放松站姿演示带横列细片与颌侧垂片的帽盔及胸前弧纹；层状护衣的构造和配色为推定。"
+  }
+}

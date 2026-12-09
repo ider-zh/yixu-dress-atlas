@@ -1,0 +1,44 @@
+{
+  "id": "jo-iraqal-amir-infant-patchwork-cap-1961",
+  "title": "伊拉克阿米尔幼儿的滚边布帽与紫色长袖",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "中部高地、安曼与死海沿岸",
+  "jordanPeriod": "独立初期与约旦两岸",
+  "date": 1961,
+  "yearRange": [
+    1961,
+    1961
+  ],
+  "when": "1961 年",
+  "indexPlace": "约旦 · 安曼省·伊拉克阿米尔村，档案所记拍摄地",
+  "place": "安曼省·伊拉克阿米尔村，档案所记拍摄地",
+  "group": [
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家族彩色档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "家族彩色档案照片",
+  "material": "轻软布帽、针织或梭织衣料的纤维未鉴定",
+  "short": "幼儿戴深色贴头软帽，额前有窄彩边，顶上有突出小布端。紫色长袖外可见深色拼花样布幅，颈前另有暗红布条。",
+  "background": "美国研究中心收藏保罗和南希·拉普拍摄的伊拉克阿米尔村家庭彩色幻灯片。档案 NL_J_2_S_35_022 点名幼儿苏拜耶，画面中靠右由祖母抱着。相片保留了软帽、颈布和上衣叠搭的日常细节。",
+  "caveat": "下身和帽后结构被遮挡，复原的防寒裤袜和帽顶缝法为示意；不能确定胸前深色布幅是否单独一件。",
+  "sources": [
+    [
+      "美国研究中心 · 拉普档案 NL_J_2_S_35_022",
+      "https://archives.acorjordan.org/s/acor/item/104502"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "新生面孔与室内坐姿独立生成，复核额前窄滚边、突出的布帽顶端、紫色袖子和暗红颈布。"
+  }
+}

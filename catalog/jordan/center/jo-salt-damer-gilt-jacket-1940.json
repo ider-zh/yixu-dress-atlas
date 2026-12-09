@@ -1,0 +1,49 @@
+{
+  "id": "jo-salt-damer-gilt-jacket-1940",
+  "title": "萨尔特 Damer 节庆外衣的深蓝毡与钉金线纹",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "中部高地、安曼与死海沿岸",
+  "jordanPeriod": "奥斯曼撤出与外约旦酋长国",
+  "date": 1940,
+  "yearRange": [
+    1935,
+    1945
+  ],
+  "when": "约 1940 年（馆录断代）",
+  "indexPlace": "约旦 · 拜勒加省·萨尔特（提拉兹归入萨尔特及约旦中部服饰）",
+  "place": "拜勒加省·萨尔特（提拉兹归入萨尔特及约旦中部服饰）",
+  "group": [
+    "女性",
+    "成人",
+    "节庆"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服装实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服装实物",
+  "material": "毡料与镀金线；图案以钉线绣固定（馆录）",
+  "short": "深蓝短衣无领敞前，双襟各排一条长纹饰。窄亮边沿前襟、直袖口和下缘转折，袖上的小纹与深色底面相间。",
+  "background": "提拉兹馆藏把这类 Damer 记作中部地区的女式节庆短外套。该馆认出前面的一些花束与珠状动机。钉线绣将较亮的装饰线用细针脚固定在毡面，适合在深色底上排成连续的窄轮廓。",
+  "caveat": "实物平铺可以确认敞前、袖口和装饰布局。复原保留深蓝基底与图纹间距，针脚、内搭和头巾按展示需要简化或补足。",
+  "sources": [
+    [
+      "提拉兹 · 萨尔特地区藏品，约 1940 年 Damer Jacket",
+      "https://app.tirazcentre.org/area/10"
+    ],
+    [
+      "提拉兹 · Damer Jacket 馆藏展示图",
+      "https://app.tirazcentre.org/storage/124/conversions/01JDPHFFPC0FW2NE33F31EP42A-home.webp"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "真人新模特展示平毡质地、短直敞襟、镜向双列长纹、细金线缘与袖上稀疏图案。"
+  }
+}

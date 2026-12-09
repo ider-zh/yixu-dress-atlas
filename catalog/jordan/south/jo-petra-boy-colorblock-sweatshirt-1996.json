@@ -1,0 +1,44 @@
+{
+  "id": "jo-petra-boy-colorblock-sweatshirt-1996",
+  "title": "佩特拉男孩的拼肩圆领上衣与绿长裤",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "南部高地、佩特拉与亚喀巴",
+  "jordanPeriod": "1967 年以来的约旦",
+  "date": 1996,
+  "yearRange": [
+    1995,
+    1997
+  ],
+  "when": "约 1996 年",
+  "indexPlace": "约旦 · 马安省·佩特拉遗址内，照片所记拍摄地",
+  "place": "马安省·佩特拉遗址内，照片所记拍摄地",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地点和约略时间的彩色摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "有地点和约略时间的彩色摄影",
+  "material": "圆领长袖上衣、深绿长裤，具体纤维未详",
+  "short": "浅灰圆领长袖在两侧肩头拼入暗珊瑚红衣片。长裤为松束口的深绿色，裤腰有收褶，原图男孩赤足。",
+  "background": "摄影者 Duschan1944 将照片标为约 1996 年在约旦佩特拉拍摄。画面中间为一名在遗址卖小石头的男孩，照片清楚保留日常成衣的拼色方式和裤脚轮廓。",
+  "caveat": "拍摄年为摄影者约记，未获精确日期。色相受原照片影响；胸前局部图样被双手遮挡，复原中用抽象色块略示。",
+  "sources": [
+    [
+      "Duschan1944 · 维基共享资源佩特拉男孩原照与约记年份",
+      "https://commons.wikimedia.org/wiki/File:Steineverk%C3%A4ufer_in_Petra.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "另设虚拟儿童站姿和场景，示意灰上衣的暗红拼肩、松束口绿长裤与原图赤足穿用。"
+  }
+}

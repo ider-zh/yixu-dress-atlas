@@ -1,0 +1,48 @@
+{
+  "id": "jo-karak-woman-braids-embroidered-edging",
+  "title": "卡拉克女子的纹样包额、双辫与波纹镶边",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "南部高地、佩特拉与亚喀巴",
+  "jordanPeriod": "奥斯曼时期",
+  "date": 1906,
+  "yearRange": [
+    1898,
+    1914
+  ],
+  "when": "约 1898–1914 年（照片目录断代）",
+  "indexPlace": "约旦 · 卡拉克省·卡拉克（档案辨识的穿着者来源；摄地未详）",
+  "place": "卡拉克省·卡拉克（档案辨识的穿着者来源；摄地未详）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏玻璃底片"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏玻璃底片",
+  "material": "灰阶照片可分辨织带、刺绣和垂饰形状，织料及颜色未详",
+  "short": "额前宽带有密排小方纹与成块的较深图形。两条长粗辫垂到胸前，深披衣两侧饰以浅色波纹长边，边旁散见卷曲线条和垂饰。",
+  "background": "美国国会图书馆马特森照片收藏所载 matpc.06832 原档由耶路撒冷美国侨民社团摄影部拍摄。后来的编目研究将穿着者辨为来自卡拉克定居城镇的女子，可能为酋长之妻，衣物也可能来自其他地方。这些身份与衣物产地属于档案所述推定。",
+  "caveat": "照片只提供半身细节，衣摆长度、足衣、纤维和实物原色均未详。复原使用新模特展示额带与披衣关系，适度简化刺绣和垂件，未根据发式给个人认定宗教身份。",
+  "sources": [
+    [
+      "美国国会图书馆 · 马特森藏 matpc.06832 玻璃底片、断代与穿着者考释",
+      "https://www.loc.gov/pictures/item/2019698112/"
+    ],
+    [
+      "维基共享资源 · 美国国会图书馆底片全尺寸数字副本",
+      "https://commons.wikimedia.org/wiki/File:Costumes_and_characters,_etc._Bust_of_a_Bedouin_woman_LOC_matpc.06832.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_mod",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用斜侧独立真人演示图案宽额带、双长辫及深披衣两路浅波纹镶边，颜色、线材和下缘延长属于示意。"
+  }
+}

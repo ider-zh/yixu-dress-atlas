@@ -1,0 +1,49 @@
+{
+  "id": "jo-amman-ammonite-king-atef-shawl",
+  "title": "安曼城堡山亚扪王像的三叶冠与斜搭披巾",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "中部高地、安曼与死海沿岸",
+  "jordanPeriod": "史前至铁器时代与波斯时期",
+  "date": -750,
+  "yearRange": [
+    -770,
+    -730
+  ],
+  "when": "约公元前 750 年",
+  "indexPlace": "约旦 · 安曼城堡山，馆录出土地",
+  "place": "安曼城堡山，馆录出土地",
+  "group": [
+    "男性",
+    "成人",
+    "王室形象"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "铁器时代石雕"
+  ],
+  "evidence": true,
+  "evidenceType": "铁器时代石雕",
+  "material": "石像为灰色硬石，冠和衣料材质未详",
+  "short": "冠中央略高，两侧各有一枚圆钝上弯的突起，额前有一圈横带。长衣外缘两条斜线显示披巾横过胸腹，贴身下衣直垂至踝上。",
+  "background": "约旦博物馆将该石像断在铁器时代二期约公元前 750 年，认出埃及式阿特夫冠和按阿拉米—叙利亚方式披在长衣上的披巾。像上无铭文，馆方依据冠、服饰和正式姿势推定王室身份。",
+  "caveat": "石像可支持冠形、披巾方向和下衣轮廓，未保留衣色、纤维、背部缠裹方式和确切穿着者年龄。复原的赭色披巾、素色长衣与鞋类只作搭配示意。",
+  "sources": [
+    [
+      "约旦博物馆 · 亚扪王像、城堡山出土记录及图像",
+      "https://jm-qr-objects.jo/en/objects/ammonite-king-statue"
+    ],
+    [
+      "美国考古研究中心 · 亚扪王与神石像的图像辨识",
+      "https://publications.acorjordan.org/2022/05/10/ammonite-kings-and-gods-in-stone/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_mid",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "不同面貌与站姿的真人展示圆钝三叶冠、双斜边披巾和窄直衣摆，配色、纤维、鞋与背面固定法是推定。"
+  }
+}

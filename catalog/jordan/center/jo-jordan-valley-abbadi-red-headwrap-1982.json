@@ -1,0 +1,44 @@
+{
+  "id": "jo-jordan-valley-abbadi-red-headwrap-1982",
+  "title": "约旦河谷阿巴迪家庭女子的红色背垂头巾",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "中部高地、安曼与死海沿岸",
+  "jordanPeriod": "1967 年以来的约旦",
+  "date": 1982,
+  "yearRange": [
+    1981,
+    1983
+  ],
+  "when": "1981–1983 年",
+  "indexPlace": "约旦 · 约旦河谷·阿尔塔利卜家庭，村名未见于档案",
+  "place": "约旦河谷·阿尔塔利卜家庭，村名未见于档案",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "人类学调查彩色幻灯片"
+  ],
+  "evidence": true,
+  "evidenceType": "人类学调查彩色幻灯片",
+  "material": "红色厚软巾料、深色衣料，纤维未鉴定",
+  "short": "红巾在冠顶交叠固定，带蓝绿、淡色圆形和棱形的窄纹边，布尾向背后垂落。灰色辫发从巾下露出，衣身以深蓝黑为主。",
+  "background": "琳达·莱恩田野档案 LL_J_S_0033 记录移居约旦河谷的阿巴迪贝都因家庭。画中右侧女子俯身料理火灶，后侧角度保留了红巾包法和布尾长度。",
+  "caveat": "原片无人物年龄，年长仅依据目视灰发和外观；衣服正面结构、鞋履、纤维和纹边针法不详。复原以素面补齐。",
+  "sources": [
+    [
+      "美国研究中心 · 莱恩田野档案 LL_J_S_0033",
+      "https://archives.acorjordan.org/s/acor/item/60217"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用新年长模特的站姿侧背照复原红巾窄纹边、长尾和外露灰辫，替换原照火灶场景。"
+  }
+}

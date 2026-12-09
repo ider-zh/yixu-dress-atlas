@@ -1,0 +1,49 @@
+{
+  "id": "jo-jerash-roman-civic-toga",
+  "title": "杰拉什罗马荣誉像的弧褶托加与合口鞋",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "北部山地、伊尔比德与北段约旦河谷",
+  "jordanPeriod": "希腊化、纳巴泰、罗马与东罗马",
+  "date": 150,
+  "yearRange": [
+    130,
+    170
+  ],
+  "when": "约公元 2 世纪中叶",
+  "indexPlace": "约旦 · 杰拉什省·格拉萨东浴场一带，出土地",
+  "place": "杰拉什省·格拉萨东浴场一带，出土地",
+  "group": [
+    "男性",
+    "成人",
+    "公共礼服"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "大理石荣誉雕像"
+  ],
+  "evidence": true,
+  "evidenceType": "大理石荣誉雕像",
+  "material": "雕像为大理石，原衣面料、配色未详",
+  "short": "重叠衣褶从左肩斜过胸前，大幅托加（toga）在腹前下垂成深弧。左侧另有一片布直落到脚边，脚穿有包裹脚面的鞋。",
+  "background": "约旦博物馆馆陈将东浴场附近出土的杰拉什男像定在公元 2 世纪中叶，指出托加与罗马公民身份相联，并据鞋履推断雕像表现的是具骑士等级身份者。此类石像陈列于公共空间。",
+  "caveat": "雕像已失去头部，穿着者五官、精确年龄及衣物染色均无记录。试穿采用素色羊毛质感呈现衣褶，袖长、鞋色及合口鞋的具体结构为推定。",
+  "sources": [
+    [
+      "约旦博物馆馆陈 · 杰拉什托加男性荣誉像的馆方解说与照片",
+      "https://universes.art/en/art-destinations/jordan/amman/museums/jordan-museum/roman-period/statue-man"
+    ],
+    [
+      "《美国考古学杂志》· 杰拉什东浴场大理石雕塑研究",
+      "https://ajaonline.org/article/1371/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_mid",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "真人正侧站姿展示肩际斜褶、腰间折回、深弧垂褶和侧垂长片，衣色、鞋色及鞋面结构示意。"
+  }
+}

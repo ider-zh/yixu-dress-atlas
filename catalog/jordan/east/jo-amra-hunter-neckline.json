@@ -1,0 +1,52 @@
+{
+  "id": "jo-amra-hunter-neckline",
+  "title": "阿姆拉小宫猎人壁画的深缘上衣",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "东部荒漠与绿洲",
+  "jordanPeriod": "伊斯兰早期与区域王朝",
+  "date": 730,
+  "yearRange": [
+    711,
+    750
+  ],
+  "when": "公元 8 世纪上半叶（约 711 年以后）",
+  "indexPlace": "约旦 · 扎尔卡省·阿姆拉小宫，壁画原址",
+  "place": "扎尔卡省·阿姆拉小宫，壁画原址",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "建筑原址壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "建筑原址壁画",
+  "material": "原作为壁画，衣物纤维、染料及缝法未详",
+  "short": "局部中浅色上衣覆过双肩，前领向中间下探。肩端见细深边竖入衣褶，前胸余面少见装饰。",
+  "background": "阿姆拉小宫营建于倭马亚时期。狩猎、宫廷和浴室图像保存在不同墙面。这里取克洛德·维贝尔-吉格所摄猎人头肩局部，只记录画面可读的领线和肩线。",
+  "caveat": "壁画颜料与保存状况影响色相。领缘是否另缀、领口深度、袖长、腰带及下装均无从由此局部确定。上衣布质、灰黄及深蓝配色为画面演示。",
+  "sources": [
+    [
+      "维贝尔-吉格 · 阿姆拉小宫猎人壁画局部照片",
+      "https://commons.wikimedia.org/wiki/File:Quseir_Amra_Fresque_chasseur.jpg"
+    ],
+    [
+      "无国界博物馆 · 阿姆拉小宫狩猎图、图像背景与断代",
+      "https://islamicart.museumwnf.org/database_item.php?id=object;ISL;jo;Mus01_H;49;en"
+    ],
+    [
+      "联合国教科文组织 · 阿姆拉小宫",
+      "https://whc.unesco.org/en/list/327/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_mod",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年男模特以改换视线的坐姿演示浅衣的较深边缘与肩部褶线，补出短袖与肩下，不复制原人物或场景。"
+  }
+}
