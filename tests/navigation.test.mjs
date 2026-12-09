@@ -3103,3 +3103,34 @@ test("Oman combines region, period and age with a reviewed detail link", () => {
   assert.equal(result.node("#oman-region-filter").hidden, true);
   assert.equal(result.writtenUrl().searchParams.has("omanRegion"), false);
 });
+
+test("Iraq's eight timeline periods remain navigable before catalog records are loaded", () => {
+  const atlas = load("?view=time&country=伊拉克",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "伊拉克"))');
+  assert.equal(atlas.node("#heading").textContent, "伊拉克服饰时间线");
+  const periodStops = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periodStops.length, 8);
+  assert(periodStops.every(stop => stop.disabled));
+  assert.equal(atlas.node("#iraq-region-filter").hidden, true);
+});
+
+test("Iraq combines region, period and infant filters with a stable detail link", () => {
+  const catalogPage = load("?view=time&country=伊拉克");
+  const records = catalogPage.evaluate("getItems()");
+  assert(records.some(item => item.id === "bce-west-2" && item.iraqPeriod === "古代两河诸王国"));
+
+  const query = new URLSearchParams({ view: "time", country: "伊拉克",
+    iraqRegion: "北部平原与库尔德山地", period: "2003 年以来的伊拉克", who: "婴幼儿" });
+  const infantPage = load("?" + query + "#iq-mosul-newborn-printed-top-2019");
+  assert.equal(infantPage.node("#detail").open, true);
+  assert.equal(infantPage.node("#iraq-region").value, "北部平原与库尔德山地");
+  assert.equal(infantPage.node("#who").value, "婴幼儿");
+  const filtered = infantPage.evaluate("getItems()");
+  assert(filtered.some(item => item.id === "iq-mosul-newborn-printed-top-2019"
+    && item.imageReview.status === "verified"));
+  assert(filtered.every(item => item.iraqRegion === "北部平原与库尔德山地"
+    && item.iraqPeriod === "2003 年以来的伊拉克" && item.group.includes("婴幼儿")));
+  infantPage.evaluate('setCountry("格鲁吉亚")');
+  assert.equal(infantPage.node("#iraq-region-filter").hidden, true);
+  assert.equal(infantPage.writtenUrl().searchParams.has("iraqRegion"), false);
+});

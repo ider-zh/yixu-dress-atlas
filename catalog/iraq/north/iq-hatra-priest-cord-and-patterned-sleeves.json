@@ -1,0 +1,47 @@
+{
+  "id": "iq-hatra-priest-cord-and-patterned-sleeves",
+  "title": "哈特拉祭司像的斜跨粗绳与横纹长袖",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "北部平原与库尔德山地",
+  "iraqPeriod": "阿契美尼德至萨珊时期",
+  "date": 200,
+  "yearRange": [
+    101,
+    300
+  ],
+  "when": "公元 2–3 世纪",
+  "indexPlace": "伊拉克 · 尼尼微省·哈特拉，出土地",
+  "place": "尼尼微省·哈特拉，出土地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "石雕人物像"
+  ],
+  "evidence": true,
+  "evidenceType": "石雕人物像",
+  "material": "石雕所见粗绳状饰件、肩披和纹带；原服纤维与纹饰工艺未知。",
+  "short": "粗绳状带斜跨上胸，窄长饰纹沿中央衣领向下。原像肩侧覆长布，一侧上袖保留重复横带，前臂和腕口可见细纹边。",
+  "background": "哈特拉出土的这尊人物像现藏巴格达的伊拉克博物馆。左手所托器皿被解读为香盘，数字图录以祭司形象著录。像身保存了身前各层服装和饰件的相对位置。",
+  "caveat": "原像未定名。斜条被理解为粗绳状饰件，原做法、纤维及是否另有用途未确知。复原只展示雕像较清楚的上半身服装，颜色、披布后侧及细纹为推定。",
+  "sources": [
+    [
+      "伊拉克博物馆祭司像实物照片",
+      "https://commons.wikimedia.org/wiki/File:Statue_of_a_priest_from_Hatra,_Iraq._2nd_to_3rd_century_CE._Iraq_Museum.jpg"
+    ],
+    [
+      "拉菲代因博物馆数字图录 · 持香盘祭司",
+      "https://www.rafidainiraq.com/en/museum/x_priest/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "呈现上胸斜粗绳、肩披、中央窄饰纹和袖面横纹，调换姿势与人物。"
+  }
+}

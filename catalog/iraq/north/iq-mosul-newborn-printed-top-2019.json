@@ -1,0 +1,44 @@
+{
+  "id": "iq-mosul-newborn-printed-top-2019",
+  "title": "摩苏尔产科新生儿的绿灰印花软衣",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "北部平原与库尔德山地",
+  "iraqPeriod": "2003 年以来的伊拉克",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年（摩苏尔产科纪实）",
+  "indexPlace": "伊拉克 · 尼尼微省·摩苏尔，无国界医生产科照片摄地",
+  "place": "尼尼微省·摩苏尔，无国界医生产科照片摄地",
+  "group": [
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "无国界医生纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "无国界医生纪实照片",
+  "material": "摄影可见浅色软织物、灰星与小块绿色印纹；纤维成分未详。",
+  "short": "无国界医生报道中署名摄影师玛雅·阿布·阿塔的近照，显示新生儿穿浅色长袖软衣，衣面散布灰星和细小绿色印纹，腕边翻出宽浅色软袖口。",
+  "background": "2019 年的报道记录了摩苏尔两处产科诊所的日常工作。此处取专为一名婴儿配注的近照，显示了当地照护场合所见的一例婴儿衣着。",
+  "caveat": "原照片只显示婴儿上身和部分袖口。衣服的闭合方式、全长、纤维和下装未确认。人物、毯子摆法与拍摄角度另设，细小印纹作示意。",
+  "sources": [
+    [
+      "无国界医生南亚 · 摩苏尔产科报道与新生儿配图",
+      "https://msfsouthasia.org/iraq-mosuls-expectant-mothers-just-cant-wait/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以原图的浅衣、细小灰星、绿色圆点与浅色翻袖口为根据，用匿名照护场景展示。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "iq-hatra-abu-bint-deimon-draped-court-robe",
+  "title": "哈特拉王室女像的高冠、披纱与垂褶长衣",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "北部平原与库尔德山地",
+  "iraqPeriod": "阿契美尼德至萨珊时期",
+  "date": 150,
+  "yearRange": [
+    101,
+    200
+  ],
+  "when": "公元 2 世纪",
+  "indexPlace": "伊拉克 · 尼尼微省·哈特拉大神庙，出土地",
+  "place": "尼尼微省·哈特拉大神庙，出土地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "石雕人物像"
+  ],
+  "evidence": true,
+  "evidenceType": "石雕人物像",
+  "material": "石雕表现头冠、披纱、颈饰、耳饰、腕饰和多褶衣料，原衣色泽与纤维未知。",
+  "short": "高冠上缘宽圆，披纱从冠顶沿头部两侧落下。颈前有多层饰带，衣料斜过胸前及髋部，深褶长垂至足边。",
+  "background": "此像出自哈特拉大神庙，现藏伊拉克博物馆。图录所记人物为哈特拉君主萨纳特鲁克一世的妻子阿布·宾特·戴蒙。哈特拉石雕保留当地上层服装与佩饰样式。",
+  "caveat": "石雕提供冠、披纱、佩饰和褶裥关系。颜色、织物、纱厚、背后层次和佩饰的具体材质为复原推定。试穿使用另拟人物与姿态。",
+  "sources": [
+    [
+      "伊拉克博物馆展品实物照 · Osama Shukir Muhammed Amin 摄",
+      "https://commons.wikimedia.org/wiki/File:Statue_of_Abu_Bint_Deimon,_wife_of_Sanatruq_I._From_Hatra,_2nd_century_CE._Iraq_Museum.jpg"
+    ],
+    [
+      "《世界历史百科》· 哈特拉人物全身雕像与出土地点",
+      "https://www.worldhistory.org/image/10851/full-length-statue-of-abu-bint-deimon-hatra/"
+    ],
+    [
+      "都灵考古研究与发掘中心 · 伊拉克博物馆指南，第 44 页",
+      "https://www.centroscavitorino.it/wp-content/uploads/2021/06/IraqMuseum-THE_GUIDE_NEW_2012_lowres.pdf#page=44"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_south_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "表现高宽冠、两侧垂纱、层叠颈饰与斜褶曳地长衣，另拟人物和姿态。"
+  }
+}
