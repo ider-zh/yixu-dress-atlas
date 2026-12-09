@@ -1,0 +1,43 @@
+{
+  "id": "to-niuatoputapu-shell-fringed-child-waistmat",
+  "title": "纽阿托普塔普岛儿童尺寸缀贝腰席",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "纽阿群岛",
+  "tongaPeriod": "英国保护关系时期",
+  "date": 1944,
+  "yearRange": [
+    1943,
+    1945
+  ],
+  "when": "1943–1945 年（馆藏断代）",
+  "indexPlace": "汤加 · 纽阿托普塔普岛·馆藏标注产地",
+  "place": "纽阿托普塔普岛·馆藏标注产地",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "奥克兰战争纪念博物馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "奥克兰战争纪念博物馆藏实物",
+  "material": "自然色 fanakio 细织纤维与 pueki 贝壳，边缘手工打结。",
+  "short": "细织棕色矩形席，表面大体素净。边上可辨成列浅色小贝壳与下垂纤维长穗。",
+  "background": "奥克兰博物馆将 1982.194 号腰席断代为 1943–1945 年。馆方说明 taʻovala 是可用 kafa 带系固的正式围腰，认为这件因尺寸较小很可能供儿童佩戴。",
+  "caveat": "儿童用途是博物馆根据尺寸的判断。原佩戴者、具体场合及搭配衣物未详，围法和基层衣物为示意。",
+  "sources": [
+    [
+      "奥克兰战争纪念博物馆 · 1982.194 / 50130",
+      "https://www.aucklandmuseum.com/collection/object/37720"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_objects",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以素棕细席、边缘浅色小贝壳和长细纤维穗复原儿童叠穿。"
+  }
+}

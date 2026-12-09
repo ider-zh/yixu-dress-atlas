@@ -1,0 +1,43 @@
+{
+  "id": "to-nukualofa-womans-daywear-1884",
+  "title": "努库阿洛法女性的浅色短袖衣与深色直身下装",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "汤加塔布岛群",
+  "tongaPeriod": "宪政王国初期",
+  "date": 1884,
+  "yearRange": [
+    1884,
+    1884
+  ],
+  "when": "1884 年 7 月 29 日（档案拍摄日）",
+  "indexPlace": "汤加 · 汤加塔布岛·努库阿洛法，档案摄地",
+  "place": "汤加塔布岛·努库阿洛法，档案摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "照片可见浅色布面与深色下装，材质未鉴定。",
+  "short": "照片中房屋门前一位女性，浅上衣宽松短袖、长度及胯，下接深色及踝的直身下装。侧面可辨二者相接的高低位置，鞋履未见。",
+  "background": "1884 年，阿尔弗雷德·伯顿在汤加塔布拍摄了住宅环境中的一名女性。此照片提供浅色短袖上衣和深色长下装叠穿的史料。",
+  "caveat": "黑白影像仅支持明度关系。下装确切系结办法、织物成分及穿戴场合未载。伯顿的太平洋照片有安排拍摄的情形。复原的领形、织理、配色和人物姿态为演示。",
+  "sources": [
+    [
+      "新西兰国立博物馆 Te Papa · C.017505，努库阿洛法女性",
+      "https://collections.tepapa.govt.nz/object/23348"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_outer",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以档案浅短袖上衣和深色长裙的简洁廓形为主，重新安排人物、动作与背景。"
+  }
+}

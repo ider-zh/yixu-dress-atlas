@@ -1,0 +1,48 @@
+{
+  "id": "to-vavau-school-pale-layering-1899",
+  "title": "瓦瓦乌上学女孩的浅色长袖叠衣",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "瓦瓦乌群岛",
+  "tongaPeriod": "宪政王国初期",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "1899 年 8 月 12 日（刊载日）",
+  "indexPlace": "汤加 · 瓦瓦乌群岛·档案照片摄地，具体校址不详",
+  "place": "瓦瓦乌群岛·档案照片摄地，具体校址不详",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "报刊档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "报刊档案照片",
+  "material": "黑白刊照能辨浅色衣层与长袖，纤维和准确颜色未明。",
+  "short": "取合影自左数第三位上学女孩。外层为宽松浅色长袖衣，下摆近小腿，另一层较长的浅色布从下方露出。",
+  "background": "奥克兰图书馆按《新西兰画报及女士杂志》1899 年 8 月 12 日第 258 页存档，图注明确这些女孩正在去瓦瓦乌的学校。几位女孩都穿浅衣，衣层、袖形与持板方式各有不同。",
+  "caveat": "图照发表日用于索引，实际拍摄日、女孩确切年龄以及学校对穿衣有无统一规定均未详。复原的米白色、纤维、发型和背部缝线为示意。",
+  "sources": [
+    [
+      "奥克兰图书馆 · 档号 NZG-18990812-0258-05",
+      "https://kura.aucklandlibraries.govt.nz/digital/collection/photos/id/113731/"
+    ],
+    [
+      "新西兰国家图书馆 · 1899 年画报刊页",
+      "https://paperspast.natlib.govt.nz/periodicals/new-zealand-graphic/1899/08/12/34"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_objects",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留第三位女生的宽松浅长袖与浅色叠层下摆，另设匿名人物与廊下行走姿势。"
+  }
+}

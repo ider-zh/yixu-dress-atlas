@@ -1,0 +1,47 @@
+{
+  "id": "to-talasiu-sk4-child-shell-bead",
+  "title": "塔拉休 Sk4 儿童墓境的环形小贝珠",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "汤加塔布岛群",
+  "tongaPeriod": "拉皮塔聚落与波利尼西亚早期",
+  "date": -700,
+  "yearRange": [
+    -700,
+    -700
+  ],
+  "when": "约公元前 700 年（塔拉休墓地约 2650 校正年前）",
+  "indexPlace": "汤加 · 汤加塔布岛塔拉休遗址，出土地",
+  "place": "汤加塔布岛塔拉休遗址，出土地",
+  "group": [
+    "儿童"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "芋螺属或凤螺属贝壳；绳材未存。",
+  "short": "发掘图 6G 所见小珠由贝壳制成，外缘近圆，中间穿孔；正反两面仍可见层理，直径约八毫米。",
+  "background": "这枚贝珠发现于包含儿童的 Sk4 墓境。发掘者在塔拉休若干成人墓境中也辨认出小贝珠。",
+  "caveat": "与儿童随葬的关系清楚；贝珠原来是否单独佩戴、穿绳后排列以及位置未明。图中单珠、素衣与人物仅示范形体和比例。",
+  "sources": [
+    [
+      "《Antiquity》原始发掘研究论文，图 6",
+      "https://doi.org/10.15184/aqy.2020.89"
+    ],
+    [
+      "发掘论文原图 6 · 塔拉休墓葬随葬饰件",
+      "https://www.academia.edu/figures/10151308/figure-6-examples-of-ornaments-associated-with-talasiu"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_contact",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在全衣儿童模特身上以一枚小而圆的浅黄贝壳珠体现中心孔，不增添同组其他贝珠。"
+  }
+}

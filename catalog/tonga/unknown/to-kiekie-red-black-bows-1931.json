@@ -1,0 +1,47 @@
+{
+  "id": "to-kiekie-red-black-bows-1931",
+  "title": "浅珠垂串与红黑纤维结的 kiekie 腰饰",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "岛屿未详",
+  "tongaPeriod": "英国保护关系时期",
+  "date": 1931,
+  "yearRange": [
+    1931,
+    1931
+  ],
+  "when": "1931 年已入藏（制作时间未详）",
+  "indexPlace": "汤加 · 汤加·馆藏籍贯，岛屿未详",
+  "place": "汤加·馆藏籍贯，岛屿未详",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰实物",
+  "material": "木槿内皮纤维（fau）、红檀类种子（lopa）与薏苡（hana）",
+  "short": "窄编腰带向下悬垂密排的浅灰种珠，局部穿插红粒；垂串末端交错系红、深色扁纤维结。",
+  "background": "奥克兰战争纪念博物馆 1931 年将此件登录入藏。馆方称 kiekie 为正式着装配件，也在校服场合穿用。此件以种珠串和染色的 fau 结表现垂坠质感，另有汤加语名 fakapale。",
+  "caveat": "收藏年代为此件有文献的最后界限，确切制作时间、岛屿和最初佩戴者未载；腰衣内搭、后侧系法和盘发仅为复原示范。",
+  "sources": [
+    [
+      "奥克兰战争纪念博物馆 · kiekie 1931.252／16372",
+      "https://www.aucklandmuseum.com/collection/object/101541"
+    ],
+    [
+      "奥克兰战争纪念博物馆 · kiekie 与汤加服饰场合",
+      "https://www.aucklandmuseum.com/discover/collections/collection-highlights/kiekie-waist-garments"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保持窄编带、短悬浅珠和红深交替的平扁纤维结，在不遮挡腰饰的简单内搭上复原。"
+  }
+}

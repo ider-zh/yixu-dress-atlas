@@ -1,0 +1,44 @@
+{
+  "id": "to-newborn-pink-cream-wrap-report-2019",
+  "title": "汤加新生儿的粉白软裹毯",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "岛屿未详",
+  "tongaPeriod": "1970 年以来的汤加",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年报告刊载（照片拍摄年月未注明）",
+  "indexPlace": "汤加 · 联合国人口基金照片注明汤加，具体岛屿与拍摄机构未注明",
+  "place": "联合国人口基金照片注明汤加，具体岛屿与拍摄机构未注明",
+  "group": [
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国人口基金纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国人口基金纪实照片",
+  "material": "照片可见粉色、乳白色软毯及折边，织物纤维未注明。",
+  "short": "照片中由照护者抱托的婴儿使用粉白相间的软毯包裹，粉色面与乳白底沿身体侧面翻折，毯边可见柔软堆叠。",
+  "background": "联合国人口基金 2019 年人道行动报告刊载了汤加气旋之后的新生儿照护照片。此处记录照片所见的一例贴身裹覆。",
+  "caveat": "原照片的裹毯部分被照护者手臂或构图遮挡，不能确定整件尺寸、实际内搭、固定方法和拍摄日期。试穿图的淡色宽带、全幅围合及松紧为示意，人物和场景另设。",
+  "sources": [
+    [
+      "联合国人口基金 · 2019 年人道行动报告，第 14 页汤加新生儿照片",
+      "https://eeca.unfpa.org/sites/default/files/pub-pdf/UNFPA_HumanitAction_2019_PDF%20Online%20Version_%2016%20Jan_2019.pdf#page=14"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archaeology",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以原照片的粉白色调、软毯及边缘翻折为依据，使用匿名照护情景和另设构图。"
+  }
+}

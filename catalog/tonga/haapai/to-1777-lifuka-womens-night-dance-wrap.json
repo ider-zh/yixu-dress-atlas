@@ -1,0 +1,47 @@
+{
+  "id": "to-1777-lifuka-womens-night-dance-wrap",
+  "title": "利富卡女舞者的窄腰带与纵褶围裙",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "哈派群岛",
+  "tongaPeriod": "早期航海接触",
+  "date": 1777,
+  "yearRange": [
+    1777,
+    1777
+  ],
+  "when": "1777 年表演，1784 年版画",
+  "indexPlace": "汤加 · 哈阿帕伊群岛·利富卡，夜舞表演记录地",
+  "place": "哈阿帕伊群岛·利富卡，夜舞表演记录地",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "航海表演场景版画"
+  ],
+  "evidence": true,
+  "evidenceType": "航海表演场景版画",
+  "material": "图中可见浅色围裹衣物，材料未详。",
+  "short": "画中左列靠近乐手的女子系窄叠腰缘，浅色过膝围裙在腹前展开，纵褶自腰到小腿，侧片在褶线之间轻微交叠。",
+  "background": "韦伯随库克航行时在利富卡看见行列夜舞。第 17 版以女舞者为主题，裙装腰缘与直垂褶线在靠近乐手的舞者身上较清晰。",
+  "caveat": "黑白小幅人物无法确定原色、纤维和系带结构。试穿图着重表现浅、深腰线和纵向折褶，罩衣和面貌另设，裙摆长短按画面比例估计。",
+  "sources": [
+    [
+      "新西兰国家博物馆 Te Papa · 利富卡女舞者，第 17 版",
+      "https://collections.tepapa.govt.nz/object/1496893"
+    ],
+    [
+      "新西兰国家图书馆 · 女舞版画与利富卡地点说明",
+      "https://natlib.govt.nz/records/22806839"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archaeology",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "依据舞女队列前端保留窄叠腰缘、浅色过膝围裙的纵褶和交叠边。"
+  }
+}

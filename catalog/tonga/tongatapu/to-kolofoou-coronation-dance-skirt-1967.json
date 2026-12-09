@@ -1,0 +1,45 @@
+{
+  "id": "to-kolofoou-coronation-dance-skirt-1967",
+  "title": "努库阿洛法科洛福欧红浅相间的 manafau 舞裙",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "汤加塔布岛群",
+  "tongaPeriod": "英国保护关系时期",
+  "date": 1967,
+  "yearRange": [
+    1967,
+    1967
+  ],
+  "when": "1967 年（馆藏关联活动）",
+  "indexPlace": "汤加 · 汤加塔布岛·努库阿洛法科洛福欧（Kolofoʻou）表演群体",
+  "place": "汤加塔布岛·努库阿洛法科洛福欧（Kolofoʻou）表演群体",
+  "group": [
+    "男性",
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有活动记录的馆藏舞裙"
+  ],
+  "evidence": true,
+  "evidenceType": "有活动记录的馆藏舞裙",
+  "material": "木槿内皮纤维（fau），部分染红",
+  "short": "红染和本色纤维条分列垂下，腰上各色圆花按对应分区排成一列。穿用时舞裙绕腰，纤维自由垂落。",
+  "background": "奥克兰战争纪念博物馆登记此件舞裙与 1967 年国王加冕活动关联。馆方指出其属于科洛福欧村表演 Laione lakalaka 时的装束。manafau 是汤加男女及儿童可穿用的舞裙。",
+  "caveat": "1967 年是馆方给出的活动关联，具体编制日期和历史穿着者未知。模特、下层布裙和纤维自然展开的细节为演示。",
+  "sources": [
+    [
+      "奥克兰战争纪念博物馆 · 科洛福欧舞裙 1976.137／47774",
+      "https://www.aucklandmuseum.com/collection/object/40508"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留腰上红浅圆花及下垂竖向宽幅分区，避免把圆花排到下摆。"
+  }
+}

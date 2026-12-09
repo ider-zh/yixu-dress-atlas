@@ -1,0 +1,45 @@
+{
+  "id": "to-column-shell-band-manafau-pre1969",
+  "title": "深浅贝列和镂空网结的 manafau 舞裙",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "岛屿未详",
+  "tongaPeriod": "英国保护关系时期",
+  "date": 1969,
+  "yearRange": [
+    1969,
+    1969
+  ],
+  "when": "1969 年前（馆方断代，以入藏年为索引）",
+  "indexPlace": "汤加 · 汤加·馆藏籍贯，旧标签存疑的具体岛屿不作为索引",
+  "place": "汤加·馆藏籍贯，旧标签存疑的具体岛屿不作为索引",
+  "group": [
+    "男性",
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏舞裙实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏舞裙实物",
+  "material": "本色木槿内皮纤维（fau）与棕白 pueki 贝壳",
+  "short": "腰带上下边沿各有一排中褐色小贝，中央以白贝竖列隔开深褐块，间有 sia 镂空结网。本色纤维从腰带下沿垂下。",
+  "background": "奥克兰战争纪念博物馆将此件归入 1969 年之前。馆方记载其分束编起是为了保护纤维、避免打结。原物标签在纽阿托普塔普岛名后写问号，线上籍贯只确认到汤加。",
+  "caveat": "制作时间仅知不晚于 1969 年。示范以原物为准复原网结和竖列，展开收纳时编起的纤维。配套衣着与穿用者均为演示。",
+  "sources": [
+    [
+      "奥克兰战争纪念博物馆 · 贝列舞裙 1969.94／41318",
+      "https://www.aucklandmuseum.com/collection/object/52072"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "准确表现白贝竖列、深色方块、褐贝双边和镂空网结，不将白贝改成折线。"
+  }
+}

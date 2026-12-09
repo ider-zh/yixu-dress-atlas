@@ -1,0 +1,43 @@
+{
+  "id": "to-1773-aofi-whalebone-disc",
+  "title": "福斯特收藏的近圆鲸骨胸饰 ʻaofi",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "岛屿未详",
+  "tongaPeriod": "早期航海接触",
+  "date": 1773,
+  "yearRange": [
+    1773,
+    1773
+  ],
+  "when": "约 1773 年（库克第二次航行采集背景）",
+  "indexPlace": "汤加 · 汤加，确切采集岛屿未见记录",
+  "place": "汤加，确切采集岛屿未见记录",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "航海采集馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "航海采集馆藏实物",
+  "material": "抹香鲸肩胛骨，表面一侧磨亮。",
+  "short": "饰物近圆，略微弯曲，宽约 47.5 厘米。两个小孔靠近外缘，相距约 31 厘米，表面保留浅深不一的骨质纹理。",
+  "background": "澳大利亚国家博物馆的库克—福斯特目录列出 Oz 137。馆方将福斯特的航行文字与实物相互比对，归于汤加。旧登记曾将它误列为来自塔希提的盾。",
+  "caveat": "复原演示挂在胸前的效果。孔上原有何种系绳、确切长度和与衣物的搭配均未见记载。它是否属于个别委制仍是研究者的推测。",
+  "sources": [
+    [
+      "澳大利亚国家博物馆 · 库克—福斯特目录胸饰 Oz 137",
+      "https://www.nma.gov.au/explore/features/cook_forster/objects/breastplate_aofi_tui_tofuaa_oz137"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archaeology",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以近圆鲸肩胛骨片、双缘孔和不均匀骨纹为重点，采用假设性纤维挂绳与素色底衣。"
+  }
+}

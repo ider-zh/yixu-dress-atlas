@@ -1,0 +1,52 @@
+{
+  "id": "to-hihifo-ata-radiating-necklace-1827",
+  "title": "汤加塔布岛希希福首领阿塔图像中的放射形齿状颈饰",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "汤加塔布岛群",
+  "tongaPeriod": "传教与王国统一",
+  "date": 1830,
+  "yearRange": [
+    1827,
+    1833
+  ],
+  "when": "1827 年航行图像，1833 年刊刻",
+  "indexPlace": "汤加 · 汤加塔布岛·希希福（Hihifo），画版作 Hifo；人物关联地",
+  "place": "汤加塔布岛·希希福（Hihifo），画版作 Hifo；人物关联地",
+  "group": [
+    "男性",
+    "首领"
+  ],
+  "era": "近现代",
+  "tags": [
+    "航海图版"
+  ],
+  "evidence": true,
+  "evidenceType": "航海图版",
+  "material": "原图为墨色石印，颈饰材质仅按外观与所见同类饰物参照",
+  "short": "第 76 图版左下角第 4 人物颈部有环形细索，外排列狭长尖片。胸前垂片最长，两侧逐渐向外上扬。",
+  "background": "阿斯特罗拉布号航海图册将该像标为希希福的首领阿塔。德·桑松随船于 1827 年停靠汤加塔布，版画 1833 年刊于巴黎。该肖像可见两侧上扬和胸前下垂的饰片布局。",
+  "caveat": "图版能确认颈饰轮廓，未注明材质、颜色、系法及零件数。演示以无光浅色示意齿形片，另拟人物面貌、角度与内搭，套环和尖片的厚度为推定。",
+  "sources": [
+    [
+      "新西兰国家博物馆 Te Papa · 航海图册第 76 版 RB000276/076a",
+      "https://collections.tepapa.govt.nz/object/1626083"
+    ],
+    [
+      "Digital Pasifik · 第 76 版彩色版本及原题",
+      "https://digitalpasifik.org/items/651966"
+    ],
+    [
+      "新南威尔士州立图书馆 · 阿斯特罗拉布号航路",
+      "https://www2.sl.nsw.gov.au/archive/events/exhibitions/2006/glory/docs/gloryguide.pdf#page=20"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留颈根环索、胸前长尖片与颈两侧向上翻的细弧片，不复刻肖像容貌。"
+  }
+}

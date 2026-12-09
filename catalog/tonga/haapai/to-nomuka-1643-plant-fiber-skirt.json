@@ -1,0 +1,43 @@
+{
+  "id": "to-nomuka-1643-plant-fiber-skirt",
+  "title": "努穆卡岛航海图中的垂纤腰围",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "哈派群岛",
+  "tongaPeriod": "早期航海接触",
+  "date": 1643,
+  "yearRange": [
+    1643,
+    1643
+  ],
+  "when": "1643 年（航海日志）",
+  "indexPlace": "汤加 · 哈派群岛努穆卡岛（Nomuka），航海日志所绘地",
+  "place": "哈派群岛努穆卡岛（Nomuka），航海日志所绘地",
+  "group": [
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史航海图"
+  ],
+  "evidence": true,
+  "evidenceType": "历史航海图",
+  "material": "图中纤状垂条可能为植物纤维；品种未记录。",
+  "short": "图 G 右端人物束一圈较宽的腰带，腰下密列波曲垂条，下缘约至大腿中部。腰带和垂条分层可辨。",
+  "background": "《相互遗产图谱》将该原图归于 1643 年亚伯·塔斯曼船队在努穆卡停驻。日志图把三名岛民绘在同一组内，条目取右端一人的腰围。",
+  "caveat": "航海图未记录颜色、植物种类或系结细节。试戴照的原色纤条、素色上衣和内衬为演示选择，腰围层次和轮廓依图。",
+  "sources": [
+    [
+      "Atlas of Mutual Heritage · 塔斯曼航队到访努穆卡的日志原图（图 G）",
+      "https://www.atlasofmutualheritage.nl/page/10738/the-visit-of-abel-tasman-s-expedition-to-nomuka"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_contact",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以无身份成人示范密集下垂至大腿的纤条腰围与较宽腰带，用素色上衣和内衬遮覆身体。"
+  }
+}

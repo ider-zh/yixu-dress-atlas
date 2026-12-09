@@ -1,0 +1,47 @@
+{
+  "id": "to-haateiho-conus-armband",
+  "title": "哈阿泰霍拉皮塔层出土的芋螺壳宽臂环",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "汤加塔布岛群",
+  "tongaPeriod": "拉皮塔聚落与波利尼西亚早期",
+  "date": -850,
+  "yearRange": [
+    -895,
+    -805
+  ],
+  "when": "约公元前 895–805 年（同层贝丘测年）",
+  "indexPlace": "汤加 · 汤加塔布岛哈阿泰霍（Haʻateiho）遗址，压实贝丘下层出土地",
+  "place": "汤加塔布岛哈阿泰霍（Haʻateiho）遗址，压实贝丘下层出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古饰件实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰件实物",
+  "material": "芋螺属贝壳。",
+  "short": "厚壳截出连续宽环，两口略有宽窄差。图 4.13 显示完整环及举臂佩戴时的比例，可见浅色外表上的暗斑。",
+  "background": "图 4.13 将臂环与同一压实贝丘的陶片和骨针并列。贝丘层样品的校正碳测年约为公元前 895–805 年（68.3% 区间），同层另一个铀钍测年约为公元前 859–839 年。",
+  "caveat": "年代来自同层样品。图 4.13 所示手臂为现代演示，出土资料未限定佩戴者性别、年龄或搭配衣物。试戴照的素衣、姿态和光线为演示选择。",
+  "sources": [
+    [
+      "Simon Fraser University Archaeology Press · David V. Burley 出土报告图 4.13",
+      "https://archpress.lib.sfu.ca/index.php/archpress/catalog/download/73/75/2879#page=155"
+    ],
+    [
+      "David V. Burley《Archaeology and the Tongan Past》",
+      "https://doi.org/10.21810/archpress.73"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_contact",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用全衣成人模特示范前臂佩戴的宽贝壳环，保留不规则轮廓、浅色、棕色细斑和质地。"
+  }
+}

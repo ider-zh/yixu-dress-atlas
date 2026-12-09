@@ -1,0 +1,43 @@
+{
+  "id": "to-1773-hibiscus-waist-mat",
+  "title": "细木槿纤维编成的未完工腰席",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "岛屿未详",
+  "tongaPeriod": "早期航海接触",
+  "date": 1773,
+  "yearRange": [
+    1773,
+    1773
+  ],
+  "when": "约 1773 年（馆藏推定）",
+  "indexPlace": "汤加 · 汤加，采集岛屿未记载",
+  "place": "汤加，采集岛屿未记载",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "馆藏腰间饰物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏腰间饰物",
+  "material": "木槿内皮细纤维编织。",
+  "short": "这件腰席下沿可见连续尖片，以狭窄接缝分隔。馆方说明，制作时由下向上编，完成后尖片向下，保留的松纤原计划编成腰带。",
+  "background": "新西兰国家博物馆将这件腰席登记为 FE003021，推测它在库克 1773 年首访汤加期间即被采集。器物被保留于未完工状态，因而可见编织次序和腰带预留部分。",
+  "caveat": "穿着图演示未完工腰饰的朝向，临时系法为推定；深色长袖衫与素色长裙是当代演示搭配。馆藏登记未给出最初穿用的岛屿或人群。",
+  "sources": [
+    [
+      "新西兰国家博物馆 Te Papa · Taʻovala 腰饰 FE003021",
+      "https://collections.tepapa.govt.nz/object/148269"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archaeology",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "将器物所见的连续尖片向下排列，配保留松纤的示意腰边和素色下层。"
+  }
+}

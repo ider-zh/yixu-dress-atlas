@@ -1,0 +1,47 @@
+{
+  "id": "to-nukualofa-leaf-and-loop-festive-dress-1884",
+  "title": "努库阿洛法女性的环挂饰与叶状垂饰裙装",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "汤加塔布岛群",
+  "tongaPeriod": "宪政王国初期",
+  "date": 1884,
+  "yearRange": [
+    1884,
+    1884
+  ],
+  "when": "1884 年 7 月 29 日（档案拍摄日）",
+  "indexPlace": "汤加 · 汤加塔布岛·努库阿洛法，档案摄地",
+  "place": "汤加塔布岛·努库阿洛法，档案摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "照片可辨暗色衣边、明度较浅的环挂饰和叶状垂片，具体纤维未鉴定。",
+  "short": "照片左侧站立者的肩上是一排深色叶状边，胸前见一层较短的浅色环挂饰。腰下衣层由深色叶片状垂饰、浅色布带和短穗分段组成。",
+  "background": "伯顿兄弟的玻璃底片保留了三位女性在同一地点的拍摄。此条只记录左侧站立者衣饰，裙上平布和短挂饰相间的结构在合影中较容易辨别。",
+  "caveat": "博物馆指出，伯顿会为一些妇女安排摆拍；这幅照片的题名未确认活动目的。浅深变化不能确定原料或颜色。叶状垂饰是否为鲜叶未详，试穿仅示意层次、配色和间距。",
+  "sources": [
+    [
+      "新西兰国立博物馆 Te Papa · C.017630，努库阿洛法三人合影",
+      "https://collections.tepapa.govt.nz/object/18156"
+    ],
+    [
+      "新西兰国立博物馆 Te Papa · 伯顿兄弟的太平洋摄影专题",
+      "https://collections.tepapa.govt.nz/topic/3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_outer",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留胸缘挂饰及腰后的层次，复原用匿名人物、独立构图与保守配色。"
+  }
+}

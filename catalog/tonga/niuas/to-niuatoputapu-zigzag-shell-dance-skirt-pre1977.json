@@ -1,0 +1,45 @@
+{
+  "id": "to-niuatoputapu-zigzag-shell-dance-skirt-pre1977",
+  "title": "纽阿托普塔普岛折线贝饰腰带的 manafau 舞裙",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "纽阿群岛",
+  "tongaPeriod": "1970 年以来的汤加",
+  "date": 1977,
+  "yearRange": [
+    1977,
+    1977
+  ],
+  "when": "1977 年前（馆方断代，以入藏年为索引）",
+  "indexPlace": "汤加 · 纽阿群岛·纽阿托普塔普岛（Niuatoputapu），馆藏籍贯",
+  "place": "纽阿群岛·纽阿托普塔普岛（Niuatoputapu），馆藏籍贯",
+  "group": [
+    "男性",
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏舞裙实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏舞裙实物",
+  "material": "本色木槿内皮纤维（fau）与褐白 pueki 贝壳",
+  "short": "暖褐贝壳在腰带上排成底纹，淡色贝壳折线贯穿其中。成束的本色 fau 纤维从下侧垂落。",
+  "background": "奥克兰战争纪念博物馆 1977 年入藏。馆方说明实物舞裙的纤维分成六束是为了收纳，穿用时纤维垂放。腰带上 pueki 贝壳织出该件独有的曲折图案。",
+  "caveat": "实物在收纳时扎辫，复原将舞裙纤维散开以示穿戴。入藏日期提供时间上限，制作者、原穿戴者、别的衣层与扣结方式均未知。",
+  "sources": [
+    [
+      "奥克兰战争纪念博物馆 · 纽阿托普塔普岛舞裙 1977.19／48044",
+      "https://www.aucklandmuseum.com/collection/object/41398"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留浅贝在深贝上的曲折纹与天然纤维长条，将原藏品收纳时的扎辫改成自然垂落的演示状态。"
+  }
+}

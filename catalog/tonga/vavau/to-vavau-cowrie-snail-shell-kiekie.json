@@ -1,0 +1,48 @@
+{
+  "id": "to-vavau-cowrie-snail-shell-kiekie",
+  "title": "瓦瓦乌贝壳带与矩形垂片式腰饰",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "瓦瓦乌群岛",
+  "tongaPeriod": "1970 年以来的汤加",
+  "date": 1978,
+  "yearRange": [
+    1978,
+    1978
+  ],
+  "when": "1978 年（入藏纪年，制作时间未详）",
+  "indexPlace": "汤加 · 瓦瓦乌岛·馆藏标注产地",
+  "place": "瓦瓦乌岛·馆藏标注产地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "奥克兰战争纪念博物馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "奥克兰战争纪念博物馆藏实物",
+  "material": "木槿纤维打结编底与编结腰绳，覆缀宝螺与棕色陆生螺壳。",
+  "short": "棕底宽腰带缀满深浅小贝壳，形成连续的三角纹。腰带以下并列多片矩形带，带片之间留窄缝，底部有浅壳缀饰。",
+  "background": "这件腰饰以 kiekie pueki 登记，馆方将地点标为瓦瓦乌并记载 1978 年入藏。馆方的服饰专题亦介绍女性常在正式场合佩戴 kiekie，服饰配件可使用不同材料。",
+  "caveat": "馆方未给出制作年月、穿用者与原配衣。成人试穿按可见结构和同类穿法推定，壳数与带片条数有所简化。",
+  "sources": [
+    [
+      "奥克兰战争纪念博物馆 · 1978.100 / 48335",
+      "https://www.aucklandmuseum.com/collection/object/39495"
+    ],
+    [
+      "奥克兰战争纪念博物馆 · kiekie 馆藏专题",
+      "https://www.aucklandmuseum.com/discover/collections/collection-highlights/kiekie-waist-garments"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_objects",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以真人展示贝壳宽带、密三角纹和分离的短矩形垂片，底衣素色示意。"
+  }
+}

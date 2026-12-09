@@ -1,0 +1,44 @@
+{
+  "id": "to-eua-broad-plait-handmade-hat",
+  "title": "埃瓦岛年轻女子的宽编带穹顶手工帽",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "埃瓦岛",
+  "tongaPeriod": "1970 年以来的汤加",
+  "date": 1975,
+  "yearRange": [
+    1971,
+    1980
+  ],
+  "when": "约 1971–1980 年（摄影集范围，单幅未署日期）",
+  "indexPlace": "汤加 · 埃瓦岛·摄影集标注摄地",
+  "place": "埃瓦岛·摄影集标注摄地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "志愿者摄影集档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "志愿者摄影集档案照片",
+  "material": "黑白照片可见宽扁纤维条、帽围深色小簇与花纹布衣，纤维与色彩未明。",
+  "short": "帽顶由宽扁条斜向交叠成隆起的菱格，帽沿有交绕的低圈。沿上绕一圈紧密小簇，数条长短不一的尖叶状条从帽沿垂过额侧。肩上浅布可见植物纹。",
+  "background": "Friends of Tonga 收录赴汤加志愿者保存的生活照片，给这幅黑白相片的原图注明一位戴手工帽的埃瓦岛年轻女子。这顶帽子的宽编带、花簇及较长垂端可以在近景里分别辨认。",
+  "caveat": "用摄影集显示的时间范围作索引，实际拍摄年月、所用植物、花簇材质与场合不详。年轻成人分类依图注，复原的中性颜色、人物与配衣为示意。",
+  "sources": [
+    [
+      "Friends of Tonga · 生活摄影集第二辑，埃瓦岛手工帽原图",
+      "https://friendsoftonga.net/every-day-life-sights-and-people-in-the-kingdom-1974-79-part-2/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_objects",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留宽条斜编的帽顶、环箍小簇和前沿尖长垂条，另拟人物及拍摄角度。"
+  }
+}
