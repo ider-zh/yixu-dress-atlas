@@ -1,0 +1,44 @@
+{
+  "id": "sy-qasr-hayr-gharb-fresco-head-shawl-727",
+  "title": "海尔西宫女子壁画的披肩头巾与垂耳饰",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "中部河谷与巴尔米拉",
+  "syriaPeriod": "伊斯兰早期与区域王朝",
+  "date": 727,
+  "yearRange": [
+    727,
+    727
+  ],
+  "when": "公元 727 年（相邻驿馆门楣纪年）",
+  "indexPlace": "叙利亚 · 叙利亚沙漠·海尔西宫，帕尔米拉西南约 80 公里",
+  "place": "叙利亚沙漠·海尔西宫，帕尔米拉西南约 80 公里",
+  "group": [
+    "女性",
+    "成年人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "原址壁画残片"
+  ],
+  "evidence": true,
+  "evidenceType": "原址壁画残片",
+  "material": "灰泥湿壁画。浅披巾的纤维、织法及耳饰材质未详。",
+  "short": "宫殿二层的一块湿壁画画着一名女子。细薄浅色头巾包覆头部，向下垂过双肩，耳边有垂饰，额颊露出深色卷发。",
+  "background": "壁画于 1936 年在海尔西宫发掘。邻接驿馆的纪年门楣把工程连至倭马亚哈里发希沙姆与公元 727 年，残片现藏大马士革国家博物馆。",
+  "caveat": "馆方将人物解释为可能的宫廷歌者，身份和故乡无从确认。原物只保存头面与肩部附近，内衣、具体材质与耳饰金属色为示意。",
+  "sources": [
+    [
+      "大马士革国家博物馆 · 海尔西宫壁画残片 QHG",
+      "https://islamicart.museumwnf.org/database_item.php?id=object%3BISL%3Bsy%3BMus01%3B3%3Ben"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_bronze",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "另以匿名成年女子呈现浅色层叠披巾、披至肩头的垂坠与小型耳饰。"
+  }
+}

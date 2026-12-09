@@ -1,0 +1,47 @@
+{
+  "id": "sy-mari-ebih-il-kaunakes",
+  "title": "马里埃比赫-伊勒像的长绺裹裙",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "幼发拉底河流域与东北部",
+  "syriaPeriod": "古代城邦、青铜与铁器时代",
+  "date": -2420,
+  "yearRange": [
+    -2500,
+    -2340
+  ],
+  "when": "公元前 2500–前 2340 年",
+  "indexPlace": "叙利亚 · 代尔祖尔省·马里（今泰勒哈里里）伊什塔尔神庙第 20 院，出土地",
+  "place": "代尔祖尔省·马里（今泰勒哈里里）伊什塔尔神庙第 20 院，出土地",
+  "group": [
+    "男性"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古雕像图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕像图像",
+  "material": "雕像为雪花石膏，眼部以贝壳、青金石等镶嵌；馆方将裙面解释为长绺羊毛",
+  "short": "裹裙从腰间向下展开，裙面密布长而微弯的下垂绺纹。近看可分辨绺尖与相邻层次，和上半身的光滑雕刻形成鲜明界线。",
+  "background": "埃比赫-伊勒的名字和职衔见于雕像题铭。雕像出自马里伊什塔尔神庙，卢浮宫据早王朝第三期断为约公元前 2400 年，并以 kaunakès 指称这类绺纹裙。",
+  "caveat": "实物为雕像。裙面的原色、织造方法和腰内固定结构无从还原。试穿补入素色上衣，依据刻纹表达裙面长绺，色泽和裙长以穿着演示为准。",
+  "sources": [
+    [
+      "卢浮宫 · 埃比赫-伊勒像 AO 17551 A",
+      "https://collections.louvre.fr/en/ark:/53355/cl010120528"
+    ],
+    [
+      "卢浮宫 · 马里埃比赫-伊勒与绺纹裙释读",
+      "https://www.louvre.fr/en/explore/visitor-trails/secret-treasures-of-the-richelieu-wing/ebih-il-of-mari"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_classical",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "原创成年男子站姿，宽松浅棕裹裙表面布满长绺，配素色无袖上衣。"
+  }
+}

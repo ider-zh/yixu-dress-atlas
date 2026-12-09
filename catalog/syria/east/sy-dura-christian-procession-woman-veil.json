@@ -1,0 +1,49 @@
+{
+  "id": "sy-dura-christian-procession-woman-veil",
+  "title": "杜拉欧罗波斯行列女子的浅色头纱与缠腰衣",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "幼发拉底河流域与东北部",
+  "syriaPeriod": "希腊化、罗马与东罗马时期",
+  "date": 232,
+  "yearRange": [
+    225,
+    240
+  ],
+  "when": "约公元 232 年",
+  "indexPlace": "叙利亚 · 代尔祖尔省·杜拉欧罗波斯基督教建筑洗礼室，出土地",
+  "place": "代尔祖尔省·杜拉欧罗波斯基督教建筑洗礼室，出土地",
+  "group": [
+    "女性",
+    "成人",
+    "宗教图像"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "灰泥壁画图像"
+  ],
+  "evidence": true,
+  "evidenceType": "灰泥壁画图像",
+  "material": "壁画为灰泥设色，服装织物未保存",
+  "short": "行列中央保留头面的女子穿浅色长袖上衣。浅头纱沿头两侧落到肩后，腰间数道偏红褶线叠绕。",
+  "background": "耶鲁大学美术馆 1932.1201c 出自杜拉欧罗波斯基督教建筑。纽约大学展览图录记载，壁画片段来自洗礼室下层连续行列。常见释读包括聪明童女的比喻或洗礼参与者。",
+  "caveat": "下身已佚，腰间线条也可能是布料自身褶纹。图中人物的具体身份无法确定。试穿以红褐布束腰并续接浅色裙摆，颜色参照现存颜料。",
+  "sources": [
+    [
+      "纽约大学古代世界研究所 · 行列女子壁画、展签和耶鲁馆藏照片",
+      "https://isaw.nyu.edu/exhibitions/edge-of-empires/highlights/procession"
+    ],
+    [
+      "耶鲁大学美术馆 · 基督教建筑及洗礼室考古资料",
+      "https://duraeuropos.artgallery.yale.edu/christian-building"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "由独立成年模特示范浅纱由头至肩、长袖上衣及腰际窄褶，删去手持物以便查看衣层。"
+  }
+}

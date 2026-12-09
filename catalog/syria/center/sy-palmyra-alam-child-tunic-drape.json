@@ -1,0 +1,44 @@
+{
+  "id": "sy-palmyra-alam-child-tunic-drape",
+  "title": "帕尔米拉女孩阿拉姆的长衣与胸前垂褶",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "中部河谷与巴尔米拉",
+  "syriaPeriod": "希腊化、罗马与东罗马时期",
+  "date": 137,
+  "yearRange": [
+    137,
+    137
+  ],
+  "when": "公元 137 年",
+  "indexPlace": "叙利亚 · 霍姆斯省·帕尔米拉布雷基家族墓，发掘地点",
+  "place": "霍姆斯省·帕尔米拉布雷基家族墓，发掘地点",
+  "group": [
+    "儿童",
+    "女孩"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "带铭文墓葬浮雕图像"
+  ],
+  "evidence": true,
+  "evidenceType": "带铭文墓葬浮雕图像",
+  "material": "浮雕为硬质石灰岩，衣物纤维与原色未详",
+  "short": "母亲身旁的小女孩穿竖褶长衣，胸前的布料垂成圆弧，与腰下向下放射的细褶形成两种方向。",
+  "background": "帕尔米拉考古博物馆的数字档案将这块石灰岩墓葬浮雕定为公元 137 年，记为布雷基地下家族墓出土。铭文提到母亲阿夸和女儿阿拉姆。本条取原图右侧较小的站立人物。",
+  "caveat": "胸前垂褶和裙身竖褶可辨。它们是否分属两件衣物、袖长、纤维、衣色与儿童精确年龄均无法确定。试穿用轻薄披料演示胸前衣纹，并补出鞋和裙下缘。",
+  "sources": [
+    [
+      "帕尔米拉考古博物馆数字馆 · 阿夸与女儿阿拉姆墓葬浮雕",
+      "https://virtual-museum-syria.org/palmyra/funerary-bas-relief-of-aqua-and-her-daughter/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "由儿童模特独立演示长衣上的竖褶与弧形胸前垂褶，镜头不重现浮雕姿势和成年人物。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "sy-ottoman-syria-red-abaya-19c",
+  "title": "奥斯曼时期叙利亚男子红金外披衣",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "地点未详",
+  "syriaPeriod": "奥斯曼时期",
+  "date": 1849,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪（福勒博物馆展览断代）",
+  "indexPlace": "叙利亚 · 奥斯曼时期叙利亚，具体地点未载",
+  "place": "奥斯曼时期叙利亚，具体地点未载",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆展览实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆展览实物",
+  "material": "丝、棉、金属线。馆方记载纬面织、缂织、卡片织和手缝。",
+  "short": "鲜红色宽幅衣身上方展开三个下垂的金色尖形，尖形下接细金线。大部分下幅留为红色，近下缘另有一排小尺度金线纹。",
+  "background": "加州大学洛杉矶分校福勒博物馆将此件男性外披衣（abaya）收入奥斯曼叙利亚服饰展。此件实物展示丝、棉和金属线同用于宽幅披衣的方式。",
+  "caveat": "馆方给出世纪和叙利亚归属，未标注城镇或穿着者。照片为展平实物，复原以背侧展示衣面，下层衣物与着身褶垂为推设。",
+  "sources": [
+    [
+      "UCLA 福勒博物馆 · 奥斯曼叙利亚服饰展，男式红披衣 X2018.20.13",
+      "https://newsroom.ucla.edu/releases/dressed-with-distinction-garments-from-ottoman-syria"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以红色宽幅衣身、顶部三道下尖金纹、细垂线与下缘细纹为依据，表现披衣上身后的垂坠。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "sy-deir-alashara-short-sleeve-2022",
+  "title": "阿沙拉男孩的黑色浅纹短袖衫",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "幼发拉底河流域与东北部",
+  "syriaPeriod": "2011 年以来的叙利亚",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年 5 月 15 日（报道纪年）",
+  "indexPlace": "叙利亚 · 代尔祖尔省·阿沙拉（报道摄地）",
+  "place": "代尔祖尔省·阿沙拉（报道摄地）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会摄影报道"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会摄影报道",
+  "material": "黑色衣面与浅灰图案，纤维成分和印制工艺未详。",
+  "short": "家庭场景照片中，一名十二岁男孩穿宽松的黑色圆领短袖衫，胸腹前可见浅灰、较尖锐的抽象线条与色块。",
+  "background": "联合国儿童基金会在代尔祖尔省乡村的纪实报道记录该男孩在家读写的情形，保存了一例当地儿童的日常上衣。",
+  "caveat": "原照中书本与手臂遮住部分图纹，复原以相近的明暗线条示意。服装下摆及下装依宽松轮廓推定，模特与姿态另拟。",
+  "sources": [
+    [
+      "联合国儿童基金会叙利亚办事处 · 阿沙拉家庭纪实配图",
+      "https://www.unicef.org/syria/stories/limitless-potential"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_ottoman",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留照片所见黑底、圆领、短袖以及胸腹前浅灰图纹，另设匿名男孩和站姿。"
+  }
+}

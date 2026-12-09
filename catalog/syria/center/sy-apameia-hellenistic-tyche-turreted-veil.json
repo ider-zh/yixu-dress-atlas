@@ -1,0 +1,53 @@
+{
+  "id": "sy-apameia-hellenistic-tyche-turreted-veil",
+  "title": "希腊化阿帕米亚钱币上泰刻的蒙纱城冠",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "中部河谷与巴尔米拉",
+  "syriaPeriod": "希腊化、罗马与东罗马时期",
+  "date": -150,
+  "yearRange": [
+    -150,
+    -149
+  ],
+  "when": "公元前 150–前 149 年",
+  "indexPlace": "叙利亚 · 哈马省·奥龙特斯河畔阿帕米亚，铸造地",
+  "place": "哈马省·奥龙特斯河畔阿帕米亚，铸造地",
+  "group": [
+    "女性图像",
+    "成年形象",
+    "城市拟人"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "青铜钱币正面图像"
+  ],
+  "evidence": true,
+  "evidenceType": "青铜钱币正面图像",
+  "material": "原件为青铜。冠、纱的实际材料及颜色无从确定",
+  "short": "青铜币正面右向女像额前有横带，冠顶起短方齿，轮廓近似带塔的城墙。头纱从冠后沿耳侧和颈后落下。",
+  "background": "希腊钱币数据库 IRIS 将 BMC Apamea 1 类型归于约公元前 150 至前 125 年，铸造地为叙利亚阿帕米亚。参照币据反面塞琉古纪年换算为公元前 150 至前 149 年。女像是拟人化的城市守护神泰刻，条目取正面肖像。",
+  "caveat": "钱币可见城冠与头纱轮廓。原冠的材料、构造、布料颜色及肩下衣物不详；复原用着色冠和素色布模拟图像。该神像图案不足以说明同城普通女性的穿着。",
+  "sources": [
+    [
+      "WildWinds · BMC 1／Sear 5864 参照币、正反面与纪年",
+      "https://wildwinds.com/coins/greece/syria/apameia/i.html"
+    ],
+    [
+      "IRIS 希腊钱币数据库 · BMC Apamea 1 正面蒙纱城冠、类型与铸造地",
+      "https://greekcoinage.org/iris/id/apameia_syria_bmc_1?lang=en"
+    ],
+    [
+      "法国国家图书馆数字馆 · 同类型阿帕米亚青铜币馆藏",
+      "https://gallica.bnf.fr/ark:/12148/btv1b8507536t"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立真人演示低矮方垛城冠与冠后下垂的头纱，面向、肩衣、材质和颜色为重构。"
+  }
+}

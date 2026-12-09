@@ -1,0 +1,48 @@
+{
+  "id": "sy-aleppo-de-bruyn-wrapped-hat-1714",
+  "title": "1714 年旅行版画中的阿勒颇高帽与束踝宽裤",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "西北部与阿勒颇",
+  "syriaPeriod": "奥斯曼时期",
+  "date": 1714,
+  "yearRange": [
+    1714,
+    1714
+  ],
+  "when": "1714 年（旅行图册法文版出版年）",
+  "indexPlace": "叙利亚 · 阿勒颇，旅行版画目录的服饰归属",
+  "place": "阿勒颇，旅行版画目录的服饰归属",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "历史旅行版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史旅行版画",
+  "material": "单色刻线表现头布、短外衣、宽裤及厚底鞋，衣料纤维和原色未详。",
+  "short": "德布勒伊恩旅行图册第 189 号版画中，女子戴斜向高尖帽，从帽侧放下一大幅薄布。前襟短衣沿腰下收边，宽裤束于脚踝，脚下显出厚底鞋。",
+  "background": "荷兰旅行家科尔内利斯·德布勒伊恩的旅行图册在 1714 年法文版刊载此图。拉斯卡里迪斯基金会旅行图像档案将它编为阿勒颇女子服饰。",
+  "caveat": "1714 年是出版年份。单版画通过欧洲旅行作者呈现，制作时间、服饰所用场合、纤维与原色未详。复原的人物、配色及衣褶为推设。",
+  "sources": [
+    [
+      "拉斯卡里迪斯基金会 · 德布勒伊恩 1714 年版旅行图册目录",
+      "https://eng.travelogues.gr/collection.php?view=50"
+    ],
+    [
+      "维基共享资源 · 阿勒颇女子服饰版画原版图",
+      "https://commons.wikimedia.org/wiki/File:Female_costume_of_Aleppo_-_Bruyn_Cornelis_De_-_1714.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "依据版画的斜尖高帽与侧垂头布、前襟短衣、束踝宽裤、厚底鞋，选用另一人物、姿态和环境。"
+  }
+}

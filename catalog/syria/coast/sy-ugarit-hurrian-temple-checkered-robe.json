@@ -1,0 +1,47 @@
+{
+  "id": "sy-ugarit-hurrian-temple-checkered-robe",
+  "title": "乌加里特神像的斜格纹长裙",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "地中海沿岸",
+  "syriaPeriod": "古代城邦、青铜与铁器时代",
+  "date": -1750,
+  "yearRange": [
+    -1900,
+    -1600
+  ],
+  "when": "公元前 1900–前 1600 年",
+  "indexPlace": "叙利亚 · 拉塔基亚省·乌加里特（拉斯沙姆拉）王宫神庙，出土地",
+  "place": "拉塔基亚省·乌加里特（拉斯沙姆拉）王宫神庙，出土地",
+  "group": [
+    "宗教形象"
+  ],
+  "era": "公元前证据",
+  "tags": [
+    "考古雕像图像"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕像图像",
+  "material": "神像为铜合金，另有金和铅；服装的织物种类、颜色未详",
+  "short": "神像的下身长衣带有相交的斜线，形成密列的格纹，边缘有粗绳状编纹。",
+  "background": "这尊高约 24 厘米的神像于 1937 年出自拉斯沙姆拉王宫内俗称「胡里特神庙」的地点。卢浮宫图录归为戴角冠的坐姿神像。乌加里特研究者 Marguerite Yon 将其描述为着斜格纹长裙的女性形象。",
+  "caveat": "试穿只演示斜格纹、长裙和编纹饰边。原像的神祇性别释读不同，无法从一件礼仪造像确定这一款式的实际穿着者。模型、素色上衣、原料、色泽和缝制细节均为演示推定。",
+  "sources": [
+    [
+      "卢浮宫 · 乌加里特铜神像 AO 19397",
+      "https://collections.louvre.fr/ark:/53355/cl010144161"
+    ],
+    [
+      "Marguerite Yon · The City of Ugarit at Tell Ras Shamra，图录第 16 件",
+      "https://www.academia.edu/32367929/The_City_of_Ugarit_at_Tell_Ras_Shamra"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_classical",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "原创成人穿长窄裙，布面用交叉斜线和粗辫边表现铜像上的图案。"
+  }
+}

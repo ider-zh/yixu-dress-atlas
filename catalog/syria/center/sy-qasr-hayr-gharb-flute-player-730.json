@@ -1,0 +1,48 @@
+{
+  "id": "sy-qasr-hayr-gharb-flute-player-730",
+  "title": "海尔西宫地画中吹奏者的叠襟与层叠衣褶",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "中部河谷与巴尔米拉",
+  "syriaPeriod": "伊斯兰早期与区域王朝",
+  "date": 733,
+  "yearRange": [
+    724,
+    743
+  ],
+  "when": "约公元 730 年（希沙姆宫殿时期）",
+  "indexPlace": "叙利亚 · 叙利亚沙漠·海尔西宫，帕尔米拉西南约 80 公里",
+  "place": "叙利亚沙漠·海尔西宫，帕尔米拉西南约 80 公里",
+  "group": [
+    "成年形象",
+    "乐人形象"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "原址地面湿壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "原址地面湿壁画",
+  "material": "灰泥地画颜料。衣料纤维、真实颜色、领边缝法与鞋料未详。",
+  "short": "地画上部右侧的吹奏者穿长袖服装。胸前有深色斜线，可见腰腹附近的叠覆与下垂衣褶；两条裤腿收在脚踝附近。",
+  "background": "海尔西宫建于倭马亚哈里发希沙姆时期。宫殿地画的上部两人分别持拨弦和吹奏乐器，本条以右侧人物及其服装轮廓为依据。",
+  "caveat": "地画磨损严重，斜线可能是衣缘或衣褶，肩腰闭合、裤脚与鞋的细部及乐器材料为解释性选择。绘画人物的性别和社会身份缺少独立证据。",
+  "sources": [
+    [
+      "大马士革国家博物馆所藏地画 · 乐人和骑马狩猎者整幅照片",
+      "https://commons.wikimedia.org/wiki/File%3AMusicians_and_hunting_cvalier%2C_circa_730_CE._Floor_fresco_from_Qasr_al-Hayr_al-Gharbi%2C_Syria._National_Museum%2C_Damascus.jpg"
+    ],
+    [
+      "国士馆大学 · 海尔西宫乐人图与乐器比较，图 8–1",
+      "https://www.kokushikan.ac.jp/research/ICSAI/publication/pdf/0285_4406_040.pdf#page=53"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_bronze",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留右侧人物的长袖、胸前斜叠与腰腿衣褶，让另一名成年模特手垂小笛，摆出可辨衣服的站姿。"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "sy-mar-musa-monastic-cross-hood-1200",
+  "title": "马尔穆萨《最后的审判》中的小十字纹修道兜帽",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "大马士革与南部高地",
+  "syriaPeriod": "十字军诸国、阿尤布与马穆鲁克",
+  "date": 1200,
+  "yearRange": [
+    1192,
+    1209
+  ],
+  "when": "公元 12 世纪末至 13 世纪初（第三期壁画）",
+  "indexPlace": "叙利亚 · 大马士革农村省·纳卜克附近，马尔穆萨修道院",
+  "place": "大马士革农村省·纳卜克附近，马尔穆萨修道院",
+  "group": [
+    "修道者",
+    "女性形象"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画",
+  "material": "壁画可见深色兜帽、浅色小十字和深浅两色长衣；织物为示意。",
+  "short": "教堂西墙最下层蓝底画面中，一列修道者戴贴头深帽，帽上绘浅十字。取列队偏左的有盖头人物，深色上衣和浅色长衣的细褶仍可辨认。",
+  "background": "埃克塞特大学项目把队列人物辨为叙利亚正教会修士及修女，识别依据之一是饰有十三枚十字的修道兜帽。皇家安大略博物馆认为场景可能纳入了当时的本地修道社群。",
+  "caveat": "当前画面看不全兜帽上所有十字。示意头像只显示可见的小十字、近似衣褶和衣色，所示年龄与衣物闭合无画面以外的证据。",
+  "sources": [
+    [
+      "皇家安大略博物馆 · 最下层修道者队列及像片",
+      "https://www.rom.on.ca/blogs/monastery-st-moses-syria-frescoes"
+    ],
+    [
+      "埃克塞特大学 Architecture and Asceticism · 西墙图像及修道兜帽解释",
+      "https://architectureandasceticism.exeter.ac.uk/items/show/665"
+    ],
+    [
+      "《叙利亚文学百科辞典》 · 第三期壁画纪年",
+      "https://gedsh.bethmardutho.org/Musa-al-Habashi-Dayr-Mar.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_bronze",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以另一位年长女模特穿深色贴头兜帽、细小浅十字纹与两色长衣，改用自然站姿。"
+  }
+}

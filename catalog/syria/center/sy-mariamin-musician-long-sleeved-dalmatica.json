@@ -1,0 +1,57 @@
+{
+  "id": "sy-mariamin-musician-long-sleeved-dalmatica",
+  "title": "马里亚明马赛克最右侧女乐师的长袖纵带衣",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "中部河谷与巴尔米拉",
+  "syriaPeriod": "希腊化、罗马与东罗马时期",
+  "date": 400,
+  "yearRange": [
+    375,
+    425
+  ],
+  "when": "约公元 4 世纪末至 5 世纪初",
+  "indexPlace": "叙利亚 · 霍姆斯省·马里亚明出土，哈马博物馆藏",
+  "place": "霍姆斯省·马里亚明出土，哈马博物馆藏",
+  "group": [
+    "女性",
+    "成人",
+    "乐师"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "地面马赛克图像"
+  ],
+  "evidence": true,
+  "evidenceType": "地面马赛克图像",
+  "material": "原作为镶嵌画，衣料纤维与织造方式未详",
+  "short": "最右侧的女子穿浅灰白长衣。两道蓝灰纵带沿身落向裙摆，宽袖形成弧形垂褶，下缘横列一线赭黄饰带。",
+  "background": "马里亚明音乐马赛克描绘一组女性乐师，现存于哈马。研究者依据镶嵌画风格将其置于罗马晚期。该人物的整衣轮廓和色带保留较完整，可和同图中穿不同色袍的成员对照。",
+  "caveat": "纵向饰带、宽袖和拼色取自图像。镶嵌石色只能近似映射布料，纵带的织缝工艺、肩部开合与衣料纤维未知。试穿保留裙摆色带并用织物自然成褶。",
+  "sources": [
+    [
+      "Wikimedia Commons · Dosseman 拍摄的哈马博物馆镶嵌画，CC BY-SA 4.0",
+      "https://commons.wikimedia.org/wiki/File:Hama_museum_4423pc.jpg"
+    ],
+    [
+      "奥斯陆大学 Acta 学刊 · 马里亚明镶嵌画的女性乐师",
+      "https://journals-test.uio.no/acta/en/article/view/5756"
+    ],
+    [
+      "Gavrilis · 罗马住宅音乐图像与服饰形制研究，第 59 页",
+      "https://www.examenapium.it/cs/biblio/Gavrili2011.pdf#page=59"
+    ],
+    [
+      "叙利亚阿拉伯通讯社 · 马里亚明村位置与哈马博物馆陈列",
+      "https://sana.sy/fr/culture/338497/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立真人从头到衣摆呈现宽袖、浅衣深纵带和下缘赭带，同时调整面向和站姿。"
+  }
+}

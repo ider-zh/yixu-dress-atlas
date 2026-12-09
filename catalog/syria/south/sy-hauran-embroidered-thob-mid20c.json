@@ -1,0 +1,44 @@
+{
+  "id": "sy-hauran-embroidered-thob-mid20c",
+  "title": "豪兰女子的黑棉缎彩绣托布",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "大马士革与南部高地",
+  "syriaPeriod": "独立初期与阿拉伯联合共和国",
+  "date": 1950,
+  "yearRange": [
+    1940,
+    1960
+  ],
+  "when": "约 20 世纪中叶（馆藏断代）",
+  "indexPlace": "叙利亚 · 叙利亚南部·豪兰（馆藏所记产地）",
+  "place": "叙利亚南部·豪兰（馆藏所记产地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "澳大利亚刺绣师协会维州分会馆藏实物 E1534"
+  ],
+  "evidence": true,
+  "evidenceType": "澳大利亚刺绣师协会维州分会馆藏实物 E1534",
+  "material": "黑棉缎，丝线和毛线刺绣，另见编丝绳和袖口、裙边的粉色棉花边。",
+  "short": "整件黑袍身宽而长，肩部成片的三角彩绣向前胸收成尖形，后背亦有密集的三角纹。馆藏品保存有橙、红、粉、黄、绿各色绣线和细窄的袖缘装饰。",
+  "background": "馆藏目录把这件托布（thob）登记为叙利亚南部豪兰的二十世纪中叶女装，记录使用丝线、毛线配色。收藏者于 1970 年代在墨尔本购得。",
+  "caveat": "编年范围用于时间轴定位，馆方未给出具体制作年份。馆藏图像可见衣物形制，穿用场合及原配头巾未详，复原头巾另拟。",
+  "sources": [
+    [
+      "Victorian Collections · 豪兰托布 E1534（馆藏图与说明）",
+      "https://victoriancollections.net.au/items/68c0d6c21c468d5202e7d952"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_ottoman",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "依据 E1534 的正面和刺绣细部复原黑棉缎托布，保留肩部彩绣构图、黑袍身和粉色窄缘。"
+  }
+}

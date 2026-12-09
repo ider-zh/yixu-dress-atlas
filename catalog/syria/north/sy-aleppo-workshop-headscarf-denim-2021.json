@@ -1,0 +1,44 @@
+{
+  "id": "sy-aleppo-workshop-headscarf-denim-2021",
+  "title": "阿勒颇裁缝作坊少年的浅头巾与牛仔叠穿",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "西北部与阿勒颇",
+  "syriaPeriod": "2011 年以来的叙利亚",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年（摄影署年）",
+  "indexPlace": "叙利亚 · 阿勒颇·布斯坦盖斯尔街区（报道摄地）",
+  "place": "阿勒颇·布斯坦盖斯尔街区（报道摄地）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会摄影报道"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会摄影报道",
+  "material": "可见浅灰米色头巾、灰白袖与浅蓝色牛仔外观织物，纤维成分未详。",
+  "short": "报道首图中的十三岁女孩把浅灰米色头巾围过颈前，灰白长袖外搭浅蓝无袖上衣。外层胸前可见斜向接缝与缝边。",
+  "background": "2021 年的纪实照片摄于阿勒颇布斯坦盖斯尔一家裁缝作坊，记录了一例本地青少年的日常叠穿。",
+  "caveat": "作坊织物遮挡了衣身下部，下装与外搭的背面未详。灰白、浅蓝和衣片关系依原照片解读，人物与场景另拟。",
+  "sources": [
+    [
+      "联合国儿童基金会叙利亚办事处 · 2021 年阿勒颇裁缝作坊报道及首图",
+      "https://www.unicef.org/syria/stories/selfless-love-story-lamees-special-kind-hero"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_ottoman",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "依据浅软头巾、灰白长袖与浅蓝斜缝牛仔外搭，另拟匿名少女上身站像。"
+  }
+}

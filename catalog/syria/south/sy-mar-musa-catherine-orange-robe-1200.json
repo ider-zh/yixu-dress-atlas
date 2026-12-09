@@ -1,0 +1,48 @@
+{
+  "id": "sy-mar-musa-catherine-orange-robe-1200",
+  "title": "马尔穆萨修道院女圣像的橙红长衣与浅披衣",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "大马士革与南部高地",
+  "syriaPeriod": "十字军诸国、阿尤布与马穆鲁克",
+  "date": 1200,
+  "yearRange": [
+    1192,
+    1209
+  ],
+  "when": "公元 12 世纪末至 13 世纪初（第三期壁画）",
+  "indexPlace": "叙利亚 · 大马士革农村省·纳卜克附近，马尔穆萨修道院",
+  "place": "大马士革农村省·纳卜克附近，马尔穆萨修道院",
+  "group": [
+    "女性形象",
+    "成年形象"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "教堂壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "教堂壁画",
+  "material": "湿壁画可见橙红、浅灰白与深色线条。服装纤维、染料和衣缘做法未详。",
+  "short": "凯瑟琳像穿有密集纵向褶线的橙红长衣。腰部较浅，浅披衣两侧垂下并有窄深边，头颈由浅色布料层叠围覆。",
+  "background": "马尔穆萨修道院的叙利亚基督教壁画沿拱腹绘有女圣人。皇家安大略博物馆将这幅凯瑟琳像归在最后一期，铭文纪年在不同研究中读法各异。",
+  "caveat": "女圣像服饰属于教堂图像传统，不能由此确定附近女性的日常穿法。模特另设，局部闭合与鞋履为示意，未复刻光环和画中持物。",
+  "sources": [
+    [
+      "皇家安大略博物馆 · 马尔穆萨修道院第三期凯瑟琳像正照与说明",
+      "https://www.rom.on.ca/blogs/monastery-st-moses-syria-frescoes"
+    ],
+    [
+      "《叙利亚文学百科辞典》 · 马尔穆萨修道院壁画期序",
+      "https://gedsh.bethmardutho.org/Musa-al-Habashi-Dayr-Mar.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_bronze",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "改用匿名成年女子和自然站姿，呈现头颈围布、浅披衣窄边、纵褶橙红衣与浅腰带。"
+  }
+}

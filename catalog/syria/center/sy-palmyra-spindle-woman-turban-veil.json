@@ -1,0 +1,44 @@
+{
+  "id": "sy-palmyra-spindle-woman-turban-veil",
+  "title": "帕尔米拉女子阿希塔的缠头布、长罩纱与钥匙扣",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "中部河谷与巴尔米拉",
+  "syriaPeriod": "希腊化、罗马与东罗马时期",
+  "date": 175,
+  "yearRange": [
+    160,
+    190
+  ],
+  "when": "约公元 160–190 年",
+  "indexPlace": "叙利亚 · 霍姆斯省·帕尔米拉东南墓区，泽比达家族第 8 号地下墓，发掘地点",
+  "place": "霍姆斯省·帕尔米拉东南墓区，泽比达家族第 8 号地下墓，发掘地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "带铭文墓葬浮雕图像"
+  ],
+  "evidence": true,
+  "evidenceType": "带铭文墓葬浮雕图像",
+  "material": "浮雕为白色硬质石灰岩，衣料与饰件材质未详",
+  "short": "扭叠的缠头布压在额饰上，罩纱从头顶下垂至两臂。长袖内衣之外披裹衣，左肩梯形扣上垂两把小钥匙。",
+  "background": "数字馆将浮雕登记于泽比达家族墓的主龛部位。铭文记下阿希塔为亚尔海之女、泽比达的孙女。馆录识别了狮头饰梯形扣、两把钥匙、缠头布与罩纱。",
+  "caveat": "罩纱覆臂范围与配饰位置可据作品识别。复原把额前和外纱用相近色调，肩扣狮头花纹作简化，颜色、纤维和服装背部为试穿推定。",
+  "sources": [
+    [
+      "帕尔米拉考古博物馆数字馆 · 持纺锤女性半身像、登录信息与图版",
+      "https://virtual-museum-syria.org/palmyra/bust-of-a-woman-holding-the-spindle/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立真人示范头上扭叠缠布、肩头罩纱、左肩梯形扣与双钥匙集中出现的位置。"
+  }
+}

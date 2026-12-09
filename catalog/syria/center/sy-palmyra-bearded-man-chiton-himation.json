@@ -1,0 +1,48 @@
+{
+  "id": "sy-palmyra-bearded-man-chiton-himation",
+  "title": "帕尔米拉蓄须男子的丘尼克内衣与右臂裹披",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "中部河谷与巴尔米拉",
+  "syriaPeriod": "希腊化、罗马与东罗马时期",
+  "date": 236,
+  "yearRange": [
+    200,
+    273
+  ],
+  "when": "约公元 200–273 年",
+  "indexPlace": "叙利亚 · 霍姆斯省·帕尔米拉，馆录出土地",
+  "place": "霍姆斯省·帕尔米拉，馆录出土地",
+  "group": [
+    "男性",
+    "成年与年长形象"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬浮雕图像"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬浮雕图像",
+  "material": "浮雕为石灰岩，衣料纤维与原色未详",
+  "short": "圆领丘尼克外搭希马申披衣。厚布绕过右臂，形成承托手臂的连续衣褶，斜向另一肩，在胸前成叠。",
+  "background": "大都会艺术博物馆 01.25.6 雕刻一位蓄须男子的上身。该馆据雕像将两衣层识别为丘尼克与希马申，并指出外披绕右臂的穿法。帕尔米拉城兼具多种穿着与纪念风格。",
+  "caveat": "浮雕没有记录男子的确切年龄及腰部以下穿法。试穿选用年长模特展示披裹，所用配色、布料重量与更低衣摆为演示推定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 帕尔米拉蓄须男像 01.25.6 记录与公有领域图",
+      "https://www.metmuseum.org/art/collection/search/322372"
+    ],
+    [
+      "大都会艺术博物馆 · 322372 原始馆藏数据",
+      "https://collectionapi.metmuseum.org/public/collection/v1/objects/322372"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以年长真人独立演示露出圆领内衣、右臂裹披与肩际折返，衣下摆接续作近似处理。"
+  }
+}

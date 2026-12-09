@@ -1,0 +1,49 @@
+{
+  "id": "sy-aleppo-girls-school-uniform-1975",
+  "title": "阿勒颇女校学生的翻领口袋制服与折帽",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "西北部与阿勒颇",
+  "syriaPeriod": "共和国社会与服饰",
+  "date": 1975,
+  "yearRange": [
+    1975,
+    1975
+  ],
+  "when": "1975 年（档案照片注明）",
+  "indexPlace": "叙利亚 · 阿勒颇·档案注明女校、校名未列",
+  "place": "阿勒颇·档案注明女校、校名未列",
+  "group": [
+    "女性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "黑白照片可见同色调上衣与长裤、较深的鞋，面料成分及准确原色未详。",
+  "short": "取合影前排站立的最左侧学生。她戴折叠小帽，上衣为翻领长袖、前襟扣合，胸前可见带盖口袋，搭配收窄的长裤和深色平鞋。",
+  "background": "叙利亚历史影像档案将这幅学生合影标为 1975 年的阿勒颇女校。画面中多位学生穿相近款式，提供了 20 世纪后期集体穿着的一个个案。",
+  "caveat": "照片为黑白，对准确绿灰色、口袋缝线、扣件与军装风格的款型出处无法确认。青少年分组据拍摄场合和图中学生外观，具体年龄未详。复原选用低饱和色并换置模特、姿势与校园场景。",
+  "sources": [
+    [
+      "Syrian History · 1975 年阿勒颇女校学生原始档案图",
+      "https://syrianhistory.com/en/photos/7476?tag=Syrian+education"
+    ],
+    [
+      "维基共享资源 · 同张照片的元数据与缩图",
+      "https://commons.wikimedia.org/wiki/File:Girls%27_school_students_in_Aleppo,_Syria,_1975.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_bronze",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留最左侧学生的小折帽、翻领、胸前盖袋、低调肩袢和长裤，采用另设匿名课堂构图。"
+  }
+}
