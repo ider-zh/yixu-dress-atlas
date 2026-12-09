@@ -1,0 +1,43 @@
+{
+  "id": "ge-tbilisi-armenian-lace-veil-c1900",
+  "title": "第比利斯亚美尼亚贵族女性的蕾丝头纱与深色外袄",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1900,
+  "yearRange": [
+    1885,
+    1916
+  ],
+  "when": "约 19 世纪末至 1916 年前",
+  "indexPlace": "格鲁吉亚 · 第比利斯（图注所述人物来源）",
+  "place": "第比利斯（图注所述人物来源）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案摄影着色复制图"
+  ],
+  "evidence": true,
+  "evidenceType": "档案摄影着色复制图",
+  "material": "复制图所见深酒红织物、浅色蕾丝、额饰和垂链",
+  "short": "人物戴一圈低矮深色额带，上缘有细浅饰，薄而透的浅头纱由两鬓垂下。深外衣用细浅边勾出衣襟，露出带花边的浅内衣和胸前垂链。",
+  "background": "此着色复制图题为第比利斯亚美尼亚贵族女性，归于摄影师埃尔马科夫。所见衣层是 20 世纪初前第比利斯多社群城市生活的一项个案。",
+  "caveat": "可查到的图为着色翻印，作品原始收藏与拍摄确年未明，颜色仅据着色层。1916 年以摄影师生年与卒年所知上限索引，人物面貌与衣袄下部另拟。",
+  "sources": [
+    [
+      "维基共享资源 · 埃尔马科夫所摄第比利斯亚美尼亚贵族妇女着色复制图",
+      "https://commons.wikimedia.org/wiki/File:Armenian_noble_woman_from_Tiflis_Dmitri_Ivanovich_Yermakov.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "低而平的额带、细蕾丝头纱、深外袄与浅蕾丝前胸。"
+  }
+}
