@@ -1,0 +1,47 @@
+{
+  "id": "iq-northern-iraq-kurdish-floral-belt-dress-c1920",
+  "title": "伊拉克北部库尔德女子的花枝纹长衣与宽束带",
+  "country": "伊拉克",
+  "region": "南亚、西亚与高加索",
+  "iraqRegion": "北部平原与库尔德山地",
+  "iraqPeriod": "英国委任统治与王国时期",
+  "date": 1921,
+  "yearRange": [
+    1920,
+    1923
+  ],
+  "when": "约 1920–1923 年（照片档案）",
+  "indexPlace": "伊拉克 · 伊拉克北部库尔德地区·档案说明所指范围，摄地未详",
+  "place": "伊拉克北部库尔德地区·档案说明所指范围，摄地未详",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "库尔德服饰档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "库尔德服饰档案照片",
+  "material": "黑白照片所见浅色衣料与暗色花枝纹；纤维与装饰技法未知",
+  "short": "三人合影正中女子穿长裙，衣身沿前中至裙面有显著曲折花枝纹。腰间为宽浅束带和深色饰结，额前可见小花形饰点与后方深头覆。",
+  "background": "《伊拉克影像记忆》按约 1920 年收录这张照片，说明为伊拉克北部库尔德女子所穿衣装；照片上传页将其归为 1920 年代初期。具体拍摄地点与摄影者未确证。",
+  "caveat": "单取中间女子的服饰。原照不能分辨纹样是印染还是绣饰，也不能确定所见是否为典礼服装。复原使用推定配色与站姿，调整下部纹样位置。",
+  "sources": [
+    [
+      "伊拉克影像记忆 · 库尔德女子服饰合影 IM-1920-0062",
+      "https://iraqmemory.net/en/%D8%B5%D9%88%D8%B1%D8%A9/IM-1920-0062"
+    ],
+    [
+      "维基共享资源 · 档案对应的 1920 年代初照片",
+      "https://commons.wikimedia.org/wiki/File:Kurdish_Women_in_Cultural_Clothes_from_Iraqi_Kurdistan,_early_1920s.webp"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "iq_central_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "呈现前中的暗色纤细花枝线、横向宽束带、浅长袖与额前小花饰。"
+  }
+}

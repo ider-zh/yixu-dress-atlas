@@ -3118,6 +3118,14 @@ test("Iraq combines region, period and infant filters with a stable detail link"
   const catalogPage = load("?view=time&country=伊拉克");
   const records = catalogPage.evaluate("getItems()");
   assert(records.some(item => item.id === "bce-west-2" && item.iraqPeriod === "古代两河诸王国"));
+  assert.equal(new Set(records.map(item => item.iraqPeriod)).size, 8);
+  assert.equal(new Set(records.map(item => item.iraqRegion)).size, 4);
+  assert(catalogPage.node("#period-rail").children.slice(1).every(stop => !stop.disabled));
+  assert(records.filter(item => item.id.startsWith("iq-") && item.evidence)
+    .every(item => item.imageReview?.status === "verified"));
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
 
   const query = new URLSearchParams({ view: "time", country: "伊拉克",
     iraqRegion: "北部平原与库尔德山地", period: "2003 年以来的伊拉克", who: "婴幼儿" });
