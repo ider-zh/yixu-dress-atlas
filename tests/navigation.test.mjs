@@ -3155,7 +3155,14 @@ test("Tonga renders its seven periods even before catalogue records are loaded",
 
 test("Tonga combines island, period and infant filters with a stable detail link", () => {
   const countryPage = load("?view=time&country=汤加");
-  assert(countryPage.evaluate('getItems().some(item => item.id === "pre-pacific-4" && item.tongaRegion === "汤加塔布岛群")'));
+  const records = countryPage.evaluate("getItems()");
+  assert(records.some(item => item.id === "pre-pacific-4" && item.tongaRegion === "汤加塔布岛群"));
+  assert.equal(new Set(records.map(item => item.tongaRegion)).size, 6);
+  assert(records.filter(item => item.id.startsWith("to-") && item.evidence)
+    .every(item => item.imageReview?.status === "verified"));
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
 
   const params = new URLSearchParams({ view: "time", country: "汤加",
     tongaRegion: "岛屿未详", period: "1970 年以来的汤加", who: "婴幼儿" });

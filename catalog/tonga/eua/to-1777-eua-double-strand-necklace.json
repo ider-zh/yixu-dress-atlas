@@ -1,0 +1,47 @@
+{
+  "id": "to-1777-eua-double-strand-necklace",
+  "title": "ʻEua 女子肖像中的双道细颈串",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "埃瓦岛",
+  "tongaPeriod": "早期航海接触",
+  "date": 1777,
+  "yearRange": [
+    1777,
+    1777
+  ],
+  "when": "1777 年 7 月 16 日写生，1784 年版画",
+  "indexPlace": "汤加 · ʻEua 岛，韦伯写生的到访地点",
+  "place": "ʻEua 岛，韦伯写生的到访地点",
+  "group": [
+    "女性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "航海肖像版画"
+  ],
+  "evidence": true,
+  "evidenceType": "航海肖像版画",
+  "material": "画中见细小珠样颗粒，具体基材未详。",
+  "short": "女子颈前垂有两道间隔很窄的弧形细串，两串长度略不同。版画可辨连续的细小颗粒，前方没有显眼的大坠。",
+  "background": "格林尼治馆藏注明韦伯随库克第三次航行访问 ʻEua，并于 1777 年 7 月 16 日完成女子素描。约翰·霍尔的版画列于官方航行图册第 23 版。",
+  "caveat": "馆方提出珍珠或浆果两种可能，其他研究亦提出贝或珠。版画无法确认材料和颜色。匿名展示者的罩衣、发式和背景另设，仅展示颈串在身上的位置。",
+  "sources": [
+    [
+      "格林尼治皇家博物馆 · A Woman of Eaoo，PAI4148",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-154088"
+    ],
+    [
+      "特维塔·奥·卡伊利 · 从汤加文化视角解读航行图册，第 14 页",
+      "https://static1.squarespace.com/static/5fbf00a1d26ff1194f689e44/t/61658738ab66dc01363c96d7/1634043707639/%CA%BBAta_A%2BTa%CC%84va%CC%84ist%2BReflective%2BThinking%2Band%2BEmotive%2BFeeling%2Bof%2Bthe%2BImages%2Bfrom%2BCpt%2BCook%CA%BCs%2B3rd%2BVoyage_FINAL_Oct21.pdf#page=14"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archaeology",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在不同姿势和素色覆胸衣物上演示两道细密、长度稍有差异的弧形颈串。"
+  }
+}

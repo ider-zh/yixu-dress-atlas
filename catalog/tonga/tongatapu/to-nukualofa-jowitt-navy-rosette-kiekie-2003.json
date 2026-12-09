@@ -1,0 +1,43 @@
+{
+  "id": "to-nukualofa-jowitt-navy-rosette-kiekie-2003",
+  "title": "努库阿洛法庆典中女装的深蓝花环垂饰",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "汤加塔布岛群",
+  "tongaPeriod": "1970 年以来的汤加",
+  "date": 2003,
+  "yearRange": [
+    2003,
+    2003
+  ],
+  "when": "2003 年（摄影档案）",
+  "indexPlace": "汤加 · 汤加塔布岛·努库阿洛法（Nukuʻalofa），馆藏摄影摄地",
+  "place": "汤加塔布岛·努库阿洛法（Nukuʻalofa），馆藏摄影摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "庆典彩色档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "庆典彩色档案照片",
+  "material": "深蓝织物与浅深有别的花状装饰，纤维与工艺未明",
+  "short": "摄影接触印样第二行编号 9 帧中的女子穿深蓝长衣。腰前与两侧垂下若干长条，长条沿线可辨浅些的圆花纹，肘边亦有较浅的装饰。",
+  "background": "摄影师格伦·乔维特于 2003 年在努库阿洛法国王八十五岁生日庆典拍摄多组穿着。新西兰国家博物馆将该物标为衣装连同 kiekie 和 taʻovala 的影像。此处取深蓝衣着的第 9 帧作为演示依据。",
+  "caveat": "接触印样的图幅小，腰上花饰的材质、是否与衣体独立以及具体编结不明。复原保留深蓝衣层、圆花垂列与深鞋，花纹、走向、上衣接合处和匿名人物年龄外观为示意。",
+  "sources": [
+    [
+      "新西兰国家博物馆 Te Papa · 努库阿洛法庆典接触印样 E.009005",
+      "https://collections.tepapa.govt.nz/object/1550073"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "据第 9 帧保留深蓝长衣与浅深相间的细长花列，另拟人物与场景。"
+  }
+}

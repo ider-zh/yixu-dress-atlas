@@ -1,0 +1,48 @@
+{
+  "id": "to-1777-poulaho-fanned-feather-headdress",
+  "title": "图伊汤加普劳霍的扇形羽冠",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "岛屿未详",
+  "tongaPeriod": "早期航海接触",
+  "date": 1777,
+  "yearRange": [
+    1777,
+    1777
+  ],
+  "when": "1777 年观察，1784 年版画",
+  "indexPlace": "汤加 · 汤加，肖像图录未明确写生岛屿",
+  "place": "汤加，肖像图录未明确写生岛屿",
+  "group": [
+    "男性",
+    "王室"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "航海肖像版画"
+  ],
+  "evidence": true,
+  "evidenceType": "航海肖像版画",
+  "material": "版画表现扇形羽饰与珠样颈饰，材料确切物种未详。",
+  "short": "肖像中普劳霍戴宽幅扇形羽冠，羽束自额前向外放射，扇面由一条浅弧带分隔；外沿近半圆，下沿伸过双侧太阳穴。颈前另有细长的复数珠串。",
+  "background": "约翰·韦伯在库克第三次航行中记录普劳霍的装束，约翰·霍尔据画所制版画作为官方图册第 18 版，于 1784 年出版。羽冠在近额和外缘处可辨不同排布。",
+  "caveat": "这件复原采用匿名模特，按版画重建扇面形态和羽束分向。黑白图像无法证实羽毛配色、颈饰材料和头带背面的固定结构。胸肩素衣为演示。",
+  "sources": [
+    [
+      "新西兰国家博物馆 Te Papa · 库克航行图册第 18 版",
+      "https://collections.tepapa.govt.nz/object/1496897"
+    ],
+    [
+      "新西兰国家图书馆 · 普劳霍肖像 C-131-018-a",
+      "https://natlib.govt.nz/records/22303285"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archaeology",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留半扇形羽冠、浅弧带、细放射羽束与细颈串；脸、衣物与姿态另设。"
+  }
+}

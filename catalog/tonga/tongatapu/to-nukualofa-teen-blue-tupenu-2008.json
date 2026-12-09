@@ -1,0 +1,44 @@
+{
+  "id": "to-nukualofa-teen-blue-tupenu-2008",
+  "title": "努库阿洛法青少年的白短袖衫与亮蓝图佩努",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "汤加塔布岛群",
+  "tongaPeriod": "1970 年以来的汤加",
+  "date": 2008,
+  "yearRange": [
+    2008,
+    2008
+  ],
+  "when": "2008 年摄影页刊载（快门日期未注明）",
+  "indexPlace": "汤加 · 汤加塔布岛·努库阿洛法，摄影作者的地点分类",
+  "place": "汤加塔布岛·努库阿洛法，摄影作者的地点分类",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "同期城市纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "同期城市纪实照片",
+  "material": "原图可见白色平织衬衣和明亮蓝色布制围裙式下装，准确纤维未详。",
+  "short": "照片中央的少年穿白色有领短袖衫，配鲜蓝图佩努（tupenu）。围合式下装过膝，前侧可见布幅和垂叠。",
+  "background": "摄影作者把照片列于努库阿洛法市区影像，并说明为汤加传统式样的制服。照片中三名青少年以相近的蓝色下装搭配不同上衣。",
+  "caveat": "只以中央人物为服饰依据。原场景为坐姿，不能由图像确认站立时的精确裙长、内襟方向、织物纤维或学校名。试穿的站姿、布边交叠和鞋履细节为演示。",
+  "sources": [
+    [
+      "Geographic Media · 努库阿洛法青少年图佩努照片与原配文",
+      "https://geographic.media/oceania/tonga/tonga-photos/nukualofa-photos/teenage-tongans-in-traditional-wear/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archaeology",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留中央少年的白色有领短袖和亮蓝过膝布质图佩努，改设匿名模特与站姿。"
+  }
+}

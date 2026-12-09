@@ -1,0 +1,47 @@
+{
+  "id": "to-1816-mariner-tongan-two-layer-wrap",
+  "title": "威廉·马里纳书首像中的汤加叠层围裹",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "岛屿未详",
+  "tongaPeriod": "传教与王国统一",
+  "date": 1816,
+  "yearRange": [
+    1816,
+    1816
+  ],
+  "when": "1816 年版画署刊，1817 年收入著作",
+  "indexPlace": "汤加 · 刊本在伦敦出版，所示衣着归于汤加，书首图未注明具体岛屿",
+  "place": "刊本在伦敦出版，所示衣着归于汤加，书首图未注明具体岛屿",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "早期旅行记书首版画"
+  ],
+  "evidence": true,
+  "evidenceType": "早期旅行记书首版画",
+  "material": "图示浅色大幅围布，纤维成分和原色未详。",
+  "short": "书首像中的腰腹以多层横褶围布束拢，正面偏侧打结，布头长垂。下层围布宽松，斜搭至近脚踝，前侧可见连续弧褶。",
+  "background": "英国航海人威廉·马里纳曾在汤加居留。约翰·马丁依据他的讲述编成 1817 年《汤加群岛居民纪事》，其书首像明确题为马里纳身着汤加服饰。",
+  "caveat": "图像是在欧洲出版的重构肖像，版画场景和全套穿法不足以确认为某地日常。展示使用匿名成人，素罩肩衣为演示，重点是上下两处围裹与垂头。",
+  "sources": [
+    [
+      "1817 年《汤加群岛居民纪事》书首图与版面标记",
+      "https://commons.wikimedia.org/wiki/File:William_Mariner_(1791-1853).jpg"
+    ],
+    [
+      "惠康典藏 · 1817 年初版书目",
+      "https://wellcomecollection.org/works/zwxtykf3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archaeology",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "再现腰腹水平叠裹、结与垂头及下层近踝斜褶，面貌、上覆层和场景另设。"
+  }
+}

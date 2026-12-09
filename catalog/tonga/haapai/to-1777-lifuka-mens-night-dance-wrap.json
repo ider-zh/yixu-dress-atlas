@@ -1,0 +1,47 @@
+{
+  "id": "to-1777-lifuka-mens-night-dance-wrap",
+  "title": "利富卡男舞者的横腰带与侧搭围布",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "哈派群岛",
+  "tongaPeriod": "早期航海接触",
+  "date": 1777,
+  "yearRange": [
+    1777,
+    1777
+  ],
+  "when": "1777 年表演，1784 年版画",
+  "indexPlace": "汤加 · 哈阿帕伊群岛·利富卡，夜舞表演记录地",
+  "place": "哈阿帕伊群岛·利富卡，夜舞表演记录地",
+  "group": [
+    "男性"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "航海表演场景版画"
+  ],
+  "evidence": true,
+  "evidenceType": "航海表演场景版画",
+  "material": "图中见浅深相间的窄腰缘与浅色围布，材料未详。",
+  "short": "画中右列靠外舞者腰间浅深横带相间。围布较宽，衣片斜搭在腿前，经过一侧大腿向下弯垂；膝部附近可辨不齐的下边。",
+  "background": "库克第三次航行图册把利富卡男舞和女舞分为两版。韦伯的男舞画由威廉·夏普刻印，第 16 版中的宽布和收拢于腰的轮廓可与第 17 版对看。",
+  "caveat": "舞者是版画小人物。复原以横向腰线和斜搭下摆为据，无法确定纤维、色彩、后摆或原有固定方式。另设上衣和不持物姿态。",
+  "sources": [
+    [
+      "新西兰国家博物馆 Te Papa · 利富卡男舞者，第 16 版",
+      "https://collections.tepapa.govt.nz/object/1496868"
+    ],
+    [
+      "新西兰国家图书馆 · 男舞版画与利富卡地点说明",
+      "https://natlib.govt.nz/records/22713236"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_archaeology",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在新模特上保留短至膝下的宽围布、腰间窄横带以及向一侧斜搭的折线。"
+  }
+}
