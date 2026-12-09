@@ -1,0 +1,49 @@
+{
+  "id": "af-tillya-tepe-gown-neck-pendants",
+  "title": "蒂拉泰佩五号墓的袍领串坠",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "巴尔赫、朱兹詹与北部平原",
+  "afghanistanPeriod": "古代巴克特里亚与贵霜诸时期",
+  "date": 38,
+  "yearRange": [
+    26,
+    50
+  ],
+  "when": "公元 1 世纪第二个四分之一",
+  "indexPlace": "阿富汗 · 朱兹詹省·蒂拉泰佩（Tillya Tepe）五号墓（出土地）",
+  "place": "朱兹詹省·蒂拉泰佩（Tillya Tepe）五号墓（出土地）",
+  "group": [
+    "女性",
+    "年龄未详",
+    "随葬服饰"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "墓葬出土服饰缀件"
+  ],
+  "evidence": true,
+  "evidenceType": "墓葬出土服饰缀件",
+  "material": "金、绿松石、石榴石、黄铁矿",
+  "short": "金串坠以两种小挂件交错组合，饰有空心圆珠、双月牙隔件、杏仁形石座与圆形金片。背面焊有可过线的小管。",
+  "background": "西澳博物馆《Afghanistan: Hidden Treasures》展览图录将串坠解释为缝在袍领处的饰件，并公布了吉美国立亚洲艺术博物馆所摄的局部照片。",
+  "caveat": "缝合结构支持领部用途，原衣纤维和剪裁未存。试穿用浅素底衣示意串坠的位置，弯曲弧度、成衣领型和每枚珠石形状为近似展示。",
+  "sources": [
+    [
+      "西澳博物馆 · 蒂拉泰佩五号墓袍领饰件展览照片与说明",
+      "https://museum.wa.gov.au/museums/perth/afghanistan-hidden-treasures/exhibition-highlights/index.html"
+    ],
+    [
+      "大都会艺术博物馆 · 阿富汗丝路珍宝展览",
+      "https://www.metmuseum.org/exhibitions/listings/2009/afghanistan"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立女模在浅素底服领口展示交错的金珠、月牙纹隔片、细石座和圆金垂片。"
+  }
+}

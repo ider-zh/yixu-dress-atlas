@@ -1,0 +1,49 @@
+{
+  "id": "af-kandahar-market-buttoned-dark-coat-1881",
+  "title": "坎大哈市集男子的浅扣深外衣",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "坎大哈、赫尔曼德与南部",
+  "afghanistanPeriod": "杜兰尼王朝与阿富汗埃米尔国",
+  "date": 1881,
+  "yearRange": [
+    1880,
+    1881
+  ],
+  "when": "约 1880–1881 年",
+  "indexPlace": "阿富汗 · 坎大哈市·市集（摄制地）",
+  "place": "坎大哈市·市集（摄制地）",
+  "group": [
+    "男性",
+    "成年",
+    "市集场景"
+  ],
+  "era": "近现代",
+  "tags": [
+    "本杰明·辛普森摄影，蛋白银盐印相"
+  ],
+  "evidence": true,
+  "evidenceType": "本杰明·辛普森摄影，蛋白银盐印相",
+  "material": "衣物纤维、钮扣材质与原色未详",
+  "short": "照片左半前景站者身穿近膝的深外衣，前胸有一列浅色圆钮，浅裤在踝部聚褶，条纹缠头的一端从肩侧长垂。",
+  "background": "英国图书馆把底片署名“B. Simpson 47”的照片记作坎大哈市集中的群像。这里取前景左半边唯一穿浅色垂褶裤、近膝深衣且站在亮地上的人物。",
+  "caveat": "照片为单色，金属样圆钮的具体材质、窄腰束细节以及头布、外衣原色为推定。复原使用另一位穿着者独立站姿。",
+  "sources": [
+    [
+      "英国图书馆 · Photo 752/1(24)，辛普森坎大哈市集照片",
+      "https://searcharchives.bl.uk/catalog/041-003103496"
+    ],
+    [
+      "辛普森照片第 47 号数字副本，前景靠左站者",
+      "https://commons.wikimedia.org/wiki/File:Kandahar_photo_number_47_by_Benjamin_Simpson-cropped.tif"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_modern",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以独立斜向站姿突出带长垂端的条纹头巾、浅色钮扣、及膝深衣和聚褶浅裤。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "af-ghazni-attendant-belt-and-long-sleeves",
+  "title": "加兹尼宫廷侍者浮雕的束腰长袖衣",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "巴米扬、帕尔万与中部高地",
+  "afghanistanPeriod": "伊斯兰早期、伽色尼与古尔王朝",
+  "date": 1080,
+  "yearRange": [
+    1000,
+    1125
+  ],
+  "when": "公元 11 世纪至 12 世纪初",
+  "indexPlace": "阿富汗 · 加兹尼省·加兹尼（图录所记文物来源）",
+  "place": "加兹尼省·加兹尼（图录所记文物来源）",
+  "group": [
+    "男性",
+    "成人",
+    "宫廷形象"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "大理石宫廷人物浮雕"
+  ],
+  "evidence": true,
+  "evidenceType": "大理石宫廷人物浮雕",
+  "material": "史料为大理石，原服材质未详",
+  "short": "中央男像的头戴物下端有水平条带，上身为收束长袖衣，窄幅腰束下可见纵向衣褶。",
+  "background": "大都会艺术博物馆《Court and Cosmos》图 27 记载此浮雕旧藏阿富汗国家博物馆，来自加兹尼，处在加兹尼王朝宫廷艺术语境。记录采用双头鹰纹框中间唯一直立人物。",
+  "caveat": "无彩残石保留上半身，帽缘下部横带可见，帽顶高度、衣服颜色、纤维、腰束材质与整件长度未详。独立模特仅展示至大腿附近，保留衣褶方向和轮廓，领口细节采用示意。未展示原雕手持物。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Court and Cosmos 图 27，加兹尼的宫廷侍者大理石浮雕",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Court_and_Cosmos.pdf#page=56"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年男模侧立，穿素色窄袖衣、窄幅束腰和带低条饰的收顶头衣，强调腰下纵褶。"
+  }
+}

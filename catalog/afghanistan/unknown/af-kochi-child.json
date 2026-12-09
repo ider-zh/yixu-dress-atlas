@@ -1,0 +1,45 @@
+{
+  "id": "af-kochi-child",
+  "title": "科奇帐篷旁儿童的短饰衣与红色下摆",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "地点未详",
+  "afghanistanPeriod": "独立后的王国与第一共和国",
+  "date": 1969,
+  "yearRange": [
+    1967,
+    1971
+  ],
+  "when": "约 1969 年",
+  "indexPlace": "阿富汗 · 阿富汗境内（档案未标具体地点）",
+  "place": "阿富汗境内（档案未标具体地点）",
+  "group": [
+    "儿童",
+    "性别未详",
+    "游牧日常"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色档案幻灯片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色档案幻灯片",
+  "material": "红、暗蓝色面料与珠饰，纤维未详",
+  "short": "帐篷入口旁的孩子穿暗色厚饰短衣，腰际收边清楚；红色长袖与红色下摆外露。下摆有宽幅深红散花饰边，踝部戴珠串。",
+  "background": "Harrison Forman 的彩色幻灯片在威斯康星大学密尔沃基分校档案编号 fr423636。题名标为科奇（Kochi）游牧帐篷外的儿童，未注明儿童性别、年龄和营地省份。",
+  "caveat": "复原将可见服层和饰边清楚区分，短衣开合、下裙是独立裙或连衣裙的下半部、串珠材料均未由照片确认。",
+  "sources": [
+    [
+      "威斯康星大学密尔沃基分校数字档案 · Forman fr423636",
+      "https://collections.lib.uwm.edu/digital/collection/af/id/1372/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立童装模特呈现腰长暗色厚饰短衣、红长袖、红色宽饰边下摆和两侧踝珠。"
+  }
+}

@@ -3327,3 +3327,37 @@ test("Yemen combines region, period and infant filters with a stable detail link
   assert.equal(atlas.node("#yemen-region-filter").hidden, true);
   assert.equal(atlas.writtenUrl().searchParams.has("yemenRegion"), false);
 });
+
+test("Afghanistan shows ten historical periods before catalogue records are loaded", () => {
+  const atlas = load("?view=time&country=阿富汗",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "阿富汗"))');
+  assert.equal(atlas.node("#heading").textContent, "阿富汗服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 10);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#afghanistan-region-filter").hidden, true);
+});
+
+test("Afghanistan combines region, period and age filters with a stable detail link", () => {
+  const atlas = load("?view=time&country=阿富汗");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.afghanistanPeriod)).size, 10);
+  assert.equal(new Set(records.map(item => item.afghanistanRegion)
+    .filter(region => region !== "地点未详")).size, 6);
+  assert(records.every(item => item.imageReview?.status === "verified"));
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+
+  const params = new URLSearchParams({ view: "time", country: "阿富汗",
+    afghanistanRegion: "巴达赫尚与帕米尔", period: "2021 年以来的阿富汗", who: "儿童" });
+  const filtered = load("?" + params + "#af-faizabad-school-black-shirt-dress");
+  assert.equal(filtered.node("#detail").open, true);
+  assert.equal(filtered.node("#afghanistan-region").value, "巴达赫尚与帕米尔");
+  assert.equal(filtered.node("#who").value, "儿童");
+  assert.deepEqual(Array.from(filtered.evaluate("getItems().map(item => item.id)")),
+    ["af-faizabad-school-black-shirt-dress"]);
+  filtered.evaluate('setCountry("也门")');
+  assert.equal(filtered.node("#afghanistan-region-filter").hidden, true);
+  assert.equal(filtered.writtenUrl().searchParams.has("afghanistanRegion"), false);
+});

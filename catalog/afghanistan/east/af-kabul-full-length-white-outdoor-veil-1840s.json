@@ -1,0 +1,53 @@
+{
+  "id": "af-kabul-full-length-white-outdoor-veil-1840s",
+  "title": "喀布尔妇女户外的白色及胫罩衣",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "喀布尔与东部山谷",
+  "afghanistanPeriod": "杜兰尼王朝与阿富汗埃米尔国",
+  "date": 1842,
+  "yearRange": [
+    1839,
+    1848
+  ],
+  "when": "19 世纪 40 年代图版",
+  "indexPlace": "阿富汗 · 喀布尔（图版所示服饰）",
+  "place": "喀布尔（图版所示服饰）",
+  "group": [
+    "女性",
+    "成年",
+    "户外服饰形象"
+  ],
+  "era": "近现代",
+  "tags": [
+    "手工着色石版画"
+  ],
+  "evidence": true,
+  "evidenceType": "手工着色石版画",
+  "material": "罩衣纤维未详，眼前和下缘有透孔图样",
+  "short": "图版后方站立者的白色罩衣自头顶覆身及胫，眼前横设浅色网孔；下摆见细窄的镂空边，衣下露出浅色长裤。",
+  "background": "拉特雷《喀布尔妇女的室内外衣装》以同一室内场景比较两种穿法，馆藏记录把站者标为着罩衣的随侍。詹姆斯·阿特金森另有 1842 年刊行的喀布尔出门穿衣图版，可对照同城另一次描绘。",
+  "caveat": "此条取拉特雷图的孔网、衣长和裤脚。记录反映当时图版所绘一例，面网花样、罩衣裁片、裤料鞋履与后侧衣褶为示意。",
+  "sources": [
+    [
+      "英国国家陆军博物馆 · 1966-08-26-24，《喀布尔妇女的室内外衣装》",
+      "https://collection.nam.ac.uk/detail.php?acc=1966-08-26-24"
+    ],
+    [
+      "英国图书馆藏图版 24 的数字副本，画后方人物",
+      "https://commons.wikimedia.org/wiki/File:Afghan_lady_in_Kabul.jpg"
+    ],
+    [
+      "美国国会图书馆 · 詹姆斯·阿特金森 1842 年喀布尔出门着装图版",
+      "https://www.loc.gov/item/2016647844/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "在独立斜向站姿中以光线呈现白罩衣及胫垂褶、眼前浅色孔网和浅色裤脚，留出完整衣摆。"
+  }
+}

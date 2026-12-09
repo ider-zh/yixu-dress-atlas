@@ -1,0 +1,48 @@
+{
+  "id": "af-mazar-floral-long-coat-1973",
+  "title": "马扎里沙里夫展示服的蓝地金色花枝长袍",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "巴尔赫、朱兹詹与北部平原",
+  "afghanistanPeriod": "独立后的王国与第一共和国",
+  "date": 1973,
+  "yearRange": [
+    1973,
+    1973
+  ],
+  "when": "1973 年",
+  "indexPlace": "阿富汗 · 巴尔赫省·马扎里沙里夫（月历标注的服装地区）",
+  "place": "巴尔赫省·马扎里沙里夫（月历标注的服装地区）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "航空公司月历彩色宣传照"
+  ],
+  "evidence": true,
+  "evidenceType": "航空公司月历彩色宣传照",
+  "material": "深蓝有绒光的外衣与金黄色花枝纹，实物纤维未核",
+  "short": "深蓝及踝开襟袍上绣着数株醒目的大花枝，门襟和下缘另有细密的金色重复纹带。浅蓝衬层从袖口和下缘透出，头部垂橙红薄纱。",
+  "background": "1973 年阿里亚纳阿富汗航空月历将这张彩照题为 Local Dress of Mazar-i-Sharif。单人模特的外衣以单株花枝成组点缀，与地毯背景中连续展开的图案可区分，前额另有成排小坠。",
+  "caveat": "照片看不出金黄色饰条究竟由金属线、丝线或其他材料制成。复原的绒地、坠饰材质及内层开合属示意。 图像记录的是一场为月历摆拍的地方服装展示。",
+  "sources": [
+    [
+      "阿里亚纳阿富汗航空 · 1973 年月历扫描",
+      "https://www.flickr.com/photos/ifl/5297128603"
+    ],
+    [
+      "Photo Archives and the Idea of Nation · 阿富汗旅游月历的服装展示分析",
+      "https://dokumen.pub/photo-archives-and-the-idea-of-nation-9783110331837-9783110331813-j-8603730.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用新模特在无地毯的影棚侧站，突出蓝地孤立大花枝、细门襟纹带与浅蓝衬色。"
+  }
+}

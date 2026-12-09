@@ -1,0 +1,46 @@
+{
+  "id": "af-newborn-white-cap",
+  "title": "年报照片中新生儿的绒边白帽",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "地点未详",
+  "afghanistanPeriod": "过渡政府与伊斯兰共和国",
+  "date": 2018,
+  "yearRange": [
+    2018,
+    2018
+  ],
+  "when": "2018 年年报所载，照片摄期未标",
+  "indexPlace": "阿富汗 · 阿富汗境内（年报未标照片具体地点）",
+  "place": "阿富汗境内（年报未标照片具体地点）",
+  "group": [
+    "婴幼儿",
+    "性别未详",
+    "婴儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国机构报告照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国机构报告照片",
+  "material": "白色带软绒外观的织物；无法辨明织法",
+  "short": "画面前景新生儿戴白色软帽，环额帽沿隆起，表面见绒状软纹，帽身颜色接近白包布。",
+  "background": "联合国儿童基金会阿富汗 2018 年度报告第 13 页刊有 Fazel 摄影的医疗场景。条目记录画面最前方新生儿头部白帽。",
+  "caveat": "帽顶被角度遮挡，纤维、织法、使用范围、婴儿性别及确切日期均未由照片或题注给出。复原取另一侧独立姿态，只示意绒边轮廓与头部包覆关系。",
+  "sources": [
+    [
+      "联合国儿童基金会阿富汗 · 2018 年度报告，第 13 页",
+      "https://www.unicef.org/afghanistan/media/4321/file#page=13"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "全包裹新生儿独立肖像，清楚展示隆起软绒白帽沿并省去医疗环境。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "af-fondukistan-three-point-chamail",
+  "title": "丰杜基斯坦佛寺造像的三尖披肩",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "巴米扬、帕尔万与中部高地",
+  "afghanistanPeriod": "伊斯兰早期、伽色尼与古尔王朝",
+  "date": 700,
+  "yearRange": [
+    650,
+    725
+  ],
+  "when": "约公元 7 世纪后半至 8 世纪初",
+  "indexPlace": "阿富汗 · 帕尔万省·戈尔班德谷丰杜基斯坦佛寺 D 龛（出土地）",
+  "place": "帕尔万省·戈尔班德谷丰杜基斯坦佛寺 D 龛（出土地）",
+  "group": [
+    "男性",
+    "年龄未详",
+    "宗教造像"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "彩绘泥塑"
+  ],
+  "evidence": true,
+  "evidenceType": "彩绘泥塑",
+  "material": "史料为未烧泥与残存彩绘，原服材质未详",
+  "short": "披肩罩覆肩头和上臂，前幅低垂成弧尖，两旁另形成尖角；领口和下缘垂有小饰，衣面散列花形凸饰，可见其下另一层披衣的褶纹。",
+  "background": "吉美国立亚洲艺术博物馆藏 MG 18960。密歇根大学慧超项目依 7 世纪著录，将三尖披肩称作 chamail；研究对佛寺遗物也有 8 世纪初的断代。此处依据造像服饰形式记录。",
+  "caveat": "试穿仅取三尖罩披、边缘悬饰和内层衣叠穿关系，选用独立成年模特；布料、色相、金属或珠饰的实际材质以及下半身均未能由原物完整核对。",
+  "sources": [
+    [
+      "密歇根大学 · 慧超行旅，丰杜基斯坦三尖披肩造像 MG 18960 图与说明",
+      "https://hyecho-buddhist-pilgrim.asian.lsa.umich.edu/bamiyan.php"
+    ],
+    [
+      "华盛顿大学丝路图录 · 吉美馆藏丰杜基斯坦诸件",
+      "https://depts.washington.edu/silkroad/museums/mg/fondukistan.html"
+    ],
+    [
+      "维也纳大学 Shahi Material Culture · 红泥塑与佛寺断代",
+      "https://shahimaterialculture.univie.ac.at/fileadmin/user_upload/p_shahimaterialculture/sourcebook_entries/Kimmet_Sourcebook_Shahi_Red_Clay_July_2022.pdf#page=6"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立男模斜站展示三尖饰披、领缘小珠、花形饰件与长袖底服。"
+  }
+}

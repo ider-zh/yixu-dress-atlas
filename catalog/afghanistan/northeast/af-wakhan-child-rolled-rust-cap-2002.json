@@ -1,0 +1,44 @@
+{
+  "id": "af-wakhan-child-rolled-rust-cap-2002",
+  "title": "瓦罕儿童的红褐卷边帽与冬衣",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "巴达赫尚与帕米尔",
+  "afghanistanPeriod": "过渡政府与伊斯兰共和国",
+  "date": 2002,
+  "yearRange": [
+    2002,
+    2002
+  ],
+  "when": "2002 年（报告照片）",
+  "indexPlace": "阿富汗 · 巴达赫尚省·瓦罕走廊（项目拍摄区域，村落未标）",
+  "place": "巴达赫尚省·瓦罕走廊（项目拍摄区域，村落未标）",
+  "group": [
+    "儿童",
+    "性别未详"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国环境规划署调查照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国环境规划署调查照片",
+  "material": "红褐卷边帽、深色长袖层与淡色长裤，纤维未载",
+  "short": "图中央儿童戴贴近头顶的红褐帽，帽沿呈卷起的圆弧。深色长袖外层在领边和腕际透出灰蓝色，双膝处露淡色裤。",
+  "background": "联合国环境规划署 2003 年评估报告第 87 页刊登瓦罕家庭挤牦牛奶的照片，照片旁标明 Charudutt Mishra 摄于 2002 年。条目取蹲在画面中央、介于两名成年人之间的儿童。",
+  "caveat": "出版画面背光且原模特蹲姿，帽子纤维、后背、鞋和裤口不能确定。复原换用不同儿童的站姿，仅据图示意明暗与搭配。",
+  "sources": [
+    [
+      "联合国数字图书馆 · 阿富汗冲突后环境评估，印刷页 87",
+      "https://digitallibrary.un.org/record/498862/files/afghanistanpcajanuary2003.pdf#page=89"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "换用全新儿童模特、简单影棚与站姿，呈现单圈卷边红褐帽、深色层叠衣及浅裤。"
+  }
+}

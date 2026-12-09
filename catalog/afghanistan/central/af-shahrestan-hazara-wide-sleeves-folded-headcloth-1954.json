@@ -1,0 +1,48 @@
+{
+  "id": "af-shahrestan-hazara-wide-sleeves-folded-headcloth-1954",
+  "title": "沙赫雷斯坦哈扎拉女子的阔口袖长衣",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "巴米扬、帕尔万与中部高地",
+  "afghanistanPeriod": "独立后的王国与第一共和国",
+  "date": 1954,
+  "yearRange": [
+    1954,
+    1954
+  ],
+  "when": "1954 年 7 月",
+  "indexPlace": "阿富汗 · 哈扎拉贾特·沙赫雷斯坦（田野调查地）",
+  "place": "哈扎拉贾特·沙赫雷斯坦（田野调查地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野服饰线图"
+  ],
+  "evidence": true,
+  "evidenceType": "田野服饰线图",
+  "material": "及踝长衣与折叠头布，绘图本身不记录颜色和纤维",
+  "short": "及踝衣身未束腰，中央有窄长前襟，两只长袖在手腕处开口很宽。头布在头顶横向叠成厚条，布尾垂到后颈。",
+  "background": "《伊朗百科》图 64 为 Haideh Sahim 据 Klaus Ferdinand 的田野记录所绘，题注指明沙赫雷斯坦和 1954 年 7 月。图中展示当时罕见的较早式样，研究者以宽松袖口与当地后来较窄的袖口对照。",
+  "caveat": "线描可见外轮廓和饰襟，细部、颜色、面料和鞋履属示意。复原将原图一手扬袖改为独立站姿。",
+  "sources": [
+    [
+      "《伊朗百科》· 图 64 原始服饰图",
+      "https://www.iranicaonline.org/uploads/files/Clothing/v5f7a014_f102_300.jpg"
+    ],
+    [
+      "《伊朗百科》 · Klaus Ferdinand，哈扎拉服饰",
+      "https://www.iranicaonline.org/articles/clothing-xiv/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_archives",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用新模特和退手斜站展示连身袍的很宽开口袖、窄前襟及扁平的头布折层。"
+  }
+}

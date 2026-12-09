@@ -1254,7 +1254,7 @@ const chronologySources = {
     ["普林斯顿大学开放档案 · 阿富汗历史年表", "https://oar.princeton.edu/bitstream/88435/pr1sr7w/1/afgh_barry2011.pdf#page=85"],
     ["美国国会研究处 · 1747–2001 年历史年表", "https://www.everycrsreport.com/files/20190718_R45818_8bd116572ad3d1dc91e77045893a0c9c29bf2bec.html"],
     ["欧盟庇护署 · 阿富汗国家历史概述", "https://www.euaa.europa.eu/sites/default/files/publications/2020_08_EASO_COI_Report_Afghanistan_state_structure_and_security_forces.pdf#page=15"],
-    ["联合国阿富汗援助团 · 2021 年 8 月后的局势", "https://unama.unmissions.org/en/mandate"],
+    ["联合国阿富汗援助团 · 2021 年 8 月后的局势", "https://unama.unmissions.org/sites/default/files/res_2596_2021_e.pdf#page=1"],
   ],
   "也门": [
     ["也门驻加拿大使馆 · 也门历史年表", "https://www.yemenembassy.ca/doc/Yemen%20Magazine%20-%20Web.pdf#page=6"],

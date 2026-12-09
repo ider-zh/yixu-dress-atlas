@@ -1,0 +1,44 @@
+{
+  "id": "af-white-turban-elder",
+  "title": "年长男子的斜层白缠头",
+  "country": "阿富汗",
+  "region": "南亚、西亚与高加索",
+  "afghanistanRegion": "地点未详",
+  "afghanistanPeriod": "独立后的王国与第一共和国",
+  "date": 1969,
+  "yearRange": [
+    1967,
+    1971
+  ],
+  "when": "约 1969 年",
+  "indexPlace": "阿富汗 · 阿富汗境内（档案未标具体地点）",
+  "place": "阿富汗境内（档案未标具体地点）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色档案幻灯片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色档案幻灯片",
+  "material": "白色布幅，纤维未详",
+  "short": "宽白布作多道交叠的斜绕，顶部隆起，布尾从耳后一侧向下垂。其下可见棕色衣领。",
+  "background": "Harrison Forman 的彩色肖像在威斯康星大学密尔沃基分校馆号 fr424286，藏品著录列为男子、年长者与缠头。",
+  "caveat": "肖像主要提供头部构造，布长度和原材质未详。复原另选侧向模特，外衣剪裁和钮扣仅呈示。",
+  "sources": [
+    [
+      "威斯康星大学密尔沃基分校数字档案 · Forman fr424286",
+      "https://collections.lib.uwm.edu/digital/collection/af/id/906/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "af_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立年长男模展示白布多道斜绕、宽褶与耳后垂尾，色调近原照片。"
+  }
+}
