@@ -1,0 +1,44 @@
+{
+  "id": "ge-gorelovka-doukhobor-fringed-kerchief-1988",
+  "title": "戈列洛夫卡杜霍博尔年长女性的深色穗边头巾",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "南部与梅斯赫季",
+  "georgiaPeriod": "战后苏维埃时期",
+  "date": 1988,
+  "yearRange": [
+    1988,
+    1988
+  ],
+  "when": "1988 年田野照片",
+  "indexPlace": "格鲁吉亚 · 萨姆茨赫－扎瓦赫季 · 戈列洛夫卡村（田野摄影地）",
+  "place": "萨姆茨赫－扎瓦赫季 · 戈列洛夫卡村（田野摄影地）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志田野照片"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志田野照片",
+  "material": "深色穗边头巾、浅衣及深浅植物纹饰；布种未记",
+  "short": "合影左前方年长女性戴深色头巾，三角巾面覆盖两肩，胸前下垂穗边；浅袖与衣胸可见深色植物纹饰带，腰际有深边。",
+  "background": "娜杰日达·格里古列维奇的田野研究发表了 1988 年在戈列洛夫卡所拍合影，图注明确标作身穿传统服装的当地杜霍博尔女性。作者另记录五旬节期间所见花裙、浅头巾与小帽。",
+  "caveat": "本条只取合影左前方人物，年长为可见外观。原片黑白且反差高，头巾具体绕法、织纹和图案工艺未能辨明，裙下部和鞋履没有纳入复原。",
+  "sources": [
+    [
+      "格里古列维奇《The Doukhobors of Georgia》· 田野照片图 1，印刷页 251",
+      "https://ethnoecology.ru/assets/docs/Grigulevech/Grigulevich%20N.I.%20The%20Doukhobors%20of%20Georgia.pdf#page=4"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_highlands",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "深色三角穗巾配浅色衣胸、植物纹宽袖缘和窄腰线。"
+  }
+}

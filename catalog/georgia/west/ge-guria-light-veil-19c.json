@@ -1,0 +1,47 @@
+{
+  "id": "ge-guria-light-veil-19c",
+  "title": "古里亚贵族女子的浅罩纱与成对衣扣",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1854,
+  "yearRange": [
+    1840,
+    1869
+  ],
+  "when": "19 世纪中叶（档案翻拍标注）",
+  "indexPlace": "格鲁吉亚 · 古里亚（肖像人物地域，摄影地未载）",
+  "place": "古里亚（肖像人物地域，摄影地未载）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史摄影转载"
+  ],
+  "evidence": true,
+  "evidenceType": "历史摄影转载",
+  "material": "浅色罩纱、浅织物和深色衣扣；纤维未知",
+  "short": "肖像女子的浅罩纱从头顶向两肩下垂，浅上衣领口较高，领下数组成对的深色装饰扣纵向排布，袖边收紧。",
+  "background": "公开照片转载把人物标作古里亚贵族女子，摄影者未署名。格鲁吉亚议会国家图书馆所收古里亚服饰研究可对照当地女性礼服与身份的关系。",
+  "caveat": "古里亚归属与约年代依照片转载信息，馆藏号未获确认。原照未示裙摆或背片，复原截至腰线；色相、衣扣材质和袖缘细节为示意。",
+  "sources": [
+    [
+      "维基共享资源 · 古里亚贵族女子历史肖像转载",
+      "https://commons.wikimedia.org/wiki/File:Georgian_noblewoman_from_Guria,_Georgia,_Europe.jpg"
+    ],
+    [
+      "格鲁吉亚议会国家图书馆 · 古里亚女性服饰民族志摘要",
+      "https://dspace.nplg.gov.ge/bitstream/1234/524405/1/Masalebi_Guriis_Etnografiuli_Sheswavlisatvis_1980.pdf#page=109"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_highlands",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "顶下浅罩纱、圆立领、成对纵列衣扣、松袖收口。"
+  }
+}

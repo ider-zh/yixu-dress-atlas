@@ -1,0 +1,51 @@
+{
+  "id": "ge-svaneti-churn-worker-pale-scarf-1960s",
+  "title": "斯瓦涅季乳品劳作女子的浅色裹巾",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "大高加索山地",
+  "georgiaPeriod": "战后苏维埃时期",
+  "date": 1961,
+  "yearRange": [
+    1959,
+    1963
+  ],
+  "when": "约 1959–1963 年（按摄影者职业活动末期估计）",
+  "indexPlace": "格鲁吉亚 · 斯瓦涅季（地区文章所载；具体村镇未标）",
+  "place": "斯瓦涅季（地区文章所载；具体村镇未标）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实档案照片",
+  "material": "浅色头布和深色织物，纤维未详",
+  "short": "木桶旁的女子戴浅色素头巾，沿头侧包至下颌；深底浅线交错成格纹，躯干布片斜置，袖与下摆的格线方向不同。坐姿中衣摆伸至膝附近，以下另露较浅的贴腿衣层。",
+  "background": "斯瓦涅季地方资料以此图展示处理乳品的劳动场景，照片署名古拉姆·季卡纳泽。格鲁吉亚摄影博物馆记载他在 1959 年开始任摄影记者，1963 年在斯瓦涅季登山时去世。",
+  "caveat": "来源未附拍摄年。时间窗按摄影者记者活动期估计，可能有偏差；原照为黑白，格纹外衣在站立时的衣长、腿部衣层的结构和鞋履为推定。",
+  "sources": [
+    [
+      "斯瓦涅季资料集 · 季卡纳泽《乳品劳作女子》图",
+      "https://svanetitrekking.com.ge/old/svan/laws/11.jpg"
+    ],
+    [
+      "斯瓦涅季资料集 · 原图署名及场景题注",
+      "https://svanetitrekking.com.ge/old/eng/laws.htm"
+    ],
+    [
+      "格鲁吉亚摄影博物馆 · 古拉姆·季卡纳泽生平",
+      "https://www.photomuseum.org.ge/tikanadze/index_en.htm"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留头巾包住头侧和下颌、深底浅格外衣与分离的较浅色腿层。"
+  }
+}

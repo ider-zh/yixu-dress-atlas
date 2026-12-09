@@ -1,0 +1,47 @@
+{
+  "id": "ge-adjara-red-sikhma-1800s",
+  "title": "阿扎尔红色锡赫马收腰上衣与褶裙",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1824,
+  "yearRange": [
+    1800,
+    1849
+  ],
+  "when": "19 世纪上半叶",
+  "indexPlace": "格鲁吉亚 · 阿扎尔（馆藏归属地区）",
+  "place": "阿扎尔（馆藏归属地区）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰实物",
+  "material": "亮红织物、深色饰带与金属色圆件",
+  "short": "前开红上衣在腰线上收束，前缘、腰缘和袖口以深色带压边。其下细褶从腰垂展，裙下部有一道窄深横线，衣胸分布数枚圆形金属色饰件。",
+  "background": "格鲁吉亚国家博物馆西蒙·贾纳希亚馆藏图版把这件锡赫马（sikhma）定为 19 世纪上半叶。民族志研究另记录阿扎尔女性衣装的多层组合，锡赫马为其中一种。",
+  "caveat": "图证为服装正面展陈，圆件用途、纤维、后片结构和原配头饰未证实。鞋履、人物、发式和上身配搭为示意。",
+  "sources": [
+    [
+      "《Georgian Scientists》· 贾纳希亚馆藏图 5（印刷页 379）",
+      "https://journals.4science.ge/index.php/GS/article/download/1387/1472#page=11"
+    ],
+    [
+      "格鲁吉亚议会国家图书馆 · 阿扎尔民间服饰民族志，英文摘要",
+      "https://dspace.nplg.gov.ge/bitstream/1234/496498/1/Xalxuri_Tansacmeli_Acharashi_2005.pdf#page=143"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_highlands",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "红色短上身、门襟与腰袖深饰带、胸部圆件、竖褶裙及细裙边。"
+  }
+}

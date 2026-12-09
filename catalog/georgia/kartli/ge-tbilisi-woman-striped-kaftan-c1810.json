@@ -1,0 +1,43 @@
+{
+  "id": "ge-tbilisi-woman-striped-kaftan-c1810",
+  "title": "第比利斯女性的红条丝绸长袍与开口袖",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1812,
+  "yearRange": [
+    1800,
+    1825
+  ],
+  "when": "19 世纪初",
+  "indexPlace": "格鲁吉亚 · 第比利斯（图版所记原衣收藏与流传地）",
+  "place": "第比利斯（图版所记原衣收藏与流传地）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰早期彩绘图版"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰早期彩绘图版",
+  "material": "条纹丝绸、身片蓝色绒布里、灰丝袖里、绿丝边与黑编带",
+  "short": "红条长袍采用极低前开口与窄绿丝边，贴身剪裁在髋部外张。身片为纵向条纹，横接的长袖呈不同纹向，末端开口并加深色编带。",
+  "background": "服装研究者马克斯·蒂尔克在《东方服装的设计与色彩》图版 54 绘录这件衣物，并记原物当时在第比利斯国家剧院服装部。其衣体侧面的外张裁片被研究者解释为波斯剪裁特征。",
+  "caveat": "收录的年代是图版说明所载原衣年代。彩绘为 20 世纪初发表的记录；复原将平展衣物套于真人，内层外露部分、腰胯随身体形成的体量和长袍下摆位置为推定。",
+  "sources": [
+    [
+      "蒂尔克《东方服装的设计与色彩》图版 54 数字转录",
+      "https://commons.wikimedia.org/wiki/File:Georgian_woman%27s_garment%3B_beginning_of_19th_cent.%2C_from_Tiflis.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留红色纵条衣身、横条开口袖、低前襟及细绿色衣缘。"
+  }
+}

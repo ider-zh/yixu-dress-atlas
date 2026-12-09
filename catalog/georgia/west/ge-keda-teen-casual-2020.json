@@ -1,0 +1,48 @@
+{
+  "id": "ge-keda-teen-casual-2020",
+  "title": "凯达青少年的白色印花上衣与浅褐抽带短裤",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "独立与当代",
+  "date": 2020,
+  "yearRange": [
+    2020,
+    2020
+  ],
+  "when": "2020 年世界儿童日发布",
+  "indexPlace": "格鲁吉亚 · 阿扎尔 · 凯达市镇（报道人物居住地，具体拍摄点未标）",
+  "place": "阿扎尔 · 凯达市镇（报道人物居住地，具体拍摄点未标）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实图片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实图片",
+  "material": "白色印花上衣、浅褐短裤、浅色袜鞋，纤维未载",
+  "short": "青少年穿略宽松的白圆领短袖上衣，袖缘浅卷，上衣束在浅褐高腰短裤内，裤腰中央可见抽带，脚穿浅袜与浅色便鞋。",
+  "background": "联合国儿童基金会格鲁吉亚办公室的世界儿童日报道列出这位凯达市镇十三岁八年级学生，她参与了当年的社交媒体儿童接管活动。年度通讯确认该届活动发生于 2020 年。",
+  "caveat": "照片展示个人日常便服，配色与廓形来自其中的全身照片。上衣图案以一般色块示意，面貌、发式、动作与背景另设。照片实际拍摄日和织物成分未载。",
+  "sources": [
+    [
+      "联合国儿童基金会格鲁吉亚办公室 · 世界儿童日专题，凯达学生段落及配图",
+      "https://www.unicef.org/georgia/kidstakeover-our-instagram-page"
+    ],
+    [
+      "联合国儿童基金会格鲁吉亚办公室 · 2020 年通讯",
+      "https://www.unicef.org/georgia/unicef-georgia-interactive-newsletter-2020"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_highlands",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "白圆领印花短袖、抽带浅褐短裤、浅袜浅鞋。"
+  }
+}

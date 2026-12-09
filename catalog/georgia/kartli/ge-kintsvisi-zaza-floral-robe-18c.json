@@ -1,0 +1,52 @@
+{
+  "id": "ge-kintsvisi-zaza-floral-robe-18c",
+  "title": "金茨维西壁画中扎扎的大花长袍",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "georgiaPeriod": "王国分立与帝国之间",
+  "date": 1750,
+  "yearRange": [
+    1740,
+    1760
+  ],
+  "when": "约 18 世纪中叶（现存画层的一种断代）",
+  "indexPlace": "格鲁吉亚 · 卡尔特利 · 金茨维西修道院前厅北壁，原壁画所在地",
+  "place": "卡尔特利 · 金茨维西修道院前厅北壁，原壁画所在地",
+  "group": [
+    "男性",
+    "贵族"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "供养人壁画"
+  ],
+  "evidence": true,
+  "evidenceType": "供养人壁画",
+  "material": "画面中的红地花卉纹、浅色细缘和青灰披层，纤维未定",
+  "short": "画中左侧人物身着大朵黄赭花的红袍，前襟呈两道细浅边。青蓝色披衣搭在肩部，边沿有浅线。头戴上缘外翻的深色帽。",
+  "background": "这幅画常被认作 15 世纪名臣与医书编纂者扎扎·帕纳斯凯尔泰利-齐齐什维利。格鲁吉亚服饰研究者指出可见画层可能经过重绘，《东正教百科全书》将其断为 18 世纪中叶，并记载 1751 年另有同名供养人。",
+  "caveat": "这里以 18 世纪中叶的现存可见画层索引。画中服饰与 15 世纪原像及具体人物的对应仍有争议。浅缘的珠饰形状、复原帽的高度和表面纹理、画面之外的衣长和织物背面为推定。",
+  "sources": [
+    [
+      "维基共享资源 · 金茨维西画层照片，人物位于左侧",
+      "https://commons.wikimedia.org/wiki/File:Zaza_panaskerteli_-_qincvisi.jpg"
+    ],
+    [
+      "玛丽娜·迪德布利泽 ·《东正教百科全书》金茨维西条目，画层年代",
+      "https://m.pravenc.ru/text/%D0%9A%D0%B8%D0%BD%D1%86%D0%B2%D0%B8%D1%81%D0%B8.html"
+    ],
+    [
+      "GeorgianHistory · 服装细节及现存画层争议",
+      "https://georgianhistoryjournal.com/articles/how-georgia-dressed-02-zaza.html?lang=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "表现可见大花、浅前缘及青灰肩部披衣。现存画层断代与原像关系另注。"
+  }
+}

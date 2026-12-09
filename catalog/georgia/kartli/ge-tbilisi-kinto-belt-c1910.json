@@ -1,0 +1,51 @@
+{
+  "id": "ge-tbilisi-kinto-belt-c1910",
+  "title": "第比利斯街头小贩的圆顶帽与束腰长上衣",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1903,
+  "yearRange": [
+    1890,
+    1916
+  ],
+  "when": "约 19 世纪末至 1916 年前",
+  "indexPlace": "格鲁吉亚 · 第比利斯（档案人物与城市关系）",
+  "place": "第比利斯（档案人物与城市关系）",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "照片所见素色上衣、浅色束腰、深裤与长靴",
+  "short": "人物戴帽顶平坦的圆帽，上衣贴身立领、袖筒窄，腰下有轻微褶量。浅色腰布或细绳环叠在腰间。深阔裤在脚踝附近收入长靴。",
+  "background": "国家议会图书馆收藏的埃尔马科夫照片将人物识别为第比利斯的基恩托（Kinto）。这是当地城市街头小贩的一种称谓，此图的装束有别于照片中常见的礼服长袍。",
+  "caveat": "历史肖像黑白；上衣和宽裤的复原按明暗处理，面料、绳扣细节及所执小物属于演示。1916 年是已知上限。",
+  "sources": [
+    [
+      "国家议会图书馆藏图，经维基共享资源数字化 · 埃尔马科夫所摄基恩托",
+      "https://commons.wikimedia.org/wiki/File:Kinto_from_Tbilisi,_Georgia,_then_Russian_Empire.jpg"
+    ],
+    [
+      "格鲁吉亚国家议会图书馆 · 基恩托肖像原档（编号 2853）",
+      "https://dspace.nplg.gov.ge/handle/1234/135154"
+    ],
+    [
+      "格鲁吉亚国家议会图书馆 · 埃尔马科夫所摄另一位持托盘的基恩托",
+      "https://dspace.nplg.gov.ge/handle/1234/269031"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "素上衣前中扣列、浅色束腰、宽松黑裤和矮圆帽。"
+  }
+}

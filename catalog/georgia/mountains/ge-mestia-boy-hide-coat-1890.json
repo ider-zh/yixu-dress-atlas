@@ -1,0 +1,48 @@
+{
+  "id": "ge-mestia-boy-hide-coat-1890",
+  "title": "梅斯蒂亚猎人之子的粗毛束腰外衣",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "大高加索山地",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1890,
+  "yearRange": [
+    1890,
+    1890
+  ],
+  "when": "1890 年（档案摄年）",
+  "indexPlace": "格鲁吉亚 · 上斯瓦涅季 · 梅斯蒂亚（摄影题名）",
+  "place": "上斯瓦涅季 · 梅斯蒂亚（摄影题名）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实档案照片",
+  "material": "毛面外衣、深浅织物，外衣皮毛种属未详",
+  "short": "男孩以斜覆的浅色低帽挡住一侧前额。及膝衣层毛面较粗，前身交叠，以细束带收腰，下沿呈不规则软边。小腿以紧窄深色脚套围住，双脚裸露。",
+  "background": "塞拉基金会将此幅著录为 1890 年梅斯蒂亚的猎人之子。粗毛衣层、紧束小腿和露脚与同组年长男子穿低帮鞋的影像形成对照。",
+  "caveat": "原照记录这名男孩拍照时的衣层，姓名和实龄未载。外衣具体鞣制方法、背部和里层不能据图确认。",
+  "sources": [
+    [
+      "塞拉基金会 · 梅斯蒂亚猎人之子，CS-905",
+      "https://www.fondazionesella.org/wp-content/uploads/2020/12/CS-905.jpg"
+    ],
+    [
+      "塞拉基金会 · 高加索摄影目录及题名",
+      "https://www.fondazionesella.org/fondi-fotografici/sella-vittorio-2/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留浅帽斜覆、粗毛交叠衣、腰部细束带、裸脚及深色脚套。"
+  }
+}

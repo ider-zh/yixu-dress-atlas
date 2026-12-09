@@ -1,0 +1,43 @@
+{
+  "id": "ge-svaneti-dance-striped-blouse-1925",
+  "title": "斯瓦涅季舞蹈女子的白头巾和竖条上衣",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "大高加索山地",
+  "georgiaPeriod": "民主共和国与苏维埃初期",
+  "date": 1925,
+  "yearRange": [
+    1925,
+    1925
+  ],
+  "when": "1925 年（探险摄影）",
+  "indexPlace": "格鲁吉亚 · 斯瓦涅季（档案所述地区；村落未详）",
+  "place": "斯瓦涅季（档案所述地区；村落未详）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实档案照片",
+  "material": "浅头布、竖条纹上衣和细点纹长裙，纤维未详",
+  "short": "以图中两名浅裙舞者之间的条纹上衣女子为对象。浅头巾沿头部两侧下垂，竖条纹上衣有长袖，下身为细点纹深色长裙。",
+  "background": "格鲁吉亚国家民俗中心的文章用 1925 年登山考察所留下的档案照片说明舞蹈、日常衣着以及列席男女的头饰差异。摄影者或为参与考察的吉奥尔吉·尼科拉泽。",
+  "caveat": "原图为黑白，地点和摄影者未能落实到村名与个人。原照衣纹的配色与近看纹样为推定；周围舞者的浅裙不属于本条对象。",
+  "sources": [
+    [
+      "格鲁吉亚国家民俗中心 · 1925 年斯瓦涅季舞蹈照片及考察记录",
+      "https://geofolk.ge/en/article/foto-1925-tslis-alpinisturi-eqspediciidan/99/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留浅头巾、竖条上衣和细点纹长裙，换人物及舞蹈姿势。"
+  }
+}

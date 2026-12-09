@@ -1,0 +1,51 @@
+{
+  "id": "ge-trialeti-gold-agate-necklace",
+  "title": "特里阿列季察尔卡八号墓的金珠与玛瑙项链",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "南部与梅斯赫季",
+  "georgiaPeriod": "史前、科尔基斯与伊比利亚",
+  "date": -1750,
+  "yearRange": [
+    -2000,
+    -1500
+  ],
+  "when": "公元前 2000–前 1500 年",
+  "indexPlace": "格鲁吉亚 · 察尔卡·特里阿列季八号冢墓，出土地",
+  "place": "察尔卡·特里阿列季八号冢墓，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古首饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古首饰实物",
+  "material": "金、带纹玛瑙、红玉髓",
+  "short": "项链两侧以大小不同的金珠相接，既有光面扁珠，也有带纹样与颗粒的球珠。中部宽坠以金框托住带浅深条纹的玛瑙，金框上带小颗红玉髓。",
+  "background": "格鲁吉亚国家博物馆将所展饰件定在公元前第二千纪前半叶。研究者把坠饰归于察尔卡八号冢墓，并与西亚乌尔等地的金包玛瑙工艺比较，指出了制作方式的联系。",
+  "caveat": "出土项链能说明金珠和镶嵌工艺。原佩戴者的性别、身份及配衣未核明，现代示范者、挂落位置和衣料为推定，石纹和金珠数量简化。",
+  "sources": [
+    [
+      "格鲁吉亚国家博物馆藏项链实物照 · Jonathan Cardy 摄",
+      "https://commons.wikimedia.org/wiki/File:Gold_necklace_-_Georgia_National_museum_(2).jpg"
+    ],
+    [
+      "格鲁吉亚国家博物馆会刊 · 断代和展览图版，印刷页 52",
+      "https://dspace.nplg.gov.ge/bitstream/1234/141200/1/Museum_2014_N1.pdf#page=27"
+    ],
+    [
+      "《高加索社会科学期刊》 · 察尔卡八号墓玛瑙坠，印刷页 82",
+      "https://cjss.ug.edu.ge/index.php/cjss/article/download/339/292#page=9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_medieval",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以真人展示单串金珠、中央宽角形金框玛瑙坠及红色镶点，简化石纹与金珠，保留佩饰与衣领的关系。"
+  }
+}

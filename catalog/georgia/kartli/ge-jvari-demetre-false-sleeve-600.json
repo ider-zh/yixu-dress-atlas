@@ -1,0 +1,56 @@
+{
+  "id": "ge-jvari-demetre-false-sleeve-600",
+  "title": "姆茨赫塔十字修道院石刻中的垂袖外衣",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "第比利斯与卡尔特利",
+  "georgiaPeriod": "基督教王国与统一时代",
+  "date": 598,
+  "yearRange": [
+    586,
+    610
+  ],
+  "when": "约 586–610 年",
+  "indexPlace": "格鲁吉亚 · 卡尔特利 · 姆茨赫塔十字修道院东部后殿东南面，原刻所在地",
+  "place": "卡尔特利 · 姆茨赫塔十字修道院东部后殿东南面，原刻所在地",
+  "group": [
+    "男性",
+    "贵族"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "原地石刻与铭文"
+  ],
+  "evidence": true,
+  "evidenceType": "原地石刻与铭文",
+  "material": "浮雕显示厚衣层与织纹，织物纤维和颜色未存",
+  "short": "德梅特雷（Demetre）身上的窄袖贴着前臂，外衣另一条空袖垂至膝下，袖口向下张开，边缘刻有几何纹。内衣下缘围有一圈枝叶式纹带。",
+  "background": "教堂后殿外壁的供养人石刻并列了三位卡尔特利统治者。此幅题铭记载德梅特雷及其拜占庭头衔 hypatos。艺术史家安东尼·伊斯特蒙德以波斯式骑衣对照浮雕中的垂袖外衣，指出高加索统治者的服饰也体现跨区域联系。",
+  "caveat": "依据石刻中天使下方跪姿的世俗人物，衣层、垂袖和纹带有刻痕可核。试穿图的站姿、色调、里侧裁剪、衣物厚度和鞋履为演示推定。",
+  "sources": [
+    [
+      "Jaba1977 · 东部后殿东南面石刻原图（CC BY-SA 4.0）",
+      "https://commons.wikimedia.org/wiki/File:Bas-relief_of_Jvari_monastery_(1).jpg"
+    ],
+    [
+      "安东尼·伊斯特蒙德 ·《Art on the Edge》图 13 及服饰分析",
+      "https://pure.courtauld.ac.uk/ws/portalfiles/portal/43511352/eastmond_2023_ArtB105_2_Jvari_draft.pdf#page=36"
+    ],
+    [
+      "格鲁吉亚铭文集 · 石刻铭文 ECG027",
+      "https://epidoc-geo.github.io/static/inscriptions/ECG027.html"
+    ],
+    [
+      "GeorgianHistory · 德梅特雷衣袖原图局部及分析",
+      "https://georgianhistoryjournal.com/articles/how-georgia-dressed-04-jvari-demetre.html?lang=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_ancient",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以匿名模特演示可见的窄内袖、空垂袖及图案衣缘，布色与下装为推定。"
+  }
+}

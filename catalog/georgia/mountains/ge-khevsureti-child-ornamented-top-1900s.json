@@ -1,0 +1,47 @@
+{
+  "id": "ge-khevsureti-child-ornamented-top-1900s",
+  "title": "赫夫苏列季幼童的胸前浅点衣与及膝脚套",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "大高加索山地",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1913,
+  "yearRange": [
+    1901,
+    1925
+  ],
+  "when": "20 世纪最初 25 年（档案编年）",
+  "indexPlace": "格鲁吉亚 · 赫夫苏列季（档案分类；具体村镇未标）",
+  "place": "赫夫苏列季（档案分类；具体村镇未标）",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "民族志档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "民族志档案照片",
+  "material": "深色织物、亮点饰件、厚脚套；纤维与饰件材质均不明",
+  "short": "以合照右侧头发较短的幼童为对象。衣身为深色，胸前可见两道斜向成列的浅色小点，袖端有相似装饰，膝下的贴腿脚套与交叠绕扎的鞋帮最清楚。",
+  "background": "这张题作《女子与孩子》的照片由高加索民族志研究者利季娅·帕涅克收集。它记录了被成人抱坐的儿童所穿的衣层及分离的脚套，并与成人较成套的胸饰不同。",
+  "caveat": "原照未注明孩子性别与实龄，深浅按照片处理，亮点的金属与否、背面及衣摆被遮住的部分均不明。",
+  "sources": [
+    [
+      "彼得大帝人类学与民族志博物馆照片复制图 · 3625-25 / 3612144",
+      "https://www.batsav.com/images/grabbed/kunstkamera-khevsur05.jpg"
+    ],
+    [
+      "Batsav · 复制图片编号及日期索引",
+      "https://www.batsav.com/pages/photographs-of-daily-life-in-khevsureti-in-the-early-twentieth-century.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "取右侧幼童的胸前斜排浅点与带交叠线的脚套，改用另一儿童展示。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "ge-batumi-newborn-ribbed-top-2024",
+  "title": "巴统新生儿的浅褐罗纹开襟上衣",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "独立与当代",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 1 月",
+  "indexPlace": "格鲁吉亚 · 阿扎尔 · 巴统医学中心（报道所记出生医院）",
+  "place": "阿扎尔 · 巴统医学中心（报道所记出生医院）",
+  "group": [
+    "男性",
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方新闻纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "地方新闻纪实照片",
+  "material": "浅褐罗纹针织、深赭褐袖口和贴袋；纤维未知",
+  "short": "报道照片中的婴儿穿浅燕麦色竖罗纹上衣，圆领下有小扣门襟，长袖口翻露较深的赭褐色罗纹，胸前一侧见同色方形贴袋。",
+  "background": "新闻转载巴统医学中心公布的 2024 年元旦出生的新生儿照片，记下当地一个当代婴儿衣着个案。",
+  "caveat": "原照为半身，衣摆、下装和纤维未获确认。示意图以不同照护姿势展示罗纹、袖口和扣襟，图中人物与抱裹布另设。",
+  "sources": [
+    [
+      "Ambebi · 巴统医学中心公布的 2024 年元旦新生儿照片",
+      "https://www.ambebi.ge/article/303993-2024-clis-pirveli-axalshobili-batumshi-daibada-poto/"
+    ],
+    [
+      "《巴统人报》 · 巴统医学中心确认出生地点与日期",
+      "https://batumelebi.netgazeti.ge/news/510927/?noamp=mobile"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_highlands",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "浅褐竖罗纹、圆领小扣开襟、深一度的翻袖口与胸襟贴袋。"
+  }
+}

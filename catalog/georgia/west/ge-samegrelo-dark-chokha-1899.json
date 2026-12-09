@@ -1,0 +1,43 @@
+{
+  "id": "ge-samegrelo-dark-chokha-1899",
+  "title": "萨梅格列洛男子的深色长乔哈与成列胸饰",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "中西部与黑海沿岸",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1900
+  ],
+  "when": "1899–1900 年间刊载",
+  "indexPlace": "格鲁吉亚 · 萨梅格列洛（刊物题注所指群体，具体拍摄地未载）",
+  "place": "萨梅格列洛（刊物题注所指群体，具体拍摄地未载）",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史刊物档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史刊物档案照片",
+  "material": "深色织物、浅色胸饰和深色圆帽；具体材料未知",
+  "short": "右幅男子的领胸部有斜交浅边，胸前左右各列一排浅色筒件，细腰带下分出较宽长摆。头戴低而近圆的深色帽。",
+  "background": "第比利斯出版的法语刊物《高加索画报》第 6 期以萨梅格列洛为题刊出三幅历史摄影，右幅展示一位男性的长乔哈穿法。",
+  "caveat": "刊物卷首列 1899–1900 年，照片实拍年和具体城镇未知。色彩、料性、鞋面与后襟无法由黑白照片确认，配件只还原影像所见的明暗关系。",
+  "sources": [
+    [
+      "格鲁吉亚议会国家图书馆 · 《高加索画报》第 6 期图版右幅",
+      "https://dspace.nplg.gov.ge/bitstream/1234/192535/1/Le_Caucase_Illustre_1899-1900_N06.pdf#page=15"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_highlands",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "近黑长乔哈、斜边、两列筒形胸饰、窄腰带及低圆帽。"
+  }
+}

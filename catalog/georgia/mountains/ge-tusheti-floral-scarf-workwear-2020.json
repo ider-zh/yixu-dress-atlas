@@ -1,0 +1,47 @@
+{
+  "id": "ge-tusheti-floral-scarf-workwear-2020",
+  "title": "图舍季牧家女子的蓝印花头巾与红绞花毛衫",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "大高加索山地",
+  "georgiaPeriod": "独立与当代",
+  "date": 2020,
+  "yearRange": [
+    2020,
+    2020
+  ],
+  "when": "2020 年（报道初刊；网络版 2021 年）",
+  "indexPlace": "格鲁吉亚 · 图舍季（人物及家庭活动关联地，摄影地点未列）",
+  "place": "图舍季（人物及家庭活动关联地，摄影地点未列）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "田野纪实照片",
+  "material": "蓝印花薄布、红色针织、灰紫外衣；纤维未检",
+  "short": "蓝底小花头巾贴住额上，两端垂于肩前。红色高领针织上衣露出竖向绞花，灰紫拉链外套敞开，露出浅灰里侧及深色袖口。",
+  "background": "《国家地理》关于图舍季赶牧的报道为从事牧家经营的蒂娜·贝拉季泽拍摄了这张肖像。她参与春季赶牛上山，并管理韦斯通塔村的家庭旅店。",
+  "caveat": "条目采用格鲁吉亚版首次刊行年索引，确切摄日与拍摄村庄未见图注。复原另外安排人物、姿势和场景，布料纤维及背部均未确定。",
+  "sources": [
+    [
+      "《国家地理》· 图舍季季节转场报道与蒂娜肖像",
+      "https://www.nationalgeographic.com/travel/article/a-rare-look-at-a-perilous-journey-in-the-caucasus-mountains"
+    ],
+    [
+      "费尔南多·哈维尔·乌尔基霍 · 报道中的女主人肖像",
+      "https://i.natgeofe.com/n/8edea18b-2cd5-4817-b902-66202c72766c/NG%20Tusheti%202020%20Fernando%20008.JPG"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "蓝底碎花肩侧垂巾、红色高领绞花针织和灰紫敞领外套。"
+  }
+}

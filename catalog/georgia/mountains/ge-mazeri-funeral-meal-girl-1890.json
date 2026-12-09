@@ -1,0 +1,48 @@
+{
+  "id": "ge-mazeri-funeral-meal-girl-1890",
+  "title": "马泽里丧宴女孩的浅面折头布与细花纹长袖",
+  "country": "格鲁吉亚",
+  "region": "南亚、西亚与高加索",
+  "georgiaRegion": "大高加索山地",
+  "georgiaPeriod": "帝俄统治与民族复兴",
+  "date": 1890,
+  "yearRange": [
+    1890,
+    1890
+  ],
+  "when": "1890 年（档案摄年）",
+  "indexPlace": "格鲁吉亚 · 上斯瓦涅季 · 马泽里（摄影题名）",
+  "place": "上斯瓦涅季 · 马泽里（摄影题名）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实档案照片",
+  "material": "深浅对比头布、细纹织物；纤维未详",
+  "short": "采用照片后排从左数第二人。浅布在头顶折成低而平展的层次，深色边缘绕脸侧到颌下。浅色长袖衣带细碎花纹。",
+  "background": "塞拉基金会将组像著录为乌什巴山脚马泽里村丧宴上的女孩。以同排中头巾最清楚的一人为观察对象，其浅色衣层与合照邻座的深衣不同。",
+  "caveat": "基金会以女孩归类照片，具体年龄未载，青少年按照片中外观索引。原件黑白，细花样和头巾固定方式仅能按可辨轮廓复原。",
+  "sources": [
+    [
+      "塞拉基金会 · 马泽里丧宴女孩群像，CS-913",
+      "https://www.fondazionesella.org/wp-content/uploads/2020/12/CS-913.jpg"
+    ],
+    [
+      "塞拉基金会 · 高加索摄影目录及题名",
+      "https://www.fondazionesella.org/fondi-fotografici/sella-vittorio-2/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ge_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "浅色折层头布、深边包至颌下和细碎浅底花纹长袖。"
+  }
+}
