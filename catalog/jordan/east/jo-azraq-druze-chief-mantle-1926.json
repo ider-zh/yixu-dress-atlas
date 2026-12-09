@@ -1,0 +1,49 @@
+{
+  "id": "jo-azraq-druze-chief-mantle-1926",
+  "title": "艾兹赖格德鲁兹首领的长垂头巾与多层敞披",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "东部荒漠与绿洲",
+  "jordanPeriod": "奥斯曼撤出与外约旦酋长国",
+  "date": 1926,
+  "yearRange": [
+    1925,
+    1927
+  ],
+  "when": "约 1926 年（照片编目）",
+  "indexPlace": "约旦 · 扎尔卡省·艾兹赖格堡与绿洲，档案摄地",
+  "place": "扎尔卡省·艾兹赖格堡与绿洲，档案摄地",
+  "group": [
+    "男性",
+    "年长者",
+    "德鲁兹"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有明确摄地的灰阶照片"
+  ],
+  "evidence": true,
+  "evidenceType": "有明确摄地的灰阶照片",
+  "material": "照片可见布与头箍轮廓，纤维、染料及确切颜色未详",
+  "short": "深色箍压住沿两侧垂往胸前的浅巾，里袍近深黑，较浅的有袖衣敞开在外，另搭覆盖双肩的长披衣。",
+  "background": "美国国会图书馆的马特森藏底片 matpc.00215 拍摄于艾兹赖格。编目把单人站像辨为来自豪兰德鲁兹流亡者群体的一名首领，并以贝都因装束描述其衣着。此处按穿着和摄地收录。",
+  "caveat": "层次与明暗来自底片，具体年龄、精确色相、织料和制衣地点未详。复原省略原照所持物件，腰带和鞋细节以素式补足。",
+  "sources": [
+    [
+      "美国国会图书馆 · 马特森藏 LC-DIG-matpc-00215 原照、断代与摄地",
+      "https://www.loc.gov/item/2019691822/"
+    ],
+    [
+      "维基共享资源 · 同一底片的原档数字副本",
+      "https://commons.wikimedia.org/wiki/File:El-Azrak_%26_Wadi_Sirhan_in_the_Arabian_Desert._Druse_political_refugees_from_Jebel_Druse_(the_Hauran)._A_Druse_chief_at_El-Azrak._Typical_Bedouin_garb_LOC_matpc.00215.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "新模特以另设面貌和手势演示深头箍、两端垂巾、长内衣和宽敞外披，去除原图场景及持物。"
+  }
+}

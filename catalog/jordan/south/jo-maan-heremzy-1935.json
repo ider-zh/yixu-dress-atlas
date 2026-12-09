@@ -1,0 +1,53 @@
+{
+  "id": "jo-maan-heremzy-1935",
+  "title": "马安 Hermezy 节庆长衣的橙绿拼片与尖垂条纹袖",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "南部高地、佩特拉与亚喀巴",
+  "jordanPeriod": "奥斯曼撤出与外约旦酋长国",
+  "date": 1935,
+  "yearRange": [
+    1930,
+    1940
+  ],
+  "when": "约 1935 年（展览断代）",
+  "indexPlace": "约旦 · 马安省·马安，提拉兹归属的穿着地",
+  "place": "马安省·马安，提拉兹归属的穿着地",
+  "group": [
+    "女性",
+    "成人",
+    "节庆"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服装实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服装实物",
+  "material": "主体为阿勒颇手织丝，领边有条纹布，腋下和两侧接缀扎染织物（展签）",
+  "short": "橙红与深绿色大片沿胸身和裙摆纵拼，袖片宽阔尖垂，深绿与橙红以横带相间，窄开领及下缘有细短条饰。",
+  "background": "提拉兹把这件 Hermezy（亦写作 Heremzy）归入马安节庆女衣，主体丝料由阿勒颇手织。展览指出，一侧袖片以反向接合，可把长袖搭过头部；腋下和两侧的小幅异织拼片连接前后衣身。照片的前后视角均能分辨条纹方向。",
+  "caveat": "馆藏照片为平展状态，肩袖折角及着身后的自然垂量会改变片形。试穿让双袖垂下，未示罩头穿法。素头巾和便鞋是演示配搭。",
+  "sources": [
+    [
+      "提拉兹 · 马安 Hermezy 原件正面",
+      "https://artsandculture.google.com/asset/ma-an-thawb-heremzy-front-unknown/2wHqCWyR3VoXqw"
+    ],
+    [
+      "提拉兹 · 同件衣物背面及腋侧织物",
+      "https://artsandculture.google.com/asset/ma-an-thawb-heremzy-back-tiraz-centre/bQFo2EoULBuZ3g"
+    ],
+    [
+      "提拉兹 · 马安传统织物展及服装断代、来源与穿法",
+      "https://artsandculture.google.com/story/a-melting-pot-of-culture-tiraz-widad-kawar-home-for-arab-dress/GAUxIGEtKzH7hg?hl=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "真人新站姿穿着橙绿纵拼丝裙，保留尖垂横条宽袖以及窄领、腋下拼片和下缘。头巾鞋为演示。"
+  }
+}

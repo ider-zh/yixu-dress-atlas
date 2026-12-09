@@ -1,0 +1,44 @@
+{
+  "id": "jo-ajloun-shirsh-striped-embroidery-1940s",
+  "title": "阿杰隆 Shirsh 黑棉长衣的细彩条刺绣",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "北部山地、伊尔比德与北段约旦河谷",
+  "jordanPeriod": "奥斯曼撤出与外约旦酋长国",
+  "date": 1944,
+  "yearRange": [
+    1940,
+    1949
+  ],
+  "when": "约 1940 年代（馆录断代）",
+  "indexPlace": "约旦 · 阿杰隆省·阿杰隆，馆藏标注的服饰归属地",
+  "place": "阿杰隆省·阿杰隆，馆藏标注的服饰归属地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服装实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服装实物",
+  "material": "黑棉面料，馆录指出部分绣线可能混有合成纱；手工刺绣",
+  "short": "黑袍底面留空，深开的领口、直袖口和下摆各排多道细彩绣。近看的绣纹为成列的彩色短块及细白折线。",
+  "background": "The Zay Initiative 藏品 ZI2021.500913.3 JORDAN 来自提拉兹的收藏者维达德·卡瓦尔，原自阿杰隆征集。藏录把彩色线块辨为缎面绣，边缘的白折与菱形隙称作 raqmi 或 raqmah，并指出相近技法也见于约旦北部其他地方。",
+  "caveat": "黑底、装饰位置及纹形可由藏照辨认。试穿中的覆盖领口内层、头巾与鞋为补设，绣纹数量与最小针脚未逐一复制。",
+  "sources": [
+    [
+      "The Zay Initiative · 阿杰隆 Shirsh 实物正面、馆号 ZI2021.500913.3 JORDAN 与材料说明",
+      "https://stg.thezay.org/zi20215009133-jordan-embroidered-tunic-dress-jordan/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_recent",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "用新模特穿不束腰的黑棉长衣，突出领缘、袖端和底边彩色短绣块的多道窄带与边侧几何细线。"
+  }
+}

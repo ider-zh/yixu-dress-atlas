@@ -1,0 +1,45 @@
+{
+  "id": "jo-aqaba-teen-teal-school-coat-2024",
+  "title": "亚喀巴青少年志愿者的青绿色长校服与浅蓝长裤",
+  "country": "约旦",
+  "region": "南亚、西亚与高加索",
+  "jordanRegion": "南部高地、佩特拉与亚喀巴",
+  "jordanPeriod": "1967 年以来的约旦",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 10 月刊发的照片",
+  "indexPlace": "约旦 · 亚喀巴海岸（相片所示活动地点）",
+  "place": "亚喀巴海岸（相片所示活动地点）",
+  "group": [
+    "女性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会摄影报道"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会摄影报道",
+  "material": "织物上衣、布质头巾、浅蓝长裤、运动鞋；纤维未详",
+  "short": "右侧学生的青绿色长上衣及膝，前中一排深色扣子，正面设贴袋。白头巾掖在领口内，领下落两条窄深带。浅蓝长裤和浅色运动鞋是同一张照片所见。",
+  "background": "联合国儿童基金会的亚喀巴气候行动社团图文拍下两名学生清理海岸的活动。本条对应沙砾海岸照片右侧、戴白头巾的 Tala，报道注明她 13 岁。相邻一人的相似上衣提供了不同领颈搭配的比较线索。",
+  "caveat": "摄影没有公布成衣面料、校方规格及精确拍摄日。复原另设模特、姿态与场景，省去活动手套与垃圾袋，胸章仅作色块示意。",
+  "sources": [
+    [
+      "联合国儿童基金会约旦办公室 · 2024 年亚喀巴气候行动社团照片及说明",
+      "https://www.unicef.org/jordan/stories/climate-action-clubs-nurturing-next-generation-climate-action-leaders"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "jo_mid",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "复现右侧学生青绿色长扣衣、浅蓝长裤、浅运动鞋、白头巾和领下深窄带，以不同人物独立试穿。"
+  }
+}
