@@ -3179,3 +3179,30 @@ test("Tonga combines island, period and infant filters with a stable detail link
   assert.equal(infantPage.node("#tonga-region-filter").hidden, true);
   assert.equal(infantPage.writtenUrl().searchParams.has("tongaRegion"), false);
 });
+
+test("Syria renders nine historical periods before catalogue records are loaded", () => {
+  const atlas = load("?view=time&country=叙利亚",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "叙利亚"))');
+  assert.equal(atlas.node("#heading").textContent, "叙利亚服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 9);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#syria-region-filter").hidden, true);
+});
+
+test("Syria combines region, period and infant filters with a stable detail link", () => {
+  const params = new URLSearchParams({ view: "time", country: "叙利亚",
+    syriaRegion: "幼发拉底河流域与东北部", period: "2011 年以来的叙利亚", who: "婴幼儿" });
+  const atlas = load("?" + params + "#sy-deir-toddler-cream-pile-2023");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#syria-region").value, "幼发拉底河流域与东北部");
+  assert.equal(atlas.node("#who").value, "婴幼儿");
+  const filtered = atlas.evaluate("getItems()");
+  assert(filtered.some(item => item.id === "sy-deir-toddler-cream-pile-2023"
+    && item.imageReview.status === "verified"));
+  assert(filtered.every(item => item.syriaRegion === "幼发拉底河流域与东北部"
+    && item.syriaPeriod === "2011 年以来的叙利亚" && item.group.includes("婴幼儿")));
+  atlas.evaluate('setCountry("汤加")');
+  assert.equal(atlas.node("#syria-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("syriaRegion"), false);
+});

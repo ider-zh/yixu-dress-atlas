@@ -1,0 +1,44 @@
+{
+  "id": "sy-deir-toddler-cream-pile-2023",
+  "title": "代尔祖尔幼儿的浅布帽与双色绒衣",
+  "country": "叙利亚",
+  "region": "南亚、西亚与高加索",
+  "syriaRegion": "幼发拉底河流域与东北部",
+  "syriaPeriod": "2011 年以来的叙利亚",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 1 月（照片署年）",
+  "indexPlace": "叙利亚 · 代尔祖尔市·纪实摄影所示的儿童保健诊所",
+  "place": "代尔祖尔市·纪实摄影所示的儿童保健诊所",
+  "group": [
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "摄影可见浅布帽、浅杏色绒面衣身及灰白长袖，纤维未详。",
+  "short": "取报道首图右侧怀抱中的幼儿。浅布帽贴合头部，浅杏色绒衣在颈边形成宽软翻边，衣袖为相对偏灰白的浅色。",
+  "background": "联合国儿童基金会叙利亚办事处于 2023 年刊登代尔祖尔儿童保健纪实，图注记有一岁和两岁的两名幼儿。此条选取画面右侧一人的冬季叠穿。",
+  "caveat": "图注未逐一按位置标记两人姓名。照片仅局部展现衣襟、袖与腿部，闭合件、全长和织物纤维未确认。人物和背景另设，下装轮廓及细部仅作示意。",
+  "sources": [
+    [
+      "联合国儿童基金会叙利亚办事处 · 2023 年代尔祖尔保健纪实首图与图注",
+      "https://www.unicef.org/syria/stories/malnutrition-among-children-and-mothers-rise-deir-ez-zor"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sy_bronze",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留浅色贴头软帽、浅杏绒面、宽软翻领与灰白袖，另设匿名照护场景。"
+  }
+}
