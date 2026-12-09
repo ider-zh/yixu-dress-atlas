@@ -1,0 +1,45 @@
+{
+  "id": "mz-tete-formal-dark-suit-wedding-1971",
+  "title": "太特婚礼男子的深色两件套西装",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "太特与马尼卡",
+  "mozambiquePeriod": "殖民集权与独立前夕",
+  "date": 1971,
+  "yearRange": [
+    1971,
+    1971
+  ],
+  "when": "1971 年 9 月报纸所载",
+  "indexPlace": "莫桑比克 · 太特（研究图注）",
+  "place": "太特（研究图注）",
+  "group": [
+    "男性",
+    "成人",
+    "婚礼服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史新闻照片",
+  "material": "深色布料与浅衬衫，纤维未见著录",
+  "short": "报纸照片中右侧新郎以深色较直身的西装外套和平齐裤腿配浅衬衫，领口有深色垂直窄线。",
+  "background": "科英布拉大学社会研究中心论文图25重印《Jornal Notícias》1971年9月24日的太特婚礼版面，照片中的新郎与浅婚纱的新娘并列。",
+  "caveat": "报纸再版分辨率只支撑外轮廓、深浅层次，驳领宽度、领带材质、鞋款和纤维为推定，试穿采用不同的单人姿势。",
+  "sources": [
+    [
+      "科英布拉大学社会研究中心 · 1971 年太特婚礼，图25",
+      "https://ces.uc.pt/publicacoes/cescontexto/ficheiros/cescontexto_debates_xx.pdf#page=129"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_colonial",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年男模以深色直身两件套和浅色搭配展示报纸影像可见轮廓。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mz-tete-engraving-womans-gathered-wrap",
+  "title": "太特婚礼木刻中的女子横褶胸披与系腰围布",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "太特与马尼卡",
+  "mozambiquePeriod": "印度洋贸易、地方政权与葡萄牙据点",
+  "date": 1861,
+  "yearRange": [
+    1858,
+    1864
+  ],
+  "when": "1858–1864 年考察期间（木刻初刊 1865 年）",
+  "indexPlace": "莫桑比克 · 太特省·太特市（木刻题名 Tette）",
+  "place": "太特省·太特市（木刻题名 Tette）",
+  "group": [
+    "女性",
+    "成人",
+    "历史版画形象"
+  ],
+  "era": "近现代",
+  "tags": [
+    "赞比西河考察书中的婚礼队伍木刻"
+  ],
+  "evidence": true,
+  "evidenceType": "赞比西河考察书中的婚礼队伍木刻",
+  "material": "衣料及纤维未详，圆形颈饰材料未详",
+  "short": "版面右前列头顶水罐的女子佩戴环颈的圆粒状饰物，胸前是横向折线，腰部收束，下垂的宽幅布有斜向长褶，侧沿绘有较深的窄边。",
+  "background": "利文斯通兄弟的考察书将这幅木刻题为《太特婚礼队伍》，1865 年伦敦版图表将图归于托马斯·贝恩斯，正文也指出前景女子头顶水罐观看。此条取右前列特定一位成人的穿着关系。",
+  "caveat": "图中各人的身份无法由木刻确定。横向刻线可能兼具明暗表达，颜色、下摆全长和鞋履无确证。试穿为独立站姿展示，添素色遮覆底层，省略顶罐。",
+  "sources": [
+    [
+      "利文斯通兄弟 · 太特婚礼木刻（哈珀版扫描第 194 叶）",
+      "https://upload.wikimedia.org/wikipedia/commons/3/32/Narrative_of_an_expedition_to_the_Zambesi_and_its_tributaries%3B_and_of_the_discovery_of_the_lakes_Shirwa_and_Nyassa._1858-1864_%28IA_narrativeofexped01livi%29.pdf#page=194"
+    ],
+    [
+      "史密森图书馆 · 1865 年伦敦初刊考察书（第 144 页对页图 19）",
+      "https://library.si.edu/digital-library/book/narrativeofexpe00livi"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "成人女子独立展示圆粒颈饰、胸前横褶、腰下斜垂裹布及窄边，底层与配色仅作展示。"
+  }
+}

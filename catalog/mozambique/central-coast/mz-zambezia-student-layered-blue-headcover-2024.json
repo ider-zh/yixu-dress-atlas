@@ -1,0 +1,45 @@
+{
+  "id": "mz-zambezia-student-layered-blue-headcover-2024",
+  "title": "赞比西亚学生的深浅蓝紫叠层头披",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "赞比西亚与索法拉",
+  "mozambiquePeriod": "1992 年以来的莫桑比克",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年公开照片",
+  "indexPlace": "莫桑比克 · 赞比西亚省·兰迪纽小学（Landinho，报道所载）",
+  "place": "赞比西亚省·兰迪纽小学（Landinho，报道所载）",
+  "group": [
+    "女性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会课堂照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会课堂照片",
+  "material": "头面蓝紫织物、肩前浅蓝软织物，纤维未详",
+  "short": "照片中的女孩额侧包有暗蓝紫有斑纹的布层；深蓝紫肩披沿外缘留一圈浅细边，浅蓝布在胸前叠成圆弧褶。",
+  "background": "联合国儿童基金会莫桑比克发布的报道注明所摄者为赞比西亚省兰迪纽小学 14 岁学生，照片署名 UNICEF/MOZA2024/Franco。",
+  "caveat": "衣料、三层的缝接与固定方式无法仅凭照片判定。复原改为独立站姿，以保留额布、肩披和胸前垂布的明暗层次，未逐点复制纹样。",
+  "sources": [
+    [
+      "联合国儿童基金会莫桑比克 · 兰迪纽小学课堂照片与题注",
+      "https://www.unicef.org/mozambique/en/stories/restoration-wash-facilities-transforms-school-life-girls-mozambique"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立学生模特，保留斑纹额布、深紫蓝窄边肩披和浅蓝胸前悬褶。"
+  }
+}

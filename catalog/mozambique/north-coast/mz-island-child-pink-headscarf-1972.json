@@ -1,0 +1,47 @@
+{
+  "id": "mz-island-child-pink-headscarf-1972",
+  "title": "莫桑比克岛儿童的粉头巾与深蓝无袖衣",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "德尔加杜角与楠普拉",
+  "mozambiquePeriod": "殖民集权与独立前夕",
+  "date": 1972,
+  "yearRange": [
+    1970,
+    1974
+  ],
+  "when": "1970 年代初",
+  "indexPlace": "莫桑比克 · 楠普拉省 · 莫桑比克岛",
+  "place": "楠普拉省 · 莫桑比克岛",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "儿童头巾与分层衣着"
+  ],
+  "evidence": true,
+  "evidenceType": "儿童头巾与分层衣着",
+  "material": "彩色织物，纤维未确认",
+  "short": "合影中央偏右被抱的幼童戴粉红头巾，身穿深蓝无袖衣物，腰际可见浅绿和白色几何纹布。",
+  "background": "同一照片给出幼童与成年女子的衣着对照。小型粉头巾和深蓝无袖衣身是画面里最清楚的两件。",
+  "caveat": "档案无儿童身份、性别或实际年龄记载。抱姿遮住下摆和接口，腰部绿白布的具体固定方式不明。试穿只展示到腰部，年份为年代定位值。",
+  "sources": [
+    [
+      "曼努埃尔·奥古斯托·马丁斯·戈麦斯摄影档案，MMG_A_079，@zebmgomes 整理",
+      "https://eusouporquetufoste.blogspot.com/2024/10/ilha-de-mocambique-nas-decadas-de-196070.html"
+    ],
+    [
+      "联合国教科文组织世界遗产中心《莫桑比克岛》",
+      "https://whc.unesco.org/en/list/599/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_regional",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以粉色头巾、深蓝无袖衣身及浅绿白色几何纹布表现照片可辨范围。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mz-sofala-small-mark-waist-wrap-1845",
+  "title": "索法拉籍女子银版肖像所见的细点围布",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "赞比西亚与索法拉",
+  "mozambiquePeriod": "印度洋贸易、地方政权与葡萄牙据点",
+  "date": 1845,
+  "yearRange": [
+    1845,
+    1845
+  ],
+  "when": "1845 年（银版署年）",
+  "indexPlace": "莫桑比克 · 索法拉（原件题记所载女子来源，非拍摄地点）",
+  "place": "索法拉（原件题记所载女子来源，非拍摄地点）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "银版摄影肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "银版摄影肖像",
+  "material": "织物，纤维和配色未详",
+  "short": "侧坐肖像中，一幅深浅反差明显的织物从高腰处围至大腿以下，表面遍布呈短椭点形的浅标记，行列较密，腰胯处有横向布褶。",
+  "background": "乔治·伊士曼博物馆藏 E. 蒂埃松银版照片 1969.0265.0140 带 1845 年署记。旧题记称被摄者来自索法拉，约 30 岁。存世资料没有证实拍摄地、此人其他身份或穿着场合。",
+  "caveat": "原照片为侧视单色，织物到底是印、绣或织成的点纹、裹合方向和实际长度均不明。独立试穿复原围布与纹样节奏，素色上衣是为展示所加的底层。",
+  "sources": [
+    [
+      "乔治·伊士曼博物馆 · 1845 年银版 1969.0265.0140",
+      "https://collections.eastman.org/objects/26943/native-woman-of-sofala-mozambique"
+    ],
+    [
+      "AMICA 数字馆藏 · 该银版照片全幅及元数据",
+      "https://luna.davidrumsey.com/amico945818-61359.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_colonial",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "以站姿成人独立演示高腰围布、横褶和整齐密排浅椭点，配素色底衣。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "mz-lichinga-school-vneck-sweater-2025",
+  "title": "利欣加学生的深色 V 领针织衫与领带",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "尼亚萨与北部内陆",
+  "mozambiquePeriod": "1992 年以来的莫桑比克",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年公开照片",
+  "indexPlace": "莫桑比克 · 尼亚萨省·利欣加（校园场景，图片题注）",
+  "place": "尼亚萨省·利欣加（校园场景，图片题注）",
+  "group": [
+    "女性",
+    "成人",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国人口基金校园照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国人口基金校园照片",
+  "material": "深色针织衫、白衬衫与深色领带，纤维未详",
+  "short": "学生穿深色长袖 V 领针织衫，白衬衫的尖领翻在外面，中央露出窄深色领带，胸侧可见浅线圆形标记。",
+  "background": "联合国人口基金莫桑比克 2025 年的报道注明校园地点在尼亚萨省首府利欣加，照片由 Mbuto Machili 拍摄。所摄学生为 18 岁。",
+  "caveat": "原照胸下被展示板遮挡，领带细节、下装和校服规定未由照片确认。复原以独立站姿呈现领口层次，胸前标记改作概略绣线，画面省去展示板与原人物动作。",
+  "sources": [
+    [
+      "联合国人口基金莫桑比克 · 利欣加学生校园照片",
+      "https://mozambique.unfpa.org/en/news/%E2%80%9Cmy-decision-my-future%E2%80%9D-youth-take-lead-sexual-and-reproductive-health-mozambique"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_early",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立学生模特展示深色 V 领针织衫、翻出的白尖领和深色窄领带。"
+  }
+}

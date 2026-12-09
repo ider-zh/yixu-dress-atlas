@@ -1,0 +1,45 @@
+{
+  "id": "mz-tete-dark-contrast-yoke-dress-1916",
+  "title": "太特女性的浅肩片深色长衣",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "太特与马尼卡",
+  "mozambiquePeriod": "殖民扩张与特许公司时期",
+  "date": 1916,
+  "yearRange": [
+    1916,
+    1916
+  ],
+  "when": "1916 年 1 月杂志所载",
+  "indexPlace": "莫桑比克 · 太特（杂志专题拍摄地）",
+  "place": "太特（杂志专题拍摄地）",
+  "group": [
+    "女性",
+    "成人",
+    "日常服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "杂志纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "杂志纪实照片",
+  "material": "深浅两色织物与串饰，纤维和真实配色未见著录",
+  "short": "中间四人合影左起第二位成人穿深色长衣，方肩处有一对浅色片状结构，胸前横过多道浅细线。一条浅色长串从颈部垂至腰间的簇状饰物处。",
+  "background": "里斯本市历史期刊档案《Ilustração Portuguesa》518 号，1916年1月24日，第127页中间图2。原图题注以历史用语指称画中女子，未列个人身份。",
+  "caveat": "原相片低对比、单色，肩片的连接方式、袖长、衣襟开合、纤维和颜色均不确定；复原另换模特和站姿，省去原照人物手边的伞。",
+  "sources": [
+    [
+      "里斯本市历史期刊档案 · 1916 年《Ilustração Portuguesa》第518号127页图2",
+      "https://hemerotecadigital.cm-lisboa.pt/obras/ilustracaoport/1916/N518/N518_master/N518.pdf#page=32"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_colonial",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年女模穿深色踝长衣，突出浅色肩片、并行胸线与长条垂珠。"
+  }
+}

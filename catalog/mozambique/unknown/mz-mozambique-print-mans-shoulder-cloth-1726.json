@@ -1,0 +1,45 @@
+{
+  "id": "mz-mozambique-print-mans-shoulder-cloth-1726",
+  "title": "1726 年版画所绘男子的肩披与短裤",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "地点未详",
+  "mozambiquePeriod": "印度洋贸易、地方政权与葡萄牙据点",
+  "date": 1726,
+  "yearRange": [
+    1726,
+    1726
+  ],
+  "when": "1726 年（版画刊行）",
+  "indexPlace": "莫桑比克 · 莫桑比克（原版题名，所描绘港口未确证）",
+  "place": "莫桑比克（原版题名，所描绘港口未确证）",
+  "group": [
+    "男性",
+    "成人",
+    "历史版画形象"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "阿姆斯特丹刊行雕版画"
+  ],
+  "evidence": true,
+  "evidenceType": "阿姆斯特丹刊行雕版画",
+  "material": "纸本雕版画；原衣料未详",
+  "short": "版面左侧男子穿浅地短袖上衣与及膝短裤，腰部另有多道横叠束幅；一块宽布披覆单肩并垂至大腿，踝部可见布状缠绕轮廓。",
+  "background": "荷兰国立博物馆藏版画 RP-P-OB-83.036-252 为《Les Forces de l’Europe, Asie, Afrique et Amerique》第 20 部第 490 版，馆方将制作者归于卡雷尔·阿拉尔德。刊物中的许多图版曾重用较早印本，故采用可确证的刊刻年代。",
+  "caveat": "单色境外版画中的穿着不能概括莫桑比克各地。面料、配色、鞋袜结构和上衣纹线无法确定。独立试穿集中在披布、束腰和短裤的叠穿关系，省去场景及随身物。",
+  "sources": [
+    [
+      "荷兰国立博物馆 · 《莫桑比克居民》版画 RP-P-OB-83.036-252",
+      "https://www.rijksmuseum.nl/en/collection/object/Inwoners-van-Mozambique-1726--45b5ee016abb6a40de47d3783be1cb34"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_colonial",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "全身独立男模展示单肩宽披、短袖衣、横叠束腰及及膝短裤，不复现原版姿势或随身物。"
+  }
+}

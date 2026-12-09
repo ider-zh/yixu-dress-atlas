@@ -1,0 +1,45 @@
+{
+  "id": "mz-inhambane-lady-horizontal-seam-dress-1900",
+  "title": "伊尼扬巴内浅衣的胸前横接缝",
+  "country": "莫桑比克",
+  "region": "东非",
+  "mozambiqueRegion": "伊尼扬巴内与加扎",
+  "mozambiquePeriod": "殖民扩张与特许公司时期",
+  "date": 1900,
+  "yearRange": [
+    1890,
+    1910
+  ],
+  "when": "约 1890–1910 年",
+  "indexPlace": "莫桑比克 · 伊尼扬巴内（博物馆照片著录）",
+  "place": "伊尼扬巴内（博物馆照片著录）",
+  "group": [
+    "女性",
+    "成人",
+    "肖像服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏相纸肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏相纸肖像",
+  "material": "浅色单色影像，面料和真实配色未见著录",
+  "short": "照片左侧的坐者身穿浅色及踝长衣，衣袖落至肘下，胸上斜直的横接合处略显深色，下部一侧有一段叠摆。",
+  "background": "荷兰世界博物馆（旧热带博物馆）登记号60033894。此处只取左侧浅色长衣坐者，原题名中的其他信息不作为对人物关系或身份的判定。",
+  "caveat": "黑白坐姿保留了袖长、横线与叠摆，上下部是否为同一整件、横线工艺、布色和鞋履未能确认。另以独立站姿及素浅色织物示意。",
+  "sources": [
+    [
+      "荷兰世界博物馆（旧热带博物馆）· 60033894 原照片与著录",
+      "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Portret_van_een_Afrikaanse_vrouw_met_haar_bedienden_op_een_zebrahuid_TMnr_60033894.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "mz_colonial",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "独立成年女模展示胸上横接线与浅色收敛的肘下袖、踝长下摆的叠幅。"
+  }
+}
