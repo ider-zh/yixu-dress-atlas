@@ -1,0 +1,44 @@
+{
+  "id": "cu-bejucal-schoolgirl-light-blouse-1934",
+  "title": "贝胡卡尔高年级课堂的浅色长袖上衣",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "西部与比那尔德里奥",
+  "cubaPeriod": "共和国后期",
+  "date": 1934,
+  "yearRange": [
+    1934,
+    1934
+  ],
+  "when": "1934 年 9 月刊",
+  "indexPlace": "古巴 · 今马亚韦克省贝胡卡尔 · 教室合照拍摄地",
+  "place": "今马亚韦克省贝胡卡尔 · 教室合照拍摄地",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史课堂照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史课堂照片",
+  "material": "照片所见浅色织物，纤维不详",
+  "short": "取合照右前端最低一排、面对相机的学生。她穿浅色长袖上衣，领口小而平顺，衣身未见显眼装饰。",
+  "background": "地方历史考略转载 1934 年 9 月刊出的贝胡卡尔课堂照片。原题注记载学生学习西班牙与古巴文学，保留了当时女子教育现场的衣着细节。",
+  "caveat": "依据可见的上半身。领口完整构造、配裙、书本、实际年龄与是否为校服未详，复原表演仅体现学校情境。",
+  "sources": [
+    [
+      "Cuba Memorias · 贝胡卡尔历史考略所载档案照片",
+      "https://cubamemorias.com/apuntes-historicos-termino-municipal-bejucal/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "复原浅色长袖与相对平顺的小领口，独立设计场景和持书姿态。"
+  }
+}

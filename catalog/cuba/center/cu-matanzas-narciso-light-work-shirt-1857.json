@@ -1,0 +1,47 @@
+{
+  "id": "cu-matanzas-narciso-light-work-shirt-1857",
+  "title": "纳尔西索糖厂石印图中的浅长上衣与及膝下装",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "马坦萨斯至卡马圭",
+  "cubaPeriod": "殖民港口、糖业与奴隶制",
+  "date": 1857,
+  "yearRange": [
+    1857,
+    1857
+  ],
+  "when": "1857 年刊图",
+  "indexPlace": "古巴 · 马坦萨斯卡德纳斯辖地 · 巴纳圭塞斯河谷，图中地点",
+  "place": "马坦萨斯卡德纳斯辖地 · 巴纳圭塞斯河谷，图中地点",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史石印图"
+  ],
+  "evidence": true,
+  "evidenceType": "历史石印图",
+  "material": "石印图所见浅深衣层，织物未知",
+  "short": "画面右前水边，本条取一位俯身成年人物。其上衣浅色宽松，衣下缘覆过深色下装上沿，膝以下可见小腿。",
+  "background": "爱德华多·拉普兰特为胡斯托·赫尔曼·坎特罗的《古巴糖厂图集》绘制图版，章节将纳尔西索糖厂置于卡德纳斯辖地巴纳圭塞斯河谷。图集从糖厂经营者角度取景。",
+  "caveat": "仅据图版记录远景衣形及浅深关系，人物身份、精确裤长、领型、鞋和工作动作细节未确认。复原更换姿态和环境。",
+  "sources": [
+    [
+      "迈阿密大学古巴遗产馆 · 《古巴糖厂图集》纳尔西索糖厂图版",
+      "https://digitalcollections.library.miami.edu/digital/collection/chc9999/id/17127/"
+    ],
+    [
+      "《古巴糖厂图集》全书 · 纳尔西索糖厂章节",
+      "https://www.gutenberg.org/files/39312/39312-h/39312-h.htm#page_092"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "表现浅衣覆盖深色及膝下装及露出小腿的外轮廓，所有细节从简。"
+  }
+}

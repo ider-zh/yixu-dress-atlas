@@ -1,0 +1,43 @@
+{
+  "id": "cu-baracoa-child-pin-tucked-shirt-1919",
+  "title": "巴拉科阿儿童浅色衣的细褶与小翻领",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "东方省旧辖区与东部",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1919,
+  "yearRange": [
+    1919,
+    1919
+  ],
+  "when": "1919 年",
+  "indexPlace": "古巴 · 关塔那摩省 · 巴拉科阿附近，档案摄地",
+  "place": "关塔那摩省 · 巴拉科阿附近，档案摄地",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "浅色织物，纤维及原色未定",
+  "short": "合影右前方儿童衣襟有数道密集竖褶，颈前可见小片状翻领，肩头袖料略聚。",
+  "background": "哈灵顿同一张合影同时记录巴拉科阿成年人的宽领与前方儿童的衣着，便于观察两种上身织物的结构。",
+  "caveat": "仅复原儿童上部可见衣形，领缘深色、袖长末端、下装与衣料色为演示。照片未给出确切年龄或姓名。",
+  "sources": [
+    [
+      "史密森尼杂志 · 成年女性和前方儿童合影",
+      "https://www.smithsonianmag.com/smithsonian-institution/bringing-taino-peoples-back-history-180967637/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_center",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "另作儿童的正侧视服饰摄影，突出窄纵褶、小领和聚拢肩袖。"
+  }
+}

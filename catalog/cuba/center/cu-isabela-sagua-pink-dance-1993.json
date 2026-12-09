@@ -1,0 +1,43 @@
+{
+  "id": "cu-isabela-sagua-pink-dance-1993",
+  "title": "伊莎贝拉德萨瓜舞会照片中的粉色连衣裙",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "马坦萨斯至卡马圭",
+  "cubaPeriod": "特殊时期以来",
+  "date": 1993,
+  "yearRange": [
+    1993,
+    1993
+  ],
+  "when": "1993 年",
+  "indexPlace": "古巴 · 比亚克拉拉省伊莎贝拉德萨瓜·档案摄地",
+  "place": "比亚克拉拉省伊莎贝拉德萨瓜·档案摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史纪实照片",
+  "material": "彩照可辨粉色织物与对色平鞋",
+  "short": "舞场照片中左侧身穿粉色裙的人，衣袖较短，裙身在膝部附近收边，鞋面为蓝绿色系。",
+  "background": "摄影师特里娅·乔万在 1990 年代记录古巴日常生活。这幅有明确地点和日期的照片留下了中部港镇舞场的衣着个案。",
+  "caveat": "仅取照片近处左侧粉裙人物。正衣领、布料成分与未露出的扣合结构无法由原照确认。",
+  "sources": [
+    [
+      "《卫报》摄影档案选刊 · Tria Giovan, Dancing, Isabela de Sagua, 1993",
+      "https://www.theguardian.com/artanddesign/gallery/2017/sep/20/tria-giovan-cuba-photography-in-pictures"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_havana",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "另作匿名舞者和动作，演示近膝粉裙、袖长、裙的宽松量与异色平鞋。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "cu-pinar-home-high-neck-dark-dress-1899",
+  "title": "比那尔德里奥乡居照片中的深色高领长装",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "西部与比那尔德里奥",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "1899 年",
+  "indexPlace": "古巴 · 比那尔德里奥省乡间 · 原档案题注拍摄地，村庄未标明",
+  "place": "比那尔德里奥省乡间 · 原档案题注拍摄地，村庄未标明",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "立体照片档案"
+  ],
+  "evidence": true,
+  "evidenceType": "立体照片档案",
+  "material": "照片所见深色织物，纤维不详",
+  "short": "取一侧画面前景偏左、全身着深色衣的人物。上身长袖，领子靠近颈根，腰以下衣料垂至腿部，可见松弛的纵向褶线。",
+  "background": "克兰纳特艺术博物馆保存的板载立体照片拍摄于 1899 年，记录比那尔德里奥乡居屋前一群人所穿的深浅各异衣装。",
+  "caveat": "按照画面前景偏左人物的轮廓与色阶复原。摄影距离使腰线、衣裙是否分裁、裙下轮廓、面料和原色均未能证实。",
+  "sources": [
+    [
+      "克兰纳特艺术博物馆 · 比那尔德里奥乡居立体照片 2001-20-90.26",
+      "https://collection.kam.illinois.edu/objects-1/info/8521"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以别处拍摄的匿名模特演示深色衣的贴颈、长袖和长下摆。"
+  }
+}

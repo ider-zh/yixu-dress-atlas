@@ -1,0 +1,43 @@
+{
+  "id": "cu-santiago-station-boater-suit-1930",
+  "title": "圣地亚哥送行男子的平顶帽与浅西装",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "东方省旧辖区与东部",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1930,
+  "yearRange": [
+    1930,
+    1930
+  ],
+  "when": "1930 年 5 月 18 日刊影",
+  "indexPlace": "古巴 · 圣地亚哥市 · 刊载照片所示铁路车站",
+  "place": "圣地亚哥市 · 刊载照片所示铁路车站",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "报刊档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "报刊档案照片",
+  "material": "照片可辨布西装和帽带，纤维及帽料不定",
+  "short": "前排中左男子穿浅西装，搭配深领带。平顶帽有平直檐边和一圈横向深色帽带。",
+  "background": "《Carteles》记载省长何塞·R·巴塞洛离站前往卡马圭及哈瓦那时获送行。本条聚焦一位前排随行男子的衣帽，未作身份认定。",
+  "caveat": "西装本色、内层、裤脚、鞋和草编材质未能从照片确认，复原均作近似演示。",
+  "sources": [
+    [
+      "佛罗里达大学数字馆藏 · Carteles 刊载圣地亚哥车站送行照片",
+      "https://ufdcimages.uflib.ufl.edu/AA/00/06/51/93/00201/Carteles_no20_1930_05_18_PDF.pdf#page=77"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_center",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "匿名成年男子着浅西装与深带平顶檐帽，在新场景中独立站立。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "cu-santiago-carnival-straw-hat-1962",
+  "title": "圣地亚哥嘉年华鼓手的宽檐草帽和红肩巾",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "东方省旧辖区与东部",
+  "cubaPeriod": "革命后的社会转型",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年 10 月刊影",
+  "indexPlace": "古巴 · 圣地亚哥市 · 刊载照片所指嘉年华",
+  "place": "圣地亚哥市 · 刊载照片所指嘉年华",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色报刊档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色报刊档案照片",
+  "material": "浅黄编织帽、红色肩巾、带红长椭圆纹的浅底衣",
+  "short": "版面下方鼓手戴浅黄宽檐编织帽，肩胸披红布。一侧露出带红色长卵圆纹的浅底衣，肩巾下还有一段深蓝织物。",
+  "background": "1962 年 10 月《Cuba》刊登劳尔·科拉莱斯（Raúl Corrales）的圣地亚哥嘉年华照片。此处记录版面下方鼓手上身衣料与颜色。",
+  "caveat": "所见色彩受彩色印刷影响，袖口、服装下段及蓝色织物的固定方式未见全貌。另设真人与场景，省略乐器和背带。",
+  "sources": [
+    [
+      "《Cuba》1962 年 10 月第 6 期 · 劳尔·科拉莱斯嘉年华影像",
+      "https://sos-de-fra-1.exo.io/patria-libros/books/15-Biblioteca-Nacional-Jose-Marti-291-tomos/2-REVISTA-CUBA_84-tomos/Revista-CUBA-Ano-I-La-Habana-Num.-6-Octubre-de-1962.pdf#page=84"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_center",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以匿名成年男子的侧面衣着摄影表现宽檐编织帽、红色围披和浅底红卵形纹样。"
+  }
+}

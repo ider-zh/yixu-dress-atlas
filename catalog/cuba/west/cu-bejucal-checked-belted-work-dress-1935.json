@@ -1,0 +1,43 @@
+{
+  "id": "cu-bejucal-checked-belted-work-dress-1935",
+  "title": "贝胡卡尔青年女工合照中的小格纹束腰裙",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "西部与比那尔德里奥",
+  "cubaPeriod": "共和国后期",
+  "date": 1935,
+  "yearRange": [
+    1935,
+    1935
+  ],
+  "when": "1935 年 3 月刊",
+  "indexPlace": "古巴 · 今马亚韦克省贝胡卡尔市政厅 · 拍摄地",
+  "place": "今马亚韦克省贝胡卡尔市政厅 · 拍摄地",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史团体照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史团体照片",
+  "material": "照片所见细格织物，原色及纤维不详",
+  "short": "前排暗色大领服人物右侧的女士着对比度低的小格纹短袖连裙，腰间横过深色宽带，裙身下段仍有同一格纹。",
+  "background": "地方历史资料转载多纳托摄影，在 1935 年 3 月刊出。图中青年女工在贝胡卡尔的市政厅访问市长。",
+  "caveat": "上衣领形受低画质和站位遮挡，复原仅演示短袖、细格纹与深束腰。裙摆全长、衣物背面与访问以外用途未证实。",
+  "sources": [
+    [
+      "Cuba Memorias · 贝胡卡尔历史考略所载档案照片",
+      "https://cubamemorias.com/apuntes-historicos-termino-municipal-bejucal/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "演示细格连裙与有别于衣料的深色束带。"
+  }
+}

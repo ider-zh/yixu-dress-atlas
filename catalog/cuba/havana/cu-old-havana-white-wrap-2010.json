@@ -1,0 +1,43 @@
+{
+  "id": "cu-old-havana-white-wrap-2010",
+  "title": "老哈瓦那街头档案中的白头巾与蕾丝裙边",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "哈瓦那都会区",
+  "cubaPeriod": "特殊时期以来",
+  "date": 2010,
+  "yearRange": [
+    2010,
+    2010
+  ],
+  "when": "2010 年",
+  "indexPlace": "古巴 · 哈瓦那老城 · 摄影者所标街区",
+  "place": "哈瓦那老城 · 摄影者所标街区",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案彩色摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "档案彩色摄影",
+  "material": "白色织物、蕾丝状裙边、细珠串与运动鞋",
+  "short": "照片中女子头巾呈斜向叠层。白色长袖上衣下为近踝长裙，裙脚有较宽的蕾丝状饰边。身前垂长条带穗织物，白鞋有淡粉细条。",
+  "background": "卡萝尔·海史密斯拍摄的档案彩照记为 2010 年，拍摄地为哈瓦那老城住宅街区。",
+  "caveat": "依据照片前部所示衣层和配色。原纤维、衣片背面、佩戴的个人动机与具体年龄未详。",
+  "sources": [
+    [
+      "美国国会图书馆 · 老哈瓦那门前的女性，海史密斯档案",
+      "https://www.loc.gov/item/2010638716/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "root",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "重新布置匿名人物坐姿，保留白头巾层次、白衣长裙、裙边与随身珠件。"
+  }
+}

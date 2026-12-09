@@ -1,0 +1,48 @@
+{
+  "id": "cu-matanzas-pupil-plaid-dress-1899",
+  "title": "马坦萨斯小学生的格纹连衣裙",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "马坦萨斯至卡马圭",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "约 1899 年",
+  "indexPlace": "古巴 · 马坦萨斯公立女校 · 摄影地点",
+  "place": "马坦萨斯公立女校 · 摄影地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片所见格纹布，纤维不明",
+  "short": "前排靠中右的女孩穿细格纹连衣裙，裙身褶皱沿坐姿散开，浅色的领口与袖部显出层次。",
+  "background": "1899 年人口普查报告收录了马坦萨斯女校的师生合照。同一张图的服装明暗和纹样各异，可观察这一校内场合的儿童打扮。",
+  "caveat": "选取前排中心右侧穿细格裙的女孩，只依据图中可辨明暗和纹样；完整下摆、鞋袜和衣背结构为推定。",
+  "sources": [
+    [
+      "1899 年古巴人口普查图版 · 马坦萨斯公立女校（第 570 页对页）",
+      "https://cubaresearchproject.com/es/other-content/photos-from-the-cuban-censuses/?plate=school-for-girls-matanzas"
+    ],
+    [
+      "原照片高清扫描",
+      "https://commons.wikimedia.org/wiki/File:Public_school_for_girls,_Matanzas.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_west",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以独立站姿表现浅中灰格纹、长圆袖和宽裙摆。"
+  }
+}

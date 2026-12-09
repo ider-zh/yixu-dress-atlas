@@ -1,0 +1,43 @@
+{
+  "id": "cu-las-tunas-aite-caona-pendant",
+  "title": "拉斯图纳斯洛马德尔艾特的锤制金片饰件",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "东方省旧辖区与东部",
+  "cubaPeriod": "原住民聚落与加勒比交流",
+  "date": 1350,
+  "yearRange": [
+    1200,
+    1500
+  ],
+  "when": "约公元 1200–1500 年（考古文化分期）",
+  "indexPlace": "古巴 · 拉斯图纳斯省 · 洛马德尔艾特遗址，出土地",
+  "place": "拉斯图纳斯省 · 洛马德尔艾特遗址，出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古金饰"
+  ],
+  "evidence": true,
+  "evidenceType": "考古金饰",
+  "material": "冲孔原生金片（caona）",
+  "short": "薄金片外形近圆，长约 2 厘米。近边缘有小孔，表面宽扁弧带和锤压纹理仍可辨。",
+  "background": "金片出自具有梅利亚坎奥斯提奥诺伊德传统陶器的堆积层。图版 3 排第三件，论文表 1 记录形态、尺寸和材质。",
+  "caveat": "年代为较宽的考古文化时段。仅以小金片挂在素色织物前示意一种可能用法，原佩戴者、穿绳、固定位置及配衣不明。",
+  "sources": [
+    [
+      "伦敦大学学院开放存档 · 古巴考古金属研究，图 3 与表 1",
+      "https://discovery.ucl.ac.uk/id/eprint/1361950/1/1361950.pdf#page=5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_center",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "近景突出约两厘米的扁圆、偏孔金片与低调弧纹，素色展示衣只是背景。"
+  }
+}

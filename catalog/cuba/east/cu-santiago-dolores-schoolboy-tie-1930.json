@@ -1,0 +1,45 @@
+{
+  "id": "cu-santiago-dolores-schoolboy-tie-1930",
+  "title": "圣地亚哥多洛雷斯学童的浅衫与深长领带",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "东方省旧辖区与东部",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1930,
+  "yearRange": [
+    1930,
+    1930
+  ],
+  "when": "1930 年 5 月 18 日刊影",
+  "indexPlace": "古巴 · 圣地亚哥市 · 刊载照片所示学校活动",
+  "place": "圣地亚哥市 · 刊载照片所示学校活动",
+  "group": [
+    "男性",
+    "儿童",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "报刊档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "报刊档案照片",
+  "material": "浅色上衣与深色领带，纤维未详",
+  "short": "合影后排下方一列的浅衣学童佩深色窄长领带，浅衫颈口有翻领，领带居中下垂。",
+  "background": "当期《Carteles》记载多洛雷斯学校圣斯坦尼斯劳斯团体学生在圣何塞养老院协助供餐。资料只支持这次活动的衣着。",
+  "caveat": "原系群像，个体年龄段仅按外观，袖口下部、腰带与裤鞋未能辨认，按示意搭配。",
+  "sources": [
+    [
+      "佛罗里达大学数字馆藏 · Carteles 刊载多洛雷斯学校合照",
+      "https://ufdcimages.uflib.ufl.edu/AA/00/06/51/93/00201/Carteles_no20_1930_05_18_PDF.pdf#page=77"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_center",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以另设场景和人物表现浅翻领上衣配深窄长领带。"
+  }
+}

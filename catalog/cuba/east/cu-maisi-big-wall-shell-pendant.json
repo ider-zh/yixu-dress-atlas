@@ -1,0 +1,43 @@
+{
+  "id": "cu-maisi-big-wall-shell-pendant",
+  "title": "迈西出土的钻孔小贝坠",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "东方省旧辖区与东部",
+  "cubaPeriod": "原住民聚落与加勒比交流",
+  "date": 1350,
+  "yearRange": [
+    1200,
+    1500
+  ],
+  "when": "馆藏约 1200–1500 年",
+  "indexPlace": "古巴 · 关塔那摩省迈西市镇圣卢卡斯·大墙遗址出土地",
+  "place": "关塔那摩省迈西市镇圣卢卡斯·大墙遗址出土地",
+  "group": [
+    "未限定"
+  ],
+  "era": "工业革命前",
+  "tags": [
+    "考古饰物实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰物实物",
+  "material": "切割、磨制及钻孔的贝壳",
+  "short": "馆藏 3/9468 是一枚浅色不对称小贝坠，磨出可辨的边缘并有穿孔。",
+  "background": "美国国家美洲印第安人博物馆记录该件于 1915 年古巴考察时出土。馆方将文化归属暂列为奇坎奥斯蒂奥诺伊德。",
+  "caveat": "馆藏断代跨越 1492 年。按年代中点列入早期索引，原佩戴高度、连线、衣物组合和穿着者性别未由实物证实。图像省略近代馆藏编号。",
+  "sources": [
+    [
+      "美国国家美洲印第安人博物馆 · 贝坠 3/9468",
+      "https://americanindian.si.edu/collections-search/object/NMAI_42232"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_havana",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "演示小贝坠的偏斜外缘、浅色有机质感与穿孔，连线和配衣为示意。"
+  }
+}

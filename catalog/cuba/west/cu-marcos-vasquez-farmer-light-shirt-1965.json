@@ -1,0 +1,44 @@
+{
+  "id": "cu-marcos-vasquez-farmer-light-shirt-1965",
+  "title": "马科斯·巴斯克斯年长农人的浅短袖与高腰长裤",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "西部与比那尔德里奥",
+  "cubaPeriod": "革命后的社会转型",
+  "date": 1965,
+  "yearRange": [
+    1965,
+    1965
+  ],
+  "when": "1965 年",
+  "indexPlace": "古巴 · 比那尔德里奥省马科斯·巴斯克斯 · 家庭照拍摄地",
+  "place": "比那尔德里奥省马科斯·巴斯克斯 · 家庭照拍摄地",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "家庭影像档案"
+  ],
+  "evidence": true,
+  "evidenceType": "家庭影像档案",
+  "material": "黑白照片所见浅色织物、深裤料与浅色帽",
+  "short": "取家庭照中间的男子。浅色宽边帽与浅短袖相配，翻领开口较深，上衣塞入深色高腰长裤，裤前垂出纵褶。",
+  "background": "佛罗里达大学古巴研究记载照片由西尔维娅·苏亚雷斯·德尔比利亚尔摄于 1965 年。中间人物为经营烟草农地的阿古斯丁·格拉。",
+  "caveat": "图像证明的是当日合照的穿搭。衣服是否专为田间劳动所用无法从照片判断，面料、色泽与眼镜以外的细节做近似处理，复原选用匿名模特。",
+  "sources": [
+    [
+      "佛罗里达大学古巴研究 · 《妮卡和我家的故事》及 1965 年家庭照片",
+      "https://cubanstudies.history.ufl.edu/gems-of-the-archive/nica-and-my-familys-story/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以匿名年长模特呈现翻领短袖塞入高腰直裤、裤前褶与浅宽帽。"
+  }
+}

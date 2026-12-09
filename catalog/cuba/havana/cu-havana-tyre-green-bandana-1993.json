@@ -1,0 +1,43 @@
+{
+  "id": "cu-havana-tyre-green-bandana-1993",
+  "title": "哈瓦那街拍中的绿色印花头巾与宽松长裤",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "哈瓦那都会区",
+  "cubaPeriod": "特殊时期以来",
+  "date": 1993,
+  "yearRange": [
+    1993,
+    1993
+  ],
+  "when": "1993 年",
+  "indexPlace": "古巴 · 哈瓦那·档案摄地",
+  "place": "哈瓦那·档案摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史纪实照片",
+  "material": "彩照可辨蓝绿上衣、浅色长裤与深靴",
+  "short": "双人街拍中左侧人物用浅绿印花头巾覆发，身穿袖至肘附近的深蓝绿色上衣、浅灰宽松长裤和深色系带鞋靴。",
+  "background": "特里娅·乔万的《轮胎旁的伴侣》记录了 1993 年哈瓦那街头便装。",
+  "caveat": "复原取左侧人物并改用独立站姿，隐于坐姿的裤型、头巾全部纹样与织物纤维为近似。",
+  "sources": [
+    [
+      "《卫报》摄影档案选刊 · Tria Giovan, Couple With Tire, Havana, 1993",
+      "https://www.theguardian.com/artanddesign/gallery/2017/sep/20/tria-giovan-cuba-photography-in-pictures"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_havana",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "保留绿头巾、深蓝绿色上衣、拖至踝边的浅裤和暗色系带靴。"
+  }
+}

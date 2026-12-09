@@ -1,0 +1,43 @@
+{
+  "id": "cu-caimito-ox-cart-light-workwear-1908",
+  "title": "凯米托牛车照片中的浅色劳作衣与宽檐帽",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "西部与比那尔德里奥",
+  "cubaPeriod": "占领与共和国前期",
+  "date": 1908,
+  "yearRange": [
+    1908,
+    1908
+  ],
+  "when": "1908 年 6 月 18 日",
+  "indexPlace": "古巴 · 今阿尔特米萨省凯米托市镇东方地区 · 影像档案归属地",
+  "place": "今阿尔特米萨省凯米托市镇东方地区 · 影像档案归属地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史劳动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史劳动照片",
+  "material": "褐调照片所见浅色织物，材质不详",
+  "short": "取左边在牛群旁、背向镜头站立的男子。浅色宽檐帽和宽松上衣在阳光下醒目，裤管呈浅色且近直筒。",
+  "background": "OLDPIK 所收照片《Bueyes》归于凯米托东方地区，印相右下部标注 1908 年 6 月 18 日，底片编号 645 可辨。",
+  "caveat": "馆藏入口为协作影像档案。主体在原图中距离镜头较远，衣料和原色不明，襟扣、裤脚与鞋履按演示处理。",
+  "sources": [
+    [
+      "OLDPIK · 《Bueyes》原历史照片",
+      "https://oldpik.com/es/foto/nlDK9hCbuZc"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以新的斜背面构图演示劳动衣的浅色层次、宽帽檐和近直筒裤。"
+  }
+}

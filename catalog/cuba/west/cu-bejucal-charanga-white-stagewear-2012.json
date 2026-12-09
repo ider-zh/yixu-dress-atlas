@@ -1,0 +1,47 @@
+{
+  "id": "cu-bejucal-charanga-white-stagewear-2012",
+  "title": "贝胡卡尔查兰加节舞台上的浅帽与浅色套装",
+  "country": "古巴",
+  "region": "美洲",
+  "cubaRegion": "西部与比那尔德里奥",
+  "cubaPeriod": "特殊时期以来",
+  "date": 2012,
+  "yearRange": [
+    2012,
+    2013
+  ],
+  "when": "2013 年 1 月刊，节庆摄时",
+  "indexPlace": "古巴 · 今马亚韦克省贝胡卡尔 · 查兰加节照片拍摄地",
+  "place": "今马亚韦克省贝胡卡尔 · 查兰加节照片拍摄地",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实节庆照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实节庆照片",
+  "material": "舞台照所见浅色织物与深色腰带，纤维不详",
+  "short": "用影像图组第 4 张中右侧的表演者为例。浅色低帽与长袖浅上衣、同调长裤配成一组，腰间一条窄深带。",
+  "background": "《Havana Times》2013 年 1 月 1 日刊出的查兰加节摄影报道记录贝胡卡尔的舞台演出。这件装束为有日期的现代穿着个案。",
+  "caveat": "档案未逐图标出准确拍摄日，刊年作为参考。照片受暖色舞台光与前景观众遮挡，衣色、配件材料和全长只能近似。",
+  "sources": [
+    [
+      "Havana Times · 埃利奥·德尔加多·巴尔德斯的贝胡卡尔节庆影像",
+      "https://havanatimesenespanol.org/fotorreportajes/las-charangas-de-bejucal/"
+    ],
+    [
+      "Havana Times · 原摄影图组第 4 张",
+      "https://havanatimesenespanol.org/wp-content/gallery/the-charangas-of-bejucal-carnival/0004.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cu_east",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为依据独立生成真人穿着图，由另一位审查者逐件对照原图证。",
+    "promptSummary": "以匿名音乐表演者演示浅帽、浅长袖与深色细腰带。"
+  }
+}
