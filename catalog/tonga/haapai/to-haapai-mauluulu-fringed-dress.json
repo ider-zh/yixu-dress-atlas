@@ -1,0 +1,44 @@
+{
+  "id": "to-haapai-mauluulu-fringed-dress",
+  "title": "哈派群岛坐舞者的纤维垂饰与斜条围衣",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "哈派群岛",
+  "tongaPeriod": "英国保护关系时期",
+  "date": 1913,
+  "yearRange": [
+    1913,
+    1914
+  ],
+  "when": "约 1913–1914 年（摄影集估年）",
+  "indexPlace": "汤加 · 哈派群岛·庆典拍摄地，具体场地未详",
+  "place": "哈派群岛·庆典拍摄地，具体场地未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "萨摩亚博物馆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "萨摩亚博物馆档案照片",
+  "material": "黑白图可见层叠的纤维状垂饰与浅色长条，下层织物成分不详。",
+  "short": "取坐舞照片中靠右、面朝镜头的女士。肩胸覆有一层短而密的垂束，腰腿间交叠着数道浅条，浅条与深底围衣形成明暗对比。",
+  "background": "照片来自萨摩亚博物馆所藏格萨·阿克曼-奥勒（Gesa Akkerman-Ohle）档案。摄影者卡尔·汉森将一组庆典照片题为“Ta’alolo, Haabai”。图录将这张坐舞照识别为在汤加演出的萨摩亚舞 Maʻuluʻulu，记录了群岛之间的演出往来。",
+  "caveat": "照片的黑白调不足以确认植物种类、颜色或整层裙装裁剪。复原使用匿名成年人，站姿、色彩、边缘细节与下层布料作示意。",
+  "sources": [
+    [
+      "萨摩亚博物馆档案（The Coconet 刊载） · 哈派庆典坐舞照",
+      "https://www.thecoconet.tv/coco-docos/tales-of-time/tales-of-time-major-cultural-performance/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_objects",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "保留肩胸短束、深色底围衣与腰下的斜向长浅条，使用不同人物、站姿和场景。"
+  }
+}

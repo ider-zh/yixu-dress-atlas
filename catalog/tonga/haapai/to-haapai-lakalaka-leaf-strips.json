@@ -1,0 +1,43 @@
+{
+  "id": "to-haapai-lakalaka-leaf-strips",
+  "title": "哈派拉卡拉卡队列的浅上衣与腰际长条垂饰",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "哈派群岛",
+  "tongaPeriod": "英国保护关系时期",
+  "date": 1913,
+  "yearRange": [
+    1913,
+    1914
+  ],
+  "when": "约 1913–1914 年（摄影集估年）",
+  "indexPlace": "汤加 · 哈派群岛·庆典拍摄地，具体场地未详",
+  "place": "哈派群岛·庆典拍摄地，具体场地未详",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "萨摩亚博物馆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "萨摩亚博物馆档案照片",
+  "material": "黑白图可见浅色上衣、深色下层和长短不一的垂条，纤维及颜色未详。",
+  "short": "选用队列右前方较近的站立舞者。浅袖与深色下层形成对比，腰际聚集较短的垂条，其间还有数条长而浅的扁条向下垂落。",
+  "background": "卡尔·汉森在哈派庆典照片中记录了由男女共同表演的拉卡拉卡（Lakalaka）。这套图像由格萨·阿克曼-奥勒捐给萨摩亚博物馆，呈现演出场合多层服饰在同一队列中的变化。",
+  "caveat": "参考对象的身份与性别未获档案注明。较淡的长条边缘、系结、织物性质和原本色彩无法判定，复原的简洁下装与拍摄场景为示意。",
+  "sources": [
+    [
+      "萨摩亚博物馆档案（The Coconet 刊载） · 哈派庆典拉卡拉卡队列",
+      "https://www.thecoconet.tv/coco-docos/tales-of-time/tales-of-time-major-cultural-performance/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_objects",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "复原近处舞者的浅短袖、腰上短束和长扁条，另拟人物与自然站姿。"
+  }
+}

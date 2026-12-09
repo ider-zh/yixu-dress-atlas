@@ -3142,3 +3142,33 @@ test("Iraq combines region, period and infant filters with a stable detail link"
   assert.equal(infantPage.node("#iraq-region-filter").hidden, true);
   assert.equal(infantPage.writtenUrl().searchParams.has("iraqRegion"), false);
 });
+
+test("Tonga renders its seven periods even before catalogue records are loaded", () => {
+  const atlas = load("?view=time&country=汤加",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "汤加"))');
+  assert.equal(atlas.node("#heading").textContent, "汤加服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 7);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#tonga-region-filter").hidden, true);
+});
+
+test("Tonga combines island, period and infant filters with a stable detail link", () => {
+  const countryPage = load("?view=time&country=汤加");
+  assert(countryPage.evaluate('getItems().some(item => item.id === "pre-pacific-4" && item.tongaRegion === "汤加塔布岛群")'));
+
+  const params = new URLSearchParams({ view: "time", country: "汤加",
+    tongaRegion: "岛屿未详", period: "1970 年以来的汤加", who: "婴幼儿" });
+  const infantPage = load("?" + params + "#to-newborn-pink-cream-wrap-report-2019");
+  assert.equal(infantPage.node("#detail").open, true);
+  assert.equal(infantPage.node("#tonga-region").value, "岛屿未详");
+  assert.equal(infantPage.node("#who").value, "婴幼儿");
+  const filtered = infantPage.evaluate("getItems()");
+  assert(filtered.some(item => item.id === "to-newborn-pink-cream-wrap-report-2019"
+    && item.imageReview.status === "verified"));
+  assert(filtered.every(item => item.tongaRegion === "岛屿未详"
+    && item.tongaPeriod === "1970 年以来的汤加" && item.group.includes("婴幼儿")));
+  infantPage.evaluate('setCountry("伊拉克")');
+  assert.equal(infantPage.node("#tonga-region-filter").hidden, true);
+  assert.equal(infantPage.writtenUrl().searchParams.has("tongaRegion"), false);
+});

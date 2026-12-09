@@ -1,0 +1,43 @@
+{
+  "id": "to-niuafoou-red-edged-child-waistmat",
+  "title": "纽阿福欧岛红包边儿童尺寸腰席",
+  "country": "汤加",
+  "region": "大洋洲",
+  "tongaRegion": "纽阿群岛",
+  "tongaPeriod": "1970 年以来的汤加",
+  "date": 1976,
+  "yearRange": [
+    1976,
+    1976
+  ],
+  "when": "1976 年（入藏纪年，制作时间未详）",
+  "indexPlace": "汤加 · 纽阿福欧岛·馆藏标注产地",
+  "place": "纽阿福欧岛·馆藏标注产地",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "奥克兰战争纪念博物馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "奥克兰战争纪念博物馆藏实物",
+  "material": "焦糖色 fanakio 植物纤维，红色织物包边，底部纤维打结成穗。",
+  "short": "薄席平滑且呈细长矩形，素棕编织中央可见斜向纤维纹理。上口仅有一条红包边，下缘以浅色短结穗收束。",
+  "background": "奥克兰博物馆在 1976 年入藏这件纽阿福欧岛腰席。图录据小尺寸推测佩戴者可能为幼小儿童，并提示 fanakio 与纽阿福欧岛的地方物产相关。",
+  "caveat": "1976 年只代表入藏，制作年月未知。实际佩戴者与配衣未见记载，儿童示范为据藏品尺度推定。复原腰面一线浅横折是围系时的示意折痕，原物未记录另有横向接缝。",
+  "sources": [
+    [
+      "奥克兰战争纪念博物馆 · 1976.73 / 47578",
+      "https://www.aucklandmuseum.com/collection/object/45249"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "to_objects",
+    "generatedAt": "2026-12-09",
+    "method": "以馆藏、考古报告或档案为图证独立生成真人穿着图，经另一位审查者逐张实看原图与复原图。",
+    "promptSummary": "突出红色细包边和短下穗，借匿名儿童与简单素净配衣帮助理解穿法。"
+  }
+}
