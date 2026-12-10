@@ -1,0 +1,47 @@
+{
+  "id": "pg-chimbu-child-shell-1946-1955",
+  "title": "克拉瓦吉儿童的浅色贝牌与小珠链",
+  "country": "巴布亚新几内亚",
+  "region": "大洋洲",
+  "pngRegion": "大陆中部高地",
+  "pngPeriod": "战后联合行政与走向独立",
+  "date": 1950,
+  "yearRange": [
+    1946,
+    1955
+  ],
+  "when": "档案著录 1946–1955 年",
+  "indexPlace": "巴布亚新几内亚 · 今辛布省克拉瓦吉（Kerawagi）",
+  "place": "今辛布省克拉瓦吉（Kerawagi）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "贝制颈饰",
+    "儿童",
+    "辛布"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "贝壳；小珠及串材不详",
+  "short": "从档案照片可见一块浅色扁平贝牌贴近项下，外侧绕一圈更窄的小圆珠，形成长短两层。",
+  "background": "太平洋手稿局收藏的 Grimshaw 系列底片将穿戴者著录为克拉瓦吉的年幼女孩，并指出贝饰与社会地位及交易能力有关。一张同系列编号 070 的照片或为同一女孩；此处仅依据编号 008 中可确认的两层颈饰。",
+  "caveat": "根据档案区间归档，未确定拍摄年份、女孩确切年龄及贝种。浅深和形状源于黑白照片，示范使用另设儿童及现代全遮蔽素上衣，不恢复原衣着其他部分。",
+  "sources": [
+    [
+      "太平洋手稿局，AU PMB PHOTO 5-008",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/young-child-wearing-shell-kerawagi-chimbu-shell-denotes-status-buying-power-same-girl-as-in-no-70?sf_culture=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "岛屿工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。局部照片所见浅色扁牌与较低一圈细珠都保留，脸部与姿态另设，示范图底衣与固定方式不归于历史原照。",
+    "promptSummary": "在素上衣外展示位于锁骨下方的一片浅色扁平贝牌与外圈细小浅珠。"
+  }
+}

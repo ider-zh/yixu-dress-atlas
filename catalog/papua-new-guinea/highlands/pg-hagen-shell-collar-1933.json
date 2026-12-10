@@ -1,0 +1,48 @@
+{
+  "id": "pg-hagen-shell-collar-1933",
+  "title": "哈根男子的贝饰颈圈与宽额带",
+  "country": "巴布亚新几内亚",
+  "region": "大洋洲",
+  "pngRegion": "大陆中部高地",
+  "pngPeriod": "澳洲占领与委任统治",
+  "date": 1933,
+  "yearRange": [
+    1933,
+    1933
+  ],
+  "when": "1933 年拍摄",
+  "indexPlace": "巴布亚新几内亚 · 今巴布亚新几内亚西高地省哈根一带",
+  "place": "今巴布亚新几内亚西高地省哈根一带",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "颈饰",
+    "额带",
+    "贝饰",
+    "哈根"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅色贝壳；额带、胸前横条组件材质未详",
+  "short": "浅色长圆形贝片沿颈部排成单圈，颈圈内侧紧靠胸口另有斜置的多道横条，额前围宽带。",
+  "background": "澳大利亚博物馆《Australian Natural History》所刊迈克尔·莱希 1933 年照片第 4 图明确标为佩戴贵重贝饰的哈根男子。此图可辨三种叠戴构件，与同页所述从沿海通往瓦吉谷的贝材交换相参照。",
+  "caveat": "黑白底片无法确定额带及横条件的色相和纤维；颈圈每片贝的种属和固定方法也未能从照片确认。示范使用中性素上衣、另设成人模特，取照片局部能确认的排列关系。",
+  "sources": [
+    [
+      "澳大利亚博物馆《Australian Natural History》，第 240 页图 4（M. Leahy）",
+      "https://media.australian.museum/media/dd/Uploads/Documents/38357/ams370_vXXI_06_lowres.c241dfe.pdf#page=26"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "岛屿工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。下方左侧图 4 与复原对照，宽额带、颈缘单圈浅色贝片、多横条的小型胸饰排列方向相符；织纹与中性底衣为示范。",
+    "promptSummary": "准确示范宽额带、单圈排列的浅色长圆贝及斜置横条胸饰；素上衣是现代遮蔽层。"
+  }
+}

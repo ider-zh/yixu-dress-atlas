@@ -4107,3 +4107,40 @@ test("Samoa has independently reviewed records across documented ages and island
   assert.equal(new Set(items.map(item => item.samoaPeriod)).size, 6);
   assert(items.every(item => item.samoaPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Papua New Guinea exposes seven periods before catalogue records are available", () => {
+  const atlas = load("?view=time&country=巴布亚新几内亚",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "巴布亚新几内亚"))');
+  assert.equal(atlas.node("#heading").textContent, "巴布亚新几内亚服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 7);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#papua-new-guinea-region-filter").hidden, true);
+});
+
+test("Papua New Guinea deep links restore the record, regional and period filters", () => {
+  const query = new URLSearchParams({ view: "time", country: "巴布亚新几内亚",
+    pngRegion: "塞皮克河流域与马当北岸", period: "独立后的巴布亚新几内亚" });
+  const atlas = load("?" + query + "#pg-angoram-gingham-infant-2001");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#papua-new-guinea-region").value, "塞皮克河流域与马当北岸");
+  assert.equal(atlas.node("#period-jump").value, "独立后的巴布亚新几内亚");
+  atlas.evaluate('setCountry("萨摩亚")');
+  assert.equal(atlas.node("#papua-new-guinea-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("pngRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+});
+
+test("Papua New Guinea indexes reviewed entries by all periods, regions and documented ages", () => {
+  const atlas = load("?view=time&country=巴布亚新几内亚");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("pg-"));
+  for (const region of ["大陆中部高地", "塞皮克河流域与马当北岸", "巴布亚湾、中央省与西部低地",
+    "莫罗贝、奥罗与米尔恩湾", "俾斯麦群岛、马努斯与布干维尔"]) {
+    assert(items.some(item => item.pngRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(items.map(item => item.pngPeriod)).size, 7);
+  assert(items.every(item => item.pngPeriod && item.imageReview?.status === "verified"));
+});

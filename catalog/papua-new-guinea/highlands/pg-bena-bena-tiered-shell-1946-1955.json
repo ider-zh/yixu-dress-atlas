@@ -1,0 +1,48 @@
+{
+  "id": "pg-bena-bena-tiered-shell-1946-1955",
+  "title": "贝纳贝纳年轻女性的多层月牙形颈饰",
+  "country": "巴布亚新几内亚",
+  "region": "大洋洲",
+  "pngRegion": "大陆中部高地",
+  "pngPeriod": "战后联合行政与走向独立",
+  "date": 1950,
+  "yearRange": [
+    1946,
+    1955
+  ],
+  "when": "档案著录 1946–1955 年",
+  "indexPlace": "巴布亚新几内亚 · 今东高地省贝纳贝纳（Bena Bena）",
+  "place": "今东高地省贝纳贝纳（Bena Bena）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "贝饰",
+    "月牙形",
+    "胸饰叠戴",
+    "贝纳贝纳"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅色贝质片与椭圆串饰；其余材质未明",
+  "short": "胸前的三片浅色颈饰自上而下变宽，最低一片的内弧尤深，两侧另有垂直长串。",
+  "background": "Grimshaw 系列第 004 张著录为装扮起来的贝纳贝纳女孩。此处记录照片中由浅色弧形大件和细长串饰形成的层次，仅取可从照片核实的局部。",
+  "caveat": "照片未注明活动名、准确年龄及贝种；整条长串的长度不可见。为显示构件关系，另设成年模特，黑白参照中的浅色与深色仅作对照。",
+  "sources": [
+    [
+      "太平洋手稿局，AU PMB PHOTO 5-004",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/girl-dressed-up-bena-bena"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "岛屿工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。三片完整浅色弧片从上到下渐宽、两侧纵向珠链均可与原照片核对。证据裁片最上缘尚见局部浅饰，复原聚焦三片完整弧片。",
+    "promptSummary": "在成年模特素上衣外展示三层弧片与两道下垂浅贝串。"
+  }
+}

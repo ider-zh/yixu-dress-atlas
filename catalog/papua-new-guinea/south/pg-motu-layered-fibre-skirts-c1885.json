@@ -1,0 +1,44 @@
+{
+  "id": "pg-motu-layered-fibre-skirts-c1885",
+  "title": "约 1885 年莫图女性的西谷椰与水椰双层纤维裙",
+  "country": "巴布亚新几内亚",
+  "region": "大洋洲",
+  "pngRegion": "巴布亚湾、中央省与西部低地",
+  "pngPeriod": "英属新几内亚与德属新几内亚",
+  "date": 1885,
+  "when": "约 1885 年",
+  "indexPlace": "巴布亚新几内亚 · 莫尔兹比港一带",
+  "place": "莫尔兹比港一带",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片与实物研究",
+    "纤维裙",
+    "叠穿",
+    "莫图",
+    "莫尔兹比港"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片与实物研究",
+  "material": "西谷椰（sago palm）纤维外层与水椰（nypa）纤维内层",
+  "short": "照片中较深的短纤维裙覆在另一层较浅的裙上，浅色纤维自外裙下缘和侧面露出。",
+  "background": "约翰·威廉·林特为莫图女性拍摄的照片现藏剑桥考古与人类学博物馆。研究者厄娜·利列在图 1.7 将外层辨识为西谷椰纤维裙，内层辨识为水椰纤维裙，为沿岸不同植物材料同穿留下图证。",
+  "caveat": "历史照片所见深浅可以对照，具体染色、腰间系结及内层准确长度无法确定。示范图加入现代素上衣。",
+  "sources": [
+    [
+      "Erna Lilje，《Fibre skirts: continuity and change》，图 1.7，剑桥考古与人类学博物馆 P.12805.LDT",
+      "https://www.sidestone.com/openaccess/9789088906268.pdf#page=19"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "高地工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。深、较短的外纤维叠在浅色、较长的内纤维层，内层沿侧与下缘清楚露出，对照原照符合。长度、自然色系及现代内搭只示结构。",
+    "promptSummary": "另设成年模特，展示较短深外裙搭覆细浅色纤维底裙，素衣为现代示范层。"
+  }
+}

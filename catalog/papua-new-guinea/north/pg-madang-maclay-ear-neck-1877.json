@@ -1,0 +1,52 @@
+{
+  "id": "pg-madang-maclay-ear-neck-1877",
+  "title": "马当北岸邦古村画像中的椭圆耳坠与横坠颈饰",
+  "country": "巴布亚新几内亚",
+  "region": "大洋洲",
+  "pngRegion": "塞皮克河流域与马当北岸",
+  "pngPeriod": "早期聚落、岛际交流与殖民前社会",
+  "date": 1877,
+  "yearRange": [
+    1877,
+    1877
+  ],
+  "when": "1877 年（原稿题年）",
+  "indexPlace": "巴布亚新几内亚 · 今马当省星盘湾邦古村（Bongu）",
+  "place": "今马当省星盘湾邦古村（Bongu）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野素描",
+    "耳坠",
+    "颈饰",
+    "殖民前",
+    "邦古村"
+  ],
+  "evidence": true,
+  "evidenceType": "田野素描",
+  "material": "原稿无法确认，图中仅可辨系绳与两种悬件外形",
+  "short": "素描可见耳垂上的系环和小椭圆垂坠，以及胸前细绳上的短横向饰件。",
+  "background": "尼古拉·米克卢霍-马克莱在星盘湾进行田野考察。线上馆将画中人标为邦古村的萨乌尔，原稿署 1877 年。肖像同时记录了可从侧面辨认的耳饰和颈饰。",
+  "caveat": "素描不能证实材料、颜色和大小。示范图只呈现两处首饰及其悬挂方向，省略画像中的发际插物，另用现代素衣。",
+  "sources": [
+    [
+      "米克卢霍-马克莱线上馆，邦古村萨乌尔的素描",
+      "https://mikluho-maclay.online/en/n-n-miklouho-maclay-and-his-contribution-to-world-science/"
+    ],
+    [
+      "米克卢霍-马克莱基金会，《More Than a Drawing》原稿图组",
+      "https://mikluho-maclay.ru/en/more-than-a-drawing/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "高地工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。1877 素描的细耳环下小椭圆垂件及细绳中短横形饰均见于新模特；正反方向、色相及材质由黑白纸本无法确认，素衣为遮蔽层。",
+    "promptSummary": "另设成年模特，以现代素衣示范细环下的深色椭圆耳饰和细绳上的短横坠。"
+  }
+}
