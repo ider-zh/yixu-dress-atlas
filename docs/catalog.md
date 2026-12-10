@@ -27,6 +27,7 @@
 | `brazilPeriod`、`brazilRegion` | 巴西八期时间线及五大区地理索引。 |
 | `australiaPeriod`、`australiaRegion` | 澳大利亚八期时间线及州、领地和托雷斯海峡群岛地理索引。 |
 | `pakistanPeriod`、`pakistanRegion` | 巴基斯坦八期时间线与省、地区及首都区的地理索引。 |
+| `ukPeriod`、`ukRegion` | 英国九期时间线与四个具名地区的地理索引。 |
 | `angolaPeriod`、`angolaRegion` | 安哥拉八期服饰时间线与地域索引。各条注明地点性质、断代和跨境历史关系。 |
 | `botswanaPeriod`、`botswanaRegion` | 博茨瓦纳八期服饰时间线与地域索引。原始史料注明地点性质、具体年代和分期依据。 |
 | `namibiaPeriod`、`namibiaRegion` | 纳米比亚八期服饰时间线与地域索引。按现国界归档，具体地点、归属和断代依据见条目。 |
