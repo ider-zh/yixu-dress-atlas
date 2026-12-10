@@ -1,0 +1,43 @@
+{
+  "id": "au-waiben-child-vneck-1961",
+  "title": "星期四岛家庭合影里的儿童浅边 V 领上衣",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "托雷斯海峡群岛",
+  "australiaPeriod": "战后移民与社会改革",
+  "date": 1961,
+  "yearRange": [
+    1961,
+    1961
+  ],
+  "when": "1961 年（昆士兰大学提供照片的题注）",
+  "indexPlace": "澳大利亚 · 澳大利亚托雷斯海峡星期四岛（Waiben／Thursday Island，拍摄地点）",
+  "place": "澳大利亚托雷斯海峡星期四岛（Waiben／Thursday Island，拍摄地点）",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史家庭合影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史家庭合影",
+  "material": "浅色短袖衣身与双浅线 V 领，纤维未载",
+  "short": "合影中层最左侧孩子的素面衣身袖短，浅边在胸前形成双细线浅 V，腰下可见小褶。下摆被画面中的其他人物挡住。",
+  "background": "昆士兰大学提供的 1961 年星期四岛家庭照由澳大利亚广播公司刊载，记录家庭生活与儿童日常衣服。只取衣着可分辨的最左侧孩子；来源没有明确标注该位置人物的姓名或服装类型。",
+  "caveat": "黑白照片只能确定衣身深浅与浅色 V 边。画面裁切未显示全长，示意用浅调腰褶和同调下衣补足展示，不把它断定为裙装、校服或指定性别的服饰。",
+  "sources": [
+    [
+      "澳大利亚广播公司 · 1961 年星期四岛家族合照（昆士兰大学供图）",
+      "https://www.abc.net.au/news/2021-06-03/eddie-mabo-day-daughter-/100185998"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对 ABC 同幅 1961 年家族合影。中层左侧孩子短袖与浅色 V 边清楚，左侧腰下有褶感。生成图的双线细节和所延展裙状下部需保留推定说明。",
+    "promptSummary": "独立儿童模型展示中层最左衣身的双浅线 V 领、短袖和轻腰褶，采用不同姿势并标记未见的下装。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "au-sydney-changte-floral-cheongsam-1938",
+  "title": "1938 年悉尼抵港照中的大花纹长旗袍",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "新南威尔士州与东部沿海",
+  "australiaPeriod": "两次世界大战之间",
+  "date": 1938,
+  "yearRange": [
+    1938,
+    1938
+  ],
+  "when": "1938 年 3 月 8 日（档案题注）",
+  "indexPlace": "澳大利亚 · 新南威尔士州悉尼港，SS Changte 甲板（摄影地点）",
+  "place": "新南威尔士州悉尼港，SS Changte 甲板（摄影地点）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案群像摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "档案群像摄影",
+  "material": "带浅深对比大花纹的长衣料（从单色影像观察；纤维未定）",
+  "short": "合照最右的 Patty Wong Yee 身穿立领短肩袖长旗袍，浅灰地上可见密集深色大花簇，长裙接近脚踝。",
+  "background": "悉尼市《唐人街专题史》图 4.11 引用新南威尔士州立图书馆的照片，记录来自香港的六位乘客抵达悉尼。合照让不同旅客的浅色便装和花纹旗袍同时可见；本条仅用最右人物实例，服装制作地点未载。",
+  "caveat": "照片为黑白，色相、花纹的精确细节、面料纤维和侧缝结构不可确定。穿着示意保持原照的明暗关系和轮廓，模特、发型及姿势独立。",
+  "sources": [
+    [
+      "悉尼市《唐人街专题史》，图 4.11（PDF 第 49 页）",
+      "https://meetings.cityofsydney.nsw.gov.au/documents/s75523/Attachment%20E%20-%20Chinatown%20Thematic%20History.pdf#page=49"
+    ],
+    [
+      "《Locating Chinese Women》，图录说明及 Mitchell Library 藏号 ON 388/Box 043/Item 035",
+      "https://hkupress.hku.hk/image/catalog/pdf-preview/9789888528615.pdf#page=3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。最右人物的短肩袖、高领长身和明暗分明的多间距花簇可读，另立单人站姿和棚景；花色、侧开合及细节不由黑白档案断言。",
+    "promptSummary": "用新模特表现最右一件浅地深色大花纹的短肩袖、立领及踝长旗袍，保留单色对比。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "au-glenelg-dinsdale-black-draped-dress-1880s",
+  "title": "格莱内尔格藏黑色层叠裙",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "南澳大利亚州与南部内陆",
+  "australiaPeriod": "淘金、殖民扩张与自治",
+  "date": 1885,
+  "yearRange": [
+    1880,
+    1889
+  ],
+  "when": "1880 年代",
+  "indexPlace": "澳大利亚 · 南澳大利亚州 · 格莱内尔格（收藏地），巴黎制",
+  "place": "南澳大利亚州 · 格莱内尔格（收藏地），巴黎制",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有褶饰长裙"
+  ],
+  "evidence": true,
+  "evidenceType": "有褶饰长裙",
+  "material": "深色织物、同色纹样；纤维未核定",
+  "short": "高领、收腰的黑色长袖衣身配同色微光纹样。裙面在髋部折叠成层，向下延伸至足部。",
+  "background": "南澳历史信托以海伦娜·丁斯代尔（Helena 或 Ellena Dinsdale）名下存世实物为依据。丁斯代尔曾从事家务服务，1874 年抵达南澳。礼服在巴黎制成，经家人传承，后由格莱内尔格的 Bay Discovery Centre 收藏。",
+  "caveat": "馆藏所在地和持有人有记录，原穿着场合无确证。现存版型腰间有后改痕迹。复原依据展出实物外观，鞋履、发式和不可见衬里经推定。",
+  "sources": [
+    [
+      "南澳历史信托 · 海伦娜·丁斯代尔衣裙展出与修复",
+      "https://explore.history.sa.gov.au/2025/02/museums-and-collections-project-grant-highlight-helena-ellena-dinsdale-dress-conservation/"
+    ],
+    [
+      "南澳历史信托 · 同文的作者归档页面",
+      "https://explore.history.sa.gov.au/author/abeale/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。高领、黑色同色纹样、收腰长袖与髋部错落的宽褶在实物与模特中对应，内衬和日常穿用细节由说明保留。",
+    "promptSummary": "实物展出图的高领黑色长袖衣身、暗色提花效果和髋部层叠垂褶，全身站姿虚构模特。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "au-canberra-depot-worker-bib-1925",
+  "title": "堪培拉议会工地工人的背带工装与呢帽",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "首都领地",
+  "australiaPeriod": "两次世界大战之间",
+  "date": 1925,
+  "yearRange": [
+    1925,
+    1925
+  ],
+  "when": "1925 年（澳大利亚国家档案馆档号 A3560, 621）",
+  "indexPlace": "澳大利亚 · 澳大利亚首都领地堪培拉临时议会大楼施工场地（摄影地点）",
+  "place": "澳大利亚首都领地堪培拉临时议会大楼施工场地（摄影地点）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案现场摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "档案现场摄影",
+  "material": "工作背带裤、浅衬衫、马甲与带檐帽（影像）",
+  "short": "照片最靠近镜头、位于左侧的工人戴带檐软帽，浅衬衫袖子卷高，深马甲与宽胸兜的工作背带裤叠穿。",
+  "background": "威廉·詹姆斯·米尔登霍尔记录了堪培拉初建时的街景与建设。档案题为工人在议会工地下班时离开；馆方特别指出左前人物在背带裤内穿衬衫和马甲，同时带檐帽在队伍中常见。",
+  "caveat": "最近人物受焦点和黑白影像影响，帽和背带裤的实际颜色、材质、扣件、靴及本人所任工种无法仅凭该照确定。示意更换站姿与人物。",
+  "sources": [
+    [
+      "澳大利亚国家档案馆，A3560, 621、档号 3111468（原图与 1925 年题录）",
+      "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=3111468"
+    ],
+    [
+      "澳大利亚国家档案馆，议会工地工人档案说明",
+      "https://www.naa.gov.au/students-and-teachers/learning-resources/learning-resource-themes/government-and-democracy/parliament-and-elections/construction-workers-leaving-old-parliament-house"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。从档案左前方对读软檐帽、浅卷袖衫、深色叠穿马甲及前胸大面积兜片，衣色扣具与鞋靴细节作为展示推定。",
+    "promptSummary": "从档案左前工人提取卷袖浅衬衫、深马甲、宽胸兜背带裤和带檐帽，以另一位成人呈现。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "au-launceston-maireener-necklace-2001",
+  "title": "朗塞斯顿贝壳艺术家洛拉·格里诺的虹彩长项链",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "塔斯马尼亚州",
+  "australiaPeriod": "多元文化与当代澳大利亚",
+  "date": 2001,
+  "yearRange": [
+    2001,
+    2001
+  ],
+  "when": "2001 年（馆方制作年代）",
+  "indexPlace": "澳大利亚 · 塔斯马尼亚（Lutruwita）朗塞斯顿（制作地）",
+  "place": "塔斯马尼亚（Lutruwita）朗塞斯顿（制作地）",
+  "group": [
+    "女性",
+    "年长者",
+    "配饰示范"
+  ],
+  "era": "近现代",
+  "tags": [
+    "设计者具名的当代博物馆馆藏饰件"
+  ],
+  "evidence": true,
+  "evidenceType": "设计者具名的当代博物馆馆藏饰件",
+  "material": "maireener 虹彩海藻螺壳",
+  "short": "馆藏长项链记录为 206 厘米，许多细小尖锥贝壳密串，贝壳呈绿、粉与浅银相间的虹彩。",
+  "background": "南澳大利亚美术馆将这件作品归于 Trawlwoolway 艺术家洛拉·格里诺（Lola Greeno）。她在澳大利亚博物馆刊载的口述中介绍塔斯马尼亚原住民女性代际传授的贝串工艺，以及这类贝壳的海岸生态。本条根据艺术家具名作品公开登记的信息说明材质、尺度与色泽。",
+  "caveat": "馆藏照显示平放的原件。人体图只用素衣与虚构长者展示量感，颈上两重垂挂是现代穿着示意；它没有指定作品的历史穿用者或仪式。原图由馆方标注 Courtesy the artist，本站仅列出处。",
+  "sources": [
+    [
+      "南澳大利亚美术馆，洛拉·格里诺《Necklace》，20011A2A",
+      "https://www.agsa.sa.gov.au/collection-publications/collection/works/necklace/22995/"
+    ],
+    [
+      "澳大利亚博物馆，Aunty Lola Greeno 对塔斯马尼亚原住民贝串项链的说明",
+      "https://australian.museum/learn/first-nations/tasmanian-aboriginal-shell-necklaces/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。串珠细小而密、尖锥带虹彩的外观与实物图相符，示意的双重颈挂、底衫与虚构佩戴者无历史穿用主张。",
+    "promptSummary": "用虚构长者及当代素衣举例显示浅绿、粉色和银光的小尖锥螺壳形成长串时的量感。"
+  }
+}

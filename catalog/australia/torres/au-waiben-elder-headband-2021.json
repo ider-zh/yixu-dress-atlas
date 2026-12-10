@@ -1,0 +1,44 @@
+{
+  "id": "au-waiben-elder-headband-2021",
+  "title": "星期四岛长者的细纹头带与白蕾丝肩边",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "托雷斯海峡群岛",
+  "australiaPeriod": "多元文化与当代澳大利亚",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年（报道及照片发表）",
+  "indexPlace": "澳大利亚 · 澳大利亚托雷斯海峡星期四岛（Waiben／Thursday Island，报道所记居住地，照片具体拍摄点未载）",
+  "place": "澳大利亚托雷斯海峡星期四岛（Waiben／Thursday Island，报道所记居住地，照片具体拍摄点未载）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代新闻肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "当代新闻肖像",
+  "material": "细纹织物头带、红褐印花面料、白色镂空肩边与花饰",
+  "short": "照片里窄头带有暗红和浅色小点，头侧插浅粉白花；上衣肩部可见红褐底黄线纹以及白色镂空花边。",
+  "background": "澳大利亚广播公司的报道刊有 Betty Mabo 的肖像，记述她在梅尔岛长大、后居星期四岛的经历。图中只取头带和肩部花边、色块的组合，作为一位海峡长者的当代个人衣饰实例。",
+  "caveat": "报道没有说明花材真假、肩边纤维、完整衣服剪裁或此装束是否有特定礼仪用途。独立示意更换人物、发型及姿势，以便专注衣饰，而不复制原照片。",
+  "sources": [
+    [
+      "澳大利亚广播公司 · Betty Mabo 的 2021 年报道，Marian Faa 摄影",
+      "https://www.abc.net.au/news/2021-06-03/eddie-mabo-day-daughter-/100185998"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对 ABC 同幅人物照。暖红头带与细浅点、向侧插的白粉花及亮线纹上叠白肩花边相互对应。上衣未入镜的胸前配色及完整肩花边是复原延展。",
+    "promptSummary": "另用虚构长者形象，重现暗红细纹窄头带、淡花、红褐浅黄肩纹与白镂空肩边。"
+  }
+}

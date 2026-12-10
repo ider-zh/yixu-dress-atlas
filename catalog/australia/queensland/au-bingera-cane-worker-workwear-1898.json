@@ -1,0 +1,49 @@
+{
+  "id": "au-bingera-cane-worker-workwear-1898",
+  "title": "宾杰拉甘蔗地旧照里的宽檐帽与短袖工装",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "昆士兰州与东北部",
+  "australiaPeriod": "淘金、殖民扩张与自治",
+  "date": 1898,
+  "yearRange": [
+    1897,
+    1899
+  ],
+  "when": "约 1898 年（馆藏照片断代）",
+  "indexPlace": "澳大利亚 · 今澳大利亚昆士兰州邦达伯格附近宾杰拉甘蔗地（拍摄地点）",
+  "place": "今澳大利亚昆士兰州邦达伯格附近宾杰拉甘蔗地（拍摄地点）",
+  "group": [
+    "男性",
+    "成人",
+    "工装"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "浅色宽檐软帽、宽身衫、直筒工裤（纤维未鉴定）",
+  "short": "独照中穿衣者戴浅色下弯檐软帽。浅衫袖卷至肘下，短领口和肩褶可辨，衫摆覆盖工裤腰部。裤腿宽松，表面可见劳作穿磨后的深浅变化。",
+  "background": "澳大利亚国家博物馆以昆士兰州立图书馆约翰·奥克斯利馆的这张照片记录南海岛民劳动史。19 世纪后半叶，甘蔗业曾招募来自太平洋岛国的劳工，招募中存在欺骗与强迫。馆藏把照片地点定在宾杰拉，未公布穿衣者姓名或个人招募经历。",
+  "caveat": "黑白照只能确认相对明暗、轮廓和可见袖段。具体纤维、原色和不清楚的鞋结构未定。示意使用无关模特，另作站姿，不复演劳动场景。",
+  "sources": [
+    [
+      "昆士兰州立图书馆 · 宾杰拉南海岛民劳工，IE228994、底片 2252",
+      "https://collections.slq.qld.gov.au/viewer/IE228994"
+    ],
+    [
+      "澳大利亚国家博物馆 · First indentured Islander labourers，附同一原始照片",
+      "https://digital-classroom.nma.gov.au/defining-moments/first-indentured-islander-labourers"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对 NMA 底片 2252 同照。相对明暗、柔软下弯檐、卷袖及直筒浅裤与生成图对应。衫前片开接线和门襟在旧照不清晰，按示意处理。",
+    "promptSummary": "独立成年模特展示下弯宽檐帽、浅色肘袖衫、放松裤腿和耐穿的暗色鞋，按明暗示意，不复原原相貌。"
+  }
+}

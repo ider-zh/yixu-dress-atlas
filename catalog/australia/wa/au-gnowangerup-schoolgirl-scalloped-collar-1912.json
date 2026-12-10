@@ -1,0 +1,49 @@
+{
+  "id": "au-gnowangerup-schoolgirl-scalloped-collar-1912",
+  "title": "诺旺厄勒普学童的大白花边领深裙",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "西澳大利亚州与西部沿海",
+  "australiaPeriod": "联邦成立与第一次世界大战",
+  "date": 1912,
+  "yearRange": [
+    1912,
+    1912
+  ],
+  "when": "1912 年 10 月 11 日",
+  "indexPlace": "澳大利亚 · 西澳大利亚州大南部地区 · 诺旺厄勒普（Gnowangerup）",
+  "place": "西澳大利亚州大南部地区 · 诺旺厄勒普（Gnowangerup）",
+  "group": [
+    "女性",
+    "儿童",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "学校合照中的儿童服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "学校合照中的儿童服饰",
+  "material": "深色裙布、浅色花边（照片所见）；纤维未定",
+  "short": "合影前排左数第二名女童穿深色长袖裙，宽大的浅色领片覆在肩胸，边缘有明显的圆弧花边。",
+  "background": "诺旺厄勒普地方史网站刊载州立学校的 1912 年合影，照片前景题板记明 10 月 11 日。郡政府将这所位于镇北的学校创办日期记为 1908 年。这套衣服体现一位学童拍照时的衣着，合照中可见多种不同装束。",
+  "caveat": "地方史网站提供的是彩色化照片，原服装色值及面料未核定。原照人物坐着，复原采用虚构模特站姿，裙长、袜鞋造型和部分领片闭合细节按可见轮廓推定。",
+  "sources": [
+    [
+      "Gnowangerup History · 州立学校 1912 年合照",
+      "https://www.gnowangeruphistory.com/schools%203.html"
+    ],
+    [
+      "Gnowangerup 郡政府 · 地方历史和 1908 年学校建置",
+      "https://www.gnowangerup.wa.gov.au/documents/113/2022-2023#page=8"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照原照前排左二女童的阔浅色圆弧花边领和深色长袖裙，复原以新站姿展示；裙下部、鞋袜和实色属推定。",
+    "promptSummary": "按 1912 年带日期的学校历史照片前排左二，深色长袖童裙配宽浅花边领，虚构站姿模特，裙长和鞋袜推定。"
+  }
+}

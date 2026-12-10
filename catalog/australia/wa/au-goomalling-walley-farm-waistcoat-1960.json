@@ -1,0 +1,52 @@
+{
+  "id": "au-goomalling-walley-farm-waistcoat-1960",
+  "title": "古马林农场长者的背心和长裤",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "西澳大利亚州与西部沿海",
+  "australiaPeriod": "战后移民与社会改革",
+  "date": 1960,
+  "yearRange": [
+    1958,
+    1962
+  ],
+  "when": "约 1960 年",
+  "indexPlace": "澳大利亚 · 西澳大利亚州 · 古马林（Goomalling）附近",
+  "place": "西澳大利亚州 · 古马林（Goomalling）附近",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "乡间日常服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "乡间日常服饰",
+  "material": "黑白原照；面料成分未记录",
+  "short": "浅色短袖翻领衬衫外穿深色 V 领背心，配较宽松的直筒长裤。",
+  "background": "巴拉东努恩加尔（Ballardong Noongar）摄影师梅维斯·菲利普斯（Mavis Phillips，娘家姓 Walley）约 1960 年拍下马丁与朱莉娅·沃利在古马林附近农场的日常场景。图中穿搭据坐在画面左侧的马丁。",
+  "caveat": "本图使用虚构模特示意农场老照片中的服饰。黑白原件可辨衬衫、背心和长裤的明暗及轮廓，复原的颜色、材质纹理、鞋履细节与衣裤未显露的部分属推定。原照链接含已故原住民姓名与影像。",
+  "sources": [
+    [
+      "西澳州立图书馆 · 梅维斯·菲利普斯照片集（马丁与朱莉娅·沃利的农场照片）",
+      "https://slwa.wa.gov.au/stories/aboriginal-stories/mavis-phillips-nee-walley-collection"
+    ],
+    [
+      "西澳州立图书馆 · 摄影馆藏（约 1960 年）",
+      "https://slwa.wa.gov.au/collections/collections/photographs"
+    ],
+    [
+      "Australian Women's Register · 梅维斯·沃利",
+      "https://www.womenaustralia.info/entries/walley-mavis/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对原照左侧坐者的浅色翻领短袖、低 V 深背心和宽裤筒；另设站姿长者，维持黑白明暗关系。",
+    "promptSummary": "黑白农场照片可见的浅色短袖衬衫、低 V 深色无袖背心和宽松中灰长裤，虚构长者，颜色和纹理推定。"
+  }
+}
