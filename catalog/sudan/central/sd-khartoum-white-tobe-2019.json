@@ -1,0 +1,52 @@
+{
+  "id": "sd-khartoum-white-tobe-2019",
+  "title": "喀土穆照片中的白色托布与金色圆耳饰",
+  "country": "苏丹",
+  "region": "非洲",
+  "sudanRegion": "中部尼罗河与杰济拉",
+  "sudanPeriod": "2011 年以来的苏丹",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年 4 月 8 日（穿用及摄影）",
+  "indexPlace": "苏丹 · 喀土穆（拍摄及穿用地）",
+  "place": "喀土穆（拍摄及穿用地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "托布",
+    "腰肩披裹",
+    "耳饰",
+    "公共场合"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "浅白织物与金色耳饰，纤维及金属成分未检测",
+  "short": "白色托布由肩部绕身，外层长端从背肩垂到近踝处，前侧与腰部交叠。前臂露出深色长袖，耳侧为醒目的金色圆饰。",
+  "background": "拉娜·哈龙拍下当时 22 岁的学生阿拉·萨拉赫在喀土穆参与公开集会时的着装。相关报道记录了白色托布和圆形耳饰在画面中的作用。",
+  "caveat": "现场影像无法辨认具体布长、织物纤维及耳饰材质。复原以独立模特在中性场景演示搭配，披裹细折和鞋履为示意。",
+  "sources": [
+    [
+      "利兹大学 · 论文图 1，拉娜·哈龙 2019 年照片",
+      "https://ahc.leeds.ac.uk/download/downloads/id/783/the_emblem_of_the_sudanese_revolution_-_laura_malaussene.pdf#page=5"
+    ],
+    [
+      "国际女性媒体基金会 · 2019 年 4 月 8 日穿着记录",
+      "https://www.iwmf.org/reporting/mothers-of-the-revolution/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "东部与西部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。确核原照白布绕身与垂肩的整体层次、深色内袖与圆片耳环。重构人物面貌与远近姿势独立，后侧绕布、鞋与细节为示意。",
+    "promptSummary": "依据现场影像的纯白托布腰肩层次、深色内袖及圆耳饰，换用新场景、姿态和人物。"
+  }
+}

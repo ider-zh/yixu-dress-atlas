@@ -1,0 +1,49 @@
+{
+  "id": "sd-kuma-garadayat-toddler-knit-cap-2012",
+  "title": "北达尔富尔 20 月龄幼儿的红缘针织帽与绿短衫",
+  "country": "苏丹",
+  "region": "非洲",
+  "sudanRegion": "西部达尔富尔与科尔多凡",
+  "sudanPeriod": "2011 年以来的苏丹",
+  "date": 2012,
+  "yearRange": [
+    2012,
+    2012
+  ],
+  "when": "2012 年 8 月 1 日（摄影档案）",
+  "indexPlace": "苏丹 · 苏丹北达尔富尔州库马·加拉达亚特（Kuma Garadayat，新校舍内的拍摄地）",
+  "place": "苏丹北达尔富尔州库马·加拉达亚特（Kuma Garadayat，新校舍内的拍摄地）",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "幼儿服饰",
+    "针织帽",
+    "短袖上衣",
+    "串珠项饰"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "相片可辨淡黄与红蓝色针织帽、绿色布料、分色小珠；纤维与珠材不详",
+  "short": "画面左侧幼儿戴浅黄针织帽，帽沿有红色嵌边，顶部有蓝边与一对小布饰；青绿色短袖上衣领口露浅色衣层，颈前有细珠串。",
+  "background": "阿尔韦特·冈萨雷斯·法兰在库马·加拉达亚特新校舍拍下莱拉·奥马尔·穆罕默德（Leila Omar Mohamed）与怀中 20 月龄幼儿的合影。此条仅索引该幼儿的衣着。",
+  "caveat": "目录未写幼儿姓名或性别。照片中衣摆和下装均被遮挡，复原配穿浅色长裤仅为完整着衣示范；帽的精确针法、珠材与纤维无从确定。",
+  "sources": [
+    [
+      "非盟—联合国达尔富尔联合行动 · Albert Gonzalez Farran，《Darfur in Transition》，书页 72、73",
+      "https://unamid.unmissions.org/sites/default/files/darfurintransition_1page.pdf#page=74"
+    ]
+  ],
+  "reference": "images/sd-kuma-garadayat-toddler-knit-cap-2012-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。参照原照看到红缘和多色横纹针织帽、绿色短衫及小珠串；下装、坐姿、远侧扶持手与整体场景为重构。",
+    "promptSummary": "以独立幼儿模特表现证据所见红缘针织帽、青绿短袖上衣与细串珠，浅色下装仅作示范。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Albert Gonzalez Farran / UNAMID，《Darfur in Transition》书页 72。刊物许可注明出处后转载。仅截取该校舍照片，并缩放转码。"
+}

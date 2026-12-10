@@ -1,0 +1,52 @@
+{
+  "id": "sd-sai-triangular-wool-wrap",
+  "title": "赛岛 CH 01 墓原位记录的三角羊毛围布",
+  "country": "苏丹",
+  "region": "非洲",
+  "sudanRegion": "北部尼罗河谷与沙漠",
+  "sudanPeriod": "中世纪努比亚诸王国",
+  "date": 765,
+  "yearRange": [
+    649,
+    879
+  ],
+  "when": "公元 649–879 年（织物碳十四校准区间，95.4%）",
+  "indexPlace": "苏丹 · 苏丹北部，赛岛 8-B-5.A 墓区 CH 01（出土地）",
+  "place": "苏丹北部，赛岛 8-B-5.A 墓区 CH 01（出土地）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "古代",
+  "tags": [
+    "出土衣物",
+    "腰间围布",
+    "三角平纹",
+    "修补",
+    "努比亚"
+  ],
+  "evidence": true,
+  "evidenceType": "出土衣物",
+  "material": "主体为粗平纹动物毛织物，研究认为很可能是单峰骆驼毛；可见异色毛织补片",
+  "short": "围布沿织造方向渐窄，完整宽约 104 厘米。两宽端绕腰在脐前收结，长尖端从两腿之间绕至前腰并掖入腰结，余端前垂。实物有多处缝补。",
+  "background": "赛岛考古队在成人男性墓中记录了围布原位。研究者根据实物折痕、两端残片和原位记录复原了穿法，也从磨损与补片看出此物经过使用与维修。",
+  "caveat": "应采用正文公布的公元纪年，论文网页摘要误写为公元前。原尖端已缺，完整下垂长度、原色和补片早期形态未知。图用现代长裤和上衣演示穿法，并不推定中世纪搭配。",
+  "sources": [
+    [
+      "Yvanez、Murillo、Francigny 与 de Voogt，《Archaeological Textiles Review》62，图 3–6、正文原位与实物研究",
+      "https://tidsskrift.dk/atr/article/download/166820/207877/371834?download=1#page=3"
+    ],
+    [
+      "哥本哈根大学研究档案，公元 7–9 世纪织物研究",
+      "https://researchprofiles.ku.dk/en/publications/cultural-interconnections-of-textile-craft-and-burial-practices-i/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "东部与西部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照萨伊岛围布残件与分析图，宽边在腰间叠裹并于前方成结，前垂边渐窄；尖端原已残缺，垂长、褶量、颜色与现代上衣长裤是解释性演示。",
+    "promptSummary": "以现代素色长衣裤为示范底衣，表现粗毛三角围布的两宽角前结、收束后的前垂织物与厚度。"
+  }
+}

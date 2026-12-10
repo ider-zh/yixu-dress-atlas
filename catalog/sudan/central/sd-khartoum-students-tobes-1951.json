@@ -1,0 +1,48 @@
+{
+  "id": "sd-khartoum-students-tobes-1951",
+  "title": "喀土穆学生合影里的白托布与双排扣外套",
+  "country": "苏丹",
+  "region": "非洲",
+  "sudanRegion": "中部尼罗河与杰济拉",
+  "sudanPeriod": "英埃共管与独立运动",
+  "date": 1951,
+  "yearRange": [
+    1951,
+    1951
+  ],
+  "when": "1951 年（档案照片说明）",
+  "indexPlace": "苏丹 · 喀土穆（大学校园拍摄）",
+  "place": "喀土穆（大学校园拍摄）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "托布",
+    "双排扣外套",
+    "学生装",
+    "校园"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白照片中的深浅织物，具体纤维与配色未详",
+  "short": "原照右侧女性的浅色长披跨过头顶，在肩胸和腰间形成连续大褶。左侧女性穿有翻领、两列深纽扣的膝长外套，露出深色内裙。",
+  "background": "达勒姆大学苏丹档案馆照片经《达班加》发表，图注记录喀土穆大学三名女学生，其中两人穿白托布。这张合影保存了同一校园场景中的多种着装。",
+  "caveat": "图录仅复原原照最左与最右两人的外衣。穿者确切年龄、外套真实颜色及布料成分未详。",
+  "sources": [
+    [
+      "达班加 · 达勒姆大学图书馆 1951 年照片及图注",
+      "https://www.dabangasudan.org/en/all-news/article/celebrating-womens-history-in-sudan"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "东部与西部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照档案左侧外衣肩袖、翻领及对扣形制，右侧浅托布在头肩与身侧的罩叠轮廓相符。模特、站位和背景均独立，色相和衣下层次为示意。",
+    "promptSummary": "重现右侧白托布的过头、胸腰绕披，以及左侧膝长双排扣外套的衣襟和轮廓。"
+  }
+}

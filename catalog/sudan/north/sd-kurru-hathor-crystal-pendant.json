@@ -1,0 +1,55 @@
+{
+  "id": "sd-kurru-hathor-crystal-pendant",
+  "title": "库鲁第 55 号王后墓的哈索尔水晶坠",
+  "country": "苏丹",
+  "region": "非洲",
+  "sudanRegion": "北部尼罗河谷与沙漠",
+  "sudanPeriod": "库施王国与纳帕塔、麦罗埃",
+  "date": -728,
+  "yearRange": [
+    -743,
+    -712
+  ],
+  "when": "约公元前 743–712 年（纳帕塔时期，按波士顿馆方皮耶在位断代）",
+  "indexPlace": "苏丹 · 苏丹北部，库鲁王室墓地 Ku.55（出土地）",
+  "place": "苏丹北部，库鲁王室墓地 Ku.55（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "era": "古代",
+  "tags": [
+    "馆藏首饰",
+    "项坠",
+    "黄金",
+    "水晶",
+    "纳帕塔时期"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏首饰",
+  "material": "金与石英水晶",
+  "short": "直径约 3.3 厘米的扁圆透明水晶由上下黄金构件固定。上端是头戴牛角和日轮的哈索尔，额饰下的细金线纹延伸至水晶肩部。馆藏编号 21.321。",
+  "background": "哈佛大学与波士顿美术博物馆的联合考察在库鲁 Ku.55 出土了这枚坠饰。馆方与纽约大学展览将此墓归于皮耶的一位王后，个人姓名未明。波士顿馆认为这类坠饰悬于颈前。",
+  "caveat": "出土记录不等于该墓主的实际搭配，也不能确定原吊绳材料、长度或衣服。图以现代素衣和细绳演示佩戴。纽约大学展单使用略有差异的公元前 750–720 年区间。",
+  "sources": [
+    [
+      "波士顿美术博物馆 21.321，哈索尔水晶坠",
+      "https://collections.mfa.org/objects/143587/hathorheaded-crystal-pendant"
+    ],
+    [
+      "波士顿美术博物馆数字档案，藏品照片与佩戴解说",
+      "https://artsandculture.google.com/asset/hathor-headed-crystal-pendant-unknown/1AGkjTUKtAnToQ?hl=en"
+    ],
+    [
+      "纽约大学古代世界研究所展览重点藏品",
+      "https://isaw.nyu.edu/exhibitions/nubia/highlights.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "东部与西部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照藏品扁圆透明晶体、底部金托与上端戴角及日轮的金色哈索尔像，形制可辨。吊绳、实际悬挂高度和素衣仅为演示。",
+    "promptSummary": "按藏品尺寸重现透明扁圆水晶、薄金底座和牛角日轮哈索尔金饰，在现代素衣上演示颈前悬挂。"
+  }
+}

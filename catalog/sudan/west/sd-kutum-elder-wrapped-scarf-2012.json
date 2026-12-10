@@ -1,0 +1,48 @@
+{
+  "id": "sd-kutum-elder-wrapped-scarf-2012",
+  "title": "北达尔富尔库图姆长者的细线浅头巾与条纹衣片",
+  "country": "苏丹",
+  "region": "非洲",
+  "sudanRegion": "西部达尔富尔与科尔多凡",
+  "sudanPeriod": "2011 年以来的苏丹",
+  "date": 2012,
+  "yearRange": [
+    2012,
+    2012
+  ],
+  "when": "2012 年 8 月 9 日（摄影档案）",
+  "indexPlace": "苏丹 · 苏丹北达尔富尔州库图姆（Kutum，拍摄地）",
+  "place": "苏丹北达尔富尔州库图姆（Kutum，拍摄地）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "头巾",
+    "斜叠",
+    "条纹衣片",
+    "长者服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "黑白影像可辨浅色软质织物及近黑底细纹；纤维待考",
+  "short": "阿莎·奥马尔的浅色布巾从头顶围向颈肩，在颏下和前胸宽幅交叠。薄布有稀疏细暗线；布巾下可见深色衣身和细条纹三角衣片。",
+  "background": "非盟—联合国达尔富尔联合行动的摄影集以库图姆就医场所照片记录长者阿莎·奥马尔（Asha Omar）的生活。原图并非服装图册，本条只根据相片前景清楚可见的颈肩层次记录衣着。",
+  "caveat": "馆方只说明她是长者，确切年龄不详。布料原色、款式全长、固定方式与未入镜部分无法确证。复原模特身份与姿态独立，素色袖身是近似方案。",
+  "sources": [
+    [
+      "非盟—联合国达尔富尔联合行动 · Albert Gonzalez Farran，《Darfur in Transition》，书页 20、21",
+      "https://unamid.unmissions.org/sites/default/files/darfurintransition_1page.pdf#page=22"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。比对原像的浅头巾交叠、极细深线与深衣前胸浅条纹区域；新人物表情、姿态和场景独立，黑白底片不决定现代示意图颜色。",
+    "promptSummary": "以另一位年长模特在不同场景展示颏下交叠的大幅浅巾、少量细暗线和下层的条纹衣片。"
+  }
+}
