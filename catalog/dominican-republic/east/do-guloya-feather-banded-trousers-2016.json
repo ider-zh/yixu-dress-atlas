@@ -1,0 +1,59 @@
+{
+  "id": "do-guloya-feather-banded-trousers-2016",
+  "title": "古洛亚舞剧的高羽帽、蓝头披和彩穗裤",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "东部与萨马纳半岛",
+  "dominicanPeriod": "1965 年后的多米尼加",
+  "date": 2016,
+  "yearRange": [
+    2016,
+    2016
+  ],
+  "when": "2016 年 3 月 4 日",
+  "indexPlace": "多米尼加 · 圣佩德罗－德马科里斯（表演传统归属）；原图背景指向巴瓦罗海滩度假区",
+  "place": "圣佩德罗－德马科里斯（表演传统归属）；原图背景指向巴瓦罗海滩度假区",
+  "group": [
+    "男性",
+    "成人",
+    "表演服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "古洛亚",
+    "科科洛舞剧",
+    "羽饰",
+    "彩穗"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "羽毛、彩色织物、条带和饰片；具体纤维未详",
+  "short": "前景表演者戴高挺的羽簇头饰，帽身有青绿缘饰；钴蓝头披垂过胸前。肩腰垂多色带，红色及膝裤下接多层彩色短穗与浅鞋。",
+  "background": "MarieDiaz 将主角标为圣佩德罗－德马科里斯的古洛亚（Guloya）。联合国教科文组织登记的科科洛舞剧，传承自移居多米尼加的英属加勒比社群后代。原图背景可见巴瓦罗海滩度假区的字牌。",
+  "caveat": "服饰据这一位表演者辨识，不概括所有古洛亚团体。照片未确定羽毛来源、面层材料、穿着者身份与详细地址。衣片背面、单条彩带与鞋底细节为示意。",
+  "sources": [
+    [
+      "MarieDiaz · Guloya de San Pedro de Macoris（2016 年服饰原照）",
+      "https://commons.wikimedia.org/wiki/File:Guloya_de_San_Pedro_de_Macoris.jpg"
+    ],
+    [
+      "联合国教科文组织 · 科科洛舞剧传统",
+      "https://ich.unesco.org/en/RL/cocolo-dance-drama-tradition-00104"
+    ],
+    [
+      "原照许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/do-guloya-feather-banded-trousers-2016-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "前殖民与殖民工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。据前景单人核对高羽簇、青绿帽檐/缘条、钴蓝垂布、肩腰多色彩带、红裤和叠层彩穗，另取正常站姿；手套、道具与背身没有作为可见服装复原重点。",
+    "promptSummary": "按独立姿态复现高羽簇、青绿帽缘、钴蓝头披、红及膝裤及多色腿部彩穗；无手持道具。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "MarieDiaz，Guloya de San Pedro de Macoris，维基共享资源。CC BY-SA 4.0 原照，等比缩放并转为 WebP。"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "do-el-flaco-shell-tinkler-band",
+  "title": "埃尔弗拉科穿孔小螺壳响饰",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "锡瓦奥与北部海岸",
+  "dominicanPeriod": "前殖民时期与泰诺文化",
+  "date": 1350,
+  "yearRange": [
+    1201,
+    1500
+  ],
+  "when": "约13–15世纪（遗址主要活动期）",
+  "indexPlace": "多米尼加 · 西北部巴尔韦德省，洛马德瓜亚卡内斯埃尔弗拉科遗址",
+  "place": "西北部巴尔韦德省，洛马德瓜亚卡内斯埃尔弗拉科遗址",
+  "group": [
+    "佩戴者未详"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古器物与图版",
+    "贝饰",
+    "踝饰",
+    "埃尔弗拉科"
+  ],
+  "evidence": true,
+  "evidenceType": "考古器物与图版",
+  "material": "海生腹足类螺壳",
+  "short": "图7g、h所示的响饰以小螺壳制成，去掉螺尖并在壳体侧面穿孔；部分刻有细纹。穿着示意以小螺壳悬挂在软带上，行走时相互接触。",
+  "background": "比较五处遗址的研究发现埃尔弗拉科出土小螺壳响饰，也有在地少量生产的证据。研究者参照相关材料，认为足量的小壳饰曾可能组成舞者的臂带或踝带，行动时发响。",
+  "caveat": "原丝绳、组件数量和原穿着位置未保存；图7所示为研究中的响饰类型，图注未把字母对应到个体遗址编号。踝带形制、绑扎、配衣和人物是功能示意。",
+  "sources": [
+    [
+      "Guzzo Falci 等，《Latin American Antiquity》表1、表2、图7g–h及第194、196页",
+      "https://www.cambridge.org/core/journals/latin-american-antiquity/article/biographies-of-bodily-ornaments-from-indigenous-settlements-of-the-dominican-republic-ad-8001600/175BA24AF64096DD33FB3BDCA99429CE"
+    ],
+    [
+      "代尔夫特理工大学图书馆 · 图7原图",
+      "https://pure.tudelft.nl/ws/files/72074253/biographies_of_bodily_ornaments_from_indigenous_settlements_of_the_dominican_republic_ad_8001600.pdf#page=13"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照论文图7的打孔海螺短锥形、上孔和浅色表面。与头脸同框的新构图把数只小件穿于脚踝，串法、数量和佩戴部位属示意。",
+    "promptSummary": "保持浅色小螺、锥身、开孔和小型尺度，另作系绳踝带的推定穿法。"
+  }
+}

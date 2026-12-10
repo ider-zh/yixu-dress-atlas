@@ -1,0 +1,53 @@
+{
+  "id": "do-santana-presidential-sash-1853",
+  "title": "多米尼加首任总统肖像中的斜绶带与穗肩章",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "地点未详或跨岛关联",
+  "dominicanPeriod": "共和国初建、再兼并与复国战争",
+  "date": 1853,
+  "yearRange": [
+    1853,
+    1853
+  ],
+  "when": "1853 年 2 月（照片扫描著录）",
+  "indexPlace": "多米尼加 · 多米尼加共和国早期总统肖像，具体拍摄地未详",
+  "place": "多米尼加共和国早期总统肖像，具体拍摄地未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "礼服",
+    "绶带",
+    "肩章"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "照片所见织物与绳状饰穗，原材料未详",
+  "short": "肖像中，浅深相间的宽斜带从穿着者右肩垂向左侧，深色立领外衣的两肩各有密排穗饰。",
+  "background": "佩德罗·桑塔纳曾任多米尼加共和国首任总统。多米尼加国家总档案馆保存其礼服肖像图像；本条按共享资源所载总统绶带照片的可见范围记录。",
+  "caveat": "历史照片为单色且局部有网纹，无法据此确认绶带颜色、细小徽记或下装。复原展示上身，只取衣领、绶带和肩章关系。",
+  "sources": [
+    [
+      "维基共享资源 · 1853 年 2 月佩德罗·桑塔纳肖像",
+      "https://commons.wikimedia.org/wiki/File:Presidente_Pedro_Santana.jpg"
+    ],
+    [
+      "多米尼加国家总档案馆 · 桑塔纳军装肖像目录",
+      "https://colecciones.agn.gob.do/opac/ficha.php?codopac=OP003&idpag=0246285047&informatico=00090743PI&presenta=bidig"
+    ]
+  ],
+  "reference": "images/do-santana-presidential-sash-1853-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "do_modern",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。核对 1853 年肖像中右肩至左侧的宽斜带、深立领制服与成排线穗肩饰。新图采用独立坐姿与侧向目光；带色、纽扣、胸前小别片与下缘按示意。",
+    "promptSummary": "独立人物示意高领暗外衣、宽斜绶带及两肩立体绳穗。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "十九世纪桑塔纳肖像。维基共享资源图档标注 CC0；等比缩放与 WebP 转码。"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "do-cabral-child-cachua-floral-cape-2019",
+  "title": "卡夫拉尔儿童卡丘阿花布连帽披衣",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "南部与西南边境",
+  "dominicanPeriod": "1965 年后的多米尼加",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年 4 月 22 日",
+  "indexPlace": "多米尼加 · 巴拉奥纳省卡夫拉尔（Cabral）镇公墓，狂欢节拍摄",
+  "place": "巴拉奥纳省卡夫拉尔（Cabral）镇公墓，狂欢节拍摄",
+  "group": [
+    "儿童",
+    "节庆服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "卡丘阿",
+    "狂欢节",
+    "披衣",
+    "童装"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "印花织物与亮黄色织物，纤维未详",
+  "short": "照片中间的孩子穿黑底红、蓝绿、黄小花的连帽衣裤。胸前至腰间排列黄尖穗，袖下连着以花布包边的黄色宽翼布，脚配帆布鞋。两侧成人另戴面具。",
+  "background": "Eddyvittini 于 2019 年拍下卡夫拉尔狂欢节中一名儿童和两位家长。卡丘阿（Cachúa）服饰在这一家族合影中保留了成人与儿童共享的配色和轮廓，儿童露面展示连帽结构。",
+  "caveat": "复原按照片中央儿童的造型绘制，确定的是当次出场配色。面料材质、内部固定方式与裤衣是否分件尚不明，示意不加入原照的成人面具或道具。",
+  "sources": [
+    [
+      "Eddyvittini · The Cachuas（2019 年卡夫拉尔原照）",
+      "https://commons.wikimedia.org/wiki/File:The_Cachuas.jpg"
+    ],
+    [
+      "原照许可 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/do-cabral-child-cachua-floral-cape-2019-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "前殖民与殖民工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。据实照中央儿童的黑底彩花、花布罩帽、胸腰黄尖穗、腋下黄翼及浅边帆布鞋核对；不使用两侧成人面具，服饰对照清楚，人物及单侧张臂姿势另作。",
+    "promptSummary": "独立儿童造型展示黑底彩花连帽衣裤、黄色尖穗带与花布包边大披翼，不复刻人物及背景。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Eddyvittini，The Cachuas，维基共享资源。CC BY-SA 4.0 原照，等比缩放并转为 WebP。"
+}

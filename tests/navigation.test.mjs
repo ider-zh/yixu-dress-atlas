@@ -3881,3 +3881,40 @@ test("United Kingdom catalog has reviewed additions across age groups and the fo
   assert.equal(new Set(all.map(item => item.ukPeriod)).size, 9);
   assert(added.every(item => item.ukPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Dominican Republic shows eight historical periods even when the catalogue is empty", () => {
+  const atlas = load("?view=time&country=多米尼加",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "多米尼加"))');
+  assert.equal(atlas.node("#heading").textContent, "多米尼加服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#dominican-republic-region-filter").hidden, true);
+});
+
+test("Dominican Republic opens the original Taíno necklace from a period and geography deep link", () => {
+  const query = new URLSearchParams({ view: "time", country: "多米尼加",
+    dominicanRegion: "地点未详或跨岛关联", period: "前殖民时期与泰诺文化" });
+  const atlas = load("?" + query + "#pre-america-3");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#dominican-republic-region").value, "地点未详或跨岛关联");
+  assert.equal(atlas.node("#period-jump").value, "前殖民时期与泰诺文化");
+  assert(atlas.evaluate('getItems().some(item => item.id === "pre-america-3" && item.imageReview.status === "verified")'));
+  atlas.evaluate('setCountry("英国")');
+  assert.equal(atlas.node("#dominican-republic-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("dominicanRegion"), false);
+});
+
+test("Dominican Republic supplies reviewed images across its four named regions and age groups", () => {
+  const atlas = load("?view=time&country=多米尼加");
+  const all = atlas.evaluate("getItems()");
+  const added = all.filter(item => item.id.startsWith("do-"));
+  for (const region of ["锡瓦奥与北部海岸", "南部与西南边境", "东部与萨马纳半岛", "大圣多明各"]) {
+    assert(added.some(item => item.dominicanRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(added.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(all.map(item => item.dominicanPeriod)).size, 8);
+  assert(added.every(item => item.dominicanPeriod && item.imageReview?.status === "verified"));
+});

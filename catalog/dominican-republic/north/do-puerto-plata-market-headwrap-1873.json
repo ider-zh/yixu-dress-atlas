@@ -1,0 +1,50 @@
+{
+  "id": "do-puerto-plata-market-headwrap-1873",
+  "title": "普埃尔托普拉塔市场图里的女摊贩头巾与长裙",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "锡瓦奥与北部海岸",
+  "dominicanPeriod": "复国后的共和国",
+  "date": 1873,
+  "yearRange": [
+    1871,
+    1873
+  ],
+  "when": "1873 年刊行",
+  "indexPlace": "多米尼加 · 普埃尔托普拉塔市场（版画描绘地）",
+  "place": "普埃尔托普拉塔市场（版画描绘地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画",
+    "劳动服饰",
+    "头巾",
+    "披肩",
+    "市场"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "版画所见布料，原纤维未详",
+  "short": "右前方果篮旁的摊贩戴贴头包巾，肩上有斜披布。浅长袖和长裙与较深的躯干区形成对比，腰部周围可见收褶。",
+  "background": "旅行者塞缪尔·哈泽德 1873 年出版的游记第 183 页画出北岸港口市场。右前景女子的衣着可与周围人物比较，也应结合图版作者的观察和取景来看。",
+  "caveat": "木刻对明暗、夸大的布褶和跪姿有所取舍。颜色和裙襟构造不能确定，示意删去原场景道具并改用独立站姿。",
+  "sources": [
+    [
+      "塞缪尔·哈泽德《Santo Domingo, Past and Present》印刷第 183 页",
+      "https://upload.wikimedia.org/wikipedia/commons/9/95/Santo_Domingo_-_past_and_present%2C_with_a_glance_at_Hayti_%28IA_santodomingo00hazarich%29.pdf#page=229"
+    ]
+  ],
+  "reference": "images/do-puerto-plata-market-headwrap-1873-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "do_modern",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照书中市场版画右前方果篮旁跪坐者。包巾、斜过肩胸的布、深身浅袖与皱褶及地裙能辨认。改用独立站姿和中性色，腰裙及褶线只依大体轮廓。",
+    "promptSummary": "从市场图右前方衣着取贴头巾、斜披巾、长袖及长裙，另创模特和画面。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "哈泽德 1873 年著作市场图，公有领域书刊扫描，整页转码。"
+}

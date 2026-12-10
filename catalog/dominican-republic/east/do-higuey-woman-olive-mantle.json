@@ -1,0 +1,51 @@
+{
+  "id": "do-higuey-woman-olive-mantle",
+  "title": "伊圭圣画中的覆头灰绿披巾与深裙",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "东部与萨马纳半岛",
+  "dominicanPeriod": "分治岛屿下的西属圣多明各",
+  "date": 1770,
+  "yearRange": [
+    1701,
+    1800
+  ],
+  "when": "18世纪（画作断代）",
+  "indexPlace": "多米尼加 · 东部拉阿尔塔格拉西亚省伊圭，阿尔塔格拉西亚圣所（画作所指）",
+  "place": "东部拉阿尔塔格拉西亚省伊圭，阿尔塔格拉西亚圣所（画作所指）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史绘画",
+    "披巾",
+    "长裙",
+    "伊圭"
+  ],
+  "evidence": true,
+  "evidenceType": "历史绘画",
+  "material": "画中织物，材质难核",
+  "short": "《童子获治》画面左方跪者，以一整块灰绿披布从头顶覆过后背和肩部，深长裙延至地面，近手腕可见浅于裙身的袖口。",
+  "background": "阿尔塔格拉西亚博物馆保存并展示这幅通常归于 Diego José Hilaris Holt 的圆框木板画，题材是伊圭圣所与患病儿童的宗教叙事。画所呈衣着可与同一画家笔下其他当地人物对观。",
+  "caveat": "展照与画面均可能影响色感，披巾暗灰绿和衣裙近黑是可见色调的近似。原衣物材料、完整下摆和内衫结构不可见。图示另作站姿，袖身和鞋为推定。",
+  "sources": [
+    [
+      "阿尔塔格拉西亚博物馆 ·《经圣母代祷治愈儿童》原画与断代",
+      "https://basilicaaltagracia.do/pieza_del_mes/curacion-nino-por-intercesion-de-la-virgen-de-la-altagracia-siglo-xviii/"
+    ],
+    [
+      "多米尼加历史学习平台 · 18世纪克里奥尔文化与伊圭画组",
+      "https://www.historiadominicana.do/wp-content/uploads/2021/08/La-cultura-criolla-durante-el-siglo-XVIII-por-Manuel-Garcia-Cartagena.pdf#page=2"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照《童子获治》图左女性，灰绿整披覆顶、垂肩，袖边与近黑下裙色阶可辨。新人物改作站立，皱褶为示意。",
+    "promptSummary": "按左方女子无饰覆头披布、深长裙及袖口对比，制作完整站姿的独立穿着图。"
+  }
+}

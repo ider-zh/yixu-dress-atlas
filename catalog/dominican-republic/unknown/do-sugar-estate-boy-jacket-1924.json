@@ -1,0 +1,47 @@
+{
+  "id": "do-sugar-estate-boy-jacket-1924",
+  "title": "1924 年糖园照片里的儿童开襟短外衣",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "地点未详或跨岛关联",
+  "dominicanPeriod": "占领、独裁与政局转型",
+  "date": 1924,
+  "yearRange": [
+    1924,
+    1924
+  ],
+  "when": "1924 年 6 月刊载，拍摄日未详",
+  "indexPlace": "多米尼加 · 多米尼加共和国某糖园（原刊图注，地点未详）",
+  "place": "多米尼加共和国某糖园（原刊图注，地点未详）",
+  "group": [
+    "儿童",
+    "日常衣着"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "童装",
+    "外衣",
+    "糖园"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维未详",
+  "short": "照片左前方的孩子外穿较浅的长袖开襟衣，内层偏深，裤腿约及膝。袖口挽至前臂，照片可辨宽松的层叠轮廓。",
+  "background": "美国圣公会 1924 年 6 月刊物《The Spirit of Missions》在第 375 页刊出这张糖园合影。图注以糖园年轻一代为主题，说明孩子手里的纸品来自教会的分发活动。",
+  "caveat": "照片只确定黑白明暗、开襟及外衣长度。鞋、织物与内领细部为展示处理，具体糖园、年龄与人物身份未记录。1924 年是刊载年份。",
+  "sources": [
+    [
+      "美国圣公会档案馆 · The Spirit of Missions，1924 年 6 月，第 375 页",
+      "https://www.episcopalarchives.org/files/som/Spirit_of_Missions_19240601.pdf#page=29"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "前殖民与殖民工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。据刊物左前儿童放大比对，浅长袖外衣敞开、较暗内衣、前臂挽口与深色近膝裤清楚相符。鞋及细扣为示意；未复制合影原姿和面貌。",
+    "promptSummary": "按左前方孩子的浅长袖开襟衣、深内层与深及膝裤重绘，另创模特和姿势。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "do-nigua-nizao-guide-headcloth-1873",
+  "title": "尼瓜与尼萨奥上游山路向导的头巾和小腿裤",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "南部与西南边境",
+  "dominicanPeriod": "复国后的共和国",
+  "date": 1873,
+  "yearRange": [
+    1871,
+    1873
+  ],
+  "when": "1873 年刊行",
+  "indexPlace": "多米尼加 · 尼瓜与尼萨奥河上游山地（旅行者记述的活动范围）",
+  "place": "尼瓜与尼萨奥河上游山地（旅行者记述的活动范围）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画",
+    "劳动服饰",
+    "头巾",
+    "束腰长裤"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "版画所见布料，纤维未详",
+  "short": "书中向导曼努埃尔·塞伊瓦诺的肖像表现紧贴头部的缠巾、领口较开的浅色旧上衣，裤腿收至小腿中下部，躯干斜过一条窄带。",
+  "background": "哈泽德的旅行书第 242 页刊载全身人物图及姓名。附文说他熟悉尼瓜与尼萨奥河上游地区。这里只用图像中的可见穿着，作者对人物的评价不作为服饰证据。",
+  "caveat": "绘图与文字均无法证实衣料纤维、精确颜色或斜带用途。近似色、衫内层与无器具的新姿态是复原安排。",
+  "sources": [
+    [
+      "塞缪尔·哈泽德《Santo Domingo, Past and Present》印刷第 242 页",
+      "https://upload.wikimedia.org/wikipedia/commons/9/95/Santo_Domingo_-_past_and_present%2C_with_a_glance_at_Hayti_%28IA_santodomingo00hazarich%29.pdf#page=298"
+    ]
+  ],
+  "reference": "images/do-nigua-nizao-guide-headcloth-1873-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "do_modern",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照书中标名 Manuel Seybano 的肖像。贴头缠布、敞开浅上衣、斜过躯干的带与至小腿的裤长均可辨。新姿势、仰侧目光与手臂布置不同；面料和配色为示意。",
+    "promptSummary": "展示包头巾、开领浅上衣、斜系带与收短浅裤，改用新的模特姿态。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "哈泽德 1873 年著作向导肖像，公有领域书刊扫描，整页转码。"
+}

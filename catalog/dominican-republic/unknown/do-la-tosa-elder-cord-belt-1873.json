@@ -1,0 +1,53 @@
+{
+  "id": "do-la-tosa-elder-cord-belt-1873",
+  "title": "拉托萨农庄版画中长者的绳腰带与包头巾",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "地点未详或跨岛关联",
+  "dominicanPeriod": "复国后的共和国",
+  "date": 1873,
+  "yearRange": [
+    1871,
+    1873
+  ],
+  "when": "1873 年刊行",
+  "indexPlace": "多米尼加 · 圣多明各通往北岸的内陆路线，书中称拉托萨（La Tosa）；今行政地点未确定",
+  "place": "圣多明各通往北岸的内陆路线，书中称拉托萨（La Tosa）；今行政地点未确定",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画",
+    "劳动衣着",
+    "腰带",
+    "头巾"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "版画所见布料和细带，纤维未详",
+  "short": "第 282 页的农庄长者身穿及臀浅长袖衣，领前露细暗片，腰间横束细绳，浅色长裤自然垂至脚踝。包头布的余幅沿耳侧下落。",
+  "background": "哈泽德第 280–282 页叙述在称为拉托萨的一处农庄歇宿，并在叙述中刊出长者肖像。现场属于圣多明各通往北岸的内陆行程；当地名称与今日行政区归属仍待核对。",
+  "caveat": "木刻记录外形、叠穿和明暗，无法确认原始色泽、裁片及年龄。原图附文称其年长，未给确切岁数。穿着示意另创人物及角度。",
+  "sources": [
+    [
+      "塞缪尔·哈泽德《Santo Domingo, Past and Present》印刷第 282 页",
+      "https://upload.wikimedia.org/wikipedia/commons/9/95/Santo_Domingo_-_past_and_present%2C_with_a_glance_at_Hayti_%28IA_santodomingo00hazarich%29.pdf#page=338"
+    ],
+    [
+      "同书印刷第 280 页 · 农庄名 La Tosa",
+      "https://upload.wikimedia.org/wikipedia/commons/9/95/Santo_Domingo_-_past_and_present%2C_with_a_glance_at_Hayti_%28IA_santodomingo00hazarich%29.pdf#page=336"
+    ]
+  ],
+  "reference": "images/do-la-tosa-elder-cord-belt-1873-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "do_modern",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照 1873 年游记第 282 页农户木刻。保留头巾两侧垂尾、窄胸开口、长袖上衣和腰绳、浅色直裤及赤足。图中老人站势及目光独立；色泽与袖腰细节按版画轮廓近似。",
+    "promptSummary": "保留贴头巾的垂尾、长袖浅衣、细腰束和长裤，另创年长模特和姿态。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "哈泽德 1873 年著作农庄肖像，公有领域扫描，整页转码。"
+}
