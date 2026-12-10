@@ -1,0 +1,45 @@
+{
+  "id": "tz-arusha-elder-shoulder-cloth-1907",
+  "title": "阿鲁沙萨罗尼肖像中的绕肩长披布",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "北部高原、乞力马扎罗与坦噶",
+  "tanzaniaPeriod": "德属东非与桑给巴尔保护地",
+  "date": 1909,
+  "when": "约 1907–1910 年（照片估年）",
+  "indexPlace": "坦桑尼亚 · 今坦桑尼亚阿鲁沙，阿鲁沙人（Arusha）",
+  "place": "今坦桑尼亚阿鲁沙，阿鲁沙人（Arusha）",
+  "group": [
+    "男性",
+    "年长者",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "披布",
+    "深浅条带",
+    "凉鞋",
+    "阿鲁沙"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "照片可辨可折叠织物和绑带鞋，纤维及原色未定",
+  "short": "旧照的披布斜收于颈前并遮住双肩与上臂，布面有深浅宽带。坐姿下，重叠前幅从膝间下垂，脚上可见露趾系带鞋。",
+  "background": "莱比锡传教会照片题名记录阿鲁沙当地首领萨罗尼，资料编号 LPZ/DVMB/VIIIa/423。所示为一位已知人物肖像，提供绕肩方式的地点和人物背景。",
+  "caveat": "原照为坐姿，只能近似推测披布在站姿的下垂长度。示范采用新人物、灰阶和素色底裤，未复刻真实肖像与手持物。",
+  "sources": [
+    [
+      "莱比锡传教会影像档案 LPZ/DVMB/VIIIa/423，阿鲁沙首领萨罗尼",
+      "https://commons.wikimedia.org/wiki/File:Chief_Saroni_of_the_Arusha,_c.1907-10.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "内陆图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。绕颈搭在双肩的前叠宽披布、疏宽浅带和露趾鞋对应；站姿及布的下垂长度属于示范。",
+    "promptSummary": "新人物站姿展示高位绕肩、布面深浅宽带、前幅层叠和露趾带鞋。"
+  }
+}

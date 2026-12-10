@@ -4144,3 +4144,40 @@ test("Papua New Guinea indexes reviewed entries by all periods, regions and docu
   assert.equal(new Set(items.map(item => item.pngPeriod)).size, 7);
   assert(items.every(item => item.pngPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Tanzania exposes seven periods before catalogue records are available", () => {
+  const atlas = load("?view=time&country=坦桑尼亚",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "坦桑尼亚"))');
+  assert.equal(atlas.node("#heading").textContent, "坦桑尼亚服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 7);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#tanzania-region-filter").hidden, true);
+});
+
+test("Tanzania deep links restore the record, region and period filters", () => {
+  const query = new URLSearchParams({ view: "time", country: "坦桑尼亚",
+    tanzaniaRegion: "大陆海岸与达累斯萨拉姆", period: "坦噶尼喀委任统治与托管" });
+  const atlas = load("?" + query + "#tz-dar-school-white-green-1958-1960");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#tanzania-region").value, "大陆海岸与达累斯萨拉姆");
+  assert.equal(atlas.node("#period-jump").value, "坦噶尼喀委任统治与托管");
+  atlas.evaluate('setCountry("巴布亚新几内亚")');
+  assert.equal(atlas.node("#tanzania-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("tanzaniaRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+});
+
+test("Tanzania indexes reviewed records by region, period and documented ages", () => {
+  const atlas = load("?view=time&country=坦桑尼亚");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("tz-"));
+  for (const region of ["大陆海岸与达累斯萨拉姆", "桑给巴尔群岛", "北部高原、乞力马扎罗与坦噶",
+    "大湖区与西部", "中部高原与南部高地"]) {
+    assert(items.some(item => item.tanzaniaRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(items.map(item => item.tanzaniaPeriod)).size, 7);
+  assert(items.every(item => item.tanzaniaPeriod && item.imageReview?.status === "verified"));
+});

@@ -1570,6 +1570,7 @@ const chronologySources = {
   ],
   "坦桑尼亚": [
     ["联合国教科文组织 · 基尔瓦与松戈姆纳拉遗址", "https://whc.unesco.org/en/list/144/"],
+    ["肯尼亚国家博物馆 · 蒙巴萨耶稣堡与阿曼围城", "https://nmk.go.ke/fort-jesus/"],
     ["英国国家档案馆 · 坦噶尼喀行政档案", "https://cdn.nationalarchives.gov.uk/documents/migrated-archives-8-tranche-guide.pdf#page=21"],
     ["坦桑尼亚副总统办公室 · 坦噶尼喀与桑给巴尔联合史", "https://www.vpo.go.tz/uploads/publications/en-1769935330-en-1677316979-Kitabu%20cha%20Historia%20ya%20Muungano%20wa%20Tanganyika%20na%20Zanzibar.pdf"],
   ],

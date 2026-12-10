@@ -1,0 +1,49 @@
+{
+  "id": "tz-maasai-infant-red-carry-wrap-2010",
+  "title": "马赛母婴的红色前抱布",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "北部高原、乞力马扎罗与坦噶",
+  "tanzaniaPeriod": "联合共和国时期",
+  "date": 2010,
+  "yearRange": [
+    2010,
+    2010
+  ],
+  "when": "2010 年 8 月 7 日（摄影者标注）",
+  "indexPlace": "坦桑尼亚 · 坦桑尼亚北部，照片附拍摄坐标 2°16′08.84″S，35°41′59.64″E",
+  "place": "坦桑尼亚北部，照片附拍摄坐标 2°16′08.84″S，35°41′59.64″E",
+  "group": [
+    "女性",
+    "成人",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代现场照片",
+    "母婴衣着",
+    "抱布",
+    "格纹",
+    "马赛人"
+  ],
+  "evidence": true,
+  "evidenceType": "当代现场照片",
+  "material": "红色素面织物、蓝格织物及红白格织物，纤维未知",
+  "short": "画面可见一层红色素面布包覆成人胸前的婴儿身躯，旁边露出蓝色细格布和红白格布，并可见成人的金属色手部饰物。",
+  "background": "Nevit Dilmen 拍摄这幅母婴局部照片并标注日期与坐标。画面记录红色抱布与成人身上两种格纹布同现的穿着实例。",
+  "caveat": "照片只拍到衣着局部，抱布的全长与结法未见。示范采用自创人物，以中性上衣补足原照画幅之外的衣着，并调整抱姿以露出婴儿面部。",
+  "sources": [
+    [
+      "Nevit Dilmen，《People in Tanzania 2196》，原照及摄影者著录",
+      "https://commons.wikimedia.org/wiki/File:People_in_Tanzania_2196_Nevit.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核·桑给巴尔与奔巴岛组",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照摄影者原照可见红色素布在成人胸前兜住婴儿、蓝色细格肩布与红白格布的叠搭，也可见手腕处金属色环饰。婴儿露出的浅上衣、正面抱姿与红白格延展范围属展示安排，抱布全长及结法未见。",
+    "promptSummary": "新人物和抱姿示范红抱布、蓝细格肩布与红白格布的可见叠层，画面避开结法。"
+  }
+}

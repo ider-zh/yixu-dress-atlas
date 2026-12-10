@@ -1,0 +1,56 @@
+{
+  "id": "tz-zanzibar-barghash-edged-coat-1875",
+  "title": "苏丹巴尔加什的镶边外袍与斜褶头巾",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "桑给巴尔群岛",
+  "tanzaniaPeriod": "阿曼影响与桑给巴尔商贸",
+  "date": 1875,
+  "yearRange": [
+    1875,
+    1875
+  ],
+  "when": "1875 年，伦敦访问期间",
+  "indexPlace": "坦桑尼亚 · 桑给巴尔苏丹国宫廷（英国伦敦摄）",
+  "place": "桑给巴尔苏丹国宫廷（英国伦敦摄）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "宫廷穿着",
+    "包头巾",
+    "镶边",
+    "外交访问"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维、饰边材质与原色未详",
+  "short": "贴头缠裹的头巾带有层叠斜褶，布端垂在一侧肩上。深色开襟外袍两条浅细线夹着较宽的纹样边，内层浅色且领口简洁。",
+  "background": "英国皇家格林尼治博物馆将桑给巴尔苏丹巴尔加什·本·赛义德的这次英国访问定于 1875 年；肖像记录了他在伦敦公开露面时的宫廷穿着。英国国家肖像馆也藏有他同次访问的肖像。",
+  "caveat": "照片为单色半身像。服饰图以明暗对应档案照片，头巾、袍面原色、衣长与下装形制未有佐证。",
+  "sources": [
+    [
+      "英国皇家格林尼治博物馆，桑给巴尔苏丹巴尔加什肖像，ZBA2625",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-262018"
+    ],
+    [
+      "英国国家肖像馆，桑给巴尔苏丹巴尔加什，x139662",
+      "https://www.npg.org.uk/collections/search/portrait/mw251809/Barghash-bin-Said-Sultan-of-Zanzibar"
+    ],
+    [
+      "历史肖像图档，巴尔加什·本·赛义德",
+      "https://commons.wikimedia.org/wiki/File:Barghash_bin_Said_of_Zanzibar.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。斜褶侧垂缠巾、深色开襟外袍双浅线宽纹边和内层浅色都可辨，范围限于档案可见部位。",
+    "promptSummary": "独立成年模特着斜褶垂端头巾、带双浅线和中宽纹样带的深色开襟袍与浅色内衣。"
+  }
+}

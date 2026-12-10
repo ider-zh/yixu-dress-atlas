@@ -1,0 +1,50 @@
+{
+  "id": "tz-songo-mnara-folded-glass-bead-1400s",
+  "title": "松戈姆纳拉的折纹玻璃珠",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "大陆海岸与达累斯萨拉姆",
+  "tanzaniaPeriod": "早期聚落与斯瓦希里港市",
+  "date": 1400,
+  "yearRange": [
+    1300,
+    1499
+  ],
+  "when": "14–15 世纪",
+  "indexPlace": "坦桑尼亚 · 松戈姆纳拉遗址（林迪地区）",
+  "place": "松戈姆纳拉遗址（林迪地区）",
+  "group": [
+    "性别与年龄未详"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古实物",
+    "饰品",
+    "玻璃珠",
+    "斯瓦希里港市"
+  ],
+  "evidence": true,
+  "evidenceType": "考古实物",
+  "material": "折叠玻璃。珠体呈赭色，带深红色纹带。",
+  "short": "港市遗址出土的一件近双锥形小珠，照片从多个角度展示了折纹及穿孔。",
+  "background": "松戈姆纳拉兴盛于印度洋贸易网络。研究团队通过形制和化学成分分析讨论玻璃珠的制作与流通，本文收录的是图 2c 所示的 SF37053。",
+  "caveat": "现代素衣和单根细绳用于示意穿孔后的佩戴位置。单件出土物不能确定原有串饰的组合、佩戴者或佩戴场合。",
+  "sources": [
+    [
+      "原始研究图 2c，SF37053",
+      "https://www.vliz.be/imisdocs/publications/410119.pdf#page=7"
+    ],
+    [
+      "约克大学研究档案",
+      "https://pure.york.ac.uk/portal/en/publications/glass-beads-from-songo-mnara-tanzania-chemical-composition-and-ev/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核·桑给巴尔与奔巴岛组",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照研究图 2c 的 SF37053 三视图。佩戴图正脸视角可见原件的赭底深纹、近圆端面及贯穿中央的孔，原件侧视的近双锥轮廓在佩戴照中未完整展开。细绳与胸前位置已注明为现代示意。",
+    "promptSummary": "以考古照片的赭红折纹、双锥轮廓和穿孔为依据，用素衣与细绳示意单珠。"
+  }
+}

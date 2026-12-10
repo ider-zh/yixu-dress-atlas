@@ -1,0 +1,47 @@
+{
+  "id": "tz-dar-independence-announcement-suit-1961",
+  "title": "独立日期宣布后游行中的浅色西装",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "大陆海岸与达累斯萨拉姆",
+  "tanzaniaPeriod": "坦噶尼喀独立与桑给巴尔独立进程",
+  "date": 1961,
+  "yearRange": [
+    1961,
+    1961
+  ],
+  "when": "1961 年 4 月（《New Age》刊载）",
+  "indexPlace": "坦桑尼亚 · 达累斯萨拉姆",
+  "place": "达累斯萨拉姆",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "西装",
+    "游行",
+    "独立进程"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅色西装料、浅色衬衫和深色领带。黑白照片无法确定实际色相与纤维。",
+  "short": "报刊照片前排靠右的一位男子身穿浅色西装、浅色翻领衬衫和窄深色领带。",
+  "background": "《New Age》于 1961 年 4 月 13 日报道坦噶尼喀独立日期公布后的游行。照片保留了当时政治活动中可见的一种城市男性正式着装。",
+  "caveat": "档案照摄于独立日期宣布后的活动。现代示意沿用照片灰阶和可见的上装细节，裤腿和鞋由画面外补足。",
+  "sources": [
+    [
+      "南非历史在线档案，《New Age》1961 年 4 月 13 日第 7 版",
+      "https://sahistory.org.za/file/408921/download?token=TZldNlxj#page=6"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核·桑给巴尔与奔巴岛组",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照报刊照片前排靠右的男子，展图保留浅色西装、浅尖领衬衣及窄深色领带的灰阶层次和轮廓。原报清晰度无法核定原色、布料和扣数，图录说明了部分补足。",
+    "promptSummary": "以灰阶示意档案照片中的浅色平驳领西装、浅衬衫及窄深色领带。"
+  }
+}

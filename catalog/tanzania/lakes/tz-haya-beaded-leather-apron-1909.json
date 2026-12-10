@@ -1,0 +1,48 @@
+{
+  "id": "tz-haya-beaded-leather-apron-1909",
+  "title": "哈亚人的贝壳与蓝白玻璃珠皮围裙",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "大湖区与西部",
+  "tanzaniaPeriod": "德属东非与桑给巴尔保护地",
+  "date": 1909,
+  "yearRange": [
+    1870,
+    1909
+  ],
+  "when": "1870–1909 年（馆方估年）",
+  "indexPlace": "坦桑尼亚 · 坦桑尼亚哈亚人（Haya）文化区，维多利亚湖西岸",
+  "place": "坦桑尼亚哈亚人（Haya）文化区，维多利亚湖西岸",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰实物",
+    "围裙",
+    "贝壳",
+    "皮革",
+    "玻璃珠",
+    "哈亚"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰实物",
+  "material": "皮革、贝壳、玻璃珠",
+  "short": "褐色皮裙腰缘和系带上排列浅色贝壳。围裙正面以近乎平行的深蓝、白与浅蓝玻璃珠横带装饰，下缘垂落多条细长的褐色皮穗。",
+  "background": "弗赖堡市立博物馆将这件约 32 × 40 厘米的围裙归为哈亚人，馆藏号 I/1212。馆方著录的产地是坦桑尼亚，条目以哈亚人的文化分布关联维多利亚湖西岸地区。",
+  "caveat": "具体采集地点、原佩戴者的性别和年龄、穿用场合与内层衣物均未明。配图以素色衣物为底，由成人示范围裙的位置。",
+  "sources": [
+    [
+      "弗赖堡市立博物馆，Schurz I/1212",
+      "https://ccc.deutsche-digitale-bibliothek.de/de/item/3QRHBGGLIHUZNYUJCXPMNXBUVMWQLQAA"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。白贝壳腰线、蓝白横列和下方皮穗均辨清；示范底裙与鞋是搭配。",
+    "promptSummary": "在现代成人素衣外示范哈亚皮围裙的浅色贝壳腰线、深蓝白珠带和分条皮穗。"
+  }
+}

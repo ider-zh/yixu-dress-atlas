@@ -1,0 +1,44 @@
+{
+  "id": "tz-chagga-elder-waistwrap-c1900",
+  "title": "乞力马扎罗查加长者的折腰围裳",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "北部高原、乞力马扎罗与坦噶",
+  "tanzaniaPeriod": "德属东非与桑给巴尔保护地",
+  "date": 1905,
+  "when": "约 1900 年代（照片估年）",
+  "indexPlace": "坦桑尼亚 · 今坦桑尼亚北部，乞力马扎罗地区，查加人（Chagga）",
+  "place": "今坦桑尼亚北部，乞力马扎罗地区，查加人（Chagga）",
+  "group": [
+    "男性",
+    "年长者",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "腰围",
+    "叠折",
+    "查加人"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "照片可见柔软片状材料，纤维与颜色未定",
+  "short": "原照左侧的长者将片状材料绕在腰臀，腰口叠成较厚折沿，左前可见垂下的一端，下缘因层叠呈不齐。",
+  "background": "一张约 20 世纪初的双人照将左侧人物标为查加长者。可借照片观察腰口、搭接与下摆的关系。照片未标明具体村落或穿着场合。",
+  "caveat": "原照黑白。示范选用近似灰度的织面料，并加素色上衣和底裤作为展示层。原衣纤维、颜色、尺寸及扣法均未查明。",
+  "sources": [
+    [
+      "《查加长者与少女》，历史照片扫描及著录",
+      "https://commons.wikimedia.org/wiki/File:Chagga_elder_and_maiden_c.1900s.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "内陆图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。厚叠腰沿、近前部下垂的布头及不齐叠裳下缘对应清楚；灰度近似，素上衣为示范。",
+    "promptSummary": "成年新模特演示叠折腰沿、前落的披端及不齐下摆，采用灰阶与现代遮蔽层。"
+  }
+}

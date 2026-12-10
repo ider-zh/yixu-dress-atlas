@@ -1,0 +1,42 @@
+{
+  "id": "tz-nyamwezi-twisted-fibre-anklet-1884",
+  "title": "尼亚姆韦齐人的植物纤维踝环",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "大湖区与西部",
+  "tanzaniaPeriod": "阿曼影响与桑给巴尔商贸",
+  "date": 1884,
+  "when": "1884 年已见采集记录",
+  "indexPlace": "坦桑尼亚 · 坦桑尼亚中西部尼亚姆韦齐人（Nyamwezi）文化区",
+  "place": "坦桑尼亚中西部尼亚姆韦齐人（Nyamwezi）文化区",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰实物",
+    "踝饰",
+    "植物纤维",
+    "尼亚姆韦齐"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰实物",
+  "material": "植物纤维",
+  "short": "纤维沿细窄的椭圆环体斜向绞合，环上有一道较粗的缠束接头。环体约 10.5 × 9.5 厘米，厚约 6 毫米。",
+  "background": "科隆劳滕施特劳赫—约斯特博物馆将 RJM 9135 著录为尼亚姆韦齐人的踝环，登记的收藏史可追溯到威廉·约斯特 1884 年 4 月的采集记录。",
+  "caveat": "登记只给出坦桑尼亚和文化归属，确切产地、制作年份、纤维品种和佩戴者身份均待确认。配图用成人示范脚踝位置，鞋裤搭配与佩戴高度属于示范。",
+  "sources": [
+    [
+      "劳滕施特劳赫—约斯特博物馆，尼亚姆韦齐踝环 RJM 9135",
+      "https://ccc.deutsche-digitale-bibliothek.de/de/item/N33PHRNTT2WINZR44Q34ZNFWXM72DTRQ"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。单束棕色扭绞纤维环佩戴于踝，外观和原件对应；展示的缚合状态属示意。",
+    "promptSummary": "近景示范素衣成人赤足脚踝上的单股赭褐色植物纤维绞合环及局部缠束接头。"
+  }
+}
