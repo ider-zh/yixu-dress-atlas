@@ -1,0 +1,51 @@
+{
+  "id": "do-higuey-meneses-ochre-coat",
+  "title": "伊圭圣画中受奴役男性的浅领外衣",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "东部与萨马纳半岛",
+  "dominicanPeriod": "分治岛屿下的西属圣多明各",
+  "date": 1769,
+  "yearRange": [
+    1760,
+    1778
+  ],
+  "when": "约1760–1778年（画作断代）",
+  "indexPlace": "多米尼加 · 东部拉阿尔塔格拉西亚省伊圭，圣迪奥尼西奥圣所（画作所指）",
+  "place": "东部拉阿尔塔格拉西亚省伊圭，圣迪奥尼西奥圣所（画作所指）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史绘画",
+    "浅色衣领",
+    "殖民社会",
+    "伊圭"
+  ],
+  "evidence": true,
+  "evidenceType": "历史绘画",
+  "material": "画中织物，材质难核",
+  "short": "依据画面右方跪着的黑人男性。人物浅赭长袖外衣贴合上身，领口是明显偏浅的翻片，下身为深色。",
+  "background": "阿尔塔格拉西亚博物馆将此木板油画归于 Diego José Hilaris Holt，为一组制作于18世纪后半的圣所故事画。礼拜场景里的右方男性在故事中受马蒂亚斯·德梅内塞斯奴役，独立画面证据让我们可以观察殖民画家如何表现他的衣着。",
+  "caveat": "画是宗教叙事，并非人物真实衣橱记录。下身细节不全，深色及膝裤、袜鞋和手持物在站姿示意中按画面轮廓补全；不推断其为特定身份规定服装。",
+  "sources": [
+    [
+      "阿尔塔格拉西亚博物馆 ·《马蒂亚斯·德梅内塞斯受奴役者的奇迹》原画与断代",
+      "https://basilicaaltagracia.do/pieza_del_mes/milagro-del-esclavo-mudo-del-criollo-matias-de-meneses/"
+    ],
+    [
+      "Jennifer Baez，《Arts》所收图10与人物辨识",
+      "https://www.mdpi.com/2076-0752/10/2/37"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照图10右方跪者的浅领长袖、赭色上衣及深下衣。独立新站姿，裤袜、鞋和手持帽按条目作示意。",
+    "promptSummary": "依右跪者浅领、浅赭长袖和深色下装拆解，另置无布景站姿与独立模特。"
+  }
+}

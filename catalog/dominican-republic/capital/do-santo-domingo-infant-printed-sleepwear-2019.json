@@ -1,0 +1,47 @@
+{
+  "id": "do-santo-domingo-infant-printed-sleepwear-2019",
+  "title": "圣多明各纪实照片中的浅底碎纹婴儿睡衣",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "大圣多明各",
+  "dominicanPeriod": "1965 年后的多米尼加",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年",
+  "indexPlace": "多米尼加 · 圣多明各（照片图注）",
+  "place": "圣多明各（照片图注）",
+  "group": [
+    "男性",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "婴儿服",
+    "睡衣",
+    "印花"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "织物，原纤维未详",
+  "short": "画面中央婴儿穿白底浅色碎纹睡衣，长袖及衣领有浅蓝边。",
+  "background": "2019 年由 Tatiana Fernández Geara 拍摄的圣多明各家庭纪实照刊于报告印刷第 3 页，照片图注将画面中的婴儿辨作家庭中的幼小儿子。",
+  "caveat": "原照片只清楚表现后身与袖口，前襟闭合、是否连身、下摆及精确图案均未确定，示意用独立婴儿及中性场景。",
+  "sources": [
+    [
+      "Human Rights Watch · 报告第 3 页原照及图注",
+      "https://www.hrw.org/sites/default/files/report_pdf/drd0619sp_insert_lowreswithcover_revjun21.pdf#page=5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "do_modern",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。以报告插图中央婴儿实际可见的白底彩碎纹、长袖和浅蓝衣领及袖缘为依据。以独立婴儿和全新观察角度展示；前片结构、脚包和是否连身属示意。",
+    "promptSummary": "保留浅蓝领袖边、白底多色细碎纹与长袖，换新人物、角度与环境。"
+  }
+}

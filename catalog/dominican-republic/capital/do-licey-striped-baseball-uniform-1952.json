@@ -1,0 +1,52 @@
+{
+  "id": "do-licey-striped-baseball-uniform-1952",
+  "title": "利塞老虎队的细条纹棒球服",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "大圣多明各",
+  "dominicanPeriod": "占领、独裁与政局转型",
+  "date": 1952,
+  "yearRange": [
+    1952,
+    1952
+  ],
+  "when": "1952 年",
+  "indexPlace": "多米尼加 · 圣多明各（球队所属；该场地未由原图说明确认）",
+  "place": "圣多明各（球队所属；该场地未由原图说明确认）",
+  "group": [
+    "男性",
+    "成人",
+    "体育服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "棒球",
+    "球队服",
+    "条纹"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维未详",
+  "short": "图版下方的前景球员穿浅底竖细条纹短袖球衣，胸前有 Licey 字样，门襟深滚边。配同纹松裤、深皮带、有浅条的深长袜与短檐帽。",
+  "background": "棒球研究机构 Center for Negro League Baseball Research 的球员传记以 1952 年作为这一组 Licey 比赛照片的日期。俱乐部同期历史记录证实利塞在首都常规参赛。",
+  "caveat": "原图为黑白，滚边、帽和袜的原色与织料不详。复原选中性灰度并调整姿势。地点按球队归属索引；无法从此图确认比赛日、具体球场或球员身份。",
+  "sources": [
+    [
+      "Center for Negro League Baseball Research · Forgotten Heroes: Silvio Garcia，第 42 页",
+      "https://irp.cdn-website.com/33d0c3d0/files/uploaded/Silvio-Garcia.pdf#page=44"
+    ],
+    [
+      "Club Atlético Licey · 历史赛事资料（1952 年首都赛事）",
+      "https://www.licey.com/Calendario/bol231119.pdf#page=3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "前殖民与殖民工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。据图版下方前景球员，短檐帽、浅底竖纹短袖与同纹束腿裤、深门襟、深腰带、胸前字样及深袜浅横纹可辨；改为独立站姿并省去手持物，配色按黑白近似。",
+    "promptSummary": "以图版下方球员的前襟滚边、细条纹、束腰与长袜为准，使用不同成人人物及新站姿。"
+  }
+}

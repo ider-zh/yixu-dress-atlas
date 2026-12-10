@@ -1,0 +1,48 @@
+{
+  "id": "do-pajarito-schoolgirl-surplice-1873",
+  "title": "奥萨马河东岸乡校图中的浅色童裙",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "大圣多明各",
+  "dominicanPeriod": "复国后的共和国",
+  "date": 1873,
+  "yearRange": [
+    1871,
+    1873
+  ],
+  "when": "1873 年刊行",
+  "indexPlace": "多米尼加 · 圣多明各奥萨马河东岸帕哈里托村（版画描绘地）",
+  "place": "圣多明各奥萨马河东岸帕哈里托村（版画描绘地）",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画",
+    "儿童衣着",
+    "短袖",
+    "乡校"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "版画所见浅色布料，纤维未详",
+  "short": "版画最右侧坐着的学童穿浅短袖童裙，前领近圆 V 形，前身微斜交，高腰线下聚出褶。",
+  "background": "哈泽德在圣多明各对岸帕哈里托村写到一座乡间教室，其游记第 223 页绘有数名学生。以图中最右侧人物为样本。",
+  "caveat": "书中说班内有男女学生，未单独标出这位学生的性别。领片搭接和实际裁剪依版画近似，鞋款为复原搭配。",
+  "sources": [
+    [
+      "塞缪尔·哈泽德《Santo Domingo, Past and Present》印刷第 223 页",
+      "https://upload.wikimedia.org/wikipedia/commons/9/95/Santo_Domingo_-_past_and_present%2C_with_a_glance_at_Hayti_%28IA_santodomingo00hazarich%29.pdf#page=277"
+    ]
+  ],
+  "reference": "images/do-pajarito-schoolgirl-surplice-1873-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "do_modern",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照版画最右坐姿学童的短袖浅裙、胸前近圆 V 形与高腰下褶。新模特改为站姿和不同目光；领边斜搭和鞋是示意，性别未从史料确认。",
+    "promptSummary": "依最右学童的浅色短袖、圆 V 领和腰下聚褶，用新构图站姿示意。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "哈泽德 1873 年著作乡校图，公有领域书刊扫描，整页转码。"
+}

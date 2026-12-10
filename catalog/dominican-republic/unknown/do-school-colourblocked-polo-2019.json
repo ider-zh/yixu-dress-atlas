@@ -1,0 +1,48 @@
+{
+  "id": "do-school-colourblocked-polo-2019",
+  "title": "青少年校服的蓝色短袖与浅米色撞色领",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "地点未详或跨岛关联",
+  "dominicanPeriod": "1965 年后的多米尼加",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年 11 月报告刊载，拍摄日未详",
+  "indexPlace": "多米尼加 · 多米尼加共和国（报告未标学校或市镇）",
+  "place": "多米尼加共和国（报告未标学校或市镇）",
+  "group": [
+    "青少年",
+    "女性",
+    "上学穿着"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "校服",
+    "Polo 衫",
+    "撞色领"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "蓝色与米色织物，纤维未详",
+  "short": "报告第 15 页底部，右侧学生将蓝色短袖校服束入卡其色裤腰，露米色翻领与深色细带；同图中间学生的米色袖口和短纽扣门襟更清楚。",
+  "background": "联合国儿童基金会多米尼加办公室在《儿童权利公约在多米尼加共和国的 30 年》报告刊出 Jochy García 拍摄的学生照片。服饰属于同一场景，学生穿着颜色和结构相近。",
+  "caveat": "采用最右侧学生的组合，综合同款衣在邻人身上可见的领襟、袖边。摄影遮住裤装下部，主图止于髋部附近。相片和报告未标具体学校、拍摄日或纤维。",
+  "sources": [
+    [
+      "UNICEF 多米尼加 · 30 Años de la Convención sobre los Derechos del Niño，第 15 页，Jochy García 摄",
+      "https://www.unicef.org/dominicanrepublic/media/1816/file/Publicaci%C3%B3n%20%7C%2030%20A%C3%B1os%20De%20La%20Convenci%C3%B3n%20Sobre%20Los%20Derechos%20Del%20Ni%C3%B1o%20En%20La%20Rep%C3%BAblica%20Dominicana.pdf#page=15"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "前殖民与殖民工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。据照片右端学生与同照其他学生的同款部位，比对蓝色短袖、米色领袖边、短扣襟、浅卡其裤与深细腰带；新模特与角度可区分。精确扣数及光泽不视为史料可辨。",
+    "promptSummary": "按报告右侧学生的蓝上衣、米领、卡其裤腰及深腰带重绘，保留同款衣相邻学生可辨的袖缘。"
+  }
+}

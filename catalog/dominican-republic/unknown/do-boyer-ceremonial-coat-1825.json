@@ -1,0 +1,52 @@
+{
+  "id": "do-boyer-ceremonial-coat-1825",
+  "title": "全岛统一时期版画中的博耶仪礼长外套",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "地点未详或跨岛关联",
+  "dominicanPeriod": "主权更迭与全岛统一时期",
+  "date": 1825,
+  "yearRange": [
+    1825,
+    1825
+  ],
+  "when": "1825 年（版画断代）",
+  "indexPlace": "多米尼加 · 伊斯帕尼奥拉岛跨区史料。馆方将场景归为海地，人物当时治及岛东部",
+  "place": "伊斯帕尼奥拉岛跨区史料。馆方将场景归为海地，人物当时治及岛东部",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画",
+    "礼服",
+    "长外套",
+    "腰带",
+    "跨岛史料"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "版画所见布料和亮色装饰，纤维未详",
+  "short": "长外套有高立领和两列叶枝状亮纹，胸前横过斜带，腰间另有宽束带及垂穗，配浅膝裤与深筒靴。",
+  "background": "波多黎各大学里奥彼德拉斯校区收藏的版画 JTF_AN_0145 描绘海地总统让－皮埃尔·博耶在法国承认海地独立之际的仪礼着装。1822 至 1844 年期间，博耶及其继任者治下的海地曾控制今日多米尼加所在的岛东部。",
+  "caveat": "图版的地理归属是海地，具体描绘地点未详，无法据此断言岛东部同款礼服的生产或使用。配色、实际织物和叶纹精细结构不可从黑白图版确定。",
+  "sources": [
+    [
+      "波多黎各大学 · 1825 年博耶全身版画 JTF_AN_0145",
+      "https://coleccionesuprrpcaribe.omeka.net/items/show/1161"
+    ],
+    [
+      "美国国会图书馆 · 多米尼加与海地国别研究第 53 页",
+      "https://tile.loc.gov/storage-services/master/frd/frdcstdy/do/dominicanrepubli00metz/dominicanrepubli00metz.pdf#page=53"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "do_modern",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照 1825 年带原题签的肖像图版。保留立领、双列叶枝、胸斜束、腰带垂穗、浅膝裤和深筒靴；站势、神情与场景独立。配色及叶线细部为示意，图版地理归属仍为海地。",
+    "promptSummary": "对照版画重现深色长外套、高领叶纹、斜带、宽腰束、浅裤和深筒靴，用新模特和姿态。"
+  }
+}

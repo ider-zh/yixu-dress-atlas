@@ -1,0 +1,50 @@
+{
+  "id": "do-playa-grande-stone-earspool",
+  "title": "普拉亚格兰德双锥石耳饰",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "锡瓦奥与北部海岸",
+  "dominicanPeriod": "前殖民时期与泰诺文化",
+  "date": 1250,
+  "yearRange": [
+    801,
+    1700
+  ],
+  "when": "约9–17世纪（普拉亚格兰德遗址活动范围，单件未细断）",
+  "indexPlace": "多米尼加 · 北岸玛丽亚·特立尼达·桑切斯省，里奥圣胡安普拉亚格兰德遗址",
+  "place": "北岸玛丽亚·特立尼达·桑切斯省，里奥圣胡安普拉亚格兰德遗址",
+  "group": [
+    "佩戴者未详"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古器物与图版",
+    "耳饰",
+    "石工",
+    "普拉亚格兰德"
+  ],
+  "evidence": true,
+  "evidenceType": "考古器物与图版",
+  "material": "石材",
+  "short": "图6g的深色石件有圆形宽缘、中孔和颈束，侧面可见双锥耳饰轮廓。以图示标尺估算正面宽约3厘米。",
+  "background": "Guzzo Falci 等在多米尼加地区五处遗址的研究中，将图6g–l的石制耳饰明确归于普拉亚格兰德，并从磨制、双锥穿钻、刻开侧面凹槽等加工痕迹推测制作顺序。研究者倾向认为这类双锥件作为耳饰使用。",
+  "caveat": "图版研究未为这一小件单列年代。遗址范围包含西班牙殖民接触后的地层。耳侧佩戴是根据器形与磨痕作的示意，佩戴者身份、性别和配衣无从确认。",
+  "sources": [
+    [
+      "Guzzo Falci 等，《Latin American Antiquity》表1、图6g与第193页，DOI：10.1017/laq.2019.101",
+      "https://www.cambridge.org/core/journals/latin-american-antiquity/article/biographies-of-bodily-ornaments-from-indigenous-settlements-of-the-dominican-republic-ad-8001600/175BA24AF64096DD33FB3BDCA99429CE"
+    ],
+    [
+      "代尔夫特理工大学图书馆 · 图6原图",
+      "https://pure.tudelft.nl/ws/files/72074253/biographies_of_bodily_ornaments_from_indigenous_settlements_of_the_dominican_republic_ad_8001600.pdf#page=12"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照论文图6g的圆边、中孔和双锥侧形。近耳图显示对应石色、同心深边和中孔；穿入角度及整体比例为示意。",
+    "promptSummary": "以3厘米级深褐石圆盘、中央孔和侧凹束为重点，另创人物展示耳边佩戴位置。"
+  }
+}

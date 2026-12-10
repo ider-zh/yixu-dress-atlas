@@ -1,0 +1,50 @@
+{
+  "id": "do-la-vega-lion-belt-clasp",
+  "title": "拉维加旧城出土的珐琅鎏金狮面腰扣",
+  "country": "多米尼加",
+  "region": "美洲",
+  "dominicanRegion": "锡瓦奥与北部海岸",
+  "dominicanPeriod": "西班牙早期殖民与伊斯帕尼奥拉社会",
+  "date": 1530,
+  "yearRange": [
+    1500,
+    1560
+  ],
+  "when": "约1500–1560年",
+  "indexPlace": "多米尼加 · 锡瓦奥内陆，拉维加省孔塞普西翁德拉维加旧城",
+  "place": "锡瓦奥内陆，拉维加省孔塞普西翁德拉维加旧城",
+  "group": [
+    "佩戴者未详"
+  ],
+  "era": "近现代",
+  "tags": [
+    "考古器物",
+    "腰扣",
+    "珐琅",
+    "早期殖民"
+  ],
+  "evidence": true,
+  "evidenceType": "考古器物",
+  "material": "鎏金及珐琅金属",
+  "short": "博物馆所示腰扣形如底部圆收的小盾片，正面可见对称眼眶与卷曲纹线构成狮面，边部留存斑驳镀饰。",
+  "background": "佛罗里达自然历史博物馆的考古藏品图将此件定为出自拉维加旧城的狮形腰扣。该城在16世纪初随金矿开采扩张，出土服饰配件和其他日用消费品，是观察初期西班牙殖民生活的材料。",
+  "caveat": "博物馆公开照片未给出尺度或原腰带，对应皮带、佩戴方向和穿着者均为示意。示意仅保留小尺度直置盾状狮面，原有珐琅色与镀金分布未完全确定。",
+  "sources": [
+    [
+      "佛罗里达自然历史博物馆 · 狮形腰扣实物图与年代",
+      "https://www.floridamuseum.ufl.edu/histarch/blog/artifact/032-belt-clasp/"
+    ],
+    [
+      "佛罗里达自然历史博物馆 · 孔塞普西翁德拉维加考古",
+      "https://www.floridamuseum.ufl.edu/histarch/research/dominican-republic/concepcion-de-la-vega/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照佛罗里达博物馆的狮面金属腰扣正面，小块盾形面带上缘突起与双眼。新模特展示置于皮带处的尺度，衣件、扣接与色泽按条目标注。",
+    "promptSummary": "突出小型纵向圆收盾牌轮廓、对称狮面、深旧金属和少量色釉，另创皮腰带穿用示意。"
+  }
+}

@@ -11,7 +11,7 @@
   ],
   "short": "项链中心悬一件约4.4厘米高的蹲姿人形石坠。馆方将此类 zemí 坠饰与首领及治疗者的佩戴实践相联系。",
   "body": "加勒比海 · 泰诺传统 · 1983.544.2",
-  "caveat": "馆藏断代跨及1492年，不能给这件坠饰指定欧洲人抵达以前的制作年份；实际佩戴者不详。",
+  "caveat": "馆藏断代跨及 1492 年，具体制作年与佩戴者未详。实穿图中的串珠数量、比例及深色底衣为佩戴示意。",
   "tags": [
     "佩饰实物",
     "考古与馆藏证据"
@@ -29,7 +29,7 @@
   "evidence": true,
   "reference": "images/pre-america-3-reference.webp",
   "caption": "藏品页将主图标为 Public Domain；馆方 Open Access 开放使用（https://www.metmuseum.org/about-the-met/policies-and-documents/open-access）。",
-  "material": "加勒比海 · 泰诺传统",
+  "material": "石",
   "evidenceType": "佩饰实物",
   "yearRange": [
     1201,
@@ -38,10 +38,12 @@
   "country": "多米尼加",
   "referenceKind": "证据参考图",
   "imageReview": {
-    "status": "pending-review",
+    "status": "verified",
     "generatedAt": "2026-12-03",
-    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "method": "逐图核对馆藏正面，确认眼窝、牙列、蹲姿、腰间双孔及与佩戴者的比例。串珠和底衣按条目标注。",
     "promptSummary": "独立合成成年模特实际佩戴石质蹲姿人形坠，按馆藏 4.4 厘米高度控制比例。",
-    "reason": "新主图已生成，等待独立审查者逐张对照史料复核。"
-  }
+    "reviewer": "近现代工作包独立复核"
+  },
+  "dominicanRegion": "地点未详或跨岛关联",
+  "dominicanPeriod": "前殖民时期与泰诺文化"
 }
