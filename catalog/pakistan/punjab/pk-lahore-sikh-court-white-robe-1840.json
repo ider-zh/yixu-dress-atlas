@@ -1,0 +1,51 @@
+{
+  "id": "pk-lahore-sikh-court-white-robe-1840",
+  "title": "拉合尔锡克宫廷肖像里的象牙白褶袍和金色斜带",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "旁遮普与印度河东部平原",
+  "pakistanPeriod": "锡克政权与地方王朝",
+  "date": 1840,
+  "yearRange": [
+    1840,
+    1840
+  ],
+  "when": "1840 年（王室收藏信托编目）",
+  "indexPlace": "巴基斯坦 · 拉合尔的锡克王国宫廷，今巴基斯坦旁遮普省（绘画关联地点）",
+  "place": "拉合尔的锡克王国宫廷，今巴基斯坦旁遮普省（绘画关联地点）",
+  "group": [
+    "男性",
+    "年长者",
+    "宫廷服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "身后绘制的宫廷肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "身后绘制的宫廷肖像",
+  "material": "象牙白折叠头巾、褶摆长袍、青绿系带、金色斜带与臂饰（具体材质未载）",
+  "short": "画中骑者着象牙白贴袖褶袍，胸前可辨青绿系带，另一条宽于系带的金色条带从肩垂向腰侧。头巾斜褶收起，颈后留布尾，前额有小巧饰件。上臂见一圈金色饰边，膝下露出深绿衣段。",
+  "background": "拉合尔画师伊玛目·巴赫什（Imam Bakhsh Lahori）为故主兰吉特·辛格绘制了这幅身后画像。1843 年继任君主舍尔·辛格以此画为礼物赠给维多利亚女王。服饰取自伦敦王室收藏信托 RCIN 452414 的画面，以年长男性宫廷装为例。",
+  "caveat": "画面里的马具压住长袍下部，不能断定整身服装会如何垂落，金色饰件也无法通过画像鉴材。示意使用独立年长模特，补足深绿裤腿和鞋子。",
+  "sources": [
+    [
+      "王室收藏信托 · Maharajah Ranjit Singh，RCIN 452414",
+      "https://www.rct.uk/collection/452414/maharajah-ranjit-singh"
+    ],
+    [
+      "维基共享资源 · RCIN 452414 画面与公有领域标记",
+      "https://commons.wikimedia.org/wiki/File:Posthumous_painting_of_Maharaja_Ranjit_Singh_on_horseback_riding_his_favourite_horse_Layli_by_Imam_Bakhsh_Lahori,_circa_1840.jpg"
+    ]
+  ],
+  "reference": "images/pk-lahore-sikh-court-white-robe-1840-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "pk_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原画骑者的浅色合体袖、上臂金带、青绿系带、斜金带和后垂头巾均入图，采用独立步立姿。白袍下摆和深绿完整裤腿按说明属推定。",
+    "promptSummary": "独立年长模特展示白色贴袖褶袍、细绿系带、金色斜肩带与白头巾，省去马具与肖像构图。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "伊玛目·巴赫什（Imam Bakhsh Lahori）绘，王室收藏信托 RCIN 452414。维基共享资源忠实复制图，Public Domain Mark 1.0。"
+}

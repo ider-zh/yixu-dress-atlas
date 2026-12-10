@@ -1,0 +1,53 @@
+{
+  "id": "pk-chamugar-elder-rolled-wool-cap",
+  "title": "查穆加尔老人佩戴的圆顶厚卷沿羊毛帽",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "吉尔吉特－巴尔蒂斯坦",
+  "pakistanPeriod": "分治、独立与建国初期",
+  "date": 1955,
+  "yearRange": [
+    1955,
+    1956
+  ],
+  "when": "1955–1956 年（彼得·斯诺伊田野照片）",
+  "indexPlace": "巴基斯坦 · 今吉尔吉特－巴尔蒂斯坦吉尔吉特县查穆加尔（Chamugar，照片图注；今 Chamo Ghar）",
+  "place": "今吉尔吉特－巴尔蒂斯坦吉尔吉特县查穆加尔（Chamugar，照片图注；今 Chamo Ghar）",
+  "group": [
+    "男性",
+    "年长者",
+    "头饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野照片"
+  ],
+  "evidence": true,
+  "evidenceType": "田野照片",
+  "material": "当地毛布软帽；上衣纤维未鉴定",
+  "short": "图 14 中白须老人戴浅色软帽，低圆鼓的帽顶紧贴头部，帽沿由帽身松松向外卷成粗圆圈。卷沿上方夹一支小植物，失焦处的衣口仍可辨细窄深边。",
+  "background": "斯诺伊将照片中的老人记为查穆加尔的 Shin 人。在衣着章里，他描述当地男子使用本地毛布制作卷沿帽，而松厚卷沿和拱圆帽顶的旧戴法在田野调查时主要见于老人。",
+  "caveat": "照片仅及肩胸，主图也聚焦帽和领缘；原色未见。植物身份、上衣纤维与具体制帽工艺不详。",
+  "sources": [
+    [
+      "彼得·斯诺伊《Bagrot》英译本 · 查穆加尔长者，图 14（电子书第 113 页）",
+      "https://www.kiu.edu.pk/storage/uploads/01M7MSEDZT5TPWWQR7ZQBMB1J2.pdf#page=113"
+    ],
+    [
+      "彼得·斯诺伊《Bagrot》英译本 · Clothing，毛布帽描述，印刷第 158–159 页",
+      "https://www.kiu.edu.pk/storage/uploads/01M7MSEDZT5TPWWQR7ZQBMB1J2.pdf#page=158"
+    ],
+    [
+      "吉尔吉特－巴尔蒂斯坦官方统计年鉴 · 吉尔吉特县村镇对照（表 3.1）",
+      "https://pndgb.gbit.gov.pk/storage/keyresource_attachments/CtVwwZhnyYyDas4IqRpE0WvyUGb5Ke-metaR0IgU3RhdGlzdGljYWwgWWVhciBCb29rIDIwMjQucGRm-.pdf#page=77"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "pk_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对《Bagrot》图 14 查穆加尔长者、1955–1956 年田野证据和卷沿帽说明。粗卷沿、低软帽顶、细植物和深领边与档案吻合，另用肤色、面部轮廓、向前目光和无手托脸的独立姿态。",
+    "promptSummary": "虚构长者以新角度呈现松厚卷沿、低圆顶的浅色毛帽，保留小植物及一小段上衣领边，配色按黑白明暗示意。"
+  }
+}

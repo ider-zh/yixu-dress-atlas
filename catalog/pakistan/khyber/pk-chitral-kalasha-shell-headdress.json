@@ -1,0 +1,53 @@
+{
+  "id": "pk-chitral-kalasha-shell-headdress",
+  "title": "吉德拉尔卡拉什女孩的白贝头饰与黑袍",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "开伯尔－普什图省与西北山麓",
+  "pakistanPeriod": "分治、独立与建国初期",
+  "date": 1955,
+  "yearRange": [
+    1955,
+    1960
+  ],
+  "when": "照片题名 1955 年，档案地点时段栏列 1955–1960 年",
+  "indexPlace": "巴基斯坦 · 今开伯尔－普什图省吉德拉尔（拍摄地点）",
+  "place": "今开伯尔－普什图省吉德拉尔（拍摄地点）",
+  "group": [
+    "女性",
+    "青少年",
+    "头饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "深色长袍、织物头饰、白色贝饰、纱线绒球与串珠；旧式黑袍多用羊毛",
+  "short": "以画面从左数第二位坐着的年轻穿衣者为准。数道密排白贝横列覆盖低矮的深底头饰，顶部一个深色绒球；黑袍袖口宽松，领边露出少量红蓝串珠。",
+  "background": "意大利史前史研究所保存这张由保罗·格拉齐奥西拍摄的彩色幻灯片。服饰研究和巴基斯坦非物质文化遗产登记均记载，当地卡拉什女性早期长袍的装饰较少，后来才出现更繁密的绣边。",
+  "caveat": "档案未公布画中人的年龄。青少年为据外貌的估计。照片坐姿遮挡衣下围，站姿中的下摆、鞋及头饰垂带部分按地区记录示意。",
+  "sources": [
+    [
+      "意大利史前史研究所 · Chitral 1955: donne kalash，IT-IIPP-FT0001-001158",
+      "https://archivio.openprehistory.org/iipp-web/detail/IT-IIPP-FT0001-001158/chitral-1955-donne-kalash"
+    ],
+    [
+      "南盟文化中心 · Shabnam Bahar Malik 关于卡拉什服饰历史的研究",
+      "https://www.saarcculture.org/wp-content/uploads/2020/07/tktce_Shabnam_Bahar_Malik.pdf#page=5"
+    ],
+    [
+      "巴基斯坦非物质文化遗产国家名录 · Istrizbon Peran Sik",
+      "https://heritage.pakistan.gov.pk/SiteImage/Misc/files/ICH%20Pakistan%20Low.pdf#page=69"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "pk_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对意大利史前史研究所编号 IT-IIPP-FT0001-001158 的吉德拉尔照片和 1955 年照片题名。独立青少年站姿再现坐着者的深底白贝横列头饰、深绒球、黑袍宽袖和少量彩珠。原图未证实精确年龄或背面。",
+    "promptSummary": "虚构年轻模特站姿展示低矮深底白贝横列头饰、顶部单绒球、深黑宽袖长袍及少量暗色串珠。"
+  }
+}

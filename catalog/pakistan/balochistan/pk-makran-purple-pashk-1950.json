@@ -1,0 +1,48 @@
+{
+  "id": "pk-makran-purple-pashk-1950",
+  "title": "马克兰女子的紫绸 pashk 与几何刺绣",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "俾路支斯坦与西南海岸",
+  "pakistanPeriod": "分治、独立与建国初期",
+  "date": 1950,
+  "yearRange": [
+    1940,
+    1960
+  ],
+  "when": "20 世纪中叶（馆藏断代）",
+  "indexPlace": "巴基斯坦 · 今巴基斯坦俾路支斯坦省马克兰沿海地区（馆藏记录的来源地）",
+  "place": "今巴基斯坦俾路支斯坦省马克兰沿海地区（馆藏记录的来源地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "存世实物"
+  ],
+  "evidence": true,
+  "evidenceType": "存世实物",
+  "material": "紫色丝绸、棉与丝刺绣",
+  "short": "馆藏长衣以紫色丝绸为底，胸前两片红边刺绣围住领口，腰下中央长片以窄三角形向上接到胸饰。袖口、衣摆和接缝另有窄刺绣。腰侧收褶令下摆可展开。",
+  "background": "荷兰纺织研究中心将 TRC 2018.2739 记作马克兰的俾路支女子衣物。档案列有工厂织布与手工链针、人字针、钉线等工艺。同馆展览把胸片、袖口和中央长口袋列为俾路支女子长衣常见的刺绣位置。",
+  "caveat": "馆藏只包括长衣，示意的素色头披、裤装及年龄属于展示搭配。其配色和刺绣布局以此件为限。",
+  "sources": [
+    [
+      "纺织研究中心（莱顿）· Dress，TRC 2018.2739",
+      "https://trc-leiden.nl/collection/?trc=TRC%202018.2739"
+    ],
+    [
+      "纺织研究中心（莱顿）· 俾路支服饰展览，含马克兰馆藏原图",
+      "https://trc-leiden.nl/trc-digital-exhibition/index.php/afghan-dress/item/74-baluchi-dress"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照原衣，紫底前襟曲领，两条红边绣片和中央窄尖长片位置吻合。袖缘、下摆线和两侧放量均可辨。",
+    "promptSummary": "成年独立模特穿紫绸长衣，表现对称镶边胸片、腰下尖顶长条刺绣和袖口衣摆窄带，以素色头披和裤装衬托。"
+  }
+}

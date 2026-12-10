@@ -1,0 +1,53 @@
+{
+  "id": "pk-lahore-akbarnama-orange-jama-1593",
+  "title": "《阿克巴纪》拉合尔画页中的橙色束腰长袍",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "旁遮普与印度河东部平原",
+  "pakistanPeriod": "莫卧儿时期与地方政体",
+  "date": 1593,
+  "yearRange": [
+    1590,
+    1595
+  ],
+  "when": "约 1590–1595 年（画页创作年代）",
+  "indexPlace": "巴基斯坦 · 拉合尔，今巴基斯坦旁遮普省（画页制作地）",
+  "place": "拉合尔，今巴基斯坦旁遮普省（画页制作地）",
+  "group": [
+    "男性",
+    "成人",
+    "宫廷服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "手稿细密画"
+  ],
+  "evidence": true,
+  "evidenceType": "手稿细密画",
+  "material": "橙色交叠长袍、浅色头巾与斜带、花纹腰带和橄榄绿下装（纤维未载）",
+  "short": "画页左侧、中间偏上、位于绿色衣衫人物下方的一位侍从，身穿腰身收束、下摆舒展的橙袍，袖段贴合。浅色窄带从肩斜下来与腰带相连，腰前花带垂在橙袍上。下方露出深橄榄绿色腿衣与暗色鞋。",
+  "background": "维多利亚与艾尔伯特博物馆收藏的《阿克巴纪》画页描绘 1562 年莫卧儿皇帝接见伊朗使臣萨义德·贝格。研究者苏珊·斯特朗将这幅后绘场景归于拉合尔的宫廷工坊。阿克巴在 1585–1598 年驻留拉合尔期间，负责图书和手稿的宫廷工作室也随之迁入。",
+  "caveat": "1562 年是图中事件的年代，条目采用画页的创作断代和归属地点。画中浅带还可见回折段，腰前有多道下垂花带，示意简化了回折和垂带数量。衣料纤维、腰间固定方式和鞋后部做法仍需推定。",
+  "sources": [
+    [
+      "古印度与伊朗信托 · Susan Stronge 〈Lahore and the Imperial Mughal Workshops〉，印刷页 23",
+      "https://www.indiran.org/wp-content/uploads/2018/06/Lahore-summaries-web-1.pdf#page=13"
+    ],
+    [
+      "维多利亚与艾尔伯特博物馆 · 《阿克巴接见伊朗使臣》，O9419",
+      "https://collections.vam.ac.uk/item/O9419/akbar-receives-the-iranian-ambassador-painting-lal/"
+    ],
+    [
+      "耶鲁大学出版社 A&AePortal · 原画编目 IS.2:27-1896",
+      "https://aaeportal.com/?id=57791"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "pk_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对应绿衣人下方橙袍侍从，腰际收束的橙色细袖褶袍、浅色肩带、垂前纹样腰带、橄榄腿衣及小花纹头巾可辨。示意的花带改作单条宽垂，原画实际为多条，并调整了站姿。",
+    "promptSummary": "独立成人穿着橙色收腰袍、浅色斜带和腰前花带，搭橄榄色腿衣、浅色包头巾与深鞋。"
+  }
+}

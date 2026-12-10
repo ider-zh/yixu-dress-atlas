@@ -1,0 +1,47 @@
+{
+  "id": "pk-quetta-newborn-cap-wrap",
+  "title": "奎达新生儿的镶边小帽与裹毯",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "俾路支斯坦与西南海岸",
+  "pakistanPeriod": "1971 年后的巴基斯坦",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 9 月",
+  "indexPlace": "巴基斯坦 · 俾路支斯坦省奎达，博兰医疗中心",
+  "place": "俾路支斯坦省奎达，博兰医疗中心",
+  "group": [
+    "男性",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "帽",
+    "裹毯",
+    "新生儿"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "软布帽面与绒面毯；具体纤维未详",
+  "short": "白底小帽额前有深绿色贴片与窄金色边饰，棕色裹毯包到胸前，领口露出少量白底暗红碎纹内衣。",
+  "background": "联合国儿童基金会 2024 年 9 月发布的奎达纪实报道刊有 Shahzaib 拍摄的近照（UNI646056），可辨帽、内衣和毯的层次。",
+  "caveat": "此图示意一套有照片记录的穿着。照片未交代帽毯产地、纤维、具体缝制方式或穿着者所属社群。",
+  "sources": [
+    [
+      "联合国儿童基金会巴基斯坦办公室 · 报道及照片 UNI646056",
+      "https://www.unicef.org/pakistan/stories/newborn-immunity-receives-boost-247-birth-dose-centres-balochistan"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部工作包独立复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照帽前绿色贴片、细金边、白帽底、领边暗红碎纹和棕毯的包覆关系。新图为独立新生儿与中性环境，头部角度、毯缘卷绕和场景均有改变，花毯只按照片保留参考色形。",
+    "promptSummary": "虚构新生儿示意带绿片金边的白帽、露出的碎纹领口与棕色裹毯层次。"
+  }
+}

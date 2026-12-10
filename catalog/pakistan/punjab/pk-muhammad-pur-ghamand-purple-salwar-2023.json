@@ -1,0 +1,45 @@
+{
+  "id": "pk-muhammad-pur-ghamand-purple-salwar-2023",
+  "title": "南旁遮普村庄日常照里的团花披巾与莓紫宽裤",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "旁遮普与印度河东部平原",
+  "pakistanPeriod": "1971 年后的巴基斯坦",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 8 月（照片随报道发表）",
+  "indexPlace": "巴基斯坦 · 南旁遮普 Muhammad Pur Ghamand 村，巴基斯坦（拍摄地点）",
+  "place": "南旁遮普 Muhammad Pur Ghamand 村，巴基斯坦（拍摄地点）",
+  "group": [
+    "女性",
+    "成人",
+    "日常服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻纪实照片",
+  "material": "蓝底团花披巾、绿边、莓紫点纹长衫与同色宽裤（纤维未载）",
+  "short": "画面中右背向镜头的取水者披蓝底长巾，赭金色团花散布在布面，数条小几何纹排列成带，深绿色包边沿巾端垂下。披巾下是一件莓紫色带浅细小点的长衣及同调宽裤，袖口和衣边见窄装饰道。",
+  "background": "联合国儿童基金会用 Juan Haro 的照片记录 2022 年洪涝后南旁遮普的生活。照片题注把地点定为 Muhammad Pur Ghamand 村，画面见村里妇女与女孩一起取水。衣物呈现此时此地户外日常衣着的一个具体例子。",
+  "caveat": "背面照片可核对团花、窄边、衣裤颜色与叠搭，无法确认图案由印花、刺绣还是编织形成，也看不见长衫前部细节和鞋式。示意取独立成年模特的后侧站姿。",
+  "sources": [
+    [
+      "联合国儿童基金会巴基斯坦 · 2023 年报道及 Muhammad Pur Ghamand 村题注",
+      "https://www.unicef.org/pakistan/stories/only-mother-knows-how-pain-feels"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "pk_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。联合国儿基会水塘照片中右侧背身人物的蓝底赭金圆团花、几何狭纹、绿色巾边与莓紫碎点长衣及宽裤清晰对应。采用另立姿，脚部及面料工艺未作史料断言。",
+    "promptSummary": "独立成年模特以后侧姿态展示蓝巾上的赭金团花与绿边，搭莓紫色点纹长衫和宽裤。"
+  }
+}

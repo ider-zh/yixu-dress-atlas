@@ -1,0 +1,51 @@
+{
+  "id": "pk-sharda-patterned-winter-shawl",
+  "title": "尼勒姆河谷沙尔达合照中的花纹头披",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "巴控阿扎德查谟和克什米尔",
+  "pakistanPeriod": "1971 年后的巴基斯坦",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 10 月 14–17 日（尼勒姆河谷高校走访期间）",
+  "indexPlace": "巴基斯坦 · 巴控阿扎德查谟和克什米尔，尼勒姆河谷沙尔达男子学院",
+  "place": "巴控阿扎德查谟和克什米尔，尼勒姆河谷沙尔达男子学院",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "头巾",
+    "披肩",
+    "日常衣着"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "披布及衣裤面料未详",
+  "short": "报告第 12 页右上合照从左数第五人，戴有暗酒红、棕和赭黄花纹的大幅布巾，覆盖头顶并绕过双肩，较宽的赭黄纹边在胸前重叠；披布下露出宽松的玫瑰棕长衫与裤脚。",
+  "background": "当地战略研究中心的高校走访报告把合照识别为尼勒姆河谷沙尔达男子学院。照片记录一件披头及绕肩的实例，和同幅照片中的不同布巾戴法并存。",
+  "caveat": "报告未列确切拍摄日、纤维或工艺名称。日期为走访时段；穿着图示意所见花纹、轮廓和明暗关系。",
+  "sources": [
+    [
+      "CISS AJK · 高校走访报告第 12 页右上照片",
+      "https://cissajk.org.pk/wp-content/uploads/2025/01/kashmir-report.pdf#page=14"
+    ],
+    [
+      "CISS AJK · 尼勒姆河谷高校走访的地点与日期",
+      "https://cissajk.org.pk/strategic-outreach-program-neelum-valley/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部工作包独立复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照报告第 12 页右上合照从左数第五人。新图呈暗酒红底、赭金宽纹缘、覆头围肩与胸前交叠、玫瑰棕衣裤；花瓣细节和披布揭开后所见领边按照片清晰度示意，模特和姿势独立。",
+    "promptSummary": "依沙尔达合照从左数第五人示意酒红赭黄花头披、宽边与玫瑰棕衣裤。"
+  }
+}

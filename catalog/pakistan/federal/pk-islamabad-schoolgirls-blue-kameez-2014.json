@@ -1,0 +1,45 @@
+{
+  "id": "pk-islamabad-schoolgirls-blue-kameez-2014",
+  "title": "伊斯兰堡上学路上的蓝长衫、深开衫和白色宽裤",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "伊斯兰堡首都区",
+  "pakistanPeriod": "1971 年后的巴基斯坦",
+  "date": 2014,
+  "yearRange": [
+    2014,
+    2014
+  ],
+  "when": "2014 年 3 月 4 日（档案照片拍摄日）",
+  "indexPlace": "巴基斯坦 · 伊斯兰堡，巴基斯坦首都区（拍摄地点）",
+  "place": "伊斯兰堡，巴基斯坦首都区（拍摄地点）",
+  "group": [
+    "女性",
+    "儿童",
+    "上学穿着"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻纪实照片",
+  "material": "蓝色长衫、深色开衫、白宽裤和白色披巾（纤维未载）",
+  "short": "照片左中正在跨步的一位女孩把白色杜帕塔披过头顶，巾端向身后落下。深色长袖外衣下露出及膝的蓝色长衫（kameez），白色萨尔瓦尔宽裤（salwar）在脚踝收拢。",
+  "background": "美联社摄影记者 Muhammed Muheisen 于 2014 年 3 月 4 日拍下几位伊斯兰堡女孩结伴上学。照片能对照相似的上下装组合与不同的披巾方式。条目依据其中一人的衣着，记录这组学生衣物的层次和配色。",
+  "caveat": "照片说明确认上学场景，未载校名、校服规定、纤维与开衫扣合细节。示意使用独立儿童模特和室内站姿，鞋为低调补足。",
+  "sources": [
+    [
+      "美联社 AP Photos · Pakistani girls struggle to be educated，见 2014 年 3 月 4 日题注",
+      "https://apimagesblog.com/blog/2014/10/10/pakistani-girls-struggle-to-be-educated"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "pk_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照美联社涉水照左中学生，保留白头披、黑深色长袖外衣、露出的蓝色及膝长衫和白色宽裤收脚。改作室内站立，鞋、暗外衣扣子和巾尾方向为展示安排。",
+    "promptSummary": "独立学童站姿示意蓝长衫、白宽裤、深开衫和白色头巾的叠穿。"
+  }
+}
