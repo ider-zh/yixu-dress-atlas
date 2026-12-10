@@ -1,0 +1,56 @@
+{
+  "id": "bw-mochudi-cronin-fringed-shawl",
+  "title": "莫丘迪女子的单肩格纹流苏披布",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "莫丘迪与卡特伦",
+  "botswanaPeriod": "贝专纳保护国时期",
+  "date": 1929,
+  "yearRange": [
+    1919,
+    1939
+  ],
+  "when": "约 1919–1939 年，依摄影档案活动期编目，单张未见确切年份",
+  "indexPlace": "博茨瓦纳 · 卡特伦区莫丘迪，重刊文章标注的摄影关联地点",
+  "place": "卡特伦区莫丘迪，重刊文章标注的摄影关联地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物长衣、披布和系头布，纤维待考",
+  "short": "浅色及踝长衣外侧搭深色格纹大披布，披布跨过一侧肩膀斜覆前身，有一处可见的扣合位置和长流苏。深色印花布在头部结成厚褶。",
+  "background": "Sandy Grant 重刊 Alfred Duggan-Cronin 的莫丘迪女子肖像，并以其说明摄影师在当地留下的人物服装资料。本条仅采用出版附图中长衣、披布与头布的关系。",
+  "caveat": "以摄影档案活动期作近似索引，莫丘迪博物馆藏有 1919 年同摄影师拍摄的当地照片，单张拍摄日期未公布。照片是黑白印相，衣物纤维、真实色相、扣件结构和鞋未获证实，复原画面略去头顶竹编容器。",
+  "sources": [
+    [
+      "Mmegi · Sandy Grant 重刊 Duggan-Cronin 摄影及莫丘迪女子图注",
+      "https://www.mmegi.bw/ampArticle/188460"
+    ],
+    [
+      "文章附图原链接",
+      "https://www.mmegi.bw/uploads/imported_images/2016/march/02/php66B2.tmp.jpg"
+    ],
+    [
+      "麦格雷戈博物馆摄影档案项目 · 1919–1939 年摄影活动范围",
+      "https://www.plparchive.com/duggan-cronin-archive/"
+    ],
+    [
+      "莫丘迪 Phuthadikobo 博物馆 · 藏品与 1919 年摄影资料",
+      "https://www.acsu.buffalo.edu/~grant/museum.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照原照的单肩斜覆、大格纹与长流苏，以及浅色及踝拼接衣、深底浅点厚头巾。编织容器已略去，明暗替代未知色相，姿态另做。",
+    "promptSummary": "浅色有拼接和底部细缝的及踝裙衣，单肩斜披深大格纹流苏布，深底浅点厚系头布。模特与站姿独立生成。"
+  }
+}

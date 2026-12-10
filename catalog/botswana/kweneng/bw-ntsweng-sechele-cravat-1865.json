@@ -1,0 +1,51 @@
+{
+  "id": "bw-ntsweng-sechele-cravat-1865",
+  "title": "恩茨文塞切莱的深翻领外衣与纹样领巾",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "莫莱波洛莱与奎嫩",
+  "botswanaPeriod": "茨瓦纳诸政体与地方社会",
+  "date": 1865,
+  "yearRange": [
+    1865,
+    1865
+  ],
+  "when": "1865 年 8 月 23 日，档案照片",
+  "indexPlace": "博茨瓦纳 · 恩茨文（Ntsweng，今莫莱波洛莱旧址），拍摄地点",
+  "place": "恩茨文（Ntsweng，今莫莱波洛莱旧址），拍摄地点",
+  "group": [
+    "男性",
+    "成人",
+    "首领"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片中的正式服"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片中的正式服",
+  "material": "深色外衣织物、丝质领巾（摄影研究记录）",
+  "short": "无帽版侧面像显示深色宽翻领外衣和浅底细纹领巾，领巾高绕颈部并露出前垂部分。",
+  "background": "Gustav Theodor Fritsch 在 1865 年于恩茨文为巴奎纳首领塞切莱拍照。摄影档案研究讨论了他的礼服、丝巾和讲道穿着，并说明戴帽版与本条选用的出版版存在差异。",
+  "caveat": "以无帽胸像的可见部位为准，原片无法确定配色、细纹重复、领巾的准确结法及外衣纤维。独立模特采用浅色领巾与深色外衣表现影调。",
+  "sources": [
+    [
+      "Dietrich 与 Bank，Fritsch 摄影图谱，1865 年 8 月 23 日恩茨文",
+      "https://www.keithdietrich.co.za/An_Eloquent_Picture_Gallery.pdf#page=50"
+    ],
+    [
+      "Wikimedia Commons，1865 年塞切莱档案照片与版权说明",
+      "https://commons.wikimedia.org/wiki/File:Sechele_Gustav_Fritsch_1865.jpg"
+    ]
+  ],
+  "reference": "images/bw-ntsweng-sechele-cravat-1865-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。无帽侧照可辨深色宽翻领和高绕颈部的浅色小纹领巾，另有向前垂片。新模特和展示角度独立，结法、纤维及精确配色为推定。",
+    "promptSummary": "用独立人物半身照展示深色宽翻领外衣和高绕的浅底细纹领巾，头部无帽。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Gustav Theodor Fritsch，1865 年拍摄，馆藏柏林民族学博物馆，维基共享资源标注公有领域；保留全幅并转换为 WebP。"
+}

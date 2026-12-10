@@ -1,0 +1,52 @@
+{
+  "id": "bw-serowe-seretse-short-suit",
+  "title": "塞罗韦少年塞雷茨的浅衣短裤与长袜",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "塞罗韦、马哈拉佩与中部",
+  "botswanaPeriod": "贝专纳保护国时期",
+  "date": 1928,
+  "yearRange": [
+    1926,
+    1932
+  ],
+  "when": "约 1926–1932 年，据档案身份与儿童年龄估计",
+  "indexPlace": "博茨瓦纳 · 博茨瓦纳中部塞罗韦，档案所记拍摄地点",
+  "place": "博茨瓦纳中部塞罗韦，档案所记拍摄地点",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "上衣、短裤、帽和袜均呈织物外观；纤维不详",
+  "short": "合照中央儿童穿浅色翻领长袖上衣和齐膝短裤，配垂檐软帽、深色长袜及浅色腕环。",
+  "background": "伦敦大学亚非学院原照题作摄政期间的察凯迪·卡马、幼年塞雷茨·卡马与塞玛内。塞雷茨于 1921 年出生，1925 年成为班瓜托首领，察凯迪随后摄政。原照只定为二十世纪初，条目根据人物身份与年龄缩窄浏览年代。",
+  "caveat": "黑白影像没有提供纤维、确切色调及鞋面质地。衣服背面及开襟闭合关系不可见；示意采用简洁浅色，不代表普遍的儿童礼服。",
+  "sources": [
+    [
+      "SOAS 特藏照片数字版，One More Voice，CWM/LMS/Africa/Photographs/Box 7/File 51/25",
+      "https://onemorevoice.org/html/transcriptions/liv_021023_ART.html"
+    ],
+    [
+      "《牛津国家人物传记词典》，塞雷茨·卡马",
+      "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580892770"
+    ],
+    [
+      "1926–27 年保护地报告，塞罗韦接见与摄政背景",
+      "https://libsysdigi.library.illinois.edu/ilharvest/Africana/Books2011-05/466540/466540_1926_1927/466540_1926_1927_opt.pdf#page=7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "bw_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。中央儿童的垂檐帽和浅翻领长袖搭配及膝短裤、深长袜、腕部细浅环均对应。鞋和衣服背部未照见，复原鞋属推定。",
+    "promptSummary": "独立儿童模型穿浅色小翻领长袖衣、同色及膝裤、浅色罩帽、深色及膝袜和素鞋，保留浅色细腕圈。"
+  }
+}

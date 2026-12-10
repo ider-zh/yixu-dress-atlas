@@ -1,0 +1,54 @@
+{
+  "id": "bw-lokgwabe-nama-patchwork-2017",
+  "title": "洛克瓦贝纳马工作坊的黄边拼布裙",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "卡拉哈迪南部",
+  "botswanaPeriod": "共和国时期",
+  "date": 2017,
+  "yearRange": [
+    2017,
+    2017
+  ],
+  "when": "2017 年 9 月 27 日，工作坊照片日期",
+  "indexPlace": "博茨瓦纳 · 卡拉哈迪区洛克瓦贝（Lokgwabe），展衣及技艺培训地点",
+  "place": "卡拉哈迪区洛克瓦贝（Lokgwabe），展衣及技艺培训地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "服装实物照片"
+  ],
+  "evidence": true,
+  "evidenceType": "服装实物照片",
+  "material": "多色印花布、纯黄镶边与彩色扣件；纤维未鉴定",
+  "short": "照片右上挂置衣样以豆绿细花衣身为底，黄色沿 V 领和前扣边镶嵌，短袖、收腰和宽褶裙见绿粉拼布。",
+  "background": "照片记录纳米比亚纳马手艺人埃塞尔蕾萨·伊萨克斯在博茨瓦纳卡拉哈迪洛克瓦贝举办的纳马拼布（tanakoma）培训。条目呈现右上悬挂样衣，记录此次技艺交流所见。",
+  "caveat": "照片仅见样衣前面，裙下缘受遮挡。全裙长度、后片和面料纤维未确认；独立真人图展示衣样与人体的关系，不把现场参与者当作原穿用者。",
+  "sources": [
+    [
+      "Nichodimas，纳马拼布培训照片，洛克瓦贝，2017",
+      "https://commons.wikimedia.org/wiki/File:Nama_Ladies_Patchork_Training_in_Lokgwabe_Village,_Botswana.jpg"
+    ],
+    [
+      "Cultural Survival，洛克瓦贝与卡拉哈迪纳马社区",
+      "https://www.culturalsurvival.org/index.php/pt-br/node/15196"
+    ],
+    [
+      "证据照片授权",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/bw-lokgwabe-nama-patchwork-2017-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "bw_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。与原照上方靠右悬挂的样衣相比，绿底细花、黄色沿领及门襟的包边、一线黄腰带和红绿交错裙料均对应。未见全裙下缘与后片，袖口和鞋配色按复原示意。",
+    "promptSummary": "以独立成年模特复原右上悬挂样衣，突出细花豆绿上身、窄黄 V 领开襟、黄短袖口和腰带、柔色竖拼褶裙。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Nichodimas 摄，CC BY 4.0，原照整幅缩放并转换为 WebP。"
+}

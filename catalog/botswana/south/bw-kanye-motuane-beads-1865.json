@@ -1,0 +1,48 @@
+{
+  "id": "bw-kanye-motuane-beads-1865",
+  "title": "坎耶莫图阿内的细头箍与叠戴珠饰",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "卡涅与南部",
+  "botswanaPeriod": "茨瓦纳诸政体与地方社会",
+  "date": 1865,
+  "yearRange": [
+    1865,
+    1865
+  ],
+  "when": "1865 年 8 月，摄影考证日期",
+  "indexPlace": "博茨瓦纳 · 博茨瓦纳南部坎耶，原照拍摄地",
+  "place": "博茨瓦纳南部坎耶，原照拍摄地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "小珠与浅色带，材质待考",
+  "short": "莫图阿内的侧像可见贴近发面的窄浅色箍带和小坠耳饰。正面与侧面分别记录紧叠的浅色短珠串及两侧垂落的较长珠串。",
+  "background": "古斯塔夫·特奥多尔·弗里奇 1865 年到坎耶拍摄班瓦凯策人物。Keith Dietrich 与 Andrew Bank 的考证图录将图 166 至 167 标为首领加塞伊齐韦之妻莫图阿内，提供发面、耳侧及颈部珠饰的两个视角。",
+  "caveat": "黑白相片支持珠粒、排列、形状和相对明暗，珠材、色相及系结未明。前胸毛面织物只见局部，复原下层素衣用于展示。未加入照片看不到的下装。",
+  "sources": [
+    [
+      "Keith Dietrich 与 Andrew Bank，Gustav Fritsch 摄影考证，图 166–167（EM-SMB/32/841-840）",
+      "https://www.keithdietrich.co.za/An_Eloquent_Picture_Gallery.pdf#page=47"
+    ],
+    [
+      "同书，1865 年的坎耶访问与拍摄记录",
+      "https://www.keithdietrich.co.za/An_Eloquent_Picture_Gallery.pdf#page=46"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。并看正、侧两张原相，复原保留了斜绕浅箍、耳部小垂饰、紧叠的多道细珠以及两侧较长的浅珠；前胸少量毛质表面和底衣处理仅为展示。",
+    "promptSummary": "使用面貌与姿态独立的成年模特展示斜贴窄浅箍、耳坠、同心几层小珠及两侧长珠段，略示前胸毛面。"
+  }
+}

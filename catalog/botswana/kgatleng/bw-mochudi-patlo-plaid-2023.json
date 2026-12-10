@@ -1,0 +1,50 @@
+{
+  "id": "bw-mochudi-patlo-plaid-2023",
+  "title": "莫丘迪婚俗活动中的蓝格流苏披毯与白线裙边",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "莫丘迪与卡特伦",
+  "botswanaPeriod": "共和国时期",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 4 月 22 日，摄影档案",
+  "indexPlace": "博茨瓦纳 · 卡特伦区莫丘迪，摄影者标注地点",
+  "place": "卡特伦区莫丘迪，摄影者标注地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "格纹披毯、头布和裙装，纤维待考",
+  "short": "取照片最右侧女子。蓝色头布、横竖相交的深浅蓝纹流苏毯与蓝裙同用，裙摆处有白色横线及锯齿线。",
+  "background": "摄影者 Christian Baffy 将活动标注为莫丘迪的 patlo magadi。一众参加者穿相近蓝色调，格纹尺度和裙脚装饰有别，本条依照片右端一人的组合记录。",
+  "caveat": "人物面朝侧背，内搭仅露出浅色局部，鞋和披毯正面系法不可见。复原换用虚构人物并以简素鞋表现未见部位。",
+  "sources": [
+    [
+      "维基共享资源 · Christian Baffy：Dignity in tradition，原图和说明",
+      "https://commons.wikimedia.org/wiki/File:Dignity_in_tradition.jpg"
+    ],
+    [
+      "原照片许可证 · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/bw-mochudi-patlo-plaid-2023-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。与合照最右人物相符，包头蓝布、深浅蓝方格披毯及流苏、蓝裙下部白双线与锯齿带均可辨。图示正面系法、浅内搭边缘和鞋保留推定。",
+    "promptSummary": "以独立成人模特展示原照最右人物的深浅蓝格流苏肩毯、低结蓝头布和带白线锯齿裙边的蓝裙。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Christian Baffy，《Dignity in tradition》，2023 年 4 月 22 日，维基共享资源，CC BY-SA 4.0；全图缩放并转为 WebP。"
+}

@@ -22,6 +22,7 @@
 | `cubaPeriod`、`cubaRegion` | 古巴八期服饰时间线及四个地理分组。条目按有据的出土、制作、穿用或影像地点分组，并注明跨越现代政区的历史或社群关联。 |
 | `cameroonPeriod`、`cameroonRegion` | 喀麦隆八期服饰时间线与地方分区。按原始馆藏或摄影地点编目，跨境流动、年代区间和未确认地点在条目中注明。 |
 | `congoKinshasaPeriod`、`congoKinshasaRegion` | 刚果民主共和国八期服饰时间线与地方分区。按原始馆藏或摄影地点编目，跨境流动、年代区间和未确认地点在条目中注明。 |
+| `botswanaPeriod`、`botswanaRegion` | 博茨瓦纳八期服饰时间线与地域索引。原始史料注明地点性质、具体年代和分期依据。 |
 | `namibiaPeriod`、`namibiaRegion` | 纳米比亚八期服饰时间线与地域索引。按现国界归档，具体地点、归属和断代依据见条目。 |
 | `zimbabwePeriod`、`zimbabweRegion` | 津巴布韦八期服饰时间线与地方分区。按原始馆藏或摄影地点编目，跨境流动、年代区间和未确认地点在条目中注明。 |
 | `mozambiquePeriod`、`mozambiqueRegion` | 莫桑比克七期服饰时间线和六个地理分区。按图证所载出土、制作、穿用或拍摄地点分区，地点不详的单列。 |

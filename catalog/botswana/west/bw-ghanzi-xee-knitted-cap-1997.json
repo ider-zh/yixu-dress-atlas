@@ -1,0 +1,50 @@
+{
+  "id": "bw-ghanzi-xee-knitted-cap-1997",
+  "title": "甘齐长者的砖红奶白针织沿帽",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "杭济与西部卡拉哈里",
+  "botswanaPeriod": "共和国时期",
+  "date": 1997,
+  "yearRange": [
+    1997,
+    1997
+  ],
+  "when": "1997 年 3 月 9–15 日，档案照片",
+  "indexPlace": "博茨瓦纳 · 甘齐区格鲁特拉赫特（Groote Laagte），拍摄地点",
+  "place": "甘齐区格鲁特拉赫特（Groote Laagte），拍摄地点",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "红白针织帽、斜条帽带、浅色织物拉链上衣；纤维未鉴定",
+  "short": "砖红软沿帽有奶白横线、连续斜短纹和乳白沿边，另绕蓝灰斜条帽带，配浅蓝拉链衣与奶白短立领。",
+  "background": "安赫利娜·范阿赫特贝赫拍摄的甘齐区幻灯片，题注称照片中的 Xee Franca 为年长的猎人。条目聚焦其个人帽与上衣的材料外观和组合。",
+  "caveat": "针法、纤维和帽带完整结法均未记录。复原图的砖红饱和度略高。原照仅见上半身，复原保留其范围并使用独立模特。",
+  "sources": [
+    [
+      "莱顿大学非洲研究中心，Angeline A. van Achterberg 档案 5-069",
+      "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_van_Achterberg_Collection_-_5_-_069_-_The_old_hunter_Xee_Franca_with_a_knitted_cap_looks_us_into_the_sun_-_Groote_Laagte,_Botswana,_9-15_March_1997.tif"
+    ],
+    [
+      "证据照片授权",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/bw-ghanzi-xee-knitted-cap-1997-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "bw_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。卷沿帽的奶白横线、连续斜短纹、奶白缘及蓝灰斜条帽带皆对应，浅蓝拉链外衣与短立领保留。帽身砖色较源照更饱和，具体色值随照明和媒介变化。",
+    "promptSummary": "用独立长者半身照表现红白软沿针织帽、斜条布带、粉蓝拉链上衣和暖白小立领。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Angeline A. van Achterberg 摄，莱顿大学非洲研究中心，5-069，CC BY-SA 4.0；原照整幅缩放并转换为 WebP。"
+}

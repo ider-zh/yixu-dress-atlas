@@ -1,0 +1,48 @@
+{
+  "id": "bw-maun-ketisitswe-dark-jacket",
+  "title": "马翁韦内拉街坊长者的深短外套与浅色长裤",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "恩加米兰与奥卡万戈",
+  "botswanaPeriod": "共和国时期",
+  "date": 2000,
+  "yearRange": [
+    1999,
+    2000
+  ],
+  "when": "1999–2000年田野调查期间（2007年发表）",
+  "indexPlace": "博茨瓦纳 · 马翁（Maun）韦内拉（Wenela）街坊，拍摄于住宅外",
+  "place": "马翁（Maun）韦内拉（Wenela）街坊，拍摄于住宅外",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野照片"
+  ],
+  "evidence": true,
+  "evidenceType": "田野照片",
+  "material": "深色短外套、浅色内搭与长裤；外衣表面有微光，材质未鉴定",
+  "short": "柯蒂西茨韦坐在家门口，身穿深色宽袖短外套、浅色领口内衫和浅直筒裤，脚穿浅色系带鞋。",
+  "background": "人类学家 Christopher Morton 在恩加米兰1999–2000年的田野调查中记录马翁居民生活。论文图5拍摄曾在南非矿区和本地企业工作的柯蒂西茨韦，并提供其家屋和衣着的日常情境。",
+  "caveat": "田野时间来自作者致谢，照片未单列日期。年龄阶段依据照片外观，确切年龄未载。黑白照片无法确认织物、皮革性质、闭合细部或实际色值，正面站姿衣褶为示意。",
+  "sources": [
+    [
+      "Christopher Morton · 《Remembering the House》，含田野年代和图5",
+      "https://www.academia.edu/202217/Remembering_the_House_Memory_and_Materiality_in_Northern_Botswana"
+    ],
+    [
+      "Architexturez · 原文图5照片",
+      "https://architexturez.net/file/morton2007-5-png"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（中西工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原照门口人物的深色敞短外套、鼓量长袖、白内衫和浅色宽裤、浅鞋均有对应。源图只支持皮革样光泽，确切皮种与站姿衣褶仍待考。",
+    "promptSummary": "独立年长虚构男模穿深色松袖短夹克、浅领内搭、浅直筒裤和浅系带鞋，保留档案明暗关系。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "bw-bosutswe-green-bead-coil",
+  "title": "博苏茨韦遗址的金属绕丝与绿色珠饰残件",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "塞罗韦、马哈拉佩与中部",
+  "botswanaPeriod": "铁器时代后期与区域交流",
+  "date": 1300,
+  "yearRange": [
+    700,
+    1700
+  ],
+  "when": "约 700–1700 年（遗址使用期，单件层位待确认）",
+  "indexPlace": "博茨瓦纳 · 博苏茨韦（Bosutswe），今中部区 Mashoro 一带遗址，出土地点",
+  "place": "博苏茨韦（Bosutswe），今中部区 Mashoro 一带遗址，出土地点",
+  "group": [
+    "身份待考"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古饰物残件"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰物残件",
+  "material": "金属绕丝与绿色珠，单件合金成分未核",
+  "short": "图 5.1 为一段密集绕卷的暗色金属丝，靠近一端留一颗凸出的绿色短珠。",
+  "background": "研究将这段博苏茨韦出土器物解释为可能的绕丝珠项饰残件。发掘研究同时说明遗址存在多个阶段，金属、玻璃及其他饰件来自不同层位。",
+  "caveat": "单件制作年代未能从图版确认，1300 年为本条导航锚点。细绳、颈部位置、残件在人体上的比例和完整形态为演示，佩戴者未知。",
+  "sources": [
+    [
+      "Marilee Wood，博苏茨韦项饰残件，图 5.1",
+      "https://wiredspace.wits.ac.za/bitstream/handle/10539/277/Thesis.pdf#page=61"
+    ],
+    [
+      "Denbow 与 Miller，博苏茨韦金属工艺",
+      "https://www.jstor.org/stable/43135433"
+    ],
+    [
+      "剑桥大学库，表 9.2 博苏茨韦遗址年代",
+      "https://api.repository.cam.ac.uk/server/api/core/bitstreams/64360441-68a0-4718-926f-ed7c09aa3026/content#page=23"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照图5.1中微弯密绕的暗色金属件，一端附近的凸绿短珠、间隙及残缺末端都在；细绳、吊挂情况、服装、残件实际长短和使用者只是展示性示意。",
+    "promptSummary": "以独立现代模特和细绳展示单段深色金属绕丝与端部附近一颗绿色短珠，避免补造完整首饰。"
+  }
+}

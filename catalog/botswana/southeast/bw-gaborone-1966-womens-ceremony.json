@@ -1,0 +1,48 @@
+{
+  "id": "bw-gaborone-1966-womens-ceremony",
+  "title": "哈博罗内独立仪式照片中的浅花冠与深外衣",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "哈博罗内、洛巴策与东南",
+  "botswanaPeriod": "自治与独立建国",
+  "date": 1966,
+  "yearRange": [
+    1966,
+    1966
+  ],
+  "when": "1966 年 9 月 30 日，档案照片",
+  "indexPlace": "博茨瓦纳 · 哈博罗内国民议会处，独立宣誓现场",
+  "place": "哈博罗内国民议会处，独立宣誓现场",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片中的仪式服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片中的仪式服饰",
+  "material": "织物外衣与头饰、珠状项饰；具体材质未详",
+  "short": "宣誓照片最左一位女子以浅色花簇头饰搭深色外衣和浅衣，胸面两侧各见浅色枝形饰样。",
+  "background": "Kutlwano 档案照片记录博茨瓦纳独立之日的宣誓。独立时间、地点和仪式由博茨瓦纳《每日新闻》历史资料互证。此条只取站于照片左侧的女性，记录可见衣装。",
+  "caveat": "黑白原图未记录确切色彩、面料、冠饰固定或饰样究竟缝在外衣还是别在衣上，本条不推定穿着者姓名或裙摆。",
+  "sources": [
+    [
+      "Kutlwano 档案照片，维基共享资源外链",
+      "https://commons.wikimedia.org/wiki/File:Botswana_Independence,_1966.png"
+    ],
+    [
+      "博茨瓦纳《每日新闻》，1966 年 9 月 30 日宣誓记录",
+      "https://dailynews.gov.bw/news-detail/31255"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。照片最左人物的浅色花簇头饰、浅珠短链、深色翻领外件、浅内层及两侧枝形浅饰均对应。款式某些边线和扣合、色值、面料、花簇固定均由图中局部推定。",
+    "promptSummary": "以独立成人模特呈现浅花簇冠饰、短浅珠、深浅叠穿和开襟附近的一对浅枝饰样。"
+  }
+}

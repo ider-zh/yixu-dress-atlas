@@ -3584,3 +3584,35 @@ test("Namibia keeps evidence across all eight periods and nine named regions", (
   assert.equal(new Set(records.map(item => item.namibiaRegion).filter(region => region !== "地点未详")).size, 9);
   assert(records.some(item => item.id === "na-erongo-ostrich-eggshell-bead" && item.yearRange[1] < 0));
 });
+
+test("Botswana shows its eight historical periods before records load", () => {
+  const atlas = load("?view=time&country=博茨瓦纳",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "博茨瓦纳"))');
+  assert.equal(atlas.node("#heading").textContent, "博茨瓦纳服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#botswana-region-filter").hidden, true);
+});
+
+test("Botswana direct links combine the northwestern region and premodern archaeological periods", () => {
+  const query = new URLSearchParams({ view: "time", country: "博茨瓦纳",
+    botswanaRegion: "恩加米兰与奥卡万戈", period: "早期聚落与石器时代" });
+  const atlas = load("?" + query + "#bw-tsodilo-white-paintings-eggshell-beads");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#botswana-region").value, "恩加米兰与奥卡万戈");
+  assert(atlas.evaluate('getItems().some(item => item.id === "bw-tsodilo-white-paintings-eggshell-beads")'));
+  atlas.evaluate('setCountry("纳米比亚")');
+  assert.equal(atlas.node("#botswana-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("botswanaRegion"), false);
+});
+
+test("Botswana dress evidence covers ten regions as well as children, adults, and elders", () => {
+  const atlas = load("?view=time&country=博茨瓦纳");
+  const records = atlas.evaluate("getItems()");
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(records.map(item => item.botswanaRegion)).size, 10);
+  assert(records.every(item => item.imageReview?.status === "verified"));
+});

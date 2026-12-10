@@ -1,0 +1,53 @@
+{
+  "id": "bw-tsodilo-white-paintings-eggshell-beads",
+  "title": "措迪洛白色岩画岩棚的鸵鸟蛋壳圆珠",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "恩加米兰与奥卡万戈",
+  "botswanaPeriod": "早期聚落与石器时代",
+  "date": -26000,
+  "yearRange": [
+    -34400,
+    1500
+  ],
+  "when": "史前（按岩棚已发表早期样本编目，照片中各珠年代未标）",
+  "indexPlace": "博茨瓦纳 · 措迪洛山白色岩画岩棚（White Paintings Shelter），出土地点",
+  "place": "措迪洛山白色岩画岩棚（White Paintings Shelter），出土地点",
+  "group": [
+    "身份待考"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古珠饰"
+  ],
+  "evidence": true,
+  "evidenceType": "考古珠饰",
+  "material": "鸵鸟蛋壳",
+  "short": "研究图版 1c 第 9 号横列显示五颗厘米以下的蛋壳薄圆珠，中央为圆孔，大小和色泽不一。",
+  "background": "Miller 与 Wang 的比较研究按出土遗址展示样本。白色岩画岩棚有跨时代沉积，研究也列有该遗址的晚更新世样本；原图的并排是研究展示而非原始佩戴组合。",
+  "caveat": "图 1c 没有逐颗标出原层位，年代范围用于呈现史前脉络。主图用独立现代模特与细绳展示尺寸和形态，组合、佩戴位置及原穿戴者未知。",
+  "sources": [
+    [
+      "Miller 与 Wang，鸵鸟蛋壳珠比较研究，图 1c",
+      "https://pure.mpg.de/rest/items/item_3360732_2/component/file_3360734/content#page=2"
+    ],
+    [
+      "联合国教科文组织，措迪洛早期测年",
+      "https://whc.unesco.org/uploads/nominations/1021.pdf#page=57"
+    ],
+    [
+      "CC BY 4.0 许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/bw-tsodilo-white-paintings-eggshell-beads-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。以图1c第9号原相对照，五颗扁环正中央穿孔和棕粉、米褐、灰紫的深浅差别可辨；陈列将散珠并排挂在细绳，逐颗比例与孔径为近似示意，组合和原佩处未明。",
+    "promptSummary": "按图 1c 第 9 号横列展示浅灰褐、奶白及细微色差的五颗小型薄圆蛋壳珠和中央穿孔。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Jennifer F. Miller 与 Yiming V. Wang，《Nature》601 (2022)，图 1c 第 9 号白色岩画岩棚横列，CC BY 4.0。裁剪至该横列并转换为 WebP。"
+}

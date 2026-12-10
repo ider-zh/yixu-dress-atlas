@@ -1,0 +1,47 @@
+{
+  "id": "bw-mmadinare-newborn-pink-wrap",
+  "title": "马迪纳雷新生儿的粉底白花包巾",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "塞罗韦、马哈拉佩与中部",
+  "botswanaPeriod": "共和国时期",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "约 2022 年（项目与图像文件时期）",
+  "indexPlace": "博茨瓦纳 · 马迪纳雷（Mmadinare）当地医疗机构，报道所记拍摄地",
+  "place": "马迪纳雷（Mmadinare）当地医疗机构，报道所记拍摄地",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片中的婴儿织物"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片中的婴儿织物",
+  "material": "带绒面外观的印花织物；纤维未详",
+  "short": "组照中包裹新生儿的织物为粉底白花，贴近头部的可见折边为浅粉素面。",
+  "background": "联合国人口基金图片故事记录马迪纳雷村母亲在当地医疗机构分娩和接受产后照护。选用组照中成年人怀抱新生儿的一幅，观察衣物叠层与围裹的配色。",
+  "caveat": "原图主要显示花纹外层及头边，未能确认是同一织物的反面还是分件，头边的抬起角度、背面和扣结也未见。索引年份参照原图文件名中的截图日期与项目资料，实际拍摄日期未公布。",
+  "sources": [
+    [
+      "联合国人口基金东南非区域办公室，马迪纳雷组照及说明",
+      "https://esaro.unfpa.org/en/photo-essay-provision-integrated-srhrhiv-and-sgbv-services"
+    ],
+    [
+      "组照原图",
+      "https://esaro.unfpa.org/sites/default/files/Slider%20Images/screenshot_2022-07-21_at_11.14.36.png"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。封面实照见粉底白花外层和近头部的素淡粉布缘，独立新生儿图都保留。内外是否分件、头部折角、花形及包裹细部不能由照片确认。",
+    "promptSummary": "独立虚构的新生儿使用粉底白花软织物围裹，素粉边绕头，参考花形和折层，不重现原照成人、地点或身份。"
+  }
+}
