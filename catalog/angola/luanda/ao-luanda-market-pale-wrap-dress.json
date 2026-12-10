@@ -1,0 +1,45 @@
+{
+  "id": "ao-luanda-market-pale-wrap-dress",
+  "title": "罗安达鱼市工作者的浅头巾与短袖衣",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "罗安达与近郊",
+  "angolaPeriod": "独立战争与去殖民化",
+  "date": 1968,
+  "yearRange": [
+    1960,
+    1975
+  ],
+  "when": "1960–1975 年（历史图册覆盖区间）",
+  "indexPlace": "安哥拉 · 罗安达鱼市；具体摊位市场未见题注",
+  "place": "罗安达鱼市；具体摊位市场未见题注",
+  "group": [
+    "女性",
+    "成人",
+    "劳动者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史纪实照片",
+  "material": "浅色织物；纤维未知",
+  "short": "图中前景站立者以高包裹的浅头巾配浅色短袖衣，袖端有轻微起伏，前身较素。",
+  "background": "Rita Garcia 的《Luanda Como Ela Era（1960–1975）》以图像记录葡属时期末段城市生活。第16个PDF页的鱼市照片可辨数人，条目取正中央站立、低头处理货物的一位。",
+  "caveat": "书页未标摄影日及个人姓名，索引采用全书范围。原照黑白，仅确认浅色相对明度，无法区分下层是衣身连续部分还是独立围覆衣件；包头布纹、腰缝及衣边为推定。",
+  "sources": [
+    [
+      "Rita Garcia，《Luanda Como Ela Era（1960–1975）》PDF 第16页，鱼市照片",
+      "https://padlet-uploads.storage.googleapis.com/199985709/45e4011817df06604714988e2297f237/Luanda_Como_ela_era__1960_1975____Rita_Garcia.pdf#page=16"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_central",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。鱼市照中央工作者的高包裹浅头巾、轻微起伏的短袖缘、较素衣身与不规则深小点见于复原。腰缝、领缘及下摆形状为示意。",
+    "promptSummary": "独立成人女模站立展示鱼市前景人物的高褶浅色头巾、浅短袖衣及腰前衣面，省略道具和其他人。"
+  }
+}

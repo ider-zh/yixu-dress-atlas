@@ -1,0 +1,43 @@
+{
+  "id": "ao-cazenga-newborn-chevron-wrap",
+  "title": "卡曾加新生儿的白裹毯与灰白曲折纹织物",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "罗安达与近郊",
+  "angolaPeriod": "和平时期的安哥拉",
+  "date": 2017,
+  "yearRange": [
+    2017,
+    2017
+  ],
+  "when": "2017 年 7 月，报道日期",
+  "indexPlace": "安哥拉 · 罗安达卡曾加的卡茹埃鲁斯医院产科，原照所记地点",
+  "place": "罗安达卡曾加的卡茹埃鲁斯医院产科，原照所记地点",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片中的婴儿包裹"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片中的婴儿包裹",
+  "material": "白色有绒面外观的织物、灰白曲折纹织物；纤维未详",
+  "short": "产房合影中，深浅相间的灰白曲折纹布出现在婴儿胸前，外层为向上围托头部的厚白裹毯。",
+  "background": "联合国儿童基金会 2017 年在罗安达卡曾加的出生登记报道中记录了父母抱着新生儿的场景。以画面中成人臂弯内的婴儿为对象，保留织物的叠接和围裹方式。",
+  "caveat": "画面无法确认内层是衣物还是另一层毯子，背面、尺寸与材料也未记。穿着图中的褶量和婴儿姿势为独立展示。",
+  "sources": [
+    [
+      "联合国儿童基金会安哥拉，2017 年卡曾加出生登记报道与照片",
+      "https://www.unicef.org/angola/stories/crian%C3%A7as-recem-nascidas-ja-podem-ser-registadas-nas-maternidades"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。Laid-flat presentation is visually distinct from the family photo. White rounded plush outer wrap, narrow white material at the neck and gray-white repeated chevrons correspond to the source. The larger uninterrupted chevron area is a presentation choice.",
+    "promptSummary": "独立新生儿模型示意绒白外裹、颈部浅折边及灰白曲折纹内层，保持脸部无遮挡。"
+  }
+}

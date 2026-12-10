@@ -1,0 +1,45 @@
+{
+  "id": "ao-cunene-eva-school-blouse-2020",
+  "title": "库内内省青少年的白色课堂衬衫",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "库内内与南部边境",
+  "angolaPeriod": "和平时期的安哥拉",
+  "date": 2020,
+  "yearRange": [
+    2020,
+    2020
+  ],
+  "when": "2020 年，按报告与图片署名",
+  "indexPlace": "安哥拉 · 库内内省（Cunene），报告图注明确省份",
+  "place": "库内内省（Cunene），报告图注明确省份",
+  "group": [
+    "女性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "白色布料与浅色纽扣，成分未记录",
+  "short": "教室照片前景的 16 岁学生穿白色短袖衬衫，低立领向前打开成 V 形，前中以窄门襟扣合。",
+  "background": "联合国儿童基金会 2020 年上半年安哥拉人道形势报告记录了库内内省的学童。图注标明 Breno Lucano 摄影，照片中 16 岁的 Eva 坐在课桌前。",
+  "caveat": "课桌遮挡下摆与下装，档案可核验范围为衬衫可见部分。复原的深色下装与书本均为展示设定。",
+  "sources": [
+    [
+      "联合国儿童基金会 · 安哥拉 2020 年上半年形势报告，库内内 16 岁学生照片",
+      "https://www.unicef.org/media/74521/file/Angola-Sitrep-Jan-June-2020.pdf#page=5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（协调工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照最前方学生，白色前襟、短袖、窄开领与舒适度对应。衣长、鞋和下身在桌后不可辨，图按既有说明用素衣搭配。",
+    "promptSummary": "虚构青少年在浅暖色背景独立站立，展示白色平整短袖衬衫、低立领、V 形开口和窄纽扣门襟。"
+  }
+}

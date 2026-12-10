@@ -1,0 +1,45 @@
+{
+  "id": "ao-mbanza-spotted-cap-dark-mantle-2020",
+  "title": "姆班扎刚果年长传统权威代表的斑纹帽与深色披布",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "扎伊尔与北部刚果",
+  "angolaPeriod": "和平时期的安哥拉",
+  "date": 2020,
+  "yearRange": [
+    2020,
+    2020
+  ],
+  "when": "2020 年（图89题注）",
+  "indexPlace": "安哥拉 · 姆班扎刚果（Mbanza Kongo），图题所记人物任职地方",
+  "place": "姆班扎刚果（Mbanza Kongo），图题所记人物任职地方",
+  "group": [
+    "男性",
+    "年长者",
+    "地方权威代表"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代新闻照片",
+  "material": "斑纹帽面、斑纹与素色披覆织物；原料待考",
+  "short": "照片中年长男性戴浅黄褐底带深斑的低圆筒帽，帽前可辨少量浅部件，胸前斑纹一侧与另一侧纯深色大幅披布并置。",
+  "background": "Délcia Bosso 2021年设计研究的图89注明2020年新闻图，图注将人物说明为姆班扎刚果传统权威的协调员，引自 Angop。条目记录该次胸像中帽子、斑纹层与深布叠戴关系。照片外观可辨年长，原题未写实际岁数。",
+  "caveat": "未见下装、披布下沿、背面或系法。图案是否来自真实皮毛、浅部件的成分均未知；以布面呈现，人物身份与表情不予仿制。",
+  "sources": [
+    [
+      "Délcia Bosso，《Design Semi-artesanal》，图89，印刷页124（PDF 页125），引 Angop 2020",
+      "https://comum.rcaap.pt/server/api/core/bitstreams/b41c1af7-df8c-440a-9388-63c02574bb62/content#page=125"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_central",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。图89位于印刷124页左下，低斑纹帽的浅部件、胸前斑布、彩织底层及穿着者左肩宽深披布相符。轮廓、材质和斑纹排列为示意。",
+    "promptSummary": "独立年长男模半身照示意低圆筒斑纹帽、胸前斑纹及穿着者左肩纯深色宽披布，省略背景家具。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ao-kuito-elder-light-headwrap",
+  "title": "奎托长者的浅色折头巾与宽领长衣",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "万博、比耶与中央高地",
+  "angolaPeriod": "独立建国与内战时期",
+  "date": 1994,
+  "yearRange": [
+    1994,
+    1994
+  ],
+  "when": "1994 年 4 月 22 日，档案照片",
+  "indexPlace": "安哥拉 · 比耶省奎托，红十字国际委员会照片题注的安置营地",
+  "place": "比耶省奎托，红十字国际委员会照片题注的安置营地",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "浅色头巾和衣身织物，纤维未详",
+  "short": "站在合影中央的年长者以薄浅布贴头折裹，配宽 V 形领口、长袖和约至膝下的宽松浅衣。",
+  "background": "红十字国际委员会摄影师 Thierry Gassmann 于 1994 年 4 月 22 日记录奎托一处临时安置营地。档案号 V-P-AO-N-00308-35。本条只关注中央年长女性的个人衣着。",
+  "caveat": "单色照片可确认服装明暗、领口和头巾基本结构，纤维、领内层、袖口裁缝、裙摆长度细节及穿鞋方式没有完整记录。新图以简单灰鞋作展示。",
+  "sources": [
+    [
+      "红十字国际委员会影像档案，V-P-AO-N-00308-35",
+      "https://avarchives.icrc.org/Picture/33099"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。中央长者的浅头布、V 领和长袖宽松浅衣吻合，裙摆至膝下；复原的便鞋属于展示补足。",
+    "promptSummary": "独立长者以浅色贴头布配宽 V 领长袖膝下衣衫，全身自然站姿。"
+  }
+}

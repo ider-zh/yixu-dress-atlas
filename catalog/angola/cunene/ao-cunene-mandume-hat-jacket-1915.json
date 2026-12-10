@@ -1,0 +1,53 @@
+{
+  "id": "ao-cunene-mandume-hat-jacket-1915",
+  "title": "库安亚马国王曼杜梅的宽檐帽与深色西式外套",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "库内内与南部边境",
+  "angolaPeriod": "葡萄牙殖民扩张与统治",
+  "date": 1915,
+  "yearRange": [
+    1915,
+    1915
+  ],
+  "when": "1915 年，按档案照片图注",
+  "indexPlace": "安哥拉 · 今库内内省纳马孔德（Namacunde），1915 年会见时位于争议中的边境中立地带",
+  "place": "今库内内省纳马孔德（Namacunde），1915 年会见时位于争议中的边境中立地带",
+  "group": [
+    "男性",
+    "成人",
+    "首领"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "帽、裁制外套、背心及衬衫，纤维未考",
+  "short": "前排戴深色宽檐低顶帽的曼杜梅身穿深浅分层的西式外套和背心，领间与胸口露出亮色衬片。",
+  "background": "史家在讨论曼杜梅（Mandume ya Ndemufayo）与普里查德会见时，刊出 1915 年图 29。书中明确合影拍于当时的边境中立地带纳马孔德；今天纳马孔德为安哥拉库内内省一市镇。",
+  "caveat": "单色照片仅能确认分层、轮廓与明暗，帽体材质、准确色相、领间细小配件以及被挡住的下装不能确证。复原聚焦上半身，省略合照道具。",
+  "sources": [
+    [
+      "美国国会图书馆 · 安哥拉第一次世界大战史，第 227 页，曼杜梅合影图 29",
+      "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/86/45/2020718645/2020718645.pdf#page=228"
+    ],
+    [
+      "美国国会图书馆 · 同书第 226 页，纳马孔德会见与拍摄背景",
+      "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/86/45/2020718645/2020718645.pdf#page=227"
+    ],
+    [
+      "安哥拉政府 · 库内内省与纳马孔德市镇资料",
+      "https://www.governo.gov.ao/provincia/cunene"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（协调工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原图坐姿人物的宽檐、浅可见衫领、深背心与开襟外套关系得到保留。小颈饰、布料与下装按已有注记为推定。",
+    "promptSummary": "虚构成年男子上身试穿低顶深色宽檐帽、深色长袖翻领外套和深背心，保留领口与胸前浅色衬片的明暗反差。"
+  }
+}

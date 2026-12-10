@@ -1,0 +1,49 @@
+{
+  "id": "ao-lumbu-type44-talc-bead",
+  "title": "姆班扎刚果伦布遗址的 44 型滑石珠",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "扎伊尔与北部刚果",
+  "angolaPeriod": "地方政体与大西洋贸易",
+  "date": 1850,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "约 19 世纪的玻璃珠同层，单件制作年未确认",
+  "indexPlace": "安哥拉 · 扎伊尔省姆班扎刚果，伦布（Lumbu）遗址 H17 探方第 6 单元，出土地点",
+  "place": "扎伊尔省姆班扎刚果，伦布（Lumbu）遗址 H17 探方第 6 单元，出土地点",
+  "group": [
+    "身份待考"
+  ],
+  "era": "近现代",
+  "tags": [
+    "考古饰物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古饰物",
+  "material": "滑石为主，含少量石英",
+  "short": "该珠为芥末褐色短筒形，端部有缺损。论文记录残件约 9 毫米长，圆孔直径 5.6 毫米。",
+  "background": "2014 年伦布遗址发掘出该枚石珠。实验室分析显示材质以滑石为主。同层出土了 19 世纪波希米亚玻璃珠与威尼斯玻璃制品，提供堆积背景。",
+  "caveat": "同层玻璃珠提供索引依据，滑石珠本身的制作与埋藏年代未单测。细绳、颈部位置、底衣及佩戴者为展陈演示。",
+  "sources": [
+    [
+      "Costa 等，伦布 44 型滑石珠研究，图 1",
+      "https://link.springer.com/article/10.1007/s12520-023-01723-6"
+    ],
+    [
+      "CC BY 4.0 许可",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "reference": "images/ao-lumbu-type44-talc-bead-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。The mustard-olive short tube, large central hole and uneven chipped lip are legible, with size credible relative to the model. The object-only source and model portrait are distinctly composed. Keep the threading and necklace position labeled as illustrative.",
+    "promptSummary": "独立现代穿着演示，以一枚小型芥末褐短筒珠保留圆孔、缺边及磨痕，细绳仅用于展示。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Mafalda Costa 等，《Archaeological and Anthropological Sciences》15, 22 (2023)，图 1，CC BY 4.0；保留三视角和标尺，缩放并转为 WebP。"
+}

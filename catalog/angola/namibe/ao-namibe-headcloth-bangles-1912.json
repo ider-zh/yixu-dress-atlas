@@ -1,0 +1,44 @@
+{
+  "id": "ao-namibe-headcloth-bangles-1912",
+  "title": "莫萨梅德斯女子的宽垂头巾、串珠与叠镯",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "纳米贝沿岸",
+  "angolaPeriod": "葡萄牙殖民扩张与统治",
+  "date": 1912,
+  "yearRange": [
+    1912,
+    1912
+  ],
+  "when": "1912 年，按影像出版年",
+  "indexPlace": "安哥拉 · 纳米贝省莫萨梅德斯（Moçâmedes），图版题注所指地点",
+  "place": "纳米贝省莫萨梅德斯（Moçâmedes），图版题注所指地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史图版"
+  ],
+  "evidence": true,
+  "evidenceType": "历史图版",
+  "material": "头巾织物、细珠和圈形腕饰，成分未考",
+  "short": "图版右侧女子的深色头巾顶端宽圆、两侧下垂，胸前数股浅色细珠成环，前臂密叠窄圈状饰件。",
+  "background": "纽约公共图书馆的馆藏图版出自 José Pereira do Nascimento 和 A. Alexandre de Mattos 1912 年在里斯本出版的《A colonisação de Angola》。该图版记录莫萨梅德斯两位女子，本条依据右侧人物清楚可辨的三种配饰。",
+  "caveat": "1912 年为出版年，拍摄日期未详。黑白图版无法鉴定原色、材质或精确佩戴法；复原以棕色头巾、浅色细珠和金属色叠镯表现明暗，素色有袖上衣仅供配饰展示。",
+  "sources": [
+    [
+      "纽约公共图书馆 · 莫萨梅德斯女子馆藏图版",
+      "https://old-digitalcollections.nypl.org/items/510d47e0-2140-a3d9-e040-e00a18064a99"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（协调工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照原图右侧女性，双侧下垂深头布、浅叠串、宽腕饰位置对应；棕色及脖颈和腰以下的现代覆盖衣为展示搭配。",
+    "promptSummary": "独立成人模特戴两侧宽垂的深巾、数股浅色胸前珠链和宽束细镯，以素色上衣和新构图表现配饰。"
+  }
+}

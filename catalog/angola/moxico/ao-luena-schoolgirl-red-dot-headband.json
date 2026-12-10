@@ -1,0 +1,49 @@
+{
+  "id": "ao-luena-schoolgirl-red-dot-headband",
+  "title": "卢埃纳小学生的红底白点发带与白衬衫",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "莫希科与东部高地",
+  "angolaPeriod": "和平时期的安哥拉",
+  "date": 2018,
+  "yearRange": [
+    2018,
+    2018
+  ],
+  "when": "2018 年摄，2019 年 5 月刊载",
+  "indexPlace": "安哥拉 · 莫希科省卢埃纳，第 141 号学校，报道所记拍摄地",
+  "place": "莫希科省卢埃纳，第 141 号学校，报道所记拍摄地",
+  "group": [
+    "女性",
+    "儿童",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "红白印花头布、白色衬衫和深色裙料，纤维未详",
+  "short": "校内纪实照片右侧的女孩戴宽幅红底白圆点布发带，穿短袖白翻领衬衫，下搭深底浅点裙。",
+  "background": "联合国儿童基金会安哥拉办公室发表第 141 号学校的照片故事，配图署名 Marco Prates，年份为 2018 年。庭院及教室照片所见发带和白衬衫相互印证，图录采用庭院照片右侧的穿搭。",
+  "caveat": "照片拍到裙面局部，其确切层数、长度、背面与鞋履无法确定。示意重绘裙面浅点和折量，模特为独立人物。",
+  "sources": [
+    [
+      "联合国儿童基金会安哥拉，卢埃纳第 141 号学校的照片故事",
+      "https://www.unicef.org/angola/en/stories/felicidade-and-domingas-invite-you-guided-tour-their-school-angola"
+    ],
+    [
+      "同一学校的 2018 年图片报道",
+      "https://www.unicef.org/angola/en/stories/everyone-wins-when-schools-become-child-friendly-and-angola-shows-why"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。与参照右侧女孩的红底浅圆点头带、白翻领短袖和可见深底浅点裙一致；完整裙身为推定。",
+    "promptSummary": "独立女童以红底白点宽发带搭白翻领短袖衬衫和深色浅点裙，仅展示到膝附近。"
+  }
+}

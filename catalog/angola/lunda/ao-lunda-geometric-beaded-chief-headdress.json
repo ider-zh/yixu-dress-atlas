@@ -1,0 +1,49 @@
+{
+  "id": "ao-lunda-geometric-beaded-chief-headdress",
+  "title": "乔奎或隆达的深浅三角珠饰首领头饰",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "隆达地区",
+  "angolaPeriod": "葡萄牙殖民扩张与统治",
+  "date": 1900,
+  "yearRange": [
+    1880,
+    1920
+  ],
+  "when": "十九世纪末至二十世纪初，馆藏断代",
+  "indexPlace": "安哥拉 · 安哥拉；馆方归属乔奎或隆达，隆达地区为文化索引，实际制作地未细记",
+  "place": "安哥拉；馆方归属乔奎或隆达，隆达地区为文化索引，实际制作地未细记",
+  "group": [
+    "成人",
+    "男性",
+    "首领"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "material": "植物纤维、棉、染色纱及缀珠",
+  "short": "宽下冠排列深浅三角珠纹，上叠收腰喇叭口冠，两侧圆凸珠饰下各垂一条条纹短坠。",
+  "background": "斯宾塞艺术博物馆藏 0000.1704 登记为安哥拉制作的首领头饰，作者归属乔奎或隆达。实物约高 25 厘米、宽 28 厘米，可见编织结合了缀珠。博物馆以首领头饰登记，未附个人肖像。",
+  "caveat": "实物只说明材料、珠纹与可见结构。佩戴时与额头的相对高度、支撑方式、珠序小细节、佩戴者具体身份与所搭衣服均未记录。素衫作展陈底衣。",
+  "sources": [
+    [
+      "斯宾塞艺术博物馆，首领头饰 0000.1704",
+      "https://spencerart.ku.edu/art/collections-online/object/32516"
+    ],
+    [
+      "隆达北省，敦多博物馆与区域艺术资料",
+      "https://lunda-norte.ao/visite/destinos/44"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。喇叭口双层冠、深浅三角珠纹、侧珠凸饰及条纹短垂饰吻合实物；独立模特。",
+    "promptSummary": "准确展示馆藏宽下冠、收腰开口上冠、浅深三角珠纹、两侧珠球与短垂坠，采用独立虚构成年人。"
+  }
+}

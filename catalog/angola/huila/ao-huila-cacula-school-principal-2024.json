@@ -1,0 +1,45 @@
+{
+  "id": "ao-huila-cacula-school-principal-2024",
+  "title": "威拉省卡库拉女校长的姜黄翻领外套",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "威拉高原",
+  "angolaPeriod": "和平时期的安哥拉",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年，按照片署名与 12 月 18 日报道",
+  "indexPlace": "安哥拉 · 威拉省卡库拉（Cacula），8 月 16 日小学",
+  "place": "威拉省卡库拉（Cacula），8 月 16 日小学",
+  "group": [
+    "女性",
+    "成人",
+    "学校管理人员"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "现代翻领外套与圆领内搭，纤维未详",
+  "short": "照片中的校长穿姜黄色长袖缺口翻领外套，外套敞穿，内搭浅蓝灰圆领上衣。",
+  "background": "联合国儿童基金会 2024 年报道威拉省卡库拉一所小学的包容教育实践。在办公环境中拍摄的照片记录了 33 岁校长 Adelina Mujanga 的工作衣着。",
+  "caveat": "办公桌遮挡下装。纤维与衣物来源未记录；复原采用新的模特、姿势和背景，并省略个人饰件。",
+  "sources": [
+    [
+      "联合国儿童基金会安哥拉 · 卡库拉包容教育学校报道及照片",
+      "https://www.unicef.org/angola/historias/uma-escola-que-abra%C3%A7a-inclus%C3%A3o-e-promove-um-ambiente-saud%C3%A1vel-e-acolhedor-para-todas"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（协调工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原图可辨敞口姜黄外衣、缺口翻领和浅蓝灰内衫，主图保留肩部叠搭；正面下缘和闭合方式依展示补足。",
+    "promptSummary": "以新姿势展示姜黄色缺口翻领长袖外套，以及敞开外套内的浅蓝灰圆领衫。"
+  }
+}

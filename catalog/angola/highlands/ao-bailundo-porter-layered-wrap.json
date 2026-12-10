@@ -1,0 +1,50 @@
+{
+  "id": "ao-bailundo-porter-layered-wrap",
+  "title": "巴伊隆杜搬运者的浅色叠裹衣与低帽",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "万博、比耶与中央高地",
+  "angolaPeriod": "地方政体与大西洋贸易",
+  "date": 1881,
+  "yearRange": [
+    1876,
+    1886
+  ],
+  "when": "约 1876–1886 年，馆藏断代",
+  "indexPlace": "安哥拉 · 巴伊隆杜（今万博省），照片题名所指的人员来源；摄影地点未详",
+  "place": "巴伊隆杜（今万博省），照片题名所指的人员来源；摄影地点未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "浅深两色织物、帽与项绳；纤维未详",
+  "short": "人物戴深色贴头低帽，胸前叠数股细绳；浅色无袖裹衣在腰胯垂出叠边，下见较深的及膝织物。",
+  "background": "荷兰国立博物馆藏图版 RP-F-2001-7-683-21 出自 Cunha Moraes 的西非摄影集。印本题为巴伊隆杜搬运者，馆方将照片制作地点登记在安哥拉。照片保留这个人物如何叠穿织物的个案，搬运器具不纳入服饰。",
+  "caveat": "暖灰原照可辨褶向、边缘和深浅，确切织料、项绳纤维、穿法和色相未记，衣背和鞋履按展示需要处理。",
+  "sources": [
+    [
+      "荷兰国立博物馆，RP-F-2001-7-683-21",
+      "https://id.rijksmuseum.nl/200655743"
+    ],
+    [
+      "公有领域标记",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "reference": "images/ao-bailundo-porter-layered-wrap-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。贴头深帽、叠绕胸绳、浅无袖衣及到膝深下层吻合原照；正面叠边为据侧视图的合理推定。",
+    "promptSummary": "独立成年男模穿浅色折裹衣、深色齐膝底层、贴头低帽和多股细项绳，双手放松，不复述原照工作装备。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "José Augusto da Cunha Moraes，约 1876–1886 年，Rijksmuseum RP-F-2001-7-683-21，Public Domain Mark 1.0；从原书扫描裁取右页照片并旋转为正向。"
+}

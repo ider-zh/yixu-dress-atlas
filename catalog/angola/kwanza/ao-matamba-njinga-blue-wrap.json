@@ -1,0 +1,49 @@
+{
+  "id": "ao-matamba-njinga-blue-wrap",
+  "title": "马坦巴水彩图中的浅蓝裹衣与红绿宽边裙",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "宽扎河流域",
+  "angolaPeriod": "恩东戈、马坦巴与罗安达",
+  "date": 1666,
+  "yearRange": [
+    1665,
+    1668
+  ],
+  "when": "1665–1668 年（阿拉尔迪手稿绘成期）",
+  "indexPlace": "安哥拉 · 马坦巴王国，今安哥拉宽扎北部一带，图像所指地区",
+  "place": "马坦巴王国，今安哥拉宽扎北部一带，图像所指地区",
+  "group": [
+    "女性",
+    "成人",
+    "首领"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史手稿水彩"
+  ],
+  "evidence": true,
+  "evidenceType": "历史手稿水彩",
+  "material": "画中为包裹织物与珠串，实际纤维和珠料未详",
+  "short": "阿拉尔迪手稿第 10 图右前正坐者的上身为浅蓝横褶裹衣，下搭红裙，裙缘饰宽绿带及多道浅点纹。",
+  "background": "卡瓦齐手稿以水彩表现恩津加与随从。耶鲁图像研究将第 10 图与 1687 年印本中的恩津加图版关联，并指出两版的构图细节有所调整。本条依据手稿右前坐姿主体观察服装。",
+  "caveat": "水彩支持衣物的层叠、相对配色与饰边，接缝、完整腰背、珠粒材料和头顶小型装饰的归属仍待核实。复原突出肩下至裙摆。",
+  "sources": [
+    [
+      "耶鲁大学 MAVCOR，卡瓦齐阿拉尔迪手稿 C 卷，第 10 图",
+      "https://mavcor.yale.edu/material-objects/giovanni-antonio-cavazzi-missione-evangelica-al-regno-del-congo-araldi-manuscript"
+    ],
+    [
+      "Cécile Fromont，卡瓦齐原稿与 1687 年印本图版索引，第 17 页",
+      "https://mavcor.yale.edu/sites/default/files/article_pdf/depicting_kongo_final_2.pdf#page=17"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。The seated figure’s pale blue horizontal folds, red skirt, wide green lower band edged with light dots and stacked short neckwear read clearly on the standing model. Distinct pose, framing and background. Head ornament and waist attachment remain uncertain as stated.",
+    "promptSummary": "以独立成年人物展示浅蓝横褶裹布、红裙绿宽边与浅点纹、两重短珠链，画中手持道具省略。"
+  }
+}

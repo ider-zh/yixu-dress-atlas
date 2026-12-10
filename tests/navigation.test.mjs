@@ -3616,3 +3616,38 @@ test("Botswana dress evidence covers ten regions as well as children, adults, an
   assert.equal(new Set(records.map(item => item.botswanaRegion)).size, 10);
   assert(records.every(item => item.imageReview?.status === "verified"));
 });
+
+test("Angola shows eight timeline periods before its catalogue is present", () => {
+  const atlas = load("?view=time&country=安哥拉",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "安哥拉"))');
+  assert.equal(atlas.node("#heading").textContent, "安哥拉服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#angola-region-filter").hidden, true);
+});
+
+test("Angola combines Kwanza region and the Ndongo-Matamba period", () => {
+  const query = new URLSearchParams({ view: "time", country: "安哥拉",
+    angolaRegion: "宽扎河流域", period: "恩东戈、马坦巴与罗安达" });
+  const atlas = load("?" + query + "#ao-matamba-njinga-blue-wrap");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#angola-region").value, "宽扎河流域");
+  assert(atlas.evaluate('getItems().some(item => item.id === "ao-matamba-njinga-blue-wrap")'));
+  atlas.evaluate('setCountry("博茨瓦纳")');
+  assert.equal(atlas.node("#angola-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("angolaRegion"), false);
+});
+
+test("Angola has verified dress from the coast, northern enclaves, and eastern and southern regions", () => {
+  const atlas = load("?view=time&country=安哥拉");
+  const records = atlas.evaluate("getItems()");
+  for (const region of ["卡宾达飞地", "扎伊尔与北部刚果", "宽扎河流域", "罗安达与近郊",
+    "隆达地区", "莫希科与东部高地", "本格拉与中部海岸", "纳米贝沿岸", "库内内与南部边境"]) {
+    assert(records.some(item => item.angolaRegion === region), region);
+  }
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified"));
+});

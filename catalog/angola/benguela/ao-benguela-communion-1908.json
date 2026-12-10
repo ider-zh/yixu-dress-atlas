@@ -1,0 +1,45 @@
+{
+  "id": "ao-benguela-communion-1908",
+  "title": "本格拉皇家学校男童初领圣体礼服",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "本格拉与中部海岸",
+  "angolaPeriod": "葡萄牙殖民扩张与统治",
+  "date": 1908,
+  "yearRange": [
+    1908,
+    1908
+  ],
+  "when": "1908 年，按学校合影图注",
+  "indexPlace": "安哥拉 · 本格拉省本格拉，皇家学校（Escola Real de Benguela）",
+  "place": "本格拉省本格拉，皇家学校（Escola Real de Benguela）",
+  "group": [
+    "男性",
+    "儿童",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "裁制服装、长袜与鞋，纤维及鞋材未核实",
+  "short": "合影最右侧的男童身穿浅色翻领短外套、细扣背心和膝下收脚裤，配高领浅色领结、深长袜和深色鞋。",
+  "background": "1908 年的合影记录本格拉皇家学校学生初领圣体。照片右端的孩子穿浅套装，深长袜与同排女孩的浅色长裙形成对照。",
+  "caveat": "黑白影像可读服装层次和明暗，年龄、面料、实际色相及裤脚扣数均不详。复原以象牙浅色和深灰分别示意明暗。",
+  "sources": [
+    [
+      "历史展览《种族主义与公民身份》 · 本格拉皇家学校初领圣体合影",
+      "https://grahamcopekoga.com/racisms/flyer/racism-and-citizenship-portuguese.pdf#page=10"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（协调工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照原图右前男孩，保留浅色分层上衣与裤、浅颈饰以及深及膝袜；颜色、前扣和鞋面未能由单色照独证。",
+    "promptSummary": "虚构男童全身三分之二侧面，试穿浅翻领短外套与扣背心、浅领结和膝下收束短裤、深色长袜与系带鞋。"
+  }
+}

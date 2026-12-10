@@ -1,0 +1,49 @@
+{
+  "id": "ao-cazenga-white-school-shirt-2024",
+  "title": "卡曾加小学课堂中的儿童白短袖翻领衫",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "罗安达与近郊",
+  "angolaPeriod": "和平时期的安哥拉",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年（摄影署年，报道于2025年）",
+  "indexPlace": "安哥拉 · 罗安达卡曾加（Cazenga），第3027号学校",
+  "place": "罗安达卡曾加（Cazenga），第3027号学校",
+  "group": [
+    "儿童",
+    "男性",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代教育纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代教育纪实照片",
+  "material": "白色衬衫面料；纤维未注明",
+  "short": "正面儿童身穿近白色短袖衬衫，前襟有扣线，宽而平的翻领下露出深色内层。",
+  "background": "UNICEF Angola 的教育项目报道采用 Carlos Cesar 2024年课堂照片，在图注辨认前景儿童为第3027号学校三年级、年9岁。记录实际到校着装，不推定学校普遍制服标准。",
+  "caveat": "原照坐姿且腰以下未入镜，复原图用另一虚构儿童、站姿和不同环境，只呈现可核对的上身。衬衫成分、个人下装和精确尺码未载。",
+  "sources": [
+    [
+      "UNICEF Angola，卡曾加学校项目报道及 Carlos Cesar 摄影图注",
+      "https://www.unicef.org/angola/historias/metodologia-estimula-habilidades-de-leitura-e-numeracia-dos-alunos"
+    ],
+    [
+      "UNICEF 原图，AIC_Cazenga_2024",
+      "https://www.unicef.org/angola/sites/unicef.org.angola/files/styles/media_large_image/public/AIC-78.webp?itok=KRTWY6Ah"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_central",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。前景学童的开口宽翻领、深色短内层、白衣前缘、短袖与晒褶均可在复原正面确认，肩袖姿态及下摆细节由独立站姿示意。",
+    "promptSummary": "独立虚构学龄男童以站姿展示第3027号学校照片前景白色短袖翻领衫和少量深色内衫，不补画下装。"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ao-luanda-coarse-side-panel-1899",
+  "title": "罗安达街边成年男子的深外衣与粗面浅衣片",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "罗安达与近郊",
+  "angolaPeriod": "葡萄牙殖民扩张与统治",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "1899 年（原书出版）",
+  "indexPlace": "安哥拉 · 圣保罗德罗安达（Saint-Paul-de-Loanda），今罗安达；图册所记",
+  "place": "圣保罗德罗安达（Saint-Paul-de-Loanda），今罗安达；图册所记",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史印刷照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史印刷照片",
+  "material": "粗面织物与深浅色衣片；纤维未详",
+  "short": "街边坐姿照片留有深色长袖、上身较浅的大片粗面纹理、宽直的灰调裤腿及深色脚踝层。",
+  "background": "James Vandrunen 的1899年《Heures africaines. L’Atlantique-Le Congo》第212页记录了坐在罗安达一处街侧墙前的男子。书中用当时的职业或处境标签描述他，没有提供身份或年龄，本条仅取衣物证据。",
+  "caveat": "印刷半色调和坐姿遮住细节，不能确认前片原来是独立外搭还是同一服装的接片。染色、织物成分以及鞋、袜与裤腿的接法均为示意。",
+  "sources": [
+    [
+      "British Library 原书第212页，大英图书馆扫描经 Wikimedia Commons 发布",
+      "https://commons.wikimedia.org/wiki/File:212_Saint-Paul-de-Loanda._-_Un_mendiant.jpg"
+    ]
+  ],
+  "reference": "images/ao-luanda-coarse-side-panel-1899-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_central",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。1899年书页的深长袖、不规则粗面浅衣片、灰宽直裤腿与深脚踝层均与复原相符。鞋袜、深衣下缘和衣片接法为示意。",
+    "promptSummary": "使用独立成年男模站姿，保留深色长袖、粗面浅衣片、宽灰调长裤及深色脚踝。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "James Vandrunen，1899，《Heures africaines. L’Atlantique-Le Congo》p.212；British Library HMNTS 010095.i.26，Mechanical Curator Collection，Wikimedia Commons 公有领域标记；原图完整转为 WebP。"
+}
