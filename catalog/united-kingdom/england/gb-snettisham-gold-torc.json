@@ -1,0 +1,50 @@
+{
+  "id": "gb-snettisham-gold-torc",
+  "title": "斯内蒂舍姆窖藏的粗绞丝金银颈环",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "英格兰",
+  "ukPeriod": "史前社会与铁器时代",
+  "date": -75,
+  "yearRange": [
+    -100,
+    -50
+  ],
+  "when": "公元前 1 世纪前半",
+  "indexPlace": "英国 · 今英格兰诺福克郡斯内蒂舍姆肯山（出土地）",
+  "place": "今英格兰诺福克郡斯内蒂舍姆肯山（出土地）",
+  "group": [
+    "穿着者未详"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古器物",
+    "颈饰",
+    "铁器时代",
+    "金工"
+  ],
+  "evidence": true,
+  "evidenceType": "考古器物",
+  "material": "金银合金",
+  "short": "八股金属绳扭成刚性的粗环，开口两端各有一个带圆孔的厚环形端饰。整件颈环外径约 19.9 厘米。",
+  "background": "大英博物馆藏品 1951,0402.2 出自肯山铁器时代窖藏。环身以 64 根金属丝分束绞制。其发现时同另外一件颈环和一只手镯相连，缠在金属绳中的硬币为埋藏年代提供线索。",
+  "caveat": "窖藏没有记录具体穿着者、衣着或确切端饰朝向。肩衣和成人示范模特为复原选择。",
+  "sources": [
+    [
+      "大英博物馆 · 斯内蒂舍姆大颈环 1951,0402.2",
+      "https://www.britishmuseum.org/collection/object/H_1951-0402-2"
+    ],
+    [
+      "大英博物馆 · Google Arts & Culture 馆藏图",
+      "https://artsandculture.google.com/asset/the-great-torc-from-snettisham/aQG9cczOQ5nFsw?hl=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_scotland",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对大英博物馆 1951,0402.2 正面原图。粗金属绞束、开口两端的厚圆环端饰及双圆孔、略张开的大围度可辨。新模特与素色衬衣用于示意，环端面纹细部简化。",
+    "promptSummary": "依可见的粗绞丝、对置圆形端饰和前开口生成独立成人穿着示意。"
+  }
+}

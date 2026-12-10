@@ -1,0 +1,50 @@
+{
+  "id": "gb-skaill-thistle-silver-clasp",
+  "title": "奥克尼斯凯尔窖藏的蓟形银环别针",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "苏格兰",
+  "ukPeriod": "早期中世纪诸王国",
+  "date": 960,
+  "yearRange": [
+    900,
+    970
+  ],
+  "when": "10 世纪，约 950–970 年间入藏窖",
+  "indexPlace": "英国 · 今苏格兰奥克尼群岛，桑德威克斯凯尔（Skaill，出土地）",
+  "place": "今苏格兰奥克尼群岛，桑德威克斯凯尔（Skaill，出土地）",
+  "group": [
+    "未限定"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古器物",
+    "别针",
+    "银器",
+    "北欧文化交流"
+  ],
+  "evidence": true,
+  "evidenceType": "考古器物",
+  "material": "银；搭配织物为示意",
+  "short": "开口银环两端各有一枚球状蓟形饰头，长针也有一枚近似饰头；细针在环内横过并伸出环外。图版 11c 可核对别针的结构。",
+  "background": "苏格兰国家博物馆编号 X.IL 1。这件别针和同址成组的银器保存在维京时代窖藏中，可与同期奥克尼、爱尔兰及北欧地区的环形衣针比较。",
+  "caveat": "窖藏年代为埋藏时间，制作或使用可能更早。未能从出土情境确定佩戴者、织物和别针具体方向；真人图试示其固定素披布的关系，装饰细部有简化。",
+  "sources": [
+    [
+      "苏格兰国家博物馆 · X.IL 1 蓟形开口环别针",
+      "https://www.nms.ac.uk/collections/search/results?exhibition=Celts%3A+Art+and+Identity&page=4&view=cards"
+    ],
+    [
+      "苏格兰古物学会 · J. Graham-Campbell，图版 11c，X.IL 1 原物",
+      "https://journals.socantscot.org/index.php/psas/article/download/8936/8904#page=23"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_celtic",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。逐图核对论文图版 11c 底部实物。肩侧开口环、两颗环端球头、针端球头、穿过圆环并伸出的细长别针与史料相符；针从肩侧固定粗披布的方向、模特与织物属演示。",
+    "promptSummary": "以图版 11c 核查可见的银环、两个蓟形端饰及长针；素披布和置针方向为示意。"
+  }
+}

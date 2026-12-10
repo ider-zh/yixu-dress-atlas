@@ -1,0 +1,58 @@
+{
+  "id": "gb-tudor-crimson-court-gown-1546",
+  "title": "都铎宫廷画像里的少女绛红方领礼服",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "英格兰",
+  "ukPeriod": "都铎与斯图亚特时期",
+  "date": 1546,
+  "yearRange": [
+    1546,
+    1547
+  ],
+  "when": "约 1546–1547 年",
+  "indexPlace": "英国 · 英格兰都铎宫廷（画像与人物归属）",
+  "place": "英格兰都铎宫廷（画像与人物归属）",
+  "group": [
+    "女性",
+    "青少年",
+    "宫廷服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史肖像",
+    "礼服",
+    "兜帽",
+    "垂袖"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像",
+  "material": "画像所见织纹红衣料、金色饰片及珠状缘饰，纤维未详",
+  "short": "约十三岁的伊丽莎白在画中穿绛红色方领礼服。外袖张开后露出金色纹样内袖和白腕褶；开襟下裙露浅金纹饰前片，头罩圆弧边和领口有珠串。",
+  "background": "英国皇家收藏的木板肖像 RCIN 404444 通常归于宫廷画家 William Scrots。人物尚未登基，画面提供都铎中期宫廷少女正式衣装的一种样本。",
+  "caveat": "原画下摆超出画面。复原将裙摆延续到地面，织纹细部、珠饰和未见处为示意；模特、姿态和场景均为独立创作。",
+  "sources": [
+    [
+      "英国皇家收藏 · 伊丽莎白还是公主时，RCIN 404444",
+      "https://www.rct.uk/collection/exhibitions/holbein-at-the-tudor-court/the-queens-gallery-buckingham-palace/elizabeth-i-when-a-princess"
+    ],
+    [
+      "埃塞克斯大学研究档案 · 肖像图 14 与断代",
+      "https://repository.essex.ac.uk/31577/1/The%20Progress%20of%20the%20Virgin.pdf#page=245"
+    ],
+    [
+      "维基共享资源 · 公有领域肖像图版",
+      "https://commons.wikimedia.org/wiki/File:Attributed_to_William_Scrots_(active_1537-53)_-_Elizabeth_I_when_a_Princess_-_RCIN_404444_-_Royal_Collection.jpg"
+    ]
+  ],
+  "reference": "images/gb-tudor-crimson-court-gown-1546-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_celtic",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照英国王室收藏 RCIN 404444 画像中的十三岁左右少女。复原保留绛红暗纹方领尖腰、领缘珠宝、覆头窄珠边、宽垂外袖罩金纹内袖与浅金纹饰前片。新模特脸部、头身朝向及手势独立，省略书本；浅色领内层、完整裙摆和刺绣细纹作示意。",
+    "promptSummary": "保留绛红方领、开放垂袖与浅金内袖、前裙片和珠边拱形头罩，另创人物及站姿。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "英国皇家收藏 RCIN 404444 的忠实复制图。来源为维基共享资源，公有领域标记；全图等比缩放与 WebP 转码。"
+}

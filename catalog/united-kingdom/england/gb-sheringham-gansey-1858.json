@@ -1,0 +1,51 @@
+{
+  "id": "gb-sheringham-gansey-1858",
+  "title": "谢林厄姆渔民的颗粒纹横条针织衫",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "英格兰",
+  "ukPeriod": "维多利亚与爱德华时代前后",
+  "date": 1858,
+  "yearRange": [
+    1858,
+    1858
+  ],
+  "when": "1858 年（相册题记）",
+  "indexPlace": "英国 · 英格兰诺福克郡谢林厄姆（人物归属）",
+  "place": "英格兰诺福克郡谢林厄姆（人物归属）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "渔民",
+    "针织衫",
+    "工作服"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "针织衣料，原件纤维未鉴定",
+  "short": "以相册中戴高帽的一张为主要依据。深领巾从贴颈针织领口上露出，上半部细颗粒纹之间有成组横棱，袖口收紧并翻折。",
+  "background": "原照片出自谢林厄姆庄园 Upcher 家族相册。地方服饰研究以同页两张近似照片和题记辨认渔民 John Grimes，指出针织纹样符合在不同渔港流通的 seeds and bars。",
+  "caveat": "照片为单色且纹样模糊。色阶、针织肌理与搭配按可见线索近似呈现。渔民籍贯可定位，拍摄房间及针织产地未详。",
+  "sources": [
+    [
+      "Northfolk · 诺福克针织衫史，1858 年照片与题记",
+      "https://www.northfolk.org.uk/ganseys/history.html"
+    ],
+    [
+      "Northfolk · John Grimes 的针织纹样比对",
+      "https://www.northfolk.org.uk/ganseys/charting.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_scotland",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。依据原组中戴高帽男子图，核对高帽、深色细领巾、收紧袖缘与胸上分层横棱颗粒针织。见独立站姿与中灰近似色；低清照片无法恢复针数与确切颜色。",
+    "promptSummary": "新人物保留灰阶针织衫细颗粒横条、贴领小巾、高帽与收口袖。"
+  }
+}

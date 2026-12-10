@@ -22,14 +22,18 @@
       "https://www.metmuseum.org/art/collection/search/466660"
     ],
     [
-      "证据参考原图",
+      "大都会艺术博物馆 · 祭披正面原图",
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/466660/1527945/main-image"
+    ],
+    [
+      "大都会艺术博物馆 · 祭披背面原图",
       "https://images.metmuseum.org/CRDImages/md/web-large/DP345188.jpg"
     ]
   ],
   "evidence": true,
   "reference": "images/pre-europe-3-reference.webp",
-  "caption": "公有领域 · The Met Open Access (CC0)",
-  "material": "中世纪晚期",
+  "caption": "祭披背面 · 公有领域（The Met Open Access，CC0）",
+  "material": "天鹅绒、银线、鎏金银线、彩色丝线和珍珠",
   "evidenceType": "宗教服饰实物",
   "yearRange": [
     1330,
@@ -38,10 +42,12 @@
   "country": "英国",
   "referenceKind": "证据参考图",
   "imageReview": {
-    "status": "pending-review",
+    "status": "verified",
     "generatedAt": "2026-12-03",
-    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
+    "method": "逐图对照大都会艺术博物馆 27.162.1 的正面照片。连续套头衣片、袖窿、红绒地、金绣人物分层和圆弧下缘可辨，刺绣局部及底袍按条目标注。",
     "promptSummary": "独立合成成年模特试穿套头式英格兰祭披，正面闭合，展示红地金绣、圆弧下缘和底层浅色长袍。",
-    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
-  }
+    "reviewer": "苏格兰工作包独立复核"
+  },
+  "ukRegion": "英格兰",
+  "ukPeriod": "中世纪中后期"
 }

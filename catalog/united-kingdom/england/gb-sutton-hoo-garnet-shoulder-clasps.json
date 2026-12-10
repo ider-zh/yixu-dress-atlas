@@ -1,0 +1,47 @@
+{
+  "id": "gb-sutton-hoo-garnet-shoulder-clasps",
+  "title": "萨顿胡金胎镶石榴石肩扣",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "英格兰",
+  "ukPeriod": "早期中世纪诸王国",
+  "date": 610,
+  "yearRange": [
+    580,
+    630
+  ],
+  "when": "约 6 世纪末至 7 世纪初",
+  "indexPlace": "英国 · 今英格兰萨福克郡萨顿胡船葬（出土地）",
+  "place": "今英格兰萨福克郡萨顿胡船葬（出土地）",
+  "group": [
+    "成人",
+    "精英服饰"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古器物",
+    "肩扣",
+    "镶嵌",
+    "早期中世纪"
+  ],
+  "evidence": true,
+  "evidenceType": "考古器物",
+  "material": "金、石榴石、玻璃",
+  "short": "每枚扣由两块矩形镶片组成，两端逐渐收成半圆。红色镶片间隔深色格，边缘带金色纹样，以扣针在中央合拢。",
+  "background": "大英博物馆的图卡将这件萨顿胡墓葬金工列为肩扣，提出扣件可能用于披风或外衣。其宝石色彩、形状和中央接合方式可按馆方图版辨认。",
+  "caveat": "完整衣物和扣件固定方式无现存实物证据。穿着示意选用朴素外衣和一组可能的肩部位置，配套布料与模特身份为推定。",
+  "sources": [
+    [
+      "大英博物馆 · 萨顿胡肩扣及佩戴说明",
+      "https://www.britishmuseum.org/sites/default/files/2024-09/Silk_Roads_Exhibition_activity_cards_KS3.pdf#page=10"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_scotland",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对扣件图卡，两块金框红镶镶片的深色斜方格、中央合缝及半圆端和略可见的对侧配扣均可识别。扣件横向落在近肩线，比例近掌中型；披衣和固定手段是示意。",
+    "promptSummary": "将两半红底金边镶嵌小扣合拢置于真实肩线，圆端与深色小格清楚可见。"
+  }
+}

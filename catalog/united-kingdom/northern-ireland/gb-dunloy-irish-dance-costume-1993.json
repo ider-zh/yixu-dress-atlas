@@ -1,0 +1,45 @@
+{
+  "id": "gb-dunloy-irish-dance-costume-1993",
+  "title": "邓洛伊舞者的硬挺短摆爱尔兰舞竞赛裙",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "北爱尔兰",
+  "ukPeriod": "战后英国",
+  "date": 1993,
+  "yearRange": [
+    1993,
+    1993
+  ],
+  "when": "1993 年（赛事档案）",
+  "indexPlace": "英国 · 北爱尔兰安特里姆郡邓洛伊（档案所记舞者家乡）；获奖赛事在英格兰曼彻斯特",
+  "place": "北爱尔兰安特里姆郡邓洛伊（档案所记舞者家乡）；获奖赛事在英格兰曼彻斯特",
+  "group": [
+    "女性",
+    "成人",
+    "表演服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "照片所见浅色衣料、深色绣饰或贴饰及软底鞋；纤维未鉴定",
+  "short": "档案中的竞赛裙为浅底、窄腰，长袖，裙摆从腰下硬挺地向外展开。胸前与裙片布满深色卷草线条，裙面中段有醒目的折线纹；浅袜搭深色交叉系带软鞋。",
+  "background": "Causeway Coast and Glens 的地方博物馆服务处刊载出自 Chronicle & Constitution Archive 的这张照片，记录来自邓洛伊的舞者赢得 1993 年英国爱尔兰舞女子成人组冠军的着装。",
+  "caveat": "原照为单色，确切配色、纤维和装饰技法未详；示意采用异姿虚构模特，纹样作概要重绘。档案所指家乡与比赛城市分别标注。",
+  "sources": [
+    [
+      "Causeway Coast and Glens Museum Services · Reflections，第 130 页服饰照与图注",
+      "https://niarchive.org/wp-content/uploads/2021/12/CMS-NI100-Book-WR.pdf#page=140"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照纪念册第 130 页，领边、胸袖花饰、硬挺短裙、深折线饰带和交叉系带鞋对应。斜站手扶腰、另一手自然垂下，改变头发、视线和站姿。",
+    "promptSummary": "用独立舞者展示浅色高领长袖、窄腰硬挺短裙摆、深色卷草和折线，以及浅袜与交叉系带软鞋。"
+  }
+}

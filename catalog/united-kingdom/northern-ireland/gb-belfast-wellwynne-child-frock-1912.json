@@ -1,0 +1,48 @@
+{
+  "id": "gb-belfast-wellwynne-child-frock-1912",
+  "title": "贝尔法斯特韦尔温街照片里的浅色童裙",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "北爱尔兰",
+  "ukPeriod": "维多利亚与爱德华时代前后",
+  "date": 1912,
+  "yearRange": [
+    1912,
+    1912
+  ],
+  "when": "1912 年 4 月 25 日（照片落款）",
+  "indexPlace": "英国 · 今北爱尔兰贝尔法斯特，赫姆斯沃思街与韦尔温街一带（实拍地点）",
+  "place": "今北爱尔兰贝尔法斯特，赫姆斯沃思街与韦尔温街一带（实拍地点）",
+  "group": [
+    "儿童",
+    "日常服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅色面料及深色长袜和靴（材质未确认）",
+  "short": "街景前景最左侧有一组小孩。其最右、背向镜头的孩子穿浅色宽松童裙，短袖微鼓，后身呈下垂褶，膝边露出深色长袜与靴。",
+  "background": "贝尔法斯特市政部门委托亚历山大·霍格记录街道和住宅改建。这张照片在画面底部写有日期和卷号，留下二十世纪初儿童街头穿着的独立图像。",
+  "caveat": "照片主要取后视，无法确证前身、闭合方式、性别、确切年龄及面料。示意采用不同角度和虚构儿童模特，保持后身松量、短袖和袜靴的明暗。",
+  "sources": [
+    [
+      "北爱尔兰公共档案馆 · 赫姆斯沃思区韦尔温街，LA/7/8/HF/3/43",
+      "https://www.flickr.com/photos/proni/8864945742/"
+    ],
+    [
+      "Wikimedia Commons · 展示底片落款的可放大扫描",
+      "https://commons.wikimedia.org/wiki/File:Hemsworth_Street_Area-_Wellwynne_Street_(8864945742).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照照片左下角背向相机的儿童，浅裙、外张轮廓、蓬袖与深腿衣吻合，改为斜后站姿、鞋款作示意。",
+    "promptSummary": "新场景中的虚构儿童从另一侧后方展示浅色松身童裙、微鼓短袖、过膝深袜及深色短靴。"
+  }
+}

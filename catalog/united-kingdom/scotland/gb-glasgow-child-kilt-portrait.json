@@ -1,0 +1,47 @@
+{
+  "id": "gb-glasgow-child-kilt-portrait",
+  "title": "格拉斯哥男童肖像中的格布斜披与绒毛裙袋",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "苏格兰",
+  "ukPeriod": "维多利亚与爱德华时代前后",
+  "date": 1900,
+  "yearRange": [
+    1895,
+    1905
+  ],
+  "when": "约 1900 年",
+  "indexPlace": "英国 · 苏格兰格拉斯哥（影楼档案标注）",
+  "place": "苏格兰格拉斯哥（影楼档案标注）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "苏格兰短裙",
+    "裙袋",
+    "摄影肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "格纹织物、深色面料与绒毛状袋饰；纤维未检验",
+  "short": "原照左侧男童的深色短上衣上方露出浅色翻领，格布从左肩斜过胸前。膝长裙装正中悬垂带两束深穗的浅色绒毛状裙袋。",
+  "background": "苏格兰国家博物馆《苏格兰生活档案》索引封面保存这张格拉斯哥影楼照。左边男童的短裙和裙袋形成明显层次；右侧女童另穿宽裙摆的浅色连衣裙。",
+  "caveat": "影楼摆拍只能说明此件服装组合，穿着日期、人物身份、用途和格纹原色未详。复原按单色影像描述明暗，袜靴与不可辨的裙褶作低调推定。",
+  "sources": [
+    [
+      "苏格兰国家博物馆 · 《Scottish Life Archive Index and Guide》封面原照",
+      "https://files.nms.ac.uk/production/Documents/Research/pdf-scottish-life-archive-2018-update.pdf?dm=1718966252#page=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_celtic",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。逐图核对苏格兰生活档案封面的格拉斯哥肖像左侧男童。深色短上衣、白翻领、穿者左肩斜披、及膝褶裙和浅绒毛双深穗裙袋可辨；新人物站姿、背景与视线独立，色泽和鞋袜依单色照片作示意。",
+    "promptSummary": "再现原照左侧男童的浅翻领、深短上衣和左肩格布、带双暗穗的浅绒毛裙袋，变更面容、姿势与场景。"
+  }
+}

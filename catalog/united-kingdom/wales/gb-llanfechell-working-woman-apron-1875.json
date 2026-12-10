@@ -1,0 +1,51 @@
+{
+  "id": "gb-llanfechell-working-woman-apron-1875",
+  "title": "安格尔西岛兰费赫尔工作服照中的低冠帽、格披和围裙",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "威尔士",
+  "ukPeriod": "维多利亚与爱德华时代前后",
+  "date": 1875,
+  "yearRange": [
+    1870,
+    1880
+  ],
+  "when": "约 1875 年（档案照片断代）",
+  "indexPlace": "英国 · 威尔士安格尔西岛兰费赫尔（Llanfechell，档案关联地）",
+  "place": "威尔士安格尔西岛兰费赫尔（Llanfechell，档案关联地）",
+  "group": [
+    "女性",
+    "年长者",
+    "劳动服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "帽、格纹披巾、长袖衣裙及围裙（照片无法确定纤维）",
+  "short": "双人肖像左侧的年长女性戴短而略外展的低冠帽，浅布在耳边露出。大格纹披巾交叠于胸前，长素面围裙穿在更深的及踝裙外。",
+  "background": "约翰·托马斯在约 1875 年拍摄这张锡奥内德与卡迪的工作服肖像，湿版玻璃底片由威尔士国家图书馆保存。帽冠、披巾和围裙来自照片左侧人物，其浅深对比适合与同时期正式民俗服对照。",
+  "caveat": "题名未逐人注明位置，左侧人物姓名和实际年龄无法确认。原照为黑白且人物坐着，站姿下衣裙垂坠、面料与实际颜色均作示意。",
+  "sources": [
+    [
+      "威尔士国家图书馆 · 约翰·托马斯〈锡奥内德与卡迪的工作服〉，NLW3363374",
+      "https://commons.wikimedia.org/wiki/File:Sioned_and_Cadi_in_their_working_clothes_NLW3363374.jpg"
+    ],
+    [
+      "威尔士国家博物馆 · 威尔士乡村工作服与民俗服的辨析",
+      "https://museum.wales/blog/1281/A-Real-Welsh-Costume/"
+    ]
+  ],
+  "reference": "images/gb-llanfechell-working-woman-apron-1875-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照左侧坐姿年长女性，低冠有边帽、双耳旁浅边、格披、深裙与浅围裙清楚对应；改独立人物站姿和场景。",
+    "promptSummary": "站姿年长虚构模特示意相片左侧人物的低冠短檐帽、浅衬、交叠格纹披巾、长围裙及深色及踝裙。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "约翰·托马斯摄影，威尔士国家图书馆 NLW3363374，Wikimedia Commons 标注公有领域；等比缩放及转码。"
+}

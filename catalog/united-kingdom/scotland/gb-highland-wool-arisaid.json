@@ -1,0 +1,51 @@
+{
+  "id": "gb-highland-wool-arisaid",
+  "title": "苏格兰奶油底红绿格纹女式披巾 arisaid",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "苏格兰",
+  "ukPeriod": "联合法案与乔治时代前后",
+  "date": 1785,
+  "yearRange": [
+    1750,
+    1790
+  ],
+  "when": "约 1790 年或稍早",
+  "indexPlace": "英国 · 苏格兰（馆方讨论高地服饰传统；条目文字指旧班夫郡的甘里）",
+  "place": "苏格兰（馆方讨论高地服饰传统；条目文字指旧班夫郡的甘里）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服装",
+    "羊毛",
+    "格纹",
+    "披巾"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服装",
+  "material": "厚格纹织物；馆方以羊毛披布作展示",
+  "short": "宽大的奶油色布面交织成组红线和较窄的绿线，搭过头顶后可从两肩环裹。实物还绣有姓名首字母 I B。",
+  "background": "苏格兰国家博物馆以 H.SMA 2 展示十八世纪女式 arisaid。此类披巾常由两幅厚布沿中缝相连，旅行、拜访与礼拜皆可用。馆藏说明正文将这件与旧班夫郡的甘里 Melrose 相连，条目的地点关联字段另著录为 Roxburghshire 的 Melrose。",
+  "caveat": "穿着图按馆方展示取覆头围肩的方式，底裙、身份和披巾的全长垂坠为示意。地点采用地区索引，馆方两个地点字段的出入仍待厘清。年代下限为检索用估计。",
+  "sources": [
+    [
+      "苏格兰国家博物馆 · 女式披巾 H.SMA 2",
+      "https://www.nms.ac.uk/collections/search/object?entry=23285"
+    ],
+    [
+      "苏格兰国家博物馆 · 18 世纪高地女式 arisaid 的多角度实物图",
+      "https://www.nms.ac.uk/discover-catalogue/regional-highlands-wear-for-women-in-the-18th-century"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_celtic",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。逐图核对馆方无脸展示。奶油地、成组宽红纹与两侧窄绿线、搭过头顶、围肩并在中身折叠均对应；新真人姿态、内搭与下端自然垂落为示意，未将馆照人台当主图。",
+    "promptSummary": "按 H.SMA 2 再现奶油底、红绿格纹、覆顶及双肩围裹，服饰背景与裙装为近似。"
+  }
+}

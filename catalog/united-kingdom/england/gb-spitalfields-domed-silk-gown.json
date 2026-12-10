@@ -1,0 +1,49 @@
+{
+  "id": "gb-spitalfields-domed-silk-gown",
+  "title": "斯皮塔菲尔兹丝料的圆顶裙礼服",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "英格兰",
+  "ukPeriod": "联合法案与乔治时代前后",
+  "date": 1725,
+  "yearRange": [
+    1720,
+    1730
+  ],
+  "when": "约 1725 年（馆藏断代）",
+  "indexPlace": "英国 · 英格兰伦敦斯皮塔菲尔兹（丝料归属）",
+  "place": "英格兰伦敦斯皮塔菲尔兹（丝料归属）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服装",
+    "礼服",
+    "丝织繁花",
+    "钟形宽裙"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服装",
+  "material": "丝",
+  "short": "裙身从腰部出褶并呈圆顶形展开；深底附密集蕾丝式浅色花叶，肘袖末端翻折，前衣片之间可见浅色胸片。",
+  "background": "大都会艺术博物馆将裙面认作斯皮塔菲尔兹丝织物，馆方援引服饰史家 Janet Arnold 的观察，认为这件衣物没有常见的后期改制痕迹。",
+  "caveat": "斯皮塔菲尔兹归属指丝料而非已证实的裁衣城市。示意采用符合衣物轮廓的支撑和浅色胸片；穿用者与衣下结构未确定。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · C.I.64.14",
+      "https://www.metmuseum.org/art/collection/search/81607"
+    ]
+  ],
+  "reference": "images/gb-spitalfields-domed-silk-gown-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_scotland",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。比对大都会艺术博物馆 C.I.64.14 的侧视实物。深底浅花叶、浅胸片、贴身腰围、褶量与宽圆顶裙以及短袖翻褶均保留。织纹的精密重组与裙内支撑为近似。",
+    "promptSummary": "表现深浅蕾丝式花纹、自然褶腰、圆顶裙摆及肘部翻袖。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 Open Access 公有领域图，等比缩放与 WebP 转码。"
+}
