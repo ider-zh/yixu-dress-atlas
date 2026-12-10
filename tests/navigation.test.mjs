@@ -4065,8 +4065,9 @@ test("Solomon Islands groups independently reviewed records by geography and doc
     "马莱塔与近海诸岛", "马基拉、乌拉瓦与泰莫图", "拉纳尔与贝罗纳"]) {
     assert(items.some(item => item.solomonRegion === region), region);
   }
-  for (const group of ["男性", "女性", "成人", "儿童", "年长者"]) {
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "年长者"]) {
     assert(items.some(item => item.group.includes(group)), group);
   }
+  assert.equal(new Set(items.map(item => item.solomonPeriod)).size, 6);
   assert(items.every(item => item.solomonPeriod && item.imageReview?.status === "verified"));
 });

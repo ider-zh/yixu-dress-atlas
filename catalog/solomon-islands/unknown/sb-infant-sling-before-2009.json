@@ -1,0 +1,45 @@
+{
+  "id": "sb-infant-sling-before-2009",
+  "title": "所罗门群岛街景中的婴幼儿蓝色短袖与斜肩抱带",
+  "country": "所罗门群岛",
+  "region": "大洋洲",
+  "solomonRegion": "所罗门群岛境内地点未详",
+  "solomonPeriod": "独立后的所罗门群岛",
+  "date": 2009,
+  "when": "拍摄日期不详，2009 年已刊",
+  "indexPlace": "所罗门群岛 · 所罗门群岛，照片未注明城镇",
+  "place": "所罗门群岛，照片未注明城镇",
+  "group": [
+    "女性",
+    "成人",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "婴儿服饰",
+    "抱带",
+    "短袖",
+    "日常服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "照片可见深蓝抱带布、蓝色短袖布和深底印花上衣，纤维未注明",
+  "short": "画面左侧妇女用深蓝宽布斜跨肩胸，将穿蓝色短袖上装的婴幼儿贴身抱在身前一侧。",
+  "background": "太平洋共同体 2009 年出版的《所罗门群岛家庭健康与安全研究》在印刷页 138 收录街景作为插图。左侧穿者的深底印花上衣、长及膝下的深蓝裙和宽幅抱带同框，婴幼儿的蓝色袖口可辨。",
+  "caveat": "照片未给出拍摄城市、穿者年龄及抱带结扣方式，也无法辨认婴幼儿衣服下半部原有剪裁。2009 年是报告出版年，示范图的服装下缘为推定。",
+  "sources": [
+    [
+      "太平洋共同体 · Solomon Islands Family Health and Safety Study，印刷页 138",
+      "https://pacific.unfpa.org/sites/default/files/pub-pdf/SolomonIslandsFamilyHealthandSafetyStudy.pdf#page=152"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "西部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。与报告印刷页138的原照对照，照护者深底印花短袖及蓝裙、婴幼儿蓝色短袖、宽深蓝布自单肩斜跨胸前并在身前一侧形成承托布兜均可辨。照片未显示后部结法。新图另设自然面貌、坐姿、动作和室内场景。",
+    "promptSummary": "另设照护者和婴幼儿，展示单肩宽幅蓝布、婴幼儿蓝色短袖和照护者的印花上衣。"
+  }
+}
