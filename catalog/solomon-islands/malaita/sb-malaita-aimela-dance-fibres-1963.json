@@ -1,0 +1,51 @@
+{
+  "id": "sb-malaita-aimela-dance-fibres-1963",
+  "title": "马莱塔艾梅拉舞者的垂束纤维装饰",
+  "country": "所罗门群岛",
+  "region": "大洋洲",
+  "solomonRegion": "马莱塔与近海诸岛",
+  "solomonPeriod": "战后社会与自治进程",
+  "date": 1963,
+  "yearRange": [
+    1963,
+    1963
+  ],
+  "when": "1963 年 2 月（照片著录）",
+  "indexPlace": "所罗门群岛 · 马莱塔岛奥基附近的艾梅拉地方议会总部，当时属英属所罗门群岛保护地",
+  "place": "马莱塔岛奥基附近的艾梅拉地方议会总部，当时属英属所罗门群岛保护地",
+  "group": [
+    "成人",
+    "性别未详"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "舞蹈服饰",
+    "纤维垂束",
+    "马莱塔岛"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "可见细条状纤维，呈浅褐与暗红，植物来源与加工方式未详",
+  "short": "前排舞者肩胸饰有细密下垂的浅褐与暗红纤维束。部分舞者另戴头饰或环形饰物。",
+  "background": "太平洋手稿局将这张幻灯片著录为艾梅拉马莱塔议会总部的舞者，为地方集会中的群体装束留下一帧记录。",
+  "caveat": "馆方未载舞蹈名称、参与者确切年龄、性别与配饰使用资格。复原集中于一束可辨的肩胸纤维，素色上衣和下层为遮蔽示意。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · AU PMB PHOTO 41-354",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/aimela-dancers-malaita-council-hq-headquarters-4"
+    ],
+    [
+      "《所罗门群岛历史百科》· 马莱塔地方议会",
+      "https://www.solomonencyclopaedia.net/biogs/E000763b.htm"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编独立逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。侧肩引出的红褐与浅色纤维保留照片的垂束外观；示范图集中于纤维构造，头饰和穿者身份不作认定。",
+    "promptSummary": "由新模特示范照片前排舞者肩胸上浅褐与暗红的纤维垂束，配素色遮蔽衣。"
+  }
+}

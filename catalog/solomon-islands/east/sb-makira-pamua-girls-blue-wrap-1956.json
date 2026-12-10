@@ -1,0 +1,52 @@
+{
+  "id": "sb-makira-pamua-girls-blue-wrap-1956",
+  "title": "马基拉帕穆阿女孩的深蓝围布与细黄腰带",
+  "country": "所罗门群岛",
+  "region": "大洋洲",
+  "solomonRegion": "马基拉、乌拉瓦与泰莫图",
+  "solomonPeriod": "战后社会与自治进程",
+  "date": 1956,
+  "yearRange": [
+    1956,
+    1956
+  ],
+  "when": "1956 年（照片著录）",
+  "indexPlace": "所罗门群岛 · 今马基拉岛帕穆阿、基拉基拉附近，当时属英属所罗门群岛保护地",
+  "place": "今马基拉岛帕穆阿、基拉基拉附近，当时属英属所罗门群岛保护地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "围布",
+    "腰带",
+    "女孩",
+    "马基拉岛"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "照片可辨深蓝色布与窄黄色束带，纤维与染料未详",
+  "short": "排在前部的几名女孩将素色深蓝布束在腰部，下缘约至膝。最前排数人的腰间可见窄黄带。队列后方也有红色围布。",
+  "background": "詹姆斯·特德的彩色幻灯片将这组女孩定位在马基拉岛基拉基拉附近的帕穆阿。图谱选取前排清晰可辨的蓝、黄组合。同组史料另有帕穆阿女校的照片。",
+  "caveat": "照片题名仅记为帕穆阿女孩，未记录个人年龄、场合或着装要求。复原图加入素色上衣与内层裤作遮蔽，围布长短和腰带扣结细节为示意。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · AU PMB PHOTO 41-603",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/pamua-girls-kira-kira-makira"
+    ],
+    [
+      "澳大利亚国立大学太平洋手稿局 · 帕穆阿女校，AU PMB PHOTO 41-600",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/pamua-girls-school-miss-stead-makira?sf_culture=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编独立逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。深蓝膝间围布和腰间黄线对应照片前排；示范上衣及灰裤的用途已注明。",
+    "promptSummary": "由新模特在独立站姿中示范照片右前排的深蓝围布和细黄腰带，另加素色遮蔽衣。"
+  }
+}

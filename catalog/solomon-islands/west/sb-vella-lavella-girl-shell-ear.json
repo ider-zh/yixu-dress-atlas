@@ -1,0 +1,52 @@
+{
+  "id": "sb-vella-lavella-girl-shell-ear",
+  "title": "维拉拉维拉岛女孩的贴耳贝饰",
+  "country": "所罗门群岛",
+  "region": "大洋洲",
+  "solomonRegion": "西部群岛与舒瓦瑟尔",
+  "solomonPeriod": "英国保护地时期",
+  "date": 1900,
+  "yearRange": [
+    1895,
+    1905
+  ],
+  "when": "约 1900 年（蛋白印相的档案估年）",
+  "indexPlace": "所罗门群岛 · 西部省维拉拉维拉岛（肖像题注明示；未详地点）",
+  "place": "西部省维拉拉维拉岛（肖像题注明示；未详地点）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "贝饰",
+    "耳饰",
+    "维拉拉维拉岛",
+    "儿童"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "据照片题注为贝壳；贝种、染色、装配和实际色相未详",
+  "short": "正面儿童肖像的两耳侧可见深色的厚片状贝饰，贴近耳垂，底缘呈弧形，耳侧露出浅线。",
+  "background": "澳大利亚摄影师约翰·瓦特·比蒂拍摄的蛋白印相以一名维拉拉维拉岛女孩为题。该照片是本岛儿童实际使用耳饰的记录。比蒂拍摄的同一群岛另一张 1906 年照片也以展示耳饰的男孩为题。",
+  "caveat": "黑白相片只能确认饰件相对明暗、外缘轮廓及穿戴位置。缺少材料鉴定与使用语境，无法确定深色来自贝材、表面处理或光线，耳侧浅线可能来自反光，固着方式、具体年龄、家族与仪式规则也未详。图中另设儿童模特，素上衣为现代示范，原有颜面纹样保留在档案链接。",
+  "sources": [
+    [
+      "维基共享资源 · 比蒂的女孩肖像及档案说明",
+      "https://commons.wikimedia.org/wiki/File:Vella_Lavella_girl_with_painted_face_and_shell_ear_ornaments,_Solomon_islands.jpg"
+    ],
+    [
+      "所罗门群岛历史百科 · 1906 年新乔治亚群岛展示耳饰的男孩",
+      "https://www.solomonencyclopaedia.net/objects/D00000702.htm"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "东部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。示范两侧紧靠耳垂的深色宽片，脸部、侧向站姿与正面老照片不同，未复画颜面纹样；生成照片的浅边细线为反光示意，正面固着方式无从确认。",
+    "promptSummary": "仅参考历史肖像耳侧特写，给另设儿童模特配现代素上衣与贴耳厚片贝饰，省去原有颜面纹样。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "sb-tikopia-womens-tapa-1958",
+  "title": "蒂科皮亚妇女的浅色树皮围布",
+  "country": "所罗门群岛",
+  "region": "大洋洲",
+  "solomonRegion": "马基拉、乌拉瓦与泰莫图",
+  "solomonPeriod": "战后社会与自治进程",
+  "date": 1958,
+  "yearRange": [
+    1958,
+    1958
+  ],
+  "when": "1958 年（照片著录）",
+  "indexPlace": "所罗门群岛 · 今泰莫图省蒂科皮亚岛，当时属英属所罗门群岛保护地",
+  "place": "今泰莫图省蒂科皮亚岛，当时属英属所罗门群岛保护地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "树皮布",
+    "围布",
+    "蒂科皮亚岛"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "馆方著录为 tapa 树皮布，浅黄褐布面可见深色痕迹，树种及着色材料未知",
+  "short": "妇女将浅色树皮布从腰腹处横裹，布上缘可见重叠折层，浅褐色布面间有不规则深色痕迹。",
+  "background": "詹姆斯·特德拍摄的彩色幻灯片保留蒂科皮亚妇女穿树皮布的直接影像。条目沿用馆方所注明的树皮布材质。",
+  "caveat": "档案未说明该组合的具体场合。照片裁去部分下身，复原图的围布完整长度及纹理为示意，素色上衣与内层裙仅用于遮蔽，未复制身体纹样。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · AU PMB PHOTO 41-741",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/women-in-tapa-with-tattoos-tikopia"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编独立逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅褐色腰围的上缘保留交叠，布面有不规则深色痕迹；白色内层在条目中注明为示范层。",
+    "promptSummary": "由新成年女性模特示范浅黄褐树皮布在腰部重叠的穿法，不复刻身体纹样和原图人物。"
+  }
+}

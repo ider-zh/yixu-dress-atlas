@@ -1,0 +1,52 @@
+{
+  "id": "sb-nendo-boys-barkcloth-apron-2011",
+  "title": "恩登多岛男孩的彩绘树皮舞蹈前围",
+  "country": "所罗门群岛",
+  "region": "大洋洲",
+  "solomonRegion": "马基拉、乌拉瓦与泰莫图",
+  "solomonPeriod": "独立后的所罗门群岛",
+  "date": 2011,
+  "yearRange": [
+    2011,
+    2011
+  ],
+  "when": "2011 年 8 月（田野照片及图注）",
+  "indexPlace": "所罗门群岛 · 所罗门群岛泰莫图省恩登多岛，格拉西奥萨湾 Ne’ele 村",
+  "place": "所罗门群岛泰莫图省恩登多岛，格拉西奥萨湾 Ne’ele 村",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野照片",
+    "树皮布",
+    "舞蹈前围",
+    "男孩",
+    "恩登多岛"
+  ],
+  "evidence": true,
+  "evidenceType": "田野照片",
+  "material": "浅色树皮布（tapa）及深色绘饰，照片未注明该件所用树种和颜料",
+  "short": "男孩用浅色腰带固定矩形树皮前围，布面以深色横纵线分格，近下沿另见一排细竖线。",
+  "background": "研究者 Oliver Lueb 在 Ne’ele 村记录了当地 kastom 庆典。图注将男孩的树皮前围与成年男子的高形 abe 树皮头饰分别著录，并说明照片中的前围来自 Nea 村，由 John Namiade 在节日前为儿子和他的伙伴绘制。",
+  "caveat": "这套穿法对应记录中的地方庆典，照片未载儿童确切年龄。示范图保留前围结构和分栏，格内使用空白以避开家庭或族群图案。素色上衣和裤子是遮蔽用的示范层。",
+  "sources": [
+    [
+      "Oliver Lueb ·《Made in Oceania》展览图录，第 165 页图 3",
+      "https://www.na-verlag.de/wp-content/uploads/image/Made-in-Oceania_Leseprobe.pdf#page=3"
+    ],
+    [
+      "科隆劳滕施特劳赫—约斯特博物馆 · Made in Oceania 展览",
+      "https://rautenstrauch-joest-museum.de/Made-in-Oceania"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编独立逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅色树皮前围、束带、深线分栏和底部竖纹可逐项与图 3 对读；未沿用画面中的具体家族图样。",
+    "promptSummary": "由新儿童模特演示米白树皮前围与分格构造，采用无家族图案的面板和素色遮蔽衣。"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "sb-santa-isabel-1909-zigotu",
+  "title": "伊莎贝尔岛的 zigotu 榕树皮衣料",
+  "country": "所罗门群岛",
+  "region": "大洋洲",
+  "solomonRegion": "瓜达尔卡纳尔、中部诸岛与伊莎贝尔",
+  "solomonPeriod": "英国保护地时期",
+  "date": 1909,
+  "yearRange": [
+    1908,
+    1910
+  ],
+  "when": "约 1909 年（馆藏断代）",
+  "indexPlace": "所罗门群岛 · 伊莎贝尔省伊莎贝尔岛（馆方确定的来源岛）",
+  "place": "伊莎贝尔省伊莎贝尔岛（馆方确定的来源岛）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏实物",
+    "树皮布",
+    "围穿",
+    "伊莎贝尔岛",
+    "zigotu"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "material": "榕树皮；见底色与重复印染纹样",
+  "short": "纤维可见的榕树皮衣料呈暖浅底色，边缘保留不规则纤维，横向的儒艮细纹间填短小符号，排列成反复的数行。",
+  "background": "不列颠哥伦比亚大学人类学博物馆保存这件 zigotu（C933），将细长的图案辨为儒艮，并记载岛上树皮布用于日常及重要场合。奥克兰博物馆记录了伊莎贝尔岛女性舞蹈团体以树皮布作围裙的复兴实践。",
+  "caveat": "馆藏是织物平展照，无法确认这件实物原来的围法、穿用人或色彩代表的身份。配图采用后来有记录的围裙穿法，内搭为现代展陈。文物照保留在馆藏链接。",
+  "sources": [
+    [
+      "不列颠哥伦比亚大学人类学博物馆 · Zigotu C933",
+      "https://moa.ubc.ca/2021/10/in-moas-drawers-zigotu-tapa-cloth/"
+    ],
+    [
+      "奥克兰博物馆 · 树皮布围穿与复兴说明",
+      "https://www.aucklandmuseum.com/collection/object/80348"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "东部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。树皮布米黄底与横列海洋纹样外观与实物吻合，纹饰比例及围穿方式为演示，内裙和长袖为遮蔽层。",
+    "promptSummary": "另设成人女性模特，用现代素色上衣和衬裙展示浅底、儒艮细纹及不规则长边的树皮布围穿。"
+  }
+}
