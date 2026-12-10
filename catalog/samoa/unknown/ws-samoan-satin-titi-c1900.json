@@ -1,0 +1,46 @@
+{
+  "id": "ws-samoan-satin-titi-c1900",
+  "title": "约 1900 年肖像中的缎面上衣、细席裙与 titi",
+  "country": "萨摩亚",
+  "region": "大洋洲",
+  "samoaRegion": "萨摩亚境内地点未详",
+  "samoaPeriod": "德国殖民统治时期",
+  "date": 1900,
+  "when": "约 1900 年（馆藏估年）",
+  "indexPlace": "萨摩亚 · 萨摩亚，肖像拍摄岛屿未注明",
+  "place": "萨摩亚，肖像拍摄岛屿未注明",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏照片",
+    "缎面上衣",
+    "细席",
+    "礼仪服饰",
+    "titi"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏照片",
+  "material": "缎面、花边与细编席，外层植物纤维品种未确认",
+  "short": "相片里的女性穿带浅花边和三枚浅色扣子的深色缎面上衣，细编的 ‘ie toga 裙外见 titi。",
+  "background": "蒂帕帕国家博物馆的馆藏 O.001170/01 记下缎面胸衣、花边、肩上的花饰以及细席与外层裙的组合。馆方认为所摄者可能是 taupou，身份仍待确认。",
+  "caveat": "肖像为旧照片，缎面色彩、细席与外层裙的完整长度无法确认；图中头梳省略，以衣服层次为主。具体身份、场合及拍摄地未知。",
+  "sources": [
+    [
+      "蒂帕帕国家博物馆，《Samoan Girl》，O.001170/01",
+      "https://collections.tepapa.govt.nz/object/211410"
+    ]
+  ],
+  "reference": "images/ws-samoan-satin-titi-c1900-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌波卢工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。与肖像比对深面亮泽短袖、浅色领缘花边和三枚浅扣；浅色细编与外层垂纤维可见，领式的左右细节、裙长与纹样为示意，未按原人脸、姿态或头梳复写。",
+    "promptSummary": "另设成年女模特和站姿，展示浅花边深缎短袖、浅色钮扣、细席与 titi 的叠搭。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "蒂帕帕国家博物馆，O.001170/01，馆方标注 No Known Copyright Restrictions。"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ws-savaii-vaipouli-striped-wrap-1930",
+  "title": "萨瓦伊岛瓦伊普利学生的双线边腰围",
+  "country": "萨摩亚",
+  "region": "大洋洲",
+  "samoaRegion": "萨瓦伊岛",
+  "samoaPeriod": "新西兰占领与国际联盟委任统治",
+  "date": 1930,
+  "yearRange": [
+    1929,
+    1931
+  ],
+  "when": "约 1930 年",
+  "indexPlace": "萨摩亚 · 萨瓦伊岛瓦伊普利学校（Vaipouli School）",
+  "place": "萨瓦伊岛瓦伊普利学校（Vaipouli School）",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "下装",
+    "腰围",
+    "学校合影"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "深色织物，纤维未详",
+  "short": "学校合影中，前排多名学生穿深色膝部围布，布边有两道相邻的浅线，部分学生腰间有窄束带。",
+  "background": "新西兰国家图书馆藏有约 1930 年的瓦伊普利学校学生合影，校方于 1922 年启用。这里以合影前排左侧可辨的双线边腰围为依据，记录一种有清晰档案的学生集体着装。",
+  "caveat": "原件为黑白照片。深浅关系可辨，具体染色、布料和束带形制不详。集体合影不能确认校服规定或日常穿着。照片未逐一注明少年年龄；复原加入中性素上衣作遮蔽，扣带与布角折法为示范。",
+  "sources": [
+    [
+      "新西兰国家图书馆，1/2-050870-F",
+      "https://natlib.govt.nz/records/22814502"
+    ],
+    [
+      "新西兰国家图书馆，Vaipouli School 主题记录",
+      "https://natlib.govt.nz/records/22426281"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌波卢工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。逐图确认膝下深色围布和近下缘连续两道紧邻浅线，与前排近处学生群像相符；素色上衣、简单扣带与交叠折线是示范，人物脸与站姿重新设置。",
+    "promptSummary": "新设少年模特，表现双浅线下缘、深色膝长腰围与侧前叠折；素上衣为遮蔽层。"
+  }
+}

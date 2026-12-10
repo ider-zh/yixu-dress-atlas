@@ -30,6 +30,7 @@
 | `ukPeriod`、`ukRegion` | 英国九期时间线与四个具名地区的地理索引。 |
 | `dominicanPeriod`、`dominicanRegion` | 多米尼加八期时间线与四个具名地区的地理索引。 |
 | `vanuatuPeriod`、`vanuatuRegion` | 瓦努阿图八期时间线与四个岛群索引。 |
+| `samoaPeriod`、`samoaRegion` | 萨摩亚七期服饰时间线与三个具名岛群索引。 |
 | `solomonPeriod`、`solomonRegion` | 所罗门群岛七期服饰时间线与五个岛群索引。 |
 | `sudanPeriod`、`sudanRegion` | 苏丹十一期服饰时间线与五个地区索引。 |
 | `usPeriod`、`usRegion` | 美国九期时间线与九个具名地区的地理索引。 |

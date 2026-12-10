@@ -1,0 +1,50 @@
+{
+  "id": "ws-savaii-malaga-checked-blouse-1923",
+  "title": "萨瓦伊岛马拉加湾合影中的格纹短袖衣",
+  "country": "萨摩亚",
+  "region": "大洋洲",
+  "samoaRegion": "萨瓦伊岛",
+  "samoaPeriod": "新西兰占领与国际联盟委任统治",
+  "date": 1923,
+  "yearRange": [
+    1923,
+    1923
+  ],
+  "when": "1923 年 3 月",
+  "indexPlace": "萨摩亚 · 萨瓦伊岛马拉加湾，原档名 Malaga Sound",
+  "place": "萨瓦伊岛马拉加湾，原档名 Malaga Sound",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "格纹",
+    "短袖上衣",
+    "串饰",
+    "聚会服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "格纹织物和深色悬饰，纤维和悬饰材料不详",
+  "short": "照片中央前排成人的浅底短袖上衣有密集格纹，胸前垂有深色串饰，衣下另见深底印纹布面。",
+  "background": "藏于新西兰蒂帕帕国家博物馆的萨瓦伊岛马拉加湾合影，由威廉·桑德森·库珀于 1923 年 3 月拍摄。聚会屋内同框出现短袖布衫、腰围与多种悬饰，使格纹织衣搭配可与旁人装束对照。",
+  "caveat": "黑白照片无法证明原色、领口全形和悬饰确切用材，馆档未载穿者姓名及聚会名目。示范聚焦可见短袖上衣和垂饰，并以单色下围为简化背景。",
+  "sources": [
+    [
+      "新西兰蒂帕帕国家博物馆，Malaga Sound – Savai’i，B.068468",
+      "https://collections.tepapa.govt.nz/object/520266"
+    ]
+  ],
+  "reference": "images/ws-savaii-malaga-checked-blouse-1923-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌波卢工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照合影前排正中穿者可见浅底格纹短袖上衣和胸前两条深色串饰；格距、串饰垂弧及下围具体形制作近似示范，新模特另设站姿和面貌。",
+    "promptSummary": "新设成年女性模特，以浅色小格短袖衣和垂落深色串饰呈现照片前排中央的搭配，省去装饰性场景和其他人物。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "威廉·桑德森·库珀，1923 年 3 月。Andrew Cooper 2001 年馈赠。Te Papa B.068468，馆方标明未发现版权限制。参考图为完整馆藏照片。"
+}

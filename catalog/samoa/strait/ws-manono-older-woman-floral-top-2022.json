@@ -1,0 +1,53 @@
+{
+  "id": "ws-manono-older-woman-floral-top-2022",
+  "title": "马诺诺岛年长女性的红黑方领与白花",
+  "country": "萨摩亚",
+  "region": "大洋洲",
+  "samoaRegion": "马诺诺岛与阿波利马海峡",
+  "samoaPeriod": "独立后的萨摩亚",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年 11–12 月活动期间，2022 年刊",
+  "indexPlace": "萨摩亚 · 马诺诺岛莱普伊艾村（Lepuiaʻi）",
+  "place": "马诺诺岛莱普伊艾村（Lepuiaʻi）",
+  "group": [
+    "女性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "方领",
+    "印花上衣",
+    "鲜花头饰",
+    "社区服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "红黑印花织物，白色花饰，具体织物纤维和花种未注明",
+  "short": "社区活动照片中，前景女性穿红黑大纹样方领衣服，耳上别一朵白瓣黄心的花。",
+  "background": "联合国萨摩亚办事处《Spotlight Samoa：改变的故事》印刷页 282–283 报道了莱普伊艾村的社区活动。特写中保留着红黑印花上身、低方领与耳上花饰的搭配。",
+  "caveat": "照片著录未给出穿者年龄、拍摄日与上衣全长。年龄组按外观归类；示范仅重现可见上身关系，不确定花种、下装或印花完整构图。",
+  "sources": [
+    [
+      "联合国萨摩亚办事处，Spotlight Samoa Stories of Change，印刷页 282–283",
+      "https://samoa.un.org/sites/default/files/2023-04/SPOTLIGHT%20SAMOA%20MAGAZINE%20FINAL%2010622.pdf#page=142"
+    ],
+    [
+      "同一图文集关于活动于 2021 年 11 月 25 日至 12 月 10 日举办的说明，印刷页 274–275",
+      "https://samoa.un.org/sites/default/files/2023-04/SPOTLIGHT%20SAMOA%20MAGAZINE%20FINAL%2010622.pdf#page=138"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌波卢工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。比对近景红黑上装与白花，宽方领、留有轻褶的短袖、深色大叶纹和耳旁白花都清晰。示范模特采用另一侧视角，实际年龄、花种和印纹未经证实。",
+    "promptSummary": "另设年长女性和坐姿，从头部至腰上展示红黑方领、宽袖轮廓和耳侧白花。"
+  }
+}

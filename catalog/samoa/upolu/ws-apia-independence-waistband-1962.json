@@ -1,0 +1,52 @@
+{
+  "id": "ws-apia-independence-waistband-1962",
+  "title": "1962 年独立典礼照片中的交叉纹宽围饰",
+  "country": "萨摩亚",
+  "region": "大洋洲",
+  "samoaRegion": "乌波卢岛与阿皮亚",
+  "samoaPeriod": "独立后的萨摩亚",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年 1 月 1 日（照片档案著录）",
+  "indexPlace": "萨摩亚 · 萨摩亚乌波卢岛，阿皮亚的独立典礼",
+  "place": "萨摩亚乌波卢岛，阿皮亚的独立典礼",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "典礼服饰",
+    "围布",
+    "几何纹样",
+    "阿皮亚"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片可辨明暗相间的宽饰与深色布，材质未详",
+  "short": "典礼合影最右侧穿者身上可见一条较宽的围饰，浅线在深色底上构成交叉与三角分格，下接深色围布。",
+  "background": "新西兰国家档案馆保存的萨摩亚独立日照片拍下包括图普阿·塔马塞塞·梅阿奥莱和菲阿梅·马塔阿法在内的典礼出席者。多位出席者的服装同框，图录记录最右侧可辨的腰腹装饰与深色围布搭配。",
+  "caveat": "仅以照片可辨构造为依据，未确认宽饰纤维、背面固定方式、具体色彩与下层长度。示范使用素色内衣，省略挂饰和手持物。",
+  "sources": [
+    [
+      "新西兰档案馆 · Sāmoan Independence Day, 1 January 1962，AAQT 6418 Box 14 / R2548",
+      "https://www.flickr.com/photos/archivesnz/49880850627/"
+    ],
+    [
+      "新西兰百科全书 Te Ara · 1962 年独立仪式，Pictorial Parade 122",
+      "https://teara.govt.nz/en/video/36869/independence-day-for-samoa-1962"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "萨瓦伊工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。独立模特展示右侧男子宽幅腰带的交叉浅色对角线和较深下围布。同照片核对，斜线分格明确，腰带整圈重复次数、颜色和现代素上衣为示范。",
+    "promptSummary": "参考照片最右穿者的交叉纹浅线、三角深底和深色下层围布，以新模特及素色内衣显示围饰位置。"
+  }
+}
