@@ -1,0 +1,50 @@
+{
+  "id": "cd-kuba-ncaka-rectangular-overwrap",
+  "title": "库巴女子的套菱格拼幅围裙",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "卡赛",
+  "congoKinshasaPeriod": "刚果自由邦时期",
+  "date": 1900,
+  "yearRange": [
+    1875,
+    1925
+  ],
+  "when": "19 世纪晚期至 20 世纪初，馆藏断代",
+  "indexPlace": "刚果民主共和国 · 馆藏归属刚果民主共和国库巴社群；以开赛流域文化关联索引，具体制作和穿用地点未详",
+  "place": "馆藏归属刚果民主共和国库巴社群；以开赛流域文化关联索引，具体制作和穿用地点未详。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "material": "拉菲草纤维、布、线和染料",
+  "short": "长方形围幅以淡黄褐为底、缀细深色边和窄红褐边；左段一组深色交错菱格格外醒目，其他拼片低对比细纹各异。",
+  "background": "克利夫兰艺术博物馆藏品 2003.90 记长约 4.13 米。大都会艺术博物馆同类馆藏说明，这类女裙把若干块拉菲草编织片拼合，绕下身叠裹，并以腰带或掖入方式固定。",
+  "caveat": "原件以展开状态保存。试穿只呈现围裹后的部分可见区和衣缘，未能确定本件的具体打结、正面、长度或上衣组合。上衣仅为展示用搭配。 裙腰与下缘的饰边平行绕身，展示图只显示围裹后正面可见的两块拼幅。",
+  "sources": [
+    [
+      "克利夫兰艺术博物馆 · 库巴女子围裙 ncaka，2003.90",
+      "https://www.clevelandart.org/art/2003.90"
+    ],
+    [
+      "大都会艺术博物馆 · 同类 ncák 女裙的围裹和拼幅说明",
+      "https://www.metmuseum.org/art/collection/search/318000"
+    ]
+  ],
+  "reference": "images/cd-kuba-ncaka-rectangular-overwrap-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_kongo",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "用馆藏淡黄褐拼幅、深色联菱、浅小纹和窄边缝作围裹下身示范。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "克利夫兰艺术博物馆，2003.90，John L. Severance Fund，馆方开放图像 CC0。完整构图，转为 WebP。"
+}

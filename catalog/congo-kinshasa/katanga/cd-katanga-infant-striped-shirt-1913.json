@@ -1,0 +1,45 @@
+{
+  "id": "cd-katanga-infant-striped-shirt-1913",
+  "title": "加丹加幼儿照片中的深底细横纹衣",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "加丹加与上洛马米",
+  "congoKinshasaPeriod": "比属刚果时期",
+  "date": 1913,
+  "yearRange": [
+    1912,
+    1914
+  ],
+  "when": "1912–1914 年间，馆藏照片断代",
+  "indexPlace": "刚果民主共和国 · 加丹加，热带博物馆照片地点索引，具体村镇未详",
+  "place": "加丹加，热带博物馆照片地点索引，具体村镇未详。",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "深底细横纹织物，纤维未详",
+  "short": "合影左二成人怀抱的幼儿上身露出深底小横纹衣片，肩背有细而密的纹理，整体贴身而柔软。",
+  "background": "荷兰世界文化博物馆馆藏 TM-60031841 的图录题名为加丹加妇女与儿童合影。原照片在同一次户外合影中展示成人和幼年穿着者不同的布料用法。",
+  "caveat": "照片仅有背部及少许侧面，不能确定前襟、领口、下摆、下装或确切年龄。试穿只复现深底小横线及肩背关系，裤为中性覆盖，颜色依据灰阶近似。",
+  "sources": [
+    [
+      "荷兰世界文化博物馆（原热带博物馆）· 加丹加妇女与儿童合影 TM-60031841",
+      "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Portret_van_een_groep_vrouwen_en_kinderen_in_Katanga_TMnr_60031841.jpg"
+    ]
+  ],
+  "reference": "images/cd-katanga-infant-striped-shirt-1913-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_kongo",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "保留幼儿肩背细横纹与深底，独立幼儿侧向模特；其余服装简化。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "荷兰世界文化博物馆（原热带博物馆），TM-60031841，CC BY-SA 3.0。仅截取呈现幼儿肩背纹理的部分，并转换为 WebP。"
+}

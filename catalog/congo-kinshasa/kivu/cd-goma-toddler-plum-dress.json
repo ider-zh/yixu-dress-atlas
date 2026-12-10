@@ -1,0 +1,43 @@
+{
+  "id": "cd-goma-toddler-plum-dress",
+  "title": "戈马幼童的粉紫双拼宽褶领裙",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "基伍与东部高地",
+  "congoKinshasaPeriod": "1997 年以来的刚果民主共和国",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年 11 月 14 日报道所刊照片",
+  "indexPlace": "刚果民主共和国 · 北基伍省戈马北侧卡尼亚鲁钦亚（Kanyaruchinya）安置点，档案照片拍摄地点",
+  "place": "北基伍省戈马北侧卡尼亚鲁钦亚（Kanyaruchinya）安置点，档案照片拍摄地点。",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "浅粉与深紫两色织物，纤维未详",
+  "short": "照片前排中央的幼童穿浅粉紫衣身、领口缀深梅紫宽褶边的裙装；衣身有轻微反光，小系饰可见于前胸下方。",
+  "background": "同一家庭合影记录了照护包布和不同年龄儿童的成衣。以明确的摄影时间和地点对照图中可见的幼童衣着。",
+  "caveat": "幼童的确切年龄未刊，年龄标签依据图中外观。原照坐姿，背部、扣合、袖口与系饰固定方式不明，照片色调受光线影响。复原以独立站姿展示可见廓形。",
+  "sources": [
+    [
+      "联合国儿童基金会刚果民主共和国办公室 · 2022 年戈马家庭合影，Arlette Bashizi 摄，UN0728589",
+      "https://www.unicef.org/drcongo/en/stories/we-fled-while-we-were-being-shot"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_east",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "另用匿名幼童模特展示粉紫裙身、梅紫宽褶领和小粉系带。"
+  }
+}

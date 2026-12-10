@@ -1,0 +1,48 @@
+{
+  "id": "cd-equateur-liunji-headwear",
+  "title": "赤道地区 Liunji 图式的斜沿交叉纹高冠",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "赤道森林与中刚果河流域",
+  "congoKinshasaPeriod": "比属刚果时期",
+  "date": 1958,
+  "yearRange": [
+    1958,
+    1958
+  ],
+  "when": "1958 年（档案图版刊年，拍摄时间未详）",
+  "indexPlace": "刚果民主共和国 · 今刚果民主共和国西北部刚果盆地（历史赤道省图说，精确拍摄地未详）",
+  "place": "今刚果民主共和国西北部刚果盆地（历史赤道省图说，精确拍摄地未详）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "出版图版所收档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "出版图版所收档案照片",
+  "material": "黑白图中的软质帽体与浅色交叉边缘；材料构成未详",
+  "short": "帽身贴额逐渐向上展宽，顶边斜向背后。沿上缘铺陈一环浅深相间的交叉格纹，顶侧还有略微突出的小结。",
+  "background": "1958 年版图志第 63 页右下图将这一人物的装饰标作 Liunji 类型。该历史图说为其地理分组提供线索，具体身份和帽子用途没有可靠补录。",
+  "caveat": "黑白图仅支持帽形、顶缘格纹与局部小结，内胎、原色、表面处理与固定方式仍不详。图中素色上衣仅用于展示。",
+  "sources": [
+    [
+      "《比属刚果与卢安达-乌隆迪旅游指南》第四版图版，数字版第 63 页，右下 Liunji 图像",
+      "https://www.memoiresducongo.be/wp-content/uploads/2016/08/Guide-du-voyageur-partie-1-et-2-version-04.pdf#page=63"
+    ],
+    [
+      "皇家中非博物馆图书馆 · 第四版出版记录（1958）",
+      "https://library.africamuseum.be/cgi-bin/koha/opac-MARCdetail.pl?biblionumber=295651"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "另由独立真人展示向后斜展、上宽下收的高帽及顶沿浅色交叉格纹。"
+  }
+}

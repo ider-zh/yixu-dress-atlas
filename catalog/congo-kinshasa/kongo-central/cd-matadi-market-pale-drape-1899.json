@@ -1,0 +1,50 @@
+{
+  "id": "cd-matadi-market-pale-drape-1899",
+  "title": "马塔迪市场女子的浅色及踝衣与宽肩披布",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "下刚果",
+  "congoKinshasaPeriod": "刚果自由邦时期",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "1899 年刊载（拍摄确切日期不详）",
+  "indexPlace": "刚果民主共和国 · 刚果中央省·马塔迪，图版所指市场",
+  "place": "刚果中央省·马塔迪，图版所指市场",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史书刊摄影图版"
+  ],
+  "evidence": true,
+  "evidenceType": "历史书刊摄影图版",
+  "material": "浅色织物，纤维未详",
+  "short": "选取图版右端前排坐者。浅色衣幅垂近脚踝，宽布覆过肩部，另一侧可见浅色短袖。颈部另有一圈细深色串饰。",
+  "background": "James Vandrunen 的旅行著作《Heures africaines》在马塔迪的章节刊载市场图版。前景坐者的浅色衣层可与同排其他人不同深浅和图案的衣料对照。",
+  "caveat": "1899 年是刊载年。黑白图版支持宽肩披布、浅色衣幅和深色细项饰，无法断定侧缝、下摆后面结构、腰内束系、鞋和颜色。重绘用匿名站姿，肩布在胸前如何展开仅为展示。",
+  "sources": [
+    [
+      "James Vandrunen，《Heures africaines》，1899 年，第 111 页；英国图书馆 HMNTS 010095.i.26 图版",
+      "https://commons.wikimedia.org/wiki/File:111_Les_%C3%A9l%C3%A9gantes_au_march%C3%A9._-_Matadi.jpg"
+    ],
+    [
+      "同书全文扫描，1899 年版",
+      "https://commons.wikimedia.org/wiki/File:Heures_africaines_-_l%27Atlantique%2C_Le_Congo_%28IA_heuresafricaines00vand%29.pdf"
+    ]
+  ],
+  "reference": "images/cd-matadi-market-pale-drape-1899-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_kasai",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "按图版最右坐者的浅色长衣、宽肩布、所见短袖和深色细颈饰建立独立站姿。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "James Vandrunen，《Heures africaines》，第111页，英国图书馆 HMNTS 010095.i.26，维基共享资源公有领域标记。页面保留图版画面，缩小并转换为 WebP。"
+}

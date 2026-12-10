@@ -1,0 +1,44 @@
+{
+  "id": "cd-uele-blotched-shoulder-cloth",
+  "title": "芒贝图女子肖像中的深斑浅底肩部织物",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "东北与伊图里",
+  "congoKinshasaPeriod": "比属刚果时期",
+  "date": 1933,
+  "yearRange": [
+    1928,
+    1938
+  ],
+  "when": "1928–1938 年（档案明信片年代）",
+  "indexPlace": "刚果民主共和国 · 今刚果民主共和国东北部；原片题注列殖民时期东方省，未记城镇",
+  "place": "今刚果民主共和国东北部；原片题注列殖民时期东方省，未记城镇",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片明信片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片明信片",
+  "material": "照片所见肩部织物；纤维和印染工艺未详",
+  "short": "原肖像只露出一侧肩头的浅色布料，其上的深色斑纹可辨为三瓣形、心形和椭圆形，形状及间距各异。",
+  "background": "卡齐米日·扎戈尔斯基拍摄的芒贝图肖像由波兰国家图书馆 Polona 收藏，画面右上印有东方省及人物文化归属。此处的记录范围限于肩部衣料。",
+  "caveat": "黑白图未提供原始色相、面料成分、衣片结构或衣料如何固定。复原只示意一侧肩料的可见斑纹；左右朝向、素色胸前层与边缘细节都是展示处理。",
+  "sources": [
+    [
+      "波兰国家图书馆 Polona · Kazimierz Zagórski 摄 Mangbetu 肖像，维基共享资源图档",
+      "https://commons.wikimedia.org/wiki/File:Kazimierz_Zag%C3%B3rski_-_Mangbetu_woman.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立真人肩部近景呈现浅底上的三瓣形、心形和椭圆形深色斑纹，下方使用简单素色展示层。"
+  }
+}

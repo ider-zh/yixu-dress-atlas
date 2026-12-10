@@ -1,0 +1,48 @@
+{
+  "id": "cd-mushenge-kot-regalia-1971",
+  "title": "穆申盖库巴统治者的羽冠与贝珠礼服",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "卡赛",
+  "congoKinshasaPeriod": "蒙博托统治时期",
+  "date": 1971,
+  "yearRange": [
+    1971,
+    1971
+  ],
+  "when": "1971 年，档案照片",
+  "indexPlace": "刚果民主共和国 · 穆申盖（Mushenge），开赛地区，宫廷场合拍摄地",
+  "place": "穆申盖（Mushenge），开赛地区，宫廷场合拍摄地。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "羽毛、珠贝、皮革和织物；品种和纤维未详",
+  "short": "照片中央坐者戴极宽的棕白羽冠，面颊两侧垂珠贝，肩束同心纹圆片，手臂、腰腿有浅色珠贝圈带及红白几何纹层饰，腰前另垂斑点皮片。",
+  "background": "1971 年埃利奥特·埃利索丰（Eliot Elisofon）的摄影记录注明穿者为库巴王科特·阿姆布韦基三世（Kot a-Mbweeky III）。此件用于展示这张照片中的服装组合和可见装饰区位。",
+  "caveat": "服装的系结构造、附件后侧、衣物纤维及羽毛和皮片品种不能由照片确定。主图采用不同人物和站姿；权杖、武器、鼓及随从均不复现。带扣数目、羽冠角度和局部纹样以近似关系呈现。 个别附件在人体两侧的位置和尺寸只作近似。",
+  "sources": [
+    [
+      "史密森学会 Eliot Elisofon 摄影档案 · 穆申盖库巴王着礼服（EEPA EECL 2139）",
+      "https://learninglab.si.edu/resources/view/343378"
+    ],
+    [
+      "College Board 艺术史图版 171 · 同页史密森图片",
+      "https://secure-media.collegeboard.org/digitalServices/pdf/ap/2013advances/content-area-6-africa.pdf#page=6"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_kongo",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "以羽簇轮廓、珠贝垂饰、单肩同心圆片与腰前斑点片为依据，独立站姿复原。"
+  }
+}

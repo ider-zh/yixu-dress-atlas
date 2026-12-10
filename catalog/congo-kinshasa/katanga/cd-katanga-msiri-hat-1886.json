@@ -1,0 +1,50 @@
+{
+  "id": "cd-katanga-msiri-hat-1886",
+  "title": "加丹加耶凯统治者像的宽檐帽和折领巾",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "加丹加与上洛马米",
+  "congoKinshasaPeriod": "刚果自由邦时期",
+  "date": 1886,
+  "yearRange": [
+    1886,
+    1886
+  ],
+  "when": "1886 年版画刊载，年为出版时间",
+  "indexPlace": "刚果民主共和国 · 加丹加，耶凯（Yeke）政权，版画所绘人物的活动地",
+  "place": "加丹加，耶凯（Yeke）政权，版画所绘人物的活动地。",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "版画显示编织状帽面及有条纹的柔性料；纤维不详",
+  "short": "像中帽顶低圆略尖，浅帽身下压一圈宽深帽檐，檐沿有浅色凸边；帽下垂出的淡布沿头两边落下，领口另叠宽条纹软巾。",
+  "background": "葡萄牙旅行记《从安哥拉到对岸》1886 年印本题图绘出时为加丹加耶凯政权首领的姆西里（Msiri）。出生年份通常约记为 1830 年，本例按晚年形象绘出年长模特。",
+  "caveat": "出版年不等于服饰制成年。图绘无法确定帽的纤维类别、颜色和巾的系结，底层外衣也不可确定；新图为独立假定成年穿着者，只重建帽檐、帽顶和颈巾的形式关系，年长外观参照图绘和传记年代。",
+  "sources": [
+    [
+      "Capelo 与 Ivens · 《De Angola à contra-costa》1886 年版画，题图数字化",
+      "https://commons.wikimedia.org/wiki/File:Msiri_1830_1891.jpg"
+    ],
+    [
+      "大英百科全书 · 加丹加耶凯政权统治者 Msiri 生卒与活动地",
+      "https://www.britannica.com/biography/Msiri"
+    ]
+  ],
+  "reference": "images/cd-katanga-msiri-hat-1886-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_kongo",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "根据 1886 年版画的低圆浅帽顶、深宽檐、凸缘与双层披巾，独立模拟穿着。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Capelo 与 Ivens，De Angola à contra-costa（1886），维基共享资源公有领域。完整构图，转换为 WebP。"
+}

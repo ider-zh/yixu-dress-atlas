@@ -1,0 +1,52 @@
+{
+  "id": "cd-kuba-ndop-shody",
+  "title": "库巴王像上的低平冠饰",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "卡赛",
+  "congoKinshasaPeriod": "刚果王国与内陆诸政权",
+  "date": 1770,
+  "yearRange": [
+    1760,
+    1780
+  ],
+  "when": "约 1760–1780 年，雕像断代",
+  "indexPlace": "刚果民主共和国 · 开赛地区，库巴王国宫廷文化归属，具体制作地未详",
+  "place": "开赛地区，库巴王国宫廷文化归属，具体制作地未详。",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史木雕"
+  ],
+  "evidence": true,
+  "evidenceType": "历史木雕",
+  "material": "木雕上刻出的冠饰；原冠用料不详",
+  "short": "王像的头顶有横向扁平顶片，下方是一圈低矮冠座，其正面雕成一列菱格。",
+  "background": "布鲁克林博物馆所藏 ndop 王像传为米谢·米尚·马姆布尔。库巴王像用刻出的冠饰和身份标识表现王权；条目据雕像制作年代编排。",
+  "caveat": "此例只解释雕像所示冠形和纹饰，原冠尺寸、底座缚法、材料及配色未详。图按低矮顶片与菱格的关系作纤维质地示范，所用上衣不作为当时服装证据，也不再现王像的脸型或盘腿姿态。",
+  "sources": [
+    [
+      "College Board 艺术史图版 171 · 布鲁克林博物馆藏库巴王像",
+      "https://secure-media.collegeboard.org/digitalServices/pdf/ap/2013advances/content-area-6-africa.pdf#page=6"
+    ],
+    [
+      "Smarthistory · 布鲁克林博物馆所藏 Ndop 王像和冠饰",
+      "https://smarthistory.org/ndop-portrait-of-king-mishe-mishyaang-mambul-kuba-people/"
+    ],
+    [
+      "大都会艺术博物馆 · 库巴王国与 ndop 王像传统",
+      "https://www.metmuseum.org/essays/kingdoms-of-the-savanna-the-kuba-kingdom"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_kongo",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "依据木雕图版的窄扁顶片、短冠座与一列菱格，重绘在独立成年模特头部。"
+  }
+}

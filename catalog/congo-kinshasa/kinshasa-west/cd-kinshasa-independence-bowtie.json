@@ -1,0 +1,47 @@
+{
+  "id": "cd-kinshasa-independence-bowtie",
+  "title": "利奥波德维尔独立仪式的深色礼服与领结",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "金沙萨与西部内陆",
+  "congoKinshasaPeriod": "独立与刚果危机时期",
+  "date": 1960,
+  "yearRange": [
+    1960,
+    1960
+  ],
+  "when": "1960 年 6 月 30 日，独立文件签署照",
+  "indexPlace": "刚果民主共和国 · 利奥波德维尔（今金沙萨），摄影档案记载的签署地点",
+  "place": "利奥波德维尔（今金沙萨），摄影档案记载的签署地点。",
+  "group": [
+    "男性",
+    "成人",
+    "正式礼服"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史新闻照片",
+  "material": "西装、衬衣、领结与袋巾，纤维未详",
+  "short": "新闻照片左侧签字者身穿深色翻领西装、浅色衬衣与小型深色领结，胸袋露出浅色折叠方巾。右侧人物所戴为长领带。",
+  "background": "Congopresse 于 1960 年 6 月 30 日拍摄独立文件签署。此条取左侧刚果总理帕特里斯·卢蒙巴的正式服饰细节，主要依据领件与胸袋的明暗及结构。",
+  "caveat": "照片为黑白且为坐姿，色相、纤维与下装未详。复原取独立匿名模特及站姿，省去原照内难以确认的肩部光纹和胸前细件。",
+  "sources": [
+    [
+      "Congopresse · 1960 年刚果独立文件签署，档案照片经维基共享资源引自书刊影印",
+      "https://commons.wikimedia.org/wiki/File:Patrice_Lumumba_signs_the_document_granting_independence_to_the_Congo_next_to_Belgian_Prime_Minister_Gaston_Eyskens.jpg"
+    ]
+  ],
+  "reference": "images/cd-kinshasa-independence-bowtie-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_east",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "用独立成年真人试穿示意深色翻领西装、白衬衣、小领结和浅色袋巾。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Congopresse，1960 年 6 月 30 日独立签署照片（作者未署名）。维基共享资源据作品出处列为公有领域。证据图保持全幅构图并转换为 WebP。"
+}

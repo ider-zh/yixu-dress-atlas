@@ -1,0 +1,44 @@
+{
+  "id": "cd-bulengo-teal-jacket",
+  "title": "布伦戈少女的蓝绿翻襟夹克与淡粉衬衣",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "基伍与东部高地",
+  "congoKinshasaPeriod": "1997 年以来的刚果民主共和国",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 12 月 1 日（现场照片）",
+  "indexPlace": "刚果民主共和国 · 今北基伍省戈马附近布伦戈（Bulengo）安置点（档案拍摄地）",
+  "place": "今北基伍省戈马附近布伦戈（Bulengo）安置点（档案拍摄地）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会现场照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会现场照片",
+  "material": "蓝绿长袖外套和淡粉衬衫织物；实际成分未详",
+  "short": "外穿蓝绿色长袖拉链外套，胸上部有深灰拼片，内搭淡粉尖领纽扣衫；画面下缘见少量色彩鲜明的几何花布。",
+  "background": "联合国儿童基金会情况报告第 8 页记载北基伍布伦戈的一位 15 岁女孩，并列出拍摄日期和摄影署名。服饰记录选取外套及内搭的可见细节。",
+  "caveat": "原照片中下衣被取景和姿势遮挡，不能判定衣型或完整纹样。外套绒面质地为依照片的近似判断；独立模特以站姿展示。",
+  "sources": [
+    [
+      "联合国儿童基金会 · DR Congo Humanitarian Situation Report，2023 年 12 月，第 8 页，UNICEF/2023/Benekire",
+      "https://www.unicef.org/media/151311/file/DR-Congo-Humanitarian-SitRep-%28L3-Emergency-Scale-Up%29%2C-31-December-2023.pdf#page=8"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "在独立模特与中性背景中复原蓝绿外套、深色拼片、淡粉尖领衬衣的叠穿，裁去无法辨识的下衣。"
+  }
+}

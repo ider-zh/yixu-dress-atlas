@@ -3468,3 +3468,42 @@ test("Cameroon's regional catalogue includes eight documented areas and six age 
   }
   assert(records.every(item => item.imageReview?.status === "verified"));
 });
+
+test("DR Congo lists eight historical periods before its catalogue is loaded", () => {
+  const atlas = load("?view=time&country=刚果民主共和国",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "刚果民主共和国"))');
+  assert.equal(atlas.node("#heading").textContent, "刚果民主共和国服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#congo-kinshasa-region-filter").hidden, true);
+});
+
+test("DR Congo combines its eastern highlands, period, and infant filters", () => {
+  const query = new URLSearchParams({ view: "time", country: "刚果民主共和国",
+    congoKinshasaRegion: "基伍与东部高地", period: "1997 年以来的刚果民主共和国", who: "婴幼儿" });
+  const atlas = load("?" + query + "#cd-goma-newborn-wrap");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#congo-kinshasa-region").value, "基伍与东部高地");
+  assert.equal(atlas.node("#who").value, "婴幼儿");
+  const items = Array.from(atlas.evaluate("getItems().map(item => item.id)"));
+  assert(items.includes("cd-goma-newborn-wrap"));
+  assert(items.every(id => id.startsWith("cd-")));
+  atlas.evaluate('setCountry("喀麦隆")');
+  assert.equal(atlas.node("#congo-kinshasa-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("congoKinshasaRegion"), false);
+});
+
+test("DR Congo's documented regions and age and sex filters use verified records", () => {
+  const atlas = load("?view=time&country=刚果民主共和国");
+  const records = atlas.evaluate("getItems()");
+  const regions = new Set(records.map(item => item.congoKinshasaRegion));
+  for (const region of ["下刚果", "金沙萨与西部内陆", "卡赛", "加丹加与上洛马米", "坦噶尼喀湖西岸",
+    "赤道森林与中刚果河流域", "东北与伊图里", "基伍与东部高地"]) {
+    assert(regions.has(region), region);
+  }
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified"));
+});
