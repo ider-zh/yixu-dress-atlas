@@ -1,0 +1,53 @@
+{
+  "id": "tz-iringa-hehe-adam-sapi-ceremonial-dress-1954",
+  "title": "卡伦加典礼上赫赫首领的绕头巾与立领上衣",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "中部高原与南部高地",
+  "tanzaniaPeriod": "坦噶尼喀委任统治与托管",
+  "date": 1954,
+  "yearRange": [
+    1954,
+    1954
+  ],
+  "when": "1954 年 6 月 9 日",
+  "indexPlace": "坦桑尼亚 · 伊林加地区，卡伦加（Kalenga, Iringa）",
+  "place": "伊林加地区，卡伦加（Kalenga, Iringa）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史档案照片",
+    "头巾",
+    "立领",
+    "勋章",
+    "伊林加",
+    "赫赫"
+  ],
+  "evidence": true,
+  "evidenceType": "历史档案照片",
+  "material": "头巾和上衣为织物，原色与纤维未确认。左胸可见两枚勋章。",
+  "short": "亚当·萨皮的头巾由多道宽布褶绕裹，一端向脑后短伸。浅色上衣有小立领和近喉处的扣子，左胸并列佩戴两枚勋章。",
+  "background": "英国国家档案馆照片 CO 1069/159/91 摄于卡伦加的归还典礼，当天坦噶尼喀总督向赫赫首领亚当·萨皮（Adam Sapi）和赫赫社群交还其祖父姆夸瓦的遗骸。该照保存了特定典礼上的具名服饰实例。",
+  "caveat": "历史图为黑白半身照片，原色、服装下半部和勋章细部未确认。配图用不同成人模特以灰阶示范，不重演原典礼。",
+  "sources": [
+    [
+      "英国国家档案馆，CO 1069/159/91，原档照与说明",
+      "https://www.flickr.com/photos/nationalarchives/5424880423/"
+    ],
+    [
+      "英国国家档案馆原档照的资料镜像",
+      "https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_CO_1069-159-91.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅缠巾、小立领和左胸两枚勋章对应；素背景、新人物和姿势与档案像区分。",
+    "promptSummary": "现代灰阶半身示范前部布褶宽的浅色缠头巾、扣子小立领上衣和左胸两枚暗带勋章。"
+  }
+}

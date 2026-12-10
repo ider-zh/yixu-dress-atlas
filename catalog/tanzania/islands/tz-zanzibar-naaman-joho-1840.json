@@ -1,0 +1,57 @@
+{
+  "id": "tz-zanzibar-naaman-joho-1840",
+  "title": "桑给巴尔使节的金线绣外袍与马斯喀特头巾",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "桑给巴尔群岛",
+  "tanzaniaPeriod": "阿曼影响与桑给巴尔商贸",
+  "date": 1840,
+  "yearRange": [
+    1840,
+    1840
+  ],
+  "when": "1840 年，肖像绘制年",
+  "indexPlace": "坦桑尼亚 · 桑给巴尔宫廷使节（美国纽约绘）",
+  "place": "桑给巴尔宫廷使节（美国纽约绘）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史肖像",
+    "使节礼服",
+    "包头巾",
+    "joho",
+    "kanzu",
+    "腰围"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像",
+  "material": "织物和金色绣线，纤维未详",
+  "short": "黑色敞襟 joho 的前缘、肩部与袖口有金色刺绣，内穿胸前露出两道红纹的白色长衣 kanzu，头巾与腰围都可见多色布条。",
+  "background": "纽约市政府委托爱德华·勒德洛·穆尼绘制访问美国的桑给巴尔使节艾哈迈德·本·纳阿曼肖像。历史学者杰里米·普雷斯特霍尔特依据画作辨认出两块马斯喀特布，分别用来缠头和围腰，并指出阿曼式绣外袍当时已在桑给巴尔流行。",
+  "caveat": "这是精英使节的委托肖像，衣料色调依照画面，纤维、金色线材及画幅外的衣长无实物佐证。",
+  "sources": [
+    [
+      "纽约市公共设计委员会，爱德华·勒德洛·穆尼《艾哈迈德·本·纳阿曼》",
+      "https://www.nyc.gov/site/designcommission/archive/city-hall/portraits/portrait.page?portraitId=75"
+    ],
+    [
+      "皮博迪·埃塞克斯博物馆，馆藏美国艺术与使节肖像",
+      "https://pem.org/the-pem-collection/american-art"
+    ],
+    [
+      "杰里米·普雷斯特霍尔特，《苏丹娜号在纽约》，第 14 页服饰分析",
+      "https://history.ucsd.edu/doc/review/current/jp/A.III.%208%20Prestholdt%2C%20The%20Sultana%20in%20New%20York.pdf#page=14"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。多色缠巾、黑敞袍的金饰肩襟袖口、白衣红条和双色层叠腰围均对应；可辨新姿势与背景。",
+    "promptSummary": "由独立模特展示多色叠缠头巾、黑袍金色边绣及肩绣、白长衣领口红纹和多色缠腰。"
+  }
+}

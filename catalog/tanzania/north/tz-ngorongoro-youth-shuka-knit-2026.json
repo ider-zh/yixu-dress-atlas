@@ -1,0 +1,47 @@
+{
+  "id": "tz-ngorongoro-youth-shuka-knit-2026",
+  "title": "恩戈罗恩戈罗马赛青年的格纹披布与针织衣",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "北部高原、乞力马扎罗与坦噶",
+  "tanzaniaPeriod": "联合共和国时期",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 7 月 25 日（摄影者标注）",
+  "indexPlace": "坦桑尼亚 · 坦桑尼亚阿鲁沙区恩戈罗恩戈罗保护区",
+  "place": "坦桑尼亚阿鲁沙区恩戈罗恩戈罗保护区",
+  "group": [
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代现场照片",
+    "shuka 披布",
+    "格纹",
+    "针织衣",
+    "马赛人"
+  ],
+  "evidence": true,
+  "evidenceType": "当代现场照片",
+  "material": "格纹织物、几何花纹针织物，纤维未知",
+  "short": "照片里的年轻人将红底深蓝格纹披布披于肩，内搭一件长袖几何纹针织衣。针织面料可见米白、深色和低饱和红色横带。",
+  "background": "摄影者 Erasmus Kamugisha 记录恩戈罗恩戈罗草原中的年轻马赛人。颜色鲜明的披布与针织长袖同穿，留下传统披布在当代混搭中的一个实例。",
+  "caveat": "摄影者用年轻人描述照片对象，确切年龄没有记录。草丛遮住下身，示范采用自创年轻成年模特及素色长裤，重新安排站姿与披端。",
+  "sources": [
+    [
+      "Erasmus Kamugisha，《Young Maasai in the Ngorongoro Savannah》，摄于 2026 年",
+      "https://commons.wikimedia.org/wiki/File:Young_Maasai_in_the_Ngorongoro_Savannah.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "内陆图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。红底蓝格大披布和米白、暗红、深色的几何横纹内搭均对应；模特、背景及具体披法与原照有区别。",
+    "promptSummary": "依现场照展示红蓝格纹披布、米白深色红纹针织袖，另作不同模特和室内站姿。"
+  }
+}

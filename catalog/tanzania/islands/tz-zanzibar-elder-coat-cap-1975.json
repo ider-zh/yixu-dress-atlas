@@ -1,0 +1,49 @@
+{
+  "id": "tz-zanzibar-elder-coat-cap-1975",
+  "title": "桑给巴尔年长者的浅色圆帽与敞开短外套",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "桑给巴尔群岛",
+  "tanzaniaPeriod": "联合共和国时期",
+  "date": 1975,
+  "yearRange": [
+    1975,
+    1975
+  ],
+  "when": "1975 年刊，拍摄日未注明",
+  "indexPlace": "坦桑尼亚 · 桑给巴尔",
+  "place": "桑给巴尔",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "圆帽",
+    "敞襟短外套",
+    "浅内层",
+    "夹趾凉鞋",
+    "日常穿着"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物与鞋料，确切材质未详",
+  "short": "浅色无檐圆帽贴头，深灰长袖短外套敞开，露出颈下与腿部的宽松浅色内层；足上可见平底夹趾凉鞋。",
+  "background": "东非野生动物协会档案保存的莎拉·埃林顿桑给巴尔照片中，一位年长男性坐在画面右侧。照片保留了帽子和叠穿的衣层，也记录到这一身的鞋饰。",
+  "caveat": "年龄据刊载说明和外观判断，姓名与确切年龄未详。照片中下身被坐姿与褶布遮挡，无法判定内层具体衣种与下缘，服饰图色调参考印刷品。",
+  "sources": [
+    [
+      "东非野生动物协会《Africana》1975 年号，第 36 个 PDF 页面，莎拉·埃林顿摄影",
+      "https://eawildlife.org/archive/swaraonline/swaras/swaraIssues/EAWLS_Africana_Magazine_08_1975.pdf#page=36"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。露趾平底鞋、浅色无檐帽、深敞外套与宽松浅色内层相符；坐和站下衣摆不同有说明。",
+    "promptSummary": "由独立的年长男子模特示范浅色圆帽、深灰短外套、宽松浅色内层及平底夹趾凉鞋。"
+  }
+}

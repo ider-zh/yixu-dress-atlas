@@ -1,0 +1,48 @@
+{
+  "id": "tz-pemba-mugheiri-coat-1957",
+  "title": "奔巴岛韦泰的浅色缠头巾与深色长外套",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "桑给巴尔群岛",
+  "tanzaniaPeriod": "坦噶尼喀委任统治与托管",
+  "date": 1957,
+  "yearRange": [
+    1957,
+    1957
+  ],
+  "when": "1957 年 11 月 18 日",
+  "indexPlace": "坦桑尼亚 · 奔巴岛韦泰（Wete）",
+  "place": "奔巴岛韦泰（Wete）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "包头巾",
+    "敞襟外套",
+    "浅色长衣",
+    "迎宾礼仪"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维及原色未详",
+  "short": "浅色布巾绕成贴头的圆形，浅色长衣在身前形成一片连续的明色，两侧露出深色长外套。",
+  "background": "卡姆鲁丁·A. 拉希德藏照记录阿迦汗 1957 年访问奔巴岛，与韦泰当地人士出席迎宾活动。公园步行照的图注指认浅色头巾、白长须的本地人士为赛义德·阿里·本·穆盖里爵士。",
+  "caveat": "照片褪色，且穿着者部分身形被并行者遮挡。外套下摆、原色、纤维与局部穿法未详，鞋与被遮住的衣料细节为示意。",
+  "sources": [
+    [
+      "卡姆鲁丁·A. 拉希德收藏，经 SimergPhotos 刊载，1957 年奔巴岛访问，韦泰公园步行照",
+      "https://simergphotos.com/2012/09/27/rare-photos-of-his-highness-the-aga-khans-visits-to-kenya-and-pemba/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅色圆缠巾、正面浅长衣和左右深长外套的层叠对应；外套长度和鞋属展示。",
+    "promptSummary": "在独立年长模特上展示照片中的浅色低缠头巾、连续浅色长衣与深色长开襟外套。"
+  }
+}

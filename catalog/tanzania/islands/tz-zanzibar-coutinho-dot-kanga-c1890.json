@@ -1,0 +1,52 @@
+{
+  "id": "tz-zanzibar-coutinho-dot-kanga-c1890",
+  "title": "桑给巴尔影楼肖像中的圆点披布与束头巾",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "桑给巴尔群岛",
+  "tanzaniaPeriod": "德属东非与桑给巴尔保护地",
+  "date": 1890,
+  "when": "约 1890 年，照片估年",
+  "indexPlace": "坦桑尼亚 · 桑给巴尔岛",
+  "place": "桑给巴尔岛",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "kanga",
+    "头巾",
+    "圆点织物",
+    "影楼肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "印花织物，纤维及原色未详",
+  "short": "浅底大圆点布与深底披布叠搭；深布面有稀疏的浅色菱点和密集浅点组成的宽边。小点头巾在头顶束结。",
+  "background": "库蒂尼奥兄弟的单色影楼肖像记录了一位桑给巴尔女性对不同点纹布料的搭配。史密森学会的桑给巴尔影楼服饰专题也以十九世纪末的照片介绍坎加（kanga）围布与头巾的搭配。",
+  "caveat": "摄影资料未详载穿着者姓名、身份或族群。时间为估年，服饰图用深浅呈现点纹，原始色彩与完整衣长未能由原照辨识。",
+  "sources": [
+    [
+      "库蒂尼奥兄弟《桑给巴尔女性》，历史照片转载与出处",
+      "https://commons.wikimedia.org/wiki/File:Zanzibar_woman.jpg"
+    ],
+    [
+      "桑给巴尔历史照片库，库蒂尼奥兄弟摄影",
+      "https://zanzibarhistory.org/Countnho_photo_gallery.htm"
+    ],
+    [
+      "史密森学会，桑给巴尔影楼服饰与档案照片",
+      "https://artsandculture.google.com/story/0047/ogURHeJiu46eJQ"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。束结小点头巾、浅底圆点层与深底菱点密边披层均对应，保留原图可辨的明暗关系。",
+    "promptSummary": "由独立成年女性模特展示浅底大点、深底密边与造型有层次的结顶头巾。"
+  }
+}

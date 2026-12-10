@@ -1,0 +1,43 @@
+{
+  "id": "tz-chagga-girls-striped-wrap-1906",
+  "title": "查加女孩合照中的横纹长围裙",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "北部高原、乞力马扎罗与坦噶",
+  "tanzaniaPeriod": "德属东非与桑给巴尔保护地",
+  "date": 1912,
+  "when": "1906–1918 年（档案照片区间）",
+  "indexPlace": "坦桑尼亚 · 今坦桑尼亚北部，乞力马扎罗地区，查加人（Chagga）",
+  "place": "今坦桑尼亚北部，乞力马扎罗地区，查加人（Chagga）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "长围裙",
+    "横纹",
+    "查加人"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "可辨有反复横向条纹的片状织物，纤维与原色未定",
+  "short": "取照中左起第二人的围裙。深浅横线连续排布，腰部略有折收，裙面近直筒，宽度向下稍放，裙缘有窄浅边。",
+  "background": "德国联邦档案馆保存的德属东非题记照片由 Walther Dobbertin 拍摄，题名将人物记为查加女孩。并排同框人物的围裙纹样和裙长各有变化。",
+  "caveat": "照片未记载各人确切年龄、村落或衣料纤维，灰阶不足以判定颜色。示范只参考裙部裁图，由自创成年模特搭配素上衣展示，配色按灰度近似。",
+  "sources": [
+    [
+      "德国联邦档案馆 Bild 105-DOA0535，查加女孩",
+      "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_105-DOA0535,_Deutsch-Ostafrika,_Wadschagga-M%C3%A4dchen.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "内陆图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。连续细横纹、收折的腰头、直落微放的轮廓和浅色窄下缘对应；素上衣为示范层。",
+    "promptSummary": "示范照片左起第二人的长围裙直身、水平横纹和窄浅底边。"
+  }
+}

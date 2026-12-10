@@ -1,0 +1,44 @@
+{
+  "id": "tz-maasai-northern-beaded-belt-1937",
+  "title": "坦噶尼喀北部省的马赛女孩珠带",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "北部高原、乞力马扎罗与坦噶",
+  "tanzaniaPeriod": "坦噶尼喀委任统治与托管",
+  "date": 1937,
+  "when": "1937 年（入藏年）",
+  "indexPlace": "坦桑尼亚 · 坦噶尼喀领地北部省，今坦桑尼亚北部，马赛人（Maasai）",
+  "place": "坦噶尼喀领地北部省，今坦桑尼亚北部，马赛人（Maasai）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "传世服饰实物",
+    "腰带",
+    "玻璃珠",
+    "皮基底",
+    "马赛人"
+  ],
+  "evidence": true,
+  "evidenceType": "传世服饰实物",
+  "material": "皮、玻璃珠",
+  "short": "皮带一面缀密排玻璃小珠。绿、白、蓝、橙等色排成三角形，蓝色珠线穿过中线，重叠端有多色弧线及皮系带。",
+  "background": "剑桥大学考古与人类学博物馆把编号 1937.971 B 著录为女孩腰带，地点为坦噶尼喀领地北部省，由 Henry Albert Fosbrooke 采集，馆方提供卷放实物照片。",
+  "caveat": "1937 年为馆藏登记年，具体制作或穿戴年份不详。原物在照片中卷放，示范由自创成年模特佩戴，展开展示与系结位置为近似。",
+  "sources": [
+    [
+      "剑桥大学考古与人类学博物馆 1937.971 B，马赛女孩珠带",
+      "https://collections.maa.cam.ac.uk/objects/571683/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "内陆图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。宽皮基形态与圆弧彩珠、三角几何色块、横向蓝珠细线对应；原件卷放，展开腰前的方式属于示范。",
+    "promptSummary": "中性展示服上近似还原藏品皮基底、三角纹、端部弧线与皮系带。"
+  }
+}

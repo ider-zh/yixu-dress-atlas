@@ -1,0 +1,44 @@
+{
+  "id": "tz-nyakyusa-bangili-1904",
+  "title": "姆贝亚尼亚丘萨女性的宽臂环 bangili",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "中部高原与南部高地",
+  "tanzaniaPeriod": "德属东非与桑给巴尔保护地",
+  "date": 1904,
+  "when": "约 1900 年前后，1904 年已有运出记录",
+  "indexPlace": "坦桑尼亚 · 姆贝亚地区，姆瓦卡莱利及布索凯洛—伦圭（Mwakaleli／Busokelo／Rungwe）一带",
+  "place": "姆贝亚地区，姆瓦卡莱利及布索凯洛—伦圭（Mwakaleli／Busokelo／Rungwe）一带",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆服饰实物",
+    "臂环",
+    "抛磨",
+    "姆贝亚",
+    "尼亚丘萨"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆服饰实物",
+  "material": "馆藏实物为象牙。示范为象牙色替代材料。",
+  "short": "宽厚环体约高 5.5 厘米、直径 10 厘米，外壁饱满微凸，整体呈淡乳白色，色泽与细纹沿环身自然变化。",
+  "background": "维岑豪森民族学博物馆的 322 号条目结合姆贝亚当地的访谈，将此类饰物联系到尼亚丘萨女性佩戴的 bangili。馆方记录藏品在 1904 年已从姆瓦卡莱利寄出。",
+  "caveat": "制作者与确切制作地点仍待考。图以现代成人示范无纹宽环，配套衣物和环在手臂上的高度为展示安排。",
+  "sources": [
+    [
+      "维岑豪森民族学博物馆，Armreif 322",
+      "https://ccc.deutsche-digitale-bibliothek.de/de/item/ZUE44KRVJUXIYJNNRMTLTW2QU2VKVAE7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅象牙色平滑的宽厚臂环清楚，磨损和深斑有简化。",
+    "promptSummary": "在穿素色衣服的成人女性臂上展示淡乳白色、外壁微凸的厚宽环体。"
+  }
+}

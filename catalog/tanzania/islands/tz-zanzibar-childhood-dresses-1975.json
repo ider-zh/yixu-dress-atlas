@@ -1,0 +1,48 @@
+{
+  "id": "tz-zanzibar-childhood-dresses-1975",
+  "title": "桑给巴尔两名孩子的格纹与浅点无袖衣",
+  "country": "坦桑尼亚",
+  "region": "非洲",
+  "tanzaniaRegion": "桑给巴尔群岛",
+  "tanzaniaPeriod": "联合共和国时期",
+  "date": 1975,
+  "yearRange": [
+    1975,
+    1975
+  ],
+  "when": "1975 年刊，拍摄日未注明",
+  "indexPlace": "坦桑尼亚 · 桑给巴尔",
+  "place": "桑给巴尔",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "儿童穿着",
+    "格纹",
+    "小点纹",
+    "无袖衣"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维与缝制细节未详",
+  "short": "一件无袖衣以红黄深色相间的格纹和彩度较低的浅色领口拼边为特征，另一件无袖衣呈深酒红色，散布细小浅点。",
+  "background": "东非野生动物协会保存的《Africana》1975 年号刊载莎拉·埃林顿所摄的桑给巴尔照片。画面左侧的两名女孩同坐，照片可比较她们的领口、无袖轮廓与不同布面图案。",
+  "caveat": "刊载资料未载两人的姓名、确切年龄与拍摄日。原照的坐姿遮挡部分衣摆，服饰图中的衣长为展示安排，色调参考印刷品。",
+  "sources": [
+    [
+      "东非野生动物协会《Africana》1975 年号，第 36 个 PDF 页面，莎拉·埃林顿摄影",
+      "https://eawildlife.org/archive/swaraonline/swaras/swaraIssues/EAWLS_Africana_Magazine_08_1975.pdf#page=36"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。两件无袖轮廓、橙黄深格及浅领拼色、酒红细浅点均清楚，采用不同儿童和站姿。",
+    "promptSummary": "由两名独立儿童模特示范同一照片中的两种不同无袖衣及各自领口与布面图案。"
+  }
+}
