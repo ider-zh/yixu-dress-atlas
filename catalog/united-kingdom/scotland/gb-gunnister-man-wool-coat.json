@@ -1,0 +1,55 @@
+{
+  "id": "gb-gunnister-man-wool-coat",
+  "title": "设得兰冈尼斯特出土男式羊毛衣裤",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "苏格兰",
+  "ukPeriod": "都铎与斯图亚特时期",
+  "date": 1695,
+  "yearRange": [
+    1683,
+    1705
+  ],
+  "when": "约 1700 年（钱币与出土衣物断代）",
+  "indexPlace": "英国 · 苏格兰设得兰群岛，北部冈尼斯特（Gunnister，出土地）",
+  "place": "苏格兰设得兰群岛，北部冈尼斯特（Gunnister，出土地）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "出土服装",
+    "羊毛",
+    "长外套",
+    "针织"
+  ],
+  "evidence": true,
+  "evidenceType": "出土服装",
+  "material": "手织羊毛外套、内衣和及膝裤；针织羊毛袜与帽",
+  "short": "外套以朴素厚羊毛布制作，前襟垂直开合，裙摆及膝。较浅的内衣从开襟露出，穿用者另配贴腿针织袜及卷边针织帽。",
+  "background": "1951 年，切取泥炭的工人在冈尼斯特发现人体残存及保存较好的多件衣物。随身钱袋保存瑞典 1683 年钱币和荷兰钱币。2009 年设得兰博物馆与苏格兰国家博物馆合作，逐件检查并制作了织物与成衣复原件。",
+  "caveat": "人物身份及服装产地未定。图像参考参与制作人员发表的成衣记录，真人面貌、纤维色调和各层在活动时的褶皱为示意。制作参考未显示的配件不作复原。",
+  "sources": [
+    [
+      "Martin Ciszuk · 出土服装复原与成衣记录，《Archaeological Textiles Newsletter》49 卷第 25 页",
+      "https://tidsskrift.dk/atn/issue/download/12451/3074#page=27"
+    ],
+    [
+      "设得兰博物馆与档案馆 · Gunnister Man",
+      "https://www.shetlandmuseumandarchives.org.uk/visit/galleries/home-and-land"
+    ],
+    [
+      "苏格兰国家博物馆 · 衣物与钱袋出土背景",
+      "https://www.nms.ac.uk/discover-catalogue/bog-born-12-objects-from-scottish-peatlands"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_celtic",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。逐图核对参与者发表于《Archaeological Textiles Newsletter》的成衣记录。及膝前开毛外套、浅一阶前排扣内层、深色宽中裤和过小腿针织袜可见；示意换步态、脸部、卷边帽姿态与素色环境，脚部细节作低调推定。",
+    "promptSummary": "对照成衣复制品展示及膝素羊毛开襟外套、浅棕内衣、裤袜及翻卷帽；替换人物、姿态和摆设。"
+  }
+}

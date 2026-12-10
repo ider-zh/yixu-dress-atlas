@@ -1,0 +1,50 @@
+{
+  "id": "gb-vindolanda-infant-leather-shoe",
+  "title": "文多兰达罗马堡址的婴儿系带短靴",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "英格兰",
+  "ukPeriod": "罗马不列颠及其邻地",
+  "date": 225,
+  "yearRange": [
+    85,
+    400
+  ],
+  "when": "约 1 世纪末至 4 世纪（堡址罗马活动期）",
+  "indexPlace": "英国 · 今英格兰诺森伯兰郡文多兰达（遗址及馆藏）",
+  "place": "今英格兰诺森伯兰郡文多兰达（遗址及馆藏）",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古器物",
+    "童鞋",
+    "皮革",
+    "罗马不列颠"
+  ],
+  "evidence": true,
+  "evidenceType": "考古器物",
+  "material": "皮革",
+  "short": "图 32 的小鞋有圆鞋头、薄鞋底、低踝鞋帮及深色系带，鞋帮可见密集的网格状细工。",
+  "background": "S. Fabry 在 2014 年拍下切斯特霍姆博物馆专题展柜的这只婴儿鞋，图版列为展项 5。古堡出土鞋履的大小与形制留下了驻军聚落中家庭成员在场的物证。",
+  "caveat": "照片与配文未列这只鞋的精确出土层或原色。补全另一脚的对称鞋、搭配和婴儿面貌属于穿着示意。",
+  "sources": [
+    [
+      "莱斯特大学研究档案 · S. Fabry 论文图 32",
+      "https://s3-eu-west-1.amazonaws.com/pstorage-leicester-213265548798/24153866/2020FABRYSPHD.pdf#page=191"
+    ],
+    [
+      "文多兰达信托 · 文多兰达博物馆",
+      "https://www.vindolanda.com/vindolanda-museum"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_scotland",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。以论文图 32 下方标号 5 的婴儿鞋而非上方展柜为准。原物圆头、低踝、密集孔状纹、软帮薄底及深色鞋带对应。双足配对与袜袍只是展示推定。",
+    "promptSummary": "以网格细工、低踝圆头和细带为重点，由另创婴儿模特展示皮鞋。"
+  }
+}

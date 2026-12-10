@@ -1,0 +1,55 @@
+{
+  "id": "gb-wales-tall-black-hat-1875",
+  "title": "威尔士民俗服肖像中的高黑帽",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "威尔士",
+  "ukPeriod": "维多利亚与爱德华时代前后",
+  "date": 1875,
+  "yearRange": [
+    1870,
+    1880
+  ],
+  "when": "约 1875 年（档案照片断代）",
+  "indexPlace": "英国 · 威尔士（档案服饰关联地，具体摄影场所未详）",
+  "place": "威尔士（档案服饰关联地，具体摄影场所未详）",
+  "group": [
+    "女性",
+    "成人",
+    "民俗服饰"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "照片中的高黑帽、披巾、长裙及围裙（纤维未鉴定）",
+  "short": "托马斯拍摄的威尔士民俗服肖像中，女性戴黑色宽圆檐高冠帽，帽顶略窄。格纹小披巾绕过肩头，深色围裙下露出浅一阶的长裙边。",
+  "background": "威尔士国家博物馆认为窄高冠的烟囱形帽在十九世纪四十年代后期才出现，随后成为广为传播的威尔士民俗服标志。同一时期的博物馆藏品可见不同帽面、帽檐与帽带工艺。",
+  "caveat": "本条具体配搭取自这张黑白摆拍照。照片上的黑斑来自底片损伤，示意仍保留可读的帽形、肩巾和衣裙层次；原色和纤维无法确认。馆藏 Cellan 帽仅作同期形制比较。",
+  "sources": [
+    [
+      "威尔士国家图书馆 · 约翰·托马斯〈一名身着民俗服的女性〉，NLW3364794",
+      "https://commons.wikimedia.org/wiki/File:A_woman_in_national_dress_NLW3364794.jpg"
+    ],
+    [
+      "威尔士国家博物馆 · 威尔士民俗服研究",
+      "https://museum.wales/blog/1181/Welsh-National-Dress-FAQ/"
+    ],
+    [
+      "威尔士国家博物馆 · 同时期 Cellan 帽 F75.67，形制参照",
+      "https://museum.wales/collections/online/object/30ad4908-3049-3286-9a02-d0443135338f/Welsh-costume-hat/"
+    ]
+  ],
+  "reference": "images/gb-wales-tall-black-hat-1875-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。高圆帽冠、宽平帽檐、肩披与深浅裙围关系可辨。新人物无依靠桌面，改为坐姿，衣扣与颜色按说明示意。",
+    "promptSummary": "以独立坐姿人物示意高冠宽檐、折搭的小格纹肩披和深围裙与及踝长裙的层次。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "约翰·托马斯摄影，威尔士国家图书馆 NLW3364794，Wikimedia Commons 标注公有领域；等比缩放及转码。"
+}

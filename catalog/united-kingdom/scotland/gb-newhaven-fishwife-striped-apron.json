@@ -1,0 +1,53 @@
+{
+  "id": "gb-newhaven-fishwife-striped-apron",
+  "title": "纽黑文女鱼贩的条纹围裙与披肩",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "苏格兰",
+  "ukPeriod": "维多利亚与爱德华时代前后",
+  "date": 1845,
+  "yearRange": [
+    1843,
+    1847
+  ],
+  "when": "1843–1847 年",
+  "indexPlace": "英国 · 苏格兰爱丁堡以北纽黑文（Newhaven，拍摄地点）",
+  "place": "苏格兰爱丁堡以北纽黑文（Newhaven，拍摄地点）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "围裙",
+    "披肩",
+    "劳动服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物；同系列说明记录当时女鱼贩常穿羊毛衬裙",
+  "short": "浅色帽巾沿面颊系于下颏，多层披巾垂在两肩背后。条纹裙布中部在腰间卷搭，浅色纵条裙料垂至踝部附近。",
+  "background": "戴维·奥克塔维厄斯·希尔与罗伯特·亚当森以纸底摄影记录纽黑文渔业社群。当地女鱼贩处理捕获的鱼，也以柳编篮把它们送往爱丁堡出售。这件盐纸印相侧重捕鱼劳动之外的职业形象。",
+  "caveat": "黑白原照和片中卷搭方式能提供明暗与层次线索。具体染色、织法、原裙层数和鞋子不详；新图换人物、姿态与环境，省略鱼篮。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Hill and Adamson，《Newhaven Fishwife》，37.98.1.65",
+      "https://www.metmuseum.org/art/collection/search/268443"
+    ],
+    [
+      "大都会艺术博物馆 · 同一纪录系列中的职业背景",
+      "https://www.metmuseum.org/art/collection/search/282022"
+    ]
+  ],
+  "reference": "images/gb-newhaven-fishwife-striped-apron-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_celtic",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。逐图核对大都会艺术博物馆盐纸历史照片。帽巾沿脸侧并于颏下系结，披巾覆盖肩背，纵条裙料与在腰侧卷折的条纹围裙可辨；另换人物、视线、手势、环境与色调并省略篮具。",
+    "promptSummary": "展示与衣着结构相关的浅帽巾、背肩披布、卷搭的条纹围裙及较长的浅裙。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Hill and Adamson，大都会艺术博物馆 37.98.1.65，Public Domain / 开放下载；整图缩放与转码。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "gb-stuart-green-silk-doublet",
+  "title": "斯图亚特时期的绿色系袖紧身上衣",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "英国境内地点未详",
+  "ukPeriod": "都铎与斯图亚特时期",
+  "date": 1645,
+  "yearRange": [
+    1640,
+    1650
+  ],
+  "when": "约 1645 年",
+  "indexPlace": "英国 · 英国（馆藏文化归属，具体地点未详）",
+  "place": "英国（馆藏文化归属，具体地点未详）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服装",
+    "男装",
+    "可拆袖",
+    "紧身上衣"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服装",
+  "material": "皮革、丝",
+  "short": "圆领、窄袖、扣式门襟，近腰处外展。袖与衣身的肩部可辨系带，靠近手腕的一段排列多粒纽扣。",
+  "background": "大都会艺术博物馆将实物定为约 1645 年的英式 doublet，藏品由上衣和配袖三件构成。馆藏正面图显示衣面色泽、花纹及系带位置。",
+  "caveat": "馆方未列穿用者及产地。素衬衣与裤装是穿着示意，面料新旧差异依馆藏正面解释。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 1982.183.2a–c",
+      "https://www.metmuseum.org/art/collection/search/81557"
+    ]
+  ],
+  "reference": "images/gb-stuart-green-silk-doublet-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_scotland",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对大都会艺术博物馆 1982.183.2a–c，圆领、浅色前系绳、两肩浅系带、窄袖密排扣、织纹及腰以下外翻轮廓均有保留。图中纽扣色和下装可按配搭示意处理。",
+    "promptSummary": "保留圆领、绿色丝面、密扣、白肩系带和腰下外展的窄身上衣。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 Open Access 公有领域图，馆藏正面等比缩放与 WebP 转码。"
+}

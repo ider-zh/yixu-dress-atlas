@@ -1,0 +1,57 @@
+{
+  "id": "gb-stepney-evacuee-belted-coat",
+  "title": "斯特普尼撤离队伍里女孩的浅色外套",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "英格兰",
+  "ukPeriod": "两次世界大战时期",
+  "date": 1939,
+  "yearRange": [
+    1939,
+    1939
+  ],
+  "when": "1939 年 9 月 1 日",
+  "indexPlace": "英国 · 英格兰伦敦斯特普尼（照片拍摄地）",
+  "place": "英格兰伦敦斯特普尼（照片拍摄地）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "二战",
+    "外套",
+    "儿童出行"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "外套与袜为织物，纤维未详",
+  "short": "照片前景中，两名并肩女孩中较矮者紧挨深色外衣的成年带队者。她穿一件浅于旁人衣色的翻领及膝外套，腰际有斜向的深浅变化，下配浅色短袜及深鞋。",
+  "background": "英国帝国战争博物馆照片 D 1939A 收录了 1939 年 9 月 1 日东伦敦迈德尔学校学生参加战时疏散时的队伍，服装与随身物品可结合英国政府历史档案解读。",
+  "caveat": "照片为黑白俯拍，原衣颜色、具体扣带和领片细节未确定。示意图中外套的系带及系带鞋按画面近似呈现。",
+  "sources": [
+    [
+      "帝国战争博物馆 · D 1939A",
+      "https://www.iwm.org.uk/collections/item/object/205197872"
+    ],
+    [
+      "英国政府历史博客 · 淘气仙笛行动儿童疏散",
+      "https://history.blog.gov.uk/2019/08/30/child-evacuees-in-the-second-world-war-operation-pied-piper-at-80/"
+    ],
+    [
+      "维基共享资源 · 影像扫描与权利说明",
+      "https://commons.wikimedia.org/wiki/File:The_Evacuation_Scheme_in_Britain,_1939_D1939A.jpg"
+    ]
+  ],
+  "reference": "images/gb-stepney-evacuee-belted-coat-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_scotland",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照 D1939A 前景紧挨深外衣成年者的较小女孩，及膝中浅外套、短浅袜和深鞋相符。新模特场景独立；近腰细线、扣带及领口在原照上不够清晰，具体束带与领片应注明示意。",
+    "promptSummary": "另创人物和站姿，显示及膝浅翻领束带外套、浅短袜与深鞋。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "帝国战争博物馆 D 1939A，英国新闻部旧藏。维基共享资源将该忠实扫描标为英国王室版权到期的公有领域影像；全图转码。"
+}

@@ -9,9 +9,9 @@
   "group": [
     "男性"
   ],
-  "short": "这件丝质 banyan 以宽松的T形裁剪构成，和馆方所述同期窄背、紧袖、贴身的男式正式服装形成可见对照。",
+  "short": "馆藏男式丝袍呈宽松 T 形，素褐色衣身垂到脚踝，浅色宽袖缘与褐色衣身形成明暗对比。自然下垂的前片无腰带。",
   "body": "18世纪前中期 · 1981.208.2",
-  "caveat": "此件说明居家非正式穿着的一种选择；馆藏没有列出具体制作城市或穿用者。",
+  "caveat": "大都会艺术博物馆给出英国文化归属，未列制作城市或穿用者。示意的素内衣与鞋是搭配推定。",
   "tags": [
     "男装实物",
     "考古与馆藏证据"
@@ -29,7 +29,7 @@
   "evidence": true,
   "reference": "images/pre-europe-6-reference.webp",
   "caption": "公有领域 · The Met Open Access (CC0)",
-  "material": "18世纪前中期",
+  "material": "丝",
   "evidenceType": "男装实物",
   "yearRange": [
     1735,
@@ -38,5 +38,12 @@
   "country": "英国",
   "referenceKind": "证据参考图",
   "ukRegion": "英国境内地点未详",
-  "ukPeriod": "联合法案与乔治时代前后"
+  "ukPeriod": "联合法案与乔治时代前后",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-10",
+    "method": "独立对照馆藏 1981.208.2 正面，核对素褐色、宽直 T 形、浅宽袖缘、前片自然下垂及无腰束。",
+    "promptSummary": "独立成年模特展示素棕长袍、宽平袖及浅色宽袖边，素搭配仅示意。"
+  }
 }

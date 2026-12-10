@@ -1,0 +1,52 @@
+{
+  "id": "gb-mold-gold-shoulder-cape",
+  "title": "莫尔德青铜时代锤揲金肩披",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "威尔士",
+  "ukPeriod": "史前社会与铁器时代",
+  "date": -1750,
+  "yearRange": [
+    -1900,
+    -1600
+  ],
+  "when": "约公元前 1900–1600 年（馆藏断代）",
+  "indexPlace": "英国 · 威尔士弗林特郡莫尔德（Mold），Bryn yr Ellyllon 墓冢出土",
+  "place": "威尔士弗林特郡莫尔德（Mold），Bryn yr Ellyllon 墓冢出土",
+  "group": [
+    "未限定",
+    "礼仪服饰"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古实物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古实物",
+  "material": "锤揲金片，原托衬材质未能确定",
+  "short": "一整片黄金锤薄塑形，宽弧覆盖肩头、上胸与上臂。若干排凸棱、大小圆突和几何纹沿弧形排列，边缘可见小孔。",
+  "background": "1833 年工人在莫尔德墓冢发现受压变形的金片。大英博物馆把陆续进入馆藏的残片接合复形。馆方指出，这类肩披会限制上臂活动，可能在特定场合使用。",
+  "caveat": "金披形制以馆藏为据；原穿着者的性别、年龄、内衣和具体扣接方式未能确定。以虚构模特和无纹内层示意覆盖范围，细纹与边缘小孔作概括。",
+  "sources": [
+    [
+      "大英博物馆 · 莫尔德金肩披，馆号 1836,0902.1",
+      "https://www.britishmuseum.org/collection/object/H_1836-0902-1"
+    ],
+    [
+      "大英博物馆 · 金披工艺、墓葬与覆盖方式",
+      "https://artsandculture.google.com/story/the-mold-cape-the-british-museum/VgVRiXmzf05eLw"
+    ],
+    [
+      "Wikimedia Commons · 馆藏金肩披的正面近照",
+      "https://commons.wikimedia.org/wiki/File:Mold_gold_cape_front_view.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。按馆藏可见的同心锤揲棱带、密排凸点、半圆肩片及整体肩部覆盖复核。模特、底衣和支撑方式为示意。",
+    "promptSummary": "全新模特以自然垂臂展示横跨双肩、压覆上胸及上臂的连续金片，保留平行弧棱、小突点与几何纹。"
+  }
+}

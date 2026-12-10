@@ -3841,3 +3841,43 @@ test("Pakistan retains both archaeological records and indexes reviewed examples
   }
   assert(added.every(item => item.pakistanPeriod && item.imageReview?.status === "verified"));
 });
+
+test("United Kingdom displays nine periods before any records are available", () => {
+  const atlas = load("?view=time&country=英国",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "英国"))');
+  assert.equal(atlas.node("#heading").textContent, "英国服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 9);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#united-kingdom-region-filter").hidden, true);
+});
+
+test("United Kingdom filters the original embroidered chasuble by period and region", () => {
+  const query = new URLSearchParams({ view: "time", country: "英国",
+    ukRegion: "英格兰", period: "中世纪中后期" });
+  const atlas = load("?" + query + "#pre-europe-3");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#united-kingdom-region").value, "英格兰");
+  assert.equal(atlas.node("#period-jump").value, "中世纪中后期");
+  assert(atlas.evaluate('getItems().some(item => item.id === "pre-europe-3")'));
+  atlas.evaluate('setCountry("巴基斯坦")');
+  assert.equal(atlas.node("#united-kingdom-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("ukRegion"), false);
+});
+
+test("United Kingdom catalog has reviewed additions across age groups and the four nations", () => {
+  const atlas = load("?view=time&country=英国");
+  const all = atlas.evaluate("getItems()");
+  for (const id of ["pre-europe-3", "pre-europe-6"]) {
+    assert(all.some(item => item.id === id && item.ukRegion && item.ukPeriod), id);
+  }
+  const added = all.filter(item => item.id.startsWith("gb-"));
+  for (const region of ["英格兰", "苏格兰", "威尔士", "北爱尔兰"]) {
+    assert(added.some(item => item.ukRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(added.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(all.map(item => item.ukPeriod)).size, 9);
+  assert(added.every(item => item.ukPeriod && item.imageReview?.status === "verified"));
+});

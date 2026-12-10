@@ -1,0 +1,56 @@
+{
+  "id": "gb-dungiven-wool-doublet-1600",
+  "title": "邓吉文泥炭地出土的尖角下摆毛夹衣",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "北爱尔兰",
+  "ukPeriod": "都铎与斯图亚特时期",
+  "date": 1600,
+  "yearRange": [
+    1570,
+    1650
+  ],
+  "when": "约 1570–1650 年（十六世纪末至十七世纪初）",
+  "indexPlace": "英国 · 今北爱尔兰伦敦德里郡邓吉文（Dungiven）北侧，泥炭地出土",
+  "place": "今北爱尔兰伦敦德里郡邓吉文（Dungiven）北侧，泥炭地出土",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "考古实物与结构图"
+  ],
+  "evidence": true,
+  "evidenceType": "考古实物与结构图",
+  "material": "毛织物；同组出土格纹毛裤、半圆形毛斗篷、革带和鞋的残片",
+  "short": "合身的毛夹衣有短立领、绊肩小片与前襟竖列纽扣。腰线以下分出相叠的尖角短裙片，图解显示肩缘和裙片边沿的细密齿口。",
+  "background": "1956 年邓吉文农场采掘泥炭时发现残存服装。北爱尔兰国家博物馆指出，同组夹衣借鉴英式样式、格纹裤显示苏格兰影响、半圆斗篷则具有爱尔兰传统，反映当时阿尔斯特存在不同的服装技术。",
+  "caveat": "主图以夹衣论文所讨论的构造及公开结构图为范围；穿着者身份不明，棕色夹衣、裤纹色调及下层衫按保守色彩示意，斗篷未搭配以便看清下摆结构。",
+  "sources": [
+    [
+      "北爱尔兰国家博物馆 · 邓吉文服饰中的夹衣、裤与斗篷",
+      "https://collections.nationalmuseumsni.org/category/NMNITHES506209/modern-history-1500-1700"
+    ],
+    [
+      "Audrey Horning · Clothing and colonialism: The Dungiven costume",
+      "https://journals.sagepub.com/doi/10.1177/1469605314539580"
+    ],
+    [
+      "Wilde Irishe · 邓吉文夹衣正背面结构图与裙片比较",
+      "https://www.wildeirishe.com/post/wright-s-chieftains-a-tale-of-two-paintings"
+    ],
+    [
+      "Causeway Coast and Glens Museum Services · 出土记载，第 130 页",
+      "https://niarchive.org/wp-content/uploads/2021/12/CMS-NI100-Book-WR.pdf#page=140"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对书中左、右展开衣片，立领、密门扣、紧腰和前摆两层齿缘交叠。下装与补齐袖身属穿着示意。",
+    "promptSummary": "独立成年模特穿合身毛夹衣，以前襟小扣、立领、窄肩片及两层尖角细齿裙片为重点，配同出格纹裤的示意。"
+  }
+}

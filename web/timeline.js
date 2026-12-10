@@ -1458,7 +1458,8 @@ const chronologySources = {
   "英国": [
     ["英国遗产委员会 · 不列颠历史分期", "https://www.english-heritage.org.uk/learn/story-of-england/"],
     ["英国议会 · 1707 年联合法案", "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/"],
-    ["英国议会 · 爱尔兰与英国议会", "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-ireland/"],
+    ["英国下议院图书馆 · 1921 年英爱条约", "https://commonslibrary.parliament.uk/research-briefings/cbp-9260/"],
+    ["英国议会 · 1801 年爱尔兰与大不列颠合并", "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliamentandireland/overview/parliamentary-union/"],
   ],
   "安哥拉": [
     ["联合国教科文组织 · 姆班扎刚果历史中心", "https://whc.unesco.org/en/list/1511/"],

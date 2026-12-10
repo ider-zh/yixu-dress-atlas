@@ -1,0 +1,51 @@
+{
+  "id": "gb-quant-hessian-mini-1965",
+  "title": "玛丽·夸恩特的黄麻迷你裙套装",
+  "country": "英国",
+  "region": "欧洲",
+  "ukRegion": "英格兰",
+  "ukPeriod": "战后英国",
+  "date": 1965,
+  "yearRange": [
+    1965,
+    1965
+  ],
+  "when": "1965 年",
+  "indexPlace": "英国 · 英格兰伦敦（设计师工作语境，馆方将单件归属为英国）",
+  "place": "英格兰伦敦（设计师工作语境，馆方将单件归属为英国）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服装",
+    "迷你裙",
+    "青年时尚",
+    "针织"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服装",
+  "material": "黄麻布、罗纹腈纶",
+  "short": "原色黄麻及大腿裙身呈轻微 A 形，中间上伸细竖片至圆形领条及圆扣。两侧弧形开口露出黑色罗纹高领内衫。",
+  "background": "维多利亚与阿尔伯特博物馆刊出组合实物 T.110-1976。馆方将这位伦敦设计师的短裙放在二十世纪六十年代年轻消费者、成衣与街头穿着变化的背景下说明。",
+  "caveat": "馆藏图可确认上衣与裙的材质和叠穿关系。穿着者、打底袜和鞋是示意，伦敦是设计师活动中心而非本件确证生产地。",
+  "sources": [
+    [
+      "维多利亚与阿尔伯特博物馆 · T.110-1976 黄麻裙实物",
+      "https://www.vam.ac.uk/articles/introducing-mary-quant"
+    ],
+    [
+      "维多利亚与阿尔伯特博物馆 · 街头穿着与迷你裙",
+      "https://www.vam.ac.uk/articles/the-miniskirt-myth"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "gb_scotland",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对维多利亚与阿尔伯特博物馆 T.110-1976 的原件，米棕黄麻 A 型裙、前中窄条连领、金棕领环、小肩边、高领深色竖罗纹长袖均得到重现。黑色连裤袜和鞋的搭配为示意。",
+    "promptSummary": "以外裙中央窄条、领圈圆扣、弧形开口与黑罗纹高领叠搭为重点。"
+  }
+}
