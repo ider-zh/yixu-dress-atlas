@@ -1,0 +1,43 @@
+{
+  "id": "vu-nguna-elizabeth-clinic-dress-1968",
+  "title": "恩古纳岛伊丽莎白护士照片中的浅色印花裙",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "中部群岛与埃法特",
+  "vanuatuPeriod": "战后社会与独立运动",
+  "date": 1968,
+  "when": "1968 年或稍后（档案年份下限）",
+  "indexPlace": "瓦努阿图 · 恩古纳岛马利列乌诊所（拍摄地）",
+  "place": "恩古纳岛马利列乌诊所（拍摄地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "工作场景",
+    "印花衣裙",
+    "诊所"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白照片可见浅色印花织物，纤维与颜色未详",
+  "short": "左侧护士穿浅色短袖印花裙，胸肩布片用略斜的领边围合，可见两个小圆纽状细节，身裁较松。",
+  "background": "澳大利亚国立大学太平洋手稿局 PMB PHOTO 94-03 记录伊丽莎白护士在恩古纳岛诊所工作。档案注释称她是首位取得教会护士证书的当地人。",
+  "caveat": "照片只显示上半身和部分裙身，裙长和确切缝制法不明，原色未能确认。照片记录工作当时的衣着，是否为规定制服未见档案说明。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · PMB PHOTO 94-03",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/malilieu-medical-clinic"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "南部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。核对档案左侧护士，细花纹浅布、胸片交叠 V 形与纽扣、胸片下密褶和短袖相符。颜色、衣长、人物和姿态仅作新演示。",
+    "promptSummary": "对照黑白档案中的短袖、浅色小花纹、斜领边与圆纽状细节，独立重现诊所着装。"
+  }
+}

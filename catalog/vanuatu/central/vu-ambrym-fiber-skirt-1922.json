@@ -1,0 +1,47 @@
+{
+  "id": "vu-ambrym-fiber-skirt-1922",
+  "title": "安布里姆岛照片中的植物纤维流苏围裙",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "中部群岛与埃法特",
+  "vanuatuPeriod": "英法共管与地方社会",
+  "date": 1922,
+  "when": "拍摄日期不详，1922 年已经刊出",
+  "indexPlace": "瓦努阿图 · 安布里姆岛（照片图注所指，村落不详）",
+  "place": "安布里姆岛（照片图注所指，村落不详）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史印刷照片",
+    "纤维裙",
+    "围裹",
+    "岛屿服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史印刷照片",
+  "material": "植物状细纤维，物种未经确认",
+  "short": "图中站立女性的腰以下有一圈浓密而垂直的细纤维，裙摆不齐，约止于膝上。",
+  "background": "莫里斯·弗雷特的《火山之火中》于 1922 年出版。其第 118–119 页之间的照片以安布里姆岛为图注，为殖民时代观察当地裙装轮廓的一个图像来源。",
+  "caveat": "照片为殖民时代的传教出版物，人物姓名、年龄细分和拍摄年份未著录。图中纤维的具体种类、颜色与裙腰系法未明。新图中的现代上衣与素色底裙用于示范围裙。",
+  "sources": [
+    [
+      "莫里斯·弗雷特 · 《火山之火中》，安布里姆女性照片",
+      "https://archive.org/details/midstvolcanicfir00fratrich/page/n130/mode/1up"
+    ],
+    [
+      "同版书刊扫描 · 图版",
+      "https://upload.wikimedia.org/wikipedia/commons/8/8f/Midst_volcanic_fires%3B_an_account_of_missionary_tours_among_the_volcanic_islands_of_the_New_Hebrides_%28IA_midstvolcanicfir00fratrich%29.pdf#page=131"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "南部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照历史照腰至膝部，套束的窄腰、略呈弧形下摆及顺长草纤维条束清楚。新人物与场景独立，黑衫和浅色内裙明确作为现代示范底衣；褐色只作示意。",
+    "promptSummary": "按图版展示密垂至膝上的细纤维裙，现代底衣仅用于说明围裹关系。"
+  }
+}

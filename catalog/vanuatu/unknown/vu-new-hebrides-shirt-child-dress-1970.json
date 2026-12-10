@@ -1,0 +1,49 @@
+{
+  "id": "vu-new-hebrides-shirt-child-dress-1970",
+  "title": "1970 年照片中的男性短袖衫与儿童浅裙",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "瓦努阿图境内地点未详",
+  "vanuatuPeriod": "战后社会与独立运动",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年（彩色反转片）",
+  "indexPlace": "瓦努阿图 · 新赫布里底群岛（确切岛屿及拍摄点未著录）",
+  "place": "新赫布里底群岛（确切岛屿及拍摄点未著录）",
+  "group": [
+    "男性",
+    "成人",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "日常衣着",
+    "童裙",
+    "衬衫",
+    "长裤"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "印片中可辨深浅织物，纤维未详",
+  "short": "照片右侧男性穿浅色短袖衬衫和深浅居中的长裤，腰间有深色窄带。最左儿童穿浅色、下摆略外张的齐膝衣裙。",
+  "background": "弗兰克与丽塔·帕顿 1970 年赴新赫布里底参加庆祝活动，旅途中留下彩色反转片。馆藏 PMB PHOTO 60-353 著录一名当地成年男性与四名儿童。",
+  "caveat": "档案未确认人物关系和确切岛屿。复原仅表现右侧成年男性与最左儿童，门襟、鞋履和局部布色为推定。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · PMB PHOTO 60-353",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/ni-vanuatu-man-with-four-children"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "南部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。核对彩色幻灯片最右男子及最左儿童，浅色短袖衫入腰、深长裤和孩子浅色短袖裙与长度可比。领口、裤褶和鞋履局部不可据原片细化，独立人物。",
+    "promptSummary": "独立呈现右侧男性浅短袖衫、腰带与长裤，以及左侧儿童的浅色齐膝裙。"
+  }
+}

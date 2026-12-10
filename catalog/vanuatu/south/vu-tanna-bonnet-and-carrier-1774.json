@@ -1,0 +1,58 @@
+{
+  "id": "vu-tanna-bonnet-and-carrier-1774",
+  "title": "塔纳岛版画中的叶帽、环式项饰与幼童背带",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "南部塔费阿群岛",
+  "vanuatuPeriod": "远洋接触与岛际社会",
+  "date": 1774,
+  "yearRange": [
+    1774,
+    1777
+  ],
+  "when": "1774 年接触记录；1777 年出版版画",
+  "indexPlace": "瓦努阿图 · 塔纳岛（写生地点归属）；版画在伦敦出版",
+  "place": "塔纳岛（写生地点归属）；版画在伦敦出版",
+  "group": [
+    "女性",
+    "成人",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画",
+    "叶帽",
+    "耳环",
+    "项饰",
+    "背带",
+    "航海图像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "旅行记录描述用芭蕉叶或席编物做帽，用布做幼童背兜；此件项饰及耳环材质无法从版画确认",
+  "short": "画中女性短卷发上覆高叠浅帽，两侧戴大环耳饰，较深色系绳串四枚圆环与一枚椭圆大坠。幼童从肩后探出头。",
+  "background": "画师威廉·霍奇斯随库克第二次航行到访塔纳岛。现存的版画由英格兰工坊在 1777 年出版。随船自然学家约翰·莱因霍尔德·福斯特还记下幼童由布兜背负的做法，补充了半身版画未展示的部分。",
+  "caveat": "展现的是一种版画造型和同航次的穿戴文字。帽子的植物种属、饰件材质、实际颜色与儿童背带的系结均无实物核对。模型服装和背兜结构为示意。画像经过版刻工坊改绘。",
+  "sources": [
+    [
+      "格林尼治皇家博物馆 · 塔纳妇女与儿童，PAI2111",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-152051"
+    ],
+    [
+      "格林尼治皇家博物馆 · 1777 年同题印本，PAI4095",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-154035"
+    ],
+    [
+      "澳大利亚原住民与托雷斯海峡岛民研究所 · Oceanic Encounters，第 82 页版画",
+      "https://yumi-sabe.aiatsis.gov.au/sites/default/files/outputs/2024-01/book.pdf#page=102"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照1777年同题版画，层叠浅帽和两侧叶脉、大环耳饰、垂绳双列四圆环及椭圆坠与图像证据对应。背负幼童布兜和颜色为复原推定。",
+    "promptSummary": "以叶帽的叠边与叶脉、双耳大环、四圆环一椭圆坠为视觉重点；用新成年模特与穿全衣幼童展示福斯特所述布制背兜。"
+  }
+}

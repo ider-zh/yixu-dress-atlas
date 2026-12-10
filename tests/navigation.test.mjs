@@ -3957,3 +3957,43 @@ test("United States indexes reviewed additions across nine named regions, period
   assert.equal(new Set(added.map(item => item.usPeriod)).size, 9);
   assert(added.every(item => item.usPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Vanuatu shows eight periods independently of current catalogue coverage", () => {
+  const atlas = load("?view=time&country=瓦努阿图",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "瓦努阿图"))');
+  assert.equal(atlas.node("#heading").textContent, "瓦努阿图服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#vanuatu-region-filter").hidden, true);
+});
+
+test("Vanuatu opens the original Teouma record with a period and island-group filter", () => {
+  const query = new URLSearchParams({ view: "time", country: "瓦努阿图",
+    vanuatuRegion: "中部群岛与埃法特", period: "拉皮塔时代与早期定居" });
+  const atlas = load("?" + query + "#bce-pacific-2");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#vanuatu-region").value, "中部群岛与埃法特");
+  assert.equal(atlas.node("#period-jump").value, "拉皮塔时代与早期定居");
+  assert(atlas.evaluate('getItems().some(item => item.id === "bce-pacific-2")'));
+  atlas.evaluate('setCountry("美国")');
+  assert.equal(atlas.node("#vanuatu-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("vanuatuRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 9);
+});
+
+test("Vanuatu has reviewed clothing records across four island groups and documented ages", () => {
+  const atlas = load("?view=time&country=瓦努阿图");
+  const all = atlas.evaluate("getItems()");
+  const added = all.filter(item => item.id.startsWith("vu-"));
+  for (const region of ["北部群岛与彭特科斯特", "桑托岛与马洛岛", "中部群岛与埃法特", "南部塔费阿群岛"]) {
+    assert(added.some(item => item.vanuatuRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "年长者"]) {
+    assert(added.some(item => item.group.includes(group)), group);
+  }
+  for (const id of ["bce-pacific-2", "vu-tongoa-elders-collared-shirts-1945", "vu-erromango-natgo-aelan-dres-2009"]) {
+    assert(all.some(item => item.id === id && item.vanuatuPeriod && item.imageReview?.status === "verified"), id);
+  }
+  assert(added.every(item => item.imageReview?.status === "verified"));
+});

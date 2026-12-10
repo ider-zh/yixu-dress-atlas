@@ -1,0 +1,53 @@
+{
+  "id": "vu-tongoa-elders-collared-shirts-1945",
+  "title": "1945 年通戈阿岛长者合影里的翻领衫与宽长裤",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "中部群岛与埃法特",
+  "vanuatuPeriod": "第二次世界大战",
+  "date": 1945,
+  "yearRange": [
+    1945,
+    1945
+  ],
+  "when": "1945 年（长老会研究中心目录）",
+  "indexPlace": "瓦努阿图 · 通戈阿岛（档案所指拍摄地）",
+  "place": "通戈阿岛（档案所指拍摄地）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "长者",
+    "衬衫",
+    "长裤",
+    "便帽",
+    "翻领"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白照片可见浅深不同的织料，具体纤维未鉴定",
+  "short": "合影前排左二的男士穿浅色开领短袖衫与宽长裤，肩带斜过前胸，手中的有檐帽搭在腿侧。同行人还穿较深色衬衫。",
+  "background": "新西兰长老会研究中心将 PHOTO 90-099 登记为 1945 年的通戈阿长者合影。照中站坐两排的男士以有领上衣居多，选前排左二示范其中一种着装组合。",
+  "caveat": "档案的长者也可能是集会身份称谓，未记录各人的年龄。帽色、肩带用途、材质、长裤腰头与鞋履为推定，合影看不见完整细节。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · Elders of Tongoa，PHOTO 90-099",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/elders-of-tongoa"
+    ],
+    [
+      "新西兰长老会研究中心 · 图像目录所记 1945 年通戈阿长者",
+      "https://www.presbyterian.org.nz/archives/missions/photodatabases/1941to1950nhimages.htm"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编独立逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照前排左二，浅色短袖开领、胸前斜带、宽长裤与手中帽轮廓清楚。新站姿、腰头与鞋履属示意。",
+    "promptSummary": "以新面孔和站姿演示前排左二的开领衬衫、斜肩带、浅宽长裤与手持有檐帽。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "vu-atchin-lavalava-1914",
+  "title": "阿钦岛影像中的三角折布围裹（lava-lava）",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "中部群岛与埃法特",
+  "vanuatuPeriod": "英法共管与地方社会",
+  "date": 1914,
+  "yearRange": [
+    1914,
+    1914
+  ],
+  "when": "1914 年（档案底片断代）",
+  "indexPlace": "瓦努阿图 · 瓦努阿图，马莱库拉岛近海阿钦岛（Atchin，拍摄地）",
+  "place": "瓦努阿图，马莱库拉岛近海阿钦岛（Atchin，拍摄地）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "围裹",
+    "贸易布",
+    "三角折布",
+    "男装",
+    "穿衣年龄差异"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "照片及摄影师记录中的浅色布，纤维未详",
+  "short": "原照站于左侧的 Mal-teris 腰下有一片向中央垂尖的浅色折布，其上为窄深色腰带。剑桥存档将这片三角形外层布称作 lava-lava。",
+  "background": "1914 年，John Willoughby Layard 在阿钦岛为 Mal-teris 和 Mal-gunsun 拍摄合影。按其后来记录，贸易商向当地男性推销这种布，阿钦岛上部分青年开始采用；他记载年长男性当时并未采用这一款。该记录指的是当地观察。",
+  "caveat": "档案拍摄具有摆拍性质，且摄影师的叙述有时代视角。具体折层、颜色、纤维和腰部固定方式未见详述。复原图的上衣和素色内衬是穿法展示用底衣。",
+  "sources": [
+    [
+      "剑桥大学考古与人类学博物馆 · John Layard，N.98478.LAY 底片及档案注释",
+      "https://collections.maa.cam.ac.uk/photographs/391748/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "南部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照档案左立者，深色窄腰带与浅色布片在腹前下垂成尖角，内衬和有袖上衣仅为演示；照片原料和颜色不能确认。",
+    "promptSummary": "参照原照左侧男性的深色窄腰带和浅色三角折布，使用穿着素色演示衣物的独立成人模特。"
+  }
+}
