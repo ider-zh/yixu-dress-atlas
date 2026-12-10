@@ -1,0 +1,49 @@
+{
+  "id": "pg-bena-bena-infant-cap-1946-1955",
+  "title": "加尔富卡谷婴幼儿的贴头网帽",
+  "country": "巴布亚新几内亚",
+  "region": "大洋洲",
+  "pngRegion": "大陆中部高地",
+  "pngPeriod": "战后联合行政与走向独立",
+  "date": 1950,
+  "yearRange": [
+    1946,
+    1955
+  ],
+  "when": "档案著录 1946–1955 年",
+  "indexPlace": "巴布亚新几内亚 · 今东高地省贝纳贝纳一带加尔富卡谷（Garfuka Valley）",
+  "place": "今东高地省贝纳贝纳一带加尔富卡谷（Garfuka Valley）",
+  "group": [
+    "婴幼儿",
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "婴幼儿",
+    "网帽",
+    "编结",
+    "照护场景"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "照片可辨细密网目；纤维及编法未定",
+  "short": "祖母抱持的幼儿戴圆顶贴头帽，表面有密集的均匀小网目，靠额的一圈较厚，沿头围收束。",
+  "background": "太平洋手稿局第 001 张档案著录了祖母在孩子母亲外出耕作时照护孩子的场景。照片保留幼儿帽的轮廓、纹理及佩戴位置，可与成人携带网袋等日用穿着并读。",
+  "caveat": "黑白照片无法确定帽料、色相和针法，也没有注明祖母及幼儿准确年龄。现代内搭与抱持姿势仅为示范，人物另设，不复现原构图。",
+  "sources": [
+    [
+      "太平洋手稿局，AU PMB PHOTO 5-001",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/typical-type-of-bena-bena-garfuka-valley-grandmother-minding-child-while-mother-working-in-garden?sf_culture=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "岛屿工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。史料贴头网帽的圆顶、密网孔与厚收边均辨明，示范采用新模特及素色内搭。色相、纤维和具体缝制不由黑白照片确定。",
+    "promptSummary": "以另设祖母与婴幼儿的日常着衣示范紧贴头部的细网圆帽和较厚的下缘。"
+  }
+}

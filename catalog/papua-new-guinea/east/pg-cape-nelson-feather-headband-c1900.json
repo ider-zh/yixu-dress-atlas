@@ -1,0 +1,44 @@
+{
+  "id": "pg-cape-nelson-feather-headband-c1900",
+  "title": "纳尔逊角旧明信片的弧形羽缘额带",
+  "country": "巴布亚新几内亚",
+  "region": "大洋洲",
+  "pngRegion": "莫罗贝、奥罗与米尔恩湾",
+  "pngPeriod": "英属新几内亚与德属新几内亚",
+  "date": 1905,
+  "when": "约 1900–1910 年（明信片估年）",
+  "indexPlace": "巴布亚新几内亚 · 今巴布亚新几内亚奥罗省，纳尔逊角（Cape Nelson）",
+  "place": "今巴布亚新几内亚奥罗省，纳尔逊角（Cape Nelson）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片明信片",
+    "羽饰",
+    "额带",
+    "串饰",
+    "奥罗"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片明信片",
+  "material": "可辨羽毛与带状基底；浅色饰线、串粒和垂饰纤维未定",
+  "short": "明信片右侧男子戴一顶半弧形额带。深色带面可辨浅色边线和放射状短条。外围羽尖明暗相间，颈部环绕数列浅色颗粒。",
+  "background": "英属新几内亚时期的旧照明信片正面把地点标为纳尔逊角。同画面的两人佩戴不同的额饰，所收录款式依右侧男子上半身可辨细节。明信片面向商业传播，是摆拍衣着的个例。",
+  "caveat": "发布页的说明约记 1900 年，日期栏约记 1910 年。摄影师、原色、佩戴场合、饰物材料和人物具体年龄没有确认。图用新模特的灰阶服装示范，已省略颜面涂饰，素色上衣是展示层。",
+  "sources": [
+    [
+      "纳尔逊角历史照片明信片，原件翻拍与著录",
+      "https://commons.wikimedia.org/wiki/File:Young_warriors_with_body_ornaments,_Cape_Nelson,_British_New_Guinea.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "岛屿工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。右侧男子额饰的深色扇面、放射细线、明暗相间羽缘与浅色多层领饰在图中均有对应；另设穿者，未照抄身姿。",
+    "promptSummary": "以不同成人与不同姿态展示原照右侧人物的羽缘、弧面短条、浅色围颈小串，不复现颜面涂饰。"
+  }
+}

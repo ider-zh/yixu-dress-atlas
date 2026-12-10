@@ -1,0 +1,51 @@
+{
+  "id": "pg-moresby-reading-child-2013",
+  "title": "莫尔兹比港儿童阅览活动的鲨鱼印花短袖与牛仔短裤",
+  "country": "巴布亚新几内亚",
+  "region": "大洋洲",
+  "pngRegion": "巴布亚湾、中央省与西部低地",
+  "pngPeriod": "独立后的巴布亚新几内亚",
+  "date": 2013,
+  "yearRange": [
+    2013,
+    2013
+  ],
+  "when": "2013 年 6 月 5 日",
+  "indexPlace": "巴布亚新几内亚 · 巴布亚新几内亚莫尔兹比港，Buk bilong Pikinini 儿童阅读活动",
+  "place": "巴布亚新几内亚莫尔兹比港，Buk bilong Pikinini 儿童阅读活动",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "儿童",
+    "日常服饰",
+    "印花短袖",
+    "牛仔短裤"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "深蓝针织上衣、印花与褪色牛仔布，纤维配比未载",
+  "short": "照片前景儿童穿深蓝圆领短袖，前胸印浅蓝张口鲨鱼，下穿褪色牛仔短裤。",
+  "background": "澳大利亚援助机构委托摄影师记录莫尔兹比港 Buk bilong Pikinini 儿童阅读活动。这一帧将普通衣着、漫画式印花和成衣牛仔短裤一起留在当地儿童文化活动的档案中。",
+  "caveat": "档案未注明儿童确切年龄、上衣品牌和衣物产地。示范用独立人物和近似鲨鱼图案，照录衣物类别与色彩关系。",
+  "sources": [
+    [
+      "澳大利亚外交贸易部澳援项目照片，Ness Kerton，10682319573",
+      "https://www.flickr.com/photos/dfataustralianaid/10682319573/"
+    ],
+    [
+      "原图与元数据存档",
+      "https://commons.wikimedia.org/wiki/File:Children_at_Buk_bilong_Pikinini_(books_for_children)._Port_Moresby,_Papua_New_Guinea._(10682319573).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "岛屿工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。与档案前景穿者对读，深蓝圆领、浅蓝鲨鱼主题和褪色牛仔短裤一致，插图以不同脸部姿势、读物、场景示范。",
+    "promptSummary": "以不同儿童与不同姿态示范深蓝圆领鲨鱼图案短袖和褪色牛仔短裤，印花独立绘制。"
+  }
+}

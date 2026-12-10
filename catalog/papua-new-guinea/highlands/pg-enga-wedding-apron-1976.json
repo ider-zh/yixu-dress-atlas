@@ -1,0 +1,49 @@
+{
+  "id": "pg-enga-wedding-apron-1976",
+  "title": "恩加婚礼的浅色前围、垂布与颈饰",
+  "country": "巴布亚新几内亚",
+  "region": "大洋洲",
+  "pngRegion": "大陆中部高地",
+  "pngPeriod": "独立后的巴布亚新几内亚",
+  "date": 1976,
+  "yearRange": [
+    1974,
+    1976
+  ],
+  "when": "约 1970 年代中期，最迟 1976 年刊",
+  "indexPlace": "巴布亚新几内亚 · 巴布亚新几内亚恩加地区，照片未注明具体地点",
+  "place": "巴布亚新几内亚恩加地区，照片未注明具体地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野照片",
+    "婚礼",
+    "纤维前围",
+    "臂带",
+    "颈饰",
+    "恩加"
+  ],
+  "evidence": true,
+  "evidenceType": "田野照片",
+  "material": "浅色长纤维与深色披布；牌饰及披布具体材料未定",
+  "short": "婚礼照片中的穿戴者戴宽大的浅色弧形颈饰，肩后有深色垂覆，正面一块接近膝部的浅色垂纤维前围长于腰部，下方还见深层衣片。",
+  "background": "人类学者 D. K. Feil 在 1976 年所刊恩加猪交换研究中收录婚礼照片。照片前景女子的披覆、上臂带、颈饰和前围可同时辨认，作为特定仪式的穿着线索。",
+  "caveat": "图注为年轻女性，年龄未标，示范使用独立成年模特。拍摄日期和自然颜色未注明，边长、系束方法及深色内衣形制只作示意。",
+  "sources": [
+    [
+      "D. K. Feil，澳大利亚博物馆《Australian Natural History》，卷 18 第 12 期，第 444 页",
+      "https://museum-publications.australian.museum/media/dd/Uploads/Documents/37084/ams370_vXVIII_12_lowres.1023043.pdf#page=26"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "岛屿工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。婚礼照片的深色头肩长覆、宽弧颈饰和浅色垂纤维前围的叠合关系可对照下方深衣。模特另设，内袖及遮蔽层均为示范。",
+    "promptSummary": "以现代全遮蔽素内搭示范弧形颈饰、深色垂覆和矩形浅色纤维前围。"
+  }
+}
