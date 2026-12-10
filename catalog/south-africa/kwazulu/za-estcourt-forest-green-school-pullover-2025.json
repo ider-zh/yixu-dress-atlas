@@ -1,0 +1,44 @@
+{
+  "id": "za-estcourt-forest-green-school-pullover-2025",
+  "title": "埃斯特科特学生的深绿校服毛衣与细黄边",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "夸祖鲁－纳塔尔",
+  "southAfricaPeriod": "民主时期的南非",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年 9 月（纪实照片来源报道）",
+  "indexPlace": "南非 · 埃斯特科特，KwaZamokuhle Special School（原图题注所记）",
+  "place": "埃斯特科特，KwaZamokuhle Special School（原图题注所记）",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "深绿针织、黄细镶条、浅色衬料，实际纤维未载",
+  "short": "深绿色长袖套头毛衣在 V 领和袖口都有两道细黄条。毛衣下露出白色有领衬衫与深绿底黄斜纹领带。",
+  "background": "联合国儿童基金会南非站 2025 年 9 月刊载埃斯特科特一所学校的课堂报道。图号 UNI852481 是这名 14 岁男生在教室中手持作品的上半身照片，给出了校服各色层叠的依据。",
+  "caveat": "照片只可确认上部穿着，毛衣纤维、具体校服规定与下装未核实。使用虚构人物，省去临时名牌标记、道具和学校场景。",
+  "sources": [
+    [
+      "UNICEF 南非，《Hope and excitement as new door of learning opens for KwaZulu-Natal’s children》，Vumani Mkhize 摄，UNI852481",
+      "https://www.unicef.org/southafrica/stories/hope-and-excitement-new-door-learning-opens-kwazulu-natals-children"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。源照深绿色 V 领针织及领、袖两道细黄线、白衫翻领和黄斜纹绿领带全对应；换人并去掉名牌和环境。",
+    "promptSummary": "以不同青少年模特展示森林绿毛衣、双线细黄 V 领、白领和深绿黄斜纹领带。"
+  }
+}

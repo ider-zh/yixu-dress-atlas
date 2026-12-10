@@ -1,0 +1,44 @@
+{
+  "id": "za-phokeng-three-piece-suit-1920s",
+  "title": "福肯旧照中的深色西装外套与同色马甲",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "西北与高地草原",
+  "southAfricaPeriod": "南非联邦时期",
+  "date": 1928,
+  "yearRange": [
+    1927,
+    1929
+  ],
+  "when": "1920 年代末（刊载照片题注）",
+  "indexPlace": "南非 · 今南非西北省勒斯滕堡附近福肯（Phokeng，照片题注地点）",
+  "place": "今南非西北省勒斯滕堡附近福肯（Phokeng，照片题注地点）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史肖像照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像照片",
+  "material": "成套西装织物、浅色衬衫、领带；成分未详",
+  "short": "外套宽驳领向两侧展开，内见同深色纽扣马甲，浅衬衫与领带从 V 字开口露出。",
+  "background": "西北大学历史学者 Bernard K. Mbenga 的研究收录肯尼思·斯普纳在福肯的照片。斯普纳生于巴巴多斯，后经美国来到巴福肯社区传教，并参与当地学校工作。肖像展示的是这位侨居者的正装。",
+  "caveat": "旧照为黑白且下摆以下裁切。纤维、具体成衣颜色、腰线以下的裤鞋、看不清的扣法及背面剪裁都不能据图确定。",
+  "sources": [
+    [
+      "Bernard K. Mbenga，《New Contree》81，图 1，第 63 页",
+      "https://newcontree.org.za/index.php/nc/article/download/66/66#page=24"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原肖像宽驳领、同明度马甲及浅衬衫窄领带组合与复原可对读；独立面部、姿势和背景明确，裤鞋与色值属推定。",
+    "promptSummary": "以新模特和三分之二转身展示宽驳领深外套、同色马甲、浅领衬衣和暗领带。"
+  }
+}

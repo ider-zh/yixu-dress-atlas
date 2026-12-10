@@ -1,0 +1,44 @@
+{
+  "id": "za-sundumbili-lilac-star-infant-top-2026",
+  "title": "孙敦比利婴儿的浅紫白星短袖衣与双色珠串",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "夸祖鲁－纳塔尔",
+  "southAfricaPeriod": "民主时期的南非",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 2 月（纪实照片来源报道）",
+  "indexPlace": "南非 · 孙敦比利社区健康中心，曼德尼，夸祖鲁－纳塔尔（图注所记）",
+  "place": "孙敦比利社区健康中心，曼德尼，夸祖鲁－纳塔尔（图注所记）",
+  "group": [
+    "女性",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "浅紫针织外观的成衣，白色小星纹和黑白珠状手饰，成分未载",
+  "short": "浅紫短袖婴儿衣有圆领，胸前印散置白色小星，近侧手腕有黑白相间的珠串。短袖不贴臂，肩部可见针织成衣的接合线。",
+  "background": "联合国儿童基金会南非站在 2026 年报道曼德尼一处社区医疗点的支持项目，内页最后一张照片编号 UNI943564。图注将照片中穿浅紫衣的宝宝年龄记作约六个月。条目只记录可见的家常衣着和配饰。",
+  "caveat": "无法辨定下部是否为连身衣、具体闭合或面料成分。示意图仅覆盖上半身，以虚构婴儿在不同角度展示。",
+  "sources": [
+    [
+      "UNICEF 南非，《Young Mentor Mothers provide a safe space and hope for young girls and women》，Bongeka Ngcobo 摄，UNI943564",
+      "https://www.unicef.org/southafrica/stories/young-mentor-mothers-provide-safe-space-and-hope-young-girls-and-women"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。浅紫短袖圆领、分散小白星与黑白腕串可从原照对读；虚构新婴儿改前向坐姿和光线，未据图断定衣服下部。",
+    "promptSummary": "虚构婴儿穿浅紫白星短袖圆领衣与小颗粒黑白圆珠手饰，另作角度、姿态和环境。"
+  }
+}

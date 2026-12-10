@@ -1,0 +1,49 @@
+{
+  "id": "za-transvaal-ndebele-white-architectural-apron",
+  "title": "恩德贝莱年轻女性围裙的白珠建筑纹",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "地点未详",
+  "southAfricaPeriod": "种族隔离制度建立与扩张",
+  "date": 1974,
+  "yearRange": [
+    1950,
+    1999
+  ],
+  "when": "20 世纪中叶至末期（馆藏断代，站内以 1974 年作索引）",
+  "indexPlace": "南非 · 历史德兰士瓦地区（馆藏所记宽泛产地，今省份未定）",
+  "place": "历史德兰士瓦地区（馆藏所记宽泛产地，今省份未定）",
+  "group": [
+    "女性",
+    "成人",
+    "穿着示意"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆纺织与珠饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆纺织与珠饰实物",
+  "material": "布、玻璃珠；约 64.1 × 49.5 厘米",
+  "short": "矩形围裙正面以深地托起两组近似镜像的白色阶梯轮廓。中央略窄，画面上下有钴蓝横带，红、黄、绿细纹穿插于其间。",
+  "background": "大都会艺术博物馆 2009.500.3，馆方将这类前围裙题为 pepetu 或 isiphephetu，关联经历成年礼后的年轻女性。本条只展示这件馆藏的珠绣布局和前围位置。德兰士瓦为历史地区，不能凭藏品条目进一步落到某一现代省份。",
+  "caveat": "原图为平置展品，原穿者、年龄、腰部固定和实际搭配无从判断。虚构成年模特展示正面佩戴形态；底衣和后部结构为示意。",
+  "sources": [
+    [
+      "大都会艺术博物馆，Pepetu or isiphephetu，馆藏 2009.500.3",
+      "https://www.metmuseum.org/art/collection/search/320628"
+    ],
+    [
+      "南非历史在线，南恩德贝莱群体与历史德兰士瓦的地域语境",
+      "https://sahistory.org.za/article/ndebele-history"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原实物的深底、双白阶梯与前后蓝带可对应，中央红黄细节与下缘色带也保留。模特腰上系挂和深底衣为展示。",
+    "promptSummary": "成年女性素衣上用精细玻璃珠呈现历史矩形前围裙，保留白色阶梯分区、深底及钴蓝条边。"
+  }
+}

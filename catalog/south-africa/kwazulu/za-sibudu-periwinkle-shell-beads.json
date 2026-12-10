@@ -1,0 +1,52 @@
+{
+  "id": "za-sibudu-periwinkle-shell-beads",
+  "title": "西布杜洞穴的小型穿孔滨螺珠",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "夸祖鲁－纳塔尔",
+  "southAfricaPeriod": "石器时代与早期农牧社会",
+  "date": -70500,
+  "yearRange": [
+    -72500,
+    -68500
+  ],
+  "when": "距今约 7.05 万年（斯蒂尔湾层光释光估计，误差约 2000 年）",
+  "indexPlace": "南非 · 今南非夸祖鲁－纳塔尔西布杜洞穴（发掘地）",
+  "place": "今南非夸祖鲁－纳塔尔西布杜洞穴（发掘地）",
+  "group": [
+    "成人",
+    "配饰示范"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古螺壳饰物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古螺壳饰物",
+  "material": "滨螺属小螺壳（Afrolittorina africana）",
+  "short": "毫米级螺壳有较圆的螺旋轮廓，部分壳面靠近壳口有穿孔或磨耗。图示用细线带出壳体的相对大小。",
+  "background": "研究团队记录到斯蒂尔湾层有一组穿孔滨螺，包括一枚带红赭痕的样本。研究者提出，这组位置可能反映加工区域，也可能来自遗落的带壳饰衣物。《剑桥世界史前史》图 1.8.3c 给出西布杜的实物形态，照片所列样本的全部视图并不代表一条出土项链。",
+  "caveat": "年代取自含螺地层，个别散见样本来自其他层。模特上的壳数、细绳、朝向和挂在颈部只是说明尺寸的陈列方式，无法定位史前身体上的具体佩戴部位。模特的底衣为当代展陈搭配。",
+  "sources": [
+    [
+      "Vanhaeren 等 · 西布杜螺珠及地层年代",
+      "https://digitalcommons.usf.edu/kip_articles/7238/"
+    ],
+    [
+      "《剑桥世界史前史》· 图 1.8.3c，西布杜滨螺实物",
+      "https://api.pageplace.de/preview/DT0400.9781107595408_A23761738/preview-9781107595408_A23761738.pdf#page=142"
+    ],
+    [
+      "联合国教科文组织登记材料 · 图 26",
+      "https://whc.unesco.org/document/199122#page=80"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。考古图版的圆旋壳轮廓、开口与毫米级尺度在模特近照中相称；颈线仅作比例展示，具体系法与底衣均保留为推定。",
+    "promptSummary": "用独立现代模特示意毫米级圆锥壳饰、穿孔与细绳比例，将配件的悬挂位置标作展陈推定。"
+  }
+}

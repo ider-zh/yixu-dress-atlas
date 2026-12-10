@@ -1,0 +1,54 @@
+{
+  "id": "za-cape-boy-conical-hat-1849",
+  "title": "开普男童的宽檐锥形草帽与浅马甲",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "西开普与开普半岛",
+  "southAfricaPeriod": "英国扩张与区域政体",
+  "date": 1849,
+  "yearRange": [
+    1847,
+    1849
+  ],
+  "when": "1849 年印行；所据草图绘于 1840 年代后期",
+  "indexPlace": "南非 · 今南非西开普省开普敦（图版及文字记录地）",
+  "place": "今南非西开普省开普敦（图版及文字记录地）",
+  "group": [
+    "儿童",
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色石版画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色石版画",
+  "material": "编织草帽、头巾、马甲、长袖衫和长裤",
+  "short": "图版右侧的小男孩戴浅色宽边锥形帽，帽下是红底细黄纹头巾，另穿浅马甲、宽袖白衫、淡黄领巾及深灰细纹长裤。",
+  "background": "旅行画家乔治·弗伦奇·安加斯的图版第四号并画两名与开普穆斯林社群有关的男童。作者正文将右侧宽帽儿童描述为约四五岁，并将帽下头巾与节日里孩童仿成年装束的做法联系起来。图中可比较帽檐、帽尖、头巾与腰间马甲的叠穿关系。",
+  "caveat": "右侧儿童的面部、姿态与环境均另行设计；图版刊行时间不等于绘制时间，色彩和条纹依据印刷画面，实际袖端、纤维、背面剪裁和鞋履细节不明。画册带有殖民时期的观察视角，不能从中推定整个社群的装束。",
+  "sources": [
+    [
+      "George French Angas，1849 年画册图版 IV 及前一页说明（Internet Archive 扫描）",
+      "https://archive.org/details/kafirsillustrat00anga/page/n30/mode/2up"
+    ],
+    [
+      "Wikimedia Commons 同本扫描及公有领域声明",
+      "https://commons.wikimedia.org/wiki/File:The_Kafirs_illustrated_in_a_series_of_drawings_taken_among_the_Amazulu,_Amaponda,_and_Amakosa_tribes_-_also,_portraits_of_the_..._other_races_inhabiting_southern_Africa_(IA_kafirsillustrat00anga).pdf"
+    ],
+    [
+      "开普敦大学，Slavery in Cape Town, 1806 to 1834，讨论 toedang 草帽",
+      "https://open.uct.ac.za/server/api/core/bitstreams/3ad1d27d-1993-4204-a387-a63df6f9eac6/content"
+    ]
+  ],
+  "reference": "images/za-cape-boy-conical-hat-1849-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。以图版右侧儿童为准，宽檐尖顶帽、红底细纹头布、浅马甲、淡黄领巾与宽袖和深细纹长裤逐项对应，另用模特、姿势和背景，鞋履及背面保留为推定。",
+    "promptSummary": "使用独立男童模特呈现右侧人物的编织宽檐、红黄头巾、浅马甲、宽白袖与灰细纹裤。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "George French Angas，1849 年，图版 IV；Internet Archive／Wikimedia Commons 扫描，公有领域。图版按阅读方向旋转。"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "za-eastern-transvaal-ndebele-pale-armbands-1949",
+  "title": "东德兰士瓦恩德贝莱少女的斜肩裹布与浅色臂环",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "姆普马兰加与东部低地",
+  "southAfricaPeriod": "种族隔离制度建立与扩张",
+  "date": 1949,
+  "yearRange": [
+    1949,
+    1949
+  ],
+  "when": "1949 年（摄影展册题注）",
+  "indexPlace": "南非 · 东德兰士瓦（展册注明今姆普马兰加，具体聚落未列）",
+  "place": "东德兰士瓦（展册注明今姆普马兰加，具体聚落未列）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史黑白摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史黑白摄影",
+  "material": "色调中深的披裹织物与浅色圆环饰，纤维与环饰材料未载",
+  "short": "灰调大幅裹布从一肩斜到胸前，近侧留出大片垂褶，膝前见折边。浅色圆颈环、上臂两道浅环和手腕的浅色叠环与裹布形成反差。",
+  "background": "康斯坦丝·斯图尔特·拉拉比在 1949 年摄得此照，由史密森尼国家非洲艺术博物馆埃利奥特·埃利索丰摄影档案保存。美国驻约翰内斯堡使团艺术展册第 18 页左侧为本照，第 19 页列其题注。条目仅记左侧树下独坐、面前有陶罐的那位少女。",
+  "caveat": "年龄根据档案题名及所见作粗分。原照为黑白且坐姿遮住裹布边缘，颜色、材料、衣物尺寸、裹法背面均未详。站姿、底层素衣和未见构造只用于展示。",
+  "sources": [
+    [
+      "美国驻约翰内斯堡使团艺术展册，史密森尼摄影档案所藏 Ndebele girl，第 18 页左照",
+      "https://uss58003.s3.amazonaws.com/wp-content/uploads/2023/07/Johannesburg-Embassy-Publication.pdf#page=18"
+    ],
+    [
+      "同册第 19 页，日期与 Eastern Transvaal 馆藏标注",
+      "https://uss58003.s3.amazonaws.com/wp-content/uploads/2023/07/Johannesburg-Embassy-Publication.pdf#page=19"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。位于照片下部的原穿着者露出暖灰级肩披、浅圆颈圈、近臂两环及浅腕环，独立站姿保留可辨关系；底衣与裹法局部留为示意。",
+    "promptSummary": "虚构人物以不同站姿展示由肩斜披的深浅织物、颈部单环、近侧上臂双浅环和双腕叠环。"
+  }
+}

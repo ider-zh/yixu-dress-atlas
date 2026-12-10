@@ -3689,3 +3689,38 @@ test("Nigeria adds reviewed dress across regions and ages while retaining both o
   assert(added.every(item => item.imageReview?.status === "verified"));
   assert(all.some(item => item.id === "hist-ovonramwen-calabar-wrap" && item.nigeriaRegion === "卡拉巴尔与克罗斯河"));
 });
+
+test("South Africa shows eight timeline periods even without catalogue entries", () => {
+  const atlas = load("?view=time&country=南非",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "南非"))');
+  assert.equal(atlas.node("#heading").textContent, "南非服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#south-africa-region-filter").hidden, true);
+});
+
+test("South Africa combines a historical period and location while retaining an existing dress entry", () => {
+  const query = new URLSearchParams({ view: "time", country: "南非",
+    southAfricaRegion: "西开普与开普半岛", period: "石器时代与早期农牧社会" });
+  const atlas = load("?" + query + "#bce-africa-3");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#south-africa-region").value, "西开普与开普半岛");
+  assert(atlas.evaluate('getItems().some(item => item.id === "bce-africa-3")'));
+  atlas.evaluate('setCountry("尼日利亚")');
+  assert.equal(atlas.node("#south-africa-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("southAfricaRegion"), false);
+});
+
+test("South Africa adds independently reviewed examples across ages and regions", () => {
+  const atlas = load("?view=time&country=南非");
+  const added = atlas.evaluate("getItems()").filter(item => item.id.startsWith("za-"));
+  for (const zone of ["西开普与开普半岛", "东开普与沿海", "北开普与卡拉哈里", "夸祖鲁－纳塔尔",
+    "自由邦与中部高原", "豪登与兰德矿区", "西北与高地草原", "姆普马兰加与东部低地", "林波波与北部边境"]) {
+    assert(added.some(item => item.southAfricaRegion === zone), zone);
+  }
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(added.some(item => item.group.includes(group)), group);
+  }
+  assert(added.every(item => item.imageReview?.status === "verified"));
+});

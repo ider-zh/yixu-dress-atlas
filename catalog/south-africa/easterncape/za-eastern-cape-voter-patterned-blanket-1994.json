@@ -1,0 +1,48 @@
+{
+  "id": "za-eastern-cape-voter-patterned-blanket-1994",
+  "title": "东开普首次民主选举旧照里的彩纹披毯",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "东开普与沿海",
+  "southAfricaPeriod": "民主时期的南非",
+  "date": 1994,
+  "yearRange": [
+    1994,
+    1994
+  ],
+  "when": "1994 年（南非首次不分种族的全国选举）",
+  "indexPlace": "南非 · 今南非东开普偏远村庄（出版图注中的拍摄地）",
+  "place": "今南非东开普偏远村庄（出版图注中的拍摄地）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史纪实摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史纪实摄影",
+  "material": "细纹暖色头巾、几何纹厚披毯（影像）",
+  "short": "图左前景的长者戴锈红与米色细纹贴头巾，肩披深蓝、米色与黑色相间的厚毯，前襟可见珊瑚红与深色折线。",
+  "background": "南非和解与正义研究所的选举回顾收录了东开普乡村投票的照片。图注将画面左侧人物辨为参加 1994 年选举的年长女性，在该情境下，头巾和厚毯作为外层衣着清楚可见。",
+  "caveat": "本条只记录左侧前景人物。图片未载村名、纤维、披毯制作地或穿者族属；复原的下装和未见的披搭部位仅作展示。",
+  "sources": [
+    [
+      "南非和解与正义研究所 · Turning Points in Transition，第 137 页原照片",
+      "https://www.ijr.org.za/home/wp-content/uploads/2017/05/Turning-Points-in-Transition.pdf#page=137"
+    ],
+    [
+      "南非政府 · 1994 年全国选举的历史背景",
+      "https://www.gov.za/about-sa/history"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。同源照片左前长者头巾与厚毯的土红、米浅纹和深色组合、前襟折线均在新图可对照；复原为独立站姿，面部与投票场景未沿用。",
+    "promptSummary": "用独立站姿和新人物展示锈红细纹头巾和带珊瑚红折线边的深蓝米色厚披毯。"
+  }
+}

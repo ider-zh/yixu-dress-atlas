@@ -1,0 +1,49 @@
+{
+  "id": "za-qwaqwa-basotho-chief-display",
+  "title": "巴索托文化村的高锥草帽与仿豹纹肩披",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "自由邦与中部高原",
+  "southAfricaPeriod": "民主时期的南非",
+  "date": 2018,
+  "yearRange": [
+    1996,
+    2018
+  ],
+  "when": "文化村 1996 年后、2018 年论文刊发前（展示照；未署拍摄年）",
+  "indexPlace": "南非 · 今南非自由邦东部夸夸一带巴索托文化村（展示照片地点）",
+  "place": "今南非自由邦东部夸夸一带巴索托文化村（展示照片地点）",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪展示"
+  ],
+  "era": "近现代",
+  "tags": [
+    "学位论文田野展示照片"
+  ],
+  "evidence": true,
+  "evidenceType": "学位论文田野展示照片",
+  "material": "编织草帽与有斑纹的皮毛状披衣",
+  "short": "高锥形编帽有宽圆檐与顶环。浅皮毛状披衣从肩部环到胸前，深斑集中在近身前幅。",
+  "background": "自由邦中央理工大学学位论文收录巴索托文化村服饰田野照，图注把此人标为扮演 morena 的展示者，注明高帽和披衣，并在下一页单列帽子的侧面。文化村展示的是自由邦境内的巴索托文化传承。",
+  "caveat": "显示的是文化村的现代穿用场景。论文题注将披衣记作豹皮毯，图录复原以斑纹和围裹方式为证，真伪皮毛、纤维细部与摄影日未核实。",
+  "sources": [
+    [
+      "Matsie Cassandra Ntsana Mokuoane，自由邦中央理工大学学位论文，第 72–73 页",
+      "https://cutscholar.cut.ac.za/server/api/core/bitstreams/9e573491-0aca-4cc7-9446-5057bdcffebf/content#page=84"
+    ],
+    [
+      "南非国家公园管理局，巴索托文化村地理与展示介绍",
+      "https://www.sanparks.org/parks/golden-gate-highlands/what-to-do/activities/basotho-cultural-village"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。同一田野图的锥形宽帽及顶部环、横搭肩口、深浅斑纹集中前幅均对应；改换模特与场景，皮毛选材仅作示范。",
+    "promptSummary": "用新成年模特和展示用仿皮毛，示意宽檐高锥草帽的顶环和厚肩披前方斑纹及坠法。"
+  }
+}

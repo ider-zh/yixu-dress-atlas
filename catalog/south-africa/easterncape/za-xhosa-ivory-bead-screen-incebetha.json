@@ -1,0 +1,46 @@
+{
+  "id": "za-xhosa-ivory-bead-screen-incebetha",
+  "title": "科萨庆典装束的象牙白玻璃珠胸饰",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "东开普与沿海",
+  "southAfricaPeriod": "英国扩张与区域政体",
+  "date": 1850,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "1800–1899 年（馆藏断代为 19 世纪）",
+  "indexPlace": "南非 · 今南非东南开普地区（馆藏地理归属，原作地点未详）",
+  "place": "今南非东南开普地区（馆藏地理归属，原作地点未详）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰实物",
+  "material": "玻璃珠、皮革、动物筋",
+  "short": "长约 94 厘米、宽约 29.8 厘米的 incebetha 呈长方形，密排象牙白纵向串珠，顶部点缀黑三角和波纹，珠帘末梢散布深色珠粒。",
+  "background": "克利夫兰艺术博物馆将此件归入科萨样式礼仪装束，指出类似珠作曾是富裕妇女庆典服饰的一部分。馆方记载玻璃珠主要从欧洲进口，早 19 世纪这类珠饰的用珠成本很高。较大的尺度和可自由活动的纵垂珠线，使本件有别于紧贴颈部的短珠圈。",
+  "caveat": "珠帘尺度、颜色和图案来自本件实物。实际系法、身体落点和同套裙衣随穿衣方式而变，图中素色长衣及胸部连接属于陈列性补足，不推定实物原来与这件底衣搭配。",
+  "sources": [
+    [
+      "克利夫兰艺术博物馆，Royal ceremonial beadwork: breast cover (incebetha)，2022.49.b",
+      "https://www.clevelandart.org/art/2022.49.b"
+    ]
+  ],
+  "reference": "images/za-xhosa-ivory-bead-screen-incebetha-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。实物的象牙白密集纵向珠帘、近顶黑三角与下垂波纹及珠尾暗粒在新图中逐一可辨，长窄比例接近实物，深色陈列底衣、胸前系法属推定。",
+    "promptSummary": "独立成人模特身穿素色底衣，依藏品尺度在胸下展示长条白玻璃珠帘、顶部小三角和细波纹、底端散珠。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "克利夫兰艺术博物馆，2022.49.b，馆藏开放图像 CC0。"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "za-district-six-worker-overalls-1970s",
+  "title": "六区门前合影里的深背带工装",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "西开普与开普半岛",
+  "southAfricaPeriod": "种族隔离制度建立与扩张",
+  "date": 1975,
+  "yearRange": [
+    1970,
+    1979
+  ],
+  "when": "1970 年代（馆方对照片的年代说明）",
+  "indexPlace": "南非 · 今南非西开普省开普敦第六区（拍摄地）",
+  "place": "今南非西开普省开普敦第六区（拍摄地）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史摄影",
+  "material": "背带连身裤、翻领短袖衫和扁檐布帽",
+  "short": "合影最右坐地成年男子的深色连身裤有方形胸兜及两根肩带，内穿浅色翻领短袖衫，戴短檐扁帽。",
+  "background": "扬斯耶·维塞马在开普敦第六区记录了被迫搬迁前的家庭和街道。这张照片显示多代家庭成员坐在住宅房门外。本条取画面最右成人作为衣着依据；连身裤和衬衣叠穿可作为城市日常衣物的一个实例，档案并未确认穿着者的职业。",
+  "caveat": "黑白照片只能确定色调反差，靛蓝色、斜纹质地、背后结构及站立时的裤型均为复原假设。仅录照片中穿着方式，不推定职业、身份或族群。",
+  "sources": [
+    [
+      "South African History Online，Jansje Wissema 六区家庭门前合影，编号 I-0124484",
+      "https://sahistory.org.za/image/family-sits-outside-front-door-their-district-six-home"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。以合影最右男子为准，扁帽、明浅短袖翻领与深色背带连身衣胸片保留，站姿和中性背景独立，下裤与原片的明暗相容。",
+    "promptSummary": "以独立站姿、不同面貌和无街景背景，保留最右男子胸兜背带、浅翻领短袖衫和短檐平帽。"
+  }
+}

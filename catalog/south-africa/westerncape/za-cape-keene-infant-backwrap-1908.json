@@ -1,0 +1,45 @@
+{
+  "id": "za-cape-keene-infant-backwrap-1908",
+  "title": "开普敦旧照中的浅布婴儿背裹",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "西开普与开普半岛",
+  "southAfricaPeriod": "英国扩张与区域政体",
+  "date": 1908,
+  "yearRange": [
+    1900,
+    1908
+  ],
+  "when": "1908 年报刊发表，原摄日期未标",
+  "indexPlace": "南非 · 今南非西开普省开普敦（摄影题注地域）",
+  "place": "今南非西开普省开普敦（摄影题注地域）",
+  "group": [
+    "婴幼儿",
+    "成人",
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "同期纪实摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "同期纪实摄影",
+  "material": "浅色柔软裹布、束头布、褶袖上衣及深色裙",
+  "short": "画页右上第 2 幅里，浅宽布在婴儿背后形成圆囊式褶叠。成人戴深色包头，浅长袖上衣在手肘处堆叠，裙身较深。",
+  "background": "米娜·基恩的开普敦摄影组合刊于《The African World》1908 年 12 月 12 日号，第 272 页。比勒陀利亚大学期刊论文第 4 图重刊该页。这里取右上照片的背裹位置、浅层褶叠和成人衣领袖量，记录两代人的衣物如何在同一照护场景叠合。",
+  "caveat": "照片为半色调印刷，只有明暗可辨，原色、材质、系结方法和婴儿其余衣物未知。人物、身体朝向和裙长为独立示意。原刊按殖民时期的族群类型编排，不采用原刊标签辨认个体族群。",
+  "sources": [
+    [
+      "《Image & Text》32 号，2018 年，图 4（南非国家图书馆藏 1908 年报刊画页），右上 #2",
+      "https://upjournals.up.ac.za/index.php/imageandtext/article/download/5728/4490#page=15"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原页右上第2幅的深包头、明亮宽袖衣和由后背团起的浅织物在新构图中可辨；婴儿可见脸部与裹布固定方式为展示推定。",
+    "promptSummary": "以不同人物及相反侧站位独立呈现宽布包覆婴儿的关系、成人头巾、浅色褶袖上衣与深裙。"
+  }
+}
