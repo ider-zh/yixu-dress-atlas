@@ -1,0 +1,56 @@
+{
+  "id": "us-houston-tennis-dress-1973",
+  "title": "休斯敦网球表演赛上的比莉·简·金连衣裙",
+  "country": "美国",
+  "region": "美洲",
+  "usRegion": "墨西哥湾沿岸与南部内陆",
+  "usPeriod": "1970 年以来的美国",
+  "date": 1973,
+  "yearRange": [
+    1973,
+    1973
+  ],
+  "when": "1973 年 9 月 20 日（穿用）",
+  "indexPlace": "美国 · 德克萨斯州休斯敦阿斯特罗圆顶体育场（穿用）；英国伦敦（设计及制作）",
+  "place": "德克萨斯州休斯敦阿斯特罗圆顶体育场（穿用）；英国伦敦（设计及制作）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "成衣实物",
+    "运动服",
+    "网球裙",
+    "无袖衫裙",
+    "钉珠"
+  ],
+  "evidence": true,
+  "evidenceType": "成衣实物",
+  "material": "尼龙织物，胸前缀水钻与亮片",
+  "short": "薄荷色无袖短裙向下微张，浅蓝尖领与深蓝胸前拼片相接。拼片上有亮色卷枝装饰，裙身以一列小纽扣开合。",
+  "background": "特迪·廷林为比莉·简·金设计并制作这件网球裙。金于 1973 年在休斯敦的表演赛中穿用，后捐赠给史密森尼美国国家历史博物馆。馆藏编号 1992.0122.01。",
+  "caveat": "复原按博物馆展示的原裙构造绘制。室内布景、球拍、鞋袜和亮饰的精细位置为示意。",
+  "sources": [
+    [
+      "史密森尼美国国家历史博物馆 · 网球裙 1992.0122.01",
+      "https://americanhistory.si.edu/collections/object/nmah_748896"
+    ],
+    [
+      "史密森尼 · 藏品正视图",
+      "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2021-04254-000001"
+    ],
+    [
+      "《史密森尼杂志》 · 休斯敦比赛的服装和材料",
+      "https://www.smithsonianmag.com/arts-culture/how-billie-jean-king-picked-her-outfit-for-the-battle-of-the-sexes-match-89938552/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。与馆照并读，尖领肩片、深蓝胸片亮纹、浅裙至大腿和前扣一致。球拍与鞋袜为场景示意。",
+    "promptSummary": "按 1992.0122.01 正视馆照还原无袖设计、尖领、蓝色胸片亮饰和浅色前扣短裙，用新模特与姿态。"
+  }
+}

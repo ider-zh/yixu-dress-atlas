@@ -3918,3 +3918,42 @@ test("Dominican Republic supplies reviewed images across its four named regions 
   assert.equal(new Set(all.map(item => item.dominicanPeriod)).size, 8);
   assert(added.every(item => item.dominicanPeriod && item.imageReview?.status === "verified"));
 });
+
+test("United States has a separate nine-period timeline even without records", () => {
+  const atlas = load("?view=time&country=美国",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "美国"))');
+  assert.equal(atlas.node("#heading").textContent, "美国服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 9);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#united-states-region-filter").hidden, true);
+});
+
+test("United States deep links retain the original Fort Rock record and regional filter", () => {
+  const query = new URLSearchParams({ view: "time", country: "美国",
+    usRegion: "落基山、大盆地与西南", period: "早期聚落与原住民社会" });
+  const atlas = load("?" + query + "#bce-america-1");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#united-states-region").value, "落基山、大盆地与西南");
+  assert.equal(atlas.node("#period-jump").value, "早期聚落与原住民社会");
+  assert(atlas.evaluate('getItems().some(item => item.id === "bce-america-1")'));
+  atlas.evaluate('setCountry("多米尼加")');
+  assert.equal(atlas.node("#united-states-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("usRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 8);
+});
+
+test("United States indexes reviewed additions across nine named regions, periods and ages", () => {
+  const atlas = load("?view=time&country=美国");
+  const all = atlas.evaluate("getItems()");
+  const added = all.filter(item => item.id.startsWith("us-"));
+  for (const region of ["东北部与大西洋中部", "东南部", "中西部与五大湖", "墨西哥湾沿岸与南部内陆",
+    "大平原", "落基山、大盆地与西南", "太平洋沿岸", "阿拉斯加", "夏威夷群岛"]) {
+    assert(added.some(item => item.usRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(added.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(added.map(item => item.usPeriod)).size, 9);
+  assert(added.every(item => item.usPeriod && item.imageReview?.status === "verified"));
+});

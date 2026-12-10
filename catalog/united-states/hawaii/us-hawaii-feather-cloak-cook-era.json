@@ -1,0 +1,51 @@
+{
+  "id": "us-hawaii-feather-cloak-cook-era",
+  "title": "夏威夷黑羽斗篷（ʻahu ʻula）与红黄三角饰边",
+  "country": "美国",
+  "region": "美洲",
+  "usRegion": "夏威夷群岛",
+  "usPeriod": "独立战争与共和国初建",
+  "date": 1778,
+  "yearRange": [
+    1776,
+    1780
+  ],
+  "when": "18 世纪后期（推测于 1776–1780 年航程中采集）",
+  "indexPlace": "美国 · 夏威夷群岛（可能与考艾岛有关）",
+  "place": "夏威夷群岛（可能与考艾岛有关）",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰",
+    "斗篷",
+    "羽饰",
+    "首领服饰",
+    "夏威夷原住民"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰",
+  "material": "ʻOlona 纤维网，家鸡黑羽、ʻIʻiwi 红羽和 ʻŌʻō 黄羽",
+  "short": "斗篷以黑鸡羽为主，沿直领口与两侧排布红黄相间的三角饰边，下摆剪成弧形。",
+  "background": "大英博物馆藏品 Oc,HAW.134 保存了与接触欧洲人以前的斗篷相似的直领口和弧形下摆。馆方以可用红黄珍贵鸟羽的面积说明不同地位首领服饰的差异。",
+  "caveat": "确切制作年代、首位穿用者与采集经过未定。学者根据形制与旁证推测此物由库克第三次航行的查尔斯·克拉克获得，亦推测赠予者为考艾岛首领卡内奥内奥。复原呈现背面羽饰与斗篷形状。",
+  "sources": [
+    [
+      "大英博物馆 · 羽毛斗篷 Oc,HAW.134（馆方合作展页）",
+      "https://artsandculture.google.com/asset/feather-cloak/jAEQJ6zE_Jv0EQ?hl=en"
+    ],
+    [
+      "夏威夷毕夏普博物馆 · 历史服饰与羽毛斗篷展览资料",
+      "https://www.bishopmuseum.org/exhibits-and-programs/history-activities/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "东部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照大英博物馆 Oc,HAW.134，黑羽扇形主体、弧形下摆与从直领沿双肩排布的红黄相间三角边饰吻合。回首姿态可看见面部并保留斗篷背部，景观和腰下服饰为示意。",
+    "promptSummary": "后视展示长黑羽斗篷、弧形下摆、靠近直领与斜肩缘的红黄三角边饰。"
+  }
+}

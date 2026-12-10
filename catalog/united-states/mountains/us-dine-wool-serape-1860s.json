@@ -1,0 +1,49 @@
+{
+  "id": "us-dine-wool-serape-1860s",
+  "title": "迪内人织羊毛披毯",
+  "country": "美国",
+  "region": "美洲",
+  "usRegion": "落基山、大盆地与西南",
+  "usPeriod": "内战与重建",
+  "date": 1865,
+  "yearRange": [
+    1860,
+    1870
+  ],
+  "when": "1860–1870 年",
+  "indexPlace": "美国 · 今亚利桑那州或新墨西哥州",
+  "place": "今亚利桑那州或新墨西哥州",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰",
+    "披毯",
+    "羊毛",
+    "几何织纹",
+    "迪内（纳瓦霍）"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰",
+  "material": "羊毛",
+  "short": "长方形羊毛披毯以红、黑、浅黄和白织出成排锯齿纹，两侧的细条纹中列有同心菱形。",
+  "background": "大都会艺术博物馆所藏披毯 1979.206.1039 将迪内（Diné，亦称纳瓦霍）织造中常见的菱形和齿缘，与馆方联系到墨西哥萨尔蒂约织物的锯齿纹并置。馆方把这类色彩鲜明、织有几何纹的披毯称为 serape。",
+  "caveat": "馆方地点仅精确到两个州，制作人、穿用者和原始披搭方式未详。示意图以成年人物展示织物的外观与披挂尺度。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 羊毛披毯 1979.206.1039",
+      "https://www.metmuseum.org/art/collection/search/313232"
+    ]
+  ],
+  "reference": "images/us-dine-wool-serape-1860s-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。确认规则钻石纹侧栏、锯齿主体、红褐色地和披挂织面，内衣与身形为推定。",
+    "promptSummary": "还原中央宽幅锯齿纹和两侧细条纹间排列的同心菱形，让大幅长方毯搭在肩背。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆，1979.206.1039。馆方照片标注 Public Domain；转码为 WebP。"
+}
