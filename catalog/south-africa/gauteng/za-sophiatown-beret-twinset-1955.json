@@ -1,0 +1,44 @@
+{
+  "id": "za-sophiatown-beret-twinset-1955",
+  "title": "索菲亚镇舞厅旧照里的软帽与合身两件套",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "豪登与兰德矿区",
+  "southAfricaPeriod": "种族隔离制度建立与扩张",
+  "date": 1955,
+  "yearRange": [
+    1955,
+    1955
+  ],
+  "when": "1955 年（照片刊载说明）",
+  "indexPlace": "南非 · 今南非豪登省约翰内斯堡索菲亚镇（Sophiatown，拍摄地）",
+  "place": "今南非豪登省约翰内斯堡索菲亚镇（Sophiatown，拍摄地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实街区舞厅摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实街区舞厅摄影",
+  "material": "软圆帽及素面合身上衣和裙装，面料未注明",
+  "short": "照片近右侧的舞者戴深色贝雷帽，短袖上衣在腰部收身并延至胯部，腰以下搭同深浅的裙装。",
+  "background": "约翰内斯堡记者 Sean O’Toole 在刊载尤尔根·沙德贝格 1955 年《Township Shuffle》时，将画中女舞者衣着描述为贝雷帽和两件套。它是种族隔离时期索菲亚镇一处非正式舞厅里的市民穿着记录。",
+  "caveat": "黑白照片只能区分深浅。裙摆已超出原片构图，复原的直裙长度、鞋履、质地与具体颜色未确认。",
+  "sources": [
+    [
+      "Jürgen Schadeberg，《Township Shuffle. Sophiatown, 1955》，《Mail & Guardian》刊载与解读",
+      "https://mg.co.za/friday/2021-09-23-why-place-matters-in-celebrating-jo-burg-s-club-history/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原影像右近舞者的软圆帽、短袖收腰并下覆至胯部的上衣与同调裙样均可辨；独立站姿、未见裙长及色彩作推定。",
+    "promptSummary": "用不同女性模特与站姿呈现深软帽、素面合体短袖上衣和较直的下装。"
+  }
+}

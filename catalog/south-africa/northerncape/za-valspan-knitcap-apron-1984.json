@@ -1,0 +1,44 @@
+{
+  "id": "za-valspan-knitcap-apron-1984",
+  "title": "瓦尔斯潘家居照中的针织帽与罩衣",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "北开普与卡拉哈里",
+  "southAfricaPeriod": "反隔离运动与民主过渡",
+  "date": 1984,
+  "yearRange": [
+    1984,
+    1984
+  ],
+  "when": "1984 年 6 月 18 日（摄影档案）",
+  "indexPlace": "南非 · 今南非北开普省瓦尔斯潘（摄影档案所记拍摄地）",
+  "place": "今南非北开普省瓦尔斯潘（摄影档案所记拍摄地）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "同期纪实摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "同期纪实摄影",
+  "material": "软帽、短袖衫、密点纹无袖罩衣与格纹下围布",
+  "short": "右侧女子戴浅色隆起软帽，深圆领短袖衫之外是密布小深点的浅底无袖罩衣，下围以浅色大格布包裹。",
+  "background": "摄影师希勒·德·弗利赫于 1984 年 6 月拍摄瓦尔斯潘家庭，档案将这一组归作当地生活场景。画面右侧女性的软帽、短袖内层、无袖外罩及下围布清晰可见，与邻近女性和孩子的装束不同。",
+  "caveat": "档案未注明右侧人物姓名、年龄和个体族属；年长者分类基于外观。黑白底片不能辨明原色与织物纤维，针织组织、衣长及腰围系法为推定。",
+  "sources": [
+    [
+      "South African History Archive，Gille de Vlieg 摄影集 AL3274，B6.2",
+      "https://www.saha.org.za/collections/AL3274/b62.htm"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。右侧原片人物的浅软帽、深上衣圆领短袖、外罩细暗点纹及下围大格叠搭均可见，模特、姿态与布色为有说明的独立示意。",
+    "promptSummary": "另选年长女性展示柔软浅帽、深短袖、淡底密点罩衣及浅大格腰围布。"
+  }
+}

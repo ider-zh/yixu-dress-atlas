@@ -1,0 +1,48 @@
+{
+  "id": "za-cape-storm-boy-coat-1762",
+  "title": "开普家族画像里的男童长外套与浅袜",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "西开普与开普半岛",
+  "southAfricaPeriod": "开普荷兰殖民与地方社会",
+  "date": 1762,
+  "yearRange": [
+    1760,
+    1764
+  ],
+  "when": "约 1762 年（绘画断代）",
+  "indexPlace": "南非 · 今南非西开普、开普驻军家庭（画作语境，藏于斯泰伦博斯博物馆）",
+  "place": "今南非西开普、开普驻军家庭（画作语境，藏于斯泰伦博斯博物馆）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史油画的馆藏图版"
+  ],
+  "evidence": true,
+  "evidenceType": "历史油画的馆藏图版",
+  "material": "长外套、翻袖缘、膝裤、长袜与深鞋（图像）",
+  "short": "右侧前景小男孩的长外衣敞开显出内层，袖口带浅色织物，膝裤与浅色长袜相接，脚穿低口深色鞋。",
+  "background": "罗伯特·罗斯以这幅斯泰伦博斯博物馆所藏肖像说明开普荷兰殖民社会对服装细节和身份层级的区分。图中同时绘有亨德里克·斯托姆、子女与被奴役的家内劳动者；本条使用右侧靠前的儿子，记录一户殖民驻军家庭的童装。",
+  "caveat": "本次比对使用刊载的黑白图版，可见的是层次、深浅与长度。织物成分、精确服装颜色、背缝和鞋扣细节不能从黑白图版确定。",
+  "sources": [
+    [
+      "Robert Ross，《开普殖民地的地位与体面》图 1，斯泰伦博斯博物馆藏画",
+      "https://sahistory.org.za/sites/default/files/archive-files/robert_ross_status_and_respectability_in_the_capbook4me.org_.pdf#page=28"
+    ],
+    [
+      "《Natalia》68 期，馆藏画约 1762 年断代",
+      "https://pdfs.semanticscholar.org/6201/68e1ec3965331359099e400040206b041088.pdf#page=11"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原图右前男童的敞外衣和内搭、浅袖缘、及膝裤、浅长袜与深低口鞋均可辨；新面部、站姿、背景已作独立，配色按黑白图版明度推定。",
+    "promptSummary": "用另一名模特独立站姿只表现长外套、浅袖缘、膝裤、长袜和深鞋的层次。"
+  }
+}

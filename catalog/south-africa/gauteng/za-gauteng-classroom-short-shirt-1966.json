@@ -1,0 +1,44 @@
+{
+  "id": "za-gauteng-classroom-short-shirt-1966",
+  "title": "豪登课堂照片里男童的浅翻领短袖上衣",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "豪登与兰德矿区",
+  "southAfricaPeriod": "种族隔离制度建立与扩张",
+  "date": 1966,
+  "yearRange": [
+    1966,
+    1966
+  ],
+  "when": "1966 年（展出照片档案）",
+  "indexPlace": "南非 · 今南非豪登省（摄影档案所列；校名未载）",
+  "place": "今南非豪登省（摄影档案所列；校名未载）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史纪实摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史纪实摄影",
+  "material": "浅色薄上衣与较深短下装，纤维未注明",
+  "short": "画面前缘俯身书写的男童穿浅色翻领短袖，上衣下缘收进较深的下装，屈膝处露出小腿。",
+  "background": "摄影遗产项目收录欧内斯特·科尔《House of Bondage》中的课堂照片。影像记载种族隔离教育体制下的一间教室及男童实际穿着，照片同时为普通学校衣服提供了观察材料。",
+  "caveat": "照片俯拍，儿童正面、上衣闭合、下装具体长度与脚部被遮挡。复原只使用可见的衣领、袖长和色阶关系，正面剪裁与鞋履作目录展示。",
+  "sources": [
+    [
+      "Ernest Cole，《House of Bondage》课堂画面，摄影遗产项目档案",
+      "https://artsandculture.google.com/asset/house-of-bondage/JQF1IHMcuQCJ6A"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原图最前俯身书写男童的浅色翻领短袖、深下装边及露小腿与新站姿示范可核；衣扣、裤长与鞋履保留为推定。",
+    "promptSummary": "用独立男童站姿展示浅短袖翻领衣和较深短下装，不再现教室与其他人。"
+  }
+}

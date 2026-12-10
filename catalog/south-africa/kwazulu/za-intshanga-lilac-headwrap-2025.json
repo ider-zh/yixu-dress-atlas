@@ -1,0 +1,44 @@
+{
+  "id": "za-intshanga-lilac-headwrap-2025",
+  "title": "因特尚加长者的淡紫头布、裹裙与红花针织衫",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "夸祖鲁－纳塔尔",
+  "southAfricaPeriod": "民主时期的南非",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年 9 月（报道发布）",
+  "indexPlace": "南非 · 因特尚加（Intshanga），德班西侧，夸祖鲁－纳塔尔（报道所指的活动地点）",
+  "place": "因特尚加（Intshanga），德班西侧，夸祖鲁－纳塔尔（报道所指的活动地点）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "两件淡紫织物与深底红纹的长袖上衣，纤维未注明",
+  "short": "活动照片中央的长者戴紧裹头部的淡紫布，穿深底红花肩饰长袖衣及淡紫及小腿裹裙，配深色平底带鞋。",
+  "background": "Health-e News 记录因特尚加的地方公益组织 Ayiko Ngami 为年长居民组织活动。条目仅看图示中央双手向前、身前见球的参与者，不凭邻近采访内容为她指认姓名或年龄。",
+  "caveat": "布料厚薄、头巾背面打结及裙腰合拢形式由画面无法判明。纹样只取红花聚集肩胸的外观。虚构模特改用站姿，省去原照场景与道具。",
+  "sources": [
+    [
+      "Health-e News，Phumzile Mkhungo，报道内 Ayiko4 照片与地点说明",
+      "https://health-e.org.za/2025/09/19/kzn-woman-launches-ngo-to-care-for-elders-health-and-well-being/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。合照中央可辨浅紫头布和小腿裹裙、深底红花肩饰、深平鞋；复原变为独立正站姿，衣纹高度与绕法余部保留为示意。",
+    "promptSummary": "不重复人物面貌，以独立站姿显示被视作两件的淡紫头巾和裹裙、肩胸区域的红花深底上衣。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "za-soweto-student-striped-pullover-1976",
+  "title": "索韦托旧照中学生的条边针织衫与短裙",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "豪登与兰德矿区",
+  "southAfricaPeriod": "反隔离运动与民主过渡",
+  "date": 1976,
+  "yearRange": [
+    1976,
+    1976
+  ],
+  "when": "1976 年 6 月 16 日（档案照片）",
+  "indexPlace": "南非 · 今南非豪登省索韦托（学生队列照片拍摄地）",
+  "place": "今南非豪登省索韦托（学生队列照片拍摄地）",
+  "group": [
+    "女性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史纪实摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史纪实摄影",
+  "material": "针织衫、浅翻领内衫、短裙和低鞋（影像）",
+  "short": "照片前景标语右侧学生的深色针织上衣有浅线包边，内露浅翻领，搭短裙与低口鞋。",
+  "background": "西开普教育部门的历史试卷将图归于摄影记者 Sam Nzima，并标明这批学生于 1976 年 6 月 16 日早晨从索韦托各学校走向奥兰多体育场。该图为特定学生的着装提供依据，这场反对学校强制使用南非荷兰语的行动后来成为反隔离历史的重要节点。",
+  "caveat": "黑白图可辨织物的深浅与上衣边线；袜长、裙褶密度、新衣配色和领口后部属于示意。未据此推定特定学校的校徽、统一颜色或所有示威者的穿着。",
+  "sources": [
+    [
+      "西开普教育部门历史考试附录 · Source 2B，Sam Nzima 的索韦托学生照片",
+      "https://www.westerncape.gov.za/education/files/wcg-blob-files?file=documents%2Fpaper-2-addendum-english-2020-nsc-and-sc-exam-papers-november--71eefa1f.pdf&type=file#page=4"
+    ],
+    [
+      "南非政府 · 索韦托起义的历史语境",
+      "https://www.gov.za/about-sa/history"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对原照前排横幅右端下方学生浅翻领及深套衫的浅边线、深短裙和低口鞋，与独立模特示意一致；袜长与褶量未作史实断言。",
+    "promptSummary": "用另一位青少年在中性背景上表现深针织衫的双浅边、浅翻领和短裙；历史场景仅在原史料链接内。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "za-mapungubwe-gold-coil-anklet",
+  "title": "马蓬古布韦山墓地的螺旋金踝饰",
+  "country": "南非",
+  "region": "非洲",
+  "southAfricaRegion": "林波波与北部边境",
+  "southAfricaPeriod": "区域王国与贸易网络",
+  "date": 1245,
+  "yearRange": [
+    1157,
+    1288
+  ],
+  "when": "公元 1157–1288 年之间（两件同类金饰芯纤维的碳十四校正区间合并）",
+  "indexPlace": "南非 · 今南非林波波省马蓬古布韦山（出土地点；个别墓号未定）",
+  "place": "今南非林波波省马蓬古布韦山（出土地点；个别墓号未定）",
+  "group": [
+    "成人",
+    "配饰示范"
+  ],
+  "era": "古代",
+  "tags": [
+    "出土金饰与碳十四研究"
+  ],
+  "evidence": true,
+  "evidenceType": "出土金饰与碳十四研究",
+  "material": "绕植物纤维成形的细金条",
+  "short": "考古图版 B 中的踝饰由多圈细金条绕成，保留密排的细细卷纹和不齐的末端。",
+  "background": "考古研究以马蓬古布韦山墓地两件金踝饰内部残存的植物纤维作测年，并将这些结果与遗址内其他金属踝饰与植物残存对照。图版 B 可核对金条的细螺旋构造和多道缠绕关系。",
+  "caveat": "年代取表 3 两个 95% 校正区间的合并外界，未把图版中整束金圈锁定到某个样本或墓主。复原所示的圈数、松紧、单侧穿戴和现代素色衣裤、鞋履属于展示示意。",
+  "sources": [
+    [
+      "Woodborne、Pienaar、Tiley-Nel，《Dating the Mapungubwe Hill Gold》，图 1B 与表 3",
+      "https://repository.up.ac.za/bitstreams/ddd77db0-d537-42c4-8708-8ab492007e7a/download#page=3"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "za_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。放大原图 1B 及复原脚踝后可核细窄金属构件的密排与多圈关系；实物以松卷陈列，模特上的整齐圈数、闭合与单踝穿法均在图录中标为示意，配衣为现代陈列。",
+    "promptSummary": "在虚构成人的单侧脚踝明示多圈窄金条的叠绕、细卷纹和素色展示底衣。"
+  }
+}
