@@ -21,6 +21,7 @@
 | `saudiPeriod`、`saudiRegion` | 沙特阿拉伯八期服饰时间线及五个地理分组。条目按有据的出土、制作、穿用或影像地点分组，并注明跨越现代政区的历史或社群关联。 |
 | `cubaPeriod`、`cubaRegion` | 古巴八期服饰时间线及四个地理分组。条目按有据的出土、制作、穿用或影像地点分组，并注明跨越现代政区的历史或社群关联。 |
 | `cameroonPeriod`、`cameroonRegion` | 喀麦隆八期服饰时间线与地方分区。按原始馆藏或摄影地点编目，跨境流动、年代区间和未确认地点在条目中注明。 |
+| `congoKinshasaPeriod`、`congoKinshasaRegion` | 刚果民主共和国八期服饰时间线与地方分区。按原始馆藏或摄影地点编目，跨境流动、年代区间和未确认地点在条目中注明。 |
 | `mozambiquePeriod`、`mozambiqueRegion` | 莫桑比克七期服饰时间线和六个地理分区。按图证所载出土、制作、穿用或拍摄地点分区，地点不详的单列。 |
 | `azerbaijanPeriod`、`azerbaijanRegion` | 阿塞拜疆八期服饰时间线和六个地理分区。按图证所载出土、制作、穿用或拍摄地登记，地点不详的单列。 |
 | `afghanistanPeriod`、`afghanistanRegion` | 阿富汗十期服饰时间线和六个地理分区。图像制作地与所绘地点、墓葬发现地和服饰流传地分别注明，无法细分的归入「地点未详」。 |
