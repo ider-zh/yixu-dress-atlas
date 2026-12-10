@@ -1,0 +1,51 @@
+{
+  "id": "vu-tangoa-trainee-shirt-1918",
+  "title": "坦戈阿岛培训学校合影中的浅色长袖衫",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "桑托岛与马洛岛",
+  "vanuatuPeriod": "英法共管与地方社会",
+  "date": 1918,
+  "yearRange": [
+    1918,
+    1918
+  ],
+  "when": "约 1918 年（照片档案断代）",
+  "indexPlace": "瓦努阿图 · 瓦努阿图，埃斯皮里图桑托岛南侧坦戈阿岛（Tangoa，拍摄地）",
+  "place": "瓦努阿图，埃斯皮里图桑托岛南侧坦戈阿岛（Tangoa，拍摄地）",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "长袖衫",
+    "学校合影",
+    "学院",
+    "殖民时期服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "照片所见浅色织物；纤维和原色未详",
+  "short": "原照最右上方、树旁站立者的浅色长袖衫与腰以下的深色形成对照。同组部分人物也穿浅衫。",
+  "background": "太平洋手稿局馆藏 AU PMB PHOTO 79-178 是坦戈阿培训学校学员的合照。教会汇编的相册覆盖多岛教育和日常活动，这张照片留下殖民时期本地培训机构里衣着组合的一个例子。",
+  "caveat": "合影可辨衣袖与颜色明暗，衣领、门襟及下装细部受档案照片分辨率限制。复原图的扣襟、领型、具体配色和下装为示意，原持照者的姓名及年龄未详。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · AU PMB PHOTO 79-178",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/trainees-at-tangoa-training-institute"
+    ],
+    [
+      "澳大利亚国立大学太平洋手稿局 · 1918 年同校教员与学员合影",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/trainees-and-teachers-at-tangoa-training-institute"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "南部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。放大原片右上树旁站立者，浅长袖与较深色腰下的关系可比。新像襟扣、翻领、腰下剪裁为示意，不能由档案原片还原。",
+    "promptSummary": "在独立成年男模上演示右上站立者的浅色长袖衫与深色腰下的对比，领型和下装为明确标注的推定。"
+  }
+}

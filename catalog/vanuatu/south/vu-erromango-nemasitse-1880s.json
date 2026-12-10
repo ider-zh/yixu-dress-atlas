@@ -1,0 +1,58 @@
+{
+  "id": "vu-erromango-nemasitse-1880s",
+  "title": "埃罗芒阿岛仪礼穿着中的长垂条彩绘树皮布",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "南部塔费阿群岛",
+  "vanuatuPeriod": "传教、贸易与劳工迁移",
+  "date": 1885,
+  "yearRange": [
+    1880,
+    1889
+  ],
+  "when": "约 1880 年代（穿着照）；馆藏参照布断代为 19 世纪晚期",
+  "indexPlace": "瓦努阿图 · 埃罗芒阿岛（穿着与制作归属）",
+  "place": "埃罗芒阿岛（穿着与制作归属）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片与馆藏织物",
+    "树皮布",
+    "仪礼服饰",
+    "长垂片",
+    "手绘纹样"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片与馆藏织物",
+  "material": "捶打并拼接的树木内皮；馆方记载颜料取自植物汁、根和叶",
+  "short": "穿着照可见上身包裹及自腰向下重叠的宽窄树皮布条，数条延伸拖地。斜线、三角和交叉线纹随布条折叠展开。",
+  "background": "H. A. 罗伯逊约于 1880 年代拍摄一名穿彩绘树皮布的埃罗芒阿女性。研究者将长垂条与婚礼等仪礼联系。新西兰蒂帕帕博物馆 FE000273 是同岛的晚 19 世纪彩绘布，为树皮布幅面和线绘纹样提供实物参照。",
+  "caveat": "馆藏布和穿着照所用布不属于同一件。照片提供服装轮廓和明暗；颜色、包裹方式和垂条精细结构为复原推定，婚礼只是所见服类的一种用途。",
+  "sources": [
+    [
+      "澳大利亚国立大学出版社 · 罗伯逊约 1880 年代穿着照，图 38",
+      "https://press-files.anu.edu.au/downloads/press/p298891/pdf/ch162.pdf#page=19"
+    ],
+    [
+      "蒂帕帕博物馆 · 埃罗芒阿彩绘 Nemasitse，FE000273",
+      "https://collections.tepapa.govt.nz/object/161415"
+    ],
+    [
+      "澳大利亚国立大学出版社 · Flexner 讨论服装与罗伯逊收藏",
+      "https://press-files.anu.edu.au/downloads/press/n2244/html/ch05.xhtml"
+    ]
+  ],
+  "reference": "images/vu-erromango-nemasitse-1880s-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照罗伯逊档案穿着照及同岛树皮布实物。上身包裹，腰以下层叠的宽窄长垂片与落地拖尾，手绘几何纹理均对应照片。色彩及纹样组合为复原推定。",
+    "promptSummary": "取罗伯逊穿着照的包裹上衣、腰部重叠条片和拖地长垂边，棕色几何线绘依黑白照片近似示意，新面貌和构图。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "蒂帕帕博物馆 FE000273，同岛同类实物参照。照片标注无已知版权限制，等比缩放并转成 WebP。穿着历史照片见另条来源。"
+}

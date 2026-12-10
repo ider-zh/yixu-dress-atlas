@@ -9,16 +9,16 @@
   "group": [
     "青少年"
   ],
-  "short": "发掘记录显示两脚踝各有一圈芋螺壳制的宽环。专项研究辨认出分段壳片、边缘钻孔和系绳磨痕，图3记录双踝位置，图12记录59号墓贝环穿系痕迹。",
+  "short": "发掘记录显示双踝各有一圈宽贝环。左、右各有四块不等宽的芋螺壳片，壳片近乎相接，以边缘小孔穿系。图 3、8、9、12 分别记录位置、壳片和穿系痕迹。",
   "body": "青少年，早期发掘简报估计约12岁；性别未作确定",
-  "caveat": "佩戴位置只确定于入葬情境。系绳材质、服装款式、日常使用和社会身份均未据此确定。示意模特的衣服仅用于展示双踝位置。",
+  "caveat": "双踝佩戴位置确定于入葬情境。系绳材质、衣服、日常使用与身份未确证。新图用现代成人演示贝环结构，背面壳片在视角中被遮挡。",
   "tags": [
     "原位穿戴记录",
     "考古与馆藏证据"
   ],
   "sources": [
     [
-      "Langley 等（2020），Journal of Island and Coastal Archaeology 15(3)，图3、12；发掘简报 Bioarchaeology in Southeast Asia and the Pacific 6（2010），图2。墓地年代见 Petchey 等（2014），doi:10.1016/j.jas.2014.07.002。",
+      "Langley 等（2020），Journal of Island and Coastal Archaeology 15(3)，图 3、8、9、12；墓地年代另见 Petchey 等（2014），doi:10.1016/j.jas.2014.07.002。",
       "https://doi.org/10.1080/15564894.2019.1570989"
     ],
     [
@@ -33,7 +33,7 @@
   "evidence": true,
   "reference": null,
   "caption": "原始资料与图版见下方出处。",
-  "material": "",
+  "material": "分段芋螺壳，壳片边缘有小孔及使用磨痕，原系绳材质未详",
   "geography": [
     "墓地、佩戴位置原位记录",
     "墓地遗址代表点，不能定位59号墓"
@@ -41,11 +41,11 @@
   "evidenceType": "原位穿戴记录",
   "country": "瓦努阿图",
   "imageReview": {
-    "status": "pending-review",
-    "generatedAt": "2026-12-03",
-    "method": "OpenAI 图像生成，依据服饰史料独立生成模特试穿",
-    "promptSummary": "独立合成着装演示模特在双踝佩戴以分段芋螺壳片串联的宽环。",
-    "reason": "新主图已生成，等待另一位审查者逐张对照史料复核。"
+    "status": "verified",
+    "reviewer": "主编独立逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "与图 3 的双踝位置和图 8、9 的正反面比较。两踝均为近于相接的浅色弧面宽壳片，宽窄有别，直立接缝两侧保留小孔和短连接。看不到背面全周，连接材料为示意。",
+    "promptSummary": "依据特乌马 59 号墓两踝实物，独立生成人物展示不等宽弧形壳板、直缝和小系绳孔。"
   },
   "vanuatuRegion": "中部群岛与埃法特",
   "vanuatuPeriod": "拉皮塔时代与早期定居"

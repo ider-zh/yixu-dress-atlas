@@ -2014,7 +2014,6 @@ if (state.view === "time") {
   if (inBhutanTimeline() && bhutanRegions.includes(params.get("bhutanRegion"))) state.bhutanRegion = params.get("bhutanRegion");
   if (inUruguayTimeline() && uruguayRegions.includes(params.get("uruguayRegion"))) state.uruguayRegion = params.get("uruguayRegion");
   if (inCyprusTimeline() && cyprusRegions.includes(params.get("cyprusRegion"))) state.cyprusRegion = params.get("cyprusRegion");
-  if (inCyprusTimeline() && cyprvanuatuRegions.includes(params.get("cyprvanuatuRegion"))) state.cyprvanuatuRegion = params.get("cyprvanuatuRegion");
   if (inMaltaTimeline() && maltaRegions.includes(params.get("maltaRegion"))) state.maltaRegion = params.get("maltaRegion");
   if (inParaguayTimeline() && paraguayRegions.includes(params.get("paraguayRegion"))) state.paraguayRegion = params.get("paraguayRegion");
   if (inAlbaniaTimeline() && albaniaRegions.includes(params.get("albaniaRegion"))) state.albaniaRegion = params.get("albaniaRegion");

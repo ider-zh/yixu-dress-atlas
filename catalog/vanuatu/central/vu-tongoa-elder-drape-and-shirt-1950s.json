@@ -1,0 +1,53 @@
+{
+  "id": "vu-tongoa-elder-drape-and-shirt-1950s",
+  "title": "通戈阿岛两幅长者肖像中的斜搭布衣与圆领衫",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "中部群岛与埃法特",
+  "vanuatuPeriod": "战后社会与独立运动",
+  "date": 1955,
+  "yearRange": [
+    1950,
+    1959
+  ],
+  "when": "1950 年代（两个档案条目的断代）",
+  "indexPlace": "瓦努阿图 · 通戈阿岛，男子档案指为 Salembanga（拍摄地）；女士村落未载",
+  "place": "通戈阿岛，男子档案指为 Salembanga（拍摄地）；女士村落未载",
+  "group": [
+    "男性",
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "长者",
+    "斜搭",
+    "圆领衫",
+    "日常穿着"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白人像可见布料，品种及原色未详",
+  "short": "女性肖像中的上衣在肩前形成宽斜缘，下缘抽褶。另一位长者穿浅色圆领短袖衫，照相裁框下端露出局部深色图形。",
+  "background": "两幅肖像均藏于太平洋手稿局长老会 1950 年代照片簿。PHOTO 97-055 题为通戈阿村中年长女士；PHOTO 97-062 题为通戈阿 Salembanga 年长男子。可对照同岛同时期两种穿着线索。",
+  "caveat": "两人分别拍摄，其关系或是否同时穿用未有资料。女士布衣的完整结构不明；现代不透明打底用于演示斜搭。男子衫图案上缘能见，具体图形和印色未确证。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · Old village woman, Tongoa，PHOTO 97-055",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/old-village-woman-tongoa"
+    ],
+    [
+      "澳大利亚国立大学太平洋手稿局 · Old man, Salembanga, Tongoa，PHOTO 97-062",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/old-man-salembanga-tongoa"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编独立逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照两份独立档案，确认女士宽斜肩缘与下缘抽褶，男士浅圆领短袖衫与胸前隐约纹样。两位新人像姿态独立，打底、原色和完整剪裁为示意。",
+    "promptSummary": "两位新年长模特以新场景演示同岛独立档案中的斜缘抽褶衣与浅圆领短袖衫，标明遮覆用打底及画面拼合。"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "vu-tanna-assembly-fiber-skirts-1970s",
+  "title": "塔纳岛集会照中的彩带植物纤维裙",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "南部塔费阿群岛",
+  "vanuatuPeriod": "战后社会与独立运动",
+  "date": 1976,
+  "yearRange": [
+    1958,
+    1998
+  ],
+  "when": "约 1970 年代中期（按驻地推定）；档案条目给出 1958–1998 年",
+  "indexPlace": "瓦努阿图 · 塔纳岛（档案题名所指的集会地点）",
+  "place": "塔纳岛（档案题名所指的集会地点）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "植物纤维裙",
+    "染色条带",
+    "肩披",
+    "额带",
+    "集会服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "纤维条与印花织物，具体纤维和染料的品种未鉴定",
+  "short": "集会彩照右侧两位女性穿及足边的分层植物纤维裙，上层较浅，下摆横列黄、红、深蓝绿等色带。红白细纹上衣、齐额窄带和一侧肩披与纤维裙叠穿。",
+  "background": "太平洋手稿局保存莱妮特·沃克拍摄的塔纳岛集会彩色幻灯片 PHOTO 118-208。该组另有晾晒、染色和准备纤维的图像。沃克在 1975–1977 年负责南部岛屿，条目以该时段中点供浏览，并保留档案的较宽时间范围。",
+  "caveat": "尚未核实准确的集会年份、性质及照片各人物身份。取右侧两件衣服作比较，模型年龄、步态、具体纤维及染色配方为示意或不明。独立史密森尼影像记录 1973 年当地使用原色或染色纤维裙，但活动与本照片不能认定相同。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · 塔纳岛集会着装，PHOTO 118-208",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/women-in-custom-dress-at-tanna-assembly"
+    ],
+    [
+      "澳大利亚国立大学太平洋手稿局 · 塔纳岛染色准备，PHOTO 118-206",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/preparing-grass-for-dyeing-tanna"
+    ],
+    [
+      "史密森学会人类研究电影档案 · 塔纳岛 1973 年彩裙与本色裙独立影像记录",
+      "https://www.si.edu/object/archives/components/sova-hsfa-1975-01-ref32"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照 PHOTO 118-208 右侧两位女性，浅纤维裙上部和下摆成列的红黄蓝综合色带、头带与肩部印花搭配均可识别；人物年龄与纤维品种未确定。",
+    "promptSummary": "以新人物和室外场景呈现相片右侧两位女性的浅色纤维裙上层、横彩色带、红白印花肩披与分别为红、浅色的额带。"
+  }
+}

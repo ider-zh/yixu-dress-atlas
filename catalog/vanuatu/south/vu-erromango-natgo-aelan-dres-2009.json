@@ -1,0 +1,52 @@
+{
+  "id": "vu-erromango-natgo-aelan-dres-2009",
+  "title": "埃罗芒阿式绿叶纹双翼岛裙",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "南部塔费阿群岛",
+  "vanuatuPeriod": "独立后的瓦努阿图",
+  "date": 2009,
+  "yearRange": [
+    2009,
+    2009
+  ],
+  "when": "2009 年（制作与和解纪念活动）",
+  "indexPlace": "瓦努阿图 · 埃罗芒阿岛中南部（款式归属）；维拉港（策展人记述的制作地）",
+  "place": "埃罗芒阿岛中南部（款式归属）；维拉港（策展人记述的制作地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰",
+    "岛裙",
+    "印花",
+    "纪念活动",
+    "短袖"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰",
+  "material": "黄绿印花布，纤维未详",
+  "short": "宽松裙身从前胸聚褶处垂下，袖口收束后外展，两侧有短于下摆的浮动布片。亮黄绿底与较深绿的叶枝花卉形成反差。",
+  "background": "乔瑟琳·纳特戈为 2009 年埃罗芒阿岛和解纪念活动制作同色系衣装。此件为英属哥伦比亚大学人类学博物馆策展人卡罗尔·梅尔所制，现藏该馆，编号 3050/1。",
+  "caveat": "馆藏页把制作地列作埃罗芒阿，参与活动的策展人则明确记述在维拉港缝制。本条依款式及活动关联归于南部岛群，具体制作地保留两种著录。",
+  "sources": [
+    [
+      "英属哥伦比亚大学人类学博物馆 · 3050/1",
+      "https://collection-online.moa.ubc.ca/search/item?TB_iframe=true&categorygroup=14396&dir=asc&height=580&modal=true&person%5B1%5D=1933&row=104&sort=culture&startletter=D&width=580"
+    ],
+    [
+      "卡罗尔·梅尔 · 《瓦努阿图的一条绿裙》，图 1 及制衣经过",
+      "https://www.sidestone.com/openaccess/9789088902710.pdf#page=133"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "南部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。逐项对照 3050/1 馆照，亮黄绿色织物深绿大叶、短袖结饰、交叠 V 领、胸下抽褶及两胯垂翼均相符。印花的局部排列和上脚鞋履为示意。",
+    "promptSummary": "依藏品图用新人像呈现黄绿叶纹、胸褶、喇叭袖口与两片裙侧翼。"
+  }
+}

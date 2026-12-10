@@ -1,0 +1,51 @@
+{
+  "id": "vu-loh-ear-pendant-1906",
+  "title": "洛岛照片中的细长竹耳坠与浅色珠串",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "北部群岛与彭特科斯特",
+  "vanuatuPeriod": "英法共管与地方社会",
+  "date": 1906,
+  "yearRange": [
+    1906,
+    1906
+  ],
+  "when": "1906 年（约翰·瓦特·贝蒂照片）",
+  "indexPlace": "瓦努阿图 · 瓦努阿图，托雷斯群岛洛岛（Loh，人物地点归属）",
+  "place": "瓦努阿图，托雷斯群岛洛岛（Loh，人物地点归属）",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "耳坠",
+    "竹饰",
+    "项串",
+    "托雷斯群岛"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "耳坠为带细绘纹样的竹材（文献辨识）；颈部浅色串饰材料未定",
+  "short": "照片中，一根接近笔杆粗细的细长直坠从人物右耳垂至胸上方，颈根另有一匝浅色小颗粒串饰。",
+  "background": "约翰·瓦特·贝蒂的 1906 年洛岛肖像被收入 Francis Christian Bryard 关于瓦努阿图造型艺术的图文研究。研究指出长坠为绘有细纹的竹材，并参照了费利克斯·施派泽的记录。本文保留洛岛的具体地点，和研究同时举例的班克斯群岛竹坠区分。",
+  "caveat": "照片未给出量尺，佩挂结构、配色与颈串材料未定。竹坠上的细绘在照片中难辨，复原仅演示其尺度与垂向，未补绘确切纹样。现代素色上衣为演示底衣。",
+  "sources": [
+    [
+      "约翰·瓦特·贝蒂 1906 年照片 · Bryard 研究所载图 3",
+      "https://www.academia.edu/figures/12371404/figure-3-picture-bamboo-pendants-banks-islands-picture-ear"
+    ],
+    [
+      "Francis Christian Bryard · The traditional art forms of Vanuatu，图 3 及竹耳坠描述",
+      "https://www.academia.edu/45639923/The_traditional_art_forms_of_Vanuatu"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "南部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照贝蒂肖像的右耳细直垂杆与浅色小粒颈串，长度比例及佩戴侧吻合。原片无从细辨竹纹与颜色，素色上衣为现代演示底衣。",
+    "promptSummary": "依原照片独立展示右耳直线长竹坠与紧颈浅色细串。颜色、长度和穿系微观结构按可见比例推定。"
+  }
+}

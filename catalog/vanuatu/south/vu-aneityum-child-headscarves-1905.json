@@ -1,0 +1,52 @@
+{
+  "id": "vu-aneityum-child-headscarves-1905",
+  "title": "阿内蒂乌姆岛儿童合影里的窄头巾与宽身童裙",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "南部塔费阿群岛",
+  "vanuatuPeriod": "传教、贸易与劳工迁移",
+  "date": 1905,
+  "yearRange": [
+    1904,
+    1906
+  ],
+  "when": "约 1905 年（档案断代）",
+  "indexPlace": "瓦努阿图 · 阿内蒂乌姆岛（档案所记拍摄岛屿）",
+  "place": "阿内蒂乌姆岛（档案所记拍摄岛屿）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "童装",
+    "头巾",
+    "教会档案",
+    "旧照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白合影所见深浅布料，纤维未详",
+  "short": "合影前排偏左与中间可见幼童以窄布包围发际，头巾与长袖宽身衣形成不同深浅。衣褶多在身前自然聚拢。",
+  "background": "太平洋手稿局和新西兰长老会研究中心藏有约 1905 年阿内蒂乌姆基督徒儿童合影。目录将相片中的服装描述为当时欧洲式衣着，并注明女孩头戴布巾。",
+  "caveat": "档案描写的是合影。系扣、面料、原色及衣摆细节不可由小幅黑白照片确定，示意图的裙长和头巾收结只是近似。实际拍摄村落与人物姓名不详。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · Aneityumese children，PHOTO 82-41",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/aneityumese-children?sf_culture=en"
+    ],
+    [
+      "新西兰长老会研究中心 · 1900–1909 年照片登记 A-S3-9.13-41",
+      "https://www.presbyterian.org.nz/sites/default/files/archives/missions/photodatabases/1900to1909nhimages.htm"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照 PHOTO 82-041 前排靠左及近中部两名儿童的头巾轮廓，织物包覆头顶及两侧可识别；两模特及姿势独立，系扎、披垂长度、裙长和具体色彩为示意。",
+    "promptSummary": "以两个独立的全衣儿童模特展示照片前排两处窄头巾和宽松长袖布裙，颜色、发巾收结与裙底均为示意。"
+  }
+}

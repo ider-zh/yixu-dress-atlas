@@ -1,0 +1,52 @@
+{
+  "id": "vu-epi-lamenu-mission-dresses-1904",
+  "title": "埃皮岛拉梅努传教站合影中的两种宽身衣裙",
+  "country": "瓦努阿图",
+  "region": "大洋洲",
+  "vanuatuRegion": "中部群岛与埃法特",
+  "vanuatuPeriod": "传教、贸易与劳工迁移",
+  "date": 1904,
+  "yearRange": [
+    1903,
+    1905
+  ],
+  "when": "约 1904 年（档案断代）",
+  "indexPlace": "瓦努阿图 · 埃皮岛拉梅努（Lamenu）传教站居所门廊（拍摄地点）",
+  "place": "埃皮岛拉梅努（Lamenu）传教站居所门廊（拍摄地点）",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "宽身连衣裙",
+    "胸片",
+    "襟领",
+    "传教站",
+    "日常服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白照片所见深、浅与点纹织料，具体纤维不详",
+  "short": "档案合照前排左侧的深色裙以浅色双道线围出近方形领缘，中间的浅色裙自深底细点纹胸片抽褶向下，袖口也用相近点纹布。",
+  "background": "澳大利亚国立大学太平洋手稿局保存一张五名在拉梅努传教站居所工作者的门廊合照，编号 PHOTO 83-80。取其中前排左与前排中两件服装，可观察同一地点的两种布料与领胸做法。",
+  "caveat": "原片在膝上裁边。衣长、纤维、原色、穿着者年龄以及是否为日常或专为合影穿着均未确证。复原延伸的下摆仅用于展示造型。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · House girls at Lamenu，PHOTO 83-80",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/house-girls-at-lamenu"
+    ],
+    [
+      "澳大利亚国立大学太平洋手稿局 · 同相册的埃皮岛拉梅努湾",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/lamenu-bay-epi"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照拉梅努照片前排左、中央人物，深裙保有浅双线方领与袖缘；浅裙保有点纹胸片、浅裙抽褶和点纹袖口。延伸的全长下摆和原色均为示意。",
+    "promptSummary": "以新模特与不同站坐姿呈现门廊照片前排左、中两件衣裙，保留双浅线方领、点纹胸片与袖口、胸片下抽褶。"
+  }
+}
