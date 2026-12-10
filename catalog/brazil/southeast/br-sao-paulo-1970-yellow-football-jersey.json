@@ -1,0 +1,51 @@
+{
+  "id": "br-sao-paulo-1970-yellow-football-jersey",
+  "title": "圣保罗馆藏的 1970 年巴西队黄衣与绿领",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "东南部与里约－圣保罗地区",
+  "brazilPeriod": "军政府时期",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年（运动上衣年代）",
+  "indexPlace": "巴西 · 今巴西圣保罗（巴西国家队服饰的馆藏展示地；世界杯穿用赛地在墨西哥）",
+  "place": "今巴西圣保罗（巴西国家队服饰的馆藏展示地；世界杯穿用赛地在墨西哥）",
+  "group": [
+    "男性",
+    "成人",
+    "运动服"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆体育实物与展陈照"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆体育实物与展陈照",
+  "material": "黄色运动上衣、绿色圆领和袖缘",
+  "short": "短袖黄色上衣的圆领和袖口以深绿色收边，胸前左侧缀小盾徽。黄色躯干为整片，正面领口没有开襟。",
+  "background": "巴西足球博物馆把黄上衣放在国家队服装演变的脉络中展示。圣保罗展览照片可核对 1970 年巴西队上衣的前片、绿领、袖缘和徽形。这件衣服的历史穿用发生于墨西哥世界杯，记录以巴西队及圣保罗馆藏为索引。",
+  "caveat": "本条只依据已见展陈照片复原上衣正面，纤维和背面细节未从这一视角确认。短裤为低调展示搭配，模特没有复刻球员面貌。",
+  "sources": [
+    [
+      "巴西足球博物馆 · 展览目录中展示的 1970 年贝利 10 号球衣",
+      "https://museudofutebol.org.br/en/exhibitions/"
+    ],
+    [
+      "Mike Peel · 2017 年圣保罗足球博物馆馆藏球衣照片，CC BY-SA 4.0",
+      "https://commons.wikimedia.org/wiki/File:Museu_do_Futebol,_Camisa_sele%C3%A7%C3%A3o_brasileira_Pel%C3%A9_(1970).jpg"
+    ]
+  ],
+  "reference": "images/br-sao-paulo-1970-yellow-football-jersey-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_northeast",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。黄色短袖上衣、深绿圆领和滚边、胸前小盾徽与档案实物正面对应；短裤是中性搭配，模特姿势与展品不同。",
+    "promptSummary": "以独立真人模特展示厚黄色运动布、绿圆领与袖端、小型盾徽等前片特征。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "馆藏展陈照：Mike Peel（www.mikepeel.net），Wikimedia Commons，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；等比缩放、转换至 WebP 后沿用 CC BY-SA 4.0。"
+}

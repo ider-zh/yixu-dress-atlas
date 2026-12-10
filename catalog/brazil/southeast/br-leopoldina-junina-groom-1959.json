@@ -1,0 +1,44 @@
+{
+  "id": "br-leopoldina-junina-groom-1959",
+  "title": "米纳斯六月节模拟婚礼的草帽与斜纹领带",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "东南部与里约－圣保罗地区",
+  "brazilPeriod": "瓦加斯时代与战后共和国",
+  "date": 1959,
+  "yearRange": [
+    1958,
+    1959
+  ],
+  "when": "1958–1959 年（图注范围）",
+  "indexPlace": "巴西 · 米纳斯吉拉斯州莱奥波尔迪纳 Dona Lenita Junqueira 孤儿院（图注）",
+  "place": "米纳斯吉拉斯州莱奥波尔迪纳 Dona Lenita Junqueira 孤儿院（图注）",
+  "group": [
+    "男性",
+    "青年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "市政文化档案收录的活动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "市政文化档案收录的活动照片",
+  "material": "宽檐帽、衬衫、斜纹领带、吊带与深长裤（影像）",
+  "short": "上幅照片前景右侧演出者戴宽檐软帽，穿浅衬衫配深浅相间的斜纹领带与细吊带，深直裤略露浅袜，鞋较浅。",
+  "background": "伊塔帕吉皮市的《Arraial do Lageado》文化登记材料以图 144 保留莱奥波尔迪纳六月节（Festa Junina）的模拟乡村婚礼（casamento na roça）照片。把领带、工作感的吊带和宽帽并置是一身演出服的组合，本条所选为扮演新郎的人物。",
+  "caveat": "档案给出拍摄地点和 1958–1959 年范围；演出者身份与精确年龄未载。青年模特是穿着示意。图像单色，帽料、袜色、鞋面细节与背面结构为推定。",
+  "sources": [
+    [
+      "伊塔帕吉皮市《Arraial do Lageado》，图 144（第 96 页）",
+      "https://www.itapagipe.mg.gov.br/uploads/pagina/arquivos/ARRAIA-DO-LAGEADO.pdf#page=96"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。前景右表演者照片的软宽帽、浅衬衫、斜条领带、吊带、直筒深裤和浅鞋可与示意对读。新模特独立站姿，鞋面及精确色相从图无法定。",
+    "promptSummary": "用独立站姿呈现前景新郎的宽帽、浅衬衫、斜纹领带、细吊带和深裤。"
+  }
+}

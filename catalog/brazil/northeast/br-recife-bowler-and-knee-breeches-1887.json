@@ -1,0 +1,48 @@
+{
+  "id": "br-recife-bowler-and-knee-breeches-1887",
+  "title": "累西腓影楼中的男童圆顶毡帽与及膝裤",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "东北部与大西洋沿岸",
+  "brazilPeriod": "独立与巴西帝国",
+  "date": 1887,
+  "yearRange": [
+    1887,
+    1887
+  ],
+  "when": "约 1887 年（家族目录所列日期）",
+  "indexPlace": "巴西 · 今巴西伯南布哥州累西腓（照相馆印记和家族目录）",
+  "place": "今巴西伯南布哥州累西腓（照相馆印记和家族目录）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史名片式肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史名片式肖像",
+  "material": "深色帽、较长短领外套、软领结、及膝裤、浅袜与深鞋（影像）",
+  "short": "低圆顶小边帽下，男童系松量较大的领结，穿深色单排扣外套、及膝裤和浅长袜，胸上另有一条细链。",
+  "background": "《Sob o Signo da Infância》第 3 图重印若阿金·纳布科基金会收藏的肖像。相卡印有 Alberto Henschel & Cº 和 Pernambuco，家族目录将 FR-04986 索引在 1887 年累西腓。服装展示 19 世纪后期一个家庭的儿童影楼正装。",
+  "caveat": "约 1887 年按 FR-04986 家族目录编目，论文图注另给影楼时间段。照片的照相馆署名未认定为个人按快门。黑白画面不能确定纤维、深浅以外的颜色或细链用途。",
+  "sources": [
+    [
+      "伯南布哥联邦大学期刊《Revista Anthropológicas》，第 3 图（论文页 112，PDF 第 16 页）",
+      "https://periodicos.ufpe.br/revistas/revistaanthropologicas/article/download/23687/19343#page=16"
+    ],
+    [
+      "家族目录，若阿金·纳布科基金会藏相 FR-04986 的年代与摄影地",
+      "https://www.parentesco.com.br/index.php?acao=pesquisar&fil=NP&mpg=08.00.00&ord=0&pg=90"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。低圆顶窄檐帽、领结和一条细链、深色单排扣外套、膝裤与浅长袜关系均保留；新站姿不依靠原照的台面。",
+    "promptSummary": "面貌和姿势均另行设计，保留男童的低顶圆帽、软领结、带细链外套、及膝裤和浅袜。"
+  }
+}

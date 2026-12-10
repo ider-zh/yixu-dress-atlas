@@ -1405,7 +1405,7 @@ const chronologySources = {
   "巴西": [
     ["巴西众议院 · 历史与档案", "https://www.camara.leg.br/historia-e-arquivo/"],
     ["瓦加斯基金会 · 巴西历史图谱", "https://atlas.fgv.br/"],
-    ["巴西地理与统计研究所 · 巴西大区", "https://www.ibge.gov.br/geociencias/cartas-e-mapas/mapas-regionais/10860-divisao-regional-do-brasil.html"],
+    ["巴西地理与统计研究所 · 巴西大区", "https://www.ibge.gov.br/apps/quadrogeografico/pdf/qg_2024_010_GrandReg.pdf#page=2"],
   ],
   "安哥拉": [
     ["联合国教科文组织 · 姆班扎刚果历史中心", "https://whc.unesco.org/en/list/1511/"],

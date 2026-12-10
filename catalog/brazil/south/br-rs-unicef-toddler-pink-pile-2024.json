@@ -1,0 +1,43 @@
+{
+  "id": "br-rs-unicef-toddler-pink-pile-2024",
+  "title": "南里奥格兰德幼童的粉色绒外套",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "南部与南方高原",
+  "brazilPeriod": "民主转型与当代巴西",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年（9 月人道主义通报图像）",
+  "indexPlace": "巴西 · 南里奥格兰德州（通报覆盖地区，单张照片未标城市）",
+  "place": "南里奥格兰德州（通报覆盖地区，单张照片未标城市）",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "机构纪实摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "机构纪实摄影",
+  "material": "粉色长绒外套（照片）",
+  "short": "通报封面右侧幼童穿暖粉色长绒外套，长袖在腕部收拢，领口翻起形成较宽的护颈，遮住大部分前襟。",
+  "background": "联合国儿童基金会南里奥格兰德州洪灾情况通报第 4 号以摄影师 Cássio Aranovich 的图像作封面。记录的一件绒外套体现这一个生活场景中的幼童保暖穿法，具体城镇和衣物今后的使用没有从通报反推。",
+  "caveat": "原照只清楚显示上身和外套下缘。前襟固定方法、内搭、裤袜、衣料纤维和幼童的精确年龄不明；图示以虚构模特和素色下装示意。",
+  "sources": [
+    [
+      "联合国儿童基金会，Brazil Humanitarian Situation Report No. 4，封面",
+      "https://www.unicef.org/media/164101/file/Brazil-Humanitarian-SitRep-No.4-%28Rio-Grande-do-Sul-Floods%29-30-September-2024.pdf.pdf#page=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。右边幼童的大翻领, 暖粉毛绒和长袖叠合关系对应。新构图只保留独立坐姿的虚构幼童；素深裤袜列为推定。",
+    "promptSummary": "独立虚构婴幼儿模特演示粉绒长袖、蓬松宽领及简洁的粉色前襟。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "br-rio-juliao-red-mantle-1779",
+  "title": "里约画作中的红披风与宽浅裙",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "东南部与里约－圣保罗地区",
+  "brazilPeriod": "殖民时期的巴西",
+  "date": 1779,
+  "yearRange": [
+    1779,
+    1779
+  ],
+  "when": "1779 年（藏画题年）",
+  "indexPlace": "巴西 · 里约热内卢（画面原题所指地区，画作现藏累西腓）",
+  "place": "里约热内卢（画面原题所指地区，画作现藏累西腓）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史布面油画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史布面油画",
+  "material": "红色镶浅边披风、高头饰和浅色宽裙（图像）",
+  "short": "画面第一行左起第二身标为里约女士，浅长裙下摆展开，外披长红披风沿门襟以暖黄色线条显出边缘，头顶见浅色高饰和小块红色装点。",
+  "background": "这幅归于卡洛斯·朱利昂的油画将里约、巴伊亚与安哥拉的不同人物并列。本条只用第一行标为里约女士的人物，观察一身正式装束的外披、裙形与头饰。相关国家图书馆出版物可供追查朱利昂的系列图册，馆藏与图像存档分别列出。",
+  "caveat": "原画人物较小，颈胸红色细节、头饰内部支撑、织物纤维、披风闭合与背面均难分辨。穿着图只复原披风红色及浅色裙轮廓等可读关系，不作为所有里约妇女着装的代表。",
+  "sources": [
+    [
+      "Ricardo Brennand 研究所藏《Notícias do Gentilismo》，Commons 原图与人物编号",
+      "https://commons.wikimedia.org/wiki/File:Roupas_e_costumes_do_Brasil_e_Angola,_s%C3%A9culo_XVIII.png"
+    ],
+    [
+      "圣保罗大学，Valéria Piccoli Gabriel da Silva 专题研究，第 56 页图 61（题年、媒材与归属）",
+      "https://teses.usp.br/teses/disponiveis/16/16133/tde-08062010-142248/"
+    ]
+  ],
+  "reference": "images/br-rio-juliao-red-mantle-1779-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原画浅色展开长裙与红披风的层叠、暖色门襟线和浅色红点头饰对应。新图与参照服装比例相近；高饰支撑及紧身衣细部按文案保留不确定。",
+    "promptSummary": "新模特展示红披风的窄暖黄边、宽浅裙和浅色高头饰，弱化画中无法辨明的裁缝细节。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "《Notícias do Gentilismo》（1779，归于卡洛斯·朱利昂），Instituto Ricardo Brennand 藏。Commons 文件页标注 CC0。截取第一行第 2 人物并等比放大。"
+}
