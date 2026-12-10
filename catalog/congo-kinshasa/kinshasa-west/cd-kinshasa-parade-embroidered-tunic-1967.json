@@ -1,0 +1,49 @@
+{
+  "id": "cd-kinshasa-parade-embroidered-tunic-1967",
+  "title": "金沙萨 1967 年检阅场合的花纹小帽与浅金色绣衣",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "金沙萨与西部内陆",
+  "congoKinshasaPeriod": "蒙博托统治时期",
+  "date": 1967,
+  "yearRange": [
+    1967,
+    1967
+  ],
+  "when": "1967 年（史密森学会彩色幻灯片档案）",
+  "indexPlace": "刚果民主共和国 · 金沙萨，档案题名所指共和国志愿队检阅场合",
+  "place": "金沙萨，档案题名所指共和国志愿队检阅场合",
+  "group": [
+    "男性",
+    "成人",
+    "仪礼"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案彩色幻灯片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案彩色幻灯片",
+  "material": "浅金色织物与刺绣，纤维不详；档案说明帽饰使用豹皮。",
+  "short": "浅金色宽身上衣有暗格纹，浅线卷纹围一圈低圆领，并从布面中央竖落。袖边有相近的浅线装饰。浅底深斑小帽的短圆冠立在较宽的翻卷帽边上。",
+  "background": "摄影师 Eliot Elisofon 在 1967 年记录蒙博托观看金沙萨的一场检阅。馆方资料指出，他在公开场合使用的豹皮帽借用了军帽形制。此图也保留了搭配帽饰的织纹与衣上刺绣布局。",
+  "caveat": "原坐像确认帽纹、前襟与袖口，衣长、背面及绣线精确针法未完整可见。绣衣色值随幻灯片转译有所变动。试穿采用独立站姿，省去原图的眼镜、手杖、腕饰与环境，纹样疏密和材质按可见特征示意。 复原帽面斑条较原照稀疏规整，原照清楚可见的襟侧卷纹用两侧近对称的简化方式呈现。",
+  "sources": [
+    [
+      "史密森学会 Eliot Elisofon 摄影档案 EEPA EECL 2383，1967 年金沙萨检阅场合",
+      "https://africa.si.edu/archives/object/sova-eepa-1973-001-ref15942"
+    ],
+    [
+      "史密森学会馆藏检索，同一档号和帽饰背景",
+      "https://www.si.edu/object/archives/components/sova-eepa-1973-001-ref15942"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_east",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "由独立真人站姿展示彩照中浅金衣的圆领、中央和袖口卷线绣，以及浅底深斑短圆帽。"
+  }
+}

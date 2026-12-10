@@ -1,0 +1,44 @@
+{
+  "id": "cd-lubumbashi-pupil-jacket-1955",
+  "title": "卢本巴希美术学校学生的深色翻领外衣",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "加丹加与上洛马米",
+  "congoKinshasaPeriod": "比属刚果时期",
+  "date": 1955,
+  "yearRange": [
+    1955,
+    1955
+  ],
+  "when": "1955 年 7 月 6 日《Essor du Congo》刊载",
+  "indexPlace": "刚果民主共和国 · 上加丹加省卢本巴希（殖民时期称伊丽莎白维尔），场景地点",
+  "place": "上加丹加省卢本巴希（殖民时期称伊丽莎白维尔），场景地点。",
+  "group": [
+    "男性",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史报刊照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史报刊照片",
+  "material": "深色外衣与浅色里领，纤维未详",
+  "short": "合影右侧在领取纪念品的穿着者穿深色外衣，袖口可见两个浅闪点；颈后露出窄浅领，胸襟因侧对镜头未充分显示。",
+  "background": "《Essor du Congo》1955 年 7 月 6 日照片原说明记载，画面为当地美术学校学生接收纪念品。外衣可与首都校友合影比较正式场合的着装。",
+  "caveat": "照片只提供右侧面的结构和深浅关系。领带、外衣扣合、下装、纤维和学生年龄未能确定。复原选用不同面孔展示衣领和上身，颜色作示意。",
+  "sources": [
+    [
+      "《Essor du Congo》1955 年 7 月 6 日 · 美术学校学生领取纪念品，维基共享资源数字化",
+      "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Wauthion_presents_to_Congolese_pupils_the_remembrance_offered_by_King_Baudoin.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_kongo",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "右侧学生的深外衣、浅里领及紧凑袖口构成独立摄影的新模特穿着。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "cd-goma-newborn-wrap",
+  "title": "戈马新生儿的浅色外裹布与印花内层",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "基伍与东部高地",
+  "congoKinshasaPeriod": "1997 年以来的刚果民主共和国",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年 11 月 14 日报道所刊照片",
+  "indexPlace": "刚果民主共和国 · 北基伍省戈马北侧卡尼亚鲁钦亚（Kanyaruchinya）安置点，档案照片拍摄地点",
+  "place": "北基伍省戈马北侧卡尼亚鲁钦亚（Kanyaruchinya）安置点，档案照片拍摄地点。",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "浅色布与多色印花织物，纤维和织法未详",
+  "short": "合影中由成人托抱的新生儿裹着浅色外布，缝隙里可见蓝、黄、红相间的印花内布；近照可辨浅层边缘和深色轮廓的大花纹。",
+  "background": "联合国儿童基金会刚果民主共和国办公室的报道给出照片场景与穿者年龄。婴儿当时约两周大，衣着由家庭合影和同一报道中婴儿近照互相参照。",
+  "caveat": "摄影只见抱持时外布和下方印花层的部分结构，无法判断其余层数、固定方式、色纹完整布局与纤维。复原采用匿名婴儿和概略裹法，仅展示这两层。",
+  "sources": [
+    [
+      "联合国儿童基金会刚果民主共和国办公室 · 2022 年戈马报道，Arlette Bashizi 摄，UN0728589、UN0728590",
+      "https://www.unicef.org/drcongo/en/stories/we-fled-while-we-were-being-shot"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_east",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立真人模特展现新生儿浅色外裹布及露出的蓝黄红印花内层，裁去未见的系结。"
+  }
+}

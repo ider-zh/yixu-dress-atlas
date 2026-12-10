@@ -1,0 +1,48 @@
+{
+  "id": "cd-mongala-mongo-hair-rolls",
+  "title": "蒙加拉蒙戈女子的分立隆起发束与细绳额饰",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "赤道森林与中刚果河流域",
+  "congoKinshasaPeriod": "比属刚果时期",
+  "date": 1958,
+  "yearRange": [
+    1958,
+    1958
+  ],
+  "when": "1958 年（档案图版刊年，拍摄时间未详）",
+  "indexPlace": "刚果民主共和国 · 今蒙加拉一带（历史赤道省图说标为 Équateur, Mongala）",
+  "place": "今蒙加拉一带（历史赤道省图说标为 Équateur, Mongala）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "出版图版所收档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "出版图版所收档案照片",
+  "material": "照片所见发束、浅色细绳与小环；具体材质不详",
+  "short": "发顶分成数个隆起的深色圆束，中间较高，左右较低；前额发根处以浅色细绳横束，一侧另有一小环垂落。",
+  "background": "比属刚果旅游指南第四版的图版左栏中段收录蒙加拉蒙戈女子肖像，以照片本身记录发束轮廓和额饰。本版由皇家中非博物馆图书馆记录为 1958 年。",
+  "caveat": "图版刊年用于索引，原底片的拍摄年份及蒙加拉具体城镇未标。黑白图中的原色与环材不详，复原以中性配色呈现，其中小环移至模特可见侧；衣领属展示处理。",
+  "sources": [
+    [
+      "《比属刚果与卢安达-乌隆迪旅游指南》第四版图版，数字版第 63 页，中列左图",
+      "https://www.memoiresducongo.be/wp-content/uploads/2016/08/Guide-du-voyageur-partie-1-et-2-version-04.pdf#page=63"
+    ],
+    [
+      "皇家中非博物馆图书馆 · 第四版出版记录（1958）",
+      "https://library.africamuseum.be/cgi-bin/koha/opac-MARCdetail.pl?biblionumber=295651"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "让不同模特展示分立圆形高发束、浅额绳及侧边单一垂环，省去其他未明确配饰。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cd-uguha-cross-hairboard",
+  "title": "乌古哈版画中的交叉式平板发饰",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "坦噶尼喀湖西岸",
+  "congoKinshasaPeriod": "区域贸易与地方政权变迁",
+  "date": 1878,
+  "yearRange": [
+    1876,
+    1878
+  ],
+  "when": "约 1876–1878 年，考察行程与初版刊年",
+  "indexPlace": "刚果民主共和国 · 今坦噶尼喀湖西岸，斯坦利版画所标乌古哈（Uguha）；采绘地点未详",
+  "place": "今坦噶尼喀湖西岸，斯坦利版画所标乌古哈（Uguha）；采绘地点未详。",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "旅行记木刻图版"
+  ],
+  "evidence": true,
+  "evidenceType": "旅行记木刻图版",
+  "material": "原件未存；版画配文提到木板和木、铁发针",
+  "short": "第 40 页右侧版画的头部后方有两条交叉的窄板，板面带点线，头顶另突出两支短针。头发向脑后集束，交叉件贴在束发外。",
+  "background": "斯坦利的坦噶尼喀湖考察记载刊有题为乌古哈头饰的版画。配文提到使用交叉平板或骨架形铁冠固定头发，原记述以旅行者观察角度写成。复原以右图具穿戴关系的交叉外件为依据。",
+  "caveat": "晚出的数字版图版保留观察者画法，原佩戴人、固定方法、板材与色相未确认。复原换用独立头肩视角，板面点纹和发针端部从略，衣物是现代展示用。",
+  "sources": [
+    [
+      "Henry M. Stanley，《Through the Dark Continent》卷二第 40 页，图 24 乌古哈头饰，Project Gutenberg 数字版",
+      "https://www.gutenberg.org/files/76825/76825-h/76825-h.htm#i040"
+    ]
+  ],
+  "reference": "images/cd-uguha-cross-hairboard-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_east",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "以匿名模特显示后束发上贴近头部的交叉平板、顶部两支短发针和基本佩戴方向。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Henry M. Stanley，《Through the Dark Continent》卷二，第 40 页图版。Project Gutenberg 公有领域数字版。此为图 24 单幅，缩小并转换为 WebP。"
+}

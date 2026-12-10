@@ -1,0 +1,44 @@
+{
+  "id": "cd-leopoldville-striped-pagne",
+  "title": "利奥波德维尔舞会中的横条裹裙与浅衫",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "金沙萨与西部内陆",
+  "congoKinshasaPeriod": "比属刚果时期",
+  "date": 1925,
+  "yearRange": [
+    1920,
+    1930
+  ],
+  "when": "约 1920–1930 年（INHA 图录断代）",
+  "indexPlace": "刚果民主共和国 · 今金沙萨，利奥波德维尔，档案标注摄影地",
+  "place": "今金沙萨，利奥波德维尔，档案标注摄影地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案摄影明信片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案摄影明信片",
+  "material": "织物，纤维未详",
+  "short": "画面右半部、站在数名浅色连衣裙妇女之前的穿者，穿浅色宽袖短衫，腰际以下另裹一幅深底横条织物，裙长接近踝部；头发由浅色包巾遮住。",
+  "background": "法国国家艺术史研究所（INHA）的 Sape 项目整理了这组殖民期服饰影像。此明信片拍到同场女性穿浅色系腰连衣裙或条纹裹布，展示一场都市舞蹈活动中并存的着装做法。",
+  "caveat": "明信片为单色印刷，原衣确切色值、纤维、裹裙里层、背面与鞋履不能确认；复原保留深浅与横条方向，避免推定确切图案色。 明信片的包巾疑有细纹，复原以素巾示意；赤足同属展示处理。",
+  "sources": [
+    [
+      "法国国家艺术史研究所 Sape · Congo_660，Ern. Thill 明信片",
+      "https://corpus-invisu.inha.fr/s/sape/item/64118"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_kasai",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立成年模特展示明信片右侧女子的浅衫、横条深底裹裙及低束头巾。"
+  }
+}

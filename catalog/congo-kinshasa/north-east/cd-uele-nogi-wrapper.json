@@ -1,0 +1,44 @@
+{
+  "id": "cd-uele-nogi-wrapper",
+  "title": "韦莱河流域芒贝图首领的 nogi 树皮布围衣",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "东北与伊图里",
+  "congoKinshasaPeriod": "比属刚果时期",
+  "date": 1925,
+  "yearRange": [
+    1901,
+    1950
+  ],
+  "when": "20 世纪上半叶（馆藏断代）",
+  "indexPlace": "刚果民主共和国 · 今刚果民主共和国东北部韦莱河流域（馆藏地理归属）",
+  "place": "今刚果民主共和国东北部韦莱河流域（馆藏地理归属）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰实物",
+  "material": "榕属树皮布与染料；馆方描述同类制作使用拉菲草纤维缝合",
+  "short": "大幅树皮布以黑色中央片、窄幅日芒圈点纹和两侧浅色素面组成。围衣绕腿折裹，以带束腰，较新的树皮布折缘能挺在腰带上方。",
+  "background": "大都会艺术博物馆藏品 2012.334 记录了芒贝图宫廷服饰对布料状态和纹样的重视。馆方描述 nogi 穿在两腿之间并围裹，形成宽松的裤形，原布约 190 × 200 厘米。",
+  "caveat": "采用素灰上衣与窄深色展示腰带。馆藏黑色中央片在试穿时随布料围折垂落，其确切位置、两腿间折叠路线和原用腰带均未记录。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Chief’s nogi (wrapper)，馆藏 2012.334",
+      "https://www.metmuseum.org/art/collection/search/321210"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "用独立成年模特展示树皮布中央深片、两侧日芒圈点窄条和腰间硬挺折缘；素色上衣仅用于展示。"
+  }
+}

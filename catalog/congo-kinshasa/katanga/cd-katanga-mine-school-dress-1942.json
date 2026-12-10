@@ -1,0 +1,47 @@
+{
+  "id": "cd-katanga-mine-school-dress-1942",
+  "title": "加丹加矿区学校儿童的浅色短袖衣",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "加丹加与上洛马米",
+  "congoKinshasaPeriod": "比属刚果时期",
+  "date": 1942,
+  "yearRange": [
+    1942,
+    1942
+  ],
+  "when": "1942 年图片刊载；拍摄日期未详",
+  "indexPlace": "刚果民主共和国 · 加丹加，矿区经营的学校；宗卷未记录具体校址",
+  "place": "加丹加，矿区经营的学校；宗卷未记录具体校址。",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史出版物照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史出版物照片",
+  "material": "浅色织物，纤维未详",
+  "short": "以队列左前方可见穿者为例，浅色衣有短袖、衣身下段落至膝附近，后影呈直顺式轮廓。",
+  "background": "1942 年在纽约出版的《Belgian Congo at War》将其作为加丹加矿区学校的照片。只列入图版展示的日常服装实例，不推定全校制服。",
+  "caveat": "照片背影清晰度有限，前部领口、合襟、面料纤维和儿童性别未能确认。图中用不同儿童的正面及中性领口示范浅色短袖衣。",
+  "sources": [
+    [
+      "《Belgian Congo at War》（1942）· 加丹加矿区学校历史照片",
+      "https://commons.wikimedia.org/wiki/File:School_children_in_Katanga,_Belgian_Congo.jpg"
+    ],
+    [
+      "HyperWar · 1942 年《Belgian Congo at War》电子全文",
+      "https://www.ibiblio.org/hyperwar/UN/Belgium/Congo/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_kongo",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "根据队列左前方儿童的浅色短袖与近膝衣长，以新模特呈现。"
+  }
+}

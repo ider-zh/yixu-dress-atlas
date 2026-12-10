@@ -1,0 +1,48 @@
+{
+  "id": "cd-uele-fan-coiffure",
+  "title": "韦莱芒贝图女子的斜展扇形发式",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "东北与伊图里",
+  "congoKinshasaPeriod": "比属刚果时期",
+  "date": 1912,
+  "yearRange": [
+    1911,
+    1913
+  ],
+  "when": "1911–1913 年（胡特罗考察期）",
+  "indexPlace": "刚果民主共和国 · 今刚果民主共和国东北部韦莱河地区（档案馆记录的拍摄区域）",
+  "place": "今刚果民主共和国东北部韦莱河地区（档案馆记录的拍摄区域）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "头发与编束材料；具体纤维未详",
+  "short": "靠近头皮的细密平行束线向后上方收拢，顶部形成深色斜展扇面，后侧有一根短束延垂并向上回卷。",
+  "background": "阿尔芒·胡特罗在 1911–1913 年考察期间拍摄的档案照被皇家中非博物馆归入韦莱地区芒贝图肖像。其馆藏说明指出，此类影像曾被殖民观察者用来尝试按外观分类，而该依据不能成立。",
+  "caveat": "黑白档案照只支持发束走向和外轮廓，无法确定内部是否有支架、发束色相与绑扎顺序。图用自然头型的另一位模特及中性织物上衣展示发式。",
+  "sources": [
+    [
+      "皇家中非博物馆 · Armand Hutereau 考察档案 AP.0.0.15803",
+      "https://www.africamuseum.be/fr/discover/focus_collections/display_object?objectid=31603"
+    ],
+    [
+      "皇家中非博物馆 · 胡特罗 1911–1913 年考察资料",
+      "https://www.afrikamuseum.be/en/discover/focus_collections/display_group?groupid=361"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立真人三分之四侧向示意发式，保留斜展的深色扇面、平行细束及后侧短尾。"
+  }
+}

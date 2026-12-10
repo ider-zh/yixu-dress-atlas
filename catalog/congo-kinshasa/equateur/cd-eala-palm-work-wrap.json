@@ -1,0 +1,44 @@
+{
+  "id": "cd-eala-palm-work-wrap",
+  "title": "姆班达卡埃阿拉棕榈采收者的浅色束腰工作布",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "赤道森林与中刚果河流域",
+  "congoKinshasaPeriod": "比属刚果时期",
+  "date": 1956,
+  "yearRange": [
+    1956,
+    1956
+  ],
+  "when": "1956 年（档案序列索引，拍摄日未明）",
+  "indexPlace": "刚果民主共和国 · 今赤道省姆班达卡（旧称 Coquilhatville）埃阿拉植物园（摄影地点）",
+  "place": "今赤道省姆班达卡（旧称 Coquilhatville）埃阿拉植物园（摄影地点）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆档案照片",
+  "material": "浅色素面织物，纤维不详",
+  "short": "工人腰间缠一幅浅色布，腹侧折结厚实，较宽布端向前下方垂落，保留腿部活动空间。",
+  "background": "皇家中非博物馆藏 HP.1956.15.5918 由 A. Heyman 拍摄，原题注说明画面人物在埃阿拉植物园采收一串棕榈果，正在准备使用竹梯。",
+  "caveat": "以馆藏入藏编号中的 1956 年作排序线索，本图拍摄日不详。原照为侧面，腰结里层和布端长度局部遮挡；复原用无工具的独立站姿，深色内搭短裤和素色上衣仅作展示。",
+  "sources": [
+    [
+      "皇家中非博物馆 · A. Heyman 摄 HP.1956.15.5918，《Équateur》电子版第 103 页",
+      "https://www.africamuseum.be/sites/default/files/media/docs/research/publications/rmca/online/monographies-provinces/equateur-pdf.pdf#page=103"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "以中性上衣为展示层，另用独立模特呈现腰布的浅色、横折、侧偏厚结和下垂片。"
+  }
+}

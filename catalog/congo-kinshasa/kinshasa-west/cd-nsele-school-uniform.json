@@ -1,0 +1,45 @@
+{
+  "id": "cd-nsele-school-uniform",
+  "title": "金沙萨恩塞莱少女的蓝白校服",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "金沙萨与西部内陆",
+  "congoKinshasaPeriod": "1997 年以来的刚果民主共和国",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年 4 月（联合国儿童基金会报道刊期）",
+  "indexPlace": "刚果民主共和国 · 金沙萨·恩塞莱市镇，报道所指社区",
+  "place": "金沙萨·恩塞莱市镇，报道所指社区",
+  "group": [
+    "女性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "白蓝拼接织物，纤维未详",
+  "short": "照片穿者穿白色短袖衫，前领围以蓝色大片圆弧拼片，领中有短直开口；袖口是同色蓝边，下身可见蓝色宽腰边和成排竖褶。",
+  "background": "联合国儿童基金会刚果（金）办公室的报道记录了一位 14 岁当地女生重返校园时穿的校服。头图可见领片细节，正文末图可见短袖与蓝色下装腰际。",
+  "caveat": "两张照片为同一人的不同角度，裙长、下摆、鞋履、纤维和学校统一规格未明。复原以独立匿名模特重绘可见上半身，不沿用原照面部、手势或地点布景。",
+  "sources": [
+    [
+      "联合国儿童基金会刚果（金）· 2022 年 4 月 13 日报道，Wenga 摄",
+      "https://www.unicef.org/drcongo/recits/albertine-repris-chemin-ecole"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_kasai",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "用独立真人示范白衫的大圆弧蓝前片、短领口、蓝袖边和蓝腰竖褶。"
+  }
+}

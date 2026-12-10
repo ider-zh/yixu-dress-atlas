@@ -1,0 +1,44 @@
+{
+  "id": "cd-leopoldville-alumni-jacket",
+  "title": "利奥波德维尔校友合影中的深外衣与浅色长裤",
+  "country": "刚果民主共和国",
+  "region": "非洲",
+  "congoKinshasaRegion": "金沙萨与西部内陆",
+  "congoKinshasaPeriod": "比属刚果时期",
+  "date": 1940,
+  "yearRange": [
+    1940,
+    1940
+  ],
+  "when": "1940 年 1 月 30 日（INHA 档案日期）",
+  "indexPlace": "刚果民主共和国 · 今金沙萨，利奥波德维尔东区，Scheut 传教会学校合影",
+  "place": "今金沙萨，利奥波德维尔东区，Scheut 传教会学校合影",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案摄影明信片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案摄影明信片",
+  "material": "织物，纤维及鞋面材料未详",
+  "short": "选取前排左起第二位坐者。他在浅色长裤和浅色衬衣外穿深色翻领外衣，裤管较直，足穿浅色低帮鞋。同排其他人也有浅衣浅裤、长袍及深外衣等多种组合。",
+  "background": "明信片正面的历史法文题注称着装者为学校的昔日学生；档案编目使用传教会语境解释他们的欧式服装。同场合影保留了不同穿者各自的着装。",
+  "caveat": "黑白影像只能确定深浅关系。襟口内的领带形态、扣数、裤缝与鞋的细节无法判定，复原用素色样式补足，取消原照交腿姿态。",
+  "sources": [
+    [
+      "法国国家艺术史研究所 Sape · Congo_20，Scheut 传教会明信片",
+      "https://corpus-invisu.inha.fr/s/sape/item/8321"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cd_kasai",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "以合影前排左起第二人的深浅叠搭为准，独立真人改用不交叉的坐姿。"
+  }
+}
