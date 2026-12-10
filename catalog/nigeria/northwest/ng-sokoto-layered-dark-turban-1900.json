@@ -1,0 +1,50 @@
+{
+  "id": "ng-sokoto-layered-dark-turban-1900",
+  "title": "索科托富拉尼男子的深色绕头巾与浅色覆衣",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "索科托与西北",
+  "nigeriaPeriod": "索科托哈里发国与殖民扩张",
+  "date": 1900,
+  "yearRange": [
+    1900,
+    1900
+  ],
+  "when": "1900 年（馆藏数字图记录；原拍摄日不详）",
+  "indexPlace": "尼日利亚 · 索科托（Sokoto），图题所指；确切取景地点未记",
+  "place": "索科托（Sokoto），图题所指；确切取景地点未记",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "深色绕头织物和大幅浅色织物，成分未详",
+  "short": "近景男子戴深色斜向层叠头巾，一端垂到胸前。浅色衣物由肩向膝大片覆垂，近侧上臂露出。",
+  "background": "纽约公共图书馆数字藏品题为《Fulahs of Sokoto》，出自 A. F. Mockler-Ferryman 的《British West Africa: Its Rise and Progress》面向第209页的图版。本条只看近景、头朝左的成年男子，不取右后人物遮住口鼻的覆布。",
+  "caveat": "原图为黑白坐姿侧照。色彩与纤维、布尾在头巾中的固定方式、浅衣背面和确切剪裁均未知；复原只采用可见的深浅关系和覆垂轮廓。",
+  "sources": [
+    [
+      "纽约公共图书馆《Fulahs of Sokoto》原图由 Wikimedia Commons 收录，编号 1147870",
+      "https://commons.wikimedia.org/wiki/File:Fulahs_of_Sokoto-1900.jpg"
+    ],
+    [
+      "纽约公共图书馆数字档案的检索镜像及日期记录",
+      "https://nypl.getarchive.net/amp/de/media/fulahs-of-sokoto-0cc8fa"
+    ]
+  ],
+  "reference": "images/ng-sokoto-layered-dark-turban-1900-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。头巾的细窄深色长垂片及宽浅色肩搭与旧照相符；后衣和未见袖侧按图例补足。",
+    "promptSummary": "用另一成人独立站姿展示深色紧绕头巾及垂尾、浅色肩覆和露出的近侧上臂。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "A. F. Mockler-Ferryman《British West Africa: Its Rise and Progress》图版，纽约公共图书馆藏，Wikimedia Commons 公有领域标记 1.0。完整参考图转为 WebP。"
+}

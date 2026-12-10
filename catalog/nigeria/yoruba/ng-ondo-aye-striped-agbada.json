@@ -1,0 +1,45 @@
+{
+  "id": "ng-ondo-aye-striped-agbada",
+  "title": "翁多阿耶统治者旧藏的红灰条纹 agbádá",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "约鲁巴内陆",
+  "nigeriaPeriod": "英国殖民统治与自治",
+  "date": 1950,
+  "yearRange": [
+    1940,
+    1960
+  ],
+  "when": "20 世纪中叶（馆藏断代）",
+  "indexPlace": "尼日利亚 · 翁多州阿耶（Aye），原藏者的统治地；制作地点未确指",
+  "place": "翁多州阿耶（Aye），原藏者的统治地；制作地点未确指",
+  "group": [
+    "男性",
+    "成人",
+    "礼服"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰",
+  "material": "棉、丝、染料",
+  "short": "松身横展的大袖采用横向冷灰与红色条纹，中央竖条衣片上的两块醒目绣区分别呈环状与密实的矩形。",
+  "background": "大都会艺术博物馆藏 2014.751.1。实物曾属于阿耶统治者奥巴阿金索罗朱，后来由其外孙 Duro Olowu 捐赠。馆方将制作传统列为豪萨、努佩及／或约鲁巴，说明这种长袍的区域传播。",
+  "caveat": "翁多为来源与穿用关系，馆藏未定制作者族属或具体地点。记录的年代取自馆方宽泛断代；裤装、鞋履和着衣时的褶垂为示意。",
+  "sources": [
+    [
+      "大都会艺术博物馆，Agbádá (man’s ceremonial robe)，2014.751.1，正背实物照与来源",
+      "https://www.metmuseum.org/art/collection/search/650308"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照馆藏正背实物，宽袖横条与中身纵条的反向组合，以及前身赭色环状与矩形绣区，均在独立真人照上清晰保留。下装和鞋是展示搭配。",
+    "promptSummary": "独立男模示意阔袖、中央纵向和袖部横向红灰细条，以及红棕的环状刺绣和胸前矩形绣片。"
+  }
+}

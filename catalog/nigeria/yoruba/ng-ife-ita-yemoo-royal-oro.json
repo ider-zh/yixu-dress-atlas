@@ -1,0 +1,53 @@
+{
+  "id": "ng-ife-ita-yemoo-royal-oro",
+  "title": "伊塔耶莫宫廷铸像的圆顶帽与层叠胸饰",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "约鲁巴内陆",
+  "nigeriaPeriod": "伊费、贝宁与北部城邦兴起",
+  "date": 1320,
+  "yearRange": [
+    1275,
+    1425
+  ],
+  "when": "13 世纪末至 15 世纪初（展览断代；亦有 14 世纪初的断代）",
+  "indexPlace": "尼日利亚 · 奥孙州伊莱伊费，伊塔耶莫（Ita Yemoo）遗址出土",
+  "place": "奥孙州伊莱伊费，伊塔耶莫（Ita Yemoo）遗址出土",
+  "group": [
+    "男性",
+    "成人",
+    "王室"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古雕塑"
+  ],
+  "evidence": true,
+  "evidenceType": "考古雕塑",
+  "material": "证据为铜合金铸像；被描绘器物的纤维、珠材及颜色未定",
+  "short": "圆顶帽有额前圆饰与顶上尖饰；颈胸饰由多重弧形层次围合，裹布有斜边，两踝也可见分层饰物。",
+  "background": "尼日利亚国家博物馆藏伊塔耶莫人物铸像（79.R.12 与 L.86.58），被解读为伊费统治者奥尼。Suzanne Preston Blier 区分这件铸像与另一处出土、仅存上身的王室像，并将两人的帽式都称为 oro。",
+  "caveat": "铜像可见帽与配饰关系，无法确认它表现的实际材料、颜色、珠饰穿线或服装的穿系法。复原以朴素色调、当代坐姿和独立模特示意，不仿铸像的人物与手持器物。",
+  "sources": [
+    [
+      "Suzanne Preston Blier，《Art in Ancient Ife》，图 16 及第 75 页说明",
+      "https://scholar.harvard.edu/files/blier/files/blier.pdf#page=7"
+    ],
+    [
+      "大英博物馆伊费王国展览，伊塔耶莫奥尼铸像图版及年代",
+      "https://www.world-archaeology.com/features/visiting-the-kingdom-of-ife-at-the-british-museum/"
+    ],
+    [
+      "大英博物馆展览供图转载，《卫报》伊塔耶莫全身像图版",
+      "https://www.theguardian.com/artanddesign/gallery/2010/feb/24/kingdom-of-ife-british-museum"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。实看铸像与独立坐姿照片，复原的额前圆饰、帽顶尖饰、颈胸多重弧饰、斜搭下裹布及踝部层饰均有对应。复原颜色、珠粒与穿系细节按条目作为推定。",
+    "promptSummary": "伊塔耶莫铸像圆顶帽的额前圆饰、短尖顶饰，多层短长相接的弧形胸饰和斜搭裹布；独立男模坐姿。"
+  }
+}

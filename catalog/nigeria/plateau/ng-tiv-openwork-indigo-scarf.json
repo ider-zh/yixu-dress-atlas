@@ -1,0 +1,45 @@
+{
+  "id": "ng-tiv-openwork-indigo-scarf",
+  "title": "贝努埃河谷蒂夫织造的靛染露经棉披巾",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "乔斯高原与贝努埃河谷",
+  "nigeriaPeriod": "索科托哈里发国与殖民扩张",
+  "date": 1887,
+  "yearRange": [
+    1875,
+    1899
+  ],
+  "when": "19 世纪末（馆藏早期断代）",
+  "indexPlace": "尼日利亚 · 今贝努埃州蒂夫聚居区；旧馆藏写作 Munshi province",
+  "place": "今贝努埃州蒂夫聚居区；旧馆藏写作 Munshi province",
+  "group": [
+    "女性",
+    "成人",
+    "穿着示意"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏纺织实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏纺织实物",
+  "material": "棉、靛蓝防染；局部聚纬并留出成片露经",
+  "short": "披巾由成行细密露经与间隔织实的横向窄条交替形成，靛深蓝与防染留下的本白沿布面分布。",
+  "background": "维多利亚与阿尔伯特博物馆编号 T.230-1923，登记尺寸约100×250厘米。Nicola Stylianou 博士论文图5.9记录了馆藏实物半幅展开状态，图文同时说明经纬和防染纹结构。旧式地名为历史目录用语。",
+  "caveat": "原藏品采用当时的 scarf（披围织物）归类，但单件原穿者、性别与展开全长的搭配未见证据。成人女模将织物披上肩，只为呈现露经在穿身时的透空关系。",
+  "sources": [
+    [
+      "Nicola Stylianou，伦敦艺术大学博士论文图5.9，第178页（PDF第179页），V&A T.230-1923",
+      "https://ualresearchonline.arts.ac.uk/id/eprint/6141/1/Stylianou%2C_Nicola_CCW_final_thesis.pdf#page=179"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。靛蓝条、稀疏抽空经线和浅纱区相符；肩披方式为穿着示意。",
+    "promptSummary": "独立成人模特搭披复原棉织物，横向密纬细条间为可见底衣的露经空间，保留靛蓝和本白条纹。"
+  }
+}

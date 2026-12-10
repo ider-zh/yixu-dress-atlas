@@ -1,0 +1,45 @@
+{
+  "id": "ng-borno-kanuri-horseman-applique",
+  "title": "博尔诺卡努里骑手礼仪袍的纵列几何贴花",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "博尔诺与乍得湖",
+  "nigeriaPeriod": "独立、第一共和国与内战",
+  "date": 1968,
+  "yearRange": [
+    1968,
+    1968
+  ],
+  "when": "1968 年（购藏索引；制作年月未载）",
+  "indexPlace": "尼日利亚 · 博尔诺（馆方原文 Bornu Province，来源地区）",
+  "place": "博尔诺（馆方原文 Bornu Province，来源地区）",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪骑手"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏实物与黑白登记照"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物与黑白登记照",
+  "material": "白色棉底、多种棉布与毛织物贴花",
+  "short": "长袍有半袖、宽领口与侧开衩。黑白登记照可见白底正面宽纵列的深色几何贴花、两侧细长深边和肩部几何饰片。",
+  "background": "芝加哥菲尔德博物馆藏品卡 221522 将其登记为卡努里骑手游行礼袍，1968年4月30日购自 David H. Spain。馆方文字记载两面均用贴花工艺装饰，但本条只重建登记图中可辨的正面关系。",
+  "caveat": "1968 年只表示馆藏购入；制作时间、原有各花色、口缘实际系扣和骑装配件无可靠依据。复原以白底、深灰贴花保留条带与三角组合的对比，内搭、鞋履仅为展示。",
+  "sources": [
+    [
+      "芝加哥菲尔德博物馆民族学档案 221522，第1页物件说明及第2页登记照",
+      "https://fm-digital-assets.fieldmuseum.org/374/163/221522CC.pdf#page=2"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。中央三格几何饰区、深边线与阔浅底结构可辨，裤鞋属展示搭配。",
+    "promptSummary": "虚构成年男性展示半袖白底长袍、肩部与胸前深贴花的纵列结构，采用黑白证据的明度关系。"
+  }
+}

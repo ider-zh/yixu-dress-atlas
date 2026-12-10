@@ -1,0 +1,48 @@
+{
+  "id": "ng-benin-city-studio-lace-1950",
+  "title": "贝宁城影楼旧照里的蕾丝衫与深色头巾",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "贝宁城与埃多腹地",
+  "nigeriaPeriod": "英国殖民统治与自治",
+  "date": 1950,
+  "yearRange": [
+    1950,
+    1950
+  ],
+  "when": "约 1950 年（阿隆格手工着色照片）",
+  "indexPlace": "尼日利亚 · 今尼日利亚贝宁城（理想照相馆拍摄地）",
+  "place": "今尼日利亚贝宁城（理想照相馆拍摄地）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "手工着色历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "手工着色历史照片",
+  "material": "浅色镂空蕾丝衫、深色束头布与细纹围裙布",
+  "short": "宽折深头巾上方立起一个斜角，浅色长袖衫有镂空花纹。深围裙布上密排细密浅纹，领口上方可见短串珠。",
+  "background": "史密森尼的阿隆格展记录，接受这次拍摄的斯特拉·格比尼吉当时 16 岁。多年后她回忆，姐妹借来母亲的成套装束，包括蕾丝衫、围裙布、头巾和首饰。这张单人照片让这些衣物和家庭衣橱的跨代使用有了实物图像记录。",
+  "caveat": "原照为手工着色，色调按照片表现解读。站姿、后部围法和局部裙纹密度为穿着示意，完整首饰套组未依据这一张照片推定。",
+  "sources": [
+    [
+      "史密森尼国家非洲艺术博物馆 · 阿隆格展，藏品 EEPA 2009-007-1787",
+      "https://africa.si.edu/exhibitions/chief-so-alonge-photographer-royal-court-benin-nigeria"
+    ],
+    [
+      "Luminous-Lint 图像目录 · 同一张手工着色肖像",
+      "https://luminous-lint.com/phoenix/images/single/5735218665833572687546/std/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照手工着色照与独立站姿穿搭，深色折叠头巾的斜起角、浅色镂空花纹长袖、短珠串、深腰裹密排浅纹及浅布搭叠均能对应；全身长度与围扎方式作为示意。",
+    "promptSummary": "用独立站姿的虚构青少年表现深头巾角折、浅蕾丝衣、细点深围布与短珠串。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ng-sokoto-toddler-heather-grey-2026",
+  "title": "索科托幼儿的灰混色背心与同色短裤",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "索科托与西北",
+  "nigeriaPeriod": "第四共和国",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年（照片署年）",
+  "indexPlace": "尼日利亚 · 索科托北区阿萨达初级卫生中心（Assada PHC），图文记载地点",
+  "place": "索科托北区阿萨达初级卫生中心（Assada PHC），图文记载地点",
+  "group": [
+    "男性",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "灰色混色针织面料、暖黄色领袖口细包边；纤维未注明",
+  "short": "与母亲合照中央的约13个月大男童穿灰混色无袖背心和同色短裤，领口及袖窿为暖黄细包边，胸前有浅黄色数字。",
+  "background": "联合国儿童基金会尼日利亚站于2026年5月发表关于索科托当地卫生中心的报道，其中家庭合照所记录的是已经会行走的幼儿。条目记录照片中央男童的当代日常成衣。",
+  "caveat": "仅依据文中家庭合照，可核对的范围到小腿。报道提到的出生包裹是另一个时间点；针织纤维成分、品牌和现场鞋袜未确定。复原以虚构幼儿示意。",
+  "sources": [
+    [
+      "UNICEF Nigeria，《The Twins Who Came With the Harmattan》，Bello Bala 摄，正文中家庭合照",
+      "https://www.unicef.org/nigeria/stories/twins-who-came-harmattan"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。灰混纺观感、黄色收边、胸号和短裤轮廓相符；站姿和袜子属于推定。",
+    "promptSummary": "虚构幼儿独立站姿，展示暖黄包边的灰混色背心、浅黄数字 123 和同色短裤。"
+  }
+}

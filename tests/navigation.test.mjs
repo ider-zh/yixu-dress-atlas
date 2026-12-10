@@ -3651,3 +3651,41 @@ test("Angola has verified dress from the coast, northern enclaves, and eastern a
   }
   assert(records.every(item => item.imageReview?.status === "verified"));
 });
+
+test("Nigeria retains its eight-period timeline when no catalogue entries are present", () => {
+  const atlas = load("?view=time&country=尼日利亚",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "尼日利亚"))');
+  assert.equal(atlas.node("#heading").textContent, "尼日利亚服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#nigeria-region-filter").hidden, true);
+});
+
+test("Nigeria deep links combine its geographic filter and historical period with legacy records", () => {
+  const query = new URLSearchParams({ view: "time", country: "尼日利亚",
+    nigeriaRegion: "贝宁城与埃多腹地", period: "区域王国与跨域贸易" });
+  const atlas = load("?" + query + "#ng-edo-iyoba-beaded-crown");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#nigeria-region").value, "贝宁城与埃多腹地");
+  assert(atlas.evaluate('getItems().some(item => item.id === "pre-africa-4")'));
+  assert(atlas.evaluate('getItems().every(item => item.nigeriaRegion === "贝宁城与埃多腹地")'));
+  atlas.evaluate('setCountry("安哥拉")');
+  assert.equal(atlas.node("#nigeria-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("nigeriaRegion"), false);
+});
+
+test("Nigeria adds reviewed dress across regions and ages while retaining both original entries", () => {
+  const atlas = load("?view=time&country=尼日利亚");
+  const all = atlas.evaluate("getItems()");
+  const added = all.filter(item => item.id.startsWith("ng-"));
+  for (const zone of ["索科托与西北", "博尔诺与乍得湖", "乔斯高原与贝努埃河谷",
+    "约鲁巴内陆", "拉各斯与西南沿海", "尼日尔河三角洲沿海", "伊博东南腹地", "卡拉巴尔与克罗斯河"]) {
+    assert(added.some(item => item.nigeriaRegion === zone), zone);
+  }
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(added.some(item => item.group.includes(group)), group);
+  }
+  assert(added.every(item => item.imageReview?.status === "verified"));
+  assert(all.some(item => item.id === "hist-ovonramwen-calabar-wrap" && item.nigeriaRegion === "卡拉巴尔与克罗斯河"));
+});

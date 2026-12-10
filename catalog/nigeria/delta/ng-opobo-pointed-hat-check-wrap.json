@@ -1,0 +1,49 @@
+{
+  "id": "ng-opobo-pointed-hat-check-wrap",
+  "title": "奥波博王肖像中的尖帽与大格围布",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "尼日尔河三角洲沿海",
+  "nigeriaPeriod": "索科托哈里发国与殖民扩张",
+  "date": 1880,
+  "yearRange": [
+    1870,
+    1891
+  ],
+  "when": "约 1870–1891 年（服饰肖像编年）",
+  "indexPlace": "尼日利亚 · 今尼日利亚奥波博与尼日尔河三角洲（人物与相关服饰语境；本幅翻印未标拍摄点）",
+  "place": "今尼日利亚奥波博与尼日尔河三角洲（人物与相关服饰语境；本幅翻印未标拍摄点）",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史肖像翻印"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像翻印",
+  "material": "宽檐尖帽、格纹和条边围裹织物",
+  "short": "高而窄的尖冠接在近水平外张帽檐上，脸旁有两条长坠线。斜盖肩胸的布与下部大格长围布叠搭，围布重叠边有深浅宽条。",
+  "background": "贾贾于 1870 年在尼日尔河三角洲建立奥波博政权。博物馆对这一时期的奥波博肖像指出，商贸头领的洋装和宗教场景的讲究围布都可主动表达身份。图录依公开翻印逐项记下帽、肩布与围布的结构，相关博物馆藏照补充语境。",
+  "caveat": "翻印未列底片编号或精确日期。黑白图可确认深浅和格纹布局，无法确认确切色彩、纤维和帽檐材质。展览中所述祭仪织物名称与编号未强行套用在这幅翻印。",
+  "sources": [
+    [
+      "《Africa Defense Forum》· 贾贾历史肖像翻印，刊物第 66 页",
+      "https://adf-magazine.com/ADF_V9N2_Eng.pdf#page=66"
+    ],
+    [
+      "里特贝格博物馆 · 奥波博肖像的服饰比较，展品 54–55",
+      "https://rietberg.ch/files/ausstellungen/2022/The_Future_is_Blinking/MuseumRietberg_TheFutureIsBlinking_Handout_EN.pdf#page=13"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。复看史料正脸近裁及独立模特全身图，狭高尖冠、横伸帽缘、脸旁双垂线和大格斜披、下裹布深浅宽边均对应。方向、材质和素内衣按条目保留推定。",
+    "promptSummary": "用与人物无关的模特与站姿表现宽薄帽檐、高尖帽和斜肩大格围布，颜色仅按深浅。"
+  }
+}
