@@ -3801,3 +3801,43 @@ test("Australia has independently reviewed additions across its regions and age 
   assert.equal(new Set(all.map(item => item.australiaPeriod)).size, 8);
   assert(added.every(item => item.australiaPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Pakistan shows its eight historical periods even without catalogue records", () => {
+  const atlas = load("?view=time&country=巴基斯坦",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "巴基斯坦"))');
+  assert.equal(atlas.node("#heading").textContent, "巴基斯坦服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#pakistan-region-filter").hidden, true);
+});
+
+test("Pakistan combines a period and a region on the original Harappa record", () => {
+  const query = new URLSearchParams({ view: "time", country: "巴基斯坦",
+    pakistanRegion: "旁遮普与印度河东部平原", period: "早期聚落与印度河文明" });
+  const atlas = load("?" + query + "#bce-asia-3");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#pakistan-region").value, "旁遮普与印度河东部平原");
+  assert.equal(atlas.node("#period-jump").value, "早期聚落与印度河文明");
+  assert.deepEqual(Array.from(atlas.evaluate("getItems().map(item => item.id)")), ["bce-asia-3"]);
+  atlas.evaluate('setCountry("澳大利亚")');
+  assert.equal(atlas.node("#pakistan-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("pakistanRegion"), false);
+});
+
+test("Pakistan retains both archaeological records and indexes reviewed examples by age and region", () => {
+  const atlas = load("?view=time&country=巴基斯坦");
+  const all = atlas.evaluate("getItems()");
+  for (const id of ["bce-asia-2", "bce-asia-3"]) {
+    assert(all.some(item => item.id === id && item.pakistanRegion && item.pakistanPeriod), id);
+  }
+  const added = all.filter(item => item.id.startsWith("pk-"));
+  for (const zone of ["信德与印度河下游", "旁遮普与印度河东部平原", "俾路支斯坦与西南海岸",
+    "开伯尔－普什图省与西北山麓", "吉尔吉特－巴尔蒂斯坦", "巴控阿扎德查谟和克什米尔", "伊斯兰堡首都区"]) {
+    assert(added.some(item => item.pakistanRegion === zone), zone);
+  }
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(added.some(item => item.group.includes(group)), group);
+  }
+  assert(added.every(item => item.pakistanPeriod && item.imageReview?.status === "verified"));
+});

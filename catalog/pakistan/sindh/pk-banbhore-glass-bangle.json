@@ -1,0 +1,50 @@
+{
+  "id": "pk-banbhore-glass-bangle",
+  "title": "班布尔出土的细圈玻璃腕饰",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "信德与印度河下游",
+  "pakistanPeriod": "早期伊斯兰政权与诸苏丹国",
+  "date": 1000,
+  "yearRange": [
+    712,
+    1300
+  ],
+  "when": "约 8–13 世纪（遗址层期）",
+  "indexPlace": "巴基斯坦 · 信德省塔塔县班布尔（Banbhore）",
+  "place": "信德省塔塔县班布尔（Banbhore）",
+  "group": [
+    "未详"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古器物",
+    "手镯",
+    "玻璃",
+    "港口遗址"
+  ],
+  "evidence": true,
+  "evidenceType": "考古器物",
+  "material": "玻璃",
+  "short": "发掘报告图版左下方刊载一枚完整的窄圈及相邻弧形残件。穿着图展示单枚窄圈落在手腕的位置。",
+  "background": "历史港口班布尔位于加罗溪，靠近印度河旧河道的出口。F. A. Khan 的报告第 47–48 页把所刊多数玻璃器归入伊斯兰时期活动层，信德考古部门把遗址博物馆的该类玻璃器定在 8–13 世纪。",
+  "caveat": "图版未列单件编号、精确层位、颜色或使用者。使用深灰示意窄圈造型，年龄、性别、尺寸和配套织物无法从单件腕饰确认。年代是遗址层期。",
+  "sources": [
+    [
+      "巴基斯坦考古与博物馆部门 · F. A. Khan 发掘报告第 47–48 页",
+      "https://s3.amazonaws.com/data.lariarchive.com/1817.pdf#page=47"
+    ],
+    [
+      "信德文物总局 · 班布尔考古博物馆",
+      "https://antiquities.sindhculture.gov.pk/tour/archaeological-museum-bhanbhore-thatto/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部工作包独立复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。发掘图版左下为单枚细薄闭合圆圈，近旁另有弧状残件。真人新构图佩戴一枚窄圆腕圈；背景衣料、色调、佩戴者和比例均按项说明属于示意。",
+    "promptSummary": "按图版左下细闭环呈现单镯，成年虚构模特与素衣仅示意位置。"
+  }
+}

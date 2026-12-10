@@ -1,0 +1,48 @@
+{
+  "id": "pk-sindh-woman-chola-muslin-1861",
+  "title": "信德女子的白细棉纱头披与 chola",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "信德与印度河下游",
+  "pakistanPeriod": "英国殖民扩张与统治",
+  "date": 1861,
+  "yearRange": [
+    1861,
+    1862
+  ],
+  "when": "1861–1862 年（档案拍摄断代，1872 年刊印）",
+  "indexPlace": "巴基斯坦 · 今巴基斯坦信德省（馆藏照片关联地点，城市未详）",
+  "place": "今巴基斯坦信德省（馆藏照片关联地点，城市未详）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "白色细棉纱披布、chola 上衣与宽裤（后两者纤维未鉴定）",
+  "short": "图版 319 中，女子将白色细棉纱布覆在头顶和双肩，浅色布边斜过胸前，余幅沿两侧垂下。浅色的直身 chola 在腰臀一带可见，深色宽裤到踝部收束。",
+  "background": "1872 年的出版说明提供了服装名 chola，并记录白色 muslin 头披及收踝宽裤。英国图书馆保留了当年的图注与殖民时期分类。此条取其衣物信息，并以站立全身照对照部件叠穿。",
+  "caveat": "白色和细棉纱仅指原图说明明确写出的头披。单色照片能核对上衣和宽裤的相对深浅，不能确认原色与纤维。示意改用坐姿。",
+  "sources": [
+    [
+      "英国图书馆 · Photo 972, 6(319)，Sindee woman",
+      "https://searcharchives.bl.uk/catalog/041-003297972"
+    ],
+    [
+      "《印度人民》第六卷（1872）· 图版 319，数字扫描第 193 页",
+      "https://www.rarebooksocietyofindia.org/book_archive/196174216674_10152151435241675.pdf#page=193"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对图版319，淡头披覆顶、沿肩斜过胸并分垂两边，浅色直身衫与深色宽裤的反差和踝部收口入图。新图采用坐姿，裤纹作示意。",
+    "promptSummary": "以独立成年女模特和坐姿呈现头披覆冠斜过胸前、浅色直身上衣与深色收脚宽裤，采用单色摄影。"
+  }
+}

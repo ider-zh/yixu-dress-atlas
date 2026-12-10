@@ -1,0 +1,48 @@
+{
+  "id": "pk-multan-badrbai-printed-drape-1940",
+  "title": "穆尔坦歌手节目剪报里的深底花纹披布",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "旁遮普与印度河东部平原",
+  "pakistanPeriod": "英国殖民扩张与统治",
+  "date": 1940,
+  "yearRange": [
+    1939,
+    1941
+  ],
+  "when": "约 1940 年（剪报上传者断代）",
+  "indexPlace": "巴基斯坦 · 穆尔坦、拉合尔，今巴基斯坦旁遮普省（人物和广播电台关联地，拍摄点未载）",
+  "place": "穆尔坦、拉合尔，今巴基斯坦旁遮普省（人物和广播电台关联地，拍摄点未载）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "节目剪报半色调照片"
+  ],
+  "evidence": true,
+  "evidenceType": "节目剪报半色调照片",
+  "material": "深底浅图案披布与相近花纹的衣身，披布有明亮素色边（纤维未载）",
+  "short": "节目剪报照片中的穿衣者额前露发，深底图纹披布从头顶沿面侧向下，在胸前形成一条连续浅色斜边。衣身上可见浅色细碎图纹，坐姿使布料的下缘和内外层相互叠盖。",
+  "background": "剪报题注将她写为穆尔坦的巴德尔拜（Badrbai of Multan），并预告她由拉合尔广播。1939 年《The Indian Listener》还多次列出她的旁遮普歌、穆尔坦卡菲和其他广播节目。这里按人物的穆尔坦关联和广播地点索引。",
+  "caveat": "剪报的约略年代取自上传者，原发刊期和实际拍摄地点未确认。黑白网点只能核对相对明暗、花纹密度和披搭方式。示意刻意保留灰度，并停在大腿上方以免猜定整件衣物的裁型。",
+  "sources": [
+    [
+      "Rashid Ashraf 数字化剪报 · Badrbai of Multan，约 1940 年",
+      "https://www.flickr.com/photos/rashid_ashraf/50179836422"
+    ],
+    [
+      "《The Indian Listener》拉合尔节目表 · 1939 年 6 月 2 日广播节目",
+      "https://www.worldradiohistory.com/INTERNATIONAL/Indian-Listener/30s/The-Indian-Listener-1939-22-05-1939.pdf#page=17"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "pk_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。剪报深底碎花布、沿脸和胸前斜下的浅色宽边与示意相符；图中独立模特改立姿，黑白关系和可核对的上身保持，裁型、花纹针法及纤维未定。",
+    "promptSummary": "中景站姿的独立成年模特，深底碎花从头顶披落，胸前保留醒目的素色浅边，颜色只示相对明暗。"
+  }
+}

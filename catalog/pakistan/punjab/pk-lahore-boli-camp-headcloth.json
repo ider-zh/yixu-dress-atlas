@@ -1,0 +1,47 @@
+{
+  "id": "pk-lahore-boli-camp-headcloth",
+  "title": "拉合尔博利营照片里的女式覆头巾",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "旁遮普与印度河东部平原",
+  "pakistanPeriod": "分治、独立与建国初期",
+  "date": 1947,
+  "yearRange": [
+    1947,
+    1947
+  ],
+  "when": "约 1947 年",
+  "indexPlace": "巴基斯坦 · 旁遮普省拉合尔，博利营（Boli Camp）",
+  "place": "旁遮普省拉合尔，博利营（Boli Camp）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "头巾",
+    "分治",
+    "平民"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "布，纤维未详",
+  "short": "照片中央偏左、前景两名男子之间以及围栏边的数名女性，把浅色布巾搭过发顶，让两边垂到脸侧，再披落肩头或胸前。",
+  "background": "F. E. Chaudhry 的照片记录印巴分治时期拉合尔博利营，现存于巴基斯坦公民档案馆。画面可读出轻薄布面、覆头和搭肩的关系。",
+  "caveat": "原照为黑白，人物多被人群和围栏遮挡。穿着图使用中性近似色和普通长袖内层，只复原可见的布巾披挂，无法确定原衣着的颜色、下装或面料。",
+  "sources": [
+    [
+      "巴基斯坦公民档案馆 · F. E. Chaudhry〈Boli Camp, Lahore〉",
+      "https://artsandculture.google.com/asset/1947-partition-boli-camp-lahore-f-e-chaudhry/VwFtAAxdfsMWgQ"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部工作包独立复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照画面中央偏左、两位前排男子之间以及栏边同样覆头的穿衣者。新图清楚保留布巾过发顶、布缘沿脸侧、向肩胸斜搭。人物和角度独立，奶白色及内层配搭属于示意。",
+    "promptSummary": "保留浅色布巾跨顶、沿两颊下垂及肩胸叠搭，另创人物与场景。"
+  }
+}

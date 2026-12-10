@@ -1,0 +1,49 @@
+{
+  "id": "pk-sindh-ajrak-topi-child-2023",
+  "title": "信德文化日男童的 Ajrak 印花披布与 Topi 绣帽",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "信德与印度河下游",
+  "pakistanPeriod": "1971 年后的巴基斯坦",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 12 月 3 日（新闻照片日期）",
+  "indexPlace": "巴基斯坦 · 今巴基斯坦信德省海得拉巴信德博物馆（活动记录地点）",
+  "place": "今巴基斯坦信德省海得拉巴信德博物馆（活动记录地点）",
+  "group": [
+    "男性",
+    "儿童",
+    "节庆"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻照片",
+  "material": "木版印花织物 ajrak、绣帽 topi 与白色长袖上衣（照片未鉴定纤维）",
+  "short": "巴基斯坦联合通讯社照片 APP26 左起第二名男孩，戴红底绣纹小圆帽，配白色长袖上衣。深底披布近颈绕过，从肩斜搭在胸前。布面可见砖红、白色的八角形花团与细几何印纹。",
+  "background": "照片记录海得拉巴信德博物馆的信德 Ajrak 与 Topi 文化日。巴基斯坦非物质文化遗产名录记载，Ajrak 是当地传统木版印花布，既用于日常，也用于待客和节庆；同一活动中的成人和儿童戴帽、披布的搭配各有差别。",
+  "caveat": "新闻图能核对帽与披布的色调、织物纹样和上衣，无法判定这顶帽和这块布的原料、产地或制作方式。示意另用独立儿童模特，裤和鞋为展示搭配。",
+  "sources": [
+    [
+      "巴基斯坦联合通讯社 · 2023 年海得拉巴信德博物馆活动，图 APP26-031223",
+      "https://www.app.com.pk/photos-section/children-enjoying-and-celebration-during-celebration-of-sindhi-ajrak-topi-culture-day-at-sindh-museum/"
+    ],
+    [
+      "巴基斯坦国家非物质文化遗产名录 · Ajrak，第 117 页",
+      "https://heritage.pakistan.gov.pk/SiteImage/Misc/files/ICH%20Pakistan%20Low.pdf#page=117"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对APP26第二个男孩，高绕颈后从胸前斜过，深底八角花团与红白边、红底几何小帽相符。披布尾部长度、鞋与新站姿属示意。",
+    "promptSummary": "以虚构儿童模特表现白色上衣、红底浅缺口绣帽和从颈下斜裹胸前的深底八角几何花纹披布。"
+  }
+}

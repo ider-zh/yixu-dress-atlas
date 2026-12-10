@@ -1,0 +1,53 @@
+{
+  "id": "pk-taisot-lambardar-silk-chapan",
+  "title": "泰索特村长的长袖丝袍 chapan",
+  "country": "巴基斯坦",
+  "region": "亚洲",
+  "pakistanRegion": "吉尔吉特－巴尔蒂斯坦",
+  "pakistanPeriod": "分治、独立与建国初期",
+  "date": 1955,
+  "yearRange": [
+    1955,
+    1956
+  ],
+  "when": "1955–1956 年（彼得·斯诺伊田野照片）",
+  "indexPlace": "巴基斯坦 · 今吉尔吉特－巴尔蒂斯坦吉尔吉特县巴格罗特谷泰索特（Taisot，照片图注；今 Taisote）",
+  "place": "今吉尔吉特－巴尔蒂斯坦吉尔吉特县巴格罗特谷泰索特（Taisot，照片图注；今 Taisote）",
+  "group": [
+    "男性",
+    "成人",
+    "礼服"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野照片"
+  ],
+  "evidence": true,
+  "evidenceType": "田野照片",
+  "material": "丝质长袍、浅色镶缘、圆形卷边帽与宽裤；服色依黑白照推定",
+  "short": "图 11 的村长穿深色及小腿的长袖丝袍。领口浅边在胸前交叠，袍门襟从胸下纵垂，袍脚露出浅宽裤和深色系带鞋。软帽有宽厚的卷沿。",
+  "background": "彼得·斯诺伊称穿衣者为泰索特的 lambardar（承担地方事务的村负责人），并在衣着章节将其长袍认作 chapan。书中记载这类丝袍袖长、用于节庆，当时只有少数男子拥有。",
+  "caveat": "黑白照片只确定相对明暗和轮廓。袍面可见自然的明暗起伏，细纹有无和确切颜色难辨；复原选用低饱和深袍色。丝的判断依据田野作者的服饰说明。",
+  "sources": [
+    [
+      "彼得·斯诺伊《Bagrot》英译本 · 泰索特村长，图 11（电子书第 111 页）",
+      "https://www.kiu.edu.pk/storage/uploads/01M7MSEDZT5TPWWQR7ZQBMB1J2.pdf#page=111"
+    ],
+    [
+      "彼得·斯诺伊《Bagrot》英译本 · Clothing，印刷第 160 页",
+      "https://www.kiu.edu.pk/storage/uploads/01M7MSEDZT5TPWWQR7ZQBMB1J2.pdf#page=160"
+    ],
+    [
+      "吉尔吉特－巴尔蒂斯坦官方统计年鉴 · 吉尔吉特县村镇对照（表 3.1）",
+      "https://pndgb.gbit.gov.pk/storage/keyresource_attachments/CtVwwZhnyYyDas4IqRpE0WvyUGb5Ke-metaR0IgU3RhdGlzdGljYWwgWWVhciBCb29rIDIwMjQucGRm-.pdf#page=77"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "pk_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对《Bagrot》图 11 泰索特的村负责人和同书田野年代及丝袍条文。图中深长袍、胸前交叠浅滚边、浅裤和厚卷沿帽可辨。新站姿、面貌和光线表现独立，鞋开合细节细弱且颜色取示意。",
+    "promptSummary": "新成年模特展示深色有自然丝光的及小腿礼袍、极细浅色领襟、长袖、浅色宽裤和高原常见宽卷沿软帽。"
+  }
+}
