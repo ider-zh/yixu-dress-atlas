@@ -34,5 +34,7 @@
   ],
   "country": "美国",
   "reference": "images/beach-reference.webp",
-  "referenceKind": "证据参考图"
+  "referenceKind": "证据参考图",
+  "usRegion": "美国境内地点未详",
+  "usPeriod": "工业化与人口迁移"
 }
