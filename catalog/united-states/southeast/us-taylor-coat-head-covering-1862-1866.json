@@ -1,0 +1,57 @@
+{
+  "id": "us-taylor-coat-head-covering-1862-1866",
+  "title": "苏茜·金·泰勒肖像里的外套与垂巾",
+  "country": "美国",
+  "region": "美洲",
+  "usRegion": "东南部",
+  "usPeriod": "内战与重建",
+  "date": 1864,
+  "yearRange": [
+    1862,
+    1866
+  ],
+  "when": "约 1862–1866 年拍摄，1902 年刊印（美国国会图书馆著录）",
+  "indexPlace": "美国 · 佐治亚与南卡罗来纳沿岸（人物活动地），拍摄地未详",
+  "place": "佐治亚与南卡罗来纳沿岸（人物活动地），拍摄地未详",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "非裔美国人",
+    "翻领外套",
+    "头巾",
+    "南北战争时期"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白照片所见深色织物与浅色饰边，纤维未详",
+  "short": "肖像中的深色收腰外套有宽翻领和两列扣，里面为高领上衣，头部披巾垂到肩背。",
+  "background": "苏茜·金·泰勒出生于佐治亚州，在南北战争中随南卡罗来纳州的黑人部队服务，为士兵护理并教授读写。肖像后来收入她 1902 年出版的回忆录。国会图书馆把原始拍摄时间著录为 1862 至 1866 年间。",
+  "caveat": "拍摄地与服装来源未详，职务来自人物档案。图中的衣服能说明肖像造型，无法证明她在营地护理时的日常穿着。复原的穿着者年龄、颜色和剪裁细节均为示意。",
+  "sources": [
+    [
+      "美国国会图书馆 · 泰勒肖像（LC-DIG-ppmsca-57593）",
+      "https://www.loc.gov/resource/ppmsca.57593/"
+    ],
+    [
+      "美国国家公园管理局 · Fort Pulaski 非裔美国人专题史第 115 页",
+      "https://www.nps.gov/fopu/learn/historyculture/upload/African-Americans-at-Fort-Pulaski-Special-History-Study.pdf#page=115"
+    ],
+    [
+      "维基共享资源 · 1902 年印行的泰勒肖像",
+      "https://commons.wikimedia.org/wiki/File:Susie_King_Taylor.jpg"
+    ]
+  ],
+  "reference": "images/us-taylor-coat-head-covering-1862-1866-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "西部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照国会图书馆 ppmsca.57593，深色收腰宽翻领外套、双排扣、高内领、滚浅边披巾可对应。新姿态与面容独立，年龄和颜色为示意。",
+    "promptSummary": "用独立人物表现长袖翻领外套、深色长裙及覆头垂巾，保持浅色前缘和单侧尾端的线饰。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "苏茜·金·泰勒回忆录（1902）扉页肖像。维基共享资源标注美国公有领域，网站版等比缩放与 WebP 转码。"
+}

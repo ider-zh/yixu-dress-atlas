@@ -1,0 +1,47 @@
+{
+  "id": "us-spirit-lake-child-moccasins-1894",
+  "title": "灵湖保留地东达科他儿童珠绣软鞋",
+  "country": "美国",
+  "region": "美洲",
+  "usRegion": "大平原",
+  "usPeriod": "工业化与人口迁移",
+  "date": 1894,
+  "yearRange": [
+    1894,
+    1894
+  ],
+  "when": "1894 年",
+  "indexPlace": "美国 · 今北达科他州本森县，灵湖保留地托滕堡",
+  "place": "今北达科他州本森县，灵湖保留地托滕堡",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰",
+    "鞋履",
+    "儿童服饰",
+    "珠绣",
+    "东达科他"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰",
+  "material": "鹿皮和玻璃珠，分行缀珠",
+  "short": "浅色鹿皮软鞋有圆头与窄系带，鞋面各有纵向绿色缀珠带，带内排列浅紫粉色菱形。",
+  "background": "史密森尼美国印第安人国家博物馆将 24/3954 著录为东达科他人的儿童软鞋，材料为鹿皮和玻璃珠，技法为成行缀珠。馆方著录地点为灵湖保留地托滕堡。",
+  "caveat": "鞋主姓名、年龄、性别和其他服装未详。示意仅以一名儿童展示鞋面、皮质和系带关系。",
+  "sources": [
+    [
+      "史密森尼美国印第安人国家博物馆 · 儿童软鞋 24/3954",
+      "https://americanindian.si.edu/collections-search/object/NMAI_259751"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。确认浅皮主体、鞋面粉绿珠纹、前舌与棕系带，童裙为示意。",
+    "promptSummary": "通过坐姿清楚展示圆头鹿皮鞋，绿色窄珠带上有浅紫粉菱纹，并保留朴素的皮质鞋面。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "us-new-orleans-tignon-1829",
+  "title": "新奥尔良肖像中的格纹提尼翁头巾",
+  "country": "美国",
+  "region": "美洲",
+  "usRegion": "墨西哥湾沿岸与南部内陆",
+  "usPeriod": "大陆扩张与内战前社会",
+  "date": 1829,
+  "yearRange": [
+    1829,
+    1829
+  ],
+  "when": "1829 年（绘画题年）",
+  "indexPlace": "美国 · 路易斯安那州新奥尔良（画作归属）",
+  "place": "路易斯安那州新奥尔良（画作归属）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史肖像",
+    "头巾",
+    "提尼翁",
+    "蕾丝",
+    "肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史肖像",
+  "material": "画中绿色与黄色格纹头巾、白色蕾丝和深色布，纤维未鉴定",
+  "short": "头巾以较宽的黄绿色格纹布缠裹并系结，布尾自穿着者左侧垂下，深色长袖上衣外覆白色花纹蕾丝。",
+  "background": "新奥尔良艺术博物馆收藏的 L. A. Collas 画作呈现一位自由有色女性的肖像。提尼翁在当地与肤色和社会身份有关，也为佩戴者留下系结、配色和装饰的选择空间。",
+  "caveat": "条目记录这幅肖像中的穿法。画中人物姓名、具体年龄及纤维材料未确证。",
+  "sources": [
+    [
+      "《64 Parishes》与新奥尔良艺术博物馆 · 头戴提尼翁的自由有色女性肖像",
+      "https://64parishes.org/entry-image/portrait-of-a-free-woman-of-color-wearing-a-tignon"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立审查者",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。与原画对照，黄绿纹头巾的头顶叠绕与侧尾、浅色交叠三角披肩和深色衣身均可辨。人物面貌、配件与站姿为演示。",
+    "promptSummary": "以新人物和姿态呈现黄绿色格纹头巾的结、左侧垂尾、白蕾丝披肩和深色外衣。"
+  }
+}

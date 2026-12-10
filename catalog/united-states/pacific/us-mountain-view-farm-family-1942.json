@@ -1,0 +1,55 @@
+{
+  "id": "us-mountain-view-farm-family-1942",
+  "title": "加州山景城日裔美国人农场照片中的裙装与童装",
+  "country": "美国",
+  "region": "美洲",
+  "usRegion": "太平洋沿岸",
+  "usPeriod": "两次世界大战与经济大萧条",
+  "date": 1942,
+  "yearRange": [
+    1942,
+    1942
+  ],
+  "when": "1942 年 4 月 18 日（照片拍摄）",
+  "indexPlace": "美国 · 今加利福尼亚州山景城",
+  "place": "今加利福尼亚州山景城",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "日常服饰",
+    "童装",
+    "连衣裙",
+    "二战",
+    "日裔美国人"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "照片可辨深浅布料，纤维未详",
+  "short": "照片右侧三人中，较高者穿浅色短袖上装，旁边女孩穿深色裙装，前方幼童穿浅色短裙。人物站在农舍与晾衣绳旁。",
+  "background": "多萝西娅·兰格为美国战时迁移管理局拍摄这张照片。美国国会图书馆将人物著录为一名身份未确认的日裔美国女性和几名儿童，拍摄于第二次世界大战期间强制迁移和拘禁之前。",
+  "caveat": "人物位于黑白原片中景，衣物颜色、纤维、局部结构和较高人物确切年龄不明。复原只表现右侧三人，裙、袜和鞋细节为示意。",
+  "sources": [
+    [
+      "美国国会图书馆 · 兰格山景城照片 ppmsca.73369（公开馆藏）",
+      "https://www.flickr.com/photos/library_of_congress/51691271559/in/album-72157720155131723"
+    ],
+    [
+      "美国国会图书馆 · 照片馆藏永久链接",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.73369"
+    ]
+  ],
+  "reference": "images/us-mountain-view-farm-family-1942-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。放大原片确认右侧三人浅色短袖、浅色童裙与深色裙装的明暗、长度差异。",
+    "promptSummary": "按原片人物深浅和衣裙轮廓呈现成年妇女及大小不同的儿童，用新面孔和新构图，近看布料和衣长。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "多萝西娅·兰格，1942 年 4 月 18 日。美国国会图书馆，ppmsca.73369，馆方标记无已知出版限制；等比缩放与 WebP 转码。"
+}

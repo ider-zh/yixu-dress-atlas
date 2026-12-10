@@ -1,0 +1,57 @@
+{
+  "id": "us-minnesota-ojibwe-bandolier-bag-1870",
+  "title": "明尼苏达奥吉布瓦人的玻璃珠宽带挎包",
+  "country": "美国",
+  "region": "美洲",
+  "usRegion": "中西部与五大湖",
+  "usPeriod": "内战与重建",
+  "date": 1870,
+  "yearRange": [
+    1870,
+    1870
+  ],
+  "when": "约 1870 年（实物断代）",
+  "indexPlace": "美国 · 明尼苏达州（馆藏实物地点）",
+  "place": "明尼苏达州（馆藏实物地点）",
+  "group": [
+    "未限定"
+  ],
+  "era": "近现代",
+  "tags": [
+    "成衣与服饰配件实物",
+    "奥吉布瓦",
+    "五大湖地区",
+    "斜挎包",
+    "玻璃珠"
+  ],
+  "evidence": true,
+  "evidenceType": "成衣与服饰配件实物",
+  "material": "羊毛、棉、玻璃",
+  "short": "宽肩带饰密集几何珠纹。长方包体以红色上部衬托下方的四格珠绣，边缘有珠穗。",
+  "background": "大都会艺术博物馆档案将此件归为奥吉布瓦，著录整件高 99.1 厘米、宽 28.6 厘米。明尼苏达历史学会记录这类宽带挎包通常从一侧肩头斜过胸前，包体落在对侧髋边，并介绍奥吉布瓦社群丰富的珠饰传统。",
+  "caveat": "该包的制作者、原主人和搭配服装未见于馆藏记录。复原用于演示斜挎关系，衣着和佩戴者为示意，精细珠纹以实物图为准。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · 奥吉布瓦 Bandolier Bag（2011.154.149）",
+      "https://www.metmuseum.org/art/collection/search/319186"
+    ],
+    [
+      "明尼苏达历史学会 · Bandolier Bags 的斜挎方式",
+      "https://collections.mnhs.org/MNHistoryMagazine/articles/65/v65i04back.pdf#page=1"
+    ],
+    [
+      "明尼苏达历史学会 · 奥吉布瓦珠饰挎包专著",
+      "https://shop.mnhs.org/products/bag-worth-pony"
+    ]
+  ],
+  "reference": "images/us-minnesota-ojibwe-bandolier-bag-1870-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "西部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照大都会艺术博物馆馆藏 2011.154.149，红色上半包、四色珠绣分格、宽挎带与短珠穗可对应。珠纹微细差异和衣着为示意。",
+    "promptSummary": "将宽珠绣带斜跨至对侧髋旁，展示红色上部、下方四格珠绣、几何纹和底部短穗。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆 2011.154.149。馆方标注为公有领域，网站版等比缩放与 WebP 转码。"
+}

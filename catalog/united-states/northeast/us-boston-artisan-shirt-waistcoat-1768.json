@@ -1,0 +1,58 @@
+{
+  "id": "us-boston-artisan-shirt-waistcoat-1768",
+  "title": "波士顿银匠肖像中的宽袖衬衫与背心",
+  "country": "美国",
+  "region": "美洲",
+  "usRegion": "东北部与大西洋中部",
+  "usPeriod": "殖民扩张与原住民社会",
+  "date": 1768,
+  "yearRange": [
+    1768,
+    1770
+  ],
+  "when": "1768 年（波士顿美术馆断代，另有 1768–1770 年之说）",
+  "indexPlace": "美国 · 英属北美马萨诸塞湾省波士顿（肖像人物活动地）",
+  "place": "英属北美马萨诸塞湾省波士顿（肖像人物活动地）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "同期油画",
+    "匠人服饰",
+    "背心",
+    "衬衫",
+    "殖民地服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "同期油画",
+  "material": "油画所见白色织物与深色织物，具体纤维未详",
+  "short": "画中银匠只穿白衬衫和深青绿色无袖背心，白袖宽松并在腕部收束，衬衫领口松开。",
+  "background": "约翰·辛格尔顿·科普利描绘波士顿银匠保罗·里维尔与其工艺用品。背心保留整齐的上身轮廓，露出的宽袖则让观看者看到当时外衣之下衬衫的袖形。",
+  "caveat": "这是安排过的人物肖像。画面支持上身的层次和轮廓，下装、面料的纤维及衣料原色无法由画面确证。",
+  "sources": [
+    [
+      "波士顿美术馆 · Paul Revere（30.781）",
+      "https://www.mfa.org/collections/publications/paul-revere"
+    ],
+    [
+      "史密森学会国家肖像馆 · 保罗·里维尔肖像研究记录",
+      "https://npg.si.edu/object/npg_30.781_MFAB"
+    ],
+    [
+      "维基共享资源 · 科普利油画原图",
+      "https://commons.wikimedia.org/wiki/File:J_S_Copley_-_Paul_Revere.jpg"
+    ]
+  ],
+  "reference": "images/us-boston-artisan-shirt-waistcoat-1768-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "西部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照波士顿美术馆肖像，白色开领衬衣、大袖量和收腕、青绿无袖背心与史料相符。新人物与站姿独立。下装为示意。",
+    "promptSummary": "虚构匠人，明确展示宽白衬衣袖、腕口收束和深色无袖背心，人物姿势及下缘为演示。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "约翰·辛格尔顿·科普利《保罗·里维尔》，波士顿美术馆藏 30.781。维基共享资源图档标注为公有领域，网站版等比缩放与 WebP 转码。"
+}

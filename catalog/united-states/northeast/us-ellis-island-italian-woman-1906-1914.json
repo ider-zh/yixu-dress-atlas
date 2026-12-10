@@ -1,0 +1,48 @@
+{
+  "id": "us-ellis-island-italian-woman-1906-1914",
+  "title": "埃利斯岛移民肖像中的意大利女子头巾与宽袖衫",
+  "country": "美国",
+  "region": "美洲",
+  "usRegion": "东北部与大西洋中部",
+  "usPeriod": "工业化与人口迁移",
+  "date": 1910,
+  "yearRange": [
+    1906,
+    1914
+  ],
+  "when": "1906–1914 年（纽约公共图书馆著录）",
+  "indexPlace": "美国 · 纽约湾埃利斯岛移民站（拍摄地）",
+  "place": "纽约湾埃利斯岛移民站（拍摄地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "移民服饰",
+    "意大利移民",
+    "头巾",
+    "衬衫"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白照片所见织物，纤维未详",
+  "short": "头巾覆住头顶并在耳侧垂落。浅色上衣有宽松的袖身和较窄的长袖口，腰下为深色长裙。",
+  "background": "奥古斯都·F·舍曼在埃利斯岛留下移民肖像。这张纽约公共图书馆图像的题名确认人物为意大利女性。图像呈现了她在美国移民站拍照时披头巾与穿宽袖上衣的方式。",
+  "caveat": "档案未在条目中标明她的姓名或意大利原籍地区，照片也无法确定原色。造型属于一位移民的肖像记录。",
+  "sources": [
+    [
+      "纽约公共图书馆 · Italian woman immigrant, Ellis Island, New York（801540）",
+      "https://old-digitalcollections.nypl.org/items/510d47e0-cd60-a3d9-e040-e00a18064a99"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "西部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照纽约公共图书馆 801540，耳侧垂巾、褶叠头饰、宽袖收口、浅衫深裙可对应。用新人物及姿态展现，原色和原籍地区未详。",
+    "promptSummary": "在独立模特上展示头巾垂法、浅色上衣的宽袖与窄袖口及深色裙，配色为示意。"
+  }
+}

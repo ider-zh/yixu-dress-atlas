@@ -1,0 +1,48 @@
+{
+  "id": "us-beaumont-millie-randall-apron-1937",
+  "title": "博蒙特访问照中的米莉·兰德尔与围裙",
+  "country": "美国",
+  "region": "美洲",
+  "usRegion": "墨西哥湾沿岸与南部内陆",
+  "usPeriod": "两次世界大战与经济大萧条",
+  "date": 1937,
+  "yearRange": [
+    1936,
+    1938
+  ],
+  "when": "1936–1938 年（访问档案）",
+  "indexPlace": "美国 · 德克萨斯州博蒙特（访问时住地，照片地点沿用档案语境）",
+  "place": "德克萨斯州博蒙特（访问时住地，照片地点沿用档案语境）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "头巾",
+    "围裙",
+    "短袖连衣裙",
+    "日常穿着"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白照片所见浅色与花纹布料，纤维未详",
+  "short": "米莉·兰德尔戴浅色裹头巾，穿短袖花纹连衣裙，前身覆浅色围裙，脚穿低帮鞋。",
+  "background": "访问记录称兰德尔当时约 80 岁，年龄为估计。她生于密西西比州，曾在路易斯安那州遭奴役，获访时住在德克萨斯州博蒙特。",
+  "caveat": "照片记录的是 20 世纪访问时的穿着。明暗和轮廓可见，纤维和配色为复原推定。",
+  "sources": [
+    [
+      "Louisiana History and Cultural Vistas · 德克萨斯州访问记录与同页照片，第 85 页",
+      "https://www.mylhcv.com/wp-content/uploads/2017/06/Slave-Narratives-1936-1938-Texas-June-2017.pdf#page=85"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立审查者",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照博蒙特访谈附照，浅色裹头、花纹短袖裙、腰间系起的浅长围裙及两层下摆关系对应，站姿和构图独立。肩胸围裙结构及配色为复原解释。",
+    "promptSummary": "从访问照片提取浅色头巾、围裙、短袖裙和低帮鞋，用不同人物与姿态表现。"
+  }
+}
