@@ -1,0 +1,49 @@
+{
+  "id": "na-usakos-netball-belt",
+  "title": "乌萨科斯全红队的运动裙与浅色布腰带",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "埃龙戈与西部内陆",
+  "namibiaPeriod": "南非委任统治时期",
+  "date": 1950,
+  "yearRange": [
+    1920,
+    1969
+  ],
+  "when": "约 20 世纪中叶，老居民区相册横跨 1920–1960 年代",
+  "indexPlace": "纳米比亚 · 埃龙戈地区乌萨科斯，老居民区运动场",
+  "place": "埃龙戈地区乌萨科斯，老居民区运动场",
+  "group": [
+    "女性",
+    "成人",
+    "运动员"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "上衣与裙装、腰带及短袜均为织物，纤维未注明",
+  "short": "队员穿浅色腰带束结的无袖深色运动裙，裙身有较宽的垂褶，配浅袜与浅色运动鞋。",
+  "background": "巴塞尔大学非洲研究中心汇编乌萨科斯老居民区的相簿，题注明确照片中的塞西莉·盖塞斯在当地运动场，为全红队（All Red）队员。相册由当地居民保存和提供。",
+  "caveat": "本张未给确切年份。照片是黑白，队名不能据此确认制服红色的具体色相。主图保持明暗和剪裁关系并略去胸口队名，裙下是否另有衬层和背面结构仍待考。",
+  "sources": [
+    [
+      "巴塞尔大学非洲研究中心，乌萨科斯老居民区相册，全红队照片",
+      "https://zasb.unibas.ch/en/research/research-projects/usakos-photographs-beyond-ruins/"
+    ],
+    [
+      "塞西莉·盖塞斯提供相册照片，巴塞尔大学证据图",
+      "https://zasb.unibas.ch/fileadmin/_processed_/1/1/csm_Image03_817b27a9ad.jpeg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。无袖贴体上身、深色垂褶运动裙、浅色侧结腰带和浅袜鞋均对应。球队印字按说明略去，帽饰、布料与色相未由历史图确认。",
+    "promptSummary": "匿名成人以暗色无袖运动裙、宽垂褶、浅侧结腰带、浅袜及低帮鞋呈现照片服装。"
+  }
+}

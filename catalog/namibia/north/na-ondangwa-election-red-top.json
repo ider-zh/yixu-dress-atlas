@@ -1,0 +1,48 @@
+{
+  "id": "na-ondangwa-election-red-top",
+  "title": "翁丹瓜选民的朱红花纹上衣与珠串",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "奥万博与北部平原",
+  "namibiaPeriod": "独立运动与过渡",
+  "date": 1989,
+  "yearRange": [
+    1989,
+    1989
+  ],
+  "when": "1989 年 11 月，档案照片",
+  "indexPlace": "纳米比亚 · 北部翁丹瓜（Ondangwa，原刊作 Odangwa）投票站，拍摄地点",
+  "place": "北部翁丹瓜（Ondangwa，原刊作 Odangwa）投票站，拍摄地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片中的公共场合服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片中的公共场合服饰",
+  "material": "印纹织物、织物肩带、深浅珠粒；纤维和珠材未详",
+  "short": "前景选民穿朱红短袖，黑线条斜走于两侧，配粗珠串、细腰带，以及连向背巾的橙肩带。",
+  "background": "联合国摄影记录下翁丹瓜选民参加 1989 年 11 月纳米比亚制宪议会选举的情景。她肩上可见橙色织物带，背后另露蓝、红等布面。史料保留成人公共活动中的衣物及其背婴搭配。",
+  "caveat": "照片裁于腰部附近。下身、面料纤维、珠粒材质及背巾完整结构未能确认，穿着图用独立模特示意可见部分。",
+  "sources": [
+    [
+      "联合国非洲经济委员会，历史图册第六章，第 79 页",
+      "https://knowledge.uneca.org/coffeetable/sites/default/files/doc/ECA60Chapter6_en.pdf#page=79"
+    ],
+    [
+      "联合国驻纳米比亚，1989 年独立过渡选举",
+      "https://namibia.un.org/en/175155-uns-role-namibian-independence"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照左前景投票者，红黑人字细纹、纯红中央片、橙布肩结、深浅粗珠串与细腰带对应。背后蓝布仅局部露出，模特与未见部位为独立演绎。",
+    "promptSummary": "以虚构成年女模正面展示红黑细纹上衣、纯红心片、橙布带、深浅粗珠串和细腰带。"
+  }
+}

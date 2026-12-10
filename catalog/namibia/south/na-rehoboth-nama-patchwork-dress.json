@@ -1,0 +1,45 @@
+{
+  "id": "na-rehoboth-nama-patchwork-dress",
+  "title": "雷霍博特纳马年长裁缝的碎布拼接礼裙",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "南部纳马地区",
+  "namibiaPeriod": "独立后的纳米比亚",
+  "date": 2020,
+  "yearRange": [
+    2020,
+    2020
+  ],
+  "when": "2020 年 6 月出版（实拍日未详）",
+  "indexPlace": "纳米比亚 · 哈达普区雷霍博特（手册注明的居住地，未单独标摄影地点）",
+  "place": "哈达普区雷霍博特（手册注明的居住地，未单独标摄影地点）",
+  "group": [
+    "女性",
+    "年长者",
+    "裁缝"
+  ],
+  "era": "近现代",
+  "tags": [
+    "工艺口述与照片"
+  ],
+  "evidence": true,
+  "evidenceType": "工艺口述与照片",
+  "material": "回收裁缝余料，具体纤维未记录",
+  "short": "照片中的 62 岁裁缝穿自己缝制的礼裙，紧身上段有金黄胸片和粉色扣列，短袖与宽幅长裙由多色碎布拼缀。",
+  "background": "Rural Women’s Assembly 的工艺手册采访了退休教师 Hendrina Naris。她从祖母处接触制作礼服，收集裁剪剩料，将花色大小各异的布片拼入长裙；手册把纳马礼裙轮廓与十九世纪传教士着装影响联系起来。",
+  "caveat": "彩照能确认大体配色、腰线、短袖和多片结构，花纹排列、接缝细节和背面未有制版记录。手册标记 2020 年 6 月出版，照片未单独注明拍摄年份。",
+  "sources": [
+    [
+      "Rural Women’s Assembly · Re-imagining Waste，第 23 页口述与肖像",
+      "https://www.ruralwomensassembly.org/wp-content/uploads/2023/11/Re-imagining-Waste.pdf#page=23"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "na_central",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。源图可辨橙黄前片、红色垂直门襟、彩色短泡袖、密集拼布宽裙和长摆；生成图独立模特和重绘具体拼纹。",
+    "promptSummary": "使用全新老年女模，保持黄色胸片、粉色扣线、短袖和显著宽幅的鲜艳碎布拼接长裙；布块纹样重新概括。"
+  }
+}

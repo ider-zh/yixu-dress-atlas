@@ -1,0 +1,52 @@
+{
+  "id": "na-maharero-button-coat-1900",
+  "title": "塞缪尔·马哈雷罗照片中的立领排扣外衣",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "温得和克与中部高原",
+  "namibiaPeriod": "德属西南非洲时期",
+  "date": 1900,
+  "yearRange": [
+    1895,
+    1905
+  ],
+  "when": "档案约 1895–1905 年，展览研究倾向于 1904 年战争前",
+  "indexPlace": "纳米比亚 · 纳米比亚中部赫雷罗地区，奥卡汉贾为首领活动地，原照拍摄点未详",
+  "place": "纳米比亚中部赫雷罗地区，奥卡汉贾为首领活动地，原照拍摄点未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "外衣及裤装为织物，帽料、扣件与饰绳成分待考",
+  "short": "宽檐帽配高立领、单排前扣的长外衣，穿者左胸有弧形双股饰绳，外衣下配直裤和较浅的鞋。",
+  "background": "德国联邦档案馆 Bild 137-003174 的照片记录了赫雷罗领袖塞缪尔·马哈雷罗。汉堡公开历史展图版依据照片中的德国殖民部队制服判断，很可能拍摄于 1904 年战争前。此例只记录该人物的特定着装。",
+  "caveat": "资料可辨明暗、长度和衣领结构，无法确认原色、面料、缝制、扣件或鞋型；主图采用匿名模特及中性颜色，不复刻照片人物和姿态。",
+  "sources": [
+    [
+      "德国联邦档案馆，塞缪尔·马哈雷罗人物图像检索",
+      "https://www.bild.bundesarchiv.de/dba/de/search/?query=119178400"
+    ],
+    [
+      "汉堡历史展，塞缪尔·马哈雷罗与奥卡汉贾，第 13 页",
+      "https://dokumente.hamburg.de/resource/blob/1224728/e3f36e12ef5dd368cfe9508627d5fa09/d-koloniales-erbe-baakenhafen-data.pdf#page=13"
+    ],
+    [
+      "历史照片，德国联邦档案馆来源副本",
+      "https://commons.wikimedia.org/wiki/File:Photograph_of_Herero_chief_Samuel_Maharero.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照原照可见的立领、单排扣中长外衣、左胸双股弧形绳与宽檐帽。深色直裤和浅色鞋吻合，布质、色相及未知细部按条目交代为推定。",
+    "promptSummary": "独立真人以立领单排扣长外衣、左胸双股弧绳、宽檐帽、直裤及浅鞋呈现档案里可见的组合。"
+  }
+}

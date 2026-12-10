@@ -1,0 +1,44 @@
+{
+  "id": "na-ondonga-ongondo-1868",
+  "title": "翁东加的开口铜脚环 Ongondo",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "奥万博与北部平原",
+  "namibiaPeriod": "区域贸易与地方政权",
+  "date": 1868,
+  "yearRange": [
+    1868,
+    1868
+  ],
+  "when": "1868 年见文字记载；展出样本制作日期未详",
+  "indexPlace": "纳米比亚 · 纳米比亚北部，翁东加王国（展方所述制作社区）",
+  "place": "纳米比亚北部，翁东加王国（展方所述制作社区）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "material": "铜",
+  "short": "开口厚铜环两端截平，外侧圆钝，表面呈深棕金属色。1868 年的商旅文字记载当地女子尤常把类似铜环戴于前臂与脚踝。",
+  "background": "纳米比亚服饰博物馆将 Ongondo 的制作与翁东加社区及周边铜材贸易联系，记录的流通范围还包括相邻社区。图中只展示一件开口铜环的脚踝佩戴方式。",
+  "caveat": "1868 年是这种装饰的有据文字日期，图录铜环本身的制作与使用年份未标。佩戴者、脚环大小、开口朝向与当代遮体着装仅为示意。",
+  "sources": [
+    [
+      "纳米比亚服饰博物馆，Ongondo 图录与 1868 年 Frederick Green 记载",
+      "https://www.namibianfashion.com/galleries/metal-accessories/item?files_order=ordering&id=66%3Aongondo-anklet"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "na_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。成像包含真人面部与完整坐姿，脚踝前景的厚深棕铜环保留圆凸截面、窄开口和两平截端；尺寸方向及衣裤按条目为说明性搭配。",
+    "promptSummary": "抽取铜环的粗圆截面、平截双端与窄开口，呈现一件由独立成年模特佩戴的铜脚环。"
+  }
+}

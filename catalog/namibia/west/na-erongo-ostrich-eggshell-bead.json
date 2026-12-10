@@ -1,0 +1,47 @@
+{
+  "id": "na-erongo-ostrich-eggshell-bead",
+  "title": "埃龙戈豹洞的赭色鸵鸟蛋壳穿孔珠",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "埃龙戈与西部内陆",
+  "namibiaPeriod": "早期聚落与石器时代",
+  "date": -1950,
+  "yearRange": [
+    -3750,
+    -150
+  ],
+  "when": "约公元前 3750–150 年（遗址研究层序范围）",
+  "indexPlace": "纳米比亚 · 埃龙戈山地豹洞（Leopard Cave）岩棚，出土地点",
+  "place": "埃龙戈山地豹洞（Leopard Cave）岩棚，出土地点",
+  "group": [
+    "身份待考"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古珠饰"
+  ],
+  "evidence": true,
+  "evidenceType": "考古珠饰",
+  "material": "鸵鸟蛋壳，表面保留红色残留",
+  "short": "论文图 7 第一行最左的 OES-LC-002 是薄圆片，中央穿孔，边缘可见红色残留。",
+  "background": "研究发表了豹洞晚期石器时代层序的赭色材料及首饰细节，带红色残留的鸵鸟蛋壳珠大小约为 3–7 毫米。饰件所处分布以遗址层序为参照。条目只展示图中一颗珠子可能如何穿绳。",
+  "caveat": "年代为约 5700–2100 cal BP 的研究层序折算，单颗珠制作年代未单独测定。穿绳方式、颈部位置和底衣为展陈演示，原佩戴者及珠子的组合未知。",
+  "sources": [
+    [
+      "Nankela 等，豹洞考古赭石研究，图 7",
+      "https://doi.org/10.1007/s10437-020-09394-7"
+    ],
+    [
+      "图 7 编号和标尺",
+      "https://www.academia.edu/figures/21614467/figure-7-cave-but-also-include-ornamental-pieces-especially"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。图7 OES-LC-002 显示小型米褐色扁圆珠、中央贯孔与表面不均。主图可辨孔和细绳，模特、绳、佩戴位置及背景为展示推定。",
+    "promptSummary": "取 OES-LC-002 单颗薄圆蛋壳珠形，保留中央穿孔、米褐与少量赭斑，虚构现代模特用细绳展示。"
+  }
+}

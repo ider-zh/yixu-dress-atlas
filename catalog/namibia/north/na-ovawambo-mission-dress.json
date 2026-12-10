@@ -1,0 +1,44 @@
+{
+  "id": "na-ovawambo-mission-dress",
+  "title": "奥万博舂谷照片里的浅色短袖长裙",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "奥万博与北部平原",
+  "namibiaPeriod": "德属西南非洲时期",
+  "date": 1900,
+  "yearRange": [
+    1870,
+    1930
+  ],
+  "when": "推定 19 世纪末至 20 世纪初（照片未标日期）",
+  "indexPlace": "纳米比亚 · 今纳米比亚北部奥万博地区（照片地点未细记）",
+  "place": "今纳米比亚北部奥万博地区（照片地点未细记）",
+  "group": [
+    "女性",
+    "青年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "织物，具体纤维待考",
+  "short": "照片中站在中央的青年女子穿浅色短袖长裙，领口贴近颈部，腰线收束，裙长至踝；图录选取其中完整可见的一套。",
+  "background": "图尔库大学的芬兰与纳米比亚共同历史展览指出，芬兰传教自 1870 年进入奥万博地区后，进口棉布、布衣分发和缝纫教学逐步改变当地服装实践。展览用这张舂珍珠粟的历史照片示范早期传教样式。",
+  "caveat": "档案图未附拍摄年及精确地点，编目年份仅为服装传播背景下的宽估。单色图不能确认实际颜色、纤维、腰背固定和加筋等内构。复原使用偏浅中性色和独立人物。",
+  "sources": [
+    [
+      "图尔库大学《The Impact of Finnish Missionaries on Traditional Aawambo Dress》，纳米比亚国家档案馆照片",
+      "https://sites.utu.fi/intertwined-histories/testi2/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "na_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。参照原图中央人物，浅色短袖、近圆领、腰线及近踝长裙一致；独立模特正立，略去工具，色彩和背面系法仍属演绎。",
+    "promptSummary": "按历史照中央站立者重现高圆领、平短袖、收腰和近踝裙摆，采用虚构模特、无道具。"
+  }
+}

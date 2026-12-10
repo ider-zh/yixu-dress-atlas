@@ -1,0 +1,48 @@
+{
+  "id": "na-kavango-yihiho",
+  "title": "卡万戈河谷女性的 Yihiho 剑麻纤维发饰",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "卡万戈河谷",
+  "namibiaPeriod": "南非委任统治时期",
+  "date": 1935,
+  "yearRange": [
+    1935,
+    1935
+  ],
+  "when": "1935 年见文字记载；国家档案照片未断代",
+  "indexPlace": "纳米比亚 · 卡万戈河谷（馆方所述传统，历史照片拍摄地点未细记）",
+  "place": "卡万戈河谷（馆方所述传统，历史照片拍摄地点未细记）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "剑麻纤维、香草、磨碎木料与珠饰（馆方对传统工艺的说明）",
+  "short": "照片取上半部头饰，多个细长暗色辫束从头部垂到颈肩，额缘近头顶可见数颗浅色珠。",
+  "background": "纳米比亚服饰博物馆以国家档案馆 CRO-OKW-1d-3 档案照讲解瓦宽加利（Vakwangali）Yihiho。馆方记载剑麻束与香料混用，部分发辫以珠饰或贝壳收尾。Maria Caley 的硕士研究引用了 1935 年恩库伦库鲁档案报告，当时已有女孩穿戴 Yihiho 的明确记录。",
+  "caveat": "档案照与物件的使用年份不详。编目年代指这个名字可核的文字记录。黑白照未证实具体珠粒成分、背部纤维分束和结法。只复原可见头部，模特素服为现代展示底衣。",
+  "sources": [
+    [
+      "纳米比亚服饰博物馆，Yihiho；纳米比亚国家档案馆 ONR CRO-OKW-1d-3",
+      "https://www.namibianfashion.com/galleries/hair-and-headdresses/item?files_order=ordering&id=61%3Ayihiho-hairpiece"
+    ],
+    [
+      "Maria Caley，纳米比亚大学硕士研究，1935 年恩库伦库鲁档案报告",
+      "https://repository.unam.edu.na/server/api/core/bitstreams/3e93230c-22a6-4bfd-b8b0-e804e6d3e6ec/content#page=41"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "na_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。额前编束与浅色珠并置、头侧细辫向颈肩垂落，深浅层次相合。发束数量和珠料未知，模特穿现代展示底衫。",
+    "promptSummary": "依据未断代的国家档案照片，只展示牙白浅珠、暗色细辫与横向额缘关系，并以素色完整覆盖衬衣和另一位模特表现。"
+  }
+}

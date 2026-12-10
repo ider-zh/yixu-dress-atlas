@@ -1,0 +1,50 @@
+{
+  "id": "na-orange-river-1779-spotted-mantle",
+  "title": "奥兰治河口北岸水彩中的纵斑披衣",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "大西洋沿岸",
+  "namibiaPeriod": "沿海接触与地方社会",
+  "date": 1779,
+  "yearRange": [
+    1779,
+    1779
+  ],
+  "when": "1779 年 8 月，馆藏图版断代",
+  "indexPlace": "纳米比亚 · 奥兰治河口以北的海岸，今纳米比亚一侧，作品所绘地点",
+  "place": "奥兰治河口以北的海岸，今纳米比亚一侧，作品所绘地点",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "旅行水彩图证"
+  ],
+  "evidence": true,
+  "evidenceType": "旅行水彩图证",
+  "material": "画中呈皮毛质感，实际材质未详",
+  "short": "馆藏图版左侧站立成年男子身披一片浅色长披衣，深褐斑纹纵向分布，从肩部垂至小腿。",
+  "background": "荷兰国立博物馆 RP-T-1914-17-91 描绘奥兰治河口以北的滨海聚居场景。选用左起第三人、紧邻儿童右方的站立者，记录画中肩披的下垂与斑纹。词条采用地理索引，保留馆藏说明对原居民归属的不同可能。",
+  "caveat": "水彩是旅行者的记录，皮种、染色、缝片、背后的系法和人物身份未能确认。复原底衣用于展示，画中的手持物未纳入服饰。",
+  "sources": [
+    [
+      "荷兰国立博物馆，馆藏 RP-T-1914-17-91",
+      "https://www.rijksmuseum.nl/en/collection/object/Missing-Title--5ae2dae0ac02ffc67d73e3f9892a1584"
+    ],
+    [
+      "荷兰国立博物馆原图",
+      "https://iiif.micr.io/pzvnI/full/1800,/0/default.jpg"
+    ]
+  ],
+  "reference": "images/na-orange-river-1779-spotted-mantle-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。以水彩自左第三位站立成人核对：浅底纵向深色斑列、肩至下腿垂披方向和不对称下缘相符。毛料、具体结法和现代素衣据编目只用于演示。",
+    "promptSummary": "按画面左侧站立男士的肩披形态，采用带深纵斑的浅色无袖披衣，在独立模特身上展示侧背轮廓。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "归于 Robert Jacob Gordon，1779 年 8 月，荷兰国立博物馆 RP-T-1914-17-91，馆方标注公有领域；整图缩放为 WebP。"
+}

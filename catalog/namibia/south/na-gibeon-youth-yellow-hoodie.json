@@ -1,0 +1,45 @@
+{
+  "id": "na-gibeon-youth-yellow-hoodie",
+  "title": "吉贝翁女孩的灰黄连帽外衣",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "南部纳马地区",
+  "namibiaPeriod": "独立后的纳米比亚",
+  "date": 2017,
+  "yearRange": [
+    2017,
+    2017
+  ],
+  "when": "2017 年 4 月 25 日",
+  "indexPlace": "纳米比亚 · 哈达普区吉贝翁，实地摄影地点",
+  "place": "哈达普区吉贝翁，实地摄影地点",
+  "group": [
+    "女性",
+    "儿童",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "织物，纤维待考",
+  "short": "吉贝翁的彩照中，一位纳马女孩穿灰黄拼色连帽外衣，浅灰帽口与金黄色袖片相邻，衣摆下露出深色内搭和蓝色裤装。",
+  "background": "摄影者 Kate Schoenbach 在纳马及赫雷罗社区纪实项目中标明人物和拍摄日期。此处选择她有具体日期和地点的日常着装作为对照。",
+  "caveat": "影像未标确切年龄，按题注的女孩称谓与可见年龄段编目。原构图未展示裤管全长或鞋，复原以中性版式补足裤身与配鞋。",
+  "sources": [
+    [
+      "Kate Schoenbach · The Herero & Nama，吉贝翁 2017 年 4 月 25 日照片",
+      "https://www.kateschoenbach.com/thehereronama"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "na_central",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原照侧身可核灰连帽开襟与黄色长袖侧片、深下摆及蓝裤上段；全长裤筒和鞋未被源照记录。",
+    "promptSummary": "以青年日常服饰独立进行摄影呈现，保留浅灰帽体、亮黄色的大袖片、灰色袖口、暗色下层衣缘和钴蓝裤装。"
+  }
+}

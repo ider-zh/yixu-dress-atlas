@@ -1,0 +1,52 @@
+{
+  "id": "na-kavango-cause-uniform-2026",
+  "title": "卡万戈西部 Cause 小学的蓝衬衣灰长裤校服",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "卡万戈河谷",
+  "namibiaPeriod": "独立后的纳米比亚",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 10 月 7 日（报道所记活动）",
+  "indexPlace": "纳米比亚 · 纳米比亚卡万戈西部地区，Cause 小学（报道所记使用地点）",
+  "place": "纳米比亚卡万戈西部地区，Cause 小学（报道所记使用地点）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "活动照片"
+  ],
+  "evidence": true,
+  "evidenceType": "活动照片",
+  "material": "衬衣、长裤、鞋及袜，纤维与鞋面材质未记",
+  "short": "集体照前排左起第三位、向画面右侧转头的男生穿不扎进裤腰的明蓝短袖衬衣、卷裤脚的偏暖灰色宽长裤，脚穿深鞋。另张配发照片可见黑色系带鞋。",
+  "background": "纳米比亚大学龙杜校区在 2026 年 10 月 7 日向 Cause 小学 50 名学生配发校服。校方报道列出 32 名男童获配长裤、18 名女童获配裙，并显示配发的各件实物。",
+  "caveat": "使用集体照核对具体穿着，并与同一报道的配发照片对照。两张照片的光线不同，实际色值、衬衣与长裤纤维、袜色和鞋内结构未记。",
+  "sources": [
+    [
+      "纳米比亚大学新闻稿及 Cause 小学校服照片",
+      "https://forumonline.unam.edu.na/rundu-campus-staff-dress-179-needy-learners-in-school-uniforms/"
+    ],
+    [
+      "纳米比亚大学，着校服群像",
+      "https://forumonline.unam.edu.na/wp-content/uploads/2026/11/uniform2.webp"
+    ],
+    [
+      "纳米比亚大学，配发服装实物照片",
+      "https://forumonline.unam.edu.na/wp-content/uploads/2026/11/uniform3.webp"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "na_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照集体照前排中间男童，蓝衫翻领、浅黄领内层、未扎入裤腰的下摆和宽松橄榄灰裤脚大翻折均吻合；系带黑鞋也与同报道配发实物相符。人物、姿态、背景为独立呈现。",
+    "promptSummary": "按集体照中的特定男童服饰呈现明蓝短袖衬衫、灰长裤与深鞋，使用独立学龄模特。"
+  }
+}

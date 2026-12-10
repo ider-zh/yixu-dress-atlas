@@ -1,0 +1,48 @@
+{
+  "id": "na-windhoek-1915-light-suit",
+  "title": "1915 年温得和克会晤照片中的浅色便装",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "温得和克与中部高原",
+  "namibiaPeriod": "南非军事管辖时期",
+  "date": 1915,
+  "yearRange": [
+    1915,
+    1915
+  ],
+  "when": "1915 年 5 月，档案照片",
+  "indexPlace": "纳米比亚 · 温得和克，照片记录交接谈判，具体街段未详",
+  "place": "温得和克，照片记录交接谈判，具体街段未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片中的城市正式服"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片中的城市正式服",
+  "material": "浅色织物西装与宽檐帽；纤维及帽材未详",
+  "short": "照片最左的便装男子穿浅色翻驳领长外套与直筒裤，配颜色相近的低顶宽檐帽。",
+  "background": "交接谈判时的档案照片被《The Conquest of GSWA》收录，后由南非邮学会的历史材料重刊。旁人服装为不同用途的制服，条目只据原图展示最左侧便服轮廓。",
+  "caveat": "原片为单色且主体侧身，确切色调、帽材、内层的闭合方式和鞋未明；穿着图用浅中性色，领扣与鞋出于展示需要。",
+  "sources": [
+    [
+      "South African Philately Club，1915 年温得和克交接谈判照片，第 58 页",
+      "https://southafricanphilatelyclub.com/wp-content/uploads/2023/11/SWA-1914-1923-Part-2b-merged.pdf#page=58"
+    ],
+    [
+      "国家陆军博物馆，温得和克铁路站与 1915 年占领背景",
+      "https://collection.nam.ac.uk/detail.php?acc=1995-06-52-15"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照片左缘侧身平民确认浅色单排翻驳领外套、同色直裤、低顶宽檐帽。源片不清楚鞋、内搭闭合与具体纤维，图中使用匿名模特及中性色。",
+    "promptSummary": "以独立成年男模示意原图左侧便服，保留浅色西装、直腿裤和浅色宽檐低顶帽。"
+  }
+}

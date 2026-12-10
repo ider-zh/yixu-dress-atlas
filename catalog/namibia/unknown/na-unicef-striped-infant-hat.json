@@ -1,0 +1,47 @@
+{
+  "id": "na-unicef-striped-infant-hat",
+  "title": "纳米比亚报道中的红黑针织帽与套穿婴儿衣",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "地点未详",
+  "namibiaPeriod": "独立后的纳米比亚",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年封面发表，拍摄日期不详",
+  "indexPlace": "纳米比亚 · 纳米比亚，报告未载具体地点",
+  "place": "纳米比亚，报告未载具体地点",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻资料中的日常服"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻资料中的日常服",
+  "material": "针织帽，浅灰短袖与深蓝连帽衣；纤维未详",
+  "short": "报告封面左侧婴儿戴红顶黑檐针织帽，檐上织有短色条，灰色短袖罩在海军蓝长袖外。",
+  "background": "联合国儿童基金会与联合国法律身份议程 2023 年纳米比亚案例册以此照片为封面。原图可见针织帽、连帽内层和上衣颜色，署名 UNICEF/UNI2712/ISAAC。",
+  "caveat": "采用发表年编目。拍摄年、婴儿月龄和地点未公布，胸前图案、袖上条带具体范围和下身只做示意。",
+  "sources": [
+    [
+      "UNICEF，纳米比亚民事登记案例册，封面照片",
+      "https://www.unicef.org/media/147191/file/Namibia.pdf#page=1"
+    ],
+    [
+      "联合国统计司保存的同册",
+      "https://unstats.un.org/legal-identity-agenda/documents/Paper/2023/CRVSID-Namibia.pdf#page=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。帽为红顶深色边，帽沿保留红、米白及浅蓝条点；深色连帽内层、灰外穿及胸红图案关系与封面吻合。下装、袖区和图形细节据条目仅为演绎。",
+    "promptSummary": "以虚构婴儿半身照呈现红顶黑边帽与红奶白浅蓝短纹、海军蓝连帽衫和灰色外穿短袖。"
+  }
+}

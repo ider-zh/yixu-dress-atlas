@@ -1,0 +1,44 @@
+{
+  "id": "na-aminuis-turquoise-headwrap-1992",
+  "title": "阿米努伊斯长者的蓝色包头布与白珠串",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "东部卡拉哈里",
+  "namibiaPeriod": "独立后的纳米比亚",
+  "date": 1992,
+  "yearRange": [
+    1992,
+    1992
+  ],
+  "when": "1992 年 4 月 1 日",
+  "indexPlace": "纳米比亚 · 奥马赫凯地区阿米努伊斯（Aminuis），图注称赫雷罗村落",
+  "place": "奥马赫凯地区阿米努伊斯（Aminuis），图注称赫雷罗村落",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "头布与上衣为织物，细珠与眼镜材质未鉴定",
+  "short": "高叠的青蓝头布在额前收结，深色方框眼镜下配数排白色细珠，绿衣上可见小花纹拼接及橙色片段。",
+  "background": "联合国非洲经济委员会纪念图集记录了 1992 年阿米努伊斯一位年长赫雷罗女性。彩照为局部衣饰组合提供依据，图注没有载明正式场合或制式。",
+  "caveat": "可核的是头与肩胸局部，无法从照片判定下装、背面、头布尺寸、具体戴法的全部步骤或纤维成分。 珠串完整垂度、花布拼接走向和衣领开合由画面局部推定。",
+  "sources": [
+    [
+      "联合国非洲经济委员会 60 周年纪念图集，第 6 章第 23 页",
+      "https://knowledge.uneca.org/coffeetable/sites/default/files/doc/ECA60Chapter6_en.pdf#page=23"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。青蓝高叠头布与额结、深色宽框眼镜、胸前小白珠、绿领与红蓝花肩片对应。原照面部三分侧影与新模特正向微侧不同，未见下装不补。",
+    "promptSummary": "独立虚构长者佩高叠青蓝头布、额前结、深框眼镜与白细珠，呈现彩照可见的肩部和领口。"
+  }
+}
