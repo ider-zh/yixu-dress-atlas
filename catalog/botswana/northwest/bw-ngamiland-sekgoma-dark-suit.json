@@ -1,0 +1,52 @@
+{
+  "id": "bw-ngamiland-sekgoma-dark-suit",
+  "title": "恩加米兰巴塔瓦纳首领塞戈马的深色套装",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "恩加米兰与奥卡万戈",
+  "botswanaPeriod": "贝专纳保护国时期",
+  "date": 1902,
+  "yearRange": [
+    1890,
+    1914
+  ],
+  "when": "约19世纪末至1914年（肖像未注日期）",
+  "indexPlace": "博茨瓦纳 · 恩加米兰（Ngamiland），人物历史归属地；拍摄点未载",
+  "place": "恩加米兰（Ngamiland），人物历史归属地；拍摄点未载",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "深色织物成套服装；纤维、帽料未详",
+  "short": "旧照左侧的塞戈马戴深色高顶短檐帽，穿深色翻领长外衣与近色长裤，领口及袖口露出少量浅色内衫。",
+  "background": "Shampapi Shiremo 的论文图6转引 Tlou 和 Campbell 的《博茨瓦纳史》第238页，题注辨认左侧深套装人物为巴塔瓦纳首领塞戈马·莱措拉特贝。他在恩加米兰活动，去世于1914年；该照片只提供他成年后的一组服饰轮廓。",
+  "caveat": "照片无具体拍摄时间和地点，日期区间由成年时期及1914年去世的上限估定。原照为坐姿和黑白印刷，未能辨认实际颜色、纤维、精确扣位与帽饰。主图为另拍视角的独立生成形象。",
+  "sources": [
+    [
+      "纳米比亚大学论文图6（转引 Tlou、Campbell，《History of Botswana》）",
+      "https://digital.unam.edu.na/bitstream/handle/11070.1/5219/shiremo2009.pdf?isAllowed=y&sequence=1#page=132"
+    ],
+    [
+      "牛津学术 · 塞戈马与恩加米兰身份背景",
+      "https://academic.oup.com/clp/article/68/1/27/337628"
+    ],
+    [
+      "Mmegi · 塞戈马生平与1914年死亡日期",
+      "https://www.mmegi.bw/ampArticle/82312"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（中西工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照合照左侧，帽冠高而短檐、深色翻领外衣和长裤、前领与袖缘微露浅色；原照坐姿遮住衣襟与帽冠细部，配色、站姿、扣袋位置为推定。",
+    "promptSummary": "根据照片左侧深色套装人物保留短檐高帽、深衣裤、浅衬衣领口及窄袖口，使用另一成年虚构男模站姿演示。"
+  }
+}

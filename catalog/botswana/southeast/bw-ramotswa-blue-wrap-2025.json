@@ -1,0 +1,48 @@
+{
+  "id": "bw-ramotswa-blue-wrap-2025",
+  "title": "拉莫茨瓦活动参加者的浅蓝头布与斑花肩巾",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "哈博罗内、洛巴策与东南",
+  "botswanaPeriod": "共和国时期",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年，国际妇女节活动纪实",
+  "indexPlace": "博茨瓦纳 · 博茨瓦纳东南部拉莫茨瓦，WHO 公报活动地点",
+  "place": "博茨瓦纳东南部拉莫茨瓦，WHO 公报活动地点",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "活动纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "活动纪实照片",
+  "material": "织物头布、披肩和印花内搭，纤维待考",
+  "short": "WHO 公报图组第二行左中格中，一名戴眼镜的女子着紧贴头部的浅蓝系头布，浅色肩巾上有成簇深蓝斑纹，肩巾下可见花纹内搭。",
+  "background": "世界卫生组织博茨瓦纳办事处 2025 年第一季度公报汇集拉莫茨瓦国际妇女节活动影像。女性邻坐一名灰色西装男子，灰蓝配色及披巾跨过双肩的层次有现场照片。",
+  "caveat": "图组未列个人姓名与年龄，年长者由画面视觉归类。照片尺寸有限，具体图案、头布后结和下装均未确认。复原只表现上半身可见搭配。",
+  "sources": [
+    [
+      "WHO Botswana 第一季度公报，拉莫茨瓦活动图组，第 7 页",
+      "https://www.ecoi.net/en/file/local/2125968/WHO%20Botswana%20First%20Quarter%20Newsletter%202025.pdf#page=7"
+    ],
+    [
+      "Botswana DailyNews · 拉莫茨瓦国际妇女节活动报道",
+      "https://dailynews.gov.bw/news-detail/85079"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照公报下半合辑第二排左中，贴头蓝布、窄框眼镜及浅披巾的深蓝斑纹关系吻合。低分辨率无法判定肩布与袖料接缝、微小内搭花纹和后结，复原图只演示可见搭配。",
+    "promptSummary": "以虚构年长者半身像展示浅蓝头布、淡色深蓝斑纹披肩、蓝花纹内层和窄框眼镜。"
+  }
+}

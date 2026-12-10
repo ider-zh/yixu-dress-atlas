@@ -1,0 +1,52 @@
+{
+  "id": "bw-chobe-seperu-blue-mushishi-2018",
+  "title": "乔贝地区 Seperu 舞的蓝地红边 Mushishi 舞裙",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "乔贝河与卡萨内",
+  "botswanaPeriod": "共和国时期",
+  "date": 2018,
+  "yearRange": [
+    2018,
+    2018
+  ],
+  "when": "2018年，申报资料照片",
+  "indexPlace": "博茨瓦纳 · 乔贝（Chobe）地区，社群活动地；该照片未标村名",
+  "place": "乔贝（Chobe）地区，社群活动地；该照片未标村名",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "非遗申报纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "非遗申报纪实照片",
+  "material": "蓝地织物、编带或印纹饰条；纤维未详",
+  "short": "照片最左端舞者穿蓝地宽裙，红领和短袖口有浅色三角纹边，裙幅上饰深浅条带，配蓝红头布。",
+  "background": "维库哈内（Veekuhane，又见 Basubiya）社群在乔贝地区演练 Seperu。舞者转动多层的 Mushishi，裙摆展开形成扇状。用于申报的照片由 Ishmael Ogaufi Otlaadisa 和维库哈内社群署名，后由 UNESCO 将此传统列入急需保护名录。",
+  "caveat": "据2018年同一组合照左端的舞者复原。纤维、上身与裙幅的接合、后片及褶层准确数量未公开；主图只做少量提裙展示，不复刻动作，也不将单件的织纹归于全区。",
+  "sources": [
+    [
+      "Museumdata · 2018年署名新闻影像（2019年报道）",
+      "https://museodata.com/noticias/24-colombia/189-14-com-inscribe-4-salvaguardia"
+    ],
+    [
+      "UNESCO · Seperu 非遗名录条目（01502）",
+      "https://ich.unesco.org/en/USL/seperu-folkdance-and-associated-practices-01502"
+    ],
+    [
+      "DailyNews · 乔贝舞裙及内层说明",
+      "https://dailynews.gov.bw/news-detail/54974"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（中西工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照合照最左端舞者，保留宽褶蓝裙、短红袖口及浅三角纹、红肩片及蓝红头布、裙间深浅纹带；提裙角度、脚部细节和褶层为独立呈现。",
+    "promptSummary": "独立新模特示意最左舞者的蓝地宽幅短袖裙、红色领与袖缘、浅色图案编带和蓝红头布。"
+  }
+}

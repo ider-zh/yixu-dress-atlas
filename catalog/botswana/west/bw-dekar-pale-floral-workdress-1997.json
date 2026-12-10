@@ -1,0 +1,50 @@
+{
+  "id": "bw-dekar-pale-floral-workdress-1997",
+  "title": "德卡尔珠饰工作间的浅花纹长裙",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "杭济与西部卡拉哈里",
+  "botswanaPeriod": "共和国时期",
+  "date": 1997,
+  "yearRange": [
+    1997,
+    1997
+  ],
+  "when": "1997 年 3 月 9–15 日，档案照片",
+  "indexPlace": "博茨瓦纳 · 甘齐区德卡尔（D’Kar），拍摄地点",
+  "place": "甘齐区德卡尔（D’Kar），拍摄地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "印花织物长裙、印花头布、绳状颈饰；纤维未鉴定",
+  "short": "前排坐姿女子穿灰白细花长裙，袖肩带蓬量，袖口收拢，头巾为深蓝地浅色枝叶纹。",
+  "background": "莱顿大学非洲研究中心幻灯片记录德卡尔八位女子从事珠饰制作。条目选取画面前排居中坐在地上的女性，记录工作环境中可见的个人服装。",
+  "caveat": "坐姿与工具遮挡使站立裙长、腰带完整形式及背部缝线无法确认。照片色彩受室内照明影响，复原用独立模特，站立裙摆为示意。",
+  "sources": [
+    [
+      "莱顿大学非洲研究中心，Angeline A. van Achterberg 档案 5-062",
+      "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_van_Achterberg_Collection_-_5_-_062_-_Eight_women_in_white_and_pink_attire_make_jewelry_-_Dekar_(D%27kar),_Botswana,_9-15_March_1997.tif"
+    ],
+    [
+      "证据照片授权",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/bw-dekar-pale-floral-workdress-1997-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "bw_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。坐姿原照前景可确认蓬袖、收拢袖口、浅底花纹及靛蓝底浅枝叶纹头布，复原保留这些特征。头布折起角、下摆站姿、纤维与实际配色为推定。",
+    "promptSummary": "以深蓝浅叶纹头布、浅灰白低对比花裙、收口长袖与细腰饰，展示前排工作者可见的穿着。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Angeline A. van Achterberg 摄，莱顿大学非洲研究中心，5-062，CC BY-SA 4.0；原照整幅缩放并转换为 WebP。"
+}

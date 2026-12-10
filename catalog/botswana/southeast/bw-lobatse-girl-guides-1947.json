@@ -1,0 +1,48 @@
+{
+  "id": "bw-lobatse-girl-guides-1947",
+  "title": "洛巴策女童军队列中的深色短袖衬衫裙",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "哈博罗内、洛巴策与东南",
+  "botswanaPeriod": "贝专纳保护国时期",
+  "date": 1947,
+  "yearRange": [
+    1947,
+    1947
+  ],
+  "when": "1947 年 4 月 17 日，馆藏照片",
+  "indexPlace": "博茨瓦纳 · 博茨瓦纳东南部洛巴策，摄影记录地点",
+  "place": "博茨瓦纳东南部洛巴策，摄影记录地点",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物和细腰带，纤维与扣件材质待考",
+  "short": "队列右侧第三位、戴帽浅制服人员左边的高个队员，穿深色短袖及膝衬衫式裙，领口露出少量浅布，腰间收束。",
+  "background": "英国皇家收藏 RCIN 2705079 记录 1947 年英国王室成员到洛巴策时查看女童军队列的场景。本条取其右侧列队成员的衣着，避免将不同队员的帽子或配件合成一件制服。",
+  "caveat": "馆藏没有给出该队员个人身份和年龄。以未成年青年组织场景作人群索引。单色照片无法确认色相，草地遮住鞋履且下摆部分重叠，复原只确定衣裙的相对明暗和层次。",
+  "sources": [
+    [
+      "英国皇家收藏 · 洛巴策女童军，RCIN 2705079",
+      "https://www.rct.uk/collection/2705079/inspection-of-girl-guides-lobatse-bechuanaland-now-botswana"
+    ],
+    [
+      "皇家收藏原相片",
+      "https://rct-public.ciim.k-int.com/media/rs/754/368/xlarge_2705079.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。与浅制服戴帽者左边的高个队员相对照，深色短袖翻领及膝裙、浅领口内层与窄腰处吻合。下部有遮挡，鞋、后片及纤维未知，年龄为队列语境索引。",
+    "promptSummary": "使用虚构青少年，与历史图不同的站姿展示短袖深色有领及膝衣裙、浅领内层与腰间束带。"
+  }
+}

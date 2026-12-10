@@ -1,0 +1,48 @@
+{
+  "id": "bw-serowe-semane-jubilee-dress-1911",
+  "title": "塞罗韦塞玛内的流苏前胸长裙",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "塞罗韦、马哈拉佩与中部",
+  "botswanaPeriod": "贝专纳保护国时期",
+  "date": 1911,
+  "yearRange": [
+    1911,
+    1911
+  ],
+  "when": "1911 年，塞罗韦周年纪念活动照片",
+  "indexPlace": "博茨瓦纳 · 博茨瓦纳中部塞罗韦，摄于卡马三世纪念活动",
+  "place": "博茨瓦纳中部塞罗韦，摄于卡马三世纪念活动",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "有纹样的织物、浅色头布和流苏装饰；纤维未鉴定",
+  "short": "右侧成年女性以浅色头布搭配高领长袖长裙，胸前垂下多股细流苏，袖口露出浅色内层。",
+  "background": "伦敦大学亚非学院保存的伦敦传道会相册将画面右侧成年人辨认为塞玛内·塞特尔霍科·卡马，另两人为儿童。照片记录 1911 年卡马三世的 Jubilee 周年纪念场合。博茨瓦纳政府刊物记载班瓜托人在 1902 年从老帕拉佩迁至塞罗韦。",
+  "caveat": "灰阶资料只能确认轮廓、纹理密度和相对深浅。头布用料、胸饰绳结、逐一花纹、颜色与鞋履均未有说明；中性配色和站姿是独立展示。",
+  "sources": [
+    [
+      "SOAS 特藏，1911 年塞罗韦纪念活动的塞玛内与儿童，CWM/LMS/Africa/Photographs Box 7 File 51",
+      "https://blogs.soas.ac.uk/archives/2020/03/16/womens-history-month-2020-semane-setlhoko-khama/00001-7/"
+    ],
+    [
+      "Kutlwano，塞罗韦中心的形成",
+      "https://kutlwano.gov.bw/mobile/kut-article-teaser-detail.php?aid=273&cid=25&mid=81"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "bw_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。右侧人物的浅色系头布、花纹深裙、高领、胸前垂饰和浅袖口均可从原照辨认，复原相应部位和层叠关系一致。站姿裙量、原衣色相及鞋履为示意。",
+    "promptSummary": "独立成年模特穿带密集浅散纹和胸前多股流苏的深灰长袖长裙，配浅头布和浅色袖口；仅取档案右边成年人的衣饰。"
+  }
+}

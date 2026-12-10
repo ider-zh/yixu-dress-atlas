@@ -1,0 +1,48 @@
+{
+  "id": "bw-francistown-wenela-brimmed-hat-1964",
+  "title": "弗朗西斯敦机场劳动移民的软檐帽与浅裤",
+  "country": "博茨瓦纳",
+  "region": "非洲",
+  "botswanaRegion": "弗朗西斯敦与东北",
+  "botswanaPeriod": "贝专纳保护国时期",
+  "date": 1964,
+  "yearRange": [
+    1964,
+    1964
+  ],
+  "when": "1964年，所刊档案照片注明",
+  "indexPlace": "博茨瓦纳 · 弗朗西斯敦机场（Francistown），拍摄地",
+  "place": "弗朗西斯敦机场（Francistown），拍摄地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "夹克、衬衣、浅色裤装，纤维及帽料未详",
+  "short": "照片左起第二位旅客戴低顶深色软檐帽，穿略深的敞开短外衣，浅内衫与浅直筒长裤。",
+  "background": "南部非洲移民史项目将这张照片注明为1964年劳动移民在弗朗西斯敦从 Wenela 的改装机下机。弗朗西斯敦是劳工前往约翰内斯堡矿区途中的交通枢纽，这一照片记录的是旅途便装。",
+  "caveat": "画面为黑白全景，具体国籍、姓名、帽料、衣物纤维、内衫花纹、外套明袋和鞋型不可确认。展陈图只据明暗关系与可见结构，省略包裹和背景。",
+  "sources": [
+    [
+      "Independent Africans · 1964年弗朗西斯敦下机照片与图注",
+      "https://independentafricans.wixsite.com/home/wenela"
+    ],
+    [
+      "DailyNews · 弗朗西斯敦劳工招募史",
+      "https://dailynews.gov.bw/news-detail/39084"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（中西工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照飞机前左二旅客，软檐深帽、开襟深外衣及浅内衫与浅裤的明暗组合一致。外衣袖长、鞋面和纹样由模型中性补示；复原无机场原姿态。",
+    "promptSummary": "复原照片左起第二人的深软檐帽、敞开夹克、浅衬衣和松身浅裤，以全新模特表现独立站姿。"
+  }
+}
