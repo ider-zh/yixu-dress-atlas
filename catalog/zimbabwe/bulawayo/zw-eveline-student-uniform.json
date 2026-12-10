@@ -1,0 +1,45 @@
+{
+  "id": "zw-eveline-student-uniform",
+  "title": "布拉瓦约伊芙琳高中的蓝衬衣与深色针织校服",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "布拉瓦约",
+  "zimbabwePeriod": "独立后的津巴布韦",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 7 月见刊",
+  "indexPlace": "津巴布韦 · 布拉瓦约，伊芙琳高中",
+  "place": "布拉瓦约，伊芙琳高中",
+  "group": [
+    "女性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻照片"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻照片",
+  "material": "衬衫及裙装织物、针织外套；纤维未详",
+  "short": "一位 18 岁毕业班学生坐在照片前排，校服可见亮蓝翻领、深棕 V 领套衫及窄红领带，膝前也露出亮蓝裙面。",
+  "background": "联合国儿童基金会津巴布韦办公室在 2026 年 7 月刊出这组照片，原报道关注学生参与校园循环利用项目。图注明确前排拍摄对象为 18 岁。",
+  "caveat": "配色有彩色照片可核。源图为坐姿，裙摆长度、后片和鞋袜资料有限，复原图以简单剪裁补足。服饰取自照片，人物采用独立虚构模特。",
+  "sources": [
+    [
+      "UNICEF 津巴布韦 · 伊芙琳高中，前排学生照片和图注",
+      "https://www.unicef.org/zimbabwe/stories/bulawayo-iconic-school-takes-lead-self-sustenance-initiatives"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（东北工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "保留亮青蓝衬衣和裙面、深棕 V 领针织衫、窄暗红领带。独立站姿年轻女性，避免复制真实学生身份和教室背景。"
+  }
+}

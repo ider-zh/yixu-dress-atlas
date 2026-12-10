@@ -1,0 +1,48 @@
+{
+  "id": "zw-manyika-wrapped-cloth-early1900s",
+  "title": "穆塔萨首领合影中的裹布与圆形坠饰",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "马尼卡兰与东部高地",
+  "zimbabwePeriod": "殖民扩张与英属南非公司时期",
+  "date": 1905,
+  "yearRange": [
+    1900,
+    1909
+  ],
+  "when": "1900 年代（明信片图集宽年代）",
+  "indexPlace": "津巴布韦 · 马尼卡兰与东部高地 · 马尼卡地区（原图无村名）",
+  "place": "马尼卡兰与东部高地 · 马尼卡地区（原图无村名）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "平纹外观的织物和绳状项链，坠饰质地待考",
+  "short": "以合影后排最右站立者为据，胸前裹布露出肩部，腰以下有较宽的垂褶，靠近锁骨下方戴醒目的浅色圆形坠饰。",
+  "background": "现存明信片由 Rhodesia to Zimbabwe 图集收录，编目为 20 世纪初马尼卡首领穆塔萨与伴侣的合影。后排最右穿着者的上缘和垂褶可与同图其他人物不同的衣裳相互对照。",
+  "caveat": "照片不能确认色彩、纤维、坠饰材料或裹布的系结方法，图中相邻人物遮挡下摆。主图以低饱和色示意，补足下摆的宽度和长度、裹布层数和脚部。",
+  "sources": [
+    [
+      "Rhodesia to Zimbabwe 历史明信片图集，Chief Mutasa (& wives)",
+      "https://www.rhodesiatozimbabwe.com/photographs"
+    ],
+    [
+      "明信片影像，存于图集的图像服务器",
+      "https://static.wixstatic.com/media/af5c46_f5828e5d16de4d779e3e00f2e834c92e~mv2.jpeg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "zw_south",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立真人呈现后排右侧穿着者的直胸缘裹布、宽下摆和圆形坠饰。"
+  }
+}

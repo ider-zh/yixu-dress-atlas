@@ -1,0 +1,48 @@
+{
+  "id": "zw-chikomba-health-worker-2023",
+  "title": "奇孔巴高龄乡村卫生工作者的格纹衫与遮阳帽",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "马绍纳兰",
+  "zimbabwePeriod": "独立后的津巴布韦",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年（3 月刊行）",
+  "indexPlace": "津巴布韦 · 马绍纳兰 · 东马绍纳兰省奇孔巴区奇瓦希拉村",
+  "place": "马绍纳兰 · 东马绍纳兰省奇孔巴区奇瓦希拉村",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实影像"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实影像",
+  "material": "织物阔檐帽及细格上衣，纤维未注明",
+  "short": "报道首图中的 67 岁卫生工作者穿冷色细格翻领纽扣上衣，戴红褐色软阔檐遮阳帽。",
+  "background": "UNICEF Zimbabwe 于 2023 年刊行对 Wisma Mugano 的报道，Dorothy Meki 拍摄人物照片。报道同时给出她所在的奇瓦希拉村及年龄。",
+  "caveat": "可见范围为上半身，主图也止于腰部。原帽有织唛，主图省略具体字样。照片记录个人穿着，未记载有制式要求。",
+  "sources": [
+    [
+      "UNICEF Zimbabwe，Wisma Mugano: A village health worker’s dedicated life of service，Dorothy Meki 摄",
+      "https://www.unicef.org/zimbabwe/stories/wisma-mugano-village-health-workers-dedicated-life-service"
+    ],
+    [
+      "UNICEF Zimbabwe 报道首图，2023 年",
+      "https://www.unicef.org/zimbabwe/sites/unicef.org.zimbabwe/files/styles/hero_desktop/public/wizma%206.jpg.webp?itok=4pj8TVvQ"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "zw_south",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立年长真人上半身造型呈现细格纹、宽尖领、门襟纽扣与软阔檐帽。"
+  }
+}

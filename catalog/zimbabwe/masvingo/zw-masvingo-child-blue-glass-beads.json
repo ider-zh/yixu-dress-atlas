@@ -1,0 +1,50 @@
+{
+  "id": "zw-masvingo-child-blue-glass-beads",
+  "title": "大津巴布韦附近儿童的蓝色玻璃珠串",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "马斯温戈与南部高原",
+  "zimbabwePeriod": "殖民扩张与英属南非公司时期",
+  "date": 1903,
+  "yearRange": [
+    1902,
+    1904
+  ],
+  "when": "1902–1904年（田野记录）",
+  "indexPlace": "津巴布韦 · 今马斯温戈省，大津巴布韦附近莫加贝聚落",
+  "place": "今马斯温戈省，大津巴布韦附近莫加贝聚落",
+  "group": [
+    "儿童",
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "项链"
+  ],
+  "evidence": true,
+  "evidenceType": "项链",
+  "material": "蓝色玻璃珠",
+  "short": "以当地合照前排偏左的儿童为依据呈现短珠串。同页文字记录儿童也佩戴绿松石蓝色玻璃珠。",
+  "background": "Hall 记下当地成人和儿童都佩戴蓝色玻璃珠。图版里，前排偏左、站在一名成年女性右侧的年幼穿戴者有贴颈的单串项链，可与文字所述用料和颜色对读。",
+  "caveat": "照片为黑白，个体珠串的颜色无法从图中独证，蓝色来自同页地区文字。复原独立生成儿童模特，以现代、完整覆盖的素衣作为展陈底衣。",
+  "sources": [
+    [
+      "R. N. Hall，第96页莫加贝聚落女性与女孩合影",
+      "https://www.gutenberg.org/files/62501/62501-h/62501-h.htm#i_096"
+    ],
+    [
+      "R. N. Hall，第96页文字，蓝色玻璃珠及佩戴年龄",
+      "https://www.gutenberg.org/files/62501/62501-h/62501-h.htm#Page_96"
+    ]
+  ],
+  "reference": "images/zw-masvingo-child-blue-glass-beads-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "依Hall 合照前排偏左儿童的短单串与同页蓝色玻璃珠文字，用完全穿着素色现代上衣的虚构儿童作项链示意。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "R. N. Hall 著作第96页，原图题名 Makalanga Women and Girls at the Mogabe’s Kraal, Zimbabwe。Project Gutenberg 公共领域数字化，完整图版。"
+}

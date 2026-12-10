@@ -1,0 +1,48 @@
+{
+  "id": "zw-buhera-school-2021",
+  "title": "布赫拉马鲁梅小学学生的蓝裙校服",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "马尼卡兰与东部高地",
+  "zimbabwePeriod": "独立后的津巴布韦",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年（报道刊行）",
+  "indexPlace": "津巴布韦 · 马尼卡兰与东部高地 · 布赫拉区马鲁梅小学",
+  "place": "马尼卡兰与东部高地 · 布赫拉区马鲁梅小学",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实影像"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实影像",
+  "material": "针织外衣与长袜，裙和鞋材料未注明",
+  "short": "UNICEF 报道首图前景靠右坐姿学生穿深蓝长袖上衣、蓝裙、蓝底浅条长袜和深色鞋，当时课堂上戴口罩。",
+  "background": "UNICEF 的 2021 年当地图文报道记录风灾后布赫拉区小学的学习环境。颜色可与该报道的彩照直接核对。",
+  "caveat": "学校地点来自报道正文，首图未另外标课堂或学生姓名。针织纤维、裙子的裁剪细节和口罩材质未记录。",
+  "sources": [
+    [
+      "UNICEF Zimbabwe，Satchels of hope for cyclone affected schools in Manicaland，Humphrey Ndoro 摄",
+      "https://www.unicef.org/zimbabwe/stories/satchels-hope-cyclone-affected-schools-manicaland"
+    ],
+    [
+      "UNICEF Zimbabwe 报道首图，2021 年",
+      "https://www.unicef.org/zimbabwe/sites/unicef.org.zimbabwe/files/styles/hero_desktop/public/Satchel%20Classroom1.jpg.webp?itok=lTH3XWoE"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "zw_south",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "用一位匿名学生和中性背景独立呈现深蓝上衣、蓝裙、蓝袜浅条及口罩。"
+  }
+}

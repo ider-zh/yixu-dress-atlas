@@ -3507,3 +3507,41 @@ test("DR Congo's documented regions and age and sex filters use verified records
   }
   assert(records.every(item => item.imageReview?.status === "verified"));
 });
+
+test("Zimbabwe lists its eight historical periods before record data is loaded", () => {
+  const atlas = load("?view=time&country=津巴布韦",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "津巴布韦"))');
+  assert.equal(atlas.node("#heading").textContent, "津巴布韦服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#zimbabwe-region-filter").hidden, true);
+});
+
+test("Zimbabwe combines locality and period on a direct record link", () => {
+  const query = new URLSearchParams({ view: "time", country: "津巴布韦",
+    zimbabweRegion: "哈拉雷", period: "单方面独立宣言与建国前夕" });
+  const atlas = load("?" + query + "#zw-harare-street-white-shift-1977");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#zimbabwe-region").value, "哈拉雷");
+  const items = Array.from(atlas.evaluate("getItems().map(item => item.id)"));
+  assert(items.includes("zw-harare-street-white-shift-1977"));
+  assert(items.includes("zw-salisbury-township-1977"));
+  assert.equal(items.length, 2);
+  atlas.evaluate('setCountry("刚果民主共和国")');
+  assert.equal(atlas.node("#zimbabwe-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("zimbabweRegion"), false);
+});
+
+test("Zimbabwe's dress evidence spans regions and ages", () => {
+  const atlas = load("?view=time&country=津巴布韦");
+  const records = atlas.evaluate("getItems()");
+  for (const region of ["布拉瓦约", "北马塔贝莱兰", "南马塔贝莱兰", "马绍纳兰",
+    "哈拉雷", "马斯温戈与南部高原", "马尼卡兰与东部高地"]) {
+    assert(records.some(item => item.zimbabweRegion === region), region);
+  }
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified"));
+});

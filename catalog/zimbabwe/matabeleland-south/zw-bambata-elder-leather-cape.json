@@ -1,0 +1,48 @@
+{
+  "id": "zw-bambata-elder-leather-cape",
+  "title": "班巴塔洞附近恩德贝莱长者的皮披肩与布裙",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "南马塔贝莱兰",
+  "zimbabwePeriod": "南罗得西亚殖民政府与联邦时期",
+  "date": 1929,
+  "yearRange": [
+    1929,
+    1929
+  ],
+  "when": "1929 年",
+  "indexPlace": "津巴布韦 · 南马塔贝莱兰省马托博，班巴塔洞附近",
+  "place": "南马塔贝莱兰省马托博，班巴塔洞附近",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "皮革、织物；皮种与纤维未详",
+  "short": "一位北恩德贝莱长者在班巴塔洞附近穿着不规则下缘的皮披肩，里面搭一条清楚可见的布裙。",
+  "background": "藏品是 1929 年阿姆斯特朗采集的黑白玻璃幻灯片。剑桥馆将站立人物记为年长北恩德贝莱女性。当地的北恩德贝莱人也是历史文献中的 Matabele。",
+  "caveat": "黑白小幅照片只支持披肩和布裙的叠穿关系、可见外轮廓。高领短袖内搭是复原图为遮覆补入的，源照无法确认；裙长、色彩及皮种也未知。",
+  "sources": [
+    [
+      "剑桥大学考古与人类学博物馆 · LS.167770.LAR",
+      "https://collections.maa.cam.ac.uk/photographs/461251/"
+    ],
+    [
+      "津巴布韦国家博物馆和纪念遗址管理机构 · 班巴塔洞",
+      "https://www.nmmz.co.zw/national-monuments-of-zimbabwe/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（东北工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立年长女性，保留粗皮披肩的不规则垂落与露出的素面布裙轮廓，用低饱和假设色，并为复原穿着补入素色高领短袖。"
+  }
+}

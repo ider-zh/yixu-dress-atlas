@@ -1,0 +1,45 @@
+{
+  "id": "zw-bulawayo-strike-striped-knit",
+  "title": "布拉瓦约市政工人集会中的横纹套衫",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "布拉瓦约",
+  "zimbabwePeriod": "南罗得西亚殖民政府与联邦时期",
+  "date": 1961,
+  "yearRange": [
+    1961,
+    1961
+  ],
+  "when": "1961 年，9 月见刊",
+  "indexPlace": "津巴布韦 · 布拉瓦约",
+  "place": "布拉瓦约",
+  "group": [
+    "男性",
+    "成人",
+    "工人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "针织物；纱线成分未详",
+  "short": "《Contact》记录市政工人静坐集会的封面照片中，前排偏左男子穿深浅横纹 V 领套衫，领里能看见浅色圆领内衣。",
+  "background": "照片见 1961 年 9 月 21 日《Contact》卷 4、期 19 封面。内页后续报道讨论市政工会与议会商定的工时、病假、工资等改动。该套装提供布拉瓦约劳动者在公开集会中的城市便装实例。",
+  "caveat": "照片未写工人姓名，源图也没显示这个人的裤脚和鞋。配色、完整裤装及鞋是示意搭配，套衫仅能确定明暗条纹和局部织纹。",
+  "sources": [
+    [
+      "South African History Online 馆藏 · 《Contact》卷 4 期 19，封面和内页",
+      "https://sahistory.org.za/sites/default/files/archive-files/Ctv4n1961.pdf#page=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（东北工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "以前排偏左、横纹最醒目的坐姿男子为衣物来源，用独立站姿模特重现深浅横纹、V 领和内搭浅圆领。"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "zw-harare-street-white-shift-1977",
+  "title": "索尔兹伯里街景中的浅色无袖短裙",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "哈拉雷",
+  "zimbabwePeriod": "单方面独立宣言与建国前夕",
+  "date": 1977,
+  "yearRange": [
+    1977,
+    1977
+  ],
+  "when": "1977 年，照片档案日期",
+  "indexPlace": "津巴布韦 · 索尔兹伯里（今哈拉雷）一处城市居住区，档案未细记街段",
+  "place": "索尔兹伯里（今哈拉雷）一处城市居住区，档案未细记街段。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案纪实照片",
+  "material": "浅色织物，纤维不详",
+  "short": "照片左后方背景里的穿者着浅色无袖衣身，裙摆在膝部附近，侧视略外展，未见明显外露腰带。",
+  "background": "纪实照片记录记者在 1977 年索尔兹伯里的街头活动。条目取后景侧身站立者，作为当时城市街头可见的一例日常轮廓。",
+  "caveat": "人物在画面较远处，头部被裁去，性别、年龄索引为服饰观察与展示用途。领口、扣合、确切色值、裙摆实际长度及鞋面不可确定。复原只强调浅色无袖轮廓。",
+  "sources": [
+    [
+      "Rolph31000 提供 · 1977 年索尔兹伯里街头档案照片，CC BY-SA 4.0",
+      "https://commons.wikimedia.org/wiki/File:1977_Rhodesie-Zimbabwe_Salisbury-Harare_JC-Tirat-dans-township.jpg"
+    ]
+  ],
+  "reference": "images/zw-harare-street-white-shift-1977-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（东北工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "不同姿势的匿名成年模特示范浅色无袖短裙与略外展衣摆。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "1977 年索尔兹伯里街头档案照片，Rolph31000 提供，维基共享资源，CC BY-SA 4.0。证据预览保留全幅构图，缩小并转为 WebP。"
+}

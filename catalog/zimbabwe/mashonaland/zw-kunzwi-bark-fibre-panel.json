@@ -1,0 +1,54 @@
+{
+  "id": "zw-kunzwi-bark-fibre-panel",
+  "title": "昆兹维青年女性几何纹树皮纤维衣片",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "马绍纳兰",
+  "zimbabwePeriod": "殖民扩张与英属南非公司时期",
+  "date": 1891,
+  "yearRange": [
+    1891,
+    1891
+  ],
+  "when": "1891年（采集记录）",
+  "indexPlace": "津巴布韦 · 今东马绍纳兰省，戈罗蒙齐东南的昆兹维聚落",
+  "place": "今东马绍纳兰省，戈罗蒙齐东南的昆兹维聚落",
+  "group": [
+    "女性",
+    "青年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "衣片"
+  ],
+  "evidence": true,
+  "evidenceType": "衣片",
+  "material": "树皮纤维",
+  "short": "1891年图版记录一块纤维衣片，主体紧密织出几何纹，下面垂落长短不一的流苏。",
+  "background": "Bent 在昆兹维聚落记录了一件供年轻女性穿用的小衣片，强调树皮纤维的编织和几何纹样。图版单独拍摄实物，能看出致密织片与疏松垂边。",
+  "caveat": "史料未记绝对尺寸、原有色彩及完整系法。图中束在腰前是依据形制提出的穿法示意。素色底衣为现代衬托。",
+  "sources": [
+    [
+      "J. Theodore Bent，第310页 Woman’s Dress of Woven Bark Fibre",
+      "https://www.gutenberg.org/files/69067/69067-h/69067-h.htm#p310"
+    ],
+    [
+      "Zimbabwe Field Guide，1891年旅程及昆兹维聚落位置，注43",
+      "https://www.zimfieldguide.com/sites/masvingo/bent%E2%80%99s-archaeological-expedition-great-zimbabwe-1891-and-prominent-part-played-mabel-bent"
+    ],
+    [
+      "《Heritage of Zimbabwe》17卷，昆兹维聚落位置图",
+      "https://www.history.co.zw/wp-content/uploads/2024/02/H17-final-with-missing-end-page.pdf#page=119"
+    ]
+  ],
+  "reference": "images/zw-kunzwi-bark-fibre-panel-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "依Bent 第310页衣片保留紧密几何纹、矩形小幅和不齐流苏，由独立虚构青年女性模特在中性底衣外示范一项假定腰系方式。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "J. Theodore Bent 著作第310页，原图题名 Woman’s Dress of Woven Bark Fibre。Project Gutenberg 公共领域数字化，完整图版。"
+}

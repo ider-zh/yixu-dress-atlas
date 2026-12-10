@@ -1,0 +1,48 @@
+{
+  "id": "zw-umguza-kalanga-shoulder-band",
+  "title": "乌姆古扎卡兰加男子的钮饰斜带与贝壳颈饰",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "北马塔贝莱兰",
+  "zimbabwePeriod": "殖民扩张与英属南非公司时期",
+  "date": 1905,
+  "yearRange": [
+    1905,
+    1905
+  ],
+  "when": "1905 年",
+  "indexPlace": "津巴布韦 · 北马塔贝莱兰省乌姆古扎，布拉瓦约近郊",
+  "place": "北马塔贝莱兰省乌姆古扎，布拉瓦约近郊",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "扣钮、贝壳；肩带基底和腰间覆盖物材质未详",
+  "short": "1905 年，哈登在乌姆古扎拍摄的一位卡兰加男子斜佩一列较大的扣钮，颈前则环列短贝壳饰。",
+  "background": "剑桥馆的原编目卡把画面左侧人物记作卡兰加人，并明确标出钮饰肩带和贝壳项链。乌姆古扎旧档常与布拉瓦约并列，如今该区属北马塔贝莱兰。",
+  "caveat": "历史归属来自殖民时期编目，该服饰仅代表这张合照左侧人物。黑白照可见腰间覆盖物的质感，遮挡部分的长度、下装结构和全部色彩均属推测。",
+  "sources": [
+    [
+      "剑桥大学考古与人类学博物馆 · P.7400.ACH1",
+      "https://collections.maa.cam.ac.uk/photographs/300672/"
+    ],
+    [
+      "乌姆古扎乡村地区议会 · 行政地理",
+      "https://umguzardc.org.zw/about/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（东北工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "只依据源照左侧成人，保留从右肩斜至左腰的单排大钮饰、颈前短贝壳与腰间粗质覆盖物，用独立成年模特更换姿势和背景。"
+  }
+}

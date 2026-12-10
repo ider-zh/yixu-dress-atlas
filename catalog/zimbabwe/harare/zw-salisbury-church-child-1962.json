@@ -1,0 +1,44 @@
+{
+  "id": "zw-salisbury-church-child-1962",
+  "title": "索尔兹伯里教会家庭合影中的女童连衣裙",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "哈拉雷",
+  "zimbabwePeriod": "南罗得西亚殖民政府与联邦时期",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年（12 月刊行）",
+  "indexPlace": "津巴布韦 · 哈拉雷（当时称索尔兹伯里）",
+  "place": "哈拉雷（当时称索尔兹伯里）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "织物连衣裙与浅色发带，纤维待考",
+  "short": "影像前排中央偏左、深色背带装穿着者旁的小女孩穿浅色无袖连衣裙，腰下为展开裙摆，额前有浅色发带。",
+  "background": "1962 年 12 月《Southern African Division Outlook》封面的节日合影记录索尔兹伯里一处教会总部职员及家庭。前排地面坐着的儿童让这次特定场合的童装有据可查。",
+  "caveat": "原图为群像印刷网点，无法确认细小花纹、纤维、鞋或裙摆站立时的确切长度。主图使用中性色并以站姿表现可见的裁剪关系。",
+  "sources": [
+    [
+      "南部非洲分会《Southern African Division Outlook》，1962 年 12 月 15 日封面",
+      "https://documents.adventistarchives.org/Periodicals/SADO/SADO19621215-V60-12.pdf#page=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "zw_south",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "用独立真人模特呈现浅色发带、无袖连衣裙与腰部展开的裙身。"
+  }
+}
