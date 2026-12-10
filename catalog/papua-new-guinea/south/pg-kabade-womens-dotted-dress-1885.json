@@ -1,0 +1,56 @@
+{
+  "id": "pg-kabade-womens-dotted-dress-1885",
+  "title": "卡巴德教师合照中的点纹长袖长裙",
+  "country": "巴布亚新几内亚",
+  "region": "大洋洲",
+  "pngRegion": "巴布亚湾、中央省与西部低地",
+  "pngPeriod": "英属新几内亚与德属新几内亚",
+  "date": 1885,
+  "yearRange": [
+    1885,
+    1885
+  ],
+  "when": "1885 年拍摄，1887 年刊于图版十八",
+  "indexPlace": "巴布亚新几内亚 · 今巴布亚新几内亚中央省，阿罗阿河一带卡巴德（Kabade，今亦写 Gabadi）",
+  "place": "今巴布亚新几内亚中央省，阿罗阿河一带卡巴德（Kabade，今亦写 Gabadi）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史摄影图版",
+    "长袖",
+    "点纹",
+    "长裙",
+    "早期教育"
+  ],
+  "evidence": true,
+  "evidenceType": "历史摄影图版",
+  "material": "深浅相间的织物，纤维、染色与印纹工艺未知",
+  "short": "前排白衣儿童右侧的成年女性穿深底长袖衣，领口较高。浅色细点布满上身和下裙，裙长至脚边并有垂褶。",
+  "background": "约翰·威廉·林特随行拍摄的黑白照片刊于 1887 年《Picturesque New Guinea》图版十八，标题为卡巴德地区教师。前排几位女性与白衣男童、浅色上衣长裤的成年人同框，为十九世纪末同一场合的布制成衣留下不同形制。",
+  "caveat": "图版没记女性姓名、职业或身份。黑白照片看不出确切原色及布料，坐姿遮住完整衣长和腰部结构。示范采用灰阶、较长衣摆与近似点纹，连衣式剪裁按可见轮廓推定。",
+  "sources": [
+    [
+      "J. W. Lindt，《Picturesque New Guinea》图版 XVIII，Native Teachers, Kabade District",
+      "https://upload.wikimedia.org/wikipedia/commons/e/ed/Picturesque_New_Guinea_%28IA_picturesquenewgu00lind%29.pdf#page=137"
+    ],
+    [
+      "公版摄影图版及 1885 年著录",
+      "https://commons.wikimedia.org/wiki/File:Picturesque_New_Guinea_Plate_XVIII_-_Native_teachers,_Kabade_District.jpg"
+    ],
+    [
+      "澳大利亚国立大学太平洋手稿局，1983 年阿罗阿河地区土地调查目录",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/report-number-499-soil-survey-and-land-use-potential-of-the-aroa-river-area-central-province-110pp-no-map-on-file-includes-map-with-scale-1-100-3%3Bisad?sf_culture=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "高地工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。史料前排白衣儿童右侧的点纹上、下装有较高领口与长袖，多处可见浅细点与深底及裙边垂褶。新图呈长至脚边的连衣式轮廓，腰缝、袖口与衣摆全长据条目注明为推定。",
+    "promptSummary": "根据前排白衣儿童右侧女性展示高领、深底细点、长袖和下摆垂褶，以独立灰阶站姿保留未知原色。"
+  }
+}
