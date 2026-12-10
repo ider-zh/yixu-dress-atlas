@@ -1,0 +1,50 @@
+{
+  "id": "ao-mbanza-child-pale-tunic-1912",
+  "title": "姆班扎刚果约1912年合影中儿童的浅短袖套头衣",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "扎伊尔与北部刚果",
+  "angolaPeriod": "葡萄牙殖民扩张与统治",
+  "date": 1912,
+  "yearRange": [
+    1910,
+    1914
+  ],
+  "when": "约1912 年（合影估计年代）",
+  "indexPlace": "安哥拉 · 圣萨尔瓦多（São Salvador），今姆班扎刚果（Mbanza Kongo），合影拍摄地",
+  "place": "圣萨尔瓦多（São Salvador），今姆班扎刚果（Mbanza Kongo），合影拍摄地",
+  "group": [
+    "儿童",
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "浅色织物；纤维待考",
+  "short": "合影最右下的小童着无显见翻领的浅色宽松套头衣，露出前臂。相近明度的软布下层由坐姿遮住细节。",
+  "background": "Wikimedia Commons 所收档案，转引《Kongo in the Age of Empire, 1860–1913》，题注明确地点为圣萨尔瓦多。单取画面最右方、躺卧男子右侧盘坐的小童，不使用成年群像作为儿童服饰的证据。",
+  "caveat": "年龄仅按画面中的儿童外观归类，缺乏本人身份和精确岁数。原照只支持衣身宽松、短袖与大致明暗；裤型、衣长、领口细工与颜色均未确定。",
+  "sources": [
+    [
+      "约1912年圣萨尔瓦多合影，Wikimedia Commons，题注注明原书与估计年代",
+      "https://commons.wikimedia.org/wiki/File:Group_portrait_in_S%C3%A3o_Salvador_2.jpg"
+    ],
+    [
+      "UNESCO 姆班扎刚果世界遗产资料",
+      "https://whc.unesco.org/en/list/1511/"
+    ]
+  ],
+  "reference": "images/ao-mbanza-child-pale-tunic-1912-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_central",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。合影最右下儿童见浅色宽短袖衣和露前臂，与复原相符。短开领、完整下装与赤足站姿为示意。",
+    "promptSummary": "独立学龄儿童站姿，按最右下小童复原无翻领、露前臂的浅色宽套头上衣，浅下装只说明影调。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "匿名，约1912年姆班扎刚果合影，来源标为《Kongo in the Age of Empire, 1860–1913》，Wikimedia Commons 公有领域标记 1.0。原图完整转为 WebP。"
+}

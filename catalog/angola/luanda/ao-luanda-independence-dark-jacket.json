@@ -1,0 +1,48 @@
+{
+  "id": "ao-luanda-independence-dark-jacket",
+  "title": "罗安达独立宣告现场的深色翻领外衣",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "罗安达与近郊",
+  "angolaPeriod": "独立建国与内战时期",
+  "date": 1975,
+  "yearRange": [
+    1975,
+    1975
+  ],
+  "when": "1975 年 11 月 11 日，档案图片",
+  "indexPlace": "安哥拉 · 罗安达，今五一广场（Largo 1º de Maio），档案拍摄地",
+  "place": "罗安达，今五一广场（Largo 1º de Maio），档案拍摄地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片中的公共场合服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片中的公共场合服饰",
+  "material": "织物外套、浅色衬衣；纤维未详",
+  "short": "宣告照片中，画面中央靠右、戴眼镜的男子穿深色翻领外衣，颈前露出浅色衬衣。",
+  "background": "人类学家 Ruy Llera Blanes 发表的档案图 1 记录了 1975 年 11 月 11 日安哥拉独立宣告现场。条目按画面位置选取穿着者可见的外衣与衣领关系。",
+  "caveat": "人群和话筒遮挡部分衣服。具体颜色、颈前深色部分是否为领带、衫袖及下装未能确认；展示采用独立模特与中性深色。",
+  "sources": [
+    [
+      "Ruy Llera Blanes，独立现场档案照片，图 1",
+      "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/eb54452f-ccd4-4cbf-86b6-c2ab9c249cad/content#page=5"
+    ],
+    [
+      "安哥拉官方历史，1975 年独立",
+      "https://www.angola50anos.gov.ao/pt/Historial-de-Angola"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。Dark notched lapels and exposed pale point collar plainly correspond to the dated source. The visible light placket avoids committing to a tie. Distinct age, face, haircut, absent eyewear and no public backdrop keep the model distinct from the speaker.",
+    "promptSummary": "从现场黑白影像提取深色翻领外套与浅色尖领衬衫，独立成年男模展示，画中物件略去。"
+  }
+}

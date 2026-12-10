@@ -1,0 +1,44 @@
+{
+  "id": "ao-cabinda-green-medallion-pink-headwrap",
+  "title": "卡宾达亮粉色头布与黄褐底绿纹印花衣",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "卡宾达飞地",
+  "angolaPeriod": "和平时期的安哥拉",
+  "date": 2014,
+  "yearRange": [
+    2014,
+    2014
+  ],
+  "when": "2014 年（照片见该年出版研究，摄制年不详）",
+  "indexPlace": "安哥拉 · 卡宾达省，图像标记及论文所载；具体地点未载",
+  "place": "卡宾达省，图像标记及论文所载；具体地点未载",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方服饰照片"
+  ],
+  "evidence": true,
+  "evidenceType": "地方服饰照片",
+  "material": "印花织物、素色头布；纤维未详",
+  "short": "图左近景女子包亮粉色披后头布，着黄褐底短袖印花衣，大块同心绿色圆角菱纹醒目。",
+  "background": "André Ndoqui Júnior 2014年关于卡宾达卡巴桑戈学校的论文在讨论地方社会时，以图10记录一组女子装束，图像下缘标‘PROVÍNCIA DE CABINDA’，署名 Luís Santos Mangoio。取左侧近景成人，保留粉色头布与绿纹印花配色。",
+  "caveat": "照片人物背侧朝镜，不能确认前身结构、原衣腰缝或准确裙长；主图仅依据可见配色、短袖、布面和包裹关系合理示意。年份为论文出版索引，非实拍年。",
+  "sources": [
+    [
+      "米纳斯吉拉斯联邦大学，André Ndoqui Júnior 论文图10，印刷页108（PDF 页107）",
+      "https://repositorio.ufmg.br/bitstreams/39eb21f4-4ac4-4777-9bf1-c973137609c2/download#page=107"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_central",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。图10最左近景的亮粉下垂头布、黄褐密纹布底、蓝边绿色圆角同心图案和短袖均与复原相符。腰缝、前身花纹、裙下缘位置属于由背侧照推知。",
+    "promptSummary": "取左侧绿纹女子，用独立成人女模示意亮粉头布向后垂与暖黄色底大块绿菱圆角印花，不复制群像或配件。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "ao-dundo-drummer-red-crossed-bands",
+  "title": "敦多附近鼓手的朱红交叉肩布",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "隆达地区",
+  "angolaPeriod": "葡萄牙殖民扩张与统治",
+  "date": 1960,
+  "yearRange": [
+    1959,
+    1960
+  ],
+  "when": "约 1959–1960 年摄，1961 年 9 月刊发",
+  "indexPlace": "安哥拉 · 北隆达敦多附近，报道所记表演场域",
+  "place": "北隆达敦多附近，报道所记表演场域",
+  "group": [
+    "男性",
+    "成人",
+    "表演者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "红色织物肩布、假发状头饰；纤维未详",
+  "short": "彩照鼓手将两股朱红宽布斜搭在胸前形成交叉，每条带上有数道深边细线，头戴深色长丝状头饰。",
+  "background": "沃尔克马尔·文策尔在 1961 年《国家地理》刊文的图注把照片人物认作鼓手，并将交叉布描述为当时安哥拉与刚果交界可见的搭法。卷末明确作者于 1960 年 1 月离开安哥拉，具体拍摄日未标。",
+  "caveat": "照片下缘和部分右侧被遮挡，头饰底座、布带背后固定、下装和面料不明。模特采用中性素底衣并独立呈现可见肩布。",
+  "sources": [
+    [
+      "Volkmar Wentzel，《Angola, Unknown Africa》，《国家地理》1961 年 9 月，敦多图版",
+      "https://www.isptundavala.ao/_files/ugd/a09383_74e38ae4cf3b41b89c3b6acf04f8d5db.pdf?index=true#page=16"
+    ],
+    [
+      "同一报道的采摄年月与刊载资料",
+      "https://www.isptundavala.ao/_files/ugd/a09383_74e38ae4cf3b41b89c3b6acf04f8d5db.pdf?index=true#page=39"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。朱红宽带交叉与深色细线吻合彩照，深色长丝头饰轮廓保留；内搭与构图作为展示处理。",
+    "promptSummary": "新人物，重点表现胸前朱红交叉宽布、细深边和深色长丝头饰。不复刻人物面貌或鼓的位置。"
+  }
+}

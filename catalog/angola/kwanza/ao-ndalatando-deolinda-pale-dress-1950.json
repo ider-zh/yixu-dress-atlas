@@ -1,0 +1,44 @@
+{
+  "id": "ao-ndalatando-deolinda-pale-dress-1950",
+  "title": "恩达拉坦多家庭照片中的浅色短袖衣裙",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "宽扎河流域",
+  "angolaPeriod": "葡萄牙殖民扩张与统治",
+  "date": 1950,
+  "yearRange": [
+    1950,
+    1950
+  ],
+  "when": "1950 年，原图题注",
+  "indexPlace": "安哥拉 · 北宽扎省恩达拉坦多（摄影时称 Vila Salazar），图注所记拍摄地",
+  "place": "北宽扎省恩达拉坦多（摄影时称 Vila Salazar），图注所记拍摄地",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "浅色织物；纤维未详",
+  "short": "家族合影最左侧的年轻人穿浅色短袖连衣裙，袖口圆软、前襟简洁，裙身在膝附近张开。",
+  "background": "帕拉联邦大学 2023 年论文图 10 重刊德奥琳达·罗德里格斯的家庭合影，图注标明她在画面最左侧、照片为 1950 年在 Vila Salazar 所摄。资料记载她生于 1939 年，拍摄时约 11 岁。",
+  "caveat": "照片呈灰阶且网点较粗，领口轮廓、裙摆细线和纤维的确切细节不可考；以一件暖白朴素短袖裙示意，不推定鞋帽和饰品。",
+  "sources": [
+    [
+      "帕拉联邦大学，Daélem M. R. Pinheiro 论文图 10，1950 年家庭照片",
+      "https://repositorio.ufpa.br/server/api/core/bitstreams/8a809453-e509-486f-a355-ce576df93a7d/content#page=75"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。最左侧人物浅连衣裙的短袖、简洁衣身和膝附近展开的裙摆保留；领口与接缝形态受印刷网点限制。",
+    "promptSummary": "独立少年模特穿暖白简洁短袖膝裙；仅依据源照最左人物的颜色关系和裙身轮廓。"
+  }
+}

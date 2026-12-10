@@ -1,0 +1,48 @@
+{
+  "id": "ao-cabinda-pale-crossover-wrap-1882",
+  "title": "十九世纪卡宾达男子的浅色交叠上衣与长裹布",
+  "country": "安哥拉",
+  "region": "非洲",
+  "angolaRegion": "卡宾达飞地",
+  "angolaPeriod": "地方政体与大西洋贸易",
+  "date": 1883,
+  "yearRange": [
+    1882,
+    1883
+  ],
+  "when": "1882–1883 年（原图册出版）",
+  "indexPlace": "安哥拉 · 卡宾达（Cabinda），旧图册题记所指；摄制地点未载",
+  "place": "卡宾达（Cabinda），旧图册题记所指；摄制地点未载",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "浅色织物；纤维未详",
+  "short": "图3右下单人照片可见倾斜的浅色低帽、浅色长袖衣与在身前下垂到踝部的不对称长裹布。",
+  "background": "Rocha 与 Matos 对十九世纪 Cunha Moraes 摄影图册的研究，在图3并列了1882–1883年图册的四幅照片。本条取题为‘Cabinda’的右下单人像，按图册归类记录卡宾达，人物姓名、拍摄地及服装场合未见标注。",
+  "caveat": "褐色旧照仅支持相对色调。前襟可见交叠，原扣合、动态系裹方式、帽材与鞋履均未能核实。",
+  "sources": [
+    [
+      "Rocha 与 Matos，Cunha Moraes 旧照研究，图3，印刷页176（PDF 页12）",
+      "https://periodicos.ufs.br/revtee/article/download/11685/pdf/34608#page=12"
+    ],
+    [
+      "巴西塞尔希培联邦大学期刊，论文书目",
+      "https://doi.org/10.20952/revtee.v12i31.11685"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ao_central",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。图3右下浅斜帽、长袖、交叠上衣和前置不对称长裹布与复原相符。褶数、卷边和裸脚为示意。",
+    "promptSummary": "仅取图3右下，独立成年男模示意斜戴浅便帽、浅长袖交叠上衣和下垂至踝的不对称浅裹布。"
+  }
+}
