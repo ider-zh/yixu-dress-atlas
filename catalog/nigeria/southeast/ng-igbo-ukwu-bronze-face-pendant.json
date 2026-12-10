@@ -1,0 +1,56 @@
+{
+  "id": "ng-igbo-ukwu-bronze-face-pendant",
+  "title": "伊博－乌夸带背环的青铜人面坠饰",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "伊博东南腹地",
+  "nigeriaPeriod": "伊费、贝宁与北部城邦兴起",
+  "date": 900,
+  "yearRange": [
+    800,
+    999
+  ],
+  "when": "约公元 9—10 世纪，大英博物馆时间线约定在公元 900 年",
+  "indexPlace": "尼日利亚 · 今尼日利亚阿南布拉州伊博－乌夸，伊博·以赛亚遗址一带（发现地）",
+  "place": "今尼日利亚阿南布拉州伊博－乌夸，伊博·以赛亚遗址一带（发现地）",
+  "group": [
+    "成人",
+    "配饰示范"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古实物",
+    "青铜",
+    "坠饰",
+    "伊博－乌夸",
+    "失蜡铸造"
+  ],
+  "evidence": true,
+  "evidenceType": "考古实物",
+  "material": "考古件为铜合金；示意图悬挂绳与陪衬衣料为展示用。",
+  "short": "一件约 7.6 厘米高的人面坠饰，上端呈突起的饰冠轮廓；额颊可见成排刻线，背部留有大环。",
+  "background": "伊博－乌夸的失蜡铸造遗物包括多种形体各异的坠件。大英博物馆据背环提出本件可能挂在颈上，或附着在仪式服装上。",
+  "caveat": "本条只复现坠饰形制和颈挂的一种可能。系绳、具体佩戴高度、真人模特的性别、陪衬织物以及实物原来用法均无确证。表面深绿与褐色呈现的是现存文物色泽。",
+  "sources": [
+    [
+      "大英博物馆，《非洲王国时间线》伊博－乌夸条",
+      "https://www.britishmuseum.org/sites/default/files/2024-04/African_Kingdoms_Timeline.pdf"
+    ],
+    [
+      "Cleveland State University 开放教材，第 784、785 图（Af1956,15.1）",
+      "https://pressbooks.ulib.csuohio.edu/bright-continent/chapter/chapter-4-5-art-in-small-scale-communities/"
+    ],
+    [
+      "大英博物馆研究库，伊博·以赛亚的铜合金实物分析",
+      "https://britishmuseum.iro.bl.uk/entities/publication/01af6500-916e-4a9e-98aa-54c1ea769791"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。坠饰保持凸起饰冠、面额及双颊密刻线与暗绿金属外观，尺寸相对于真人胸口合理。挂绳、配衣和挂高在条目中列为展示。",
+    "promptSummary": "对照 Af1956,15.1 复现窄长人面、刻线与突起环形细节，以不同人物展示一件约 7.6 厘米高的可能颈挂形式。"
+  }
+}

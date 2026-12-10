@@ -1,0 +1,48 @@
+{
+  "id": "ng-nupe-elder-turban-layered-robe",
+  "title": "努佩年长男子的浅色缠头与黄罩袍",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "尼日尔河中游与中部地带",
+  "nigeriaPeriod": "索科托哈里发国与殖民扩张",
+  "date": 1911,
+  "yearRange": [
+    1910,
+    1912
+  ],
+  "when": "约1910–1912 年（考察时间；该图具体年份未题）",
+  "indexPlace": "尼日利亚 · 尼日尔河中游努佩地区（Nupe，展板主题）；确切地点未标",
+  "place": "尼日尔河中游努佩地区（Nupe，展板主题）；确切地点未标",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史绘画"
+  ],
+  "evidence": true,
+  "evidenceType": "历史绘画",
+  "material": "浅色头布、黄与浅黄褐色织物；纤维未见记载",
+  "short": "绘画右下角的老者戴浅色斜绕头布，下巴下有浅细层，外袍呈暖黄，宽袖下露出更浅的长袍。",
+  "background": "尼日利亚国家博物馆与纪念物委员会及弗罗贝纽斯研究所合办展览《Nigeria 100 Years Ago》，服饰展板右下人物明确标为年长的努佩男子。展览取材于1910–1912年考察；该幅小像没有另记地点或所画日期。",
+  "caveat": "黑白织物照片、长袍纸样与这幅肖像不是同一件衣服。绘画支持的颜色为画家所用色调，原有布料、罩袍闭合方式、袖口具体裁剪未知。复原沿用可辨色序和宽松叠穿，省略手杖。",
+  "sources": [
+    [
+      "尼日利亚国家博物馆与纪念物委员会、弗罗贝纽斯研究所《Nigeria 100 Years Ago》，努佩服饰展板第6页右下小像",
+      "https://www.frobenius-institut.de/images/stories/Ausstellungen/Nigeria/nupeland.pdf#page=6"
+    ],
+    [
+      "弗罗贝纽斯研究所展览说明，1910–1912 年考察背景",
+      "https://www.frobenius-institut.de/component/content/article?id=119%3Anigeria-100-years-ago"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。浅层头巾、赭外衣和较浅内袍对应速写；细节按画面可见范围处理。",
+    "promptSummary": "虚构努佩长者独立正面站姿，保留浅斜绕头巾、下巴浅布、暖黄宽罩袍与浅色及踝内层。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ng-lagos-studio-woman-1891",
+  "title": "拉各斯相关约鲁巴肖像中的浅底纹样头巾与深色肩披",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "拉各斯与西南沿海",
+  "nigeriaPeriod": "索科托哈里发国与殖民扩张",
+  "date": 1890,
+  "yearRange": [
+    1890,
+    1891
+  ],
+  "when": "约 1890 年（照片）；相册约 1891 年",
+  "indexPlace": "尼日利亚 · 拉各斯及西南沿海服饰语境；相册摄影者在拉各斯及阿克拉设有业务，单张拍摄地未详",
+  "place": "拉各斯及西南沿海服饰语境；相册摄影者在拉各斯及阿克拉设有业务，单张拍摄地未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "多层织物；原照未能明确纤维或染料",
+  "short": "浅底深纹头巾在发顶聚拢。深肩披两侧垂落，前襟打开并露出胸前浅布，外层深色腰裹下露出多处浅布边。",
+  "background": "Judith Byfield 在题为《Unwrapping Nationalism》的研究中刊出约 1891 年西非照相册中的这张单人像，原相册归入牛津 John Holt 文献。她以这张照片和拉各斯官邸聚会照展示十九世纪末可并存的穿衣方式。",
+  "caveat": "原相册以当时的类型化措辞题署，人物本人、具体摄影地和精确年代未详。不同布件的接缝、颜色及条纹来源不明；图中以站姿、素色与不同布料明度示意。",
+  "sources": [
+    [
+      "Judith Byfield，波士顿大学研究，原印刷页 4 的 Plate I，PDF 第 6 页",
+      "https://open.bu.edu/server/api/core/bitstreams/68ff5781-edea-49b7-80a0-ab6265a3d83a/content#page=6"
+    ],
+    [
+      "波士顿大学 OpenBU 研究书目",
+      "https://hdl.handle.net/2144/42126"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照原论文 Plate I，浅底深纹头巾、前襟打开的深肩披、露出的浅色胸布与错落下缘形成同样层次；复原为不同站姿和新人物，具体条纹与布件交叠仍属推定。",
+    "promptSummary": "成年独立女模，保留浅深相错的紧扎头巾、敞开暗肩披、胸前浅布和相叠深浅下裹。"
+  }
+}

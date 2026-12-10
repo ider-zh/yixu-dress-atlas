@@ -1,0 +1,50 @@
+{
+  "id": "ng-calabar-student-green-beret-2025",
+  "title": "卡拉巴尔中学生的绿色贝雷帽与竖条校服",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "卡拉巴尔与克罗斯河",
+  "nigeriaPeriod": "第四共和国",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年 10 月报道中的照片",
+  "indexPlace": "尼日利亚 · 今尼日利亚克罗斯河州卡拉巴尔；报道所指的玛格丽特·埃克波中学学生",
+  "place": "今尼日利亚克罗斯河州卡拉巴尔；报道所指的玛格丽特·埃克波中学学生",
+  "group": [
+    "女性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代影像",
+    "校服",
+    "贝雷帽",
+    "竖条纹",
+    "领带",
+    "学生"
+  ],
+  "evidence": true,
+  "evidenceType": "当代影像",
+  "material": "织物成分未见说明；可观察帽沿针织感、衣身细竖条与纯色领带。",
+  "short": "照片前景学生戴柔软的绿色贝雷帽，穿浅绿与白细竖条翻领衫，配纯绿色领带。",
+  "background": "联合国儿童基金会以卡拉巴尔中学生的红树林维护经历报道当地青少年。原报道页眉的活动照片中，前景的 15 岁学生和后方同伴都穿近似的绿白校服。",
+  "caveat": "照片集中于上身。独立穿着图更换人物、地点和姿势，仅示范帽、翻领条纹衫及领带；下装和学校标识未复原。",
+  "sources": [
+    [
+      "联合国儿童基金会尼日利亚，Greening The Future in Nigeria，2025 年 10 月 30 日",
+      "https://www.unicef.org/nigeria/stories/greening-future-nigeria"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。绿软帽、浅绿与白细条翻领衫和纯深绿领带的搭配与所选前景学生一致。生成对象、光线、场景和姿态独立。",
+    "promptSummary": "另造 15 岁学生的半身像，复现软绿色圆帽、绿白竖条翻领和单色领带。"
+  }
+}

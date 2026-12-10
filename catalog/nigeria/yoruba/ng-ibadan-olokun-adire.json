@@ -1,0 +1,48 @@
+{
+  "id": "ng-ibadan-olokun-adire",
+  "title": "伊巴丹奥洛昆靛蓝防染腰裹布",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "约鲁巴内陆",
+  "nigeriaPeriod": "英国殖民统治与自治",
+  "date": 1925,
+  "yearRange": [
+    1900,
+    1950
+  ],
+  "when": "20 世纪上半叶（馆藏断代）；1971 年在伊巴丹采集",
+  "indexPlace": "尼日利亚 · 奥约州伊巴丹（Ìbàdàn）；Oje 市场为采集地",
+  "place": "奥约州伊巴丹（Ìbàdàn）；Oje 市场为采集地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰",
+  "material": "棉布，靛蓝染料，手绘木薯淀粉防染",
+  "short": "正方形图格以靛蓝深浅表现花瓣、斜细线、密几何与棋盘格。长方形棉布适合在腰际重叠穿系。",
+  "background": "大英博物馆 Af1971,35.17，展览图录记为 Olebabehn 署名的奥洛昆（Olókun）纹样。该类 adire eleko 先用淀粉浆在布上绘图，浸靛后再去除浆层，使被覆盖的部分留下较浅的色调。",
+  "caveat": "证据图是平铺实物，没有这一件棉布原穿着者的照片。年长模特、素上衣、头巾、腰际重叠方向和鞋履均为示意。",
+  "sources": [
+    [
+      "大都会艺术博物馆，《The Essential Art of African Textiles》，图录第 8 件 Olokun，馆藏 Af1971,35.17",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/The_Essential_Art_of_African_Textiles_Design_Without_End.pdf#page=51"
+    ],
+    [
+      "Warwick 大学 Tierney 论文图 2.9，同一件馆藏的实物照，PDF 第 133 页",
+      "https://wrap.warwick.ac.uk/id/eprint/151081/1/WRAP_Theses_Tierney_2019.pdf#page=133"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照论文图 2.9，实物特征为横竖方格、中心连续浅色放射花瓣以及交错棋盘和几何深浅小格；裹布照片保留这些可辨结构。上衣、头布和围系均为示意。",
+    "promptSummary": "穿在腰际的半身长裹衣，保留深浅蓝方格、上下衔接的大花与细斜纹、棋盘格，素色上衣和简洁同色头巾只作陪衬。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ng-nupe-striped-wrapper-1902",
+  "title": "尼日尔河中游努佩女子的细条纹裹裙与素色长肩巾",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "尼日尔河中游与中部地带",
+  "nigeriaPeriod": "索科托哈里发国与殖民扩张",
+  "date": 1902,
+  "yearRange": [
+    1902,
+    1902
+  ],
+  "when": "1902 年（照片原书出版；拍摄日未载）",
+  "indexPlace": "尼日利亚 · 尼日尔河中游努佩地区（Nupe，图组文化归属），原书未注明拍摄地点",
+  "place": "尼日尔河中游努佩地区（Nupe，图组文化归属），原书未注明拍摄地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史印刷照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史印刷照片",
+  "material": "深浅条纹裹布、素色长肩巾、窄幅颈饰；纤维与颈饰成分未载",
+  "short": "右侧站立女子戴交叠深头布，穿深色裹胸和浅底密细条纹长裹裙。浅色素肩巾沿身体一侧下垂。",
+  "background": "A. F. Mockler-Ferryman 的《British Nigeria》图版署名 Major Eden，名为《Nupe Women》。选取照片最右方站立者，其裙纹及肩巾与另外两人不同；出版年份由书的扉页核为1902。",
+  "caveat": "原图无原始织物色彩、确切纤维或单独记录的系结。颈部可见几道细圈，目前无法确定饰物材料。主图以中性深浅示意，不按现代条纹名称重新归类。",
+  "sources": [
+    [
+      "Mockler-Ferryman，《British Nigeria》，Major Eden 摄《Nupe Women》，原书扫描 PDF 第101页",
+      "https://upload.wikimedia.org/wikipedia/commons/7/74/British_Nigeria%3B_a_geographical_and_historical_description_of_the_British_possessions_adjacent_to_the_Niger_River%2C_West_Africa_%28IA_britishnigeriage00mockrich%29.pdf#page=101"
+    ],
+    [
+      "Wikimedia Commons 扫描书目、出版年与公有领域标注",
+      "https://commons.wikimedia.org/wiki/File:British_Nigeria;_a_geographical_and_historical_description_of_the_British_possessions_adjacent_to_the_Niger_River,_West_Africa_(IA_britishnigeriage00mockrich).pdf"
+    ]
+  ],
+  "reference": "images/ng-nupe-striped-wrapper-1902-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。近右人物的细横条长围布、深色内层与浅披对应，站姿与脸部另作。",
+    "promptSummary": "虚构成年女模展示深裹胸与头布、浅底细横条纹长裹裙和素浅长肩巾，不复制历史人物身份或场景。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Major Eden 摄，《British Nigeria》（1902）第101个 PDF 页图版。加州大学图书馆藏扫描经 Internet Archive／Wikimedia Commons 发布，源文件标注美国公有领域。保留原照片图版和题记。"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ng-kalabari-pelete-bite-check-wrap",
+  "title": "卡拉巴里抽纱围布的靛蓝细格",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "尼日尔河三角洲沿海",
+  "nigeriaPeriod": "英国殖民统治与自治",
+  "date": 1935,
+  "yearRange": [
+    1930,
+    1939
+  ],
+  "when": "1930 年代（藏品年代）",
+  "indexPlace": "尼日利亚 · 今尼日利亚尼日尔河三角洲（卡拉巴里出产文化区；具体制作地未载）",
+  "place": "今尼日利亚尼日尔河三角洲（卡拉巴里出产文化区；具体制作地未载）",
+  "group": [
+    "女性",
+    "成人",
+    "穿着示意"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "手织棉平纹与抽纱纹",
+  "short": "深靛蓝地细白横竖线交织成密格，中央可见较深的几何纹区，两侧临边各有细淡暖色纵线。",
+  "background": "库珀·休伊特馆藏 1988-56-1 长约 3.63 米。卡拉巴里工艺把带条纹与格纹的进口棉布当底布，有选择地抽去部分纱线，使剩余颜色在织物上形成新纹样。这件实物提供了可核查的原色与织纹。",
+  "caveat": "博物馆照片是摊平陈列，性别、围扎方法、穿着方向及上衣都不能从本件直接确定。本图选成年女性示意裙布搭叠及自然垂坠。",
+  "sources": [
+    [
+      "库珀·休伊特设计博物馆 · 展册 Pelete Bite Wrapper，藏号 1988-56-1",
+      "https://www.cooperhewitt.org/wp-content/uploads/2018/03/D_Adjaye_Brochure_AllinOne_V2.pdf#page=9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照平铺实物，复原保留靛蓝细网格、中央较深的菱状纹层及两侧浅暖纵线；折叠使图格疏密变化，腰系与上衣纯为示意。",
+    "promptSummary": "保留密靛白细格、深色几何区和细暖色边线，另在真人腰间用围布示意穿着。"
+  }
+}

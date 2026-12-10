@@ -1,0 +1,43 @@
+{
+  "id": "ng-makurdi-newborn-star-wrap",
+  "title": "马库尔迪新生儿的浅星纹襁褓",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "乔斯高原与贝努埃河谷",
+  "nigeriaPeriod": "第四共和国",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年 6 月（报道与影像）",
+  "indexPlace": "尼日利亚 · 今尼日利亚贝努埃州马库尔迪（照片拍摄地）",
+  "place": "今尼日利亚贝努埃州马库尔迪（照片拍摄地）",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实摄影",
+  "material": "印花浅色软包布与深底彩纹外层",
+  "short": "内层白色襁褓松松包住头身，有小黄星和浅蓝图案，外围可见深绿近黑底布、黄色曲线和少量红色图形。",
+  "background": "联合国儿童基金会记录了 2025 年马库尔迪临时安置环境中的新生照护。所用为报道中单列的婴儿照片。这组层次是一次具体家庭与照护场景中的物质记录。",
+  "caveat": "图中可见颜色和层叠关系，包裹背面、纤维和实际固定方式未见。示意使用无关联的虚构婴儿，重新安排衣层与构图。",
+  "sources": [
+    [
+      "联合国儿童基金会尼日利亚 · Babies in Emergencies，马库尔迪新生儿照片",
+      "https://www.unicef.org/nigeria/stories/babies-emergencies"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照纪实原照，白布上小黄星、淡蓝小纹样及外围深色布的黄弧线、红绿色块均对应。面孔、篮中构图和布料背面独立重新安排。",
+    "promptSummary": "变更人物与背景，在新构图中展示白底零散浅色图案与深底彩纹外层，保持面部无遮挡。"
+  }
+}

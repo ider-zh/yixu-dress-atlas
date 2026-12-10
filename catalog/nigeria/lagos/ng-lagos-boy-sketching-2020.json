@@ -1,0 +1,45 @@
+{
+  "id": "ng-lagos-boy-sketching-2020",
+  "title": "拉各斯居家绘画纪实中的浅灰格长袖衫",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "拉各斯与西南沿海",
+  "nigeriaPeriod": "第四共和国",
+  "date": 2020,
+  "yearRange": [
+    2020,
+    2020
+  ],
+  "when": "2020 年（纪实发布）",
+  "indexPlace": "尼日利亚 · 拉各斯，UNICEF 纪实所载；具体社区未载",
+  "place": "拉各斯，UNICEF 纪实所载；具体社区未载",
+  "group": [
+    "男性",
+    "儿童",
+    "日常服"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "浅色布面有灰蓝方格与深小方心，纤维未核实",
+  "short": "取报道正文第一张低头绘画的少年照片。浅色衫的灰蓝网格由细线构成，交点有空心小方；前领呈短开衩，衣袖覆盖至手腕。",
+  "background": "联合国儿童基金会尼日利亚 2020 年 8 月的摄影报道记录拉各斯儿童在居家限制期间绘画。该条只使用其中一幅上衣清晰的画面，记录儿童日常衣着。",
+  "caveat": "照片显示上衣正面一部分及长袖，无法确认完整下摆、暗扣与实际配搭。人物为全新虚构模特，裤装和站姿只用于示意。",
+  "sources": [
+    [
+      "UNICEF Nigeria，Rita Abiodun，2020 年 8 月 19 日，正文第一张绘画近照",
+      "https://www.unicef.org/nigeria/stories/nigerian-children-sketch-it%C2%A0out"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照公益报道的局部图，浅灰及淡蓝方格、交点的深边小空心方形、短领开口与至腕长袖都能对应；复原人物脸、站姿及配搭独立。",
+    "promptSummary": "虚构儿童模特穿浅色布长袖衫，短开衩、灰蓝细线网格和交点空心深方保留。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ng-calabar-child-check-striped-dress",
+  "title": "旧卡拉巴尔合影中幼童的浅底细条衣",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "卡拉巴尔与克罗斯河",
+  "nigeriaPeriod": "索科托哈里发国与殖民扩张",
+  "date": 1880,
+  "yearRange": [
+    1875,
+    1899
+  ],
+  "when": "约 1880 年，属 19 世纪后期档案",
+  "indexPlace": "尼日利亚 · 今尼日利亚克罗斯河州卡拉巴尔；玻璃灯片所标拍摄地",
+  "place": "今尼日利亚克罗斯河州卡拉巴尔；玻璃灯片所标拍摄地",
+  "group": [
+    "儿童",
+    "幼童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像",
+    "细条纹",
+    "童装",
+    "灯片",
+    "聚褶"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "薄布；纤维及染色方法不明。",
+  "short": "合影中央坐在玛丽·斯莱瑟膝上的幼童，穿一件浅色宽松长袖衣，前胸有横向边线，下方可见成组的深色细条纹。",
+  "background": "爱丁堡大学收藏的卡拉巴尔玻璃灯片记录多个年龄层的儿童。在这张合照中，中央幼童身上的浅底条纹长袖衣与右侧儿童的大格纹衣不同。",
+  "caveat": "灯片带有上色，浅粉和细条只依画面复原；坐姿与遮挡使背身、全长、底摆和鞋袜难辨。复原采用站姿和约及膝下的衣长作为展示补足，穿者性别未据档案确定。",
+  "sources": [
+    [
+      "爱丁堡大学世界基督教研究中心／南加州大学数字档案，GB 237 CSWC47/LS2/19",
+      "https://commons.wikimedia.org/wiki/File:%22Mary_Slessor_and_her_family%22,_Calabar,_late_19th_century_(imp-cswc-GB-237-CSWC47-LS2-019).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原片中央幼童的浅粉横胸片、袖身和浅底密排深条均可辨。浅细领缘和重新独立站姿、主体和背景可区分，裙长和衣缘列作推定。",
+    "promptSummary": "采用合影中央幼童的浅底深色细条、胸前横向分区、窄浅领边与长袖，在新姿态中展示衣身。"
+  }
+}

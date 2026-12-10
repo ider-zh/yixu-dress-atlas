@@ -1,0 +1,49 @@
+{
+  "id": "ng-abeokuta-school-dancer-1951",
+  "title": "阿贝奥库塔学生表演中的双层裹衣",
+  "country": "尼日利亚",
+  "region": "非洲",
+  "nigeriaRegion": "约鲁巴内陆",
+  "nigeriaPeriod": "英国殖民统治与自治",
+  "date": 1951,
+  "yearRange": [
+    1951,
+    1951
+  ],
+  "when": "1951 年（照片拍摄）",
+  "indexPlace": "尼日利亚 · 奥贡州阿贝奥库塔文法学校（Abeokuta Grammar School），档案所载",
+  "place": "奥贡州阿贝奥库塔文法学校（Abeokuta Grammar School），档案所载",
+  "group": [
+    "女性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "有不同明暗的花布与浅色小方巾；原纤维未知",
+  "short": "取队列中偏右的前景侧身人物。浅深相间的短裹上衣和前方斜搭的深色及膝裹布分层，手边可见浅小布巾。",
+  "background": "Lorenzo Dow Turner 记录了 1951 年阿贝奥库塔文法学校女学生表演的多个瞬间。本条取史密森尼档案 ACMA LDT-N-R41-1350 中央偏右、持浅小布巾的一位。",
+  "caveat": "以学校和学生外观作为年龄段索引，照片未载实际年龄。黑白远照确认层次和相对明暗；色相、布料、结点与所持布巾用途未知。独立成年模特示意穿搭，不复制动作。",
+  "sources": [
+    [
+      "史密森尼 Anacostia Community Museum，Turner 档案 ACMA LDT-N-R41-1350",
+      "https://anacostia.si.edu/collection/archives/object/sova-acma-06-017-ref1904"
+    ],
+    [
+      "史密森尼档案目录，第 79 张 PDF 页",
+      "https://sirismm.si.edu/EADpdfs/ACMA.06-017.pdf#page=79"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "ng_east",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。实看原档和前景人物近裁，短胸裹、腰下深布的斜搭、及膝下摆与手边浅布清楚对应；复原采用不同人物、直立姿势及环境，局部花纹、色相及系法为推定。",
+    "promptSummary": "以成年模特展示来源的简短裹衣、分开的及膝深裹布、浅边和手持浅巾；赤足、正常站姿。"
+  }
+}
