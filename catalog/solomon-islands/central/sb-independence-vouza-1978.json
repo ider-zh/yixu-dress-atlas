@@ -1,0 +1,49 @@
+{
+  "id": "sb-independence-vouza-1978",
+  "title": "1978 年独立庆典上的年长者条纹肩披",
+  "country": "所罗门群岛",
+  "region": "大洋洲",
+  "solomonRegion": "瓜达尔卡纳尔、中部诸岛与伊莎贝尔",
+  "solomonPeriod": "独立后的所罗门群岛",
+  "date": 1978,
+  "yearRange": [
+    1978,
+    1978
+  ],
+  "when": "1978 年独立庆典",
+  "indexPlace": "所罗门群岛 · 瓜达尔卡纳尔岛，霍尼亚拉",
+  "place": "瓜达尔卡纳尔岛，霍尼亚拉",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "礼服",
+    "肩披",
+    "衬衫",
+    "独立庆典"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "机织布，织物纤维未注明",
+  "short": "年长的雅各布·沃扎着浅色短袖衫，将两侧带平行深纹的浅色布披在肩上。",
+  "background": "昆士兰大学收录的独立庆典图 6.10 由所罗门群岛政府提供。约生于 1900 年的沃扎作为受邀宾客出席，照片保留条纹披布与浅色短袖衫的搭配。",
+  "caveat": "黑白图难以确认具体色相、织造地区和下装；模拟穿者另设，取景集中于衫与肩披。",
+  "sources": [
+    [
+      "Clive Moore，Solomon Islands Historical Encyclopaedia 章节 The Independence of Solomon Islands，图 6.10",
+      "https://law.uq.edu.au/files/27234/UQChapter6Independence.pdf#page=5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "西部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。同参照核对，年长模特的浅色短袖衫及两端垂落的浅底平行深纹肩披均清晰，现代独立肖像，坐姿和手势有区别。",
+    "promptSummary": "另设年长坐姿模特，依据黑白照片展示浅色短袖衫和两端前垂的条纹肩披。"
+  }
+}

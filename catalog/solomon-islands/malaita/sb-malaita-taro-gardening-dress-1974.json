@@ -1,0 +1,48 @@
+{
+  "id": "sb-malaita-taro-gardening-dress-1974",
+  "title": "马莱塔携芋苗妇女的印花短袖裙",
+  "country": "所罗门群岛",
+  "region": "大洋洲",
+  "solomonRegion": "马莱塔与近海诸岛",
+  "solomonPeriod": "战后社会与自治进程",
+  "date": 1974,
+  "yearRange": [
+    1974,
+    1974
+  ],
+  "when": "1974 年 11 月（照片著录）",
+  "indexPlace": "所罗门群岛 · 马莱塔岛，英属所罗门群岛保护地",
+  "place": "马莱塔岛，英属所罗门群岛保护地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "短袖裙",
+    "印花",
+    "园作服饰",
+    "马莱塔岛"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片可辨密集细纹与软褶，纤维和原色未详",
+  "short": "相片左侧的妇女穿一件带细密花纹的短袖裙。腰部有横向接缝，裙身自接缝处聚褶，下摆过膝。另一名妇女身着深色衣装。",
+  "background": "照片收录在玛格丽特和詹姆斯·特德的所罗门中、东部园作相册。馆方题名注明这组妇女携带待种芋苗，为日常劳动中的着装实例。",
+  "caveat": "相片为黑白，复原图的浅底与深细纹仅表示明暗关系，不能确定原有花纹、色彩或面料。照片未载村名和个人年龄。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · AU PMB PHOTO 48-19e",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/women-carrying-taro-shoots-for-planting-malaita"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编独立逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。短袖、细密纹理与腰缝下的自然聚褶对应画面左侧服装；近似色和芋苗仅帮助辨识场景。",
+    "promptSummary": "由新成年模特在独立站姿中展示妇女种芋劳动照片所见的细纹短袖裙及自然收褶。"
+  }
+}

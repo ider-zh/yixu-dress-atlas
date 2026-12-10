@@ -1,0 +1,48 @@
+{
+  "id": "sb-tikopia-chief-shirts-wraps-1957",
+  "title": "蒂科皮亚首领的翻领衬衣、印纹围布与深色腰带",
+  "country": "所罗门群岛",
+  "region": "大洋洲",
+  "solomonRegion": "马基拉、乌拉瓦与泰莫图",
+  "solomonPeriod": "战后社会与自治进程",
+  "date": 1957,
+  "yearRange": [
+    1957,
+    1957
+  ],
+  "when": "1957 年（照片著录）",
+  "indexPlace": "所罗门群岛 · 今泰莫图省蒂科皮亚岛，当时属英属所罗门群岛保护地",
+  "place": "今泰莫图省蒂科皮亚岛，当时属英属所罗门群岛保护地",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "翻领衬衣",
+    "围布",
+    "腰带",
+    "蒂科皮亚岛"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "彩色照片可辨蓝灰色衬衣、黄褐底深色印纹围布和深色束带，纤维未详",
+  "short": "前景偏左的男子将蓝灰色翻领衬衣收在黄褐色围布内，两侧胸袋翻盖色深，腰间横束一道窄深色带。",
+  "background": "太平洋手稿局将詹姆斯·特德这张幻灯片题名为蒂科皮亚的三位首领。另一名首领配浅棕翻领衬衣及红底白花围布，同一张照片已记录数种搭配。",
+  "caveat": "馆方题名未逐人标注姓名或年龄。画面下方裁切，围布完整长度、绑结和鞋履无从确认。复原图围布纹样参考色块与细密程度，具体图案为示意。",
+  "sources": [
+    [
+      "澳大利亚国立大学太平洋手稿局 · AU PMB PHOTO 41-724",
+      "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/three-of-the-te-arikis-chiefs-tikopia"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "主编独立逐图复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。短袖翻领、深色口袋翻盖、黄褐印纹围布和横束带与前景左侧穿者相符；下缘与具体印纹为示意。",
+    "promptSummary": "由新成年模特示范蓝灰色短袖翻领衬衣、黄褐深纹围布和横束的深色带。"
+  }
+}

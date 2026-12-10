@@ -4034,3 +4034,39 @@ test("Sudan indexes reviewed additions across five regions and documented age gr
   }
   assert(added.every(item => item.sudanPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Solomon Islands displays its seven periods even without catalogue records", () => {
+  const atlas = load("?view=time&country=所罗门群岛",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "所罗门群岛"))');
+  assert.equal(atlas.node("#heading").textContent, "所罗门群岛服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 7);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#solomon-islands-region-filter").hidden, true);
+});
+
+test("Solomon Islands deep links restore date, island group and detail", () => {
+  const query = new URLSearchParams({ view: "time", country: "所罗门群岛",
+    solomonRegion: "拉纳尔与贝罗纳", period: "战后社会与自治进程" });
+  const atlas = load("?" + query + "#sb-rennell-family-1950s");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#solomon-islands-region").value, "拉纳尔与贝罗纳");
+  assert.equal(atlas.node("#period-jump").value, "战后社会与自治进程");
+  atlas.evaluate('setCountry("苏丹")');
+  assert.equal(atlas.node("#solomon-islands-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("solomonRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 11);
+});
+
+test("Solomon Islands groups independently reviewed records by geography and documented ages", () => {
+  const atlas = load("?view=time&country=所罗门群岛");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("sb-"));
+  for (const region of ["西部群岛与舒瓦瑟尔", "瓜达尔卡纳尔、中部诸岛与伊莎贝尔",
+    "马莱塔与近海诸岛", "马基拉、乌拉瓦与泰莫图", "拉纳尔与贝罗纳"]) {
+    assert(items.some(item => item.solomonRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "儿童", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert(items.every(item => item.solomonPeriod && item.imageReview?.status === "verified"));
+});
