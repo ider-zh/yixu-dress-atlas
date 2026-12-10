@@ -1,0 +1,44 @@
+{
+  "id": "br-goias-socrates-elder-coat-1909",
+  "title": "戈亚斯家族合照中长者的深外套与浅领",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "中西部与内陆高原",
+  "brazilPeriod": "第一共和国",
+  "date": 1909,
+  "yearRange": [
+    1909,
+    1909
+  ],
+  "when": "1909 年（刊载照片的家族纪念日）",
+  "indexPlace": "巴西 · 今巴西戈亚斯州（服饰史研究所用地域背景；原照片图注未列具体城镇）",
+  "place": "今巴西戈亚斯州（服饰史研究所用地域背景；原照片图注未列具体城镇）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史家族合影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史家族合影",
+  "material": "深色正装外套、浅衬衣与领饰；织物未详",
+  "short": "选取刊物第 7 页裁切图后排右端的长者；他穿较深的翻领外套，领口露出浅衬领，正中可见深色窄横领结轮廓。",
+  "background": "巴西服饰研究者在第 18 届 Colóquio de Moda 引用 Sócrates 家族合影，说明其拍摄于 1909 年一对夫妇举行金婚纪念时。合照中的成人和儿童体现同一家庭纪念场合下深浅和礼服层次的差异。本条以可单独辨认的一位长者为取样。",
+  "caveat": "黑白合照不能确定纤维和原色，照片没有逐一给出姓名、年龄与拍摄城镇。单人站姿、袖身造型、衣料暗灰值和下部服装作示意。",
+  "sources": [
+    [
+      "第 18 届 Colóquio de Moda《Modos de vestir em Goiás》，1909 年合影及男装裁切图",
+      "https://www.anais.abepem.org/get/2023/MODOS%20DE%20VESTIR%20EM%20GOIA%CC%81S-%20da%20identidade%20constitutiva%20ao%20imagina%CC%81rio%20entre%20o%20%20final%20do%20se%CC%81culo%20XIX%20e%20ini%CC%81cio%20do%20XX%20%281889%20a%201930%29.pdf#page=7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。新版保留右后方长者的深翻领、浅衬领和横向短领结，重拍姿态与袖腰细节为示意。",
+    "promptSummary": "从家族合影后排右端长者取深翻领外套、浅衬领和深色小横领结，以不同人像和站姿展示。"
+  }
+}

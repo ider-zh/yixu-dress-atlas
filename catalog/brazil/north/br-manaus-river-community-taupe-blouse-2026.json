@@ -1,0 +1,44 @@
+{
+  "id": "br-manaus-river-community-taupe-blouse-2026",
+  "title": "马瑙斯河岸社区照片中的灰褐束袖短衫",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "北部与亚马孙流域",
+  "brazilPeriod": "民主转型与当代巴西",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 11 月（报道日期）",
+  "indexPlace": "巴西 · 今巴西亚马孙州马瑙斯（报道题注明载；人物来自内格罗河沿岸 Abelha 社区）",
+  "place": "今巴西亚马孙州马瑙斯（报道题注明载；人物来自内格罗河沿岸 Abelha 社区）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "灰褐短衫，纤维未经鉴定",
+  "short": "照片里青少女穿灰褐短衫，肩部有松量，短袖下端被窄边收束，前领呈翻开的小角和浅 V 开口。",
+  "background": "联合国儿童基金会巴西办公室 2026 年刊发内格罗河河岸初级医疗报道。选取题注为 Emily com seu bebê no colo em Manaus 的照片，报道注明被拍少女 17 岁，服装可作为马瑙斯河岸居民当代日常穿着的一个实例。",
+  "caveat": "照片取上身且手臂部分挡住领襟，不能确认按钮、面料、背部和下装。示意只复原衣服可见的领、袖与灰褐深浅，采用不同人物、姿势和背景。",
+  "sources": [
+    [
+      "UNICEF Brasil《Cuide de uma mãe, cuide de um bebê》，题注为 Emily com seu bebê no colo em Manaus 的图",
+      "https://www.unicef.org/brazil/historias/cuide-de-uma-mae-cuide-de-um-bebe"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。棕灰色、细褶圆肩袖、接领和窄开口与原照相符，改用独立模特与构图；腰以下与背幅不从影像断定。",
+    "promptSummary": "将浅 V 小翻领、灰褐衫身和收窄短袖呈现在独立的新模特上。"
+  }
+}

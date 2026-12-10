@@ -3724,3 +3724,43 @@ test("South Africa adds independently reviewed examples across ages and regions"
   }
   assert(added.every(item => item.imageReview?.status === "verified"));
 });
+
+test("Brazil shows eight timeline periods even without catalogue records", () => {
+  const atlas = load("?view=time&country=巴西",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "巴西"))');
+  assert.equal(atlas.node("#heading").textContent, "巴西服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#brazil-region-filter").hidden, true);
+});
+
+test("Brazil combines the court period with its Southeast filter and restores ordinary navigation", () => {
+  const query = new URLSearchParams({ view: "time", country: "巴西",
+    brazilRegion: "东南部与里约－圣保罗地区", period: "葡萄牙王室迁驻与联合王国" });
+  const atlas = load("?" + query + "#br-rio-chamberlain-straw-hat-1820");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#brazil-region").value, "东南部与里约－圣保罗地区");
+  assert(atlas.evaluate('getItems().some(item => item.id === "br-rio-chamberlain-straw-hat-1820")'));
+  atlas.evaluate('setCountry("南非")');
+  assert.equal(atlas.node("#brazil-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("brazilRegion"), false);
+});
+
+test("Brazil indexes both original entries and new reviewed dress across its five macro-regions", () => {
+  const atlas = load("?view=time&country=巴西");
+  const all = atlas.evaluate("getItems()");
+  for (const id of ["pre-america-5", "sao-paulo-2007-beaded-jumpsuit"]) {
+    assert(all.some(item => item.id === id && item.brazilRegion && item.brazilPeriod), id);
+  }
+  const added = all.filter(item => item.id.startsWith("br-"));
+  for (const zone of ["北部与亚马孙流域", "东北部与大西洋沿岸", "中西部与内陆高原",
+    "东南部与里约－圣保罗地区", "南部与南方高原"]) {
+    assert(added.some(item => item.brazilRegion === zone), zone);
+  }
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(added.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(all.map(item => item.brazilPeriod)).size, 8);
+  assert(added.every(item => item.brazilPeriod && item.imageReview?.status === "verified"));
+});

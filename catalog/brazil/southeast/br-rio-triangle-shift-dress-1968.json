@@ -1,0 +1,44 @@
+{
+  "id": "br-rio-triangle-shift-dress-1968",
+  "title": "1968 年里约照片中的三角纹无袖连衣裙",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "东南部与里约－圣保罗地区",
+  "brazilPeriod": "军政府时期",
+  "date": 1968,
+  "yearRange": [
+    1968,
+    1968
+  ],
+  "when": "1968 年 2 月（国家档案所列）",
+  "indexPlace": "巴西 · 今巴西里约热内卢（报社档案所示拍摄地）",
+  "place": "今巴西里约热内卢（报社档案所示拍摄地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史纪实摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史纪实摄影",
+  "material": "三角几何纹无袖短裙（影像）",
+  "short": "前排五人中从左数第三位穿圆领无袖直身裙。浅深小三角沿衣身横向重复，中央可辨同形的较大纹区，裙长在膝上。",
+  "background": "巴西国家档案馆保存了《晨邮报》拍摄的里约街头的文化界人士照片，记录当年对艺术审查的抗议。档案题注列出前排人士，本条选用中央一位女性的衣着来观察 1960 年代的几何印花与无袖直身裙。",
+  "caveat": "图证为黑白照片，可见明暗和部分纹组，织物底色、重复单元的绝对尺寸、鞋和背缝未载。复原采用灰阶织物与虚构模特。",
+  "sources": [
+    [
+      "巴西国家档案馆 · Correio da Manhã，BR RJANRIO PH.0.FOT.6440",
+      "https://www.gov.br/memoriasreveladas/pt-br/centrais-de-conteudo/multimidias/imagens-e-documentos-do-periodo-de-1964-1985/imagens-correio-da-manha/as-atrizes-tonia-carreiro-eva-wilma-odete-lara-norma-bengell-e-ruth-escobar-em-passeata-contra-a-ditadura-no-rio-de-janeiro-em-fevereiro-de-1968"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_northeast",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。前排左三确为几何纹无袖衣，圆领、膝上长度、密排小三角与中央较大三角形区在新构图中对应。灰阶、纹组精细尺度和鞋属展示判断。",
+    "promptSummary": "以新人物、独立站姿和灰阶纹理呈现前排中央人物的无袖短裙与深浅三角纹。"
+  }
+}

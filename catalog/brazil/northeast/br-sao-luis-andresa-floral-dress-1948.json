@@ -1,0 +1,48 @@
+{
+  "id": "br-sao-luis-andresa-floral-dress-1948",
+  "title": "圣路易斯长者的浅色细花翻领衣",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "东北部与大西洋沿岸",
+  "brazilPeriod": "瓦加斯时代与战后共和国",
+  "date": 1948,
+  "yearRange": [
+    1948,
+    1948
+  ],
+  "when": "1948 年 8 月（摄影行程）",
+  "indexPlace": "巴西 · 今巴西马拉尼昂州圣路易斯，卡萨达斯米纳斯（展册记录语境）",
+  "place": "今巴西马拉尼昂州圣路易斯，卡萨达斯米纳斯（展册记录语境）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史纪实肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史纪实肖像",
+  "material": "浅底细花纹织物、有翻折的开领、前襟与腰线（影像）",
+  "short": "浅衣布面密布淡色枝叶花纹，V 形翻折领与前襟在腰部收束，窄袖延伸至肘下。",
+  "background": "皮埃尔·韦尔热 1948 年到访马拉尼昂，对圣路易斯的日常生活、劳动与宗教场所进行摄影记录。展册第 83 页明确此人为卡萨达斯米纳斯的安德雷萨。肖像只用于记录她身上这一次可见的服装剪裁。",
+  "caveat": "黑白照片所见为浅底深浅差、细花纹和前身轮廓。实际颜色、材料、背面和下摆未知。复原人物不模拟安德雷萨的身份，未再现原照片中的烟管与户外场景。",
+  "sources": [
+    [
+      "Centro Cultural Vale Maranhão，《O Maranhão por Pierre Verger》，印刷页 82–83（PDF 第 43 页）",
+      "https://ccv-ma.org.br/app/uploads/2022/03/ccvmpierrevergercatalogodigitalfinal10-11-2021.pdf#page=43"
+    ],
+    [
+      "Centro Cultural Vale Maranhão，1948 年拍摄行程与展览说明",
+      "https://ccv-ma.org.br/programacao/online/abertura-da-exposicao-virtual-o-maranhao-por-pierre-verger"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。浅底细花纹、折领、中前衣襟和肘下袖能与女性上衣对应；无烟管、姿势场景与面部另作，下缘是展陈补足。",
+    "promptSummary": "以独立站姿和虚构长者呈现浅底细花样、V 状小翻领、前襟及肘下窄袖。"
+  }
+}

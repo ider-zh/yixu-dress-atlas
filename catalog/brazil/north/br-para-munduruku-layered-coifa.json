@@ -1,0 +1,49 @@
+{
+  "id": "br-para-munduruku-layered-coifa",
+  "title": "蒙杜鲁库羽帽的黄橙冠顶与深色后披",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "北部与亚马孙流域",
+  "brazilPeriod": "独立与巴西帝国",
+  "date": 1850,
+  "yearRange": [
+    1800,
+    1899
+  ],
+  "when": "19 世纪（大英博物馆年度报告图注）",
+  "indexPlace": "巴西 · 今巴西帕拉州塔帕若斯河流域（该类群与博物馆调查区域；藏品原采集点未载）",
+  "place": "今巴西帕拉州塔帕若斯河流域（该类群与博物馆调查区域；藏品原采集点未载）",
+  "group": [
+    "男性",
+    "成人",
+    "配饰示范"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆羽饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆羽饰实物",
+  "material": "多色鸟羽及其帽底结构",
+  "short": "圆隆帽顶由细小的黄橙羽片密叠覆盖。深色羽层向后下方延展，两组红蓝短羽横列将深色羽披分成数层。",
+  "background": "大英博物馆《2014–15 年度回顾》以这件 19 世纪蒙杜鲁库 coifa 作巴西栏目图版，记录研究人员到亚马孙流域同蒙杜鲁库后代交流和研究文物。图录另可参照该馆同类 coifa 的纺织帽底与分层羽片。",
+  "caveat": "该图版未给出藏品号或单羽鸟种，不能直接套用其他同类藏品的入藏年份。原图未有当时的穿戴者。背披受重力的展开、固定和与现代素衣的搭配均属展示，未推定原佩戴者身份与年龄。",
+  "sources": [
+    [
+      "大英博物馆《2014–15 年度回顾》，巴西栏 coifa 图版（印刷页 56）",
+      "https://www.britishmuseum.org/sites/default/files/2019-10/British_Museum_Annual_Review%202014_15.pdf#page=30"
+    ],
+    [
+      "Smarthistory／LibreTexts，大英博物馆同类型蒙杜鲁库 coifa（类型对照）",
+      "https://smarthistory.org/munduruku-headdress/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "协调者",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。黄橙覆羽圆顶与红蓝羽条、下方深羽两层清楚可对读；新模特以背侧示意未见的佩戴状态。",
+    "promptSummary": "独立成年模特从后三分之二角度示意圆隆黄橙密叠冠与两条红蓝羽带分隔的多层深色后披。"
+  }
+}

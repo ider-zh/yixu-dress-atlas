@@ -1,0 +1,44 @@
+{
+  "id": "br-rio-grande-ferrez-gaucho-1885",
+  "title": "南里奥格兰德骑手的披毯、宽裤与长靴",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "南部与南方高原",
+  "brazilPeriod": "独立与巴西帝国",
+  "date": 1885,
+  "yearRange": [
+    1885,
+    1885
+  ],
+  "when": "约 1885 年（馆方编定年代；后印为明信片）",
+  "indexPlace": "巴西 · 南里奥格兰德州（照片地点细分未载）",
+  "place": "南里奥格兰德州（照片地点细分未载）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史摄影明信片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史摄影明信片",
+  "material": "宽檐帽、披毯、宽腿裤和长靴（影像）",
+  "short": "费雷斯的骑手头戴深色宽檐帽，深披毯在胸前显出纵向线条，浅色鼓腿裤（bombachas）在膝下收进深色靴筒。",
+  "background": "圣卡塔琳娜历史地理研究所收藏这张 Künzli 出版的摄影明信片，图像归于摄影师马克·费雷斯。馆方将所摄人物登记为一名当地高乔骑手，并辨出 poncho 披毯、bombachas 宽裤和靴。明信片背面的赠藏题记为 1913 年，与早期原摄的编定年代分别处理。",
+  "caveat": "单色印刷可比较深浅和层叠，无法确认原服色彩、染织工艺、背面结构及鞋底形制。站姿新绘，帽、披毯和裤靴的颜色只作单色关系示意。",
+  "sources": [
+    [
+      "圣卡塔琳娜历史地理研究所，Retrato de um ‘Gaucho’ no Rio Grande do Sul，IHG-FOT-4914",
+      "https://ihgsc.org/acervo-fotografico/retrato-de-um-gaucho-no-rio-grande-do-sul/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原照深宽檐帽、暗披毯细纵纹、浅鼓腿裤入深靴筒可见。改为独立不骑马的新模特姿态，配色为中性深浅示意。",
+    "promptSummary": "以新站立模特展示深色纵条披毯、浅色宽裤收进深长靴及深宽檐帽。"
+  }
+}

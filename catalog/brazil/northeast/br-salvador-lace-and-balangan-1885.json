@@ -1,0 +1,54 @@
+{
+  "id": "br-salvador-lace-and-balangan-1885",
+  "title": "萨尔瓦多旧照中的白蕾丝衫与腰间银坠",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "东北部与大西洋沿岸",
+  "brazilPeriod": "独立与巴西帝国",
+  "date": 1885,
+  "yearRange": [
+    1885,
+    1885
+  ],
+  "when": "约 1885 年（馆藏目录断代）",
+  "indexPlace": "巴西 · 今巴西巴伊亚州萨尔瓦多（馆藏所记画面地域）",
+  "place": "今巴西巴伊亚州萨尔瓦多（馆藏所记画面地域）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影楼照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影楼照片",
+  "material": "印花或花纹裙料、浅色蕾丝上衣、头布及金属饰件（影像）",
+  "short": "深色低包头布上沿露出一道白色花齿。浅色短袖蕾丝衫配高腰褶裙、细长颈链、两腕宽饰与腰侧成束的小挂坠。",
+  "background": "马尔克·费雷斯的巴伊亚女性肖像将上衣、头巾、褶裙和饰物置于同一影楼画面。腰间成串缀饰可与巴伊亚的 balangandãs 类挂坠比较。复原只采用这一位穿着者可见的叠穿关系与饰件位置。",
+  "caveat": "黑白原照支持明暗、局部质感和造型，不能证明确切纤维、色彩、金属成分或具体身份。椅背的条纹布未编入穿着。腰侧挂坠的精确构件、裙背和下缘以展陈方式补足。",
+  "sources": [
+    [
+      "莫雷拉·萨莱斯研究所，费雷斯巴伊亚女性条目 188043（约 1885 年）",
+      "https://acervos.ims.com.br/index.php/Detail/objects/188043?lang=pt_BR"
+    ],
+    [
+      "维基共享资源上的费雷斯照片及其公有领域声明",
+      "https://commons.wikimedia.org/wiki/File:Negra_da_Bahia,_1885._Foto_de_Marc_Ferrez.jpg"
+    ],
+    [
+      "史密森尼藏巴伊亚 19 世纪挂坠串 Penca de Balangandã（比较用，藏号 2024.27）",
+      "https://www.si.edu/object/penca-de-balanganda%3Anmaahc_2024.27"
+    ]
+  ],
+  "reference": "images/br-salvador-lace-and-balangan-1885-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。低位深头布的浅边、浅色短袖花蕾丝、长颈链、双腕饰和腰侧吊坠均可逐项对照；全身站姿、面容、背景另设，未把椅背条布当外衣。",
+    "promptSummary": "不同人物及独立站姿展示低头包、浅齿边与蕾丝衫、深色褶裙、细长链条、腕饰和腰侧挂坠。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "摄影：Marc Ferrez（1843–1923）。维基共享资源标记为公有领域的忠实复制，等比缩放并转为 WebP。"
+}

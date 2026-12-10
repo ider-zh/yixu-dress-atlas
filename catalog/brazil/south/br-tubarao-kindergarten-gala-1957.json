@@ -1,0 +1,44 @@
+{
+  "id": "br-tubarao-kindergarten-gala-1957",
+  "title": "图巴朗幼儿园女童的领带与背带褶裙",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "南部与南方高原",
+  "brazilPeriod": "瓦加斯时代与战后共和国",
+  "date": 1957,
+  "yearRange": [
+    1957,
+    1957
+  ],
+  "when": "约 1957 年中（教区档案）",
+  "indexPlace": "巴西 · 圣卡塔琳娜州图巴朗市奥菲西纳斯 Dom Anselmo 幼儿园（档案题注）",
+  "place": "圣卡塔琳娜州图巴朗市奥菲西纳斯 Dom Anselmo 幼儿园（档案题注）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "教区历史摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "教区历史摄影",
+  "material": "翻领长袖衫、短领带、背带褶裙和浅袜（影像）",
+  "short": "合照右半部前排穿深色褶裙的女童，浅衬衣配深色短领带，两条宽背带接在裙腰，裙下穿浅色袜。",
+  "background": "Marlise de Medeiros Nunes de Pierri 的幼教史研究将图 12 的集体照归于奥菲西纳斯教区档案。教区就照片提供的口述资料把时间放在 1957 年中，研究把该合照中的整套装束称为礼仪校服（uniforme de gala）。图 13 同页附近还出现日常制服和礼仪制服同场的景象。",
+  "caveat": "图 12 为单色、不清晰的集体照，选取右半部前排能辨认背带褶裙与短领带的一位。浅鞋、袜长、背带固定件、衣料和真实色彩无法逐项核验，穿着图以中性色示意。",
+  "sources": [
+    [
+      "Marlise de Medeiros Nunes de Pierri 的研究，图 12 与紧随其后的教区说明",
+      "https://ensinosuperior.sed.sc.gov.br/wp-content/uploads/2015/01/Disserta%C3%A7%C3%A3o-Marlise-de-Medeiros-Nunes-de-Pierri.pdf#page=80"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。原集体照靠右位置的深褶裙轮廓、浅上衣和领部深色结件与独立示意对应；深肩带和浅短袜作为可见关系，固定件和鞋只作展示。",
+    "promptSummary": "以虚构女童表现浅翻领衫、深短领带、深色裙背带及深褶裙。"
+  }
+}

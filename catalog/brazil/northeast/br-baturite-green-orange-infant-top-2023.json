@@ -1,0 +1,44 @@
+{
+  "id": "br-baturite-green-orange-infant-top-2023",
+  "title": "巴图里泰纪实照中的亮绿橙纹婴儿上衣",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "东北部与大西洋沿岸",
+  "brazilPeriod": "民主转型与当代巴西",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 4 月（报道发布，拍摄日未单列）",
+  "indexPlace": "巴西 · 今巴西塞阿拉州巴图里泰（联合国儿童基金会报道地点）",
+  "place": "今巴西塞阿拉州巴图里泰（联合国儿童基金会报道地点）",
+  "group": [
+    "男性",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "亮绿织物、深绿袖缘、橙色与浅色圆点印花（影像）",
+  "short": "两个月大的婴儿穿亮绿圆领上衣，袖口为深绿，衣前橙色轮廓内有小浅圆点，下缘叠着深青色形。",
+  "background": "联合国儿童基金会巴西的家庭照护报道以埃里科·希勒的彩色照片记录社区行动。条目只编目照片中央婴儿身上的便装配色与可见图案。",
+  "caveat": "上衣大部被手和包抱姿态遮住，衣长、后片、图案完整形状、是否为连体衣及纤维无法确定。示意图另配中性颜色的有覆盖下衣，独立重构人物与姿势。",
+  "sources": [
+    [
+      "联合国儿童基金会巴西，2023 年 4 月 26 日巴图里泰报道及 Érico Hiller 摄影",
+      "https://www.unicef.org/brazil/innocenti/historias/todo-artista-tem-que-ir-aonde-o-povo-esta"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。明绿色圆领、深绿袖端、橙底浅圆点和下缘深青形保留；原照片遮挡处的大图案弧形和细部为补足，婴儿和姿势新作。",
+    "promptSummary": "不同的全身有覆盖婴儿示意可见亮绿、深绿袖缘、橙色带小圆点和深青形，不重现诊疗过程。"
+  }
+}

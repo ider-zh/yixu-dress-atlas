@@ -1,0 +1,44 @@
+{
+  "id": "br-sao-luis-dock-straw-hat-and-shorts-1948",
+  "title": "圣路易斯港口劳动者的宽檐编帽与浅色短装",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "东北部与大西洋沿岸",
+  "brazilPeriod": "瓦加斯时代与战后共和国",
+  "date": 1948,
+  "yearRange": [
+    1948,
+    1948
+  ],
+  "when": "1948 年 8 月（摄影行程）",
+  "indexPlace": "巴西 · 今巴西马拉尼昂州圣路易斯，普拉亚格兰德港区（展册所述）",
+  "place": "今巴西马拉尼昂州圣路易斯，普拉亚格兰德港区（展册所述）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史纪实照片",
+  "material": "编织宽檐帽、浅色宽松短袖衣及短裤（影像）",
+  "short": "原照右二背身男子戴低帽冠编织宽帽，帽檐略翘，浅色上衣的短袖向外折，短裤在膝上结束。",
+  "background": "韦尔热在圣路易斯港口拍下搬运工的协作。展册在 Estivadores 组图的第 38 页选入这一幅。条目取画面右数第二人的帽型、上下衣长度和宽量，以另一人物和朝向展示。",
+  "caveat": "原照大部分只见背面，正面领口或系扣不明。布料和帽色依黑白画面作示意，鞋履与是否经常赤脚无法从这一裁切确认。",
+  "sources": [
+    [
+      "Centro Cultural Vale Maranhão，《O Maranhão por Pierre Verger》，印刷页 38（PDF 第 21 页左图）",
+      "https://ccv-ma.org.br/app/uploads/2022/03/ccvmpierrevergercatalogodigitalfinal10-11-2021.pdf#page=21"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。图中右二男子的浅宽编织帽、卷短袖和膝上浅裤结构均可辨；生成正面领口与简鞋属遮挡部位的展示性补足，原照码头姿势未再现。",
+    "promptSummary": "以不复现搬运场景的独立成人模特展示画面右二男子的低帽顶、宽编帽檐、翻短袖与浅色短裤。"
+  }
+}

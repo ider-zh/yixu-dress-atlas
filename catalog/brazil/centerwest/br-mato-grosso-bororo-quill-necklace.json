@@ -1,0 +1,44 @@
+{
+  "id": "br-mato-grosso-bororo-quill-necklace",
+  "title": "马托格罗索州博罗罗项链的浅深羽管与朱红籽珠",
+  "country": "巴西",
+  "region": "美洲",
+  "brazilRegion": "中西部与内陆高原",
+  "brazilPeriod": "军政府时期",
+  "date": 1979,
+  "yearRange": [
+    1979,
+    1979
+  ],
+  "when": "1979 年（已知最迟入藏索引，制作年代未载）",
+  "indexPlace": "巴西 · 今巴西马托格罗索州（馆藏产地，具体地点未详）",
+  "place": "今巴西马托格罗索州（馆藏产地，具体地点未详）",
+  "group": [
+    "成人",
+    "配饰示范"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆串联饰物实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆串联饰物实物",
+  "material": "线绳、种籽、鹦鹉羽毛、鸟羽管及线",
+  "short": "细绳间串入深浅交替的窄羽管段、朱红橙色籽珠和疏簇橄榄灰小羽；浅色窄间隔细密如栅栏，实物全长约 52 厘米。",
+  "background": "史密森尼国家美洲原住民博物馆将这条串联项链归为马托格罗索州博罗罗，藏品号 25/1014。馆藏登记显示 1979 年购自 Luis P. Correa，此前的收藏过程不详。",
+  "caveat": "馆方未给出制作人、实际制作年、精确社群地点或特定佩用者。示意将物件挂在当代素衫外以展示比例；绳结方向、佩用性别、场合和精确排布均未从实物推定。",
+  "sources": [
+    [
+      "史密森尼国家美洲原住民博物馆，博罗罗项链 25/1014",
+      "https://americanindian.si.edu/collections-search/object/ark:/65665/ws6e75fd66e6ae841db8f0e072f1c945b6e"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "br_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。实物的细深浅分段羽管、橙籽珠、稀疏橄榄灰绒羽及中央垂落双段均与独立真人展示对应；原件平铺与示意重力吊挂的局部差异已标作推定。",
+    "promptSummary": "在当代素衫外示意 52 厘米项链的窄深浅羽管、朱红籽珠和疏簇小羽。"
+  }
+}
