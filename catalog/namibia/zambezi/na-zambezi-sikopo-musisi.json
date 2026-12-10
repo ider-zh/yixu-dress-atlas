@@ -1,0 +1,48 @@
+{
+  "id": "na-zambezi-sikopo-musisi",
+  "title": "赞比西地区 Sikopo Venessa 制作的蓝红 Musisi",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "赞比西狭长地带",
+  "namibiaPeriod": "独立后的纳米比亚",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年展览导览刊载（单件制作日期未详）",
+  "indexPlace": "纳米比亚 · 纳米比亚赞比西地区（馆方所记作者与制作地）",
+  "place": "纳米比亚赞比西地区（馆方所记作者与制作地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "material": "印花织物、缎面样织物；单件纤维未列",
+  "short": "蓝底印花排布黄色与酒红色方块，红色领片略成 V 形，泡袖和下摆带饰成组，深红短裹布系在腰前。",
+  "background": "馆方将这件 Musisi 归功于赞比西地区的 Sikopo Venessa。Musisi 在赞比西地区与赞比亚西部均有流传；博物馆解释裙装可采用有撑挺外层的双层结构，并搭配短裹布和上衣。此条对应展览导览所刊具体服装。",
+  "caveat": "以实物正面和馆方文字为依据。单件日期、裙后系法、裙里和穿着者未标明。图中成年长者为独立呈现，佩鞋与贴身活动量为推定。",
+  "sources": [
+    [
+      "纳米比亚服饰博物馆，Sikopo Venessa 馆藏 Musisi",
+      "https://www.namibianfashion.com/galleries/textile/item?files_order=ordering&id=73%3Amusisi"
+    ],
+    [
+      "纳米比亚服饰博物馆 2024 展览导览，第 28 页",
+      "https://www.museums.com.na/images/2024_MNF_Booklet_Website_Version.pdf#page=22"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "na_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。保留浅 V 形红领片、蓝底红黄平布方块、泡袖和裙底带条，前系酒红包布位置吻合；具体裙长与配鞋为示意。",
+    "promptSummary": "依服饰照片重现蓝底离散方格、浅 V 形红领片与横饰带、前系短裹布、泡袖及裙底红与黄色带条，在新模特身上演示。"
+  }
+}

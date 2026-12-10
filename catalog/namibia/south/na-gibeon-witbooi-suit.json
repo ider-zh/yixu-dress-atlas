@@ -1,0 +1,51 @@
+{
+  "id": "na-gibeon-witbooi-suit",
+  "title": "纳马领袖亨德里克·维特博伊的套装与花结宽檐帽",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "南部纳马地区",
+  "namibiaPeriod": "德属西南非洲时期",
+  "date": 1896,
+  "yearRange": [
+    1896,
+    1896
+  ],
+  "when": "1896 年书中刊载，绘制时间未详",
+  "indexPlace": "纳米比亚 · 南部吉贝翁（人物活动地，书中图像取景地未详）",
+  "place": "南部吉贝翁（人物活动地，书中图像取景地未详）",
+  "group": [
+    "男性",
+    "成人",
+    "首领"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史出版图版"
+  ],
+  "evidence": true,
+  "evidenceType": "历史出版图版",
+  "material": "裁制服装与帽，纤维待考",
+  "short": "1896 年刊图绘出维特博伊的缺口翻领外套、长裤和窄领结。他手持极宽的深色帽，帽上有浅色辐射纹圆结和下垂的带尾。",
+  "background": "维特博伊是纳马 |Khowesin 社群领袖。纳米比亚国家档案馆记载他在 1894 至 1904 年间于吉贝翁及里特蒙德活动。此条使用 Hugo von François 著作所刊图版，注明人物联系而不推断具体拍摄地。",
+  "caveat": "日期是书籍出版时间。图版细节支持领口、衣服剪裁和帽上花结的位置；布色、纤维和帽身内部结构不明。独立匿名模特更换了面部和姿态。",
+  "sources": [
+    [
+      "大英图书馆数字化图本经共享资源开放，书籍图像索引 165",
+      "https://commons.wikimedia.org/wiki/File:Nama_und_Damara_pg165_Hendrik_Witbooi.jpg"
+    ],
+    [
+      "纳米比亚国家档案馆 · Hendrik Witbooi 手稿档案说明",
+      "https://nan.gov.na/documents/3219017/3228694/Findaid_2-120.pdf/a56d15d8-a70f-2c4f-7249-90eeb6c6043c?t=1707295796109#page=4"
+    ]
+  ],
+  "reference": "images/na-gibeon-witbooi-suit-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "na_central",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。1896 年出版图中的暗色翻领套装、颈结、宽圆帽与浅色放射状褶帽饰及两条垂带均保留；复原另用匿名人物和不同手势。",
+    "promptSummary": "保留配套剪裁外衣与裤，暗色小领结和带放射状大浅色花结的宽檐帽，用可辨识帽结但不同的姿势展示。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Hugo von François，1896 年《Nama und Damara》刊图，大英图书馆数字化，维基共享资源公有领域标记 1.0；保持扫描构图，缩放并转为 WebP。"
+}

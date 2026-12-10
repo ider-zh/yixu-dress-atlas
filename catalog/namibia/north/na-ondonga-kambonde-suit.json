@@ -1,0 +1,48 @@
+{
+  "id": "na-ondonga-kambonde-suit",
+  "title": "翁东加宫廷肖像里的浅色西装与格纹马甲",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "奥万博与北部平原",
+  "namibiaPeriod": "德属西南非洲时期",
+  "date": 1900,
+  "yearRange": [
+    1895,
+    1905
+  ],
+  "when": "约 1900 年（展览断代）",
+  "indexPlace": "纳米比亚 · 纳米比亚北部翁东加王国（历史照所指地点）",
+  "place": "纳米比亚北部翁东加王国（历史照所指地点）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "织物，纤维不详",
+  "short": "约 1900 年的家庭照中央，翁东加国王坎邦德二世佩宽檐帽，穿浅色敞襟外套与长裤，内叠小格马甲、高领浅衬衣和斜纹领饰。",
+  "background": "照片登载于赫尔曼·滕耶斯 1911 年出版的《奥万博兰》。德国数字图书馆与柏林民族博物馆合作展览将中间人物识为坎邦德二世，右侧为奥卢贡多王后，左侧为坎邦德二世的儿子。三人的同框穿着提供了具体的宫廷服饰实例。",
+  "caveat": "取坐于画面中央的国王的服装细节。灰阶照片不提供确切色彩与纤维，裤脚鞋履、帽冠背部和站立时衣褶为推定。复原以独立模特展示服装，并保留原照所见外套敞开和格纹马甲。",
+  "sources": [
+    [
+      "柏林民族博物馆及德国数字图书馆，奥卢贡多服饰专题与三人肖像",
+      "https://ausstellungen.deutsche-digitale-bibliothek.de/spotlight-objects-spk"
+    ],
+    [
+      "赫尔曼·滕耶斯照片，《奥万博兰》1911 年版第 143 页",
+      "https://ausstellungen.deutsche-digitale-bibliothek.de/sites/default/files/group/spotlight-objects-spk/image/d727553b49322b2e6868ada131aab2de.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "na_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。保留中央人物浅色敞襟西装、有帽带宽檐帽、细格马甲、高衬领与深色斜纹领饰。站姿、绝对色相与鞋履已在条目说明为演绎。",
+    "promptSummary": "按中央人物提取浅色西装、圆宽檐有帽带帽子、格纹马甲、高领衬衣和深斜纹领饰，用另一位模特站姿演示。"
+  }
+}

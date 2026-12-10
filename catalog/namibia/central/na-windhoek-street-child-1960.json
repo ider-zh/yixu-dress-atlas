@@ -1,0 +1,47 @@
+{
+  "id": "na-windhoek-street-child-1960",
+  "title": "温得和克老居民区儿童的浅色短袖衣",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "温得和克与中部高原",
+  "namibiaPeriod": "南非委任统治时期",
+  "date": 1960,
+  "yearRange": [
+    1960,
+    1960
+  ],
+  "when": "1960 年，照片图注",
+  "indexPlace": "纳米比亚 · 霍马斯地区温得和克老居民区（Old Location）",
+  "place": "霍马斯地区温得和克老居民区（Old Location）",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "浅色织物，纤维成分未记录",
+  "short": "老居民区街景左后方行走儿童身穿浅色圆领短袖衣，可见腰上横接及其下较轻的垂向细褶。",
+  "background": "摄影师迪特尔·欣里希斯的 1960 年照片由巴塞尔非洲文献资料中心在纳米比亚文化刊物《Doek!》发表。取景于温得和克老居民区，图录以左后方侧身儿童的日常衣着为依据。",
+  "caveat": "人物年龄、性别、织物颜色及上下结构未由图注确认。侧视剪影只支持领口、短袖和褶量的概略；画面取上身，衣襟以下的完整形态不作复原。 生成图将领口内侧弧线简化，完整下摆与可见素色下层亦为展陈示意。",
+  "sources": [
+    [
+      "巴塞尔非洲文献资料中心，《Doek!》刊发的温得和克老居民区档案照片",
+      "https://doeklitmag.com/old-location/"
+    ],
+    [
+      "迪特尔·欣里希斯，1960 年老居民区生活照片",
+      "https://doeklitmag.com/wp-content/uploads/2020/10/Old-Location-1.60.64.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。对照照片最左侧儿童，保留浅圆领、短袖、腰部横接和纵向褶量。原照较远，不能确认细纹、内层及下装结构，图中仅展示上身。",
+    "promptSummary": "独立虚构儿童上身呈现浅色圆领、短袖、腰部横接与轻微细褶的外观。"
+  }
+}

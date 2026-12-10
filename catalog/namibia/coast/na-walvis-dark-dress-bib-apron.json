@@ -1,0 +1,50 @@
+{
+  "id": "na-walvis-dark-dress-bib-apron",
+  "title": "沃尔维斯湾青年女子的深裙与浅色胸兜围裙",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "大西洋沿岸",
+  "namibiaPeriod": "德属西南非洲时期",
+  "date": 1896,
+  "yearRange": [
+    1896,
+    1896
+  ],
+  "when": "1896 年书中刊载，拍摄时间未详",
+  "indexPlace": "纳米比亚 · 沃尔维斯湾（原图题注所指地点，今埃龙戈区）",
+  "place": "沃尔维斯湾（原图题注所指地点，今埃龙戈区）",
+  "group": [
+    "女性",
+    "青年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史出版图版"
+  ],
+  "evidence": true,
+  "evidenceType": "历史出版图版",
+  "material": "织物，纤维待考",
+  "short": "海湾边女子深色长袖衣裙外穿浅色围裙，胸兜中央弧形内收、两侧上提，浅色围裙遮到脚踝以上，露出数道暗色裙缘。 颈部可见浅色串饰和独立的圆形领饰。",
+  "background": "Hugo von François 的 1896 年著作刊载这张全身图像，大英图书馆保存并数字化。原题注称人物来自沃尔维斯湾，其族称属于殖民时代旧用语，采用图像已经清楚支持的地点与衣着描述。 1896 年刊载时，沃尔维斯湾由英属开普殖民地管辖，与周边德国殖民地行政不同。",
+  "caveat": "出版年为时间索引；人物年龄只是图像判断。图版明暗支持衣裙叠穿及围裙边线，纤维、具体色相、背面系结及鞋的细节不明。 领饰材料、浅色串饰道数与粒形未能可靠辨认。",
+  "sources": [
+    [
+      "大英图书馆数字化图本经共享资源开放，书籍图像索引 242",
+      "https://commons.wikimedia.org/wiki/File:Nama_und_Damara_pg242_Hottentotten-M%C3%A4dchen_aus_der_Walfischbay.jpg"
+    ],
+    [
+      "美国国会图书馆法律研究 · 沃尔维斯湾并入开普殖民地的档案法源",
+      "https://tile.loc.gov/storage-services/service/ll/llglrd/2022666139/2022666139.pdf#page=3"
+    ]
+  ],
+  "reference": "images/na-walvis-dark-dress-bib-apron-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "na_central",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。源图可核深裹头、长袖深礼裙、浅色围裙胸兜曲线及下摆、颈口浅点与浅色链轮廓。珍珠样珠列、圈数、鞋与颜色属推定。",
+    "promptSummary": "深色高领衣裙和近头包巾外叠宽浅色围裙胸兜，胸兜中心呈弧形凹缘，两侧高而贴近胸口，保留长围裙下方外露的数层裙缘。 以浅色串饰和小圆形领饰表现原图可见的颈部层次。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Hugo von François，1896 年《Nama und Damara》刊图，大英图书馆数字化，维基共享资源公有领域标记 1.0；保持扫描构图，缩放并转为 WebP。"
+}

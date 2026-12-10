@@ -3545,3 +3545,42 @@ test("Zimbabwe's dress evidence spans regions and ages", () => {
   }
   assert(records.every(item => item.imageReview?.status === "verified"));
 });
+
+test("Namibia shows all eight periods even without records", () => {
+  const atlas = load("?view=time&country=纳米比亚",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "纳米比亚"))');
+  assert.equal(atlas.node("#heading").textContent, "纳米比亚服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#namibia-region-filter").hidden, true);
+});
+
+test("Namibia deep links combine the northern region and independence transition", () => {
+  const query = new URLSearchParams({ view: "time", country: "纳米比亚",
+    namibiaRegion: "奥万博与北部平原", period: "独立运动与过渡" });
+  const atlas = load("?" + query + "#na-ondangwa-election-red-top");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#namibia-region").value, "奥万博与北部平原");
+  assert(atlas.evaluate('getItems().some(item => item.id === "na-ondangwa-election-red-top")'));
+  atlas.evaluate('setCountry("津巴布韦")');
+  assert.equal(atlas.node("#namibia-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("namibiaRegion"), false);
+});
+
+test("Namibia has reviewed dress evidence for different age groups and both adult sexes", () => {
+  const atlas = load("?view=time&country=纳米比亚");
+  const records = atlas.evaluate("getItems()");
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified"));
+});
+
+test("Namibia keeps evidence across all eight periods and nine named regions", () => {
+  const atlas = load("?view=time&country=纳米比亚");
+  const records = atlas.evaluate("getItems()");
+  assert.equal(new Set(records.map(item => item.namibiaPeriod)).size, 8);
+  assert.equal(new Set(records.map(item => item.namibiaRegion).filter(region => region !== "地点未详")).size, 9);
+  assert(records.some(item => item.id === "na-erongo-ostrich-eggshell-bead" && item.yearRange[1] < 0));
+});

@@ -1,0 +1,49 @@
+{
+  "id": "na-windhoek-school-maroon-2019",
+  "title": "温得和克小学生的酒红西装外套与蓝格校服",
+  "country": "纳米比亚",
+  "region": "非洲",
+  "namibiaRegion": "温得和克与中部高原",
+  "namibiaPeriod": "独立后的纳米比亚",
+  "date": 2019,
+  "yearRange": [
+    2019,
+    2019
+  ],
+  "when": "2019 年，联合国儿童基金会报道",
+  "indexPlace": "纳米比亚 · 霍马斯地区温得和克，温得和克中央小学学生",
+  "place": "霍马斯地区温得和克，温得和克中央小学学生",
+  "group": [
+    "女性",
+    "儿童",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实影像"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实影像",
+  "material": "外套、蓝格制服与白色衣片为织物，纤维未注明",
+  "short": "酒红色窄翻领外套露出蓝格领口与浅色胸片，胸片下方又见蓝格面料。",
+  "background": "联合国儿童基金会纳米比亚办公室的网络安全活动报道描述了一名 10 岁的温得和克中央小学学生及其酒红外套与蓝白校服。双人活动照片以右侧学生为依据，并用同一报道的单人照互校。",
+  "caveat": "报道照片主要记录上身，版型背面、白胸片的具体结构、下装、材质与校徽细节未确认。复原图采用独立模特，省略标识。",
+  "sources": [
+    [
+      "联合国儿童基金会纳米比亚办公室，安全互联网活动报道及活动摄影",
+      "https://www.unicef.org/namibia/stories/promoting-safer-online-experience-children-namibia"
+    ],
+    [
+      "T. Uukongo 摄，活动合影",
+      "https://www.unicef.org/namibia/sites/unicef.org.namibia/files/styles/media_large_image/public/SID%202019%20HIS%20Uukongo.jpg.webp?itok=TRvwB19a"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（北部工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。照片中的酒红翻领外套、蓝白格翻领及白色前胸片组合对应。白胸片边缘和结法看不清楚，图中简化为平整饰片，校徽不公开。",
+    "promptSummary": "独立匿名儿童身着酒红翻领外套、蓝白格面料与白色方胸片，收在腰部以上。"
+  }
+}
