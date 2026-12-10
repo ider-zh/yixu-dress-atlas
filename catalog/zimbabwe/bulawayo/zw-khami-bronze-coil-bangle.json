@@ -1,0 +1,51 @@
+{
+  "id": "zw-khami-bronze-coil-bangle",
+  "title": "卡米遗址多股青铜绞丝腕饰",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "布拉瓦约",
+  "zimbabwePeriod": "穆塔帕与托尔瓦时期",
+  "date": 1550,
+  "yearRange": [
+    1375,
+    1699
+  ],
+  "when": "约14世纪后期至17世纪后期（遗址主要使用期）",
+  "indexPlace": "津巴布韦 · 津巴布韦西南部卡米遗址，今布拉瓦约西郊",
+  "place": "津巴布韦西南部卡米遗址，今布拉瓦约西郊",
+  "group": [
+    "身份待考"
+  ],
+  "era": "近现代",
+  "tags": [
+    "腕饰"
+  ],
+  "evidence": true,
+  "evidenceType": "腕饰",
+  "material": "青铜丝",
+  "short": "以卡米发掘图版10第1号为依据，展示由多股绞丝和束箍组成的开口腕饰。",
+  "background": "卡米是布图阿的重要政治、生产和交换中心。发掘报告在同一图版发表了腕饰、金属丝、坩埚与炉渣，为理解遗址内金属加工与饰品提供了证据。",
+  "caveat": "年代为遗址主要使用期，图版没有给出单件制作年代。佩戴者的性别、年龄和身份无从确定，示意以现代素衣衬托腕饰。绞丝颜色、贴合程度和腕上的朝向为推定。",
+  "sources": [
+    [
+      "Mukwende 等，卡米年代、手工业生产及经济研究",
+      "https://doi.org/10.1080/0067270X.2018.1540217"
+    ],
+    [
+      "发掘报告图版10，第1号青铜腕饰",
+      "https://www.academia.edu/figures/41326987/figure-10-metal-goods-and-evidence-of-metal-production-and"
+    ],
+    [
+      "UNESCO，卡米遗址国家保护地",
+      "https://whc.unesco.org/en/list/365/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "依图版10第1号呈现多股绞丝、束箍和回卷端点，以独立成年模特与中性素衣展示。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "zw-salisbury-township-1977",
+  "title": "索尔兹伯里城郊街头的宽外套与短靴",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "哈拉雷",
+  "zimbabwePeriod": "单方面独立宣言与建国前夕",
+  "date": 1977,
+  "yearRange": [
+    1977,
+    1977
+  ],
+  "when": "1977 年",
+  "indexPlace": "津巴布韦 · 哈拉雷（当时称索尔兹伯里）某城郊聚居区",
+  "place": "哈拉雷（当时称索尔兹伯里）某城郊聚居区",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "织物外衣与裤，厚底靴，具体材料待考",
+  "short": "照片前景右侧坐着的男子穿深色宽外衣、略卷起的裤脚和结实的短靴。",
+  "background": "摄影档案注明拍于 1977 年，记者 Jean-Christian Tirat 在索尔兹伯里城郊采访期间。照片固定了前景这一位匿名穿着者的街头衣着。",
+  "caveat": "人物年龄、职业及衣物纤维未有目录记录。主图依据黑白影像的相对明暗表现衣物，采用匿名模特和独立站姿。",
+  "sources": [
+    [
+      "Wikimedia Commons，1977 年 Jean-Christian Tirat 在索尔兹伯里城郊采访的照片",
+      "https://commons.wikimedia.org/wiki/File:1977_Rhodesie-Zimbabwe_Salisbury-Harare_JC-Tirat-dans-township.jpg"
+    ],
+    [
+      "Creative Commons BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "reference": "images/zw-salisbury-township-1977-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "zw_south",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "以匿名真人独立呈现深色宽大外衣、回卷裤脚与短靴。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Wikimedia Commons 上传者 Rolph31000 所释影像，CC BY-SA 4.0。原图完整构图缩小并转换为 WebP。"
+}

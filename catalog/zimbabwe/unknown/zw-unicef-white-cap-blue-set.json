@@ -1,0 +1,43 @@
+{
+  "id": "zw-unicef-white-cap-blue-set",
+  "title": "白色贴头帽与浅蓝连帽婴儿套装",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "地点未详",
+  "zimbabwePeriod": "独立后的津巴布韦",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年度报告刊载，照片摄制日未注明",
+  "indexPlace": "津巴布韦 · 联合国儿童基金会津巴布韦办公室年度报告，图页未标地点",
+  "place": "联合国儿童基金会津巴布韦办公室年度报告，图页未标地点。",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "浅蓝和白色针织物；纤维不详",
+  "short": "照片内的新生儿戴白色软帽，帽缘较宽。淡蓝上衣的帽兜退到头后，袖口和下摆见罗纹，前胸有小幅蓝红图文；下身衣物色调相近。",
+  "background": "津巴布韦办公室 2025 年年度报告的母婴章节刊出了这张照片。照片作为当代婴儿衣着实例，按报告年份浏览。",
+  "caveat": "该页未记穿者姓名、月龄、拍摄地点或购制服装出处，年代按报告所述年度。复原的图文字样为概略装饰，背面、帽口缝法和前身口袋与下衣闭合方式未明。",
+  "sources": [
+    [
+      "联合国儿童基金会津巴布韦办公室 · 2025 年年度报告，第 18 页",
+      "https://www.unicef.org/zimbabwe/media/14281/file/THE%20UNICEF%20ZIMBABWE%202025%20ANNUAL%20REPORT%20DIGITAL.pdf.pdf#page=18"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（东北工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "匿名婴儿模特以独立俯视构图展示白软帽、浅蓝帽衫、罗纹袖口和蓝红胸前印花。"
+  }
+}

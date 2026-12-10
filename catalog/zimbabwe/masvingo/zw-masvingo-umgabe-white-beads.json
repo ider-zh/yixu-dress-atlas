@@ -1,0 +1,51 @@
+{
+  "id": "zw-masvingo-umgabe-white-beads",
+  "title": "大津巴布韦附近乌姆加贝的白珠项链",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "马斯温戈与南部高原",
+  "zimbabwePeriod": "殖民扩张与英属南非公司时期",
+  "date": 1891,
+  "yearRange": [
+    1891,
+    1891
+  ],
+  "when": "1891年（照片记录）",
+  "indexPlace": "津巴布韦 · 今马斯温戈省，大津巴布韦遗址附近",
+  "place": "今马斯温戈省，大津巴布韦遗址附近",
+  "group": [
+    "男性",
+    "年长者",
+    "首领"
+  ],
+  "era": "近现代",
+  "tags": [
+    "项链"
+  ],
+  "evidence": true,
+  "evidenceType": "项链",
+  "material": "白色珠粒，材质待核",
+  "short": "1891年合影近中央，留灰色胡须的乌姆加贝佩戴一圈大颗白色珠串。",
+  "background": "Bent 的图文记下大津巴布韦附近的地方首领乌姆加贝（Umgabe）和随从。此处以原照和文字确定珠串的颜色、相对尺寸和单串佩戴方式。",
+  "caveat": "文献是殖民时期记录。Bent 对珠串产地和历史的推测仍待独立证据支持。复原只展示项链，采用独立虚构老年模特和中性素衣，珠粒材质和绝对尺寸为推定。",
+  "sources": [
+    [
+      "J. Theodore Bent，《马绍纳兰失落的城市》，第67页合影与邻页记录",
+      "https://www.gutenberg.org/files/69067/69067-h/69067-h.htm#p067"
+    ],
+    [
+      "Zimbabwe Field Guide，1891年考察记录",
+      "https://www.zimfieldguide.com/sites/masvingo/bent%E2%80%99s-archaeological-expedition-great-zimbabwe-1891-and-prominent-part-played-mabel-bent"
+    ]
+  ],
+  "reference": "images/zw-masvingo-umgabe-white-beads-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "依Bent 第67页合影中近中央长者的单串大白珠，独立生成老年男装模特佩戴示意，保留现代中性素衣。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "J. Theodore Bent 著作第67页，原图题名 Umgabe and his Indunas。Project Gutenberg 公共领域数字化，完整图版。"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zw-bambata-girl-cloth-dress",
+  "title": "班巴塔洞合照中的女童布裙",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "南马塔贝莱兰",
+  "zimbabwePeriod": "南罗得西亚殖民政府与联邦时期",
+  "date": 1929,
+  "yearRange": [
+    1929,
+    1929
+  ],
+  "when": "1929 年",
+  "indexPlace": "津巴布韦 · 南马塔贝莱兰省马托博，班巴塔洞附近",
+  "place": "南马塔贝莱兰省马托博，班巴塔洞附近",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物；纤维未详",
+  "short": "合照左起第三名站立人物是女孩，身穿接近膝长的宽松布衣，和相邻成人的披裹层次不同。",
+  "background": "剑桥馆注明照片有两名北恩德贝莱女孩，也记述除披皮革的长者以外，其他人物可见西式衣物。这件以站立女孩为观察个案。",
+  "caveat": "具体年龄、衣料与颜色均无记录。袖缘、裙面褶皱和人物手边物件因画面尺寸只能局部辨认，复原保留朴素轮廓。",
+  "sources": [
+    [
+      "剑桥大学考古与人类学博物馆 · LS.167786.LAR",
+      "https://collections.maa.cam.ac.uk/photographs/461267/"
+    ],
+    [
+      "津巴布韦国家博物馆和纪念遗址管理机构 · 班巴塔洞",
+      "https://www.nmmz.co.zw/national-monuments-of-zimbabwe/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（东北工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立女童模特，参照合照左起第三名站立女孩。保留朴素布衣松量、接近膝长的下缘与保守中灰色调。"
+  }
+}

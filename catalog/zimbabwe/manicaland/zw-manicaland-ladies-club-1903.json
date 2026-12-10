@@ -1,0 +1,48 @@
+{
+  "id": "zw-manicaland-ladies-club-1903",
+  "title": "马尼卡兰社团合影中的浅上衣与深长裙",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "马尼卡兰与东部高地",
+  "zimbabwePeriod": "殖民扩张与英属南非公司时期",
+  "date": 1903,
+  "yearRange": [
+    1903,
+    1903
+  ],
+  "when": "1903 年（明信片年代）",
+  "indexPlace": "津巴布韦 · 马尼卡兰与东部高地（原图无城镇定位）",
+  "place": "马尼卡兰与东部高地（原图无城镇定位）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "织物上衣与长裙，檐帽的材质待考",
+  "short": "取明信片中前排最左深色长裙右邻的浅帽浅衣穿着者为据，浅色高领上衣配深色及踝裙，戴低冠有檐帽。",
+  "background": "1903 年马尼卡兰女子社团的团体明信片记录了活动合影场合。画面中多位成年女性用浅色上衣搭配长裙与檐帽，也能见到同一群体的衣着差异。",
+  "caveat": "明信片分辨率有限，能比较轮廓、搭配和相对明暗，帽材、鞋、领口和实际色彩有推定。",
+  "sources": [
+    [
+      "Rhodesia to Zimbabwe 历史明信片图集，Manicaland Ladies Rifle Club（1903）",
+      "https://www.rhodesiatozimbabwe.com/photographs"
+    ],
+    [
+      "社团明信片影像，存于图集的图像服务器",
+      "https://static.wixstatic.com/media/af5c46_6687c128addd4c7e9680b50b57524581~mv2.jpeg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "zw_south",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立真人呈现低冠檐帽、高领浅上衣和深色及踝裙。"
+  }
+}

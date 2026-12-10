@@ -1,0 +1,48 @@
+{
+  "id": "zw-bambata-woman-blanket-cape",
+  "title": "班巴塔洞合照中的裹毯披肩与浅色长裙",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "南马塔贝莱兰",
+  "zimbabwePeriod": "南罗得西亚殖民政府与联邦时期",
+  "date": 1929,
+  "yearRange": [
+    1929,
+    1929
+  ],
+  "when": "1929 年",
+  "indexPlace": "津巴布韦 · 南马塔贝莱兰省马托博，班巴塔洞附近",
+  "place": "南马塔贝莱兰省马托博，班巴塔洞附近",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "毯面织物、裙面织物；纤维未详",
+  "short": "合照最左侧佩裹毯的成年女性，上身披深色折毯，下方露出大面积浅色长裙。",
+  "background": "剑桥馆记录这张 1929 年的合照有三位北恩德贝莱女性、两名女孩，并记录其中两人把毯子披成披肩。它留下了同一地点不同年龄、不同穿法的并置影像。",
+  "caveat": "以团体照最左侧女子为准。黑白照片仅支持深浅关系、露出部分的轮廓和搭法。裙子是否为连衣裙下半部、色相和染料未详。",
+  "sources": [
+    [
+      "剑桥大学考古与人类学博物馆 · LS.167786.LAR",
+      "https://collections.maa.cam.ac.uk/photographs/461267/"
+    ],
+    [
+      "津巴布韦国家博物馆和纪念遗址管理机构 · 班巴塔洞",
+      "https://www.nmmz.co.zw/national-monuments-of-zimbabwe/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立复核（东北工作包）",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "深色织毯在肩前斜裹并于胸前堆叠，露出松量明显的浅色长裙，独立成年模特，颜色按可见明暗推估。"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "zw-dambarare-elizabeth-medallion",
+  "title": "丹巴拉雷葡萄牙贸易站的鎏金铜圣牌",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "马绍纳兰",
+  "zimbabwePeriod": "穆塔帕与托尔瓦时期",
+  "date": 1660,
+  "yearRange": [
+    1625,
+    1693
+  ],
+  "when": "1625–1693年间（铸造与沉积界限）",
+  "indexPlace": "津巴布韦 · 今中马绍纳兰省，马佐韦一带丹巴拉雷（Dambarare）遗址",
+  "place": "今中马绍纳兰省，马佐韦一带丹巴拉雷（Dambarare）遗址",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "宗教坠饰"
+  ],
+  "evidence": true,
+  "evidenceType": "宗教坠饰",
+  "material": "鎏金青铜",
+  "short": "丹巴拉雷教堂内一名成年男性的颈部留有椭圆形圣牌，一面为戴冠的葡萄牙伊莎贝尔侧像，顶端可见吊挂部。",
+  "background": "17世纪葡萄牙人在穆塔帕王国范围经营丹巴拉雷贸易站。Garlake 发掘图1记录的是教堂内一名葡萄牙男性颈部所出圣牌。伊莎贝尔于1625年封圣，贸易站在1693年被弃用，这两个事件给出圣牌的大致年代范围。",
+  "caveat": "只展示可见的圣牌女性侧像一面。悬绳、长度、色泽与精细字形为推定，采用现代素衣与匿名成人模特。佩戴记录出自墓葬，日常佩戴方式尚待确认。",
+  "sources": [
+    [
+      "P. S. Garlake 1969 年丹巴拉雷考古发掘报告著录",
+      "https://aio.therai.org.uk/journal/1509/find-articles"
+    ],
+    [
+      "Zimbabwe Field Guide，丹巴拉雷贸易站历史与发掘图1、图2",
+      "https://www.zimfieldguide.com/sites/mashonaland-central/dambarare-%E2%80%93-afro-portuguese-feira-site"
+    ],
+    [
+      "Garlake 原发掘图1和图2，图1在左",
+      "https://www.zimfieldguide.com/api/images/Images/dam21.png"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "依Garlake 发掘图1左区展示单个有冠女性侧像、环形铭文与吊环的暗金色小椭圆圣牌，独立男模着素衣佩戴。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zw-manyika-chief-early1900s",
+  "title": "穆塔萨首领合影中的翻领外衣与横纹绑腿",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "马尼卡兰与东部高地",
+  "zimbabwePeriod": "殖民扩张与英属南非公司时期",
+  "date": 1905,
+  "yearRange": [
+    1900,
+    1909
+  ],
+  "when": "1900 年代（明信片图集宽年代）",
+  "indexPlace": "津巴布韦 · 马尼卡兰与东部高地 · 马尼卡地区（原图无村名）",
+  "place": "马尼卡兰与东部高地 · 马尼卡地区（原图无村名）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "织物外衣、裤与绑腿，帽和鞋靴材质未鉴定",
+  "short": "合影中央坐姿人物头戴宽檐帽，翻领外衣前开扣，胸部有袋盖，裤脚衔接横纹绑腿。",
+  "background": "明信片题记与图集标示中央坐姿人物为穆塔萨首领。衣物在首领家庭合影里出现，便于观察本地高位男性在该场合所用的帽、衣、裤和绑腿组合。",
+  "caveat": "黑白史料只支持轮廓和相对明暗，纤维、色彩和后背结构待考。图中的站姿和人物均为独立呈现。",
+  "sources": [
+    [
+      "Rhodesia to Zimbabwe 历史明信片图集，Chief Mutasa (& wives)",
+      "https://www.rhodesiatozimbabwe.com/photographs"
+    ],
+    [
+      "明信片影像，存于图集的图像服务器",
+      "https://static.wixstatic.com/media/af5c46_f5828e5d16de4d779e3e00f2e834c92e~mv2.jpeg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "zw_south",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立真人站姿呈现宽檐帽、胸前袋盖、翻领和横纹绑腿。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zw-salisbury-hospital-1901",
+  "title": "索尔兹伯里综合医院合影中的帽与围裙",
+  "country": "津巴布韦",
+  "region": "非洲",
+  "zimbabweRegion": "哈拉雷",
+  "zimbabwePeriod": "殖民扩张与英属南非公司时期",
+  "date": 1901,
+  "yearRange": [
+    1901,
+    1901
+  ],
+  "when": "1901 年",
+  "indexPlace": "津巴布韦 · 哈拉雷（当时称索尔兹伯里）",
+  "place": "哈拉雷（当时称索尔兹伯里）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史影像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史影像",
+  "material": "织物帽、长裙与围裙，纤维待考",
+  "short": "合影前排右二的医院工作人员穿小帽、宽白色尖领的长袖衣裙和腰起浅色长围裙，前腰可见系结。",
+  "background": "图集把这张合影定为 1901 年，人物为当地最早的综合医院工作人员。前排右二坐姿穿着者提供外衣、围裙与帽的搭配线索。",
+  "caveat": "个人职称、纽扣和缝合细节不可由合影确定。主图采用浅灰和白色表现黑白影像里的明暗，鞋也依同时期式样补足。",
+  "sources": [
+    [
+      "Rhodesia to Zimbabwe 历史图集，1901 年索尔兹伯里综合医院员工",
+      "https://www.rhodesiatozimbabwe.com/photographs"
+    ],
+    [
+      "合影影像，存于图集的图像服务器",
+      "https://static.wixstatic.com/media/af5c46_8307603dcf154ae2ba2cd467fb0eade8~mv2.jpeg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "zw_south",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立真人呈现小帽与可见深帽缘、宽白尖领、长袖合体衣身及从腰起的浅色围裙。"
+  }
+}
