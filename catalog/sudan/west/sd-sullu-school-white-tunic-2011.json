@@ -1,0 +1,49 @@
+{
+  "id": "sd-sullu-school-white-tunic-2011",
+  "title": "西达尔富尔苏卢学校照片中的童装白短袍",
+  "country": "苏丹",
+  "region": "非洲",
+  "sudanRegion": "西部达尔富尔与科尔多凡",
+  "sudanPeriod": "2011 年以来的苏丹",
+  "date": 2011,
+  "yearRange": [
+    2011,
+    2011
+  ],
+  "when": "2011 年 1 月 23 日（摄影档案）",
+  "indexPlace": "苏丹 · 苏丹西达尔富尔州苏卢（Sullu）当地学校（拍摄地）",
+  "place": "苏丹西达尔富尔州苏卢（Sullu）当地学校（拍摄地）",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "童装",
+    "短袖袍",
+    "宽裤",
+    "学校"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "照片可辨白色布面；纤维不详",
+  "short": "画面左侧最近镜头的儿童穿纯白色宽短袖上衣，领口开阔而略方，袖至肘附近，下方可见一层宽松浅色衣料。",
+  "background": "摄影师阿尔韦特·冈萨雷斯·法兰在苏卢学校记录儿童上课。画面里可见白袍与近代衬衫等不同服装，当地三位志愿者为该校任教。",
+  "caveat": "拍摄对象为左侧前景的一名学生。原图未给年龄或姓名，也未展示上衣下摆和裤脚的全貌，复原的站姿、裤长和鞋履为示意。",
+  "sources": [
+    [
+      "非盟—联合国达尔富尔联合行动 · Albert Gonzalez Farran，《Darfur in Transition》，书页 74",
+      "https://unamid.unmissions.org/sites/default/files/darfurintransition_1page.pdf#page=76"
+    ]
+  ],
+  "reference": "images/sd-sullu-school-white-tunic-2011-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "北部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照教室前排偏左儿童，浅上衣的宽松轮廓、宽袖和领口褶量可辨；裙摆长度、裤口及鞋履为示意，新面孔和姿态独立。",
+    "promptSummary": "以新儿童模特展示前景学生的白色宽袖开领袍与浅色下装，明确鞋履和下摆为示意。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Albert Gonzalez Farran / UNAMID，《Darfur in Transition》书页 74。刊物许可注明出处后转载。仅截取苏卢课堂照片，并缩放转码。"
+}

@@ -3997,3 +3997,40 @@ test("Vanuatu has reviewed clothing records across four island groups and docume
   }
   assert(added.every(item => item.imageReview?.status === "verified"));
 });
+
+test("Sudan displays eleven historical periods before any records are available", () => {
+  const atlas = load("?view=time&country=苏丹",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "苏丹"))');
+  assert.equal(atlas.node("#heading").textContent, "苏丹服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 11);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#sudan-region-filter").hidden, true);
+});
+
+test("Sudan deep links keep the Kerma record and its regional filter", () => {
+  const query = new URLSearchParams({ view: "time", country: "苏丹",
+    sudanRegion: "北部尼罗河谷与沙漠", period: "克尔玛与早期尼罗河社会" });
+  const atlas = load("?" + query + "#bce-africa-2");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#sudan-region").value, "北部尼罗河谷与沙漠");
+  assert.equal(atlas.node("#period-jump").value, "克尔玛与早期尼罗河社会");
+  assert(atlas.evaluate('getItems().some(item => item.id === "bce-africa-2")'));
+  atlas.evaluate('setCountry("瓦努阿图")');
+  assert.equal(atlas.node("#sudan-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("sudanRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 8);
+});
+
+test("Sudan indexes reviewed additions across five regions and documented age groups", () => {
+  const atlas = load("?view=time&country=苏丹");
+  const all = atlas.evaluate("getItems()");
+  const added = all.filter(item => item.id.startsWith("sd-"));
+  for (const region of ["北部尼罗河谷与沙漠", "中部尼罗河与杰济拉", "东部红海沿岸与卡萨拉", "西部达尔富尔与科尔多凡", "南部蓝尼罗河与努巴山区"]) {
+    assert(added.some(item => item.sudanRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "年长者"]) {
+    assert(added.some(item => item.group.includes(group)), group);
+  }
+  assert(added.every(item => item.sudanPeriod && item.imageReview?.status === "verified"));
+});

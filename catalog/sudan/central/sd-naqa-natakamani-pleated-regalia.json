@@ -1,0 +1,62 @@
+{
+  "id": "sd-naqa-natakamani-pleated-regalia",
+  "title": "纳卡狮神庙后壁的纳塔卡马尼褶衣",
+  "country": "苏丹",
+  "region": "非洲",
+  "sudanRegion": "中部尼罗河与杰济拉",
+  "sudanPeriod": "库施王国与纳帕塔、麦罗埃",
+  "date": 40,
+  "yearRange": [
+    1,
+    70
+  ],
+  "when": "约公元 1 世纪前半至中叶（浮雕年代估计）",
+  "indexPlace": "苏丹 · 苏丹中部，布塔纳平原纳卡遗址的阿佩德马克庙外后壁（雕刻地点）",
+  "place": "苏丹中部，布塔纳平原纳卡遗址的阿佩德马克庙外后壁（雕刻地点）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "古代",
+  "tags": [
+    "浮雕图像",
+    "礼服",
+    "王室",
+    "麦罗埃",
+    "垂肩带"
+  ],
+  "evidence": true,
+  "evidenceType": "浮雕图像",
+  "material": "砂岩浮雕所示织物与饰件，衣料未经实物鉴定",
+  "short": "纳塔卡马尼的长衣下部由正中垂边向两侧展开弧形褶纹，肩上另有下垂至衣摆的穗带。胸前搭配宽领饰和大珠长链，头上为多柱式礼冠。",
+  "background": "纳卡狮神庙后壁的神祇与王室人物并列。可对照 Cailliaud 的描摹与现场摄影，辨认出面向中央神祇、位于观者右侧的国王。服饰史研究将肩带、深弧衣褶和冠饰视为这处浮雕的可辨特征。",
+  "caveat": "现存石面与早期描摹并不提供衣物底色、纤维、隐藏的裁缝结构或完整饰件。图以素色衣料和低饱和饰件演示，不再现浮雕手持物。",
+  "sources": [
+    [
+      "Steffen Wenig，麦罗埃王室像研究，第 39 页，纳卡狮神庙外后壁",
+      "https://www.ibaes.de/ibaes17/publikation/ibaes17_publikation.pdf#page=51"
+    ],
+    [
+      "联合国驻苏丹机构，纳卡遗址与阿佩德马克庙说明",
+      "https://sudan.un.org/sites/default/files/2019-10/180520_WH%20sites%20Final%20en_0.pdf#page=36"
+    ],
+    [
+      "Frédéric Cailliaud，《Voyage à Méroé》纳卡浮雕描摹（公有领域）",
+      "https://commons.wikimedia.org/wiki/File:Lion_temple_relief,_Naga_(Sudan).jpg"
+    ],
+    [
+      "纳卡狮神庙外后壁现场照片",
+      "https://www.flickr.com/photos/tobeyfootsteps/49169051507"
+    ]
+  ],
+  "reference": "images/sd-naqa-natakamani-pleated-regalia-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "东部与西部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。比对纳卡神庙背壁实景和描摹的右二人物，侧展流畅褶道、正中垂边、单侧肩端长穗和胸前宽饰、珠链清楚。多柱冠简化，头冠固定、布料颜色、织法与鞋子未知。",
+    "promptSummary": "按浮雕重现长衣中央垂边、下部弧褶、垂肩穗带、项饰与多柱礼冠，颜色、个别纹样和缝合方式属推定。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Frédéric Cailliaud，《Voyage à Méroé》纳卡浮雕描摹，维基共享资源标记为公有领域。等比缩放、转为 WebP，未裁切。"
+}

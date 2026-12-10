@@ -1,0 +1,51 @@
+{
+  "id": "sd-kerma-k3-leather-sandals",
+  "title": "克尔玛 K III 墓的单层皮底凉鞋",
+  "country": "苏丹",
+  "region": "非洲",
+  "sudanRegion": "北部尼罗河谷与沙漠",
+  "sudanPeriod": "克尔玛与早期尼罗河社会",
+  "date": -1600,
+  "yearRange": [
+    -1750,
+    -1450
+  ],
+  "when": "约公元前 1750–1450 年（古典克尔玛时期）",
+  "indexPlace": "苏丹 · 苏丹北部，克尔玛东部墓地 K III（出土地）",
+  "place": "苏丹北部，克尔玛东部墓地 K III（出土地）",
+  "group": [
+    "未限定"
+  ],
+  "era": "古代",
+  "tags": [
+    "馆藏鞋履",
+    "凉鞋",
+    "古典克尔玛",
+    "皮革",
+    "出土衣物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏鞋履",
+  "material": "皮革；鞋底为一层，原皮带留存不全",
+  "short": "鞋底在前掌较宽，足跟较窄，跟部两侧保留与整张皮底相连的小耳片，前端留有穿带孔。大英博物馆藏 EA55441。",
+  "background": "克尔玛东部墓地 K III 的这双鞋经皮革研究归为直底、有耳片的凉鞋。学者结合出土孔位，另以生牛皮实验制作鞋底和穿带，测试干燥成形与穿着磨耗。",
+  "caveat": "原带不全，扣结、脚踝一带的固定方式和生皮色泽依实验方案示意。出土墓葬不足以确定原穿者的性别、年龄与生前使用频度。图中的上衣、长裤和头巾是现代示范用衣。",
+  "sources": [
+    [
+      "L.-A. Skinner，《Sudan & Nubia》24，图 3 馆藏 EA55441、图 5 实验鞋履",
+      "https://www.sudarchrs.org.uk/wp-content/uploads/2021/10/SARS_SN24_Skinner.pdf#page=3"
+    ],
+    [
+      "A. J. Veldmeijer，单层鞋底与耳片结构，图 2",
+      "https://www.leatherandshoes.nl/wp-content/uploads/2020/12/Veldmeijer_2011_8_5.pdf#page=4"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "东部与西部工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照 EA55441 出土鞋底及实验图，宽趾窄跟、一片浅色皮底、跟部侧耳和前孔穿带的布局可辨。系绳结、脚踝部分及便服由试穿解释。",
+    "promptSummary": "以独立当代模特穿着薄单层皮底、跟部小耳片、前端孔系带的凉鞋，示范实验性的穿法，不复原其他时代衣物。"
+  }
+}
