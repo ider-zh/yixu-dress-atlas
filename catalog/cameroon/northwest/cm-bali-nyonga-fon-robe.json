@@ -1,0 +1,45 @@
+{
+  "id": "cm-bali-nyonga-fon-robe",
+  "title": "巴利尼永加福恩的浅边深袍与条帽",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "西北草原高地",
+  "cameroonPeriod": "德属喀麦隆与地方社会",
+  "date": 1903,
+  "yearRange": [
+    1902,
+    1903
+  ],
+  "when": "1902–1903 年档案照",
+  "indexPlace": "喀麦隆 · 西北大区·梅赞省·巴利尼永加（档案拍摄地）",
+  "place": "西北大区·梅赞省·巴利尼永加（档案拍摄地）",
+  "group": [
+    "男性",
+    "年长者",
+    "统治者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "巴塞尔传教档案人物照"
+  ],
+  "evidence": true,
+  "evidenceType": "巴塞尔传教档案人物照",
+  "material": "深浅织物、珠串，纤维及材质未详",
+  "short": "深底宽袖袍的领部由数道浅色平行窄线勾成下弯弧边，贴头低帽横条细密，颈前露珠串。",
+  "background": "巴塞尔传教档案 E-30.26.035，摄影者 Gottlieb Friedrich Spellenberg。题注将巴利尼永加福恩所穿标为豪萨袍，可与加鲁阿档案的浅色宽袍对照其不同地点与穿者。",
+  "caveat": "原照经过修饰，衣摆在坐姿与桌前被挡，准确下摆、袖口构造、颜色与面料均未详。主图以独立年长男性呈现领缘和深底反差。",
+  "sources": [
+    [
+      "巴塞尔传教档案 · Fo Nyonga, King in Bali, wearing a Hausa robe（E-30.26.035）",
+      "https://www.bmarchives.org/items/show/59547"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_north",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立年长模特展示深底垂袖宽袍、浅色平行圆弧领边、细横条低帽和近颈珠串。"
+  }
+}

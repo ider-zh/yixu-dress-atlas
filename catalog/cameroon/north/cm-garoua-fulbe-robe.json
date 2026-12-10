@@ -1,0 +1,49 @@
+{
+  "id": "cm-garoua-fulbe-robe",
+  "title": "加鲁阿富拉尼男子的深披衣与浅长袍",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "北部区",
+  "cameroonPeriod": "英法分治与国际托管",
+  "date": 1918,
+  "yearRange": [
+    1918,
+    1918
+  ],
+  "when": "1918 年 1 月 12 日，档案摄制日",
+  "indexPlace": "喀麦隆 · 北部大区贝努埃省加鲁阿，档案拍摄地",
+  "place": "北部大区贝努埃省加鲁阿，档案拍摄地。",
+  "group": [
+    "男性",
+    "成人",
+    "富拉尼人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维未详",
+  "short": "深色外披自肩部垂到肘部，露出浅色长袖及带竖向细纹的袍身，头顶缠深色包头巾。",
+  "background": "档案摄影师在加鲁阿拍摄一组照片，包括富拉尼人的织布活动。照片中的深浅色叠穿可与同日拍摄的豪萨商人之浅色宽袍并看。",
+  "caveat": "档案使用时代所行的类型化题名；条目取一名穿着者。纤维、原色及鞋履不能从单幅黑白影像确证，生成图用低对比直纹示意前襟。",
+  "sources": [
+    [
+      "法国遗产与摄影档案，Frédéric Gadmer《Type d'homme Foulbé》，AP62T157183，1918 年",
+      "https://www.pop.culture.gouv.fr/notice/memoire/AP62T157183"
+    ],
+    [
+      "原图下载及授权，Wikimedia Commons，AP62T157183",
+      "https://commons.wikimedia.org/wiki/File:Type_d%27homme_Foulb%C3%A9_-_Garoua_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T157183.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_grassfields",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "保留黑白原照里深披衣、浅色长袖袍和层叠头巾的关系，另选独立成年模特和姿态。"
+  }
+}

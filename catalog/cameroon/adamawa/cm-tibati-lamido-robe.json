@@ -1,0 +1,45 @@
+{
+  "id": "cm-tibati-lamido-robe",
+  "title": "蒂巴蒂拉米多的双层长袍和缠巾",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "阿达马瓦",
+  "cameroonPeriod": "英法分治与国际托管",
+  "date": 1947,
+  "yearRange": [
+    1934,
+    1959
+  ],
+  "when": "1934–1959 年，依据照片题注",
+  "indexPlace": "喀麦隆 · 阿达马瓦大区杰雷省蒂巴蒂，档案拍摄地",
+  "place": "阿达马瓦大区杰雷省蒂巴蒂，档案拍摄地。",
+  "group": [
+    "男性",
+    "成人",
+    "拉米多"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维未详",
+  "short": "浅色衣袍外搭深色宽边袍，前缘两条折线纹带从肩部垂至膝下，包头巾叠绕至面颊下方。",
+  "background": "拉米多（lamido）是拉米达特的统治者。蒂巴蒂档案照片保留了地方首领在法属时期所穿的多层服装，也可与加鲁阿的城市男性长袍比较。",
+  "caveat": "拍摄年代由出版图注给出完整区间，排序年为区间近中点。复原推定了浅深色系、纤维和鞋履，简化了头巾裹口高度、衣袍长度及外披下侧暗纹。",
+  "sources": [
+    [
+      "CODESRIA 图 9《Lamido de Tibati dans le Djérem》，照片署名 Flottum",
+      "https://publication.codesria.org/index.php/pub/catalog/download/1565/2489/7061?inline=1#page=95"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_grassfields",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "以照片 9 的深浅结构、前缘锯齿和巾裹面颊为准，换用匿名成年模特与朴素背景。"
+  }
+}

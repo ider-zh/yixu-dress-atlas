@@ -1,0 +1,45 @@
+{
+  "id": "cm-bamileke-sisal-tunic",
+  "title": "巴米累克男子的剑麻豹斑礼仪上衣",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "西部草原高地",
+  "cameroonPeriod": "阿达马瓦扩张与沿海贸易",
+  "date": 1850,
+  "yearRange": [
+    1801,
+    1900
+  ],
+  "when": "19 世纪（大都会艺术博物馆馆藏断代）",
+  "indexPlace": "喀麦隆 · 西部大草原·巴米累克地区（文化归属，馆藏未细列城镇）",
+  "place": "西部大草原·巴米累克地区（文化归属，馆藏未细列城镇）",
+  "group": [
+    "男性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "material": "剑麻纤维、绣缀人发",
+  "short": "褐色剑麻织面上缀满独立的深色圆形绒簇。正面小 V 缺口，两肘处留出宽松侧褶，衣长约 104 厘米。",
+  "background": "大都会艺术博物馆 1994.413.2。馆方将小圆簇释为豹斑的象征，豹在当地常与领导权和威望相联系。其穿用语境为化装表演。",
+  "caveat": "馆藏断代只有世纪范围。真人复原只展示可见外衣，内搭及穿戴者年龄为展示设定，没有复原配套面具或仪式。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Man's Ceremonial Garment（1994.413.2）",
+      "https://www.metmuseum.org/art/collection/search/80407"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_north",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "宽肩 V 缺口的及膝褐色粗质剑麻上衣，均匀缀密集深色圆簇，采非仪式的独立中性真人站姿。"
+  }
+}

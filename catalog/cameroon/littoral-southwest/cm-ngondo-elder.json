@@ -1,0 +1,49 @@
+{
+  "id": "cm-ngondo-elder",
+  "title": "恩贡多节庆中年长男子的围布与浅色衬衣",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "滨海与西南",
+  "cameroonPeriod": "英法分治与国际托管",
+  "date": 1940,
+  "yearRange": [
+    1940,
+    1940
+  ],
+  "when": "1940 年（档案图注）",
+  "indexPlace": "喀麦隆 · 杜阿拉 · 恩贡多（Ngondo）节庆的影像场景",
+  "place": "杜阿拉 · 恩贡多（Ngondo）节庆的影像场景",
+  "group": [
+    "男性",
+    "年长者",
+    "萨瓦"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维未记载",
+  "short": "合影中央坐者头戴深色无檐小帽，浅色扣襟衬衣在腰际收住，腰至腿部覆有深底大花围布。",
+  "background": "原照图注所记为萨瓦社群的恩贡多节庆。联合国教科文组织记载，恩贡多各项活动围绕伍里河举行。图中多位参与者穿有各自不同的上装、头饰和围布。",
+  "caveat": "原照未记中央坐者名姓或实际年龄。年长标签按图注的长者场景和肖像外观索引。复原色相、鞋和被衣褶遮挡的围布系法是推定，手杖不纳入穿衣复原。",
+  "sources": [
+    [
+      "Burtsch / F. Lechevallier 摄影档案，经 Studio Weibá 刊载，Patriarchs and initiates during the Ngondo festival, 1940（组图第 1 张）",
+      "https://www.studioweiba.com/en/weiba-journal"
+    ],
+    [
+      "联合国教科文组织 · 萨瓦社群的恩贡多文化传统",
+      "https://ich.unesco.org/en/RL/ngondo-02140"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "以合影中央坐者的浅衬衣、腰裹深色印花布和无檐小帽为依据，另生成不同人物和姿态。"
+  }
+}

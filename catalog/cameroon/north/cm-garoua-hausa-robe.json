@@ -1,0 +1,50 @@
+{
+  "id": "cm-garoua-hausa-robe",
+  "title": "加鲁阿豪萨商人的浅色布布袍",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "北部区",
+  "cameroonPeriod": "英法分治与国际托管",
+  "date": 1918,
+  "yearRange": [
+    1918,
+    1918
+  ],
+  "when": "1918 年 1 月 12 日，档案摄制日",
+  "indexPlace": "喀麦隆 · 北部大区贝努埃省加鲁阿，档案拍摄地",
+  "place": "北部大区贝努埃省加鲁阿，档案拍摄地。",
+  "group": [
+    "男性",
+    "成人",
+    "商人",
+    "豪萨人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维未详",
+  "short": "宽大的浅色袍服在两侧垂下连续深褶，领下可见竖向衣缘或细纹。佩戴贴头深色缠巾。",
+  "background": "法国档案以豪萨商人记名，同批照片还记录了加鲁阿的富拉尼居民及织工。袍服是这位商人在本地拍摄时的穿着。",
+  "caveat": "史料记录了拍摄地点与商人身份。衣物制作地、原色和纤维未详。复原简化了衣长、鞋履和内袖，省去照片中的随身物件。",
+  "sources": [
+    [
+      "法国遗产与摄影档案，Frédéric Gadmer《Un riche commerçant Haoussa》，AP62T157181，1918 年",
+      "https://www.pop.culture.gouv.fr/notice/memoire/AP62T157181"
+    ],
+    [
+      "原图下载及授权，Wikimedia Commons，AP62T157181",
+      "https://commons.wikimedia.org/wiki/File:Un_riche_commer%C3%A7ant_Haoussa_-_Garoua_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T157181.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_grassfields",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "保留大幅浅色外袍的垂褶、领下细纹、深色贴头巾，以另一位成年模特和独立背景拍摄效果呈现。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "cm-south-red-headwrap-1912",
+  "title": "南喀麦隆青年女子的红色叠折头布",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "中部与南部",
+  "cameroonPeriod": "德属喀麦隆与地方社会",
+  "date": 1912,
+  "yearRange": [
+    1912,
+    1912
+  ],
+  "when": "1912 年（明信片馆藏断代）",
+  "indexPlace": "喀麦隆 · 明信片题名所指为南喀麦隆；画中确切地名未记，出版方位于杜阿拉",
+  "place": "明信片题名所指为南喀麦隆；画中确切地名未记，出版方位于杜阿拉",
+  "group": [
+    "女性",
+    "青年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩印肖像明信片"
+  ],
+  "evidence": true,
+  "evidenceType": "彩印肖像明信片",
+  "material": "织物（图绘，纤维未记载）",
+  "short": "人物头顶的红色布面展开成低而宽的数道横折，帽缘下可见多束短卷发辫，颈部有一根细绳。",
+  "background": "巴塞尔传教会档案保存一套以早期殖民观察者视角命名的图像。这张为杜阿拉发行的彩色印刷明信片，档案记录了人物发式和头饰。",
+  "caveat": "明信片是绘制肖像，服饰只可取可见头部结构。附文概述其他发型，有的用海贝，画中本人未画海贝。人物确切年龄、社群与地点及头布真实色值均无记录。 复原画面下缘的素色上衣仅为展示头部的陪衬。",
+  "sources": [
+    [
+      "巴塞尔传教会档案 · BMA QE-30.017.0016 · 12. Mädchen aus Südkamerun",
+      "https://www.bmarchives.org/items/show/74547"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "将彩印肖像的砖红宽折头布及四周短卷发辫，以独立真人头肩照片重建。"
+  }
+}

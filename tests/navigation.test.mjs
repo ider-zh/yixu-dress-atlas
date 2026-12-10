@@ -3429,3 +3429,42 @@ test("Mozambique combines its region, period and infant filters with a stable de
   assert.equal(filtered.node("#mozambique-region-filter").hidden, true);
   assert.equal(filtered.writtenUrl().searchParams.has("mozambiqueRegion"), false);
 });
+
+test("Cameroon keeps its eight periods browsable before regional records are loaded", () => {
+  const atlas = load("?view=time&country=喀麦隆",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "喀麦隆"))');
+  assert.equal(atlas.node("#heading").textContent, "喀麦隆服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#cameroon-region-filter").hidden, true);
+});
+
+test("Cameroon combines period, region, and age filters and preserves its detail route", () => {
+  const params = new URLSearchParams({ view: "time", country: "喀麦隆",
+    cameroonRegion: "东部雨林", period: "1990 年以来的喀麦隆", who: "婴幼儿" });
+  const atlas = load("?" + params + "#cm-gado-badzere-toddler-shirt");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#cameroon-region-filter").hidden, false);
+  assert.equal(atlas.node("#cameroon-region").value, "东部雨林");
+  assert.equal(atlas.node("#who").value, "婴幼儿");
+  assert.deepEqual(Array.from(atlas.evaluate("getItems().map(item => item.id)")),
+    ["cm-gado-badzere-toddler-shirt"]);
+  atlas.evaluate('setCountry("莫桑比克")');
+  assert.equal(atlas.node("#cameroon-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("cameroonRegion"), false);
+});
+
+test("Cameroon's regional catalogue includes eight documented areas and six age or sex labels", () => {
+  const atlas = load("?view=time&country=喀麦隆");
+  const records = atlas.evaluate("getItems()");
+  const regions = new Set(records.map(item => item.cameroonRegion));
+  for (const region of ["极北区", "北部区", "阿达马瓦", "西部草原高地", "西北草原高地",
+    "滨海与西南", "中部与南部", "东部雨林"]) {
+    assert(regions.has(region), region);
+  }
+  for (const group of ["女性", "男性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(records.some(item => item.group.includes(group)), group);
+  }
+  assert(records.every(item => item.imageReview?.status === "verified"));
+});

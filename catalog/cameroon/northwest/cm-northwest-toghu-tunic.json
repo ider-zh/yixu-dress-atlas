@@ -1,0 +1,51 @@
+{
+  "id": "cm-northwest-toghu-tunic",
+  "title": "西北大草原女性的黑底彩绣 Toghu",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "西北草原高地",
+  "cameroonPeriod": "1990 年以来的喀麦隆",
+  "date": 2018,
+  "yearRange": [
+    2018,
+    2024
+  ],
+  "when": "2018–2024 年（照片元数据与上传时间）",
+  "indexPlace": "喀麦隆 · 西北大区·巴门达大草原（图说的服饰归属，具体拍摄地点未详）",
+  "place": "西北大区·巴门达大草原（图说的服饰归属，具体拍摄地点未详）",
+  "group": [
+    "女性",
+    "成人",
+    "礼仪"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "当代纪实照片",
+  "material": "黑底织物、彩绣线；当地文化刊物记载传统做法使用黑天鹅绒",
+  "short": "近圆领到胸上之间排列两层红金弧带，中间的黑底锯齿由金黄网纹勾出，下方另列网状菱格与绿色折线。",
+  "background": "西北大区议会刊物第 36 页记录 Toghu 的本地刺绣形式和近年的公共场合运用。参照图由 Adesolive 上传，用来说明照片穿着者的这一种组合。",
+  "caveat": "照片 EXIF 为 2018 年，档案页面日期为 2024 年。拍摄地点和穿着者确切年龄不详，复原采用独立成年模特，仅展示照片清晰的领缘与胸部绣样。",
+  "sources": [
+    [
+      "Adesolive · Northwest Toghu 纪实照片（CC BY-SA 4.0）",
+      "https://commons.wikimedia.org/wiki/File:Dressed_in_the_%E2%80%9CToghu%E2%80%9D_outfit_of_the_North_West_Region_of_Cameroon.jpg"
+    ],
+    [
+      "西北大区议会刊物 · Discover the People’s Toghu，第 36 页",
+      "https://nwra.cm/wp-content/uploads/2023/12/Regional-House-Magazine.pdf#page=39"
+    ]
+  ],
+  "reference": "images/cm-northwest-toghu-tunic-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "用独立图像和成年模特展示圆领红金双弧、填网锯齿、菱格与绿色折线的并列关系。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Adesolive，Dressed in the “Toghu” outfit of the North West Region of Cameroon，维基共享资源，CC BY-SA 4.0。原影像按完整构图提供；页面展示图仅转换文件格式。"
+}
