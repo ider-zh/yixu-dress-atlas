@@ -1,0 +1,49 @@
+{
+  "id": "ws-upolu-malie-fono-1839",
+  "title": "1839 年阿皮亚议会上的粉白条纹衬衫与短夹克",
+  "country": "萨摩亚",
+  "region": "大洋洲",
+  "samoaRegion": "乌波卢岛与阿皮亚",
+  "samoaPeriod": "传教扩展与十九世纪王国",
+  "date": 1839,
+  "yearRange": [
+    1839,
+    1839
+  ],
+  "when": "1839 年 11 月 4 日",
+  "indexPlace": "萨摩亚 · 乌波卢岛阿皮亚，议事长屋",
+  "place": "乌波卢岛阿皮亚，议事长屋",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "航海目击记载",
+    "议会服饰",
+    "条纹衬衫",
+    "短外套",
+    "长裤"
+  ],
+  "evidence": true,
+  "evidenceType": "航海目击记载",
+  "material": "粉白条纹棉衫；外套和长裤纤维未载",
+  "short": "马列托亚主持阿皮亚的 fono 议事，航海记录列出他当日穿的粉白条纹棉衫、短夹克和长裤。",
+  "background": "查尔斯·威尔克斯的美国探险队纪行第二卷第 107–108 页记录议事日期、场所和马列托亚的穿着。记载特意提到他的白发与年长外貌，可与十九世纪末长者照片中的本地树皮围布并读。",
+  "caveat": "粉白条纹和棉质来自文字；条纹方向、夹克和裤子的综合色调及扣件细节为示意，没有把另一场景的马列托亚版画当作这次议事的服装照片。",
+  "sources": [
+    [
+      "Charles Wilkes，《Narrative of the United States Exploring Expedition》卷二，第 107–108 页",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bd/Narrative_of_the_United_States_Exploring_Expedition_-_during_the_years_1838%2C_1839%2C_1840%2C_1841%2C_1842_%28IA_narrativeofunite02wilk%29.pdf#page=148"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌波卢工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对读 Wilkes 第 108 页有关粉白条纹棉衫、短夹克与长裤的记述，三件与配色均可辨。浅细竖条、深色夹克长裤与鞋履构造为中性示意。",
+    "promptSummary": "以另设年长模特展示粉白条纹棉衫、短夹克和长裤，外衣与长裤的颜色和细部剪裁按中性色示意。"
+  }
+}

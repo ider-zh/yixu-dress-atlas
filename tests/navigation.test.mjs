@@ -4071,3 +4071,39 @@ test("Solomon Islands groups independently reviewed records by geography and doc
   assert.equal(new Set(items.map(item => item.solomonPeriod)).size, 6);
   assert(items.every(item => item.solomonPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Samoa exposes seven periods before any clothing records are available", () => {
+  const atlas = load("?view=time&country=萨摩亚",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "萨摩亚"))');
+  assert.equal(atlas.node("#heading").textContent, "萨摩亚服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 7);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#samoa-region-filter").hidden, true);
+});
+
+test("Samoa deep links restore the island filter, date and individual record", () => {
+  const query = new URLSearchParams({ view: "time", country: "萨摩亚",
+    samoaRegion: "乌波卢岛与阿皮亚", period: "联合国托管与走向独立" });
+  const atlas = load("?" + query + "#ws-apia-hospital-infant-romper");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#samoa-region").value, "乌波卢岛与阿皮亚");
+  assert.equal(atlas.node("#period-jump").value, "联合国托管与走向独立");
+  atlas.evaluate('setCountry("所罗门群岛")');
+  assert.equal(atlas.node("#samoa-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("samoaRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+});
+
+test("Samoa has independently reviewed records across documented ages and island groups", () => {
+  const atlas = load("?view=time&country=萨摩亚");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("ws-"));
+  for (const region of ["乌波卢岛与阿皮亚", "萨瓦伊岛", "马诺诺岛与阿波利马海峡"]) {
+    assert(items.some(item => item.samoaRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(items.map(item => item.samoaPeriod)).size, 6);
+  assert(items.every(item => item.samoaPeriod && item.imageReview?.status === "verified"));
+});

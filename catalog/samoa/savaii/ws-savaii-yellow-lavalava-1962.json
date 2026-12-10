@@ -1,0 +1,48 @@
+{
+  "id": "ws-savaii-yellow-lavalava-1962",
+  "title": "萨瓦伊岛男子的黄色印花 lavalava",
+  "country": "萨摩亚",
+  "region": "大洋洲",
+  "samoaRegion": "萨瓦伊岛",
+  "samoaPeriod": "独立后的萨摩亚",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "约 1962 年 8 月",
+  "indexPlace": "萨摩亚 · 萨瓦伊岛，照片未注明村名",
+  "place": "萨瓦伊岛，照片未注明村名",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "日常服饰",
+    "腰围",
+    "lavalava",
+    "印花"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "软质印花织物，照片未注明纤维",
+  "short": "前景男子把黄色印花 lavalava 于腰前束起，布尾折叠下垂，上身搭配白色无袖衫。",
+  "background": "卡尔奎斯特的萨瓦伊岛彩色幻灯片记录了男子离开一座茅顶房屋的场景。馆方将他的腰围识别为 lavalava；照片展示了它和素色无袖贴身上衣的日常组合。",
+  "caveat": "原照片下缘未完整摄入衣摆，具体长度、印花重复单元、布料成分与打结细节均不详。示范保留颜色关系和腰前布尾，细节为近似。",
+  "sources": [
+    [
+      "德州植物研究所卡尔奎斯特档案，BRIT-A-AR003-003-05-203",
+      "https://texashistory.unt.edu/ark:/67531/metapth1673862/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌波卢工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。比对彩照近处穿者，白色宽肩无袖背心、淡黄印花围布、腰前束结和垂下布尾色块均相符。展开后的褶面、花样和裙长以示范呈现，模特站姿与人物另设。",
+    "promptSummary": "新设成年男模特和站姿，显示白色无袖衫、黄底灰紫花纹腰围与腰前下垂布尾。"
+  }
+}

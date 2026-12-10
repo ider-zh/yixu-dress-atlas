@@ -1,0 +1,48 @@
+{
+  "id": "ws-apia-1960s-child-print-dress",
+  "title": "阿皮亚游玩儿童的浅底短袖印花裙",
+  "country": "萨摩亚",
+  "region": "大洋洲",
+  "samoaRegion": "乌波卢岛与阿皮亚",
+  "samoaPeriod": "独立后的萨摩亚",
+  "date": 1965,
+  "yearRange": [
+    1960,
+    1969
+  ],
+  "when": "1960–1969 年（馆方估年）",
+  "indexPlace": "萨摩亚 · 萨摩亚乌波卢岛阿皮亚，传统聚会屋前",
+  "place": "萨摩亚乌波卢岛阿皮亚，传统聚会屋前",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "儿童",
+    "短袖连衣裙",
+    "印花",
+    "阿皮亚"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "彩照可见浅底机织布和散落深色印纹，纤维未详",
+  "short": "屋前左侧较高的儿童穿一件短袖浅色连衣裙，裙身散布小块深色印纹，下缘大约及膝。",
+  "background": "奥克兰图书馆收藏的斯泰普利·法默彩色幻灯片著录为《阿皮亚的 fale》，可见孩子站在当地聚会屋前。照片记录了聚会屋前日常场景中的儿童成衣外观。",
+  "caveat": "拍摄距离较远，儿童确切年龄、纤维、领口、合身方式、摺线与印花形状难以辨清；复原中的叶点与淡色是示意，裙长约略。",
+  "sources": [
+    [
+      "奥克兰图书馆遗产馆藏 · Fale in Apia, Samoa，1056-0425",
+      "https://kura.aucklandlibraries.govt.nz/digital/collection/photos/id/394563/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "萨瓦伊工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。与屋前左侧儿童的远景核对，浅色近膝短袖裙及散点深印纹相符；收腰缝、叶纹形和准确袖长均为示意，人物姿势与原照不同。",
+    "promptSummary": "以另设儿童模特示范左侧儿童的近膝浅底短袖裙，散点印纹和具体缝线为示意。"
+  }
+}

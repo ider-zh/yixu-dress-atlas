@@ -1,0 +1,55 @@
+{
+  "id": "ws-samoan-elder-siapo-c1900",
+  "title": "萨摩亚年长男子的手绘树皮围布与种荚颈串",
+  "country": "萨摩亚",
+  "region": "大洋洲",
+  "samoaRegion": "萨摩亚境内地点未详",
+  "samoaPeriod": "德国殖民统治时期",
+  "date": 1900,
+  "yearRange": [
+    1890,
+    1910
+  ],
+  "when": "1890–1910 年（馆藏断代）",
+  "indexPlace": "萨摩亚 · 萨摩亚，摄影岛屿未注明",
+  "place": "萨摩亚，摄影岛屿未注明",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏照片",
+    "树皮布",
+    "siapo mamanu",
+    "腰围布",
+    "颈饰"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏照片",
+  "material": "手绘 siapo 树皮布与种荚",
+  "short": "摄影底片所见的年长男性围系手绘树皮布，布面有疏阔的叶形与条纹，颈间挂深色种荚串。",
+  "background": "托马斯·安德鲁拍摄的 C.001419 由蒂帕帕国家博物馆收藏。馆方识别出以手绘 siapo mamanu 制成的 lavalava 围布，也指出颈饰由种荚串成。同期馆藏 FE000825 补充了树皮取自构树、手绘染色等制作资料。",
+  "caveat": "没有该围布的独立实物可供测量，原色、树种、颈串种类及所属岛屿未知。示范图用现代素衣作为遮蔽，用近似纹样呈现手绘构造。",
+  "sources": [
+    [
+      "蒂帕帕国家博物馆，《Elderly Samoan man》，C.001419",
+      "https://collections.tepapa.govt.nz/object/112275"
+    ],
+    [
+      "蒂帕帕国家博物馆，十九世纪末手绘树皮布，FE000825",
+      "https://collections.tepapa.govt.nz/object/162815"
+    ]
+  ],
+  "reference": "images/ws-samoan-elder-siapo-c1900-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌波卢工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照历史肖像，宽幅腰围的叶束、条纹与深色种荚颈串均可辨；素上衣与具体长度为示意，站姿及五官重新设置。",
+    "promptSummary": "由另一名年长成年模特示范黑白照片中的宽围布、叶片与条带和较深的种荚颈串，素上衣为示范层。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "托马斯·安德鲁，蒂帕帕国家博物馆 C.001419，馆方标注 No Known Copyright Restrictions。"
+}

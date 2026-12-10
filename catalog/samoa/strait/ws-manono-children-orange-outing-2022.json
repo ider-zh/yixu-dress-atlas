@@ -1,0 +1,51 @@
+{
+  "id": "ws-manono-children-orange-outing-2022",
+  "title": "马诺诺岛社区活动中儿童的橙色宽长上衣",
+  "country": "萨摩亚",
+  "region": "大洋洲",
+  "samoaRegion": "马诺诺岛与阿波利马海峡",
+  "samoaPeriod": "独立后的萨摩亚",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年 11–12 月活动期间，2022 年刊",
+  "indexPlace": "萨摩亚 · 马诺诺岛莱普伊艾村（Lepuiaʻi）",
+  "place": "马诺诺岛莱普伊艾村（Lepuiaʻi）",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "儿童服饰",
+    "橙色上衣",
+    "社区服饰",
+    "印花裤"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "橙色织物与印花织物，纤维未注明",
+  "short": "照片前排靠左的儿童把宽大的橙色上衣穿至膝附近；一名儿童搭配同色下摆，旁边一名儿童搭配粉褐印花长裤。",
+  "background": "联合国萨摩亚办事处的图文集记录了橙色主题的社区活动，照片中的前排儿童以同色上装配不同下装。该条聚焦公共活动的儿童穿着，与历史学校合影可对照衣长与层次。",
+  "caveat": "照片未记个人资料和衣料。同色服装的分层接合处不清楚，复原以分层穿着和示范鞋履交代轮廓，省去印字和活动道具。",
+  "sources": [
+    [
+      "联合国萨摩亚办事处，Spotlight Samoa Stories of Change，印刷页 282–283",
+      "https://samoa.un.org/sites/default/files/2023-04/SPOTLIGHT%20SAMOA%20MAGAZINE%20FINAL%2010622.pdf#page=142"
+    ],
+    [
+      "同一图文集关于活动于 2021 年 11 月 25 日至 12 月 10 日举办的说明，印刷页 274–275",
+      "https://samoa.un.org/sites/default/files/2023-04/SPOTLIGHT%20SAMOA%20MAGAZINE%20FINAL%2010622.pdf#page=138"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌波卢工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。比对最左的两名儿童，宽橙色上衣、右侧红底浅花裤与照片相符，左侧橙色下层、鞋和去除的印字为示范，未复制原人物身份或活动姿态。",
+    "promptSummary": "两名独立生成的儿童示范宽大橙色上衣，以及同色下摆与粉褐印花裤的差异。"
+  }
+}

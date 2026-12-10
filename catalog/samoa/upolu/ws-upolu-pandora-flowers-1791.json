@@ -1,0 +1,48 @@
+{
+  "id": "ws-upolu-pandora-flowers-1791",
+  "title": "1791 年乌波卢近海记载中的花冠、颈串和腕饰",
+  "country": "萨摩亚",
+  "region": "大洋洲",
+  "samoaRegion": "乌波卢岛与阿皮亚",
+  "samoaPeriod": "早期欧洲航海接触",
+  "date": 1791,
+  "yearRange": [
+    1791,
+    1791
+  ],
+  "when": "1791 年 6 月 21 日",
+  "indexPlace": "萨摩亚 · 乌波卢岛近海",
+  "place": "乌波卢岛近海",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "航海目击记载",
+    "鲜花饰物",
+    "头饰",
+    "颈饰",
+    "腕饰"
+  ],
+  "evidence": true,
+  "evidenceType": "航海目击记载",
+  "material": "鲜花，植物种类和串系材料未载",
+  "short": "随船医师记下女性以鲜花饰发，并在颈间和腕部戴串花，留下同一场合里的三个佩戴位置。",
+  "background": "1791 年 HMS Pandora 抵乌波卢近海时，萨摩亚人乘舟接近，随船医师乔治·汉密尔顿记录部分到访者的花饰。人类学者塞尔日·切尔克佐夫根据场合推测，这一组合可能带有迎接来访者的仪式意味。",
+  "caveat": "资料来自欧洲观察者，对场合的解释仍有不确定性。没有同次到访的服饰图像，花种、数量和串制均未知。现代素上衣仅为展示配饰位置。",
+  "sources": [
+    [
+      "Serge Tcherkézoff，《First Contacts in Polynesia》，第 5 章第 70 页，转引 Hamilton 的航海报告",
+      "https://press-files.anu.edu.au/downloads/press/p52931/pdf/ch056.pdf#page=2"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌波卢工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对读第 70 页所引医师关于发间花冠、腕部与颈间花饰的记载，图中三个佩戴位置清楚；素上衣、花色花种及粒数都是示意。",
+    "promptSummary": "借现代素衣展示发顶、颈部与腕部的三处花饰，花种与配色作中性示意。"
+  }
+}
