@@ -1,0 +1,48 @@
+{
+  "id": "au-melbourne-foster-child-puff-sleeve-1879",
+  "title": "墨尔本 1879 年幼童肖像中的浅色短泡袖裙",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "维多利亚州与东南部",
+  "australiaPeriod": "淘金、殖民扩张与自治",
+  "date": 1879,
+  "yearRange": [
+    1879,
+    1879
+  ],
+  "when": "1879 年 6 月 4 日（肖像题注）",
+  "indexPlace": "澳大利亚 · 维多利亚州墨尔本（Foster & Martin 摄影工作室背景）",
+  "place": "维多利亚州墨尔本（Foster & Martin 摄影工作室背景）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案肖像摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "档案肖像摄影",
+  "material": "浅色软质织物（从单色影像观察；纤维未定）",
+  "short": "肖像中的幼童穿浅色裙装，可见肩袖的细褶、短泡袖及柔软的衣身。摄影棚坐姿使下摆聚褶，未显全裙长。",
+  "background": "维多利亚州立图书馆保藏 Foster & Martin 拍摄的 1879 年幼童肖像，历史研究《澳大利亚工业革命时期童工的作用与规制》图 2 将照片所示小女孩识别为摄影师的女儿。此记录只观察她当时在拍摄场合的衣装。",
+  "caveat": "单色原照只支持明暗、短袖和局部褶纹。示意另设完全独立的虚构人物与站姿，裙摆长度、背面、鞋袜和面料颜色为展示性处理。",
+  "sources": [
+    [
+      "维多利亚州立图书馆，Foster & Martin 幼童肖像",
+      "https://handle.slv.vic.gov.au/10381/242097"
+    ],
+    [
+      "《国际社会史评论》，图 2 与原藏出处（PDF 第 9 页）",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A870BB2E605D7D35685BB0BA0E5AFF10/S0020859020000322a.pdf/role_and_regulation_of_child_factory_labour_during_the_industrial_revolution_in_australia_18731885.pdf#page=9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。浅裙、肩袖褶量和圆鼓短袖与原照相符；新儿童站姿持书，未摹原照的坐姿、裸足和景物，裙长和腰口仅为展示。",
+    "promptSummary": "保留浅色裙身、短泡袖与肩部细褶，采用不同人物和全新穿着及取景。"
+  }
+}

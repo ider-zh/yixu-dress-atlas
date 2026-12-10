@@ -1,0 +1,45 @@
+{
+  "id": "au-keon-park-teen-school-uniform-1953",
+  "title": "基翁帕克移民家庭照片里的少女校服",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "维多利亚州与东南部",
+  "australiaPeriod": "战后移民与社会改革",
+  "date": 1953,
+  "yearRange": [
+    1952,
+    1954
+  ],
+  "when": "约 1953 年（馆藏题注）",
+  "indexPlace": "澳大利亚 · 今澳大利亚维多利亚州墨尔本基翁帕克（家庭照片拍摄地）",
+  "place": "今澳大利亚维多利亚州墨尔本基翁帕克（家庭照片拍摄地）",
+  "group": [
+    "女性",
+    "青少年",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史家族合照"
+  ],
+  "evidence": true,
+  "evidenceType": "历史家族合照",
+  "material": "有徽章的深校服外套、褶裙、帽与领带（影像）",
+  "short": "中间的少女戴深色有檐帽，白衬领前有窄深条纹领带，外穿带胸徽的深外套与深色长褶裙。",
+  "background": "维多利亚博物馆记录，佩尔东一家从荷兰迁来澳大利亚后，三个孩子在基翁帕克的住处穿各自校服拍照。中央为十五岁的 Hendrika，她所穿为诺斯科特 Santa Maria College 校服。档案为战后移民儿童在当地学校的衣着提供一个具体案例。",
+  "caveat": "黑白照片未给出校服原色和织物成分，徽章细部、鞋袜和遮挡中的衣裙轮廓在示意中简化；另换人物与站姿。",
+  "sources": [
+    [
+      "维多利亚博物馆 · 基翁帕克的佩尔东家三人校服照，条目 2492227",
+      "https://collections.museumsvictoria.com.au/items/2492227"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。核对 Museums Victoria MM 153576（中间 15 岁 Hendrika）。深檐帽、白翻领与领带、胸徽深外套与深褶裙对应。新人物与构图可区分，徽章及鞋袜细节经简化。原图保留外链。",
+    "promptSummary": "以独立青少年模特和新构图表现深帽、浅领、窄条纹领带、带胸徽外套和深色褶裙。"
+  }
+}

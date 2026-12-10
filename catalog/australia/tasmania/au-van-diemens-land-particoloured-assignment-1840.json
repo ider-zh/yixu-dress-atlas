@@ -1,0 +1,48 @@
+{
+  "id": "au-van-diemens-land-particoloured-assignment-1840",
+  "title": "范迪门地黑黄拼色的囚役外套与长裤",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "塔斯马尼亚州",
+  "australiaPeriod": "早期英国殖民与地方社会",
+  "date": 1840,
+  "yearRange": [
+    1830,
+    1849
+  ],
+  "when": "1830–1849 年（澳大利亚国家图书馆的馆藏断代）",
+  "indexPlace": "澳大利亚 · 今澳大利亚塔斯马尼亚州（范迪门地，馆方记录的制作地）",
+  "place": "今澳大利亚塔斯马尼亚州（范迪门地，馆方记录的制作地）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆成套服装实物"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆成套服装实物",
+  "material": "黑黄拼色面料、标有宽箭头的长裤与软帽",
+  "short": "短外衣以门襟为界左右分黑、黄，两袖基本以相反色相衔；直筒长裤左右各用一种颜色，裤腿可见宽箭头形标记。",
+  "background": "澳大利亚国家图书馆保存这套来自范迪门地的囚役服，包括外衣、马甲、长裤及两顶帽。馆方将衣服的显眼配色与殖民囚役制度的身份标识联系起来，制作时间在 1830 至 1849 年之间。",
+  "caveat": "服装的左右配色按正面馆藏照片。原套同时留有皮帽与毛帽，本次只选圆顶毛帽；素鞋和衣裤松紧属于展陈示意，未从这套衣服推断所有囚役者的穿着。",
+  "sources": [
+    [
+      "澳大利亚国家图书馆 · Convict uniform and two caps，nla.obj-139411772",
+      "https://nla.gov.au/nla.obj-139411772"
+    ],
+    [
+      "澳大利亚国家图书馆 · Convict experiences 教学资料的整套服装照片",
+      "https://www.library.gov.au/learn/digital-classroom/convicts-conflict-and-confrontation/convict-experiences"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。短立领、相接的黑黄半身、反色袖与左右拼色裤腿可与正面馆藏照对读，裤腿宽箭头与圆顶毛帽清楚；鞋及试穿松量为示意。",
+    "promptSummary": "以独立男性模特表现门襟两侧、反色袖和两色裤腿，单独配圆顶软帽。"
+  }
+}

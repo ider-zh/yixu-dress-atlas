@@ -1,0 +1,51 @@
+{
+  "id": "au-melbourne-land-army-workshirt-1943",
+  "title": "1943 年墨尔本女子农业劳动队的翻领工作衫",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "维多利亚州与东南部",
+  "australiaPeriod": "第二次世界大战时期",
+  "date": 1943,
+  "yearRange": [
+    1943,
+    1943
+  ],
+  "when": "1943 年 2 月 16 日（档案照片）",
+  "indexPlace": "澳大利亚 · 今澳大利亚维多利亚州墨尔本（照片拍摄地）",
+  "place": "今澳大利亚维多利亚州墨尔本（照片拍摄地）",
+  "group": [
+    "女性",
+    "成人",
+    "工作服"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史纪实摄影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史纪实摄影",
+  "material": "有翻领、短袖和扣袋盖的工作衫",
+  "short": "女性穿较浅短袖工作衫，开翻领、上胸有扣片袋盖，袋下见一枚小圆标。深色帽檐在头部投下遮影。",
+  "background": "二战期间，澳大利亚女子农业劳动队组织女性补充农业劳动力。澳大利亚战争纪念馆照片 137902 记录该队在墨尔本展示工作制服，能看见帽形、短袖、领口和胸袋的位置关系。",
+  "caveat": "黑白照片未给出确切颜色。模特的下身工作裤、背面和圆标内的文字或纹样都保留为未推定，画面只示意可见衫帽。",
+  "sources": [
+    [
+      "澳大利亚战争纪念馆 · 工作制服档案照片 137902",
+      "https://www.awm.gov.au/collection/C261890"
+    ],
+    [
+      "澳大利亚战争纪念馆 · 1943 年女子农业劳动队工作衫实物",
+      "https://www.awm.gov.au/collection/C104139"
+    ]
+  ],
+  "reference": "images/au-melbourne-land-army-workshirt-1943-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。浅翻领短袖衫、袋盖及其下方圆标与深色有檐帽在原照和独立试穿中可见；新图不复演持工具姿势，标识细节及深裤是展示层。",
+    "promptSummary": "用独立成年模特和新站姿展示工作衫的翻领、短袖、胸袋扣片与深帽。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "历史照片 137902，由澳大利亚战争纪念馆收藏，馆方标记版权期满、公共领域（https://creativecommons.org/publicdomain/mark/1.0/）。按比例缩放并转换至 WebP。"
+}

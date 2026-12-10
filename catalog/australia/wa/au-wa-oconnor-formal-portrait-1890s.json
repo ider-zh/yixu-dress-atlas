@@ -1,0 +1,52 @@
+{
+  "id": "au-wa-oconnor-formal-portrait-1890s",
+  "title": "奥康纳肖像中的白领结礼装",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "西澳大利亚州与西部沿海",
+  "australiaPeriod": "淘金、殖民扩张与自治",
+  "date": 1895,
+  "yearRange": [
+    1890,
+    1899
+  ],
+  "when": "1890 年代（州立图书馆暂估约 1895 年）",
+  "indexPlace": "澳大利亚 · 西澳大利亚州（人物活动地）",
+  "place": "西澳大利亚州（人物活动地）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "正式肖像服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "正式肖像服饰",
+  "material": "原照为黑白；羊毛质感和白布属示意",
+  "short": "深色外套内露浅色硬领、宽领结及衬衣胸襟，衣襟呈深 V 形。",
+  "background": "西澳州立图书馆藏 C. Y. 奥康纳（C. Y. O’Connor）肖像为依据。他在 1890 年代任西澳总工程师，主持弗里曼特尔港口等工程。照片记录个人的正式着装。",
+  "caveat": "原件为头像和肩部肖像，拍照城市、场合和服装纤维未详。复原延展至腰部，其纽扣、部分翻领及衣料色调经推定。人物为虚构模特。",
+  "sources": [
+    [
+      "西澳州立图书馆 · C. Y. 奥康纳肖像 003356D",
+      "https://purl.slwa.wa.gov.au/slwa_b1993228_1"
+    ],
+    [
+      "Wikimedia Commons · 同一原照的数字副本",
+      "https://commons.wikimedia.org/wiki/File:C_Y_O%27Connor.jpg"
+    ],
+    [
+      "西澳海事博物馆 · 奥康纳移民与工程资料（第 14 页）",
+      "https://museum.wa.gov.au/sites/default/files/ImmigrationStoriesTeacherResource2020.pdf#page=14"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。黑色深 V 外套、浅立领、宽白领结和三角露出的浅色衬襟与肖像一致；新模特面貌与腰部展开独立处理。",
+    "promptSummary": "复原黑白肖像中见到的深色正式外套、硬立领和白色宽领结，仅补全至腰，使用虚构模特。"
+  }
+}

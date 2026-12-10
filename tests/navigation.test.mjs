@@ -3764,3 +3764,40 @@ test("Brazil indexes both original entries and new reviewed dress across its fiv
   assert.equal(new Set(all.map(item => item.brazilPeriod)).size, 8);
   assert(added.every(item => item.brazilPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Australia shows eight timeline periods even when the catalogue is empty", () => {
+  const atlas = load("?view=time&country=澳大利亚",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "澳大利亚"))');
+  assert.equal(atlas.node("#heading").textContent, "澳大利亚服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#australia-region-filter").hidden, true);
+});
+
+test("Australia combines historical period and location for the existing shell bead record", () => {
+  const query = new URLSearchParams({ view: "time", country: "澳大利亚",
+    australiaRegion: "西澳大利亚州与西部沿海", period: "原住民与托雷斯海峡岛民的历史" });
+  const atlas = load("?" + query + "#bce-pacific-1");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#australia-region").value, "西澳大利亚州与西部沿海");
+  assert(atlas.evaluate('getItems().some(item => item.id === "bce-pacific-1")'));
+  atlas.evaluate('setCountry("巴西")');
+  assert.equal(atlas.node("#australia-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("australiaRegion"), false);
+});
+
+test("Australia has independently reviewed additions across its regions and age groups", () => {
+  const atlas = load("?view=time&country=澳大利亚");
+  const all = atlas.evaluate("getItems()");
+  const added = all.filter(item => item.id.startsWith("au-"));
+  for (const zone of ["西澳大利亚州与西部沿海", "北领地与中部内陆", "昆士兰州与东北部", "托雷斯海峡群岛",
+    "南澳大利亚州与南部内陆", "新南威尔士州与东部沿海", "维多利亚州与东南部", "塔斯马尼亚州", "首都领地"]) {
+    assert(added.some(item => item.australiaRegion === zone), zone);
+  }
+  for (const group of ["男性", "女性", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(added.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(all.map(item => item.australiaPeriod)).size, 8);
+  assert(added.every(item => item.australiaPeriod && item.imageReview?.status === "verified"));
+});

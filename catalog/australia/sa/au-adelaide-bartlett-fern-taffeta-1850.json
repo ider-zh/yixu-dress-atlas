@@ -1,0 +1,44 @@
+{
+  "id": "au-adelaide-bartlett-fern-taffeta-1850",
+  "title": "阿德莱德蕨叶塔夫绸日装",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "南澳大利亚州与南部内陆",
+  "australiaPeriod": "早期英国殖民与地方社会",
+  "date": 1850,
+  "yearRange": [
+    1845,
+    1850
+  ],
+  "when": "1845–1850 年间（馆方定年）",
+  "indexPlace": "澳大利亚 · 南澳大利亚州 · 阿德莱德",
+  "place": "南澳大利亚州 · 阿德莱德",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "日常服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "日常服饰",
+  "material": "塔夫绸、花边、刺绣",
+  "short": "褐色塔夫绸连衣裙，配圆弧花边领、收束腰身和宽裙摆，裙缘染绿，上方绣蕨叶。",
+  "background": "原件与伊丽莎白·巴特利特（Elizabeth Bartlett）相关。她随家人于 1849 年来到南澳，裙下摆的蕨叶纹或在抵达阿德莱德后添绣。家族传说她的母亲曾在航程中缝制此裙。",
+  "caveat": "馆藏以约 1845–1850 年编目，教育资料也提及可能属 1850 年代初。关于船上缝制、添绣时间和地点的说法没有确证。复原使用虚构模特；鞋履、发式、裙内结构及灯光下的色调经推定。",
+  "sources": [
+    [
+      "南澳大利亚美术馆 · 伊丽莎白·巴特利特的日装原件",
+      "https://www.agsa.sa.gov.au/education/resources-educators/dressed-up-fashion-photography-1850s-to-1920s-education-resource/day-dress-worn-by-elizabeth-bartlett/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_south",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。馆藏与独立模特保留浅花边领、尖收腰、棕褐宽裙和绿缘上方浅色蕨叶，袖口同为绿色，真人搭配属展陈。",
+    "promptSummary": "依据馆藏彩图表现棕褐塔夫绸、淡色弧形花边领、收腰长裙和宽绿色蕨叶绣裙缘。虚构人物。"
+  }
+}

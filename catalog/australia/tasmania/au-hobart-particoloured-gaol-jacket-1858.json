@@ -1,0 +1,48 @@
+{
+  "id": "au-hobart-particoloured-gaol-jacket-1858",
+  "title": "霍巴特坎贝尔街监狱黑黄拼色羊毛夹克",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "塔斯马尼亚州",
+  "australiaPeriod": "淘金、殖民扩张与自治",
+  "date": 1858,
+  "yearRange": [
+    1857,
+    1859
+  ],
+  "when": "1850 年代后期（馆方断代）",
+  "indexPlace": "澳大利亚 · 塔斯马尼亚州霍巴特坎贝尔街监狱（馆藏所记来源）",
+  "place": "塔斯马尼亚州霍巴特坎贝尔街监狱（馆藏所记来源）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆馆藏服装"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆馆藏服装",
+  "material": "黑或极深褐色与赭黄色羊毛",
+  "short": "齐臀短衣正面分为黑、黄两半；立领换色拼接，长袖亦作纵向拼色，深色圆纽沿中央门襟排列。",
+  "background": "澳大利亚国家博物馆将其登记为坎贝尔街监狱所存的苦役工装。澳大利亚殖民惩罚体系中，部分被派往重劳动的囚犯穿黑黄或深褐黄拼色制服，当时俗称 magpie。馆藏原件保留了拼裁逻辑和扣合位置。",
+  "caveat": "本条只以正面馆藏照为依据。复原中的裤装为素色搭配，穿着者、内搭、衣身背面与织物新制时的色泽未能一一确认。",
+  "sources": [
+    [
+      "澳大利亚国家博物馆数字课堂，霍巴特坎贝尔街监狱黑黄羊毛夹克馆藏照",
+      "https://digital-classroom.nma.gov.au/images/convicts-black-and-yellow-woollen-work-jacket-campbell-street-goal-hobart-late-1850s"
+    ],
+    [
+      "澳大利亚国家博物馆，罪犯流放高峰及苦役制服背景",
+      "https://www.nma.gov.au/defining-moments/resources/convict-transportation-peaks"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。两半配色方向、立领交错拼色、袖内外分片和中央深钮在实物与独立模特中对应，搭配灰裤仅为展陈。",
+    "promptSummary": "虚构成年模特演示原件黑黄分片、反色立领、门襟深纽扣和双袖拼接。"
+  }
+}

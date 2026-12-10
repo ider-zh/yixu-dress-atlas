@@ -1,0 +1,48 @@
+{
+  "id": "au-mer-finau-boy-calico-1898",
+  "title": "梅尔岛家庭合照里男童的点纹衫与裹布",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "托雷斯海峡群岛",
+  "australiaPeriod": "淘金、殖民扩张与自治",
+  "date": 1898,
+  "yearRange": [
+    1898,
+    1898
+  ],
+  "when": "1898 年（玻璃底片日期）",
+  "indexPlace": "澳大利亚 · 澳大利亚托雷斯海峡梅尔岛（Mer，又称 Murray Island，拍摄地点）",
+  "place": "澳大利亚托雷斯海峡梅尔岛（Mer，又称 Murray Island，拍摄地点）",
+  "group": [
+    "儿童",
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史家庭合影"
+  ],
+  "evidence": true,
+  "evidenceType": "历史家庭合影",
+  "material": "纽扣点纹衫、小领巾和印花裹布（calico）",
+  "short": "取照片右端独立站立的男童：深色点纹衫前片有浅色纽扣，领口围一小段浅巾，腰下另见带浅色曲线纹的裹布。",
+  "background": "剑桥大学考古与人类学博物馆的玻璃底片 N.23141.ACH2 记录旅居梅尔岛的萨摩亚教师 Finau 与家人。馆方把最右下装识别为裹布 calico。图像显示地方生活中的具体家庭着装，横跨教会学校与海峡岛屿的交往背景。",
+  "caveat": "从历史照片能核对的小领巾、点纹、明暗及前部垂褶不能推出整块裹布原色、固定点或背面形制。此家庭有明确的萨摩亚关联，条目按拍摄地编目，不把这张照片概括为梅尔岛居民的统一着装。",
+  "sources": [
+    [
+      "剑桥大学考古与人类学博物馆 · 家庭合照 N.23141.ACH2",
+      "https://collections.maa.cam.ac.uk/photographs/316413/"
+    ],
+    [
+      "洛根市 Living Museum · Erub 艺术家 Sylvia Nakachi 对岛屿衣裙及裹布的说明",
+      "https://www.loganarts.com.au/wp-content/uploads/2022/10/First-Nations-LMOL-Brochure_A5_Final_Tagged-with-alt-text-D-Accessible-V1.0.pdf#page=24"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_west",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。剑桥 N.23141.ACH2 说明明确识别右端男童为点纹衫、领巾和裹布。复原的浅颈巾、深色钮襟及衣下深色有纹裹布可与原照对读。纹样与固定方式仍推定。",
+    "promptSummary": "以完全无关男童示意最右孩子的小浅巾、深色点纹扣衫与前搭印花裹布，用灰阶区分轮廓。"
+  }
+}

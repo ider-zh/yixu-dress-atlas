@@ -1,0 +1,49 @@
+{
+  "id": "au-melbourne-peipers-beaded-satin-1901",
+  "title": "1901 年墨尔本联邦开幕的黑缎珠绣礼服",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "维多利亚州与东南部",
+  "australiaPeriod": "联邦成立与第一次世界大战",
+  "date": 1901,
+  "yearRange": [
+    1901,
+    1901
+  ],
+  "when": "1901 年 5 月 9 日（馆方记载穿着日期）",
+  "indexPlace": "澳大利亚 · 今澳大利亚维多利亚州墨尔本皇家展览馆（服装穿用地）",
+  "place": "今澳大利亚维多利亚州墨尔本皇家展览馆（服装穿用地）",
+  "group": [
+    "女性",
+    "成人",
+    "礼服"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有穿用记录的博物馆成衣"
+  ],
+  "evidence": true,
+  "evidenceType": "有穿用记录的博物馆成衣",
+  "material": "黑丝缎、黑网纱与珠绣",
+  "short": "黑缎曳地，衣襟 V 形外沿与袖口缀深网纱密绣，花叶纹珠面沿前胸尖腰和裙下部斜向展开。",
+  "background": "维多利亚博物馆保存 Sabina Peipers 穿往首届联邦议会开幕式的黑色礼服。馆方记录她当日随父亲赴皇家展览馆出席活动，礼服保留近观可辨的丝缎光泽、网纱与珠绣层次。",
+  "caveat": "主图依据馆藏前面照片表现衣襟、袖长和珠绣走势。较细的花叶针迹、内衣构造和原穿戴者的配饰未在示意图重建。",
+  "sources": [
+    [
+      "维多利亚博物馆 · 联邦开幕黑色珠绣礼服 SH 1095",
+      "https://collections.museumsvictoria.com.au/items/247034"
+    ],
+    [
+      "维多利亚博物馆 · Dressed for the Occasion",
+      "https://collections.museumsvictoria.com.au/articles/2693"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。黑色曳地裙、网纱袖、前胸深领边和裙部斜向植物纹走势与馆藏正照相符，另摄虚构穿着者；珠绣局部纹理和袖尾细节作展示示意。",
+    "promptSummary": "用独立站姿真人展示黑色丝缎与珠绣网纱、前腰尖线、七分袖和下部斜向花叶带。"
+  }
+}

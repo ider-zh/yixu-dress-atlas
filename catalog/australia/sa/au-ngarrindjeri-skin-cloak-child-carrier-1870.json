@@ -1,0 +1,53 @@
+{
+  "id": "au-ngarrindjeri-skin-cloak-child-carrier-1870",
+  "title": "恩加林杰里母子旧照中的厚皮披衣与背托",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "australiaRegion": "南澳大利亚州与南部内陆",
+  "australiaPeriod": "淘金、殖民扩张与自治",
+  "date": 1870,
+  "yearRange": [
+    1860,
+    1870
+  ],
+  "when": "约 1860–1870 年（国家图书馆与 AIATSIS 的题注估计不一）",
+  "indexPlace": "澳大利亚 · 今澳大利亚南澳大利亚州麦克利角一带（照片馆藏所记地点）",
+  "place": "今澳大利亚南澳大利亚州麦克利角一带（照片馆藏所记地点）",
+  "group": [
+    "女性",
+    "成人",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史衣着摄影与社区文化教育资料"
+  ],
+  "evidence": true,
+  "evidenceType": "历史衣着摄影与社区文化教育资料",
+  "material": "拼缝兽皮披衣（馆方对皮种的描述不一致）",
+  "short": "厚披衣从肩覆盖至膝下，几段横向拼缝可见，背上高折布缘托住孩子。",
+  "background": "南澳博物馆与澳大利亚原住民和托雷斯海峡岛民研究所将这幅恩加林杰里母子照片用于披衣的生活用途说明，包括保暖和背负幼儿。原报告以当地穿用情境解读图像，展示服装兼有照护功能。",
+  "caveat": "澳大利亚国家图书馆题注称约 1860 年、袋鼠皮，AIATSIS 的介绍称约 1870 年、负鼠皮；本条合并约年范围，并使用兽皮总称。照中只能确定披衣的覆盖、较宽的折叠和背托位置。示意图的颜色、系固细节、底衣和幼童所戴素帽属于展示安排。",
+  "sources": [
+    [
+      "南澳博物馆 · Ngurunderi 教育资料，第 20 页左图",
+      "https://www.samuseum.sa.gov.au/getDocument/pkfmv04v0#page=20"
+    ],
+    [
+      "澳大利亚原住民和托雷斯海峡岛民研究所 · Possum skin cloak（历史照片题注）",
+      "https://aiatsis.gov.au/explore/possum-skin-cloak"
+    ],
+    [
+      "澳大利亚国家图书馆 · nla.obj-148825818（皮种题注）",
+      "https://nla.gov.au/nla.obj-148825818"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "au_north",
+    "generatedAt": "2026-12-10",
+    "method": "由另一位审查者逐张对照原始证据。横向分片的厚披与肩后突起的背托关系和档案原照对应，示意采用另立虚构模特；幼童素帽、底衣、兽皮类型与系固方式均依条目所列边界。",
+    "promptSummary": "以独立模特和不同的视角展示厚毛皮肩披、横缝和背部高折托衣，仅说明衣物功能。"
+  }
+}
