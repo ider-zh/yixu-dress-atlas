@@ -1,0 +1,49 @@
+{
+  "id": "cm-douala-kaba-1956",
+  "title": "杜阿拉节庆舞者的花布卡巴长裙",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "滨海与西南",
+  "cameroonPeriod": "英法分治与国际托管",
+  "date": 1956,
+  "yearRange": [
+    1956,
+    1956
+  ],
+  "when": "1956 年（档案图注）",
+  "indexPlace": "喀麦隆 · 杜阿拉 · 节庆舞蹈的影像场景",
+  "place": "杜阿拉 · 节庆舞蹈的影像场景",
+  "group": [
+    "女性",
+    "萨瓦",
+    "节庆舞者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "印花织物，纤维未记载",
+  "short": "舞蹈照左前方的女子戴包头巾，穿一件深底碎纹卡巴长裙，裙身无明显束腰，裙摆垂到脚踝附近。",
+  "background": "馆藏组照记录杜阿拉女性穿卡巴（kaba）参加集体节庆舞蹈。宽松连身衣给舞步留出活动空间。早期照片中的沿海女性也穿过由数片布料分别包覆身体的衣着。",
+  "caveat": "黑白照片支持长裙廓形和花纹明暗关系。复原图的底色、袖口细节、背面和鞋式均属推定。照片记录的是特定场合。",
+  "sources": [
+    [
+      "Ericka Brucker《喀麦隆青年》摄影档案，经 Studio Weibá 刊载，Groups of Douala women in Kabas dresses dancing at a party, 1956",
+      "https://www.studioweiba.com/en/weiba-journal"
+    ],
+    [
+      "Pascal Kouoh Mbongo · 卡巴服装及起源叙事的证据边界",
+      "https://www.pascalkouohmbongo.fr/doualas/le-kaba-et-les-constructions-narratives"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "依舞蹈照左前方人物重建宽松深底花布长裙和包头巾，改用不同人物和站姿。"
+  }
+}

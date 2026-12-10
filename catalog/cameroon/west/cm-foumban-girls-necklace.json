@@ -1,0 +1,44 @@
+{
+  "id": "cm-foumban-girls-necklace",
+  "title": "富班女孩的短串饰、圆耳饰与贴头编发",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "西部草原高地",
+  "cameroonPeriod": "德属喀麦隆与地方社会",
+  "date": 1913,
+  "yearRange": [
+    1911,
+    1915
+  ],
+  "when": "1911–1915 年档案照",
+  "indexPlace": "喀麦隆 · 西部大区·富班（档案拍摄地）",
+  "place": "西部大区·富班（档案拍摄地）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "传教档案人物照"
+  ],
+  "evidence": true,
+  "evidenceType": "传教档案人物照",
+  "material": "串饰及耳饰材质未详",
+  "short": "相片近侧露出一枚圆耳饰，颈侧有贴近颈根的浅深相间短串。成排细辫沿头侧向上收拢。",
+  "background": "Anna Wuhrmann 的肖像记录巴穆姆富班女孩 Pombure。原档案 CMCFGB-CP011 2 说明她是恩乔亚国王女婿的女儿。",
+  "caveat": "黑白照片仅能确认头颈配饰及发式。复原概略调整串饰长度、珠粒数量、色泽和小圆耳饰直径，原料及完整衣着未详。现代素色上衣为展示底搭。",
+  "sources": [
+    [
+      "Défap · Young girl of Foumban（CMCFGB-CP011 2，维基共享资源存档）",
+      "https://commons.wikimedia.org/wiki/File:Young_girl_of_Foumban,_in_Cameroon_(IMP-DEFAP_CMCFGB-CP011_2).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_north",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "虚构女孩穿现代素色底衫，独立展示短串浅珠、小圆耳饰与向上收拢的贴头细辫。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "cm-bamum-black-robe",
+  "title": "巴穆姆男子的红黄绣黑棉宽袍",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "西部草原高地",
+  "cameroonPeriod": "英法分治与国际托管",
+  "date": 1925,
+  "yearRange": [
+    1900,
+    1950
+  ],
+  "when": "约 1900–1950 年",
+  "indexPlace": "喀麦隆 · 西部大草原·巴穆姆地区（文化归属）",
+  "place": "西部大草原·巴穆姆地区（文化归属）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "material": "贸易黑棉布、红黄棉绣线",
+  "short": "通袖宽约两米的黑棉袍有宽直袖和方形下摆，领口见多重弧带，衣身与袖面以红黄棉线绣成密列尖椭圆、几何纹和细边。",
+  "background": "伯明翰艺术博物馆 1991.987。馆方记为喀麦隆巴穆姆男子的宽袍或外衣，贸易棉布和棉绣线显示底布与表面工艺可分别辨认。",
+  "caveat": "馆藏没有确切制作地、穿着日期、使用者身份或下装记录；复原采用中性内搭。",
+  "sources": [
+    [
+      "伯明翰艺术博物馆 · Man’s Embroidered Robe or Tunic（1991.987）",
+      "https://www.artsbma.org/collection/mans-embroidered-robe-or-tunic/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_north",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立真人展示近黑棉布宽袍、宽直袖和细密尖椭圆、几何棉绣。"
+  }
+}

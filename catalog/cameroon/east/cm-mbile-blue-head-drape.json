@@ -1,0 +1,44 @@
+{
+  "id": "cm-mbile-blue-head-drape",
+  "title": "姆比莱少女的蓝色覆肩头巾",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "东部雨林",
+  "cameroonPeriod": "1990 年以来的喀麦隆",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 3 月报告所刊照片",
+  "indexPlace": "喀麦隆 · 东部大区姆比莱营地，报道所述生活地点",
+  "place": "东部大区姆比莱营地，报道所述生活地点。",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "纯蓝色布，纤维未详",
+  "short": "素蓝布从前额沿两侧脸缘包下并遮住颈部，胸前拉开成覆肩的宽幅布面，留下一道明显横向松折。",
+  "background": "联合国儿童基金会喀麦隆办公室 2023 年报告刊出这张照片，载明穿者为居住在当地的 15 岁中非共和国难民社群成员。地点用于图像索引。",
+  "caveat": "图中仅见头、肩和上胸，头部与覆肩部分是否为同一块布、内层连接、后部绕法和下装均无法确认。复原聚焦蓝色布的覆盖方式，采用独立脸部与侧向视线。",
+  "sources": [
+    [
+      "联合国儿童基金会喀麦隆 · 2023 年 3 月人道事务报告第 5 页，Fabrice Coula 摄",
+      "https://www.unicef.org/media/139851/file/Cameroon-Humanitarian-SitRep-No.-1%2C-31-March-2023.pdf#page=5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_north",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "独立青少年模特用素蓝布遮发及颈部，延展至肩胸，保留一条宽松横向折。"
+  }
+}

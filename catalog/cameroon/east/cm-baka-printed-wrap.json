@@ -1,0 +1,45 @@
+{
+  "id": "cm-baka-printed-wrap",
+  "title": "东部巴卡女子的印花围布、无袖上衣和头巾",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "东部雨林",
+  "cameroonPeriod": "1990 年以来的喀麦隆",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年 3 月刊载（拍摄日期不详）",
+  "indexPlace": "喀麦隆 · 今东部区 · 世界原住民日摄影专题所见社区；右图未独记村镇",
+  "place": "今东部区 · 世界原住民日摄影专题所见社区；右图未独记村镇",
+  "group": [
+    "女性",
+    "巴卡",
+    "节庆参与者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "活动纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "活动纪实照片",
+  "material": "成衣织物与印花围布，纤维未记载",
+  "short": "照片专题右侧竖图中的唱歌者用红色印花头巾包头，穿棕灰色细纹无袖上衣，腰下另扎一幅带有黄、绿及红色的大纹样围布。",
+  "background": "世界自然基金会的纪实专题记录喀麦隆巴卡社群参加世界原住民日活动。画面里的唱歌者穿印花织物，邻图舞者的纤维裙另属一种穿着结构和场景。",
+  "caveat": "年代为刊期，拍摄日不详。专题左图标迪乌拉（Dioula），右图图注只确认巴卡歌者，故未把右图明确定位为同村。原照片未显示完整下摆与鞋。",
+  "sources": [
+    [
+      "世界自然基金会《Imara》2021 年 3 月号，第 20 页，Pictorial: Cameroon（右侧单人唱歌照）",
+      "https://wwfafrica.awsassets.panda.org/downloads/wwf_imara_magazine_mar_2021__final_copy.pdf#page=20"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "对应右侧大图前景，以红印花头巾、褐色细纹无袖衣与腰扎多色布分层重建，取腰下近景。"
+  }
+}

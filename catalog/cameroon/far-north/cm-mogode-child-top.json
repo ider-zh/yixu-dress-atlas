@@ -1,0 +1,45 @@
+{
+  "id": "cm-mogode-child-top",
+  "title": "莫戈代市场幼儿的浅黄色小衫",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "极北区",
+  "cameroonPeriod": "单一制初期",
+  "date": 1972,
+  "yearRange": [
+    1972,
+    1972
+  ],
+  "when": "1972 年，市场彩色照片",
+  "indexPlace": "喀麦隆 · 极北大区马约-察纳加省莫戈代，市场拍摄地",
+  "place": "极北大区马约-察纳加省莫戈代，市场拍摄地。",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维未详",
+  "short": "1972 年彩照前景执碗幼儿身上的浅赭色短袖小衫，领部可见短开口和窄暖色边。",
+  "background": "荷兰非洲研究中心莱顿所藏范贝克影像拍下莫戈代集市的一幕，为幼儿的日常穿着留下记录。",
+  "caveat": "幼儿性别未定，碗遮住领部部分，开口深度难辨。下装和鞋履未入镜，图中以素短裤和平底鞋作为展示搭配，纤维未确定。",
+  "sources": [
+    [
+      "莱顿大学非洲研究中心，Wouter van Beek《Young mother with child on the market》，图 8.3，1972 年，CC BY-SA 4.0",
+      "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_W.E.A._van_Beek_Collection_-_Thuis_in_Afrika_-_08.3_-_Young_mother_with_child_on_the_market_-_Mogod%C3%A9,_North_Cameroon_-_1972.jpg"
+    ]
+  ],
+  "reference": "images/cm-mogode-child-top-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_grassfields",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "以彩照的浅赭短袖小衫及小领口为证据，另生成全衣幼儿照，下装作为示意。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "莱顿大学非洲研究中心，Wouter van Beek《Young mother with child on the market》，图 8.3，1972 年，CC BY-SA 4.0。原图保持完整构图，缩小并转换为 WebP。"
+}

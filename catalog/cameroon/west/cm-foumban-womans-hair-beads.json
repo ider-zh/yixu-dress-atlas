@@ -1,0 +1,44 @@
+{
+  "id": "cm-foumban-womans-hair-beads",
+  "title": "富班巴穆姆女性的侧发珠带与细项串",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "西部草原高地",
+  "cameroonPeriod": "德属喀麦隆与地方社会",
+  "date": 1913,
+  "yearRange": [
+    1911,
+    1915
+  ],
+  "when": "1911–1915 年档案照",
+  "indexPlace": "喀麦隆 · 西部大区·富班（档案拍摄地）",
+  "place": "西部大区·富班（档案拍摄地）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "传教档案人物照"
+  ],
+  "evidence": true,
+  "evidenceType": "传教档案人物照",
+  "material": "珠带、细项串，原料未详",
+  "short": "头发左右向耳上收成圆团，中分一侧密列数道浅色细珠。颈根戴一圈细浅项串，另外有较长的深色细串。",
+  "background": "Anna Wuhrmann 的肖像记录巴穆姆国王恩乔亚之女 Lydia Mongwene。明信片来自原巴黎福音传教协会，编入 Défap 巴穆姆影像档。",
+  "caveat": "档案能辨人物及配饰形状，未记确切色泽、材质和佩装范围。复原把发珠移到对侧并简化为三道，用现代素底衣展示发饰与项串。图片没有复刻档案人物面貌。",
+  "sources": [
+    [
+      "Défap · Lydia Mongwene（CMCFGB-CP001 2，维基共享资源存档）",
+      "https://commons.wikimedia.org/wiki/File:Lydia_Mongwene,_in_Cameroon_(IMP-DEFAP_CMCFGB-CP001_2).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_north",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "成人用独立近景展示侧发密排微珠、贴颈浅项串与垂下深细项串，现代素底衣。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "cm-ngaoundere-gand",
+  "title": "恩冈代雷的素色甘德长袍",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "阿达马瓦",
+  "cameroonPeriod": "单一制初期",
+  "date": 1975,
+  "yearRange": [
+    1975,
+    1975
+  ],
+  "when": "1975 年，Hjanzoc 照相档案",
+  "indexPlace": "喀麦隆 · 阿达马瓦大区维纳省恩冈代雷，影像拍摄地",
+  "place": "阿达马瓦大区维纳省恩冈代雷，影像拍摄地。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维未详",
+  "short": "宽直的素色甘德（gand）长袍接近踝部，低圆领，宽袖约至肘，配低矮浅色包头布。",
+  "background": "1975 年的同一组照片还记录了无头巾的及膝上短式甘德。形制不同的甘德同时见于当地，素色长款并非城市女性的唯一选择。",
+  "caveat": "图 8 的浅色、无可辨认绣饰和宽直版型较清楚，腰间疑有接缝。复原所用米白色、聚褶、衣摆、纤维质感和鞋履为示意。",
+  "sources": [
+    [
+      "Hjanzoc 档案 1975 年照片 8，载 Atoukam《Le style vestimentaire féminin à Ngaoundéré》，图 8",
+      "https://lampes-ul.net/echanges/echangesN10V3T1.pdf#page=105"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_grassfields",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "对照图 8 保留低圆领、宽袖、长衣和小头巾，另行生成成年真人穿着。"
+  }
+}

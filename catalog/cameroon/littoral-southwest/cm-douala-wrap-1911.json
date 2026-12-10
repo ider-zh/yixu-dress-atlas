@@ -1,0 +1,43 @@
+{
+  "id": "cm-douala-wrap-1911",
+  "title": "杜阿拉女子的双层围布与头巾",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "滨海与西南",
+  "cameroonPeriod": "德属喀麦隆与地方社会",
+  "date": 1911,
+  "yearRange": [
+    1911,
+    1911
+  ],
+  "when": "1911 年（档案图注）",
+  "indexPlace": "喀麦隆 · 杜阿拉 · 人物影像档案所指地点",
+  "place": "杜阿拉 · 人物影像档案所指地点",
+  "group": [
+    "女性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物与珠饰，纤维及珠材未记载",
+  "short": "合影右边站立的女子戴叠折头巾及短颈珠饰，用带点纹的宽布斜折裹住上身，腰下另裹密纹围布至膝下。",
+  "background": "德属时期的档案合影中，两人都把织物裹在上身及头部，下身围布选择不同。围布的搭叠、折边和纹样方向在画面中清楚可辨。",
+  "caveat": "没有穿着者姓名、确切族群或纤维记录。图录复原只参考右侧人物。颜色与背面折法按黑白图像的明暗推定。",
+  "sources": [
+    [
+      "巴塞尔传教会摄影档案，经 Studio Weibá 刊载，Portrait of Douala women, 1911",
+      "https://www.studioweiba.com/en/weiba-journal"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "依右侧人物的点纹裹身布、膝下密纹围布和叠折头巾复原，独立设置人物、颜色及姿态。"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-grassfields-ashetu",
+  "title": "大草原有头衔男子的 Ashetu 冠帽",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "西部草原高地",
+  "cameroonPeriod": "德属喀麦隆与地方社会",
+  "date": 1913,
+  "yearRange": [
+    1901,
+    1925
+  ],
+  "when": "20 世纪初（馆藏断代）",
+  "indexPlace": "喀麦隆 · 西部大草原（形制在巴米累克与巴穆姆多地使用，馆藏未细列地点）",
+  "place": "西部大草原（形制在巴米累克与巴穆姆多地使用，馆藏未细列地点）",
+  "group": [
+    "男性",
+    "成人",
+    "年长者",
+    "有头衔者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "material": "棉，其他材料未详",
+  "short": "收拢的帽身以浅底三角面与斜向的灰绿条纹构成，侧翼排列密集短凸指，宽约 34.3 厘米。",
+  "background": "大都会艺术博物馆 1986.478.60。冠帽的凸指模仿有地位者的发式。巴米累克、巴穆姆地区由统治者或有头衔男子用于丰收、成年、政礼等场合。",
+  "caveat": "实物未精确定位到某地或个人。年长展示者、无纹底衫是展示选择，史料未规定最低年龄，也没有复原仪式情景。",
+  "sources": [
+    [
+      "大都会艺术博物馆 · Ashetu prestige cap（1986.478.60）",
+      "https://www.metmuseum.org/art/collection/search/315029"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_north",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "用年长男性展示三角浅前幅、斜条纹和双侧簇状棉指冠帽，头部边缘完整入镜。"
+  }
+}

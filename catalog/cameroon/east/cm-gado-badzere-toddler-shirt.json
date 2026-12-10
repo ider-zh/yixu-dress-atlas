@@ -1,0 +1,44 @@
+{
+  "id": "cm-gado-badzere-toddler-shirt",
+  "title": "加多巴泽雷幼儿的紫底小圆点翻领衫",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "东部雨林",
+  "cameroonPeriod": "1990 年以来的喀麦隆",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年 6 月报告所刊照片",
+  "indexPlace": "喀麦隆 · 东部大区加鲁阿布莱区，加多巴泽雷营地；报道所述生活地点",
+  "place": "东部大区加鲁阿布莱区，加多巴泽雷营地；报道所述生活地点。",
+  "group": [
+    "男性",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "紫底小圆点印花织物，纤维未详",
+  "short": "原照右边的幼儿穿紫底印花衫，肩部布面均匀点染浅黄色小圆点，衣领以带尖角的同花布外翻。",
+  "background": "联合国儿童基金会喀麦隆办公室 2021 年 6 月报告收录 Fabrice Coula 拍摄的母子照片，题注所指幼儿时年 23 个月。此件记录一件有地点、时段和穿者年龄的当代日常衣物。",
+  "caveat": "原照仅清楚显示领口、肩及上胸，袖长、扣合、下摆、下装和纤维均不详。复原用独立演示姿势呈现点纹及尖领，照片可见范围以下采用概略裁剪。",
+  "sources": [
+    [
+      "联合国儿童基金会喀麦隆 · 2021 年 6 月人道事务报告第 10 页，Fabrice Coula 摄",
+      "https://www.unicef.org/media/104196/file/Cameroon-Humanitarian-SitRep-30-June-2021.pdf#page=10"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_coast_south",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "匿名幼儿模特独立坐姿，展示紫底浅黄点纹、同料翻领和上胸衣形。"
+  }
+}

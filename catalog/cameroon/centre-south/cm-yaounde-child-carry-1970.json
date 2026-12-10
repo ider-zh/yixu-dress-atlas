@@ -1,0 +1,45 @@
+{
+  "id": "cm-yaounde-child-carry-1970",
+  "title": "雅温得街头的菱纹短裙与幼儿背布",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "中部与南部",
+  "cameroonPeriod": "独立与联邦时期",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年（档案图注）",
+  "indexPlace": "喀麦隆 · 中部区 · 雅温得市街道，摄影地点",
+  "place": "中部区 · 雅温得市街道，摄影地点",
+  "group": [
+    "女性",
+    "婴幼儿",
+    "照护者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "印花成衣织物与素面背布，纤维未记载",
+  "short": "街景最右侧的照护者穿大菱形印花及膝短裙，戴低扎头巾，用浅色宽布托在幼儿腰臀之外，将幼儿背在上背。",
+  "background": "联邦时期雅温得街景记录了采用背布照顾婴幼儿的做法。幼儿自己的衣物被背布遮住，可以辨认的是共同穿用的背布结构。",
+  "caveat": "照片无亲属关系或年龄记录。正面结法不可见，灰阶照片也无法确定裙面原色，复原图采用中性色及可行的裹布方式。 腰际被背布遮挡，上装和裙片是否相连无法确认。",
+  "sources": [
+    [
+      "ECPAD 摄影档案，经 Studio Weibá 刊载，Women walking on a street in Yaoundé, 1970",
+      "https://www.studioweiba.com/en/weiba-journal"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "将档案右侧街头人物的菱形印花短裙和浅色托背布放在不同人物及略偏侧的背面角度重建。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "cm-mandara-beaded-apron",
+  "title": "喀麦隆北部的锯齿纹珠编前围",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "地点未详",
+  "cameroonPeriod": "德属喀麦隆与地方社会",
+  "date": 1905,
+  "yearRange": [
+    1890,
+    1920
+  ],
+  "when": "约 1890–1920 年，密歇根大学艺术博物馆断代",
+  "indexPlace": "喀麦隆 · 博物馆归为喀麦隆北部，说明涉及喀麦隆与尼日利亚边境，具体制作地未详",
+  "place": "博物馆归为喀麦隆北部，说明涉及喀麦隆与尼日利亚边境，具体制作地未详。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服饰实物"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服饰实物",
+  "material": "绳线、彩色玻璃珠、贝壳",
+  "short": "宽幅短前围由红、蓝、黄和浅色玻璃珠组成多列连续锯齿；两端以绳线系腰，底缘悬垂成排的贝壳。",
+  "background": "博物馆以旧称「Kirdi」记录多个边境社群所用的一类女性珠编前围，该名称为外加且具有贬义，无法据此确定制作者的具体社群。",
+  "caveat": "图只复原腰间前围。素色上衣和裙是中性展示层，历史组合、个体穿法和制作村落未详。馆方年代为跨期估计。 馆藏地点仅登记喀麦隆北部，无法细分到今天的行政区。",
+  "sources": [
+    [
+      "密歇根大学艺术博物馆《Beaded Apron》，2000/2.20",
+      "https://umma.umich.edu/objects/beaded-apron-2000-2-20/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_grassfields",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "以馆藏照的红底多列彩色折线、两端系带及贝壳缘为据，在素色展示衣上独立生成成年真人试穿。"
+  }
+}

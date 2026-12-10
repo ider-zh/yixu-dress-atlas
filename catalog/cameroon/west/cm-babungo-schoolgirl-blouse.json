@@ -1,0 +1,45 @@
+{
+  "id": "cm-babungo-schoolgirl-blouse",
+  "title": "富班巴本戈女学生的细纹绣横襟衣",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "西部草原高地",
+  "cameroonPeriod": "德属喀麦隆与地方社会",
+  "date": 1913,
+  "yearRange": [
+    1911,
+    1915
+  ],
+  "when": "1911–1915 年档案照",
+  "indexPlace": "喀麦隆 · 西部大区·富班（档案地名）；人物为巴本戈女孩（相册题注）",
+  "place": "西部大区·富班（档案地名）；人物为巴本戈女孩（相册题注）",
+  "group": [
+    "女性",
+    "儿童",
+    "学生"
+  ],
+  "era": "近现代",
+  "tags": [
+    "巴塞尔传教档案人物照"
+  ],
+  "evidence": true,
+  "evidenceType": "巴塞尔传教档案人物照",
+  "material": "细纹织物、浅色绣线，纤维未详",
+  "short": "高圆领下有一条窄浅色几何绣带，直横襟接起密褶，宽大的上袖从肩头隆起。颈根露出一圈细串饰。",
+  "background": "巴塞尔传教档案 E-30.32.056 由 Anna Wuhrmann 拍摄。富班传教所相册辨认女学生 Elisabeth Jagoo 为巴本戈女孩，说明人物出身与存档地点可以不同。",
+  "caveat": "原照片只呈现上半身，裙摆、后襟、确切颜色和当时年龄不详。独立试穿只展示领襟和胸褶，颜色以低彩度示意。",
+  "sources": [
+    [
+      "巴塞尔传教档案 · Schoolgirl（E-30.32.056）",
+      "https://www.bmarchives.org/items/show/59966"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_north",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "女孩自然试穿暗底细纹、浅绣横襟、肩头隆起和胸前深褶的高领衣，只展示半身。"
+  }
+}

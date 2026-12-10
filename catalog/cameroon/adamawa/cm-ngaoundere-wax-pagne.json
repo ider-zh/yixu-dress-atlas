@@ -1,0 +1,44 @@
+{
+  "id": "cm-ngaoundere-wax-pagne",
+  "title": "恩冈代雷女子条纹蜡印围布",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "阿达马瓦",
+  "cameroonPeriod": "独立与联邦时期",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年，Hjanzoc 照相档案",
+  "indexPlace": "喀麦隆 · 阿达马瓦大区维纳省恩冈代雷，影像拍摄地",
+  "place": "阿达马瓦大区维纳省恩冈代雷，影像拍摄地。",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "蜡印布；照片无法判定纤维",
+  "short": "齐踝横条纹围布、同色短袖上衣与束在头顶的布巾组成造型。复原采用照片左侧站立者。",
+  "background": "本地研究记录了 1970 年的蜡印长围布装束。裙状长围布绑在腰间，可在其上叠绑较短的一幅。采用条纹配衬衫体现恩冈代雷城区女性装束的选择。",
+  "caveat": "黑白或褪色色调无法确定历史颜色，复原采用低饱和深浅条纹。裁片和围布叠合的被遮部位按照片可见结构从简，纤维与鞋履未详。",
+  "sources": [
+    [
+      "Hjanzoc 档案 1970 年照片 1，载 Atoukam《Le style vestimentaire féminin à Ngaoundéré》，图 1",
+      "https://lampes-ul.net/echanges/echangesN10V3T1.pdf#page=100"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_grassfields",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "保留左侧穿着者的横条纹围裙、收腰短袖上衣、包头布，复原使用独立匿名模特。"
+  }
+}

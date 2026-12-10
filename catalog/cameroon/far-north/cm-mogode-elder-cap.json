@@ -1,0 +1,46 @@
+{
+  "id": "cm-mogode-elder-cap",
+  "title": "莫戈代年长男子的浅衫与便帽",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "极北区",
+  "cameroonPeriod": "单一制初期",
+  "date": 1978,
+  "yearRange": [
+    1978,
+    1978
+  ],
+  "when": "1978 年，田野彩色照片",
+  "indexPlace": "喀麦隆 · 极北大区马约-察纳加省莫戈代，田野影像所示地点",
+  "place": "极北大区马约-察纳加省莫戈代，田野影像所示地点。",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维未详",
+  "short": "彩照中泰里·普韦（Teri Puwe）戴贴头浅色便帽，穿宽松浅色长袖衫和深色长裤。",
+  "background": "范贝克在莫戈代的田野影像说明，这一例属于具名男性的日常穿着。拍摄地在曼达拉山地今属极北大区。",
+  "caveat": "年长者依据影像判断，档案没有提供具体年龄。领口、袖口与鞋履遮挡处在复原中略作简化，布料未经鉴定。",
+  "sources": [
+    [
+      "莱顿大学非洲研究中心，Wouter van Beek《Teri Puwe in his favorite spot before the mountain of Hwempetla》，图 6.1，1978 年，CC BY-SA 4.0",
+      "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_W.E.A._van_Beek_Collection_-_Thuis_in_Afrika_-_06.1_-_Teri_Puwe_in_his_favorite_spot_before_the_mountain_of_Hwempetla_-_Mogod%C3%A9,_North_Cameroon_-_1978.jpg"
+    ]
+  ],
+  "reference": "images/cm-mogode-elder-cap-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "cam_grassfields",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "保留田野原照的浅帽、浅长袖衫和深长裤，以不同匿名年长模特、站姿和背景呈现。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "莱顿大学非洲研究中心，Wouter van Beek《Teri Puwe in his favorite spot before the mountain of Hwempetla》，图 6.1，1978 年，CC BY-SA 4.0。原图保持完整构图，缩小并转换为 WebP。"
+}

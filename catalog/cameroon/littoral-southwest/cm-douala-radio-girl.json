@@ -1,0 +1,44 @@
+{
+  "id": "cm-douala-radio-girl",
+  "title": "杜阿拉广播站女童的横条纹短袖裙",
+  "country": "喀麦隆",
+  "region": "非洲",
+  "cameroonRegion": "滨海与西南",
+  "cameroonPeriod": "英法分治与国际托管",
+  "date": 1956,
+  "yearRange": [
+    1956,
+    1956
+  ],
+  "when": "1956 年（档案图注）",
+  "indexPlace": "喀麦隆 · 杜阿拉 · 当地广播站门前，摄影地点",
+  "place": "杜阿拉 · 当地广播站门前，摄影地点",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物，纤维未记载",
+  "short": "合影前排左侧女童戴浅色发带，短袖连衣裙由细横条纹布裁成，翻领带尖角，腰以下打褶，贴袋用纵向条纹裁片。",
+  "background": "《喀麦隆青年》组照记录女孩到杜阿拉广播站的活动。同一张照片中，各人连衣裙的领口、图案和包头方式都有变化。",
+  "caveat": "女童的年龄、是否参加演出和衣着用途没有个人档案佐证。照片下缘未收进完整裙摆和鞋，复原图仅推定自然裙长，配色依据明暗作中性处理。",
+  "sources": [
+    [
+      "Ericka Brucker《喀麦隆青年》摄影档案，经 Studio Weibá 刊载，Les Cadettes à la Radio, 1956",
+      "https://www.studioweiba.com/en/weiba-journal"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "maintenance-coordinator",
+    "generatedAt": "2026-12-10",
+    "method": "以馆藏实物或可核对的历史图像为依据，独立生成真人穿着图；另一位审查者逐张对照原图复核。",
+    "promptSummary": "以最前排左侧的细横条纹、斜纹尖领和竖条贴袋为重点，另生成孩童站姿。"
+  }
+}
