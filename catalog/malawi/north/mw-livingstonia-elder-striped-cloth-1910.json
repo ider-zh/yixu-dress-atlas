@@ -1,0 +1,49 @@
+{
+  "id": "mw-livingstonia-elder-striped-cloth-1910",
+  "title": "利文斯托尼亚长者的浅底竖纹围布",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "北部高地与马拉维湖北岸",
+  "malawiPeriod": "尼亚萨兰保护地时期",
+  "date": 1910,
+  "yearRange": [
+    1908,
+    1912
+  ],
+  "when": "约 1910 年（档案估年）",
+  "indexPlace": "马拉维 · 利文斯托尼亚（Livingstonia），北部",
+  "place": "利文斯托尼亚（Livingstonia），北部",
+  "group": [
+    "女性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "围布",
+    "条纹",
+    "年长者",
+    "公众集会"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "织物宽幅，着色图版呈浅底蓝灰竖纹，丝线成分及原色未详。",
+  "short": "群像前排从左第三人身穿浅底竖纹围布，上边缘水平经过胸前。围布在屈膝处堆褶。",
+  "background": "该玻璃幻灯片题为《等候受洗的一群祖父母》，记录了看似同一场合中的不同围布穿法与衣着。",
+  "caveat": "复原按档案所见竖纹与上缘位置表现，另外加入素色上衣。原照片为坐姿，立姿下摆、足部和后侧闭合均为展陈补足。",
+  "sources": [
+    [
+      "爱丁堡大学世界基督教研究中心，GB 237 CSWC47/LS4/1/45",
+      "https://commons.wikimedia.org/wiki/File:%22Group_of_Grandparents_Awaiting_Baptism,_Livingstonia%22_Malawi,_ca.1910_(imp-cswc-GB-237-CSWC47-LS4-1-045).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维南部服饰组独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。放大核对前排左侧浅底绿灰竖纹布及胸下水平上缘；独立长者站姿、素内搭、脚部均属展示。",
+    "promptSummary": "换用独立长者站姿，展示胸前浅色竖纹布片与褶裥，素色上衣作为中性内搭。"
+  }
+}

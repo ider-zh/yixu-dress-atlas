@@ -1,0 +1,48 @@
+{
+  "id": "mw-dedza-fumbwa-violet-pinafore-2024",
+  "title": "代扎区佛姆布瓦女生的紫色罩裙校服",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "利隆圭与中部高原",
+  "malawiPeriod": "多党选举以来",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 1 月（机构照片刊载时）",
+  "indexPlace": "马拉维 · 代扎区坦巴拉（Tambala），佛姆布瓦天主教小学",
+  "place": "代扎区坦巴拉（Tambala），佛姆布瓦天主教小学",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地点的学校纪实照片",
+    "校服",
+    "无袖罩裙",
+    "翻领",
+    "叠穿"
+  ],
+  "evidence": true,
+  "evidenceType": "有地点的学校纪实照片",
+  "material": "图中校服为素白衬衫与紫色织物，纤维未标。",
+  "short": "报道封面右侧的八年级学生穿白色翻领短袖衬衫，外层是紫色宽肩无袖罩裙，领口宽而略圆、腰线下有打褶。",
+  "background": "UNICEF 马拉维记录佛姆布瓦天主教小学的新校用供水设施，题注指明两位受访生所在学校和年级，封面照片提供该校紫色罩裙和白衬衫的实际组合。",
+  "caveat": "照片在膝附近裁切，右侧女生的裙长、袜鞋和背部闭合未完整呈现，图示采用中性的展陈补足。",
+  "sources": [
+    [
+      "Jack McBrams／UNICEF 马拉维，佛姆布瓦小学报道，封面照片 UNI506131",
+      "https://www.unicef.org/malawi/stories/piped-clean-water-reshapes-lives-fumbwa-school"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维图录独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。右侧学生的白色短袖翻领衫、宽肩带紫色罩裙及腰部褶裥均可见，下摆和鞋袜属补足。",
+    "promptSummary": "展示封面右侧学生的白翻领短袖衫，与紫色宽肩、圆领及前腰褶无袖罩裙。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mw-manganja-machinga-wrap-1874",
+  "title": "曼甘贾与马钦加妇女版画中的浅围布",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "希雷河下游与南部低地",
+  "malawiPeriod": "早期社会与区域王国",
+  "date": 1874,
+  "when": "至迟 1874 年（旅行日志木刻刊载）",
+  "indexPlace": "马拉维 · 南部希雷河流域相关社群，原图未载绘制地点",
+  "place": "南部希雷河流域相关社群，原图未载绘制地点",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "十九世纪刊载版画",
+    "围布",
+    "颈饰",
+    "腰间叠裹"
+  ],
+  "evidence": true,
+  "evidenceType": "十九世纪刊载版画",
+  "material": "版画以明暗和褶线表现围裹用布；所画布的纤维和实际颜色未鉴定。",
+  "short": "梅勒原画改刻的版画中，左前方人物可见腰部浅布斜向叠合，布幅覆盖双膝，颈部有细窄装饰线条。",
+  "background": "1874 年刊出的利文斯通晚期日志将画面标为曼甘贾与马钦加妇女。纺织史研究另记载今马拉维南部下希雷谷的曼甘贾棉布产业，提供围裹织物的区域背景。",
+  "caveat": "木刻归属两个社群，图注未逐人说明身份或原画地点，因此区域按相关文化背景索引。示意保留腰间叠裹和简洁颈饰，以素上衣覆盖并省略身体纹饰；站姿、下摆和实际布料属展陈补足。",
+  "sources": [
+    [
+      "利文斯通晚期日志，第一卷，《Manganja and Machinga women》，据梅勒原画",
+      "https://www.gutenberg.org/cache/epub/16672/pg16672-images.html#p110"
+    ],
+    [
+      "Katharine Frederick，南马拉维下希雷谷棉织业研究",
+      "https://doi.org/10.1080/17531055.2017.1302690"
+    ]
+  ],
+  "reference": "images/mw-manganja-machinga-wrap-1874-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维中部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照原版画左前方人物，独立全身站姿保留斜向重叠的浅色膝部围布与细窄颈饰；不透明素衣、下摆和原画未见位置为展陈补足。",
+    "promptSummary": "取左前方示例的浅色叠裹腰布与细颈饰，上身以不透明素衣补足，新模特正斜面站立。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Project Gutenberg 数字化公版版画，David Livingstone、Horace Waller，1874 年卷一。已转 WebP。"
+}

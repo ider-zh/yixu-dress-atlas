@@ -1,0 +1,50 @@
+{
+  "id": "mw-kadawonda-cut-cowrie-600s",
+  "title": "卡达翁达一号遗址的开背宝贝壳",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "北部高地与马拉维湖北岸",
+  "malawiPeriod": "早期社会与区域王国",
+  "date": 650,
+  "yearRange": [
+    600,
+    699
+  ],
+  "when": "约公元 7 世纪（铁器时代堆积及研究断代）",
+  "indexPlace": "马拉维 · 姆津巴地区卡西图（Kasitu）河谷卡达翁达一号（Kadawonda 1）岩棚",
+  "place": "姆津巴地区卡西图（Kasitu）河谷卡达翁达一号（Kadawonda 1）岩棚",
+  "group": [
+    "佩戴者身份未详"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古出土饰件",
+    "贝壳",
+    "海贝",
+    "跨区域交换"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "米白至褐的宝贝科海贝，保留细齿状天然壳口；背面开口。",
+  "short": "研究图 2 左侧两面对应 13777 号标本。贝体呈卵圆形，可见纵长齿口和由背面露出的开口。",
+  "background": "研究团队在同一岩棚记录两件宝贝壳，其中 13777 出自与铁器时代相关的完整沉积。论文据贝壳与玻璃珠考察印度洋沿岸和内陆之间不同时期的交换。",
+  "caveat": "原件用途和佩带位置未定。穿着示意只采用一件贝壳，将其穿挂于上胸供观察，系绳、衣服和人物均为展陈补足。",
+  "sources": [
+    [
+      "Dussubieux、Welling、Kaliba 与 Thompson，《African Archaeological Review》，图 2 左侧 13777",
+      "https://link.springer.com/article/10.1007/s10437-022-09486-6"
+    ],
+    [
+      "耶鲁大学，马拉维出土珠饰与印度洋沿岸贸易研究",
+      "https://news.yale.edu/2022/09/15/beads-show-european-trade-african-interior-used-indigenous-routes"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维中部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。放大观察贝饰，单只卵圆浅色壳、褐色斑和纵长齿口与图 2 左侧 13777 号标本相符；展示绳、衣服和独立人物与史实说明一致。",
+    "promptSummary": "示意单只小型椭圆浅色开背贝壳，配朴素罩衣、细绳和新模特。"
+  }
+}

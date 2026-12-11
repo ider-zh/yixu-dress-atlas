@@ -1,0 +1,47 @@
+{
+  "id": "mw-kachulu-fish-smoker-wrap-2020",
+  "title": "奇尔瓦湖卡丘卢熏鱼妇女的蓝白短衫与红围布",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "希雷高地以东与奇尔瓦湖",
+  "malawiPeriod": "多党选举以来",
+  "date": 2020,
+  "when": "至迟 2020 年 2 月（研究纪实照刊载）",
+  "indexPlace": "马拉维 · 松巴区奇尔瓦湖卡丘卢（Kachulu）鱼港",
+  "place": "松巴区奇尔瓦湖卡丘卢（Kachulu）鱼港",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野纪实照片",
+    "渔产加工",
+    "蓝白织物",
+    "腰系围布"
+  ],
+  "evidence": true,
+  "evidenceType": "田野纪实照片",
+  "material": "彩照可见白底浅蓝几何纹织物与纯红色围布，纤维未鉴定。",
+  "short": "处理湖鱼的妇女穿白底浅蓝几何上衣，领缘和近肘袖口为波浪边；红布在腰前打结并垂下布头。",
+  "background": "渔业研究者 Chikondi Manyungwa 以卡丘卢为调查点，公开了一张当地妇女熏制小鱼的照片，记录湖边加工作业时的穿着。",
+  "caveat": "照片裁至髋部附近。示意中的红围布下摆、鞋、发型和人物姿态均为展陈补足，原照日期仅能确定在刊载日期之前。",
+  "sources": [
+    [
+      "Chikondi Manyungwa，Gender in Aquaculture and Fisheries，卡丘卢熏鱼照片",
+      "https://genderaquafish.org/stories/social-relations-and-womens-roles-in-malawi-fish-value-chains.htm"
+    ],
+    [
+      "WorldFish 学术档案，奇尔瓦湖与马拉维湖两处渔业地点的研究",
+      "https://digitalarchive.worldfishcenter.org/items/e136cb0c-7a0f-429c-8e62-2ffbeb93d79b"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维中部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。照片与图示均见蓝白几何纹、波浪领缘与袖缘，以及前腰的红色围布结和垂布；改为独立站姿，下摆及鞋按条注明确补足。",
+    "promptSummary": "蓝白开孔格纹上衣、波浪宽领近肘袖与腰前红围布打结为可辨特征，鞋和下摆为示意。"
+  }
+}

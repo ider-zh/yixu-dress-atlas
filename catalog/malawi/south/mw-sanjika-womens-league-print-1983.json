@@ -1,0 +1,51 @@
+{
+  "id": "mw-sanjika-womens-league-print-1983",
+  "title": "桑吉卡宫妇女联盟活动的圆章印花与头巾",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "希雷高地、布兰太尔与松巴",
+  "malawiPeriod": "共和国与一党执政时期",
+  "date": 1983,
+  "yearRange": [
+    1983,
+    1983
+  ],
+  "when": "1983 年（照片题名）",
+  "indexPlace": "马拉维 · 布兰太尔桑吉卡宫（Sanjika Palace）",
+  "place": "布兰太尔桑吉卡宫（Sanjika Palace）",
+  "group": [
+    "女性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "国家档案照片",
+    "印花裙",
+    "头巾",
+    "团体着装",
+    "圆章"
+  ],
+  "evidence": true,
+  "evidenceType": "国家档案照片",
+  "material": "源图可辨相近的印花织物、短袖边和胸前圆章式图样。原色与纤维未记。",
+  "short": "合影前排中部略偏右的与会者穿短袖圆领衣，胸前大幅浅色圆章与深衣身反差明显，袖缘有图案，腰下是印花布，头部缠包头巾。",
+  "background": "马拉维国家档案馆将这张合影题记为 1983 年妇女联盟及地方官员在桑吉卡宫参加的活动。多人所穿服饰具有近似的胸前印花部位，但印花与包头方式有差异。",
+  "caveat": "选择照片前排中部略偏右的组合为参照。示意以抽象圆章处理原图不可读的细节，不添加可辨政治文字。裙面圆纹的尺度与重复方式、头巾细纹、鞋款及身体被遮挡处以中性方式补全。",
+  "sources": [
+    [
+      "马拉维国家档案馆，1983 年桑吉卡宫妇女联盟合影",
+      "https://commons.wikimedia.org/wiki/File:League_of_Malawi_Women_and_Districtl_Officials_being_entertained_by_Cecilia_Kadzamila_at_Sanjika_Palace,_1983.jpg"
+    ]
+  ],
+  "reference": "images/mw-sanjika-womens-league-print-1983-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。逐幅核对前排略右成员头巾、短袖纹边、胸前圆章和印花围层。具体围布和头巾纹样为展陈补足。",
+    "promptSummary": "保持胸前大圆章、短袖、印花围裙和头巾的组合，用独立站姿和同一灰阶系统补足。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "马拉维国家档案馆，经 Wikimedia Commons 发布，CC BY-SA 4.0。参考照片全幅，转换为 WebP。"
+}
