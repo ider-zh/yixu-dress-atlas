@@ -1,0 +1,48 @@
+{
+  "id": "sz-mahlalini-red-zip-jacket-2024",
+  "title": "马赫拉利尼青少年的红色绒面夹衣与橙上衣",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "希塞卢韦尼南部",
+  "eswatiniPeriod": "2005 年宪制以来",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年 3 月 27 日刊（活动照片拍摄日未载）",
+  "indexPlace": "斯威士兰 · 希塞卢韦尼地区马赫拉利尼（Mahlalini）",
+  "place": "希塞卢韦尼地区马赫拉利尼（Mahlalini）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方活动纪实照片",
+    "青少年日常",
+    "夹衣",
+    "圆领内搭",
+    "叠穿"
+  ],
+  "evidence": true,
+  "evidenceType": "地方活动纪实照片",
+  "material": "彩照呈现亮红开襟外搭和橙色圆领内搭，胸前有细暗蓝色点缀，织物纤维未详。",
+  "short": "被蓝色活动牌框住的青年人物穿亮红色开襟衣，领口打开，露出颜色偏橙的圆领上衣。",
+  "background": "联合国儿童基金会当地办事处的报道用此图记录一位在希塞卢韦尼长大的青少年参加马赫拉利尼青年社区活动时的便装。",
+  "caveat": "活动框遮住腰以下，灰裤和鞋用于全身展示。年龄按报道阶段理解，原照身份和姿势未重作。",
+  "sources": [
+    [
+      "UNICEF Eswatini，2024 年 3 月马赫拉利尼青年社区活动报道和刊图",
+      "https://www.unicef.org/eswatini/stories/community-health-dialogues-provides-safe-space-young-people"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。红色拉链外衣、深蓝领内和橙色上衣对应活动框中人物；腿部未见，用中性色补足。",
+    "promptSummary": "以全新人物展示红开襟夹衣与橙圆领上衣，配素面下装并移除牌框和标志。"
+  }
+}

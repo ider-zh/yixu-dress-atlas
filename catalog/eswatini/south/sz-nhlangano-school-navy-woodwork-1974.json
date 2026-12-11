@@ -1,0 +1,48 @@
+{
+  "id": "sz-nhlangano-school-navy-woodwork-1974",
+  "title": "恩赫兰加诺木工课的双白线深蓝校服套衫",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "希塞卢韦尼南部",
+  "eswatiniPeriod": "1973 年后政制变迁",
+  "date": 1974,
+  "yearRange": [
+    1974,
+    1974
+  ],
+  "when": "1974 年 7 月 17 日（原照著录）",
+  "indexPlace": "斯威士兰 · 南部希塞卢韦尼区，恩赫兰加诺，伊夫林·巴林中学",
+  "place": "南部希塞卢韦尼区，恩赫兰加诺，伊夫林·巴林中学",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地点与年份的纪实摄影",
+    "校服",
+    "V 领",
+    "日常",
+    "木工课"
+  ],
+  "evidence": true,
+  "evidenceType": "有地点与年份的纪实摄影",
+  "material": "照片可辨深海蓝针织物。V 领口及袖口并行两道浅线，与翻出的白衬衫领对照。",
+  "short": "学校工作间照片中的学生穿深蓝色长袖套衫，领尖内有白翻领，袖口可见两道相隔不宽的白线。",
+  "background": "摄影师在伊夫林·巴林中学执教期间记录校内生活。原图注指向在校内工作间操作木件的学生。",
+  "caveat": "原照近景只见上身、袖口和手部，裤子与鞋用中性校服样式补全。条目所述服装只对应照片中的一名学生。",
+  "sources": [
+    [
+      "Ludo Kuipers，OzOutback 纪实摄影、图注与摄影日期",
+      "https://ozoutback.au/Swaziland/ebhs/slides/1974071703.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "埃斯瓦蒂尼早期图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。工作间照片显出的深蓝V领套衫、白内领及两道袖口细白线均可在复原中辨认；长裤、鞋作补足。",
+    "promptSummary": "用独立正面全身照复原深蓝长袖套衫、V 领及袖口双线和白翻领。"
+  }
+}

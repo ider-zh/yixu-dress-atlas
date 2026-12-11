@@ -1,0 +1,52 @@
+{
+  "id": "sz-ngwane-pretoria-suit-spats-1899",
+  "title": "恩格瓦内五世一行的礼帽、深色套装与浅色鞋套",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "地点未详或跨境记录",
+  "eswatiniPeriod": "德兰士瓦保护与管治交接",
+  "date": 1899,
+  "yearRange": [
+    1899,
+    1899
+  ],
+  "when": "1899 年初（照片图注）",
+  "indexPlace": "斯威士兰 · 今南非比勒陀利亚（Pretoria），斯威士王廷出访有关的跨境档案",
+  "place": "今南非比勒陀利亚（Pretoria），斯威士王廷出访有关的跨境档案",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史合照",
+    "帽饰",
+    "外交礼服",
+    "马甲",
+    "鞋套"
+  ],
+  "evidence": true,
+  "evidenceType": "历史合照",
+  "material": "黑白照片可辨礼帽、翻领、马甲、领结和浅色脚部包覆；鞋套质地、各件确切颜色未载。",
+  "short": "合照上幅前排坐者戴硬挺圆冠礼帽，穿深色翻领上衣、马甲与长裤，白领配深色领结，脚踝被醒目的浅色鞋套状衣物包覆。",
+  "background": "比勒陀利亚大学保存的刊本以图注记录恩格瓦内五世（Ngwane V，又称 Bhunu）及其兄弟与同行者于 1899 年初在比勒陀利亚合影。选用上幅照片前排坐者的服装。",
+  "caveat": "此档案记录在境外的外交场合，只据照片重现衣物轮廓与明暗，立姿、鞋套材质及紧固方法属示意。",
+  "sources": [
+    [
+      "比勒陀利亚大学机构仓储，刊本图版上幅与图注",
+      "https://repository.up.ac.za/bitstreams/c2549719-9832-45b7-b1ee-8243dccf4fb2/download#page=13"
+    ],
+    [
+      "埃斯瓦蒂尼政府，布努王时期及政务史",
+      "https://www.gov.sz/index.php?id=346&option=com_content"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "斯威士兰近现代组图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。帽的低圆冠与宽浅帽檐、白领深领结、深色三件套与浅鞋套均与前排坐者相符；重新选用站姿及不同人物。",
+    "promptSummary": "以新站姿人物完整呈现圆冠礼帽、深色三件式、窄领结和突出的浅色鞋套。"
+  }
+}

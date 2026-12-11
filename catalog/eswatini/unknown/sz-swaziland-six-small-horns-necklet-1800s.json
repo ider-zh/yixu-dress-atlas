@@ -1,0 +1,43 @@
+{
+  "id": "sz-swaziland-six-small-horns-necklet-1800s",
+  "title": "十九世纪末的小兽角与木粒项饰",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "地点未详或跨境记录",
+  "eswatiniPeriod": "德兰士瓦保护与管治交接",
+  "date": 1895,
+  "when": "十九世纪末（馆藏图版著录），确切年未载",
+  "indexPlace": "斯威士兰 · 原馆藏条目标注斯威士兰，未细记采集地",
+  "place": "原馆藏条目标注斯威士兰，未细记采集地",
+  "group": [
+    "年轻人（年龄段未详）"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆实物",
+    "颈饰",
+    "小兽角",
+    "木粒",
+    "馆藏"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆实物",
+  "material": "由六枚小型动物角与间隔木粒串联；各枚角的动物种属未作鉴定。",
+  "short": "单环以不规则小木块连缀六枚细小角尖，中央一枚较粗弯长的角旁有一枚窄直小角，两侧与后部间隔另见角件。",
+  "background": "南非博物馆馆刊图 32 著录实物编号 SAM-6722。文章联系 Myburgh 1949 年研究，指出当地年轻人曾佩戴小型猎兽角项饰。",
+  "caveat": "馆刊只标十九世纪末，为检索采用推定索引年。颈饰后侧因佩戴位置不可见，模特、内搭和下装均用于展示。",
+  "sources": [
+    [
+      "南非博物馆《Annals of the South African Museum》第 70 卷，SAM-6722 图 32 及照片说明",
+      "https://upload.wikimedia.org/wikipedia/commons/1/13/Annals_of_the_South_African_Museum_%3D_Annale_van_die_Suid-Afrikaanse_Museum_%28IA_annalsofsoutha7021976sout%29.pdf#page=44"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。馆刊图中的不规则串粒和间隔的尖细角件在示意中可辨，背面数量与穿法保持说明限度。",
+    "promptSummary": "一条木块间隔的小角项饰绕于颈部，突出前面的大小两枚弯直不同的角，衣履中性补全。"
+  }
+}

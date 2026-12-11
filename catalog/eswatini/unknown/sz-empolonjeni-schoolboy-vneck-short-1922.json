@@ -1,0 +1,48 @@
+{
+  "id": "sz-empolonjeni-schoolboy-vneck-short-1922",
+  "title": "恩波隆杰尼圣马可学校男童的深套衫与浅领",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "地点未详或跨境记录",
+  "eswatiniPeriod": "英国保护时期",
+  "date": 1922,
+  "when": "1922 年出版，原片日期未注明",
+  "indexPlace": "斯威士兰 · 恩波隆杰尼（Empolonjeni），圣马可学校；具体今址未确认",
+  "place": "恩波隆杰尼（Empolonjeni），圣马可学校；具体今址未确认",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史学校合照",
+    "童装",
+    "学校",
+    "叠穿",
+    "套头衫"
+  ],
+  "evidence": true,
+  "evidenceType": "历史学校合照",
+  "material": "黑白图版可辨深色套头长袖衣、浅色内领和深色及膝下装；针法、颜色与纤维不详。",
+  "short": "合影前左男童身前有大块深色素面，套衫之上露出浅衣领和一侧较宽的领片，下身同为深色。",
+  "background": "《Dawn in Swaziland》刊有恩波隆杰尼圣马可学校学生合影。选取前排左侧男童可见的深色套衫、浅衣领及及膝裤的搭配。历史研究另以 1927 年档案印证当地校名。",
+  "caveat": "原照片为坐姿，膝下衣物和鞋细节不全，站姿与鞋用于示意。本条保留原图注明的校名和旧地名。",
+  "sources": [
+    [
+      "C. C. Watts，《Dawn in Swaziland》，图版第 112 个 PDF 页",
+      "https://upload.wikimedia.org/wikipedia/commons/2/27/Dawn_in_Swaziland_%28IA_dawninswaziland00watt%29.pdf#page=112"
+    ],
+    [
+      "金山大学库，殖民时期教育史章节及 1927 年圣马可学校档案引文",
+      "https://wiredspace.wits.ac.za/bitstreams/af711b4f-f49b-4d6b-b95a-9e66dcc74376/download#page=21"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "斯威士兰史料图像交叉复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照合照前排左侧男童，深套衫、浅色露领与及膝短下装对应。原照不足以判定套衫领缘开口深度，裤口和鞋为中性补足。",
+    "promptSummary": "呈现前排左侧学生可辨的深色套头衫、浅色衣领及及膝下装，另设全身站姿。"
+  }
+}

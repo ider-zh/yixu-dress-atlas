@@ -1,0 +1,52 @@
+{
+  "id": "sz-nhlangano-patterned-shoulder-cloth-1947",
+  "title": "恩赫兰加诺合照中的宽横纹边与点纹裹布",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "希塞卢韦尼南部",
+  "eswatiniPeriod": "英国保护时期",
+  "date": 1947,
+  "yearRange": [
+    1947,
+    1947
+  ],
+  "when": "1947 年 3 月 25 日（相册著录）",
+  "indexPlace": "斯威士兰 · 恩赫兰加诺（Nhlangano，相册记作 Goedgegun），希塞卢韦尼",
+  "place": "恩赫兰加诺（Nhlangano，相册记作 Goedgegun），希塞卢韦尼",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史合照",
+    "裹布",
+    "织物",
+    "珠饰",
+    "佩饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史合照",
+  "material": "银盐照片可辨条边、小型点纹及随体包裹方式。原织物纤维和颜色未记。",
+  "short": "左数第二名女子把深色织物裹在胸前。上缘是宽浅条带，中间穿过较窄而深的连续纹饰带，下方深底上均匀散布小纹样；颈部另有细串饰。",
+  "background": "英国王室收藏信托保存四名斯威士女性的合影。相册日期与地点明确，组照可观察各人在同一次公共事件中的不同纹样与披裹方式。",
+  "caveat": "只使用原照左数第二名女子的衣服和首饰。相片未拍全裙；图中长度、具体纹样和颜色均以明暗和比例近似补足。",
+  "sources": [
+    [
+      "英国王室收藏信托，RCIN 2704896，四名斯威士女性的合照",
+      "https://www.rct.uk/collection/2704896/portrait-of-four-swazi-women"
+    ],
+    [
+      "恩赫兰加诺市政委员会，1947 年会面与市名解释",
+      "https://ntc.co.sz/overview/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "斯威士兰近现代组图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。左数第二名人物上段宽浅横带与中窄几何纹、下段小散点和颈饰均得到保留；裙长和纹样细部为示意。",
+    "promptSummary": "另用新面孔，展示胸前宽横带、连续窄纹、深色点纹裹布、高髻与细颈饰；下摆作展示补足。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "sz-swaziland-conference-fringed-shoulder-1890",
+  "title": "1890 年会晤版画中的头环与腰缘垂条",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "地点未详或跨境记录",
+  "eswatiniPeriod": "恩格瓦内与斯威士王国形成",
+  "date": 1890,
+  "when": "1890 年 2 月 15 日刊载；画面所据的会晤日期未确认",
+  "indexPlace": "斯威士兰 · 斯威士兰王廷会晤场地；史料未确认具体今址",
+  "place": "斯威士兰王廷会晤场地；史料未确认具体今址",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史报刊版画",
+    "头环",
+    "腰饰",
+    "垂条",
+    "会晤服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史报刊版画",
+  "material": "版画可辨浅细头环与腰缘下的短垂条。纤维或皮质、原有颜色和系法均未详。",
+  "short": "取版面前景稍偏左的背向坐者。腰缘紧接一列深浅短垂条，头缘可见低矮的窄环。肩背的暗部未能确认为衣物。",
+  "background": "《伦敦新闻画报》刊出斯威士摄政者与英国及德兰士瓦代表会晤的插画。前景数位参与者面向会晤，只有背后和肩部可辨，本例聚焦其中一位的头环和腰缘。",
+  "caveat": "版画经画者整理。坐者身份不详，素色上衣、下装、鞋及站姿均为展示补足。条目按刊载年份入时间线。",
+  "sources": [
+    [
+      "《伦敦新闻画报》，1890 年 2 月 15 日会晤版画，Bridgeman 1626770",
+      "https://www.bridgemanimages.com/en-US/wollen/the-swazi-queen-in-conference-with-the-british-and-transvaal-commissioners-engraving/engraving/asset/1626770"
+    ],
+    [
+      "Photo12／Heritage Images，所据会晤版画的缩图",
+      "https://www.photo12.com/fr/image/hrm25a56_446"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "斯威士兰史料图像交叉复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。独立放大版画前景稍偏左背向坐者与新版站姿，浅色头环和腰缘下整列短垂条位置对应。上下素衣、鞋、着色、垂条纤维和环的材质均属展示推定。",
+    "promptSummary": "以新人物背侧站姿展示薄窄头环和腰缘短垂条，另以素色衣物补足上下装。"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "sz-nsangweni-womens-yellow-working-wrap-1972",
+  "title": "恩桑韦尼妇女的斜纹胸布与赭黄腰裹",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "霍霍北部山地",
+  "eswatiniPeriod": "独立初期宪政",
+  "date": 1972,
+  "yearRange": [
+    1972,
+    1972
+  ],
+  "when": "1972 年 10 月 29 日（原照著录）",
+  "indexPlace": "斯威士兰 · 北部霍霍区，恩桑韦尼（Nsangweni）",
+  "place": "北部霍霍区，恩桑韦尼（Nsangweni）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地点与年份的纪实摄影",
+    "腰围裹",
+    "叠穿",
+    "高盘发",
+    "日常"
+  ],
+  "evidence": true,
+  "evidenceType": "有地点与年份的纪实摄影",
+  "material": "彩照可见胸前棕红、金黄、黑纹布及赭黄腰布，腰上还压一层蓝灰布。材质与具体缝制未记。",
+  "short": "站在家前的妇女把一幅暖色纹布从胸襟向颈部汇拢，腰部先有蓝灰束层，再以赭黄布在身前收结；腕间有浅色细饰。",
+  "background": "照片原图注记此人为在恩桑韦尼家前的一名斯威士妇女。摄影师同日近摄可相互核对，补足圆隆的 sicolo 高盘发及细浅饰边。",
+  "caveat": "原照片未见裙下全长和足部。发式只依据原图轮廓，未以发式推定照片主体婚姻状态。",
+  "sources": [
+    [
+      "Ludo Kuipers，OzOutback 纪实摄影、图注与摄影日期",
+      "https://ozoutback.au/Swaziland/people/slides/1972102913.html"
+    ],
+    [
+      "Ludo Kuipers，同日近摄，可见高盘发与浅色窄发饰",
+      "https://ozoutback.au/Swaziland/portraits/slides/1972102914.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "埃斯瓦蒂尼早期图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照见暖色胸襟向颈端收拢、蓝灰腰层、赭黄布及前结，并保留浅色窄腕饰；裙长与鞋示意。",
+    "promptSummary": "按证据还原高盘发、暖色斜向胸布、蓝灰窄束层与赭黄前结围布。"
+  }
+}

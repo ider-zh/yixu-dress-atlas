@@ -4403,3 +4403,39 @@ test("Lesotho indexes reviewed records across regions, stages and documented age
   assert.equal(new Set(items.map(item => item.lesothoPeriod)).size, 7);
   assert(items.every(item => item.lesothoPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Eswatini shows the eight-stage timeline without clothing records", () => {
+  const atlas = load("?view=time&country=斯威士兰",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "斯威士兰"))');
+  assert.equal(atlas.node("#heading").textContent, "斯威士兰服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#eswatini-region-filter").hidden, true);
+});
+
+test("Eswatini restores the Siphiso record and geographic and timeline filters", () => {
+  const query = new URLSearchParams({ view: "time", country: "斯威士兰",
+    eswatiniRegion: "卢邦博东部低地与山地", period: "早期聚落与史前社会" });
+  const atlas = load("?" + query + "#sz-siphiso-eggshell-beads");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#eswatini-region").value, "卢邦博东部低地与山地");
+  assert.equal(atlas.node("#period-jump").value, "早期聚落与史前社会");
+  atlas.evaluate('setCountry("莱索托")');
+  assert.equal(atlas.node("#eswatini-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("eswatiniRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+});
+
+test("Eswatini indexes independently reviewed clothes across regions and life stages", () => {
+  const atlas = load("?view=time&country=斯威士兰");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("sz-"));
+  for (const region of ["霍霍北部山地", "姆巴巴内、洛班巴与曼齐尼", "希塞卢韦尼南部", "卢邦博东部低地与山地"]) {
+    assert(items.some(item => item.eswatiniRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(items.map(item => item.eswatiniPeriod)).size, 8);
+  assert(items.every(item => item.eswatiniPeriod && item.imageReview?.status === "verified"));
+});
