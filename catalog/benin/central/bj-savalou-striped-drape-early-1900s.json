@@ -1,0 +1,55 @@
+{
+  "id": "bj-savalou-striped-drape-early-1900s",
+  "title": "萨瓦卢旧照中的宽条纹披衣",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "中部丘陵",
+  "beninPeriod": "法属达荷美殖民时期",
+  "date": 1908,
+  "yearRange": [
+    1908,
+    1908
+  ],
+  "when": "1908 年 5 月（学术图录情境考证）",
+  "indexPlace": "贝宁 · 萨瓦卢地区（Savalou，今丘陵省），可能摄于阿瓜贡或附近村落",
+  "place": "萨瓦卢地区（Savalou，今丘陵省），可能摄于阿瓜贡或附近村落",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史明信片",
+    "宽条纹",
+    "披衣",
+    "群像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "深浅条纹纺织品；纤维与原色未详。",
+  "short": "合影后排左中、身着浅衣的站立男子肩部以下可见宽幅浅底条纹布，条纹随胸前折叠布幅下垂。",
+  "background": "弗朗索瓦-埃德蒙·福尔捷摄影明信片第 1499 号记录萨瓦卢一带群像。Moreau 与 Parés 将同一张照片列为图 81，与 1908 年 5 月福尔捷在阿瓜贡附近的行程联系起来。服饰示范采用后排左中站立者。",
+  "caveat": "原片未记拍摄村名及个人身份。下摆、内衬及鞋属于示范补足；图像仅用浅深色表示原照的条纹对比。",
+  "sources": [
+    [
+      "Moreau 与 Parés，《达荷美图像》萨瓦卢章节图 81 及同图明信片",
+      "https://edmondfortier.org.br/fr/images-du-dahomey/"
+    ],
+    [
+      "法国汇流博物馆福尔捷档案，第 1499 号萨瓦卢群像明信片",
+      "https://portail.museedesconfluences.fr/notice135195587939558249?lang=fr"
+    ],
+    [
+      "福尔捷明信片扫描与估年",
+      "https://commons.wikimedia.org/wiki/File:Chef_et_groupe_d%27indig%C3%A8nes_de_la_r%C3%A9gion_de_Savallou_(Dahomey).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。后排浅衣人物的宽纵条和胸部压叠在示范可见。服装色泽、背面及下摆由展示补齐。",
+    "promptSummary": "用另选成年男模特和站姿示意大幅深浅条纹披衣的宽肩与垂折，足部配搭用素色。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bj-whydah-court-woman-cap-c1725",
+  "title": "维达王廷女子的高顶帽与斜裹衣",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "维达与西部沿海",
+  "beninPeriod": "早期聚落与区域王国",
+  "date": 1725,
+  "when": "约 1720 年代（图版所描绘时期）",
+  "indexPlace": "贝宁 · 沿海维达（Ouidah／Whydah）",
+  "place": "沿海维达（Ouidah／Whydah）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画",
+    "高帽",
+    "珠饰",
+    "围布",
+    "宫廷"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "同页另绘草编帽。人物上的尖顶帽可见横向纹带，佩饰和围布具体材料及原色未详。",
+  "short": "版画右侧女子戴圆顶长帽，横纹间布满小圆点，颈、腰及腕处可见珠饰。浅布从肩旁垂下，并在深色腰围之外形成斜向布褶。",
+  "background": "拉巴整理的德马尔谢游记刊出一对维达服饰图，右侧题签标为国王的妻子衣饰。高帽与珠饰是这幅图中不同于左侧贵族的明显细节。",
+  "caveat": "配图以单色示意叠穿，素上衣、鞋及非可见处的布幅为展示补足。版画未知实际颜色和穿着者姓名。",
+  "sources": [
+    [
+      "维达服饰图版，德马尔谢游记，1731 年印本卷二",
+      "https://www.slaveryimages.org/database/image-result.php?objectid=601"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "贝宁沿海图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。长圆顶帽上的横环与圆点、颈圈及腰腕珠饰、斜跨腰际的浅围层及深下围与原版对应；肩垂布简化且未复刻原版姿势，现代底衣与鞋依条目为补足。",
+    "promptSummary": "依据版画右像，示范带点纹横带的高帽、珠饰、垂肩布与浅深叠围。"
+  }
+}

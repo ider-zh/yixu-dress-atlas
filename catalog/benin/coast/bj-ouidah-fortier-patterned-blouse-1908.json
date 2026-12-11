@@ -1,0 +1,52 @@
+{
+  "id": "bj-ouidah-fortier-patterned-blouse-1908",
+  "title": "维达仪式现场的密纹短上衣与格线围裳",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "维达与西部沿海",
+  "beninPeriod": "法属达荷美殖民时期",
+  "date": 1908,
+  "yearRange": [
+    1908,
+    1908
+  ],
+  "when": "1908 年，Fortier 考察期",
+  "indexPlace": "贝宁 · 贝宁西部沿海，维达（Ouidah）",
+  "place": "贝宁西部沿海，维达（Ouidah）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史明信片",
+    "涡旋纹",
+    "短袖上衣",
+    "格线围裳",
+    "仪式现场"
+  ],
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "黑白图像显示高对比的浅深密纹和格线围布，不能确定原色、纤维或印染法。",
+  "short": "照片最右前景背向镜头的成年女性，上身穿浅底深涡卷纹短袖衣；腰下的深浅格线围裳带一片垂下的布端。",
+  "background": "埃德蒙·福尔捷第 1526 号明信片记录了维达的一次仪式。Moreau 与 Parés 在图 45 图注中辨认两位穿花纹上衣的前景女性为协调舞蹈者；本条依据画面右端的一位。",
+  "caveat": "原照主要记录后视，前领、围裳的固定方式、颜色和鞋均未能确认。配图用新模特和灰阶示意，强调上衣图案与围裳的分层。",
+  "sources": [
+    [
+      "Moreau 与 Parés，《达荷美图像》图 45 及维达仪式释文",
+      "https://edmondfortier.org.br/fr/images-du-dahomey/"
+    ],
+    [
+      "Edmond Fortier，第 1526 号历史明信片原图",
+      "https://edmondfortier.org.br/wp-content/uploads/2021/03/045.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "贝宁北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照右侧背向人物的宽短袖浅衣、上衣密涡纹与腰下粗细相间的格线和右侧垂布可对应；另造模特、背景及鞋，衣料原色和前领未复原。",
+    "promptSummary": "用独立成年模特示范图中右侧组织者的浅底高密涡旋短袖及深浅格线围裳，布端垂向一侧。"
+  }
+}

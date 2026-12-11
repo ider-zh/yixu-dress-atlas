@@ -1,0 +1,49 @@
+{
+  "id": "bj-abomey-agoli-agbo-stripe-wrap-1899",
+  "title": "阿戈利·阿格博档案图像中的条纹围衣",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "阿波美与祖省",
+  "beninPeriod": "法属达荷美殖民时期",
+  "date": 1899,
+  "when": "约 19 世纪末至 1900 年前后，刊本估年",
+  "indexPlace": "贝宁 · 阿波美王廷，合照摄影点未详",
+  "place": "阿波美王廷，合照摄影点未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案印刷照片",
+    "围衣",
+    "斜褶",
+    "窄条纹",
+    "帽带",
+    "王廷肖像"
+  ],
+  "evidence": true,
+  "evidenceType": "档案印刷照片",
+  "material": "图版显示深色地布、平行浅纹及浅色帽带；纤维与原色未详。",
+  "short": "合照中央坐着的阿戈利·阿格博，腰髋和膝前包裹有窄浅条的深色织物，照片可见斜向折线和多层垂褶；浅色帽边有系带。",
+  "background": "《达荷美纪要》收录这张题为阿波美国王阿戈利·阿格博的王廷合照。坐姿的衣褶仍显示大幅条纹织物的连续布面。",
+  "caveat": "档案仅能确认坐姿的披围和折线。配图改用新模特、站姿及素面底衣补足后背和下半身，帽的材质及裤鞋是示意。",
+  "sources": [
+    [
+      "纽约公共图书馆，《达荷美纪要》阿戈利·阿格博合照",
+      "https://old-digitalcollections.nypl.org/items/510d47de-07d8-a3d9-e040-e00a18064a99"
+    ],
+    [
+      "图版扫描件与出处",
+      "https://commons.wikimedia.org/wiki/File:Ago-li-agbo_roi_d%27Abomey.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "贝宁北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照中央坐者深布上的多道浅窄斜纹、折裹方向和帽边垂系带可核对；站姿、后片与衣下脚部作保守补足。",
+    "promptSummary": "保留席面上的细条大幅围布、深浅折线与帽边长垂系带，重构另一成年男子的站姿。"
+  }
+}

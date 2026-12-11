@@ -1,0 +1,47 @@
+{
+  "id": "bj-natitingou-headwrap-armbands-1936",
+  "title": "纳蒂廷古照片中的束头与叠戴臂环",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "西北部阿塔科拉与东加",
+  "beninPeriod": "法属达荷美殖民时期",
+  "date": 1936,
+  "yearRange": [
+    1936,
+    1936
+  ],
+  "when": "1936 年（展览图录系年）",
+  "indexPlace": "贝宁 · 纳蒂廷古（Natitingou，今阿塔科拉省）",
+  "place": "纳蒂廷古（Natitingou，今阿塔科拉省）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "头饰",
+    "臂环",
+    "叠戴"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "头部可见纹理带；上、下臂环呈浅灰反光，具体材质和原色未详。",
+  "short": "画面中部侧身男子在头顶后侧围束深灰宽带，带上见上翘短束；左上臂和近肘处可见各自并排的窄环。",
+  "background": "皮埃尔·韦尔热 1936 年在纳蒂廷古拍摄这张合照；展览图录第 9 页以馆号 P 6390/5 刊载。条目取画面正中侧身者的佩饰。",
+  "caveat": "照片为黑白，具体色彩、头带尾端结构、臂环材料及所处场合未详。素色衣裤为佩饰展示衬底。",
+  "sources": [
+    [
+      "皮埃尔·韦尔热摄影展图录，第 9 页，P 6390/5",
+      "https://se088f01dd0db977c.jimcontent.com/download/version/1484937670/module/10870970560/name/pierre-verger-2015-sp1.pdf#page=9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。侧照中央人物的后侧深色束带、顶端短束及双层细臂环可核对；肩部其他物件不入配图，居中展示佩饰。",
+    "promptSummary": "依据照片中央侧身者的带状头饰与左臂两处并排佩环，使用新的成年真人模特与素底衣。"
+  }
+}

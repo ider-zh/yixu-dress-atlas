@@ -1,0 +1,53 @@
+{
+  "id": "bj-cotonou-striped-tunic-trousers-1978",
+  "title": "1978 年药学研讨会现场的纵条长衫与长裤",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "贝宁境内地点未详",
+  "beninPeriod": "贝宁人民共和国时期",
+  "date": 1978,
+  "yearRange": [
+    1978,
+    1978
+  ],
+  "when": "1978 年 9 月（场内会标）",
+  "indexPlace": "贝宁 · 贝宁人民共和国，INFOSEC 会场",
+  "place": "贝宁人民共和国，INFOSEC 会场",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "会场衣着",
+    "长衣",
+    "长裤",
+    "纵条纹",
+    "套装"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "深浅间隔清楚的条纹织物，纤维和原色未详。",
+  "short": "会场留影的男子上身着深底浅纵条宽身长袖衣，下身穿条纹方向相似的宽松长裤，配深色鞋。",
+  "background": "非洲遗产学院将这张图收录为 1978 年传统衣着肖像。画面横幅标出非洲药典与传统医学研讨会及月份。同名会议由共和国 1984 年会议论文回顾，首届于 1978 年 9 月 4 日开幕。",
+  "caveat": "以图版灰阶示意条纹。纤维、真实色彩、衣襟结构与精确拍摄日未记，不能据此推定参会者的身份。",
+  "sources": [
+    [
+      "非洲遗产学院，FCD_A_78_098，原图及会议横幅",
+      "https://photoafricaine.epa-prema.net/photo/749"
+    ],
+    [
+      "贝宁国立理工学院 1984 年会议论文，回顾 1978 年会议",
+      "https://studylibfr.com/doc/3701071/voir-l-article--format-pdf-"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照会场人物的上衣和裤子均有深浅粗竖条，宽松袖身和深鞋可辨。新光线、模特和姿势，纤维不作推断。",
+    "promptSummary": "另造模特示范深浅条纹贯穿的宽身长衫、长袖、宽裤和深色鞋。"
+  }
+}

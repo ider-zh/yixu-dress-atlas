@@ -4218,3 +4218,40 @@ test("Rwanda indexes reviewed evidence across regions, stages and documented age
   assert.equal(new Set(items.map(item => item.rwandaPeriod)).size, 7);
   assert(items.every(item => item.rwandaPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Benin shows all seven stages without clothing records", () => {
+  const atlas = load("?view=time&country=贝宁",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "贝宁"))');
+  assert.equal(atlas.node("#heading").textContent, "贝宁服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 7);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#benin-region-filter").hidden, true);
+});
+
+test("Benin restores the archaeological record, region and stage from a link", () => {
+  const query = new URLSearchParams({ view: "time", country: "贝宁",
+    beninRegion: "东北部博尔古、阿利博里与登迪", period: "早期聚落与区域王国" });
+  const atlas = load("?" + query + "#bj-birnin-lafiya-neck-waist-beads-300s-500s");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#benin-region").value, "东北部博尔古、阿利博里与登迪");
+  assert.equal(atlas.node("#period-jump").value, "早期聚落与区域王国");
+  atlas.evaluate('setCountry("卢旺达")');
+  assert.equal(atlas.node("#benin-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("beninRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+});
+
+test("Benin indexes vetted evidence from regions, stages and documented ages", () => {
+  const atlas = load("?view=time&country=贝宁");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("bj-"));
+  for (const region of ["维达与西部沿海", "科托努、波多诺伏与诺库埃湖", "阿波美与祖省",
+    "中部丘陵", "西北部阿塔科拉与东加", "东北部博尔古、阿利博里与登迪"]) {
+    assert(items.some(item => item.beninRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(items.map(item => item.beninPeriod)).size, 7);
+  assert(items.every(item => item.beninPeriod && item.imageReview?.status === "verified"));
+});

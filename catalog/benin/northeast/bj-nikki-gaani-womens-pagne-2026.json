@@ -1,0 +1,52 @@
+{
+  "id": "bj-nikki-gaani-womens-pagne-2026",
+  "title": "尼基加尼节的蓝灰印花围裙与同料头巾",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "东北部博尔古、阿利博里与登迪",
+  "beninPeriod": "贝宁共和国时期",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 8 月 27 日",
+  "indexPlace": "贝宁 · 尼基（Nikki，博尔古省）",
+  "place": "尼基（Nikki，博尔古省）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "现场照片",
+    "加尼节",
+    "印花围裙",
+    "头巾",
+    "项饰"
+  ],
+  "evidence": true,
+  "evidenceType": "现场照片",
+  "material": "蓝灰底红金纹的印花布、圆珠与圈形镶边；具体纤维未详。",
+  "short": "前排正中戴蓝灰头巾的女子以同纹样布配头巾、短上衣和下围布。领缘及袖口可见浅线镶边的椭圆孔饰，胸前叠佩红橙与金黄色珠串。",
+  "background": "加尼节是尼基的文化庆典。此图提供妇女参与活动当日的穿用照片；当地报道另记妇女参与迎宾与献礼。条目仅据坐排正中蓝灰衣者的可见衣饰。",
+  "caveat": "原照人物为坐姿，下围完整长度、后部系结及鞋未详。配图仅复原可辨纹理和可见叠穿，衣服遮覆下面的结构由全身展示补足。",
+  "sources": [
+    [
+      "Geraud93，尼基加尼节现场照片与拍摄日期",
+      "https://commons.wikimedia.org/wiki/File:Femmes_en_tenues_traditionnelles_%C3%A0_la_Gaani_2026.jpg"
+    ],
+    [
+      "《La Nation》关于 2026 年尼基加尼节及参与者的报道",
+      "https://lanation.bj/actualites/gaani-2026-les-femmes-actrices-de-la-sauvegarde-du-patrimoine-baatonu-et-boo"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。前排正中同纹头巾、上衣和下围以及其孔状镶边和叠珠均可辨。鞋和下摆不由原照片复原。",
+    "promptSummary": "新模特展示同料蓝灰头巾、上衣与围裙，保留红金纹、领袖圆镶边和层叠珠串。"
+  }
+}
