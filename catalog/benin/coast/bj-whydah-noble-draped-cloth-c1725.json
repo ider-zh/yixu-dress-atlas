@@ -1,0 +1,43 @@
+{
+  "id": "bj-whydah-noble-draped-cloth-c1725",
+  "title": "维达贵族版画中的宽沿帽与叠裹长布",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "维达与西部沿海",
+  "beninPeriod": "早期聚落与区域王国",
+  "date": 1725,
+  "when": "约 1720 年代（图版所描绘时期）",
+  "indexPlace": "贝宁 · 沿海维达（Ouidah／Whydah）",
+  "place": "沿海维达（Ouidah／Whydah）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画",
+    "宽沿头饰",
+    "围布",
+    "贵族衣饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "版画显示有纹理的帽、珠形佩饰和长布。原始色相与织物纤维未详。",
+  "short": "同版左侧贵族戴宽而低的圆帽，帽缘可见凸片。腰部浅布打褶，下垂覆盖较深的长围布。",
+  "background": "18 世纪初维达服饰图刊于拉巴整理的德马尔谢游记。1731 年阿姆斯特丹印本并列贵族与王廷女性，分别标明身份。",
+  "caveat": "雕版的深浅仅供辨认叠穿。素色上衣、鞋与看不到的布端是现代示范补足。帽缘凸起的材质未详。",
+  "sources": [
+    [
+      "维达服饰图版，德马尔谢游记，1731 年印本卷二",
+      "https://www.slaveryimages.org/database/image-result.php?objectid=601"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "贝宁沿海图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。帽冠低宽、帽缘立起的圆凸饰、腰前浅色聚褶和暗色长围布，与雕版的人物结构相符；新增暗色短袖和轻便鞋，另选面貌和站势。",
+    "promptSummary": "依据版画左像，展示低圆宽沿帽、腰部浅深布叠覆与短链腕饰。"
+  }
+}

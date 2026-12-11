@@ -1592,6 +1592,8 @@ const chronologySources = {
   ],
   "贝宁": [
     ["联合国教科文组织 · 阿波美王宫", "https://whc.unesco.org/en/list/323/"],
+    ["贝宁政府秘书处 · 共和国宪法历史序言", "https://sgg.gouv.bj/upload/files/documentheque/0750869001535025835.pdf#page=3"],
+    ["罗宾·劳 · 1727 年维达的历史档案研究", "https://www.cambridge.org/core/journals/history-in-africa/article/abs/neglected-account-of-the-dahomian-conquest-of-whydah-1727-the-relation-de-la-guerre-de-juda-of-the-sieur-ringard-of-nantes/A82737B3EE6117547D91D386C2C66BD6"],
     ["贝宁旅游官网 · 贝宁历史与文化", "https://bonnearrivee.bj/en/activites/sur-les-traces-de-lhistoire"],
     ["美国国务院历史办公室 · 对贝宁的承认与外交关系", "https://history.state.gov/countries/benin"],
   ],

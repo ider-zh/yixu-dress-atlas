@@ -1,0 +1,52 @@
+{
+  "id": "bj-birnin-lafiya-neck-waist-beads-300s-500s",
+  "title": "比尔宁拉菲亚出土的颈部与腰部珠饰",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "东北部博尔古、阿利博里与登迪",
+  "beninPeriod": "早期聚落与区域王国",
+  "date": 450,
+  "yearRange": [
+    300,
+    599
+  ],
+  "when": "公元 4–6 世纪（墓葬校准年代）",
+  "indexPlace": "贝宁 · 贝宁东北部登迪地区，比尔宁拉菲亚（Birnin Lafiya）遗址",
+  "place": "贝宁东北部登迪地区，比尔宁拉菲亚（Birnin Lafiya）遗址",
+  "group": [
+    "穿戴者未详"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古实物",
+    "贝珠",
+    "石珠",
+    "颈饰",
+    "腰饰",
+    "登迪"
+  ],
+  "evidence": true,
+  "evidenceType": "考古实物",
+  "material": "浅赭色至米色的贝壳盘珠与深红棕色石珠。已分析的部分石珠含铝土矿。",
+  "short": "第 11 探方同一墓葬中，颈侧出土多枚浅色贝珠和棕色石珠，腰侧亦出土一组数量较少的珠子。",
+  "background": "莫菲特与阿乌尔的研究按出土位置并列三组珠子（SF 2013-27、-28、-29），讨论材料、加工和穿用组合。论文直接将墓葬情境测年为公元 4–6 世纪。",
+  "caveat": "原始系绳与完整衣着未存。配图以现代素衣示意两组珠子相对于颈、腰的位置。串珠数量、排列及固定方式属演示。",
+  "sources": [
+    [
+      "东英吉利大学论文存档，图 6 及墓葬情境",
+      "https://ueaeprints.uea.ac.uk/id/eprint/97607/7/Moffett_Haour_2024_Beads.pdf#page=17"
+    ],
+    [
+      "Moffett 与 Haour，《Making beads and bead making》",
+      "https://doi.org/10.1080/0067270X.2024.2419778"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "贝宁沿海图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照原图可辨贝珠的浅色扁环与石珠的棕色圆粒，示范在简洁现代素衣上用细绳区分颈、腰两处。没有恢复出土时所见之外的衣着；珠数、系绳和串列需按条目视为示意。",
+    "promptSummary": "以图 6 的穿孔贝盘珠和深棕石珠为参照，在现代素衣上分别示意颈、腰处的珠组。"
+  }
+}

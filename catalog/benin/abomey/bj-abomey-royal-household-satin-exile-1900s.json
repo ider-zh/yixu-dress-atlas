@@ -1,0 +1,48 @@
+{
+  "id": "bj-abomey-royal-household-satin-exile-1900s",
+  "title": "流放时期阿波美王室女眷的浅披巾与深围裙",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "阿波美与祖省",
+  "beninPeriod": "法属达荷美殖民时期",
+  "date": 1900,
+  "when": "1894–1906 年间，马提尼克流放期",
+  "indexPlace": "贝宁 · 阿波美王室关联，照片摄于马提尼克",
+  "place": "阿波美王室关联，照片摄于马提尼克",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史明信片",
+    "披巾",
+    "围裙",
+    "王室女眷",
+    "流放"
+  ],
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "浅色披布与有反光褶面的深裙布；丝纤维和染料无法由黑白照片确定。",
+  "short": "贝汉津右侧坐着的女眷在肩胸间搭浅色披布，布面略显花纹和层褶；其深色长围裙在腿前形成宽幅褶面。",
+  "background": "马提尼克福尔德法兰斯发行的家族明信片保留了被流放的贝汉津及其身边成员的穿着。研究者借此图展示阿波美王室家属在离开达荷美后的生活记录。",
+  "caveat": "时间范围取流放阶段，原照的确切拍摄年未明。拍摄地在加勒比海，衣料来源及是否延续阿波美旧穿法均未确认。素鞋与完整裙摆是展示补足。",
+  "sources": [
+    [
+      "Moreau 与 Parés，《达荷美图像》图 2，王室历史明信片",
+      "https://edmondfortier.org.br/fr/images-du-dahomey/"
+    ],
+    [
+      "阿波美艺术展档案说明，同一贝汉津家族影像",
+      "https://africultures.com/dialogue-autour-des-artistes-dabomey-9026/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "贝宁北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。取合照中央首领右侧女眷，浅色肩胸披帛、深色下裹及略有反光的密褶均有对应；模特、站姿及鞋为展示所需，面料真实成分无法凭图判断。",
+    "promptSummary": "以贝汉津旁右侧坐者为服饰参照，展示浅色聚褶斜披与深色宽幅长围裙，不复用人物或姿势。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "bj-dossa-family-printed-cloth-1958",
+  "title": "多萨家庭合影中的同纹样长衫与围裙",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "贝宁境内地点未详",
+  "beninPeriod": "海外领地与自治进程",
+  "date": 1958,
+  "yearRange": [
+    1958,
+    1958
+  ],
+  "when": "1958 年（档案题名）",
+  "indexPlace": "贝宁 · 贝宁，科斯梅·多萨摄影档案，具体拍摄点未载",
+  "place": "贝宁，科斯梅·多萨摄影档案，具体拍摄点未载",
+  "group": [
+    "男性",
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "家庭照",
+    "印花布",
+    "套装",
+    "围裙"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "带深色宽幅叶状纹样的浅底织物；黑白档案未记录纤维与原色。",
+  "short": "画面中央男子的宽身长衫和长裤采同一深浅叶纹，紧邻右侧妇女的短袖上衣和足踝长围裹也使用相同图案。",
+  "background": "非洲遗产学院把这一组照片登记为穿同一 pagne 布料的家庭肖像。原系列显示了同类印花布在不同罩衫、长裤和围裙上的应用。",
+  "caveat": "档案题名标明年份与家庭合影，地点及确切亲属关系未载。入图以可见轮廓示意，后幅开合、真实颜色和纤维无法由黑白照片确认。",
+  "sources": [
+    [
+      "非洲遗产学院，Cosme Dossa 家庭肖像，FCD_A_58_529",
+      "https://photoafricaine.epa-prema.net/photo/1682"
+    ],
+    [
+      "同一档案系列另一张肖像，FCD_A_58_528",
+      "https://photoafricaine.epa-prema.net/photo/1681"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。合影中央两人同一深叶纹清楚，男子宽长衫和同纹长裤、女性短袖和同纹长围层均对应。新模特与原照姿势、模特人脸有别。",
+    "promptSummary": "两个不同模特示范同样大叶形印花在男性短袖长衫套裤与女性短袖外衫长围裳上的搭配。"
+  }
+}

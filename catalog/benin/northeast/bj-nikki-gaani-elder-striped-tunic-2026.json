@@ -1,0 +1,48 @@
+{
+  "id": "bj-nikki-gaani-elder-striped-tunic-2026",
+  "title": "尼基加尼节年长者的条纹宽袍与圆帽",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "东北部博尔古、阿利博里与登迪",
+  "beninPeriod": "贝宁共和国时期",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 8 月 27 日",
+  "indexPlace": "贝宁 · 尼基（Nikki，博尔古省）",
+  "place": "尼基（Nikki，博尔古省）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "现场照片",
+    "加尼节",
+    "宽袍",
+    "条纹",
+    "筒帽"
+  ],
+  "evidence": true,
+  "evidenceType": "现场照片",
+  "material": "深蓝与灰绿相间的条纹衣料，织纹圆帽有金黄色方饰；具体纤维未详。",
+  "short": "照片最左侧一位年长男子穿宽袖长袍，深蓝与浅灰绿排列为纵条纹；胸前条纹局部转作斜向，帽身可见浅纵纹及小型金黄色方饰。",
+  "background": "摄影者 Azogbonon 在尼基加尼节现场拍下同排多位穿不同条纹衣的参与者。此条只记录画面左缘、戴直筒圆帽的人物所穿衣物。",
+  "caveat": "档案未注明确切年龄或身份，坐姿遮挡后片及袍内细节。复原图的后片、内搭及长裤的实际条纹连续性为展示推定。",
+  "sources": [
+    [
+      "Azogbonon，尼基加尼节现场照片与拍摄坐标",
+      "https://commons.wikimedia.org/wiki/File:F%C3%AAte_de_la_Gaani_2026.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照最左坐者的深浅纵条宽袍、胸前斜转条纹以及圆帽上的细条和亮色方饰均在站立示范中可辨；完整裤腿和袍长属于展示补足。",
+    "promptSummary": "另造年长模特示意左缘可见的海军蓝与灰绿条纹宽袍、胸口斜拼和金黄纹圆帽。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "bj-ganvie-childrens-striped-shirts-1962",
+  "title": "甘维耶男童的两种条纹短袖衣",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "科托努、波多诺伏与诺库埃湖",
+  "beninPeriod": "独立与达荷美共和国",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年 2 月 16–17 日",
+  "indexPlace": "贝宁 · 诺库埃湖畔甘维耶（Ganvié）",
+  "place": "诺库埃湖畔甘维耶（Ganvié）",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "儿童便装",
+    "条纹衣",
+    "翻领衬衫",
+    "湖区"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "两组浅深条纹织物，左侧衣襟上可见菱纹窄带；纤维未详。",
+  "short": "原照下部左侧男孩身穿宽松浅底深条纹短袖衣，前襟配窄菱纹带。前景右侧男孩身穿浅色细条纹翻领衬衫。",
+  "background": "莱顿非洲研究中心保留摄影者在甘维耶拍摄的彩色档案。档案题名指出画面为四名男孩。本条对照画面左侧和前景右侧两种短袖衣的裁片轮廓和条纹。",
+  "caveat": "档案只完整拍入两件上装的部分轮廓。短裤、鞋、下摆和前襟闭合为展示补足，冷暖色调依扫描图示意。",
+  "sources": [
+    [
+      "莱顿非洲研究中心，van Dis 5 - 046，甘维耶四男童",
+      "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_NSAG_-_van_Dis_5_-_046_-_Quatre_jeunes_gar%C3%A7ons,_v%C3%AAtus_de_v%C3%AAtements_occidentaux_et_indig%C3%A8nes_-_Ganvie,_B%C3%A9nin,_%C3%A0_l%27%C3%A9poque_Dahomey_-_16-17_f%C3%A9vrier_1962.tif"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。左侧儿童的中线纹带、宽竖条和前景右侧的细条翻领可见。双人新构图，裤鞋及衣长为展示补足。",
+    "promptSummary": "两个独立模特分别展示深纵条加菱纹窄襟的罩衣与浅蓝细条纹翻领短袖衬衫。"
+  }
+}

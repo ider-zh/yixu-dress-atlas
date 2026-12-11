@@ -1,0 +1,47 @@
+{
+  "id": "bj-savalou-striped-drape-early-1900s",
+  "title": "萨瓦卢旧照中的宽条纹披衣",
+  "country": "贝宁",
+  "region": "非洲",
+  "beninRegion": "中部丘陵",
+  "beninPeriod": "法属达荷美殖民时期",
+  "date": 1910,
+  "when": "20 世纪初（明信片估年）",
+  "indexPlace": "贝宁 · 萨瓦卢（Savalou，今丘陵省）一带",
+  "place": "萨瓦卢（Savalou，今丘陵省）一带",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史明信片",
+    "宽条纹",
+    "披衣",
+    "群像"
+  ],
+  "evidence": true,
+  "evidenceType": "历史明信片",
+  "material": "深浅条纹纺织品；纤维与原色未详。",
+  "short": "合影后排左中、身着浅衣的站立男子肩部以下可见宽幅浅底条纹布，条纹随胸前折叠布幅下垂。",
+  "background": "弗朗索瓦-埃德蒙·福尔捷摄影明信片第 1499 号记录萨瓦卢一带群像。法国汇流博物馆所藏版本题名与照片一致。条目采用后排左中站立者，档案未提供其个体身份。",
+  "caveat": "原片未标确切年份和材质。下摆、内衬及鞋属于示范补足；图像仅用浅深色表示原照的条纹对比。",
+  "sources": [
+    [
+      "法国汇流博物馆福尔捷档案，第 1499 号萨瓦卢群像明信片",
+      "https://portail.museedesconfluences.fr/notice135195587939558249?lang=fr"
+    ],
+    [
+      "福尔捷明信片扫描与估年",
+      "https://commons.wikimedia.org/wiki/File:Chef_et_groupe_d%27indig%C3%A8nes_de_la_r%C3%A9gion_de_Savallou_(Dahomey).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。后排浅衣人物的宽纵条和胸部压叠在示范可见。服装色泽、背面及下摆由展示补齐。",
+    "promptSummary": "用另选成年男模特和站姿示意大幅深浅条纹披衣的宽肩与垂折，足部配搭用素色。"
+  }
+}
