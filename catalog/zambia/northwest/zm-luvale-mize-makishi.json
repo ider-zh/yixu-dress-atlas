@@ -1,0 +1,52 @@
+{
+  "id": "zm-luvale-mize-makishi",
+  "title": "卢瓦莱米泽节马基希舞者的圆盘面饰与纤维服",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "西北部与卡邦波河流域",
+  "zambiaPeriod": "第三共和国时期",
+  "date": 2024,
+  "when": "2024年刊载，原图拍摄日未记",
+  "indexPlace": "赞比亚 · 西北省赞比西镇及米泽一带",
+  "place": "西北省赞比西镇及米泽一带",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "节庆服",
+    "马基希",
+    "卢瓦莱",
+    "面饰",
+    "纤维服"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "原照可见彩绘面饰、粗长纤维、带纹编结织物和皮革质感外层，单件材料未取样。",
+  "short": "米泽节的马基希巡游照片中，中央一位舞者戴几何纹圆盘和覆盖面部的红黑面饰，披长纤维，袖和腿露出带纹编结底衣。",
+  "background": "赞比亚旅游部介绍，卢瓦莱社区每年在米泽一带举办 Likumbi Lya Mize，马基希舞者是公开节庆的一部分。其穿着可以由面饰、纤维衣和带纹连身底衣叠成。不同角色有不同面饰。",
+  "caveat": "年份为资料发表时间。示意按中央圆盘角色组合绘制几何纹，省略原照手持物，袜鞋接合细节仅作展示。这一身不能据以辨定所有角色。",
+  "sources": [
+    [
+      "Austerio Alonso · 米泽节巡游原照",
+      "https://kumakonda.com/wp-content/uploads/2024/04/Likumbi-Mya-Mize-Ceremony-11.jpg"
+    ],
+    [
+      "Austerio Alonso · 米泽节专题",
+      "https://kumakonda.com/likumbi-lya-mize-zambia/"
+    ],
+    [
+      "赞比亚旅游部 · Likumbi Lya Mize",
+      "https://www.mot.gov.zm/wp-content/uploads/2025/08/Likumbi-Lya-Mize.pdf#page=1"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立审查员（北部资料组）",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。与原照中央人物对照，圆盘红白折线、红黑覆面、胸前粗纤维与条纹袖腿可辨；站姿、手脚覆盖和鞋为展示补足。",
+    "promptSummary": "重组圆盘上的红白几何线，保留红黑覆面、胸前粗纤维、带纹衣袖和覆腿编结，单人另设站姿。"
+  }
+}

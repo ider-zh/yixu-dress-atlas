@@ -1,0 +1,47 @@
+{
+  "id": "zm-copperbelt-miners-wives",
+  "title": "铜带矿工家属穿用的工装与矿用安全帽",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "铜带与卡富埃上游",
+  "zambiaPeriod": "第二共和国时期",
+  "date": 1981,
+  "yearRange": [
+    1981,
+    1981
+  ],
+  "when": "1981 年 7 月（报纸刊载）",
+  "indexPlace": "赞比亚 · 铜带矿区",
+  "place": "铜带矿区",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "报刊档案照片",
+    "工装",
+    "安全帽",
+    "公众行动"
+  ],
+  "evidence": true,
+  "evidenceType": "报刊档案照片",
+  "material": "黑白照片所见为硬壳帽和工装，帽材、织物成分与实际颜色未详。",
+  "short": "铜带矿区妇女借穿家中矿工的工装与安全帽参加食品短缺抗议。报刊照片中的衣着并不统一，有人戴安全帽配工装，也有人穿印花裙。",
+  "background": "《赞比亚时报》于 1981 年 7 月 7 日刊载这张照片。迈尔斯·拉默将照片收在《为城市而活》图 5.1，并在前页说明抗议者穿用丈夫工装及安全帽的背景。",
+  "caveat": "档案未标出各件工装的纤维与原色。示范选取可见的浅色硬壳帽和深色工装组合；原照下装裁法不清，示范补作连体工装及闭口鞋。",
+  "sources": [
+    [
+      "迈尔斯·拉默《为城市而活》图 5.1，原刊《赞比亚时报》",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/29E9C8673D3BC6498AEFA2F297EF0AE5/9781108833158AR.pdf/Living_for_the_City.pdf?event-type=FTLA#page=200"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚西部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。图中确有浅色硬壳帽配深工装的组合；示意上衣与宽工作裤符合可辨轮廓，原照下装结构不清，连体剪裁与鞋系展示补足。",
+    "promptSummary": "示范简式浅色安全帽、宽松深色有袖工装与素色闭口鞋。"
+  }
+}

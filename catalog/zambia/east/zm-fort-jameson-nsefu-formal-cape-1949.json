@@ -1,0 +1,54 @@
+{
+  "id": "zm-fort-jameson-nsefu-formal-cape-1949",
+  "title": "奇帕塔会见照中昆达首领的披衣与章饰",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "东部卢安瓜河谷与高地",
+  "zambiaPeriod": "北罗得西亚殖民时期",
+  "date": 1949,
+  "yearRange": [
+    1949,
+    1949
+  ],
+  "when": "1949 年，照片次年刊载",
+  "indexPlace": "赞比亚 · 詹姆森堡（Fort Jameson），今东部省奇帕塔",
+  "place": "詹姆森堡（Fort Jameson），今东部省奇帕塔",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "殖民时期档案照片",
+    "礼服",
+    "披衣",
+    "软帽",
+    "胸前章饰"
+  ],
+  "evidence": true,
+  "evidenceType": "殖民时期档案照片",
+  "material": "单色照片可读织物的明暗与帽缘纹理，胸前圆形章饰有反光，纤维及原色未标。",
+  "short": "右侧的昆达首领恩塞富戴无檐贴头软帽，帽缘显细纹。深色宽披衣覆肩，颈侧露出浅色领片，胸前垂着数道带绳与圆章。",
+  "background": "北罗得西亚新闻部门的照片载于《北罗得西亚 1949 年度报告》，记录英国殖民地大臣克里奇·琼斯在詹姆森堡与昆达首领见面。当地今为奇帕塔。照片提供昆达首领一次正式会见时着装的实例。",
+  "caveat": "档案未为衣物逐件命名，也未载人物年龄。长者为展示模特的分组。原照裁到髋部附近，披衣下摆、裤子与鞋均属图示推演。",
+  "sources": [
+    [
+      "《北罗得西亚 1949 年度报告》，第 40–41 页间照片",
+      "https://archive.org/details/b31409829/page/n47/mode/2up"
+    ],
+    [
+      "维基共享资源，北罗得西亚新闻部门原照的转录与年代",
+      "https://commons.wikimedia.org/wiki/File:A._Creech_Jones_and_Chief_Nsefu_at_Fort_Jameson.jpg"
+    ]
+  ],
+  "reference": "images/zm-fort-jameson-nsefu-formal-cape-1949-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚图录独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照右侧形象可见贴头帽、浅领、深色覆肩层和胸前圆章。按原始档案核读，站姿和下装补足已注明。",
+    "promptSummary": "独立长者模特呈现贴头无檐帽、浅领片、深披衣与垂挂章饰。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "北罗得西亚新闻部门摄，《北罗得西亚 1949 年度报告》第 40–41 页间。英国政府公有领域照片，原图转为 WebP。"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "zm-gwembe-tonga-shell-brass-coils-1945",
+  "title": "圭姆贝河谷通加女性的贝饰与黄铜螺旋圈",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "南部通加高地与赞比西河谷",
+  "zambiaPeriod": "北罗得西亚殖民时期",
+  "date": 1945,
+  "yearRange": [
+    1945,
+    1945
+  ],
+  "when": "1945 年（作品标注年代）",
+  "indexPlace": "赞比亚 · 南部圭姆贝（Gwembe）河谷",
+  "place": "南部圭姆贝（Gwembe）河谷",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有年代馆藏绘画",
+    "通加",
+    "贝饰",
+    "腕饰",
+    "踝饰"
+  ],
+  "evidence": true,
+  "evidenceType": "有年代馆藏绘画",
+  "material": "馆方说明标明胸前贝饰和腕踝黄铜螺旋饰。",
+  "short": "芭芭拉·泰瑞尔的《母与子》描绘通加成年女子。南非宪法法院艺术收藏目录指出，她胸前佩戴贝饰 impande，腕部、踝部穿戴螺旋黄铜圈。",
+  "background": "作品及图注把服饰放在圭姆贝河谷的家务生活中。赞比亚女性历史博物馆另以通加颈饰讨论女性的地位及其纹样在编织中的延续。",
+  "caveat": "以画中胸前贝饰和腕踝黄铜圈为示意对象。站姿、罩衣、裙装和贝饰的固定方式属展陈补足，未复原画中的全部饰品。",
+  "sources": [
+    [
+      "南非宪法法院艺术收藏，Barbara Tyrrell《Mother and child – Tonga》，0261，第18–19页",
+      "https://ccac.concourttrust.org.za/uploads/files/Tribal-Peoples-of-South-Africa-by-Barbara-Tyrrell_CCAC_20210621_compressed.pdf#page=18"
+    ],
+    [
+      "赞比亚女性历史博物馆，FRAME 通加女性颈饰条目",
+      "https://www.whmzambia.org/frame-reframing-our-history-of-women-with-50-artefacts"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚中部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。胸前单颗浅色贝饰、前臂与脚踝数道紧叠黄铜圈在绘画原图和示意图中均可辨。独立全身姿势、素衣及未重建的佩饰已在条目说明。",
+    "promptSummary": "以胸前浅色贝饰和紧叠的腕踝黄铜圈为重点，站姿和覆盖服装为展陈补足。"
+  }
+}

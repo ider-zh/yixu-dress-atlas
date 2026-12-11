@@ -1,0 +1,47 @@
+{
+  "id": "zm-chalimbana-schoolgirl-1980s",
+  "title": "查林巴纳上学儿童的深色开襟衣与碎花裙",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "卢萨卡与中部高原",
+  "zambiaPeriod": "第二共和国时期",
+  "date": 1988,
+  "when": "20 世纪 80 年代，照片于 1988 年收入论文",
+  "indexPlace": "赞比亚 · 查林巴纳（Chalimbana）附近，卢萨卡近郊",
+  "place": "查林巴纳（Chalimbana）附近，卢萨卡近郊",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野照片",
+    "上学日常",
+    "开襟衣",
+    "碎花裙"
+  ],
+  "evidence": true,
+  "evidenceType": "田野照片",
+  "material": "黑白原照可辨深色长袖上衣与浅底浓花裙，纤维及原色未标。",
+  "short": "照片前排靠右的孩子穿深色长袖开襟上衣，正面可见一列浅色扣子，配约及膝的碎花裙，光脚站立。",
+  "background": "马波帕·姆通加（Mapopa Mtonga）的博士论文图版 39 记录了一群在查林巴纳附近上学的孩子。论文注明主要田野调查在 1981–1983 年，图中孩子的服装式样各异。",
+  "caveat": "图版未标拍摄年、年龄及校名。宽泛区间涵盖主要田野期到论文提交年。新图选择一套可见的服装呈现日常上学穿着。",
+  "sources": [
+    [
+      "Mapopa Mtonga，《Children’s Games and Plays in Zambia》，1988 年，图版 39",
+      "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/342616464/Children_s_games_and_plays_in_Zambia.pdf#page=491"
+    ],
+    [
+      "同论文摘要，主要田野调查的时间",
+      "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/342616464/Children_s_games_and_plays_in_Zambia.pdf#page=5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚图录独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照前排靠右人物的长袖深色开襟衣、竖扣、浅底花裙和赤足可逐一核对。花纹细节作示意。",
+    "promptSummary": "以新儿童模特展示深色长袖开襟上衣、浅底碎花及膝裙及赤足。"
+  }
+}

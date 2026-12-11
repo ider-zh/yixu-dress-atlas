@@ -1,0 +1,56 @@
+{
+  "id": "zm-bangweulu-batwa-lechwe-cloak-1911",
+  "title": "班韦乌卢湿地巴特瓦驴羚皮披衣",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "北部高地、卢阿普拉与大湖区",
+  "zambiaPeriod": "英属南非公司行政时期",
+  "date": 1911,
+  "yearRange": [
+    1911,
+    1912
+  ],
+  "when": "1911–1912 年（田野采集期）",
+  "indexPlace": "赞比亚 · 赞比亚北部班韦乌卢（Bangweulu）湿地",
+  "place": "赞比亚北部班韦乌卢（Bangweulu）湿地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆藏品与档案照片",
+    "皮衣",
+    "披衣",
+    "育儿",
+    "护身"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆藏品与档案照片",
+  "material": "驴羚（lechwe）皮，保留短毛和几何刻画。",
+  "short": "瑞典馆藏编号 1912.6.143 的披衣保留浅褐毛面、自然皮边及由三角和细密交叉线组成的深色矩形纹区。",
+  "background": "赞比亚女性历史博物馆将这组披衣追溯到 1911–1912 年的征集。档案照片记录了湿地中披着皮衣的女性，亦可见皮衣裹护背负的孩子。",
+  "caveat": "以指定藏品几何纹区及档案可见的背部披着关系作示意；每一道纹样、其含义、实际系结及下层衣物均未作完整复原。",
+  "sources": [
+    [
+      "赞比亚女性历史博物馆，FRAME 第 12 号展品，馆藏 1912.6.143",
+      "https://www.whmzambia.org/frame-reframing-our-history-of-women-with-50-artefacts"
+    ],
+    [
+      "Victoria Phiri Chitungu，Open Restitution Africa 班韦乌卢巴特瓦皮披衣研究",
+      "https://dataplatform.openrestitution.africa/case-study/22/"
+    ],
+    [
+      "BBC，馆方提供的档案披着照片",
+      "https://www.bbc.com/news/articles/c5ye50xgw8vo"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚中部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅褐短毛、天然锯齿皮边和深棕矩形区内三角与交叉线均保留，背部纵向披着便于看清。示例无须补婴儿。",
+    "promptSummary": "以馆藏棕褐短毛、自然外缘和中央几何刻纹为主体，背向侧转以示肩背披衣。用中性下层衣补足。"
+  }
+}

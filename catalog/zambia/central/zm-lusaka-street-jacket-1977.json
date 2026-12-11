@@ -1,0 +1,48 @@
+{
+  "id": "zm-lusaka-street-jacket-1977",
+  "title": "卢萨卡市中心的浅夹克、深短裤与蓝短袜",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "卢萨卡与中部高原",
+  "zambiaPeriod": "第二共和国时期",
+  "date": 1977,
+  "yearRange": [
+    1977,
+    1977
+  ],
+  "when": "1977 年",
+  "indexPlace": "赞比亚 · 卢萨卡市中心",
+  "place": "卢萨卡市中心",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野照片",
+    "城市日常",
+    "短夹克",
+    "短裤",
+    "蓝袜"
+  ],
+  "evidence": true,
+  "evidenceType": "田野照片",
+  "material": "彩色照片中外套呈浅黄褐色，短裤与鞋呈深色，脚踝处有明显蓝色，原纤维未标。",
+  "short": "街角站立的人穿齐胯的浅色长袖短夹克，配深色短裤、蓝短袜和深色低鞋。夹克后背上缘有一道横向拼缝。",
+  "background": "温·范宾斯贝亨（Wim van Binsbergen）有关恩科亚社会的著作在第 7 章收入一幅 1977 年的卢萨卡市中心彩照。画面可以从背面读出当时成年男性的轻便城市着装。",
+  "caveat": "档案未给人物姓名、年龄、职业，也未确认街角人物的族群。照片从背后取景，复原的门襟与鞋面结构为推定。",
+  "sources": [
+    [
+      "Wim van Binsbergen，Durkheim 研究，第 7 章图 7.8（印刷页 240）",
+      "https://www.quest-journal.net/shikanda/topicalities/naar%20website%208-2018/for%20web/Part_III.pdf#page=70"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚图录独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原图和穿着示意均可见背面浅翻领长袖短夹克、深色短裤与蓝袜。示意色彩、人物与站姿独立。",
+    "promptSummary": "用新成年模特呈现浅黄褐短夹克背部拼接、深色短裤和蓝短袜。"
+  }
+}

@@ -4292,3 +4292,40 @@ test("Uganda indexes reviewed records across regions, stages and documented ages
   assert.equal(new Set(items.map(item => item.ugandaPeriod)).size, 7);
   assert(items.every(item => item.ugandaPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Zambia shows seven stages independently of available clothing records", () => {
+  const atlas = load("?view=time&country=赞比亚",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "赞比亚"))');
+  assert.equal(atlas.node("#heading").textContent, "赞比亚服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 7);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#zambia-region-filter").hidden, true);
+});
+
+test("Zambia restores a Pemba record, region and stage from a link", () => {
+  const query = new URLSearchParams({ view: "time", country: "赞比亚",
+    zambiaRegion: "南部通加高地与赞比西河谷", period: "第三共和国时期" });
+  const atlas = load("?" + query + "#zm-pemba-green-school-dress-2023");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#zambia-region").value, "南部通加高地与赞比西河谷");
+  assert.equal(atlas.node("#period-jump").value, "第三共和国时期");
+  atlas.evaluate('setCountry("乌干达")');
+  assert.equal(atlas.node("#zambia-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("zambiaRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+});
+
+test("Zambia indexes reviewed records across regions, stages and documented ages", () => {
+  const atlas = load("?view=time&country=赞比亚");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("zm-"));
+  for (const region of ["西部赞比西河上游与巴罗策兰", "西北部与卡邦波河流域", "北部高地、卢阿普拉与大湖区",
+    "铜带与卡富埃上游", "卢萨卡与中部高原", "东部卢安瓜河谷与高地", "南部通加高地与赞比西河谷"]) {
+    assert(items.some(item => item.zambiaRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(items.map(item => item.zambiaPeriod)).size, 7);
+  assert(items.every(item => item.zambiaPeriod && item.imageReview?.status === "verified"));
+});

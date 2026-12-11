@@ -1,0 +1,44 @@
+{
+  "id": "zm-lusaka-chitenge-babywearing-2013",
+  "title": "卢萨卡日常用印花奇滕盖布背抱幼儿",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "卢萨卡与中部高原",
+  "zambiaPeriod": "第三共和国时期",
+  "date": 2011,
+  "when": "照片元数据为 2011 年 4 月，2013 年 6 月首次上传",
+  "indexPlace": "赞比亚 · 卢萨卡商场",
+  "place": "卢萨卡商场",
+  "group": [
+    "女性",
+    "成人",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "日常育儿",
+    "奇滕盖布",
+    "印花长裙"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "彩照可见蓝绿印花围布、浅色针织背心与暖色叶纹长裙，纤维未标。",
+  "short": "成年女子把大幅蓝绿色奇滕盖布（chitenge）裹在身上，以背面横向布幅托住幼儿。女子穿浅背心、浅地暖色印花多层长裙，幼儿着浅棕下装和粉色鞋。",
+  "background": "摄影者 Sdesalas 上传的照片注明地点为卢萨卡。该影像记录了奇滕盖印花布在城市日常育儿中的一种用途。",
+  "caveat": "照片元数据日期依赖设备时钟，页面记载的首次上传时间为 2013 年。原照从背后拍摄，示例的正面系法及成人鞋款属补全。",
+  "sources": [
+    [
+      "维基共享资源，Sdesalas 摄，《Chitenge-baby-sling》",
+      "https://commons.wikimedia.org/wiki/File:Chitenge-baby-sling.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚图录独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。蓝绿大幅布从成人侧面包往背部、托住幼儿，配浅背心和暖色长裙；正面系结是展陈、模特姿态不同。",
+    "promptSummary": "用新成人和幼儿模特呈现朴素浅背心、长裙和支撑幼儿的蓝绿织物后背抱法。"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "zm-ingombe-green-glass-bead-1296-1401",
+  "title": "因贡贝·伊莱德第 10 号墓蓝绿色玻璃珠",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "南部通加高地与赞比西河谷",
+  "zambiaPeriod": "早期社会与区域王国",
+  "date": 1348,
+  "yearRange": [
+    1296,
+    1401
+  ],
+  "when": "公元 1296–1401 年（同墓铜镯纤维芯的校正年代）",
+  "indexPlace": "赞比亚 · 赞比西河以北，因贡贝·伊莱德（Ingombe Ilede）遗址中央墓地",
+  "place": "赞比西河以北，因贡贝·伊莱德（Ingombe Ilede）遗址中央墓地",
+  "group": [
+    "佩戴者身份未详"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古出土饰件",
+    "玻璃珠",
+    "随葬饰物",
+    "跨区域贸易"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "玻璃，珠体有轴向穿孔。",
+  "short": "Marilee Wood 的出土珠饰照片上排从两面展示第 10 号墓的一颗蓝绿色短圆柱形穿孔玻璃珠。下排标明是第 4 号墓，另属不同标本。",
+  "background": "第 10 号墓仅检出 Zimbabwe 系列玻璃珠。2025 年研究对同墓缠绕铜镯内的植物纤维进行测年，得到公元 1296–1401 年的校正区间。研究据此将第 10 号墓与中央墓地中部分较晚墓葬区分开。",
+  "caveat": "测年对象为同墓铜镯的纤维芯。图中一颗蓝绿色珠依据照片示意，单绳佩于颈部及人体搭配仅用于看清尺寸和穿孔，珠饰原位、历史串法和衣服样式均未确定。",
+  "sources": [
+    [
+      "Wood，中央墓地第 10 与第 4 号墓出土玻璃珠实物照片（上排为第 10 号墓）",
+      "https://commons.wikimedia.org/wiki/File:Ingombe_Ilede_glass_beads.jpg"
+    ],
+    [
+      "Killick 等，《Journal of World Prehistory》，表 2 及第 10 号墓年代讨论",
+      "https://link.springer.com/article/10.1007/s10963-025-09194-4"
+    ],
+    [
+      "Robertshaw 与 Wood，《Antiquity》，因贡贝·伊莱德玻璃珠分析",
+      "https://www.cambridge.org/core/journals/antiquity/article/abs/glass-beads-from-ingombe-ilede/F5FC385F666CE44618D17297856266B4"
+    ]
+  ],
+  "reference": "images/zm-ingombe-green-glass-bead-1296-1401-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚中部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。核对上排第 10 号墓实物并放大新图珠饰。蓝绿色矮圆柱和两端穿绳可辨，单绳及素衣已标作展陈。",
+    "promptSummary": "选取上排蓝绿色矮圆柱穿孔珠，用朴素线绳和无装饰衣物呈现形态。穿法及衣物为展陈示意。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Marilee Wood，CC BY-SA 4.0。上排为第 10 号墓标本的两个方向，下排为第 4 号墓标本。已转为 WebP。"
+}
