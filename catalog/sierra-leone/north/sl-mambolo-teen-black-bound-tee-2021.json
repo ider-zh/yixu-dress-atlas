@@ -1,0 +1,47 @@
+{
+  "id": "sl-mambolo-teen-black-bound-tee-2021",
+  "title": "曼博洛青少年白短袖衫的黑色领边与袖边",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "北部沿海、罗克尔河谷与高地",
+  "sierraLeonePeriod": "2002 年战后以来",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年 4 月刊载",
+  "indexPlace": "塞拉利昂 · 北部坎比亚区，曼博洛村",
+  "place": "北部坎比亚区，曼博洛村",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "短袖",
+    "圆领",
+    "日常"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "可见白色柔软衣面与窄黑边，纤维成分未载。",
+  "short": "右侧年长的姐妹穿白色短袖，圆领与袖口都有窄黑色滚边，衣面无醒目图案。",
+  "background": "联合国儿童基金会塞拉利昂办公室 2021 年刊载曼博洛青少年活动报道。主图与姐妹合照拍到同一件衣服，后者还能核对袖口。",
+  "caveat": "记录青少年人群，拍照时确切年龄未载。照片裁到腰上，下装、鞋与人物姿态为展示设定。",
+  "sources": [
+    [
+      "联合国儿童基金会塞拉利昂办公室，2021 年坎比亚青少年报道与姐妹合照",
+      "https://www.unicef.org/sierraleone/stories/adolescent-safe-spaces-motivating-adolescent-girls-positive-development"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sl_regions",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。与右侧原图对应，白短袖的深色窄圆领和袖缘准确，鞋裤为说明中明确补全，人物全身及头脚完整。",
+    "promptSummary": "依右侧人物的纯白短袖、窄黑圆领和双袖边，重新设计人物面貌、站姿与下装。"
+  }
+}

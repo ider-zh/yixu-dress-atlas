@@ -1,0 +1,45 @@
+{
+  "id": "sl-luawa-chief-geometric-robe-1892",
+  "title": "卢阿瓦酋长照片中的几何纹宽袍与无檐帽",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "东部凯内马、科诺与凯拉洪",
+  "sierraLeonePeriod": "弗里敦建立与殖民地扩展",
+  "date": 1892,
+  "when": "约 1890–1895 年",
+  "indexPlace": "塞拉利昂 · 卢阿瓦（今东部凯拉洪一带）",
+  "place": "卢阿瓦（今东部凯拉洪一带）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "门德",
+    "几何纹饰",
+    "宽袍",
+    "无檐帽",
+    "酋长服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "深浅反差使中轴长饰带、胸前几何纹与宽松侧垂衣布清晰可见。黑白相纸不能区分织纹、刺绣或贴缝的具体工法。",
+  "short": "凯·隆多戴低矮无檐帽，身穿深底宽袍。胸前与衣身中轴可见成组的浅色几何纹。",
+  "background": "摄影师托马斯·约书亚·奥尔德里奇留下这幅卢阿瓦酋长凯·隆多的肖像，后收入 1901 年《舍布罗及其腹地》图 60。卡片与目录记载他的名字亦作 Kai Lundu。",
+  "caveat": "衣纹依据照片可辨的明暗和比例绘制。展示图中的具体针脚、面料与色彩仅为示意。",
+  "sources": [
+    [
+      "布莱顿博物馆，经 Sierra Leone Heritage 展示，BMAG:WA900246",
+      "https://www.sierraleoneheritage.org/item/BMAG:WA900246/photographic-print"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "塞拉利昂地区图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。宽袍前的长中轴和胸前方形几何区均可辨，局部绣纹和色彩为示意，身体完整。",
+    "promptSummary": "复现低矮无檐帽、深底宽袍、身体中轴的分格几何纹和经照片确认的赤足。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sl-kafu-bullom-chief-top-hat-1889",
+  "title": "卡富布洛姆加冕照片中的高顶礼帽与宽袍",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "北部沿海、罗克尔河谷与高地",
+  "sierraLeonePeriod": "弗里敦建立与殖民地扩展",
+  "date": 1889,
+  "when": "约 1888–1889 年",
+  "indexPlace": "塞拉利昂 · 卡富布洛姆酋邦（今洛科港区）",
+  "place": "卡富布洛姆酋邦（今洛科港区）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "布洛姆",
+    "高顶礼帽",
+    "宽袍",
+    "加冕"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "照片显示高冠圆柱形深色礼帽与深色宽外袍，领前露出一小块浅色衣襟。织物、衣长和原色未能厘清。",
+  "short": "加冕合影前排的贝·塞博拉头戴西式高顶礼帽，深色宽袍垂过座位，领前露出与袍面明暗相反的浅色内层。",
+  "background": "此照片收于传教士威廉·维维安 1889 年编成的相册。馆方根据礼帽辨认出卡富布洛姆酋长贝·塞博拉，又名拜·舍布罗。卡富布洛姆位于今洛科港区沿海。",
+  "caveat": "前排坐姿和人群遮住部分衣身。站立示意补足了下装、鞋履与袍身的连续轮廓。",
+  "sources": [
+    [
+      "大英博物馆，经 Sierra Leone Heritage 展示，BM:Af.A69.27",
+      "https://sierraleoneheritage.org/item/BM:Af.A69.27/photographic-print"
+    ],
+    [
+      "塞拉利昂选举委员会，洛科港区及卡富布洛姆地图",
+      "https://ec.gov.sl/wp-content/uploads/2022/09/BD-Constituency-Description-and-Maps.pdf#page=50"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "塞拉利昂地区图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。放大核对前排白衣者右侧的人物：深色圆柱礼帽、深宽外衣与领前浅三角基本对应；下装和鞋已标明为补全。",
+    "promptSummary": "以前排礼帽人物为依据，示范高冠窄檐礼帽、深色宽外袍和领前小块浅色衣襟。"
+  }
+}

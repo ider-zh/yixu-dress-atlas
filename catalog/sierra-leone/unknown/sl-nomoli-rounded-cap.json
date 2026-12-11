@@ -1,0 +1,42 @@
+{
+  "id": "sl-nomoli-rounded-cap",
+  "title": "诺莫利石雕所见圆顶浅帽",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "地点未详或跨境记录",
+  "sierraLeonePeriod": "早期社会与石雕传统",
+  "date": 1450,
+  "when": "制作年代未定，1906 年入藏",
+  "indexPlace": "塞拉利昂 · 馆藏记为塞拉利昂，文化归属记作科诺，并关联门德地区；村址未详",
+  "place": "馆藏记为塞拉利昂，文化归属记作科诺，并关联门德地区；村址未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "古代",
+  "tags": [
+    "馆藏石雕的服饰形象",
+    "帽饰",
+    "诺莫利"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏石雕的服饰形象",
+  "material": "证物为石雕。帽饰纤维、颜色与缝法未见记录。",
+  "short": "有胡须的人物头戴贴头圆顶浅帽，前侧下缘在额头上方形成一道厚边。",
+  "background": "英国博物馆藏品 Af.1906.525.23 由塞拉利昂遗产平台发表多角度图像。馆方将其列入诺莫利石雕，记录塞拉利昂产地、科诺归属和门德地区关联。",
+  "caveat": "同类石雕部分可能来自葡萄牙人到来前的雕刻传统，本件年代未定。时间线首期用于呈现该传统，1450 为检索定位。帽材、色彩、完整衣着和人物均为展示设定。",
+  "sources": [
+    [
+      "塞拉利昂遗产平台与英国博物馆馆藏 Af.1906.525.23",
+      "https://www.sierraleoneheritage.org/item/BM:Af.1906.525.23"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "modern packet reviewer",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。Round shallow profile, thick brow band and close fit read against the sculpture; neutral dress and shoes are appropriately disclosed as display choices.",
+    "promptSummary": "参照正侧面馆藏照片呈现浅圆顶、醒目前缘和贴头帽型，外衣用中性色简化。"
+  }
+}

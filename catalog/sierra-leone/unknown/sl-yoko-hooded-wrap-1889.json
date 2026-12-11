@@ -1,0 +1,44 @@
+{
+  "id": "sl-yoko-hooded-wrap-1889",
+  "title": "约科夫人相册中的覆头披布与层叠裹衣",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "地点未详或跨境记录",
+  "sierraLeonePeriod": "弗里敦建立与殖民地扩展",
+  "date": 1889,
+  "when": "约 1888–1889 年",
+  "indexPlace": "塞拉利昂 · 拍摄地点未载，照片人物为南部莫扬巴的最高酋长",
+  "place": "拍摄地点未载，照片人物为南部莫扬巴的最高酋长",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "门德",
+    "覆头披布",
+    "裹衣",
+    "女性统治者"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "照片中央可见浅色织物越过头部，沿肩垂落并在身前折叠。下身裙布在黑白影像中更深，纤维、原色和实际系法未能确定。",
+  "short": "门德领袖约科夫人坐在画面中央，以宽幅浅布同时覆盖头部与肩部，下身可见颜色较深的裹布。",
+  "background": "收藏记录将照片主人公确定为莫扬巴最高酋长约科夫人。她与边境警察队员合影，照片收于威廉·维维安 1889 年编成的相册。",
+  "caveat": "拍摄地在馆藏中记为不详，莫扬巴是人物的执政地。裙长、站姿与足部补自全身展示需要。",
+  "sources": [
+    [
+      "大英博物馆，经 Sierra Leone Heritage 展示，BM:Af.A69.3",
+      "https://www.sierraleoneheritage.org/item/BM:Af.A69.3/photographic-print"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "塞拉利昂地区图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅披布从头部折到肩前，深调裙布及鞋足清楚，保持历史照坐像与独立站像的区别。",
+    "promptSummary": "以虚构成人展示没有硬挺缝制帽形的浅色宽披布，并呈现肩前折垂和较深的下身裹布。"
+  }
+}

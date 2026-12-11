@@ -4475,3 +4475,41 @@ test("Gambia indexes reviewed records across river regions, periods and document
   assert.equal(new Set(items.map(item => item.gambiaPeriod)).size, 8);
   assert(items.every(item => item.gambiaPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Sierra Leone shows eight historical periods before records exist", () => {
+  const atlas = load("?view=time&country=塞拉利昂",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "塞拉利昂"))');
+  assert.equal(atlas.node("#heading").textContent, "塞拉利昂服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#sierra-leone-region-filter").hidden, true);
+});
+
+test("Sierra Leone deep links restore record, region and historical period", () => {
+  const query = new URLSearchParams({
+    view: "time", country: "塞拉利昂", sierraLeoneRegion: "地点未详或跨境记录", period: "早期社会与石雕传统",
+  });
+  const atlas = load("?" + query + "#sl-nomoli-rounded-cap");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#sierra-leone-region").value, "地点未详或跨境记录");
+  assert.equal(atlas.node("#period-jump").value, "早期社会与石雕传统");
+  atlas.evaluate('setCountry("冈比亚")');
+  assert.equal(atlas.node("#sierra-leone-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("sierraLeoneRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 8);
+});
+
+test("Sierra Leone indexes reviewed clothes across regions, periods and ages", () => {
+  const atlas = load("?view=time&country=塞拉利昂");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("sl-"));
+  const regions = ["西部半岛与弗里敦", "北部沿海、罗克尔河谷与高地", "南部博城、莫扬巴与舍布罗", "东部凯内马、科诺与凯拉洪"];
+  for (const region of regions) {
+    assert(items.some(item => item.sierraLeoneRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(items.map(item => item.sierraLeonePeriod)).size, 8);
+  assert(items.every(item => item.sierraLeonePeriod && item.imageReview?.status === "verified"));
+});

@@ -1,0 +1,52 @@
+{
+  "id": "sl-kenema-mende-drummers-dark-top-1969",
+  "title": "凯内马农展门德演奏者的深色窄饰边短衣",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "东部凯内马、科诺与凯拉洪",
+  "sierraLeonePeriod": "独立初期",
+  "date": 1969,
+  "yearRange": [
+    1969,
+    1969
+  ],
+  "when": "1969 年 12 月",
+  "indexPlace": "塞拉利昂 · 东部凯内马，农业展（可可展）",
+  "place": "东部凯内马，农业展（可可展）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色照片",
+    "短衣",
+    "饰边",
+    "门德",
+    "节庆服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色照片",
+  "material": "前排左侧演奏者穿深蓝短袖直身衣，照片可见领前及肩胸处的浅色窄线。",
+  "short": "凯内马农展合照左侧，门德演奏者的深蓝衣与肩胸两侧浅饰线清晰可辨。",
+  "background": "摄影者把这组演奏者著录为参加农业展的门德男子。凯内马可可展的文字补充了节庆与演出环境。",
+  "caveat": "前身下部被鼓挡住。浅线是衣身装饰还是另件的边缘，照片无法辨定。裤脚与鞋款按展陈需要补全。",
+  "sources": [
+    [
+      "Chad Finer，《Nights to Remember》，1969 年凯内马演奏者原照",
+      "https://sierraleoneii1968-70.blogspot.com/2009/05/nights-to-remember.html"
+    ],
+    [
+      "Chad Finer，《The Kenema Trade Fair/Kenema Cacao Show》，会场背景",
+      "https://sierraleoneii1968-70.blogspot.com/2008/12/kenema-trade-fair.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sl_early",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。深蓝宽袖与浅线清楚；前身被鼓挡，资料已限明；Mende统一译作门德",
+    "promptSummary": "用虚构人物展示深蓝短袖衣、肩胸处的浅色窄线与简素长裤。"
+  }
+}

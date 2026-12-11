@@ -1,0 +1,48 @@
+{
+  "id": "sl-kabala-wrapped-head-cloth-1969",
+  "title": "卡巴拉公路妇女的低裹头巾与斜裹衣",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "北部沿海、罗克尔河谷与高地",
+  "sierraLeonePeriod": "独立初期",
+  "date": 1969,
+  "yearRange": [
+    1969,
+    1969
+  ],
+  "when": "1969 年 3 月",
+  "indexPlace": "塞拉利昂 · 北部马凯尼至卡巴拉的公路沿线",
+  "place": "北部马凯尼至卡巴拉的公路沿线",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色照片",
+    "头巾",
+    "裹衣",
+    "花纹",
+    "乡村日常"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色照片",
+  "material": "照片左侧人物的头巾贴近额头，带褐粉色纹样。蓝灰纹样织物在胸前斜裹，下摆垂过膝部。",
+  "short": "等候交通时拍下的照片中，左侧妇女包低头巾，露出肩臂，蓝灰织物在胸前斜交。",
+  "background": "Chad Finer 把拍摄地著录为从马凯尼通往卡巴拉的公路。画面中两名妇女在同一地点的裹衣与包头轮廓各异。",
+  "caveat": "具体村镇和族属不详。照片里鼓挡住衣身的一部分，图示的下围、足部与头巾结法包含推测。",
+  "sources": [
+    [
+      "Chad Finer，《Nights to Remember》，卡巴拉公路照片",
+      "https://sierraleoneii1968-70.blogspot.com/2009/05/nights-to-remember.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sl_early",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅红纹低头巾、蓝灰裹衣准确；鼓后下摆与鞋履已标为补全",
+    "promptSummary": "以虚构人物展示低裹头巾、蓝灰斜裹衣和过膝下摆。"
+  }
+}

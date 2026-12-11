@@ -1,0 +1,48 @@
+{
+  "id": "sl-sokurella-mat-maker-striped-tunic-1970",
+  "title": "索库雷拉编席匠的细纵纹宽衫",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "北部沿海、罗克尔河谷与高地",
+  "sierraLeonePeriod": "独立初期",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年 3 月",
+  "indexPlace": "塞拉利昂 · 北部洛马山麓，索库雷拉（Sokurella）村",
+  "place": "北部洛马山麓，索库雷拉（Sokurella）村",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色照片",
+    "宽袖",
+    "纵纹",
+    "包头",
+    "劳动服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色照片",
+  "material": "左侧成人上衣呈浅底深色细纵条，袖口宽阔。低包头巾带暖橙色，卷折贴近头顶。",
+  "short": "正在编席的成人穿细纵条宽衫，俯身时条纹从肩部沿衣身、袖口下落。",
+  "background": "Chad Finer 把原照中的两人著录为索库雷拉村的编席匠及其学徒。两人穿的宽松上衣纹样有明显差异。",
+  "caveat": "摄影者未记人物的年龄。蹲姿和席面挡住部分下装，示意的裤脚和足部为补全。",
+  "sources": [
+    [
+      "Chad Finer，《Sokurella》，编席匠及学徒原照",
+      "https://sierraleoneii1968-70.blogspot.com/2016/03/sokurella-remote-village-at-base-of.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sl_early",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照左侧成年人，浅底窄竖条、肘旁宽袖、头布暖色和领裂准确；年龄与下身作示意，未复制原人物肖像",
+    "promptSummary": "以不同面孔、站姿和中性棚景展示浅底深色细条宽衫及低头巾。"
+  }
+}

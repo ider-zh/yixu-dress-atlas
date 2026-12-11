@@ -1,0 +1,52 @@
+{
+  "id": "sl-bo-school-woman-wrapped-front-1999",
+  "title": "博城学校餐厅妇女的短袖衫与胸前花布",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "南部博城、莫扬巴与舍布罗",
+  "sierraLeonePeriod": "内战时期",
+  "date": 1999,
+  "yearRange": [
+    1999,
+    1999
+  ],
+  "when": "1999 年 10 月",
+  "indexPlace": "塞拉利昂 · 南部博城，学校餐厅",
+  "place": "南部博城，学校餐厅",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻纪实黑白照片",
+    "短袖衫",
+    "胸前叠穿",
+    "圆纹",
+    "日常"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻纪实黑白照片",
+  "material": "画面右侧的妇女穿浅调圆领短袖衫，胸前另有深调花布，布面可见浅色圆纹。",
+  "short": "学校餐厅原照右边可比较素面短袖衫与深底浅花的胸前叠布。",
+  "background": "Tim Hetherington 在博城学校餐厅记录了儿童同桌用餐。右侧站立成人的衣着提供了同一场景中的另一种穿法。",
+  "caveat": "黑白照片不能确定颜色，画面也未交代胸布的背部固定方式。下摆和鞋是图示补全，人物的职务和身份未获说明。",
+  "sources": [
+    [
+      "Tim Hetherington，博城学校用餐说明，Network Photographers Online",
+      "https://www.networkphotographersonline.com/new-gallery-2"
+    ],
+    [
+      "Tim Hetherington，博城学校照片 NYC131272",
+      "https://images.squarespace-cdn.com/content/v1/5aaa88deec4eb7c093c186a2/1527875199465-SENLZ2A3G28AVMSBTB2C/NYC131272.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sl_early",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅短袖、胸前暗底圆纹和独立裙布一致；下缘鞋皆补全",
+    "promptSummary": "虚构成年女性穿浅色短袖衫与黑白圆纹胸布，保留黑白资料的色彩限制。"
+  }
+}

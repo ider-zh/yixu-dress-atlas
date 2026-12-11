@@ -1,0 +1,48 @@
+{
+  "id": "sl-freetown-elder-striped-tunic-2022",
+  "title": "弗里敦年长男子的蓝绿纵条衫",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "西部半岛与弗里敦",
+  "sierraLeonePeriod": "2002 年战后以来",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年（照片署名日期）",
+  "indexPlace": "塞拉利昂 · 西部区，弗里敦（按原照替代文字）",
+  "place": "西部区，弗里敦（按原照替代文字）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片",
+    "年长者日常",
+    "纵条纹",
+    "套头衫",
+    "领缘镶边"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "左边年长男子穿蓝绿密纵条套头衫，圆领延接窄长的浅色线形胸缘，下搭细竖条深蓝长裤。原料和缝饰工艺未获著录。",
+  "short": "宽松蓝绿纵条衫用浅色窄边衬出圆领与竖长前胸框线，深蓝裤上另有稀疏浅细纹。",
+  "background": "塞拉利昂联合国儿童基金会的一篇教育报道配有女孩和年长祖父母坐在家门外的照片。图像的替代文字指向弗里敦，报道同时记载在多个地区推行的教育项目。",
+  "caveat": "原照为坐姿并截断脚部。示意图改为站姿，补足裤长和鞋；原报道未给出室外场景更细的地点。",
+  "sources": [
+    [
+      "联合国儿童基金会塞拉利昂办公室，报道中女孩与祖父母的第三幅照片",
+      "https://www.unicef.org/sierraleone/stories/reviving-hope-among-vulnerable-girls-through-education"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱编辑复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照蓝绿窄纵条、浅色领口与前襟边及深色竖条裤均可核对，站姿和鞋为补绘。",
+    "promptSummary": "新年长男子展示蓝绿竖纹套头衫、狭长浅领缘与疏竖线深蓝裤。"
+  }
+}

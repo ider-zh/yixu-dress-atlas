@@ -1,0 +1,42 @@
+{
+  "id": "sl-country-cloth-check-gown-pre1869",
+  "title": "1869 年以前的靛蓝方格拼幅袍",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "地点未详或跨境记录",
+  "sierraLeonePeriod": "弗里敦建立与殖民地扩展",
+  "date": 1868,
+  "when": "1869 年以前（入藏上限），制作年份未载",
+  "indexPlace": "塞拉利昂 · 塞拉利昂；馆方提及可能与南部邻近的门德、瓦伊或舍布罗织造有关",
+  "place": "塞拉利昂；馆方提及可能与南部邻近的门德、瓦伊或舍布罗织造有关",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏服装",
+    "条幅织造",
+    "方格",
+    "长袍"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏服装",
+  "material": "多条窄幅棉织物拼合，以靛蓝与本白形成方格，领部加红色毡饰。",
+  "short": "宽身袍拼接靛蓝与本白相间的格纹窄幅，领口有双道红色饰边，后背另见蓝红几何装饰。",
+  "background": "馆藏 Af.2797 提供正、背面照片。馆方据织造特点列出几种可能的归属，到村镇一级的制作地和早期穿用记录未载。",
+  "caveat": "袍身格纹、宽袖和领饰依据实物；穿着者、下装、鞋履及旧物初制时的饱和色彩为展示设定。",
+  "sources": [
+    [
+      "塞拉利昂遗产平台与英国博物馆馆藏 Af.2797",
+      "https://www.sierraleoneheritage.org/item/BM:Af.2797"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "modern packet reviewer",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。Front reflects the checks, pieced alignment, very broad wings, two red neckline forms and small highlighted accents. The generated trousers, footwear and less faded palette are separately disclosed.",
+    "promptSummary": "依正背面档案重建靛蓝与本白条幅方格、宽身和正面双红饰线。"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "sl-upper-mende-striped-robe-1895",
+  "title": "上门德地区青年酋长的纵横条纹宽袍",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "地点未详或跨境记录",
+  "sierraLeonePeriod": "弗里敦建立与殖民地扩展",
+  "date": 1895,
+  "when": "约 1890–1900 年",
+  "indexPlace": "塞拉利昂 · 原图题为上门德地区，具体地点未载",
+  "place": "原图题为上门德地区，具体地点未载",
+  "group": [
+    "男性",
+    "青年",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "门德",
+    "宽袍",
+    "横条纹",
+    "竖条纹",
+    "青年穿着"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "下摆及披垂处密布深浅纵条，胸腹处形成横条。原图不足以确定条纹为接缝、织造还是折披造成的取向变化。",
+  "short": "青年着条纹宽袍，胸腹纹向大致横走，两臂与下摆则形成长条垂落。",
+  "background": "奥尔德里奇以一名上门德地区的年轻酋长为题，照片后收入 1901 年《舍布罗及其腹地》图 65。照片的条纹宽袍与同书所刊凯·隆多的几何纹宽袍提供了不同的袍身处理实例。",
+  "caveat": "档案未载确切拍摄地与年龄。展示图仅保留衣着，原照片中人物持有的器物未纳入。",
+  "sources": [
+    [
+      "布莱顿博物馆，经 Sierra Leone Heritage 展示，BMAG:WA900241",
+      "https://sierraleoneheritage.org/item/BMAG:WA900241/photographic-print"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "塞拉利昂地区图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。袍身纵条、胸前横条和两侧宽垂清楚，人物全身完整，原照器物未转画。",
+    "promptSummary": "取紧密竖条的宽袍下部、胸口横条区和大幅宽袖两侧垂落的形状。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sl-bo-selenga-white-racerback-2021",
+  "title": "博区塞伦加少女的白色工字背心",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "南部博城、莫扬巴与舍布罗",
+  "sierraLeonePeriod": "2002 年战后以来",
+  "date": 2021,
+  "yearRange": [
+    2021,
+    2021
+  ],
+  "when": "2021 年（照片与报道署年）",
+  "indexPlace": "塞拉利昂 · 南部博区（Bo District），塞伦加中学附近",
+  "place": "南部博区（Bo District），塞伦加中学附近",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "机构纪实彩色照片",
+    "背心",
+    "工字背",
+    "青少年日常",
+    "家居穿着"
+  ],
+  "evidence": true,
+  "evidenceType": "机构纪实彩色照片",
+  "material": "照片呈现纯白无袖背心的背面，肩带与背中部连成工字形。另一张照片露出局部蓝紫色素面下装。",
+  "short": "两张院中日常照片记录同一套白色工字背心与蓝紫色下装。",
+  "background": "联合国儿童基金会在博区塞伦加中学附近记录的照片，报道明确将所摄人物记为十七岁。这套穿搭可见于学校周边住家的日常环境。",
+  "caveat": "原照没有完整呈现下装和鞋。图示以简素裙形和便鞋补全，并用虚构人物展示背部剪裁。纤维、品牌和下装样式不详。",
+  "sources": [
+    [
+      "联合国儿童基金会塞拉利昂办公室，塞伦加社区纪实（报道与原照）",
+      "https://www.unicef.org/sierraleone/stories/reintegrating-young-mothers-back-school"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sl_early",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。并看背影、侧坐两幅原照；白色窄背、颈后红色细带与深蓝紫下身符合，裙型与鞋为示意",
+    "promptSummary": "用虚构青少年和四分之三背面站姿展示白背心的工字背轮廓。"
+  }
+}
