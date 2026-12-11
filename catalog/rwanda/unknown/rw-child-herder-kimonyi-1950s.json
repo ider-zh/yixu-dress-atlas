@@ -1,0 +1,51 @@
+{
+  "id": "rw-child-herder-kimonyi-1950s",
+  "title": "牧童的宽织腰与长穗 kimonyi",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "卢旺达境内地点未详",
+  "rwandaPeriod": "联合国托管与独立前夕",
+  "date": 1952,
+  "yearRange": [
+    1950,
+    1955
+  ],
+  "when": "约 1950–1955 年（图注估年）",
+  "indexPlace": "卢旺达 · 卢旺达，拍摄地未详；照片由布塔雷的国家科研所提供",
+  "place": "卢旺达，拍摄地未详；照片由布塔雷的国家科研所提供",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "植物纤维",
+    "uruyonga",
+    "kimonyi",
+    "牧童"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "编织植物纤维、长垂束。",
+  "short": "照片右侧牧童穿 kimonyi 式 uruyonga，宽织腰面下缀密排及踝长穗。",
+  "background": "卢旺达文化遗产局的服饰研究将这张来源于布塔雷国家科研所的照片列为 uruyonga 的例证。左童穿 kababa 式，右童穿 kimonyi 式，腰部织面与长垂束的比例可对照。",
+  "caveat": "布塔雷为照片提供机构所在地。历史照片未标牧场及纤维颜色，示范用素色上衣和遮盖底层衬出裙身结构，保留基于材料的色泽推定。",
+  "sources": [
+    [
+      "卢旺达文化遗产局《服饰的文化与发展》第 22 页",
+      "https://www.rwandaheritage.gov.rw/fileadmin/user_upload/RCHA/Publications/Published_Books/IMYAMBARIRE_Y_ABANYARWANDA_MU_NDORERWAMO_Y_UMUCO_N_ITERAMBERE.pdf#page=32"
+    ],
+    [
+      "卢旺达文化遗产局线上服饰展《The Evolution of Fashion in Rwanda》",
+      "https://artsandculture.google.com/story/the-evolution-of-fashion-in-rwanda-rwanda-cultural-heritage-academy/0AXhd6Bj8G1ZHQ?hl=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "卢旺达南部史料与图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。近处牧童腹部的宽浅腰片和细而笔直的垂穗贯至膝下，层次与原照对应，灰色现代短袖及内衬用于示意搭配。",
+    "promptSummary": "按照片右侧宽织腰面和密排长穗呈现儿童植物纤维裙，另配素色底衣。"
+  }
+}

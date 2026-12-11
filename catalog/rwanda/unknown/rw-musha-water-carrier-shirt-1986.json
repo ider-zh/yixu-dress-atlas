@@ -1,0 +1,54 @@
+{
+  "id": "rw-musha-water-carrier-shirt-1986",
+  "title": "穆沙运水照片中的蓝绿色长袖衣与肩布",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "卢旺达境内地点未详",
+  "rwandaPeriod": "第二共和国时期",
+  "date": 1986,
+  "yearRange": [
+    1986,
+    1986
+  ],
+  "when": "1986年",
+  "indexPlace": "卢旺达 · 卢旺达穆沙（Musha，同名地点尚无法区分）",
+  "place": "卢旺达穆沙（Musha，同名地点尚无法区分）",
+  "group": [
+    "男性"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "劳动着装",
+    "长袖衣",
+    "肩布"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅蓝绿色衣料与橙赭、黄褐相间的肩布，纤维未明。",
+  "short": "运水自行车右侧的人物穿浅蓝绿长袖衣，肩颈旁垂着一条橙赭和浅褐相间的织物。",
+  "background": "汉内斯·辛德勒记录了穆沙居民以自行车运水的场面。照片可用于观察劳动场景中的轻便长袖和随身搭肩织物。",
+  "caveat": "原照只拍到人物上身的局部。领口、开合、织物完整长度、下装和鞋作展示补足，无法判断是毛巾、短巾或其他用途。照片未注明确切年龄。同名区见鲁瓦马加纳和吉萨加拉的官方地图。",
+  "sources": [
+    [
+      "汉内斯·辛德勒原照，维基共享资源",
+      "https://commons.wikimedia.org/wiki/File:Bicycle-transport-rwanda.jpg"
+    ],
+    [
+      "鲁瓦马加纳区行政图，第2页",
+      "https://www.rwamagana.gov.rw/fileadmin/user_upload/rwamagana/Amatangazo/Igishushanyo_mbonera_cy_umujyi_wa_Rwamagana_2050.pdf#page=2"
+    ],
+    [
+      "吉萨加拉区行政图，第34页（PDF第38页）",
+      "https://www.gisagara.gov.rw/fileadmin/user_upload/gisagara/Inyandiko/Environmental_and_Social_Management_Plan-for_the_construction_of_retaining_walls_at_selected_schools_in_Gisagara_district-phase_II.pdf#page=38"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对应原照右侧的蓝绿长袖和肩垂赭橙织物。肩巾长度、领型与裤鞋在原照不可全辨，正文作示意。",
+    "promptSummary": "用新模特表现旧照可见的淡蓝绿长袖和橙黄肩布；素裤和鞋补足。"
+  }
+}

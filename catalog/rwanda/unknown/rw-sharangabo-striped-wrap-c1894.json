@@ -1,0 +1,52 @@
+{
+  "id": "rw-sharangabo-striped-wrap-c1894",
+  "title": "沙朗加博王子的条纹披衣与耳侧头饰",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "卢旺达境内地点未详",
+  "rwandaPeriod": "早期聚落与卢旺达王国",
+  "date": 1894,
+  "when": "约 1894–1895 年（两种王室刊物估年）",
+  "indexPlace": "卢旺达 · 卢旺达王室旧照，拍摄地点未详",
+  "place": "卢旺达王室旧照，拍摄地点未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "披衣",
+    "条纹",
+    "头饰",
+    "王室"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "深浅相间条纹织物、绳状颈饰和环形腕饰，材料与色相未详。",
+  "short": "青年王子的侧面肖像保留了肩部的数道深色条纹、颈部叠戴的粗细两重绳饰、前臂细环，以及耳上两个并列的小尖形饰件。",
+  "background": "卢旺达王室的两种刊物均将这张照片题为沙朗加博王子肖像，估年分别为约 1894 年和约 1895 年。卢旺达官方旅游规划还记载，他曾在当年引介德国来访者与国王会面，但未将这场会面认定为此照片的场合。",
+  "caveat": "拍摄地点、穿着者确切年龄及服装的下半部都未记录。配图以不同的成年模特展示，灰阶依照照片，腰部以下是完整展示所需的补足。",
+  "sources": [
+    [
+      "卢旺达王室历史图集《Gakondo》第 72 页",
+      "https://royalhouseofrwanda.org/images/gakondo-royal-birthday-edition-dec-20-2017.pdf#page=72"
+    ],
+    [
+      "卢旺达王室刊物《Umwami》第 70 页（同一照片约 1895 年）",
+      "https://royalhouseofrwanda.org/images/umwami.pdf#page=70"
+    ],
+    [
+      "卢旺达贸易门户，基伍湖旅游规划，第 47 页 PDF",
+      "https://rwanda.tradeportal.org/media/2013%20MINICOM%20Kivu%20Belt%20Tourism%20Sub%20Master%20Plan.pdf#page=47"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "西北地区图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。条纹的大幅肩披、颈项与腕部两种层叠佩戴、耳侧尖片与上半身肖像对应；由不同面孔和站姿展示，裙长为画外补足。",
+    "promptSummary": "条纹披在一肩，近颈粗绳加细长绳、前臂细环和耳上小型双尖饰件。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "rw-gisagara-kibayi-barkcloth-2006",
+  "title": "吉萨加拉基巴伊的锤制榕树皮布",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "南部高地与尼扬扎",
+  "rwandaPeriod": "1994 年以来",
+  "date": 2006,
+  "yearRange": [
+    2006,
+    2006
+  ],
+  "when": "2006 年材料照片",
+  "indexPlace": "卢旺达 · 卢旺达南部，吉萨加拉基巴伊",
+  "place": "卢旺达南部，吉萨加拉基巴伊",
+  "group": [
+    "穿戴者未详"
+  ],
+  "era": "近现代",
+  "tags": [
+    "材料照片与工艺记录",
+    "榕树皮",
+    "树皮布",
+    "impuzu"
+  ],
+  "evidence": true,
+  "evidenceType": "材料照片与工艺记录",
+  "material": "锤制榕属树皮，展照可见赭黄表面及不规则纤维起伏。",
+  "short": "基巴伊工艺资料记录的锤制榕树皮布具有细密纤维和略不齐的布边，可作罩披或围裹衣料。",
+  "background": "卢旺达文化遗产研究院刊载了 Kanimba 2006 年在吉萨加拉拍摄的材料照片，并记录树皮剥取、锤打、阴干与揉软过程。树皮布 impuzu 在南部曾较为常见。",
+  "caveat": "2006 年是材料照片的拍摄时间。照片没有穿着者，示范取原照左侧赭色材料，另以一片布围腰，具体缠合方式、衣长和内搭均为教学演示。",
+  "sources": [
+    [
+      "卢旺达文化遗产研究院服饰史，印页 18–19，基巴伊照片",
+      "https://www.rwandaheritage.gov.rw/fileadmin/user_upload/RCHA/Publications/Published_Books/IMYAMBARIRE_Y_ABANYARWANDA_MU_NDORERWAMO_Y_UMUCO_N_ITERAMBERE.pdf#page=29"
+    ],
+    [
+      "卢旺达文化遗产研究院，榕树皮围衣实物",
+      "https://artsandculture.google.com/asset/loincloth-impuzu/9QFdd1h7GFlFOQ"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "卢旺达近现代图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。以工艺照左侧锤制浅赭树皮布为明确颜色与纤维参照，褶边和长幅围裹可辨；右侧深色带流苏样片并未作为此件穿法依据。",
+    "promptSummary": "根据材料照复现赭色哑光纤维及不齐布边，用素衣衬托宽幅围裹。"
+  }
+}

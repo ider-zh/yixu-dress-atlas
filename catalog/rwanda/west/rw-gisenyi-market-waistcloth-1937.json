@@ -1,0 +1,47 @@
+{
+  "id": "rw-gisenyi-market-waistcloth-1937",
+  "title": "基塞尼市集上的深色腰围布",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "西部与基伍湖沿岸",
+  "rwandaPeriod": "比利时占领与国际联盟委任",
+  "date": 1937,
+  "yearRange": [
+    1937,
+    1937
+  ],
+  "when": "1937 年（馆藏照片题注）",
+  "indexPlace": "卢旺达 · 基塞尼（Gisenyi，今鲁巴武市一带）",
+  "place": "基塞尼（Gisenyi，今鲁巴武市一带）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "腰围布",
+    "市集",
+    "日常"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "围布纤维未定，黑白照片中呈深色。",
+  "short": "市集照片中画面左侧站立者腰间围一块素色长布，腰缘可见较浅横带；围布长过小腿中部。",
+  "background": "比利时皇家中非博物馆藏市集照片 HP.1993.45.15-27，原摄影者未详。馆方出版物标注市集位于基伍湖东岸的基塞尼，拍摄于 1937 年。",
+  "caveat": "示范添用素色无袖衫，足部细节和腰围布的原始纤维未能凭图辨明；档案未确认穿戴者身份。",
+  "sources": [
+    [
+      "比利时皇家中非博物馆《南基伍》纸本第 310 页，上图",
+      "https://www.africamuseum.be/sites/default/files/media/research/discover%20our%20research/publications/open-access/monographies/img/SUD-KIVU_Tome%201_WEB%20DEF.pdf#page=318"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "卢旺达南部史料与图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。市集旧照最左男性的深色布自腰至小腿，腰侧见斜向束带及外片交叠；现代背心为展示衬衣，原照肤色区域未当作历史背心。",
+    "promptSummary": "依据照片左侧站立者示意深色下围布、斜褶与浅腰缘。"
+  }
+}

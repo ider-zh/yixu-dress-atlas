@@ -1,0 +1,48 @@
+{
+  "id": "rw-kigali-blue-school-uniform-2012",
+  "title": "基加利学生的浅蓝格衬衫、蓝裙与红袜",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "基加利",
+  "rwandaPeriod": "1994 年以来",
+  "date": 2012,
+  "yearRange": [
+    2012,
+    2012
+  ],
+  "when": "2012年5月28日（相机记录）",
+  "indexPlace": "卢旺达 · 基加利",
+  "place": "基加利",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "学生服",
+    "小格纹",
+    "半裙",
+    "短袜"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "浅蓝白细格、钴蓝色裙料及红袜，纤维未明。",
+  "short": "照片前排左侧的女生穿浅蓝白细格翻领短袖衬衫、素蓝过膝裙、红色短袜及深色包头鞋。",
+  "background": "鲁道夫·西蒙（RudolfSimon）拍摄了带着学校项目电脑回家的学生。彩照可逐项核对一组基加利学童的校园配色、领型和鞋袜。",
+  "caveat": "照片未注明学校，不据此概括基加利或全国校服。模特的脸、站姿、发式和包袋与原照有别。",
+  "sources": [
+    [
+      "RudolfSimon，基加利学生放学照及拍摄元数据",
+      "https://commons.wikimedia.org/wiki/File:Children_with_OLPC_laptops_on_the_way_home.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。前排左侧所见浅蓝细格翻领、蓝裙和红袜在新模特上仍可辨。包和发式有别，属于独立展示。",
+    "promptSummary": "同色蓝白细格有领短袖、钴蓝过膝半裙、红袜和深色鞋。"
+  }
+}

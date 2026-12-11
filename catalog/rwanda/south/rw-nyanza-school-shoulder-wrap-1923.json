@@ -1,0 +1,48 @@
+{
+  "id": "rw-nyanza-school-shoulder-wrap-1923",
+  "title": "尼扬扎首领子弟学校合照中的单肩披衣",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "南部高地与尼扬扎",
+  "rwandaPeriod": "比利时占领与国际联盟委任",
+  "date": 1923,
+  "yearRange": [
+    1923,
+    1923
+  ],
+  "when": "1923 年",
+  "indexPlace": "卢旺达 · 南部省尼扬扎（Nyanza）",
+  "place": "南部省尼扬扎（Nyanza）",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "学校",
+    "披衣",
+    "单肩",
+    "围裹"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "大幅无明显印花的织物，纤维与真实色相无法由照片确认。",
+  "short": "合照画面远左站立学生着浅灰阶的大幅长披布，从一肩斜牵过胸前，两侧和前襟下垂成弧形宽褶。",
+  "background": "比利时皇家中非博物馆藏照片 EP.0.0.1102 记录尤希五世穆辛加、教师路易·莱纳茨及尼扬扎首领子弟学校一班学生。群像同时可见其他披裹样式。",
+  "caveat": "局部灰度可辨，织料、精确打结方式及足下原貌未充分显示。根据在校学生的场景编入青少年，档案未列所示学生的年龄，照片也未证明这是学校规定的制服。",
+  "sources": [
+    [
+      "比利时皇家中非博物馆出版《Sud-Kivu》第一卷，第 148 页，原照 EP.0.0.1102",
+      "https://www.africamuseum.be/sites/default/files/media/research/discover%20our%20research/publications/open-access/monographies/img/SUD-KIVU_Tome%201_WEB%20DEF.pdf#page=160"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "西北地区图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。学校合照最左侧站立者的肩结及前方连续弧形宽褶可用于确认披布挂法；背面和下摆为站姿示范。",
+    "promptSummary": "依群像最左站立学员的单肩长布、大胸褶和低垂轮廓，以中性色示意。"
+  }
+}

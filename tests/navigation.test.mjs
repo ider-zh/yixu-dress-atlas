@@ -4181,3 +4181,40 @@ test("Tanzania indexes reviewed records by region, period and documented ages", 
   assert.equal(new Set(items.map(item => item.tanzaniaPeriod)).size, 7);
   assert(items.every(item => item.tanzaniaPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Rwanda shows its seven historical stages independently of available records", () => {
+  const atlas = load("?view=time&country=卢旺达",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "卢旺达"))');
+  assert.equal(atlas.node("#heading").textContent, "卢旺达服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 7);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#rwanda-region-filter").hidden, true);
+});
+
+test("Rwanda restores the record, geographic filter and historical stage from a link", () => {
+  const query = new URLSearchParams({ view: "time", country: "卢旺达",
+    rwandaRegion: "基加利", period: "独立与第一共和国" });
+  const atlas = load("?" + query + "#rw-kigali-independence-student-shirts-1962");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#rwanda-region").value, "基加利");
+  assert.equal(atlas.node("#period-jump").value, "独立与第一共和国");
+  atlas.evaluate('setCountry("坦桑尼亚")');
+  assert.equal(atlas.node("#rwanda-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("rwandaRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+});
+
+test("Rwanda indexes reviewed evidence across regions, stages and documented ages", () => {
+  const atlas = load("?view=time&country=卢旺达");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("rw-"));
+  for (const region of ["基加利", "中部丘陵", "南部高地与尼扬扎", "西部与基伍湖沿岸",
+    "北部火山区与高地", "东部丘陵与阿卡盖拉"]) {
+    assert(items.some(item => item.rwandaRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(items.map(item => item.rwandaPeriod)).size, 7);
+  assert(items.every(item => item.rwandaPeriod && item.imageReview?.status === "verified"));
+});
