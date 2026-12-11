@@ -1,0 +1,56 @@
+{
+  "id": "sz-labotsibeni-cape-child-bracelets-c1903",
+  "title": "摄政王太后的披肩与幼年索布扎的腕珠",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "地点未详或跨境记录",
+  "eswatiniPeriod": "英国保护时期",
+  "date": 1903,
+  "when": "Alan R. Booth 图注为 1903 年，另一副本著录约 1910 年",
+  "indexPlace": "斯威士兰 · 斯威士王廷相关的旧照片，具体拍摄地点未注明",
+  "place": "斯威士王廷相关的旧照片，具体拍摄地点未注明",
+  "group": [
+    "女性",
+    "男性",
+    "成人",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片与不同版本图注",
+    "摄政时期",
+    "披肩",
+    "腕珠",
+    "童装"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片与不同版本图注",
+  "material": "照片可辨披肩边缘的编结和流苏状饰边、浅色发箍和幼童腕珠；原有颜色和具体纤维未定。",
+  "short": "前景坐者外披带多层饰边的浅深相间披肩，发髻前见窄箍；她身前的幼童戴浅色腕珠，腰侧垂有较深围布。",
+  "background": "Alan R. Booth 转刊斯威士兰国家档案馆照片，辨认为摄政王太后拉博齐贝尼与幼年索布扎二世，并标为 1903 年。流传的另一个数码副本著录约 1910 年。",
+  "caveat": "两个著录的年份并不一致，时间线按档案转刊日期归类。成人及邻童并未全身可见，儿童素色上衣、鞋及衣物下摆属展示补足。",
+  "sources": [
+    [
+      "Alan R. Booth，《Swaziland: Tradition and Change in a Southern African Kingdom》，第 18 页的照片及图注",
+      "https://dokumen.pub/swaziland-tradition-and-change-in-a-southern-african-kingdom-0865312338-9780865312333-0566005530.html"
+    ],
+    [
+      "Wikimedia Commons，公开的同画面档案副本",
+      "https://commons.wikimedia.org/wiki/File:Labotsibeni.jpg"
+    ],
+    [
+      "《牛津国家人物传记词典》，索布扎二世的出生及摄政背景",
+      "https://doi.org/10.1093/ref:odnb/37990"
+    ]
+  ],
+  "reference": "images/sz-labotsibeni-cape-child-bracelets-c1903-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "斯威士兰近现代组图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。参考图前景披肩的深浅镶边、头部窄箍和儿童浅腕珠可辨；样式比例相符。另作素衣、站姿及下摆。",
+    "promptSummary": "使用两个新面孔与全身站姿表现带饰边的短披肩、头发窄箍以及幼童浅珠腕饰与围布。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "《Labotsibeni.jpg》，Wikimedia Commons，公有领域；缩放转为 WebP，日期参照不同著录。"
+}

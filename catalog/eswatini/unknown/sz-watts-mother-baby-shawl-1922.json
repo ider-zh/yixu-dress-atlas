@@ -1,0 +1,44 @@
+{
+  "id": "sz-watts-mother-baby-shawl-1922",
+  "title": "1922 年刊照中妇女的背婴布与垂饰",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "地点未详或跨境记录",
+  "eswatiniPeriod": "英国保护时期",
+  "date": 1922,
+  "when": "1922 年出版，原片日期未注明",
+  "indexPlace": "斯威士兰 · 斯威士兰，档案图版未注明拍摄地点",
+  "place": "斯威士兰，档案图版未注明拍摄地点",
+  "group": [
+    "女性",
+    "成人",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史出版物所载照片",
+    "背婴",
+    "披裹衣",
+    "日常服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史出版物所载照片",
+  "material": "灰阶照片可辨深色软布、胸前垂束与头顶编篮，原色与垂束材质未详。",
+  "short": "图版右侧妇女用衣布背负婴儿，幼儿头从肩臂后方露出。布在成人身前收拢，带有向下垂挂的束状构件。",
+  "background": "C. C. Watts 将这幅照片收入《Dawn in Swaziland》，以当地母亲与婴孩作图注。头顶的编篮和背婴布同框，给出了日常行走时携物与着装的并用实例。",
+  "caveat": "照片无法确认背婴布的全部系扎路径、童衣或原色。示意使用新人物、素色内搭和独立站姿，重点保留胸前收束、背负位置与编篮。",
+  "sources": [
+    [
+      "C. C. Watts，《Dawn in Swaziland》，1922 年，第 147 个 PDF 页",
+      "https://upload.wikimedia.org/wikipedia/commons/2/27/Dawn_in_Swaziland_%28IA_dawninswaziland00watt%29.pdf#page=147"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "斯威士兰史料图像交叉复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照版画右侧妇女与婴儿，胸前收束的披布、肩背婴儿、头顶编篮及身前长垂饰均对应，具体扎法、纤维和内搭按条目注明。",
+    "promptSummary": "依据右侧照片展示胸前收束的背婴布、垂束和头顶篮，婴幼儿安全裹住并只露头部。"
+  }
+}

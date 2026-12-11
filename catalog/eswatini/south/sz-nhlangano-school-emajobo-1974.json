@@ -1,0 +1,48 @@
+{
+  "id": "sz-nhlangano-school-emajobo-1974",
+  "title": "恩赫兰加诺高中男生的条纹围布、皮围与珠领",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "希塞卢韦尼南部",
+  "eswatiniPeriod": "1973 年后政制变迁",
+  "date": 1974,
+  "yearRange": [
+    1974,
+    1974
+  ],
+  "when": "1974 年 8 月 10 日（摄影者记录）",
+  "indexPlace": "斯威士兰 · 希塞卢韦尼地区恩赫兰加诺（Nhlangano），伊夫林·贝林高中",
+  "place": "希塞卢韦尼地区恩赫兰加诺（Nhlangano），伊夫林·贝林高中",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方纪实照片",
+    "条纹围布",
+    "皮围",
+    "珠领",
+    "学校活动"
+  ],
+  "evidence": true,
+  "evidenceType": "地方纪实照片",
+  "material": "围布为红橙底浅条纹织物；皮制围片保留毛面。平展的颈饰及斜跨带可见深浅珠纹。",
+  "short": "档案彩照中，浅毛皮围片覆在红橙白条纹围布的正面，胸前可见白底黑纹的短珠领和一条细斜珠带。",
+  "background": "1974 年 Kuipers 把这一搭配记录在恩赫兰加诺的伊夫林·贝林高中，档案使用 emahiya、emajobo 和 emagcebesha 指称围布、皮围和珠颈饰。",
+  "caveat": "照片没有记录围片下方、背后或鞋，示意图加设朴素上衣和短裤以便完整陈列。人物与拍摄背景为另作。",
+  "sources": [
+    [
+      "Ludo Kuipers，1974 年伊夫林·贝林高中服饰照片及图注",
+      "https://ozoutback.com.au/Swaziland/children/slides/1974081001.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅皮围片、红底横向细浅条和交叉饰带均可从原图确认；中性上衣和短裤为展示补足。",
+    "promptSummary": "以另作人物展示红橙白条纹围布、浅毛皮围片、白黑珠领和细斜珠带，移除手持物。"
+  }
+}

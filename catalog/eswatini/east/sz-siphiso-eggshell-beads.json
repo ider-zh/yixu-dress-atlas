@@ -1,0 +1,54 @@
+{
+  "id": "sz-siphiso-eggshell-beads",
+  "title": "西菲索岩棚的鸵鸟蛋壳珠",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "卢邦博东部低地与山地",
+  "eswatiniPeriod": "早期聚落与史前社会",
+  "date": -5500,
+  "when": "晚石器时代；考古报告记载珠子见于威尔顿时期及其下的早期层位",
+  "indexPlace": "斯威士兰 · 西菲索（Siphiso）岩棚，卢邦博山地姆劳拉自然保护区",
+  "place": "西菲索（Siphiso）岩棚，卢邦博山地姆劳拉自然保护区",
+  "group": [
+    "佩戴者身份未详"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古出土饰件与发掘记录",
+    "蛋壳珠",
+    "晚石器时代",
+    "东部考古"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件与发掘记录",
+  "material": "鸵鸟蛋壳。公开简报确认材料和出土层位；单件的尺寸、轮廓和开孔位置未逐一绘录。",
+  "short": "发掘记录在有威尔顿型工具的灰烬和岩屑层中见到蛋壳珠，更深的微石叶层也有这类饰件。",
+  "background": "1982 年，David Price Williams 与 Larry Barham 为斯威士兰国家信托委员会在东部卢邦博山地发掘西菲索岩棚。初报区分了晚期铁器时代遗存、威尔顿型器物层及更深的微石叶层。后续测年为不同层位建立年代序列。",
+  "caveat": "时间线索引采用该址威尔顿期的代表性层位。具体珠粒未单独直接测年；插图中的小圆片、孔、颜色、穿绳方式、佩戴部位与人物服装均为类型示意。",
+  "sources": [
+    [
+      "Price Williams 与 Barham，1982 年发掘简报，第 43 页",
+      "https://static1.squarespace.com/static/5bd0e66f8d97400eb0099556/t/5bd8b5d60ebbe87afc2c84cd/1540929012324/Nyame%2BAkuma%2BIssue%2B021.pdf#page=44"
+    ],
+    [
+      "Barham，1989 年西菲索岩棚晚石器时代遗物报告",
+      "https://doi.org/10.2307/3888317"
+    ],
+    [
+      "《南部非洲石器时代序列更新》，西菲索层位的重新校准年代",
+      "https://www.academia.edu/101808932/Discussion_Forum_THE_SOUTHERN_AFRICAN_STONE_AGE_SEQUENCE_UPDATED_II"
+    ],
+    [
+      "姆劳拉自然保护区管理计划，西菲索遗址",
+      "https://s3.amazonaws.com/biopama-rris.rcmrd.org/s3fs-public/2022-08/Mlawula%20Nature%20Reserve%20management%20plan%202021-2025.pdf#page=96"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "斯威士兰史料图像交叉复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照西菲索考古报告核实原件类别为鸵鸟蛋壳珠；报告页面无该址实物图。仅核对类别与示意表达，圆片形状、串挂位置及所穿衣服均按条目注明为类型示意。",
+    "promptSummary": "以素衣人物展示蛋壳珠材料及常见薄片穿孔形态，串法和着装均作类型示意。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "sz-nhlangano-elder-studded-strap-1947",
+  "title": "恩赫兰加诺年长男子的斜跨圆饰带",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "希塞卢韦尼南部",
+  "eswatiniPeriod": "英国保护时期",
+  "date": 1947,
+  "yearRange": [
+    1947,
+    1947
+  ],
+  "when": "1947 年 3 月 25 日（相册页题记）",
+  "indexPlace": "斯威士兰 · 恩赫兰加诺（Nhlangano，相册记作 Goedgegun），希塞卢韦尼",
+  "place": "恩赫兰加诺（Nhlangano，相册记作 Goedgegun），希塞卢韦尼",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史相册肖像",
+    "斜带",
+    "圆饰",
+    "长者穿着"
+  ],
+  "evidence": true,
+  "evidenceType": "历史相册肖像",
+  "material": "相册页下排中央照片可辨深底斜带及沿边排列的浅色圆饰。饰件材质和固定结构未载。",
+  "short": "年长男子右肩至左胸方向有一条深色斜带，外缘有一排整齐浅圆饰，贴近内侧还能看见较细的系线状部分。",
+  "background": "英国王室收藏信托将这张肖像置于恩赫兰加诺 1947 年访问相册同页。页下注明地点及 3 月 25 日；下排中央肖像保留这件服饰配件。",
+  "caveat": "照片只到胸部，条目聚焦斜带上半部。带尾、圆饰材质、内搭、下装和鞋均属示意，穿戴者姓名与斜带用途不详。",
+  "sources": [
+    [
+      "英国王室收藏信托，RCIN 2704896 附整页影像，下排中央肖像",
+      "https://www.rct.uk/collection/2704896/portrait-of-four-swazi-women"
+    ],
+    [
+      "英国王室收藏信托，恩赫兰加诺访问同页相片 RCIN 2704895",
+      "https://www.rct.uk/collection/2704895/royal-visit-to-goedgegun-now-nhlangano-swaziland-south-africa"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "斯威士兰近现代组图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。横跨一肩的深色窄带和成排浅圆饰可辨；衣服覆盖方式和肩以下路径为补足。",
+    "promptSummary": "另一位年长模特展示右肩斜跨深带和一排浅圆饰；衣物以素色补足。"
+  }
+}

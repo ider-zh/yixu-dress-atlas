@@ -1,0 +1,52 @@
+{
+  "id": "sz-london-delegate-fur-shoulder-1963",
+  "title": "伦敦制宪谈判斯威士代表的浅毛饰与斑纹围衣",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "地点未详或跨境记录",
+  "eswatiniPeriod": "宪制改革与自治",
+  "date": 1963,
+  "yearRange": [
+    1963,
+    1963
+  ],
+  "when": "1963 年 1 月（档案照片）",
+  "indexPlace": "斯威士兰 · 英国伦敦兰开斯特宫制宪会议，埃斯瓦蒂尼代表团跨境档案",
+  "place": "英国伦敦兰开斯特宫制宪会议，埃斯瓦蒂尼代表团跨境档案",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片与服饰史研究",
+    "制宪会议",
+    "代表团",
+    "毛饰",
+    "围衣"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片与服饰史研究",
+  "material": "黑白照片可辨浅而柔软的毛状饰边及腰间点斑；无法由影像鉴定毛皮种类或完整纹样。",
+  "short": "研究图 1 最左侧代表在后肩与两侧垂挂浅色窄毛饰，腰围斑点纹布，肩臂保持外露，整体以高明暗反差为特征。",
+  "background": "Hlengiwe Portia Dlamini 重刊斯威士兰国家档案馆的 S.T.M. Sukati 相册，记录 1963 年代表团在伦敦讨论宪制时的地方礼服。相关照片也记录成员在同一会议期间穿西式套装。",
+  "caveat": "使用图 1 中最左代表的衣饰位置和外观。桌面遮挡其下装，围布长度、原色和鞋为展示推定；影像未能证实斑纹材质。",
+  "sources": [
+    [
+      "Dlamini，《Photographs as Complementary Sources of the History of Swaziland》，图 1，S.T.M. Sukati 相册第 6 件",
+      "https://doi.org/10.1080/02582473.2017.1332085"
+    ],
+    [
+      "上述文章及图版在线副本",
+      "https://www.academia.edu/82513216/Photographs_as_Complementary_Sources_of_the_History_of_Swaziland_The_Case_of_the_Visual_Images_of_the_Makers_of_Swazilands_Pre_Independence_Constitution"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "斯威士兰近现代组图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。最左人物在侧肩及身前垂下浅毛饰并配斑纹腰衣，与示意对应；原照不支持判断兽皮类型与裙长。",
+    "promptSummary": "旋转为新站姿，以同一人物衣饰为据呈现浅色窄长毛饰及斑纹围衣，脚部以简素方式示意。"
+  }
+}

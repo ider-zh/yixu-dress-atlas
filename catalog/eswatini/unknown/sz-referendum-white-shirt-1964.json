@@ -1,0 +1,52 @@
+{
+  "id": "sz-referendum-white-shirt-1964",
+  "title": "1964 年公投排队男子的浅领衬衣与深长裤",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "地点未详或跨境记录",
+  "eswatiniPeriod": "宪制改革与自治",
+  "date": 1964,
+  "yearRange": [
+    1964,
+    1964
+  ],
+  "when": "1964 年 1 月 19 日（公投日期）",
+  "indexPlace": "斯威士兰 · 当时的斯威士兰，新闻片与研究图注未标投票站地点",
+  "place": "当时的斯威士兰，新闻片与研究图注未标投票站地点",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "同期新闻片及历史研究",
+    "日常男装",
+    "投票",
+    "衬衣",
+    "长裤"
+  ],
+  "evidence": true,
+  "evidenceType": "同期新闻片及历史研究",
+  "material": "黑白影片可辨浅色长袖衬衫的软领及与深色裤子的明暗反差；原衣料和具体颜色未载。",
+  "short": "排队人群靠左前景的男子穿浅色翻领长袖衬衫并扎进深长裤，衬衣领口松开，手扶髋部使高腰线仍可见。",
+  "background": "英国百代新闻片记录 1964 年的斯威士兰宪制公投。Hlengiwe Portia Dlamini 的历史研究以对应队伍画面作图 12，并标明该场公投于 1 月 19 日举行。",
+  "caveat": "只取图 12 中约五分之一画幅处的男子衣物；鞋面、裤脚细节与原色不详。",
+  "sources": [
+    [
+      "Dlamini，研究图 12，1964 年宪制公投的排队选民",
+      "https://www.academia.edu/figures/25590281/figure-12-electorate-in-the-constitution-referendum-source"
+    ],
+    [
+      "British Pathé，《Voting New Style》，胶片号 1749.08",
+      "https://www.youtube.com/watch?v=3rHTL7D5vZI"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "斯威士兰近现代组图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。放大对照靠左前景浅翻领、袖长、扎入深长裤与上腰线，复原符合；鞋与具体褶线属补足。",
+    "promptSummary": "以平实全身站姿表现浅色开领衬衣与高腰深色长裤之间的轮廓反差。"
+  }
+}

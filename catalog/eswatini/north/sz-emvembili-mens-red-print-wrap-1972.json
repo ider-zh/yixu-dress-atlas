@@ -1,0 +1,48 @@
+{
+  "id": "sz-emvembili-mens-red-print-wrap-1972",
+  "title": "恩文比利男子的橙边斜披印花布",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "霍霍北部山地",
+  "eswatiniPeriod": "独立初期宪政",
+  "date": 1972,
+  "yearRange": [
+    1972,
+    1972
+  ],
+  "when": "1972 年 2 月 8 日（原照著录）",
+  "indexPlace": "斯威士兰 · 北部霍霍区，恩文比利（Emvembili）",
+  "place": "北部霍霍区，恩文比利（Emvembili）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地点与年份的纪实摄影",
+    "emahiya",
+    "印花布",
+    "斜披",
+    "分层围裹"
+  ],
+  "evidence": true,
+  "evidenceType": "有地点与年份的纪实摄影",
+  "material": "照片可见橙红宽边与白、黑、褐的重复纹带，下段还出现浅褐层及红底印花层；纤维未载。",
+  "short": "男子将橙边大印花布搭扣在右肩，大幅布身斜穿前胸；露出的左上臂有浅色宽条。下部可辨红底印纹与浅褐叠层。",
+  "background": "照片图注将男子记录为德拉米尼宗族成员，并称其穿的传统围裹布为 emahiya。档案把拍摄地标在霍霍以北的一处村落。",
+  "caveat": "印花细单元依可辨大色带和比例近似，颜色以原彩照为据；去除手中物，人物与站姿另作。",
+  "sources": [
+    [
+      "Ludo Kuipers，OzOutback 纪实摄影、图注与摄影日期",
+      "https://ozoutback.au/Swaziland/people/slides/1972020808.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "埃斯瓦蒂尼早期图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原图的右肩橙边搭布和大纹带、左上臂浅箍以及褐层叠红下围均对应。两图采用不同姿势，精细纹样近似。",
+    "promptSummary": "在独立全身站姿中再现右肩结、橙边斜披、左上臂浅带及分层印花布。"
+  }
+}

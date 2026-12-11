@@ -1,0 +1,42 @@
+{
+  "id": "sz-watts-child-belted-tunic-1922",
+  "title": "1922 年刊照中幼童的浅色束腰长衫",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "地点未详或跨境记录",
+  "eswatiniPeriod": "英国保护时期",
+  "date": 1922,
+  "when": "1922 年出版，原片日期未注明",
+  "indexPlace": "斯威士兰 · 斯威士兰，档案图版未注明拍摄地点",
+  "place": "斯威士兰，档案图版未注明拍摄地点",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史出版物所载照片",
+    "童装",
+    "束腰长衫",
+    "长袜"
+  ],
+  "evidence": true,
+  "evidenceType": "历史出版物所载照片",
+  "material": "灰阶照片可见浅色织物、腰部收拢和深色足部衣着，原配色与织物成分未载。",
+  "short": "图版右侧幼童穿浅色长袖衣，腰部束紧，腰下衣摆向外散开，膝下露出较深袜鞋。",
+  "background": "C. C. Watts 在《Dawn in Swaziland》的同一张图版中并列成人和幼童。本条聚焦右侧幼童，呈现当时有照片记录的另一种童装轮廓。",
+  "caveat": "出版年用于索引，拍摄年、人物身份和地点未见于图注。原照分辨率不足以明确衣领、针脚及鞋扣。",
+  "sources": [
+    [
+      "C. C. Watts，《Dawn in Swaziland》，1922 年，图版第 42 个 PDF 页",
+      "https://upload.wikimedia.org/wikipedia/commons/2/27/Dawn_in_Swaziland_%28IA_dawninswaziland00watt%29.pdf#page=42"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "斯威士兰史料图像交叉复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照右侧幼童附近档案扫描，重现浅色长袖、较高束腰、及膝下摆和深色小腿轮廓。腰带扣、领口和鞋细部未由照片确认。",
+    "promptSummary": "独立儿童全身站姿展示浅色长袖束腰衣、外展下摆和深色袜鞋。"
+  }
+}

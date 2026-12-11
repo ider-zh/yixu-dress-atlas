@@ -1,0 +1,48 @@
+{
+  "id": "sz-waterford-child-pinafore-1995",
+  "title": "沃特福德幼儿照片中的浅袖衫与深花围搭",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "姆巴巴内、洛班巴与曼齐尼",
+  "eswatiniPeriod": "1973 年后政制变迁",
+  "date": 1995,
+  "yearRange": [
+    1995,
+    1995
+  ],
+  "when": "1995 年（校刊图注）",
+  "indexPlace": "斯威士兰 · 姆巴巴内（Mbabane），沃特福德卡姆赫拉巴学前教育项目",
+  "place": "姆巴巴内（Mbabane），沃特福德卡姆赫拉巴学前教育项目",
+  "group": [
+    "婴幼儿",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "学校档案照片",
+    "童装",
+    "围搭",
+    "上衣",
+    "日常"
+  ],
+  "evidence": true,
+  "evidenceType": "学校档案照片",
+  "material": "黑白印本保留浅色袖衫与深色上覆图案，原色和纤维未知。",
+  "short": "合照正中的孩子穿浅色长袖，上身前方覆一块带浅纹的深色围搭，可辨浅线围出的上边，穿套方式未见全貌。",
+  "background": "Zenzele Gambe 的学位论文转录沃特福德学校校刊 1995 年照片，记录学校学生与学前教育项目里的孩子相处。只取图中正中人物的童装。",
+  "caveat": "深色前片可能是罩裙或带搭片的背心，原照不能定其背部。图以灰阶示意，肩带、裤和鞋为补足。照片未注明姓名和年龄。",
+  "sources": [
+    [
+      "Zenzele Gambe，沃特福德校史研究，图 4.3，转刊 1995 年档案照片",
+      "https://repository.up.ac.za/bitstream/handle/2263/78644/Gambe_Waterford_2020.pdf?isAllowed=y&sequence=4#page=137"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "埃斯瓦蒂尼早期图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。放大原照能分辨浅长袖配深色胸腹搭片，画中搭片保留深底浅形与窄肩线。实体结构、色相、裤鞋和具体纹样只能视为示意。",
+    "promptSummary": "用新人物展示浅长袖衫及深色有浅色散纹的前搭片，以中性灰度补足未见下装。"
+  }
+}

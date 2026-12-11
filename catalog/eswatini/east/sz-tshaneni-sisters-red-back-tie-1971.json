@@ -1,0 +1,49 @@
+{
+  "id": "sz-tshaneni-sisters-red-back-tie-1971",
+  "title": "察内尼儿童的浅裙与红色背婴束带",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "卢邦博东部低地与山地",
+  "eswatiniPeriod": "独立初期宪政",
+  "date": 1971,
+  "yearRange": [
+    1971,
+    1971
+  ],
+  "when": "1971 年 5 月 25 日（原照著录）",
+  "indexPlace": "斯威士兰 · 东部卢邦博区，察内尼（Tshaneni）",
+  "place": "东部卢邦博区，察内尼（Tshaneni）",
+  "group": [
+    "女性",
+    "儿童",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地点与年份的纪实摄影",
+    "红色束带",
+    "背婴",
+    "浅色裙",
+    "日常"
+  ],
+  "evidence": true,
+  "evidenceType": "有地点与年份的纪实摄影",
+  "material": "原照可辨褪浅布裙、有小褶的短袖和红色束带。材质、折边与实际固定方法未载。",
+  "short": "姐姐穿宽松的浅色短袖裙，红色布带搭过肩头并在胸前结扎，背着妹妹。前方下垂的红带和浅衣形成明显对照。",
+  "background": "摄影页明确称照片中是正在照看年幼妹妹的女孩，拍摄地为东北的察内尼。这是一张有日期的家庭照护穿着记录。",
+  "caveat": "原照没有完整展示束带从背后穿过的路线，示意图补足受力和婴衣。画中短裤为补足。",
+  "sources": [
+    [
+      "Ludo Kuipers，OzOutback 纪实摄影、图注与摄影日期",
+      "https://ozoutback.au/Swaziland/children/slides/1971052501.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "埃斯瓦蒂尼早期图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅短袖裙、红前领结和背着的幼儿均在原彩照可见且对应；完全穿戴的连接关系合理，短裤作展示补足。",
+    "promptSummary": "按有地点和日期的纪实照示意浅裙、短袖褶与胸前红束带，借独立站姿展示背婴关系。"
+  }
+}

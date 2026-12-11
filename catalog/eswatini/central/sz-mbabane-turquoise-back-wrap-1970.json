@@ -1,0 +1,49 @@
+{
+  "id": "sz-mbabane-turquoise-back-wrap-1970",
+  "title": "姆巴巴内街头的青蓝方格背婴毯",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "姆巴巴内、洛班巴与曼齐尼",
+  "eswatiniPeriod": "独立初期宪政",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年 2 月 13 日（原照著录）",
+  "indexPlace": "斯威士兰 · 姆巴巴内（Mbabane），今瓜米勒街（Gwamile Street）",
+  "place": "姆巴巴内（Mbabane），今瓜米勒街（Gwamile Street）",
+  "group": [
+    "女性",
+    "成人",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地点与年份的纪实摄影",
+    "背婴",
+    "方格",
+    "毯饰",
+    "街头日常"
+  ],
+  "evidence": true,
+  "evidenceType": "有地点与年份的纪实摄影",
+  "material": "彩照可见青蓝底、白线与暗蓝线交织形成的大方格，毯下缘有短穗。纤维未记。",
+  "short": "画面中间背婴妇女穿锈红无袖上衣，下搭深底青蓝横纹裙。青蓝方格毯兜住婴儿，毯下短穗盖住裙面。",
+  "background": "摄影师在姆巴巴内街上拍摄了这位带孩子出行的妇女。随图注记指出她以隆起的 sicolo 发式示已婚，孩子束在背上。",
+  "caveat": "原相中的婴儿衣物大部分藏在毯内，毯的前端与妇女鞋履被遮挡。示意图补足前襟受力、鞋和婴衣；发式以轮廓呈现。",
+  "sources": [
+    [
+      "Ludo Kuipers，OzOutback 纪实摄影、图注与摄影日期",
+      "https://ozoutback.au/Swaziland/people/slides/1970021301.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "埃斯瓦蒂尼早期图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原彩照中间人物的锈红背心、青绿方格长披毯带垂穗与深底横纹裙均有对应。绑布搭肩及鞋面只作展示。",
+    "promptSummary": "另作侧后站姿展示青蓝白格有穗背婴毯、锈红上衣、横纹深裙与盘高发式。"
+  }
+}

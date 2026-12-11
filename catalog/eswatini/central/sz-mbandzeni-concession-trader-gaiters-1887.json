@@ -1,0 +1,52 @@
+{
+  "id": "sz-mbandzeni-concession-trader-gaiters-1887",
+  "title": "1887 年王居访客的圆顶遮阳帽与长绑腿",
+  "country": "斯威士兰",
+  "region": "非洲",
+  "eswatiniRegion": "姆巴巴内、洛班巴与曼齐尼",
+  "eswatiniPeriod": "恩格瓦内与斯威士王国形成",
+  "date": 1887,
+  "yearRange": [
+    1887,
+    1887
+  ],
+  "when": "1887 年（Alan R. Booth 刊载图注）",
+  "indexPlace": "斯威士兰 · 姆班德泽尼王居，今斯威士兰中部王廷区域；合影未标具体建筑",
+  "place": "姆班德泽尼王居，今斯威士兰中部王廷区域；合影未标具体建筑",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史合照和研究著录",
+    "遮阳帽",
+    "外套",
+    "长绑腿",
+    "来访商人"
+  ],
+  "evidence": true,
+  "evidenceType": "历史合照和研究著录",
+  "material": "黑白照片可辨外套的相对浅色、圆顶短帽檐及深色硬挺绑腿；原物颜色、帽芯及靴皮种类未载。",
+  "short": "合照中部偏左、双手收在腰际的访客戴浅圆顶遮阳帽，穿浅纽扣外衣，衣摆有贴袋。长裤收束在齐小腿的深色长绑腿里。",
+  "background": "Alan R. Booth 将国家档案馆的同场照片标为 1887 年，记载欧洲特许权寻求者在姆班德泽尼王居。Forrester 和 Laterza 的研究再次刊印这张历史照片。",
+  "caveat": "此着装只对应合照中一名欧洲访客。腿部衣物在照片中可能把长靴与绑腿连成一体，图用深色绑腿表现可见高度。未确定具体王居建筑。",
+  "sources": [
+    [
+      "Forrester 和 Laterza，埃斯瓦蒂尼发展历史研究，第 12 页的王居合照",
+      "https://www.sahee.org/pdfs/ForresterLaterzaDevEswatini.pdf#page=12"
+    ],
+    [
+      "Alan R. Booth，《Swaziland: Tradition and Change in a Southern African Kingdom》，图版索引列出 1887 年",
+      "https://api.pageplace.de/preview/DT0400.9781000241884_A38620981/preview-9781000241884_A38620981.pdf#page=10"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。比对左侧第三名站者可辨浅圆顶帽、浅纽扣外衣和深色齐小腿覆盖；确切色彩、贴袋和靴腿连接为示意。",
+    "promptSummary": "独立模特展示浅圆顶短宽檐遮阳帽、前排扣和贴袋短外衣、收进深色长绑腿的裤腿。"
+  }
+}
