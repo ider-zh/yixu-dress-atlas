@@ -1,0 +1,47 @@
+{
+  "id": "rw-butare-ishabure-fringe-c1930",
+  "title": "布塔雷地区年轻女孩的 ishabure 穗边围饰",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "南部高地与尼扬扎",
+  "rwandaPeriod": "比利时占领与国际联盟委任",
+  "date": 1930,
+  "when": "约 1930 年（明信片收藏者估年）",
+  "indexPlace": "卢旺达 · 南部省布塔雷（当时的 Astrida）地区",
+  "place": "南部省布塔雷（当时的 Astrida）地区",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "腰围",
+    "长穗",
+    "女孩服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "此张原照的收藏者识读为皮革流苏围饰；以棕色示意，真实颜色未详。",
+  "short": "合照右起第二位年轻女孩的腰部束有一圈深色围饰，下接成束窄长材料，垂至小腿附近。",
+  "background": "皮埃尔·加莱兹所藏明信片题为阿斯特里达一带的一户家庭，推测摄于约 1930 年。其馆藏说明将女孩的腰部穿着称为 ishabure，并提醒这次家庭合照可能为摄影师布置。",
+  "caveat": "底图未记录准确日期、姓名或地点，穿着者为女孩但确切年龄未详。生成图采用另一位成年模特，并加素色上衣与打底裙以展示穗边结构。",
+  "sources": [
+    [
+      "皮埃尔·加莱兹明信片档案，《阿斯特里达地区一户家庭》",
+      "https://www.flickr.com/photos/pgkivu/16806259966"
+    ],
+    [
+      "卢旺达文化遗产学院，《卢旺达服饰演变》",
+      "https://artsandculture.google.com/story/the-evolution-of-fashion-in-rwanda-rwanda-cultural-heritage-academy/0AXhd6Bj8G1ZHQ?hl=en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "西北地区图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照右起第二位的深色腰部带与垂至小腿的窄穗一致；新增浅上衣、衬裤和鞋为展陈配搭。",
+    "promptSummary": "局部史料的束腰和密集皮质长穗，示范使用成年模特和不透的打底衣。"
+  }
+}

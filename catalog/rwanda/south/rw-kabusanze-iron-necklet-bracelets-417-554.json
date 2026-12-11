@@ -1,0 +1,55 @@
+{
+  "id": "rw-kabusanze-iron-necklet-bracelets-417-554",
+  "title": "卡布桑泽早期铁器时代的铁颈环与腕环",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "南部高地与尼扬扎",
+  "rwandaPeriod": "早期聚落与卢旺达王国",
+  "date": 485,
+  "yearRange": [
+    417,
+    554
+  ],
+  "when": "公元417–554年（墓填木炭校准，2σ）",
+  "indexPlace": "卢旺达 · 卢旺达南部卡布桑泽（Kabusanze）遗址",
+  "place": "卢旺达南部卡布桑泽（Kabusanze）遗址",
+  "group": [
+    "成人"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古实物",
+    "早期铁器时代",
+    "铁颈环",
+    "铁腕环",
+    "乌雷韦"
+  ],
+  "evidence": true,
+  "evidenceType": "考古实物",
+  "material": "锻铁；金相分析显示颈环与腕环采用方截面铁条弯制。",
+  "short": "保护处理后的实物图自左起前三件为较宽的弧形颈环与两件较小的腕环，现存腐蚀与残断。此处示意其在颈部与腕部的位置。",
+  "background": "2007年发掘的卡布桑泽墓葬有乌雷韦陶器与多件铁饰。颈环和两件腕环在成人遗骸侧方发现。牙齿萌出支持成年判断，研究者依据下颌形态推测其为男性。测年由随葬情境的木炭样本 OxA-19518 得出。",
+  "caveat": "年代是墓填木炭的校准区间，铁饰未直接测年。物件在遗骸一侧，未记录在颈、腕原位。示范用现代素衣作底衬，并推定环的位置、开口及无腐蚀时的外观；史料无法恢复完整衣着或判断三件是否同时佩戴。",
+  "sources": [
+    [
+      "Giblin、Clement 与 Humphris 考古论文，第45卷第3期，表1与图11",
+      "https://doi.org/10.1080/0067270X.2010.521677"
+    ],
+    [
+      "原论文图11，卡布桑泽，铁饰保护处理后",
+      "https://www.academia.edu/figures/3056196/figure-11-kabusanze-iron-objects-after-conservation-from"
+    ],
+    [
+      "考古论文公开抄存版，墓葬情境及人体年龄判断",
+      "https://www.researchgate.net/publication/233235362_An_Urewe_burial_in_Rwanda_exchange_health_wealth_and_violencec_AD_400"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。图版自左第一件大弧与其后两件小环分别对应展示中的颈环及双腕小环。尺寸、开口、金属表面和位置均为示意。",
+    "promptSummary": "现代素衬真人示意三件方截面铁饰，保留一大弧形颈环及两枚近圆小环，原图最右铁圆盘不示意。"
+  }
+}

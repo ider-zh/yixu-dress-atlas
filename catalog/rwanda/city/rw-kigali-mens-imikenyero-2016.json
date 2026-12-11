@@ -1,0 +1,52 @@
+{
+  "id": "rw-kigali-mens-imikenyero-2016",
+  "title": "基加利婚礼男子的豹纹斜披布 imikenyero",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "基加利",
+  "rwandaPeriod": "1994 年以来",
+  "date": 2016,
+  "yearRange": [
+    2016,
+    2016
+  ],
+  "when": "2016年7月31日（相机记录）",
+  "indexPlace": "卢旺达 · 基加利",
+  "place": "基加利",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "婚礼着装",
+    "单肩披布",
+    "长袖衬衫",
+    "imikenyero"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "白色素织衬衫与黑、黄褐豹斑纹样织物，纤维未明。",
+  "short": "婚礼表演者一身白色有领长袖衬衫，宽黑边的黑、浅黄褐豹纹布盘结于右肩，斜过身前并顺身体垂下。",
+  "background": "维基共享资源所载照片记明歌手本·卡伊兰加（Ben Kayiranga）在基加利一场婚礼表演，并将其服装称为 imikenyero。卢旺达文化遗产机构的服饰史也将 imikenyero 与 imishanana 放在近现代穿衣语境中。",
+  "caveat": "照片取景至大腿附近，包裹布全长、下装与鞋并未完整入镜。复原图采用独立模特，素色长裤及鞋作配搭，豹斑为织物图案示意。",
+  "sources": [
+    [
+      "基加利婚礼纪实照，维基共享资源",
+      "https://commons.wikimedia.org/wiki/File:Ben_Kayiranga_en_Imikenyero_(v%C3%AAtement_traditionnel_rwandais).jpg"
+    ],
+    [
+      "卢旺达文化遗产机构，卢旺达服饰史第35页",
+      "https://www.rwandaheritage.gov.rw/fileadmin/user_upload/RCHA/Publications/Published_Books/IMYAMBARIRE_Y_ABANYARWANDA_MU_NDORERWAMO_Y_UMUCO_N_ITERAMBERE.pdf#page=45"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。白有领长袖、右肩结、宽黑边和浅褐豹纹布相符。完整布垂长及裤鞋属于补足。",
+    "promptSummary": "白色尖领长袖衫，右肩结扎、宽黑边黄褐豹斑布向左斜垂，独立全身展示。"
+  }
+}

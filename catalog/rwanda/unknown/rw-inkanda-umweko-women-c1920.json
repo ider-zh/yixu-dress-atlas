@@ -1,0 +1,43 @@
+{
+  "id": "rw-inkanda-umweko-women-c1920",
+  "title": "皮围衣 inkanda 与束腰带 umweko",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "卢旺达境内地点未详",
+  "rwandaPeriod": "比利时占领与国际联盟委任",
+  "date": 1920,
+  "when": "约 1920 年",
+  "indexPlace": "卢旺达 · 卢旺达，拍摄地点未详",
+  "place": "卢旺达，拍摄地点未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "皮围衣",
+    "腰带",
+    "妇女服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "牛皮及多股束腰饰带，档案未记实物原色。",
+  "short": "原照两名女性身着长皮围衣并束细带。左侧围衣可辨前部叠合和顺腿下垂的衣缘。",
+  "background": "卢旺达文化遗产研究院并列刊出束腰带实物照片与白衣传教会历史照片。书中把两名女性的皮围衣称为 inkanda，腰带称为 umweko。",
+  "caveat": "配图取左侧穿者衣着，围衣搭合边和带结只示意可见结构。素色衬衫、头带、胸前搭合及鞋为展示补足。",
+  "sources": [
+    [
+      "卢旺达文化遗产研究院服饰史，印页 20，白衣传教会照片及腰带实物",
+      "https://www.rwandaheritage.gov.rw/fileadmin/user_upload/RCHA/Publications/Published_Books/IMYAMBARIRE_Y_ABANYARWANDA_MU_NDORERWAMO_Y_UMUCO_N_ITERAMBERE.pdf#page=30"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "卢旺达近现代图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。依据左侧女性可辨的长皮围裹、斜搭前缘与束腰，示范用新模特；头带、衬衫、胸部搭法和鞋均只宜作补足，未复刻手势。",
+    "promptSummary": "以原照左侧围衣及同页束带实物为依据，展示过膝牛皮叠围和细股束带。"
+  }
+}

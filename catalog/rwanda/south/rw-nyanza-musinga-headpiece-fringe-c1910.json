@@ -1,0 +1,49 @@
+{
+  "id": "rw-nyanza-musinga-headpiece-fringe-c1910",
+  "title": "尤希五世穆辛加的高冠与垂穗围衣",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "南部高地与尼扬扎",
+  "rwandaPeriod": "德国保护地与王廷",
+  "date": 1910,
+  "when": "约 1910 年（图录注明刊本年代）",
+  "indexPlace": "卢旺达 · 尼扬扎王廷相关肖像，拍摄地点未记",
+  "place": "尼扬扎王廷相关肖像，拍摄地点未记",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "王廷",
+    "头冠",
+    "围衣",
+    "流苏",
+    "颈饰"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "浅色冠纤维束、织物及细绳饰物。冠束和垂穗的具体纤维不详。",
+  "short": "冠部浅色纤维向外拱垂，耳两侧各有饰束。胸前叠戴细绳串饰，腰胯以浅色宽带绕覆，衣缘垂下成排长穗。",
+  "background": "约 1910 年的德文出版物转载这幅尤希五世穆辛加肖像。后来的卢旺达历史教学资料与王室图集各收录了同一图像。宫廷的地域索引据穆辛加时期的尼扬扎王廷。",
+  "caveat": "约 1910 年对应刊本年代，确切拍摄日期、地点、原色和织料未记录。示范仅呈现穿着构造，内层垫布及足部是补足。",
+  "sources": [
+    [
+      "卢旺达王室历史图集《Gakondo》第 78 页（约 1910 年刊本原图）",
+      "https://royalhouseofrwanda.org/images/gakondo-royal-birthday-edition-dec-20-2017.pdf#page=78"
+    ],
+    [
+      "卢旺达历史教师参考书，第 131 页",
+      "https://www.law.berkeley.edu/archive/files/HRC/Rwanda_resource_book_for_teachers_version_10._rwandan_history_book.pdf#page=133"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "西北地区图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅纤维拱伸冠、两侧小束、胸前多股坠饰以及宽腰包与密垂细穗均可在图集中找见；深底裙让穗束轮廓可读。",
+    "promptSummary": "浅色放射高冠、耳侧两束饰物、数层细绳颈饰和及膝长穗围衣。"
+  }
+}

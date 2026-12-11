@@ -1,0 +1,47 @@
+{
+  "id": "rw-karongi-roadworker-wrap-2013",
+  "title": "卡龙吉湖岸劳作时的旋纹印花围裳",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "西部与基伍湖沿岸",
+  "rwandaPeriod": "1994 年以来",
+  "date": 2013,
+  "yearRange": [
+    2013,
+    2013
+  ],
+  "when": "2013 年 6 月（摄影者标注）",
+  "indexPlace": "卢旺达 · 卡龙吉（Karongi，基布耶郊外）",
+  "place": "卡龙吉（Karongi，基布耶郊外）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "现场照片",
+    "印花围裳",
+    "头巾",
+    "劳作"
+  ],
+  "evidence": true,
+  "evidenceType": "现场照片",
+  "material": "土黄色长围布印有深色回旋纹，浅褐色短袖上衣和多褶头巾；纤维未详。",
+  "short": "湖岸道路劳作照片中，最左侧女性用浅褐头巾将头发包起，穿浅色短袖上衣与深色旋纹长围裳。",
+  "background": "摄影者亚当·琼斯的现场照片记录基布耶郊外湖岸的道路作业。旁边穿戴者另有条纹上衣和肩背裹布，显示同一作业场合并存的搭配。",
+  "caveat": "照片主要从背侧看见这套衣物，裙前的固定方式和鞋由示范补足。现有色彩存在逆光影响。",
+  "sources": [
+    [
+      "亚当·琼斯，《在基布耶郊外修路的女性》，原图与摄影日期",
+      "https://commons.wikimedia.org/wiki/File:Women_Doing_Roadwork_-_Outside_Kibuye_(Karongi)_-_Rwanda_(8970985954).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "卢旺达南部史料与图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。彩照靠左劳动者浅棕短袖、束头巾与深棕及暗橙相间的长围裙相符；花型、围搭和鞋子呈现取样示意。",
+    "promptSummary": "从照片最左工作者提取浅褐短袖、横褶头巾和土底大回旋纹长裙，由新模特展示正侧。"
+  }
+}

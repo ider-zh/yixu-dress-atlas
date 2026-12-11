@@ -1,0 +1,42 @@
+{
+  "id": "rw-goatskin-child-wrap-before-1920",
+  "title": "儿童的山羊皮围衣与肩披",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "卢旺达境内地点未详",
+  "rwandaPeriod": "比利时占领与国际联盟委任",
+  "date": 1919,
+  "when": "1920 年以前（档案上限）",
+  "indexPlace": "卢旺达 · 卢旺达，拍摄地点未详",
+  "place": "卢旺达，拍摄地点未详",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "山羊皮",
+    "围衣",
+    "叠穿"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "山羊皮。旧照仅保留深浅，图中色调为示意。",
+  "short": "照片中的两名孩子都以皮片围腰，右侧孩子另外披一块皮片，上下两部分的皮面和边缘都可分辨。",
+  "background": "卢旺达文化遗产研究院引用白衣传教会档案，说明 uruhu rw’ihene（山羊皮）可作为围衣和肩披。在这张照片中，同一材料有两种包覆方式。",
+  "caveat": "1920 年是原图的年代上限，归档沿用该上限。素衫和长裤用于完整展示，皮料原色及背面固定方式未详。",
+  "sources": [
+    [
+      "卢旺达文化遗产研究院服饰史，印页 14；引自 Kanimba 与 Van Pee，白衣传教会照片",
+      "https://www.rwandaheritage.gov.rw/fileadmin/user_upload/RCHA/Publications/Published_Books/IMYAMBARIRE_Y_ABANYARWANDA_MU_NDORERWAMO_Y_UMUCO_N_ITERAMBERE.pdf#page=24"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "卢旺达近现代图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照所示右侧儿童的上身浅暗斑皮片、分层深色围衣、不齐衣缘及围腰关系相互对应；现代素色底衣和裤用作覆盖，未复制脸和姿势。",
+    "promptSummary": "以原照右侧孩子为服装依据，示范分开的山羊皮肩披与腰围。"
+  }
+}

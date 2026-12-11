@@ -1,0 +1,56 @@
+{
+  "id": "rw-mulera-impuzu-rain-hood-1907",
+  "title": "穆莱拉男子的榕皮披衣与蕉叶雨篷",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "北部火山区与高地",
+  "rwandaPeriod": "德国保护地与王廷",
+  "date": 1907,
+  "yearRange": [
+    1907,
+    1908
+  ],
+  "when": "1907–1908 年考察时期",
+  "indexPlace": "卢旺达 · 北部穆莱拉（Mulera）历史地区，鲁亨盖里一带",
+  "place": "北部穆莱拉（Mulera）历史地区，鲁亨盖里一带",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "impuzu",
+    "树皮布",
+    "sinde",
+    "防雨"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "披衣为捶打的树皮布；雨篷为缝覆香蕉叶的木条骨架。",
+  "short": "一位男子穿左肩打结的树皮布披衣 impuzu，头顶的蕉叶雨篷 sinde 向肩背延展。",
+  "background": "扬·切卡诺夫斯基编纂的《德国中非考察科学成果》第七卷用图版 23 与配文说明雨篷骨架、覆叶方法和披衣结的位置。卢旺达文化遗产局在服饰研究中说明 impuzu 所用的是榕属树皮。",
+  "caveat": "照片为单色影像，示范图依材料示意色泽。蕉叶的缝线布局、披衣内搭、足部细节由现代展示补足。",
+  "sources": [
+    [
+      "1907–1908 年德国中非考察成果图版 23",
+      "https://upload.wikimedia.org/wikipedia/commons/f/f0/Wissenschaftliche_ergebnisse_der_Deutschen_Zentral-Africa-Expedition%2C_1907-1908_-_unter_F%C3%BChrung_Adolf_Friedrichs%2C_herzogs_zu_Mecklenburg_%28IA_wissenschaftlich07adol%29.pdf#page=101"
+    ],
+    [
+      "图版 23 对应配文，印本第 14 页",
+      "https://upload.wikimedia.org/wikipedia/commons/f/f0/Wissenschaftliche_ergebnisse_der_Deutschen_Zentral-Africa-Expedition%2C_1907-1908_-_unter_F%C3%BChrung_Adolf_Friedrichs%2C_herzogs_zu_Mecklenburg_%28IA_wissenschaftlich07adol%29.pdf#page=26"
+    ],
+    [
+      "卢旺达文化遗产局《服饰的文化与发展》",
+      "https://www.rwandaheritage.gov.rw/fileadmin/user_upload/RCHA/Publications/Published_Books/IMYAMBARIRE_Y_ABANYARWANDA_MU_NDORERWAMO_Y_UMUCO_N_ITERAMBERE.pdf"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "卢旺达南部史料与图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅叶状长雨篷自头部拱下至肩和上臂，两侧短横节边与前部一肩束合的浅色下垂披布在底图可见；叶色与腰下织物色调是示意。",
+    "promptSummary": "左肩系结的树皮披衣及头顶延至肩背的蕉叶雨篷，灰棕调展陈。"
+  }
+}

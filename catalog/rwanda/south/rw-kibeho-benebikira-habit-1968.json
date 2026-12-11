@@ -1,0 +1,52 @@
+{
+  "id": "rw-kibeho-benebikira-habit-1968",
+  "title": "基贝霍创校教师的白头巾和褶裙",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "南部高地与尼扬扎",
+  "rwandaPeriod": "独立与第一共和国",
+  "date": 1968,
+  "yearRange": [
+    1968,
+    1968
+  ],
+  "when": "1968 年（所刊照片标注）",
+  "indexPlace": "卢旺达 · 南部省尼亚鲁古鲁区基贝霍（Kibeho）",
+  "place": "南部省尼亚鲁古鲁区基贝霍（Kibeho）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "校务",
+    "修会服装",
+    "头巾",
+    "褶裙"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "白头巾与深色裙服；原照为黑白，织物原色与纤维未详。",
+  "short": "基贝霍学校的历史照片显示，车门旁的女教师佩圆弧额缘的白头巾，穿深色翻领长袖上衣及收腰的深色下裙；裙身有竖向宽褶。",
+  "background": "本地新闻机构 KT Press 在对贝内比基拉修会成员让-巴蒂斯特·穆卡纳霍的采访中，刊出这张摄于 1968 年、标为基贝霍 Groupe Scolaire Mère du Verbe 的旧照。穆卡纳霍是这所学校的创校负责人。",
+  "caveat": "黑白照片仅提供服装灰阶，背面剪裁和衣料未能确认。配图使用另择成年模特，完整呈现褶裙及素鞋。",
+  "sources": [
+    [
+      "KT Press 采访，1968 年基贝霍照片及图注",
+      "https://www.ktpress.rw/2023/07/at-90-sr-mukanaho-pioneer-in-rwandas-education-has-more/"
+    ],
+    [
+      "照片直达（KT Press）",
+      "https://www.ktpress.rw/wp-content/uploads/2023/07/IMG_6350-scaled.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。历史照车门旁人物的弧形白巾前缘、深色翻领长袖与收腰垂褶均可对应。鞋、头巾后幅和裙长细节按示范补足。",
+    "promptSummary": "用另一位成年模特展示原照圆弧白巾、深灰长袖翻领、腰线和褶裙。"
+  }
+}

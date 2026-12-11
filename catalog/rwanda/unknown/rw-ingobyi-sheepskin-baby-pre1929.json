@@ -1,0 +1,44 @@
+{
+  "id": "rw-ingobyi-sheepskin-baby-pre1929",
+  "title": "羊皮背婴兜 ingobyi",
+  "country": "卢旺达",
+  "region": "非洲",
+  "rwandaRegion": "卢旺达境内地点未详",
+  "rwandaPeriod": "比利时占领与国际联盟委任",
+  "date": 1929,
+  "when": "1929 年以前（刊载上限）",
+  "indexPlace": "卢旺达 · 卢旺达，拍摄地点未详",
+  "place": "卢旺达，拍摄地点未详",
+  "group": [
+    "女性",
+    "成人",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "背婴",
+    "羊皮",
+    "育儿服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "研究记录常用羊皮，毛面向外。照片不能确认这件背兜皮革的动物种属。",
+  "short": "左侧成人把婴儿背在浅色毛面兜内，婴儿头部在卷边上方。皮兜外沿向成人躯干一侧弯收。",
+  "background": "卢旺达文化遗产研究院复刊了 J. Dardenne 所摄影像。照片于 1929 年在《Le miroir du Congo Belge》刊载。研究院同时记录了 ingobyi 的折缘和穿束结构。",
+  "caveat": "背兜的照片只见背和侧部。示范根据可见兜缘与包覆形态展示，成人内搭和婴儿衣物用于遮盖，胸前结法不在图中。",
+  "sources": [
+    [
+      "卢旺达文化遗产研究院服饰史，印页 17，Dardenne 历史照片",
+      "https://www.rwandaheritage.gov.rw/fileadmin/user_upload/RCHA/Publications/Published_Books/IMYAMBARIRE_Y_ABANYARWANDA_MU_NDORERWAMO_Y_UMUCO_N_ITERAMBERE.pdf#page=27"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "卢旺达近现代图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。与原照左侧成人的浅色背兜、深色卷口及婴儿头高于兜缘近似；新模特转成背侧视图，胸部固定处不可见，深色内搭为覆盖所用。",
+    "promptSummary": "以照片左侧成人的浅色毛面背兜和翻卷轮廓为依据，使用新人物、不同角度展示。"
+  }
+}
