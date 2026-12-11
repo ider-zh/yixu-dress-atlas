@@ -1,0 +1,53 @@
+{
+  "id": "ls-maseru-royal-wedding-maid-of-honour-1962",
+  "title": "马塞卢王室婚礼首席伴娘的浅色蕾丝礼服",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "西部低地、马塞卢与莫里贾",
+  "lesothoPeriod": "自治与独立准备",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年（王室婚礼及其杂志报道）",
+  "indexPlace": "莱索托 · 马塞卢婚礼，杂志封面照片的实际拍摄地点未详",
+  "place": "马塞卢婚礼，杂志封面照片的实际拍摄地点未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "同期杂志照片与服装史研究",
+    "首席伴娘",
+    "蕾丝",
+    "手套",
+    "面纱",
+    "马丁·莫莱费"
+  ],
+  "evidence": true,
+  "evidenceType": "同期杂志照片与服装史研究",
+  "material": "彩色印刷可辨浅色蕾丝袖、轻薄面纱、网纹手套和浅色带状装饰。印刷色可能与实物有差别。",
+  "short": "莫里贾博物馆与档案馆收藏的《Our Africa》封面刊登首席伴娘。浅色礼服露出近肘的花形蕾丝袖、浅领、手套和胸前垂带，头部有薄纱与额上细珠带。",
+  "background": "关于设计师马丁·莫莱费（Martin Molefe）的研究将期刊封面与新闻剪报、访谈相对照，确认他参与莫舒舒二世与玛塞恩特拉·莫杰拉 1962 年婚礼的伴娘服设计。图证保留了该次正式礼服的细节。",
+  "caveat": "原图只刊及腰腹至裙上部，胸前垂带的完整长度、裙下摆、开合和鞋型均作展示补足。模特独立于封面人物。",
+  "sources": [
+    [
+      "《A Case for Black Sartorial History》，图 2，《Our Africa》封面及莫里贾博物馆与档案馆馆藏说明",
+      "https://sajlis.journals.ac.za/pub/article/download/2572/1710#page=8"
+    ],
+    [
+      "同上，第 6–7 页，马塞卢公共典礼及莫莱费设计档案",
+      "https://sajlis.journals.ac.za/pub/article/download/2572/1710#page=7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "莱索托北东图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。珠带、薄纱、花形近肘袖、白手套与胸前垂带均有原像依据；裙下摆为补绘。",
+    "promptSummary": "使用全新人物，核对浅色蕾丝袖、珠带面纱、浅领垂带和手套，完整裙长为展示补足。"
+  }
+}

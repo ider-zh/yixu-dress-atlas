@@ -1,0 +1,45 @@
+{
+  "id": "ls-katse-blue-plaid-wrap-2003",
+  "title": "卡采坝周边山地农作照中的深蓝方格围裹裙",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "东部高地与塞洪洪",
+  "lesothoPeriod": "1993 年宪制以来",
+  "date": 2003,
+  "when": "2003 年刊载，照片拍摄年份未载",
+  "indexPlace": "莱索托 · 卡采坝（Katse）相关山地社区，具体村落未载",
+  "place": "卡采坝（Katse）相关山地社区，具体村落未载",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "机构刊物纪实照片",
+    "卡采坝",
+    "山地",
+    "农作",
+    "腰间围裹",
+    "格纹"
+  ],
+  "evidence": true,
+  "evidenceType": "机构刊物纪实照片",
+  "material": "可见深蓝格纹织物与素色上衣，纤维与鞋履材质未载。",
+  "short": "妇女上身穿深色短袖衣，胸前可见浅色细节；腰间围裹深蓝织物，交错的灰白细线形成大方格。",
+  "background": "联合国环境规划署 2003 年刊物在卡采坝案例中并列刊出卫星图和乡村农作照片。右下角摄影署名为 IRN／Lori Pottinger。",
+  "caveat": "报告标示的 2001 年对应卫星图。田间作物遮挡人物脚踝与鞋履，示意的完整裙边和鞋履为补绘。",
+  "sources": [
+    [
+      "联合国环境规划署，Selected Satellite Images of Our Changing Environment，印页 15",
+      "https://nepa.unep.net/siouxfalls/publications/selected/Selected.pdf#page=32"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "莱索托西部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。放大原报告右图核对深色短袖、浅色前襟和深蓝及浅色交线的大格围布；脚部遮挡处已补绘。",
+    "promptSummary": "以独立站姿呈现深蓝短袖衣、浅色胸前细节和蓝灰方格腰裹。"
+  }
+}

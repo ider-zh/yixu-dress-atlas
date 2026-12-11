@@ -1,0 +1,48 @@
+{
+  "id": "ls-morija-sebeto-hide-apron",
+  "title": "莫里贾馆藏的塞贝托牛皮围裙",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "西部低地、马塞卢与莫里贾",
+  "lesothoPeriod": "1993 年宪制以来",
+  "date": 2021,
+  "when": "2021 年 6 月实物拍摄；原件制作及穿用年代未详",
+  "indexPlace": "莱索托 · 莫里贾博物馆与档案馆藏；原件制作与采集地点未详",
+  "place": "莫里贾博物馆与档案馆藏；原件制作与采集地点未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏实物及田野论文",
+    "牛皮围裙",
+    "珠饰",
+    "塞贝托",
+    "莫里贾博物馆"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物及田野论文",
+  "material": "赭褐牛皮，腰缘附细珠和铜色小饰，两侧有成排珠饰及铜圈装饰。",
+  "short": "2021 年实物照片可辨半月形牛皮裙身、带珠腰缘及两侧近边的折角形密排饰纹，大片赭褐皮面留空。",
+  "background": "塔托·莫科乔（Thato Mokotjo）的比勒陀利亚大学论文记录，塞贝托（sebeto）是巴索托已婚妇女在典礼等场合所穿的一类牛皮围裙。这件样品据记载由莱索托福音传教士采集，保存在莫里贾馆藏。",
+  "caveat": "馆藏未编原始入藏号，制作、采集地点及历史穿用年代均未确定。时间线按实物图录记录年份归类；在原有饰纹之外的上衣、内裙、鞋及腰部穿法为展示补足。",
+  "sources": [
+    [
+      "Thato Mokotjo，比勒陀利亚大学，《Investigation of Artisanal Tanning in Lesotho Communities Using a Setlokoa Cowhide Dress》，图 17a 及第 56 页",
+      "https://repository.up.ac.za/bitstream/handle/2263/83792/Mokotjo_Investigation_2021.pdf?isAllowed=y&sequence=3#page=70"
+    ],
+    [
+      "莫里贾博物馆与档案馆，馆藏介绍",
+      "https://www.morijamuseum.org/collection"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "莱索托北东图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。半月赭褐皮片及两侧折角密排饰纹相符；腰缘细珠与原物近景相比在全身图小图中较难辨。",
+    "promptSummary": "以陌生模特和朴素深色底衣展示赭褐半月形皮裙、带珠腰缘及两侧折线饰片。"
+  }
+}

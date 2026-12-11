@@ -1,0 +1,46 @@
+{
+  "id": "ls-lesotho-highlands-eggshell-disc-beads",
+  "title": "塞洪洪与梅利卡内岩棚的鸵鸟蛋壳圆片珠",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "东部高地与塞洪洪",
+  "lesothoPeriod": "早期聚落与高地社会",
+  "date": -31000,
+  "when": "塞洪洪最早一件来自距今约 33700–31900 年的层位；梅利卡内另有较晚发现",
+  "indexPlace": "莱索托 · 塞洪洪（Sehonghong）与梅利卡内（Melikane）岩棚",
+  "place": "塞洪洪（Sehonghong）与梅利卡内（Melikane）岩棚",
+  "group": [
+    "佩戴者身份未详"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古出土饰件",
+    "蛋壳珠",
+    "高地考古",
+    "身体饰物"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "鸵鸟蛋壳。磨制成小而扁薄的圆片，中央穿孔，部分边缘轻微不圆。",
+  "short": "莱索托东部高地的两个岩棚出土了中央穿孔的小型鸵鸟蛋壳珠。显露在画面正面的薄圆片示意珠径、孔位和厚度。",
+  "background": "Brian A. Stewart 等人检测了来自多个层位的鸵鸟蛋壳珠。塞洪洪样品 I13-170 的年代来自出土层位。研究用锶同位素讨论珠子或蛋壳原料由其他地区进入高地的可能性。",
+  "caveat": "最早年代只对应塞洪洪一件的层位。珠片的串联样式、佩戴位置、人物与其他衣物在图中均属示意。",
+  "sources": [
+    [
+      "Stewart 等，PNAS 论文，表 1 与图 1",
+      "https://sites.lsa.umich.edu/brianstewart/wp-content/uploads/sites/1097/2023/06/Stewart_etal_2020PNAS.pdf"
+    ],
+    [
+      "AAAS EurekAlert，珠片照片及摄影署名",
+      "https://www.eurekalert.org/multimedia/753781"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱南部资料审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。只核对饰件组件。棕白小片依序叠排，薄圆片与穿孔为出土珠形制依据。穿戴位置、珠串组合与灰衣均为示意。",
+    "promptSummary": "在素色服装上展示少量贴近排列、有中心孔的蛋壳薄圆片，人物和串绳均为展示设定。"
+  }
+}

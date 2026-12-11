@@ -1,0 +1,51 @@
+{
+  "id": "ls-butha-buthe-herder-boots-2012",
+  "title": "布塔布泰山地牧人的条纹披毯与长筒靴",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "北部山地与布塔布泰",
+  "lesothoPeriod": "1993 年宪制以来",
+  "date": 2012,
+  "yearRange": [
+    2012,
+    2012
+  ],
+  "when": "2012 年 7 月 12 日",
+  "indexPlace": "莱索托 · 布塔布泰区北部山地（照片带地理坐标）",
+  "place": "布塔布泰区北部山地（照片带地理坐标）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "署名纪实照片",
+    "布塔布泰",
+    "山地",
+    "放牧",
+    "披毯",
+    "长筒靴"
+  ],
+  "evidence": true,
+  "evidenceType": "署名纪实照片",
+  "material": "粗织厚披毯、蓝色牛仔样织物和橄榄绿色长筒靴，披毯纤维未标明。",
+  "short": "成年牧人戴贴头的浅褐条纹软帽。灰褐厚披毯在胸前搭叠，近下缘可见深色平行条纹，蓝裤塞进橄榄绿色长筒靴内。",
+  "background": "署名 tadpolefarm 的照片原题为 Lamb Shepherd，男子怀抱一只羔羊。档案提供拍摄日期和坐标，项目资料将地点归入布塔布泰区。",
+  "caveat": "原图没有交代衣料成分或披毯品牌；示意改作站姿，衣物搭叠边和靴底依可见外形补足。",
+  "sources": [
+    [
+      "tadpolefarm，Lamb Shepherd，原照、拍摄日期与坐标",
+      "https://commons.wikimedia.org/wiki/File:Lamb_Shepherd_-_panoramio.jpg"
+    ]
+  ],
+  "reference": "images/ls-butha-buthe-herder-boots-2012-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "莱索托西部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照与重建均见浅褐条纹软帽、跨胸灰褐条纹披毯、蓝色裤及橄榄色长筒靴；站姿移除羔羊后可见补足下缘。",
+    "promptSummary": "独立全身站姿，展示条纹软帽、灰褐披毯、蓝裤和橄榄色长筒靴。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "tadpolefarm，经 Wikimedia Commons 发布，CC BY-SA 3.0。参考照片全幅，转为 WebP。"
+}

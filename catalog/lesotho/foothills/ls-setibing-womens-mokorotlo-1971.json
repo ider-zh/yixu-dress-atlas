@@ -1,0 +1,52 @@
+{
+  "id": "ls-setibing-womens-mokorotlo-1971",
+  "title": "海塞姆佩妇女的宽檐莫科罗特洛草帽",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "西部山麓与贝雷亚",
+  "lesothoPeriod": "独立初期与政制变迁",
+  "date": 1971,
+  "yearRange": [
+    1971,
+    1971
+  ],
+  "when": "1971 年 1 月 5 日（摄影者著录）",
+  "indexPlace": "莱索托 · 马塞卢以东塞蒂宾的海塞姆佩（Setibing Ha Sempe）",
+  "place": "马塞卢以东塞蒂宾的海塞姆佩（Setibing Ha Sempe）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地点及日期的乡村纪实照片",
+    "草编帽",
+    "莫科罗特洛",
+    "乡村劳作",
+    "格纹围布"
+  ],
+  "evidence": true,
+  "evidenceType": "有地点及日期的乡村纪实照片",
+  "material": "浅褐编织草纤维、深色外衣及蓝灰细格织物，帽草品种未能从照片鉴别。",
+  "short": "照片右前景妇女整理豆荚时戴宽檐草帽，浅褐帽冠略隆起，帽顶有突出的编织环。上身为有短袖与细浅色滚边的深色有领衫，腰腿处见浅细格附布。",
+  "background": "拍摄者在照片说明中把两顶帽子均称为莫科罗特洛（Mokorotlo）。劳作场景显示草帽能够与现代有领短袖衫及裹布搭配使用。",
+  "caveat": "原照坐姿及遮挡限制了下摆和鞋的判断，图示改为站姿并以素鞋补足。衣料颜色按彩照近似。",
+  "sources": [
+    [
+      "Ludo Kuipers，《Village Women》，摄影者档案",
+      "https://ozoutback.com.au/Lesotho/central/slides/1971010513.html"
+    ],
+    [
+      "《The South African Philatelist》，1980 年 2 月，第 29 页，莫科罗特洛草编工艺背景",
+      "https://stampssa.africa/wp-content/uploads/2024/10/Volume-56.-No-2.-February-1980-1.pdf#page=7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "莱索托北东图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。宽檐草帽的突出编织环、深色短袖有领上衣与浅格腰布均可对应；原照坐姿下部遮挡明显。",
+    "promptSummary": "以新人物和站姿展示右前人物的宽檐编草帽及环饰、深色短袖与蓝灰格围布。"
+  }
+}

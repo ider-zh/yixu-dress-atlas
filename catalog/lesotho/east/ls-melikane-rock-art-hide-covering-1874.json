@@ -1,0 +1,47 @@
+{
+  "id": "ls-melikane-rock-art-hide-covering-1874",
+  "title": "梅利卡内岩画摹本中的背覆皮衣意象",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "东部高地与塞洪洪",
+  "lesothoPeriod": "英国保护与开普管治",
+  "date": 1874,
+  "when": "约 1873 年考察，1874 年刊载摹本；原岩画年代未定",
+  "indexPlace": "莱索托 · 梅利卡内（Melikane）岩棚",
+  "place": "梅利卡内（Melikane）岩棚",
+  "group": [
+    "图像人物身份未详"
+  ],
+  "era": "近现代",
+  "tags": [
+    "十九世纪岩画摹本",
+    "背覆",
+    "岩画",
+    "皮衣意象",
+    "史料解读"
+  ],
+  "evidence": true,
+  "evidenceType": "十九世纪岩画摹本",
+  "material": "摹本显示背部赭褐色块。皮质、缝法和系结方式均未能从摹本确认。",
+  "short": "岩画中的数个人兽混合形象背部带有赭褐色块。示意图把可辨的轮廓单独放到一件朴素的背覆衣上，便于观察位置和覆盖方式。",
+  "background": "约瑟夫·奥彭在向导青（Qing）协助下记录莱索托及邻近地区的岩画，1874 年刊载梅利卡内的摹本。此处按资料记录年代归入时间线。",
+  "caveat": "形象带有人与动物混合特征，Mitchell 与 Challis 将背部覆盖物解读为皮披衣。原作年代、现实中是否有对应服装和具体材料仍不明。开口、接缝及内搭均为展示假设。",
+  "sources": [
+    [
+      "Rhodes University，奥彭 1874 年刊稿及岩画摹本",
+      "https://www.ru.ac.za/corylibrary/latestnews/2011-01-23_1521.html"
+    ],
+    [
+      "Mitchell 与 Challis，2008 年对披皮形象的说明及图 8a",
+      "https://www.academia.edu/figures/3947816/figure-8-the-orpen-paintings-at-melikane-shelter-now-poorly"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱南部资料审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。只核对岩画摹本的背覆组件。赭褐色及肩背覆盖部位可与图版对照，皮衣为有注释支持的解读，低垂形态、开口及深色内搭为示意。",
+    "promptSummary": "只示意朴素的赭褐色背覆衣及其覆盖范围，人物和内搭为展示补足。"
+  }
+}

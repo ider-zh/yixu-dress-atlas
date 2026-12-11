@@ -1,0 +1,50 @@
+{
+  "id": "ls-mokhotlong-batlokoa-cowhide-skirt-c1940",
+  "title": "莫霍特隆巴特洛夸成年礼与婚礼牛皮裙",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "东部高地与塞洪洪",
+  "lesothoPeriod": "巴苏陀兰直辖时期",
+  "date": 1940,
+  "when": "按穿着者家史约为 1940 年前后；实物拍摄于 2021 年",
+  "indexPlace": "莱索托 · 莫霍特隆区（Mokhotlong），利塞伦格及周边",
+  "place": "莫霍特隆区（Mokhotlong），利塞伦格及周边",
+  "group": [
+    "女性",
+    "青少年",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "传世实物与口述记录",
+    "牛皮",
+    "串珠",
+    "铜环",
+    "婚礼",
+    "成年礼"
+  ],
+  "evidence": true,
+  "evidenceType": "传世实物与口述记录",
+  "material": "半鞣制牛皮、彩色玻璃珠和小铜环；皮条用于系扎。",
+  "short": "围裙包覆腰臀后侧，圆底垂至膝下。腰缘用彩珠封边，两侧密缀小铜环，下部靠近圆底的几根细珠串可随动作摆动。",
+  "background": "T. Mokotjo 在研究中记录祖母约生于 1922 年，约十七至十八岁参加成年礼时，她父亲宰牛并请工匠裁制此裙，后来用于婚礼与其他仪式。制作年份按口述出生及年龄推算。",
+  "caveat": "实物照片和裁形提供服装依据。图中的素色内搭和发式用于展示，围身后的准确褶量视系扎而变。",
+  "sources": [
+    [
+      "T. Mokotjo，《Investigation of artisanal tanning in Lesotho communities using a Setlokoa》，第 5 章",
+      "https://repository.up.ac.za/bitstream/handle/2263/83792/Mokotjo_Investigation_2021.pdf?isAllowed=y&sequence=3#page=78"
+    ],
+    [
+      "同一研究，牛皮裙外侧和装饰细部",
+      "https://repository.up.ac.za/bitstream/handle/2263/83792/Mokotjo_Investigation_2021.pdf?isAllowed=y&sequence=3#page=80"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱南部资料审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。牛皮裙的赭红色、后围至膝下的圆底、彩珠腰缘、铜色边饰和近底垂珠与实物图及佩戴图相符。生成图后腰系结与内搭为示意。",
+    "promptSummary": "用成人背侧站姿示意带彩珠腰缘、小铜环边饰和下摆珠串的赭红色后围牛皮裙。"
+  }
+}

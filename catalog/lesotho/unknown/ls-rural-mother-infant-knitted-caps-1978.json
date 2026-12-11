@@ -1,0 +1,45 @@
+{
+  "id": "ls-rural-mother-infant-knitted-caps-1978",
+  "title": "蓝帽披毯妇女与怀中戴针织帽的婴儿",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "地点未详或跨境记录",
+  "lesothoPeriod": "独立初期与政制变迁",
+  "date": 1978,
+  "when": "1978 年（档案编年）",
+  "indexPlace": "莱索托 · 莱索托，具体地点未载",
+  "place": "莱索托，具体地点未载",
+  "group": [
+    "女性",
+    "成人",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "影像档案照片",
+    "披毯",
+    "针织帽",
+    "婴幼儿",
+    "亲子穿着"
+  ],
+  "evidence": true,
+  "evidenceType": "影像档案照片",
+  "material": "照片可见针织帽和厚织披毯，披毯纤维、婴孩内层衣料未记。",
+  "short": "左侧成人戴蓝色贴头针织帽，从肩头搭裹浅底深纹厚披毯。怀中婴儿戴红褐色贴头针织帽，在两人相叠的披覆间露出脸和衣料边缘。",
+  "background": "Peter Davis 收藏中的 1978 年影像由 Villon Films 收录，题记描述妇女与婴儿及穿披毯的小孩；取原图左侧成人和怀中婴儿研究披毯与儿童帽饰。",
+  "caveat": "档案地点只到国家。原照取景遮住人物下身和婴儿身体大部分，示意补绘裹襁及成人下装鞋履，婴儿仍裹在怀中。",
+  "sources": [
+    [
+      "Peter Davis／Villon Films，1978 年莱索托影像 vf_dfmumuehaj",
+      "https://villonfilms.ca/archive/vf_dfmumuehaj"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "莱索托西部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。核对母亲的蓝针织帽、婴儿的红褐帽和浅底灰黑大纹披毯，婴儿裹在怀中，成人下装及鞋为补足。",
+    "promptSummary": "虚构全身成人人物抱婴儿，保留蓝帽、浅底深纹披毯、红褐色婴儿针织帽。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ls-qachas-nek-striped-clinic-sweater-1999",
+  "title": "加查斯内克诊所的横条纹套衫与开襟夹衣",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "东部高地与塞洪洪",
+  "lesothoPeriod": "1993 年宪制以来",
+  "date": 1999,
+  "yearRange": [
+    1999,
+    1999
+  ],
+  "when": "1999 年（照片图注）",
+  "indexPlace": "莱索托 · 加查斯内克（Qacha’s Nek），基督君王传教站诊所",
+  "place": "加查斯内克（Qacha’s Nek），基督君王传教站诊所",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地点和年份的纪实照片",
+    "日常叠穿",
+    "针织上衣",
+    "外衣",
+    "医疗服务"
+  ],
+  "evidence": true,
+  "evidenceType": "有地点和年份的纪实照片",
+  "material": "印刷照片可辨宽横条和素面夹衣；原衣料、颜色未记录。",
+  "short": "第 15 页上方照片左侧女性穿深浅相间的宽横条纹套衫，外搭敞开的浅色长袖夹衣。",
+  "background": "Claire Hilger 于 1999 年记录加查斯内克基督君王传教站，图 LE0301 是两名负责当地诊所的圣心会修女站在诊所的设备旁。这里取左侧穿横条纹上衣的人。",
+  "caveat": "刊图保留上衣位置和纹理，前领带与具体扣缝难辨，裙摆和鞋均为展示补足。",
+  "sources": [
+    [
+      "Claire Hilger，《Images of Lesotho》，LE0301，第 15 页，ERIC 档案",
+      "https://files.eric.ed.gov/fulltext/ED456081.pdf#page=15"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。条纹套衫与浅开襟夹衣和档照左侧人物相符；裙鞋为补足。",
+    "promptSummary": "只取左侧女性的宽横条套衫和浅色开襟夹衣，站姿与裙鞋为海报式全身展示补足。"
+  }
+}

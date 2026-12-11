@@ -1,0 +1,49 @@
+{
+  "id": "ls-maseru-pitso-back-carry-1947",
+  "title": "马塞卢集会妇女的浅头巾与背婴布",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "西部低地、马塞卢与莫里贾",
+  "lesothoPeriod": "巴苏陀兰直辖时期",
+  "date": 1947,
+  "yearRange": [
+    1947,
+    1947
+  ],
+  "when": "1947 年 3 月 12 日（图档著录）",
+  "indexPlace": "莱索托 · 马塞卢的皮措（Pitso）公众集会",
+  "place": "马塞卢的皮措（Pitso）公众集会",
+  "group": [
+    "女性",
+    "成人",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地点及日期的历史合成相片",
+    "头巾",
+    "短袖衫",
+    "背婴布",
+    "公众集会"
+  ],
+  "evidence": true,
+  "evidenceType": "有地点及日期的历史合成相片",
+  "material": "银盐相片可辨衫袖细条纹和布面折叠，实际颜色、纤维及背负布制作方式未详。",
+  "short": "相片中央的骑马妇女以浅色布巾包头，身穿袖口收束的细条纹短袖衫和浅色下装。幼童在背后由一层浅色布包住，脸部露出在成人肩旁。",
+  "background": "1947 年英国王室访问期间，马塞卢举行皮措（Pitso）公众集会。英国皇家收藏档案将这张银盐相片著录为合成相片，把一名背幼童的女骑手叠置在骑马人群之上。",
+  "caveat": "原档的色调无法确定织物本色，下装、布带系法与鞋履部分不清。示意以浅中性色、步行站姿和简单皮鞋补足，省略了骑乘场景。",
+  "sources": [
+    [
+      "英国皇家收藏，马塞卢皮措公众集会上的当地人，RCIN 2704821",
+      "https://www.rct.uk/collection/2704821/local-groups-at-the-national-gathering-or-pitso-maseru-basutoland-south-africa-now-lesotho"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "莱索托北东图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照中间女骑手头部浅布、细条纹收袖短衫、浅布兜幼童均可对应；站姿和下装完整形制是展陈补绘。",
+    "promptSummary": "以新人物、站姿和低饱和色彩展示浅包头巾、短袖衫、浅围裙和背幼童的裹布。"
+  }
+}

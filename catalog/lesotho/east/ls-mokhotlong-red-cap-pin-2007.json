@@ -1,0 +1,49 @@
+{
+  "id": "ls-mokhotlong-red-cap-pin-2007",
+  "title": "莫霍特隆老年女性的红针织帽与别针灰披毯",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "东部高地与塞洪洪",
+  "lesothoPeriod": "1993 年宪制以来",
+  "date": 2007,
+  "yearRange": [
+    2007,
+    2007
+  ],
+  "when": "2007 年（图片社记录）",
+  "indexPlace": "莱索托 · 莫霍特隆区（Mokhotlong），具体村落未载",
+  "place": "莫霍特隆区（Mokhotlong），具体村落未载",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "署名肖像照片",
+    "莫霍特隆",
+    "高地",
+    "针织帽",
+    "披毯",
+    "别针"
+  ],
+  "evidence": true,
+  "evidenceType": "署名肖像照片",
+  "material": "粗针织红帽、带细杂色纤维的灰厚织披毯及金属长别针；帽纱和披毯成分未记。",
+  "short": "红色软帽有宽翻边。灰披毯包过双肩，在后颈处叠成厚翻边，胸上方用长金属别针斜向固定。",
+  "background": "摄影师 Kim Haughton 的肖像记录注明 2007 年和莫霍特隆地区。人物面相呈老年，照片较清楚地记录披毯在冷地穿着中的肩颈处理与固定方式。",
+  "caveat": "原照为近景，未提供精确年龄或下装信息。示意人物是独立创作，毯下垂长度、裙、鞋均为展示补绘。",
+  "sources": [
+    [
+      "Kim Haughton，Basotho woman in traditional blanket in Mokhotlong，Alamy AB5RWH",
+      "https://www.alamy.com/stock-photo-basotho-woman-in-traditional-blanket-in-mokhotlong-lesotho-southern-12787228.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "莱索托西部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。核对 2007 年莫霍特隆肖像与完整重建，均见红色宽翻边针织帽、后颈及肩头叠起的粗织灰毯、胸上沿偏侧斜插的金属长别针；裙鞋及毯下缘为补绘。",
+    "promptSummary": "红针织翻边帽、后颈厚折的灰披毯与胸肩夹住厚织物的长金属别针。"
+  }
+}

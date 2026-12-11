@@ -1,0 +1,48 @@
+{
+  "id": "ls-mohales-hoek-blue-vneck-schoolwear-2026",
+  "title": "莫哈莱斯胡克中学的蓝色双条 V 领校服",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "南部低地与塞恩古河谷",
+  "lesothoPeriod": "1993 年宪制以来",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 6 月刊（项目通讯照片）",
+  "indexPlace": "莱索托 · 莫哈莱斯胡克（Mohale’s Hoek）山区圣塞巴斯蒂安中学",
+  "place": "莫哈莱斯胡克（Mohale’s Hoek）山区圣塞巴斯蒂安中学",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "机构校园纪实照片",
+    "制服",
+    "针织",
+    "领带",
+    "女学生"
+  ],
+  "evidence": true,
+  "evidenceType": "机构校园纪实照片",
+  "material": "照片可辨蓝色针织面与白色衬衫；纤维未记。",
+  "short": "通讯页下方中间的学生穿钴蓝色 V 领针织衫，V 缘有两道细白线，内搭白色翻领衫与斜纹领带；同页组照显示裙装样式。",
+  "background": "联合国儿童基金会的项目通讯介绍莫哈莱斯胡克山地学校的供水及卫生设施，三个圆形图片保留了学生在校园中的着装。",
+  "caveat": "中间的个人照片未拍到完整裙袜与鞋。同页组照可见有学生穿蓝裙，图示的灰裙、袜与鞋为中性补足。",
+  "sources": [
+    [
+      "联合国儿童基金会莱索托办公室，《Metsi-A-Lesotho Newsletter》，2026 年 6 月，第 5 页",
+      "https://www.unicef.org/lesotho/media/1611/file/Metsi-A-Lesotho-Newsletter-June-2026.pdf#page=5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。蓝色V领白边、翻领和领带与手册近景相符；统一穿搭下半身为组照参考。",
+    "promptSummary": "以原创青少年模特呈现中央取水者的钴蓝针织、双白边 V 领、白衬衫与斜条领带，补全下装。"
+  }
+}
