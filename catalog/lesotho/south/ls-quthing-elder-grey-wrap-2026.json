@@ -1,0 +1,48 @@
+{
+  "id": "ls-quthing-elder-grey-wrap-2026",
+  "title": "古廷年长女性的灰毯腰围、红针织衫与头巾",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "南部低地与塞恩古河谷",
+  "lesothoPeriod": "1993 年宪制以来",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 7 月 28 日刊（现场影像）",
+  "indexPlace": "莱索托 · 古廷（Quthing）",
+  "place": "古廷（Quthing）",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地点和年份的纪实照片",
+    "老年日常",
+    "毯饰",
+    "针织",
+    "头巾"
+  ],
+  "evidence": true,
+  "evidenceType": "有地点和年份的纪实照片",
+  "material": "红色罗纹针织、灰色绒面织物以及内层粉色格布；纤维未鉴定。",
+  "short": "照片中的长者穿着红色圆领长袖针织衫，灰毯在腰间折回成宽边并斜叠，开口露出粉色格纹衣物。头巾以青、紫、灰为主。",
+  "background": "联合国儿童基金会莱索托办公室为古廷取水项目记录了一名年长女性取水的生活场景。封面照保留她在户外穿着的围毯位置与面料层次。",
+  "caveat": "水桶遮住部分下摆和一只鞋，图示补全普通实用鞋型与内层裙摆。缠腰穿法据现场照片，纤维与地方名称未另行推断。",
+  "sources": [
+    [
+      "联合国儿童基金会莱索托办公室，2026 年 7 月古廷年长家庭取水报道首图",
+      "https://www.unicef.org/lesotho/stories/safe-water-restored-dignity-elderly-and-families-quthing"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。红衣、腰扎灰毯、粉格裙与原图相符；下摆和足部另作示意。",
+    "promptSummary": "以原创年长女性站姿展示红针织、灰色腰围毯、局部粉格衣物和头巾层次。"
+  }
+}

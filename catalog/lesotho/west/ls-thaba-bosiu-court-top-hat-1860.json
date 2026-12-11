@@ -1,0 +1,54 @@
+{
+  "id": "ls-thaba-bosiu-court-top-hat-1860",
+  "title": "巴索托王廷外交着装中的圆筒礼帽与披肩外套",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "西部低地、马塞卢与莫里贾",
+  "lesothoPeriod": "巴索托王国形成与巩固",
+  "date": 1860,
+  "yearRange": [
+    1860,
+    1860
+  ],
+  "when": "1860 年（王廷访问档案）",
+  "indexPlace": "莱索托 · 塔巴博休王廷关联。合照摄于今南非阿利瓦尔北（Aliwal North）",
+  "place": "塔巴博休王廷关联。合照摄于今南非阿利瓦尔北（Aliwal North）",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史合照与档案研究",
+    "圆筒礼帽",
+    "外交礼服",
+    "披肩外套",
+    "塔巴博休王廷"
+  ],
+  "evidence": true,
+  "evidenceType": "历史合照与档案研究",
+  "material": "黑白合照可辨深色外衣的披肩和扣线，帽面及衣料纤维未明。",
+  "short": "合照居中就坐的莫舒舒一世戴深色高圆筒礼帽，较宽的弧形披肩覆在深色扣合外套上，胸前有多层叠穿。",
+  "background": "王廷与英国王子阿尔弗雷德在阿利瓦尔北会晤。研究将这张莫舒舒与顾问的合照定位于 1860 年外交访问，约翰内斯堡本苏桑摄影博物馆收藏的图像副本保留了该组着装。",
+  "caveat": "地域筛选按塔巴博休王廷关联，原照地点在今南非。立姿、帽面质地、衣物原色和鞋型为展陈近似，原人面容、坐姿和手杖均未复现。",
+  "sources": [
+    [
+      "本苏桑摄影博物馆，《巴索托国王莫舒舒与顾问》，Wikimedia Commons 原扫描",
+      "https://commons.wikimedia.org/wiki/File:King_Moshoeshoe_of_the_Basotho_with_his_ministers.jpg"
+    ],
+    [
+      "马里兰大学学位论文，第 101 页，1860 年合影情境",
+      "https://api.drum.lib.umd.edu/server/api/core/bitstreams/b27e57a0-ddc8-43c2-9082-d92b06a7857f/content#page=108"
+    ]
+  ],
+  "reference": "images/ls-thaba-bosiu-court-top-hat-1860-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "莱索托北东图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。高圆筒帽与弧形短披肩叠于深暗外套，轮廓可与合照居中人物对应；站姿和下装属合理补绘。",
+    "promptSummary": "以不同人物和独立站姿展示深色高礼帽、圆披肩和扣合外套，裤鞋为中性补足。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "本苏桑摄影博物馆，公版历史合照，Wikimedia Commons；已缩放转为 WebP。"
+}

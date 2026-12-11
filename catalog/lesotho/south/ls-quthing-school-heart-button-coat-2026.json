@@ -1,0 +1,48 @@
+{
+  "id": "ls-quthing-school-heart-button-coat-2026",
+  "title": "古廷学童的粉色心扣深绒夹衣",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "南部低地与塞恩古河谷",
+  "lesothoPeriod": "1993 年宪制以来",
+  "date": 2026,
+  "yearRange": [
+    2026,
+    2026
+  ],
+  "when": "2026 年 7 月 28 日刊（现场影像）",
+  "indexPlace": "莱索托 · 古廷（Quthing），卡拉西（Qhalasi）小学",
+  "place": "古廷（Quthing），卡拉西（Qhalasi）小学",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "机构校园纪实照片",
+    "童装",
+    "夹衣",
+    "纽扣",
+    "分层着装"
+  ],
+  "evidence": true,
+  "evidenceType": "机构校园纪实照片",
+  "material": "深色绒面外衣、浅黄色内层裤袜与粉色纽扣；纤维未详。",
+  "short": "取首图中央偏左的小学生。深绒夹衣在腰下打褶，翻高的领缘围绕浅色内领，交错排列的粉色心形扣与下方浅黄色裤袜形成对比。",
+  "background": "联合国儿童基金会莱索托办公室在古廷卡拉西小学新取水点记录学生排队。多人合影可辨这名学童的户外层次与纽扣。",
+  "caveat": "报道未给出这名学童的姓名、年龄及服装来源；年龄按学龄外观分组。照片裁去了主要参考者的脚部，鞋为中性补足。图示的裙形、鞋履及心形扣的排数为展示补足。",
+  "sources": [
+    [
+      "联合国儿童基金会莱索托办公室，2026 年 7 月古廷卡拉西小学现场首图",
+      "https://www.unicef.org/lesotho/stories/children-gain-back-lost-hours-learning"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。深色兜帽夹衣、粉心形扣与黄袜可辨且相符；鞋作示意。",
+    "promptSummary": "展示心形粉钮、宽翻领、腰缝打褶的深色短外衣与内层浅裤袜。"
+  }
+}

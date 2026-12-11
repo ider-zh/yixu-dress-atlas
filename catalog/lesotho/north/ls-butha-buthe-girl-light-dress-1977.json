@@ -1,0 +1,50 @@
+{
+  "id": "ls-butha-buthe-girl-light-dress-1977",
+  "title": "布塔布泰儿童的浅色无袖连衣裙与软檐帽",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "北部山地与布塔布泰",
+  "lesothoPeriod": "独立初期与政制变迁",
+  "date": 1977,
+  "yearRange": [
+    1977,
+    1977
+  ],
+  "when": "1977 年 10 月 31 日",
+  "indexPlace": "莱索托 · 布塔布泰（Butha-Buthe）",
+  "place": "布塔布泰（Butha-Buthe）",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "署名纪实照片",
+    "布塔布泰",
+    "童装",
+    "连衣裙",
+    "软檐帽"
+  ],
+  "evidence": true,
+  "evidenceType": "署名纪实照片",
+  "material": "历史彩照可辨浅色织物，具体纤维和剪裁细节未记。",
+  "short": "照片左下方的儿童戴淡米黄软檐帽，穿浅色无袖连衣裙，胸下可见淡黄横块，裙摆向外散开，约到膝上。",
+  "background": "摄影师 Michael Wittwer 在 1977 年 10 月 31 日记录了布塔布泰街景。浅衣儿童位于画面近处，可与同一街景中的成人穿着并观。",
+  "caveat": "放大原照片可见帽呈淡米黄，裙胸下有一段较宽淡黄区域；照片不足以判断其为拼色、饰带或光照。鞋面、领口细节与年龄均未记。",
+  "sources": [
+    [
+      "Michael Wittwer，布塔布泰街景，原片与日期",
+      "https://commons.wikimedia.org/wiki/File:Butha_Buthe_1977_(LIIIc2206).jpg"
+    ]
+  ],
+  "reference": "images/ls-butha-buthe-girl-light-dress-1977-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "莱索托西部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。放大核对左下儿童原照和全身复原，软檐浅黄帽、无袖浅裙、胸下淡黄宽带及膝上裙摆均对应；淡黄区域的实际成因未定。",
+    "promptSummary": "独立创作儿童形象，展示淡米黄软檐帽、淡黄色腰部及有外展裙摆的无袖连衣裙。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Michael Wittwer，经 Wikimedia Commons 发布，CC BY-SA 4.0。参考照片裁取左下角人物，转为 WebP。"
+}

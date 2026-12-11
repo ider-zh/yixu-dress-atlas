@@ -1,0 +1,48 @@
+{
+  "id": "ls-mafeteng-welcome-hat-jacket-1959",
+  "title": "马费滕欢迎合影中的宽檐帽与深色翻领外衣",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "南部低地与塞恩古河谷",
+  "lesothoPeriod": "自治与独立准备",
+  "date": 1959,
+  "yearRange": [
+    1959,
+    1959
+  ],
+  "when": "1959 年 12 月 3 日刊，照片拍摄日未注明",
+  "indexPlace": "莱索托 · 马费滕（Mafeteng），当时的巴苏陀兰",
+  "place": "马费滕（Mafeteng），当时的巴苏陀兰",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "报刊档案照片",
+    "男装",
+    "宽檐帽",
+    "夹衣",
+    "社交场合"
+  ],
+  "evidence": true,
+  "evidenceType": "报刊档案照片",
+  "material": "黑白报刊照片可辨帽缘、翻领和深浅对比；帽材、织物纤维及原色不详。",
+  "short": "报刊图的最右侧是一名站立男子。柔软宽帽缘在侧面下压，深色外衣有翻领，颈部露出较浅内领。",
+  "background": "《New Age》在 1959 年 12 月 3 日刊载伊丽莎白·马费肯（Elizabeth Mafekeng）携女儿在马费滕受欢迎的合影，图注明确该地。这里依据最右侧同行者的可见衣帽观察社交场合中的衣着。",
+  "caveat": "报刊网点与横幅遮去部分细节，裤子、鞋、外衣扣合和内衣样式为中性补足。图注未记最右侧男子身份，也没有颜色资料。",
+  "sources": [
+    [
+      "《New Age》，1959 年 12 月 3 日，第 8 页右上合影与图注",
+      "https://www.marxists.org/subject/africa/periodicals/new-age/1959/na-6-7.pdf#page=7"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。宽檐下压、深色翻领及浅内领与右侧男子相符；裤鞋属于示意。",
+    "promptSummary": "在独立全身站姿中展示最右人物的下压宽帽缘、深色翻领外衣和浅色内领，以平实长裤和低鞋补足。"
+  }
+}

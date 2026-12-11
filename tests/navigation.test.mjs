@@ -4366,3 +4366,40 @@ test("Malawi indexes reviewed records across regions, stages and documented ages
   assert.equal(new Set(items.map(item => item.malawiPeriod)).size, 7);
   assert(items.every(item => item.malawiPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Lesotho renders seven historical stages without clothing records", () => {
+  const atlas = load("?view=time&country=莱索托",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "莱索托"))');
+  assert.equal(atlas.node("#heading").textContent, "莱索托服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 7);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#lesotho-region-filter").hidden, true);
+});
+
+test("Lesotho restores a highland record, region and stage from a link", () => {
+  const query = new URLSearchParams({ view: "time", country: "莱索托",
+    lesothoRegion: "东部高地与塞洪洪", period: "早期聚落与高地社会" });
+  const atlas = load("?" + query + "#ls-lesotho-highlands-eggshell-disc-beads");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#lesotho-region").value, "东部高地与塞洪洪");
+  assert.equal(atlas.node("#period-jump").value, "早期聚落与高地社会");
+  atlas.evaluate('setCountry("马拉维")');
+  assert.equal(atlas.node("#lesotho-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("lesothoRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+});
+
+test("Lesotho indexes reviewed records across regions, stages and documented ages", () => {
+  const atlas = load("?view=time&country=莱索托");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("ls-"));
+  for (const region of ["西部低地、马塞卢与莫里贾", "西部山麓与贝雷亚", "北部山地与布塔布泰",
+    "东部高地与塞洪洪", "南部低地与塞恩古河谷"]) {
+    assert(items.some(item => item.lesothoRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(items.map(item => item.lesothoPeriod)).size, 7);
+  assert(items.every(item => item.lesothoPeriod && item.imageReview?.status === "verified"));
+});

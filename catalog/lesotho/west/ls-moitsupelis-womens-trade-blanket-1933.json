@@ -1,0 +1,44 @@
+{
+  "id": "ls-moitsupelis-womens-trade-blanket-1933",
+  "title": "莫伊楚佩利斯妇女的纵纹披毯与草席",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "西部低地、马塞卢与莫里贾",
+  "lesothoPeriod": "巴苏陀兰直辖时期",
+  "date": 1933,
+  "when": "1933 年出版图版；拍摄日不详",
+  "indexPlace": "莱索托 · 马塞卢的莫伊楚佩利斯（Moitsupelis）",
+  "place": "马塞卢的莫伊楚佩利斯（Moitsupelis）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "披毯",
+    "纵纹",
+    "草席",
+    "日常服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "黑白照片可见织物上的深浅窄纹与席卷；织物纤维和原有颜色难辨。",
+  "short": "取照片右起第二名妇女为参照。纵向窄纹披毯从颈肩裹住身体，近及足踝。头顶横放卷合的草席。",
+  "background": "A. M. Duggan-Cronin 的黑白图版记载了从莫伊楚佩利斯商店返家的妇女。图版后来由关于利特玛墙饰与纺织纹样的研究转载，并标出地点与携带的草席。",
+  "caveat": "1933 是出版时间，拍摄时间或略早。示意以灰阶处理；帽垫、鞋、毯上各纹样细部无法逐一确认。",
+  "sources": [
+    [
+      "利特玛纹样研究，图 5.1，重刊 Duggan-Cronin 1933 年图版 LV",
+      "https://cutscholar.cut.ac.za/server/api/core/bitstreams/a4f23df5-43fc-4dbd-ac34-f0169a20f5e3/content#page=132"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱南部资料审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。右起第二名妇女披毯的纵向深浅窄纹、肩颈围裹、近踝毯长和头顶席卷均对应图版。重复纹样、垫巾及鞋细节为补足。",
+    "promptSummary": "依据右起第二名妇女的近地深色纵纹披毯和草席，在素色影棚中作全身着装示意。"
+  }
+}

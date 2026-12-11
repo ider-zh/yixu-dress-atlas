@@ -1,0 +1,45 @@
+{
+  "id": "ls-thaba-tseka-khoali-layered-wrap-2025",
+  "title": "Ha Khoali 村幼教工作者的彩色帽与蓝色腰裹",
+  "country": "莱索托",
+  "region": "非洲",
+  "lesothoRegion": "东部高地与塞洪洪",
+  "lesothoPeriod": "1993 年宪制以来",
+  "date": 2025,
+  "when": "2025 年 10 月 8 日刊载",
+  "indexPlace": "莱索托 · 塔巴采卡区 Ha Khoali 村",
+  "place": "塔巴采卡区 Ha Khoali 村",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "机构纪实照片",
+    "塔巴采卡",
+    "山地",
+    "腰间围裹",
+    "渔夫帽",
+    "叠穿"
+  ],
+  "evidence": true,
+  "evidenceType": "机构纪实照片",
+  "material": "网刊照片显示蓝黄软帽、深色外层、蓝色裹布和红色及踝紧身裤，衣物纤维未记。",
+  "short": "深色长袖上叠穿带有粉白色横向拼块的外层，腰间围裹亮蓝布，边缘约及膝；红色裤腿在围布下露出，配深色短靴。",
+  "background": "联合国儿童基金会报道塔巴采卡区偏远村落 Ha Khoali 的供水条件，采访对象为 38 岁的当地幼教工作者 Mathabo Monaheng，所选照片清楚显示服装层次和配色。",
+  "caveat": "此条记录个体的日常穿着。照片中水桶遮住部分腿部，示意补足两只脚及外层后片，使用全新人物。",
+  "sources": [
+    [
+      "联合国儿童基金会莱索托办公室，A lifeline of clean water",
+      "https://www.unicef.org/lesotho/stories/lifeline-clean-water"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "莱索托西部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。核对深色软檐帽、外套粉白拼色横块、亮蓝围布、红裤和深色短靴，重建完整可见。",
+    "promptSummary": "保留亮蓝腰裹、红裤、藏蓝长袖、横纹叠穿和蓝黄帽的色块，以全新模特全身展示。"
+  }
+}
