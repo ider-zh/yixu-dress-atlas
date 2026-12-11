@@ -1,0 +1,57 @@
+{
+  "id": "gm-diallo-shoulder-robe-neck-book-1733",
+  "title": "迪亚洛肖像的浅披衣与红赭色颈挂经书",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "地点未详或跨境记录",
+  "gambiaPeriod": "河岸王国与大西洋贸易",
+  "date": 1733,
+  "yearRange": [
+    1733,
+    1733
+  ],
+  "when": "1733 年（肖像绘制年代；1738 年冈比亚河游记附传）",
+  "indexPlace": "冈比亚 · 英国伦敦绘制；人物来自今塞内加尔邦杜，在冈比亚河贸易途中被掳",
+  "place": "英国伦敦绘制；人物来自今塞内加尔邦杜，在冈比亚河贸易途中被掳",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史油画及同时代记述",
+    "富拉尼",
+    "宗教服饰",
+    "披衣",
+    "经书佩挂",
+    "跨境史料"
+  ],
+  "evidence": true,
+  "evidenceType": "历史油画及同时代记述",
+  "material": "油画可辨浅色披覆与红赭色长方形物和细系带；衣料、书封的确切材质与下段构造不详。",
+  "short": "浅披衣覆过肩部贴着胸前衣领，细绳垂挂一册平薄红赭色经书。英方馆藏说明指出，他选择以自己的宗教服饰出现在肖像中。",
+  "background": "画家 William Hoare 于 1733 年在伦敦为阿尤巴·苏莱曼·迪亚洛画像。Francis Moore 在 1738 年出版的冈比亚河流域游记中另记迪亚洛的生平。英国国家肖像馆将胸前所悬册子辨识为《古兰经》。",
+  "caveat": "肖像只可核对局部衣着。绘制地点为伦敦，衣物产地、原搭配下装和鞋均未载。条目作为冈比亚河区域人群历史的跨境线索；只把胸前经书、系带与披衣轮廓当作复原依据。",
+  "sources": [
+    [
+      "英国国家肖像馆，William Hoare 肖像 NPG L245、馆藏及展签",
+      "https://www.npg.org.uk/collections/search/portrait/mw202604/Ayuba-Suleiman-Diallo"
+    ],
+    [
+      "圣奥尔本斯博物馆，油画细节与馆藏背景",
+      "https://www.stalbansmuseums.org.uk/about/blog/ayuba-suleiman-diallo"
+    ],
+    [
+      "Francis Moore，《Travels into the Inland Parts of Africa》，1738 年，英国 Wellcome Collection 书目",
+      "https://wellcomecollection.org/works/mdb8eda5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。油画裁幅确认肩披过浅衣领、细绳垂结的平薄红赭经书；生成图有对应对比，新人物和画外下装明确为补足。",
+    "promptSummary": "依据肖像可实看的衣服局部，独立呈现浅肩披与细绳挂于胸前的小红赭册；上下衣和面貌无肖像重现。"
+  }
+}

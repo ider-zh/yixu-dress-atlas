@@ -1,0 +1,53 @@
+{
+  "id": "gm-bathurst-wolof-poppy-seller-1948",
+  "title": "麦卡锡广场沃洛夫妇女的浅色宽袖长衣",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "大西洋沿岸、班珠尔与孔博",
+  "gambiaPeriod": "殖民地与保护地并行",
+  "date": 1948,
+  "yearRange": [
+    1948,
+    1948
+  ],
+  "when": "1948 年阵亡将士纪念日（研究著录）",
+  "indexPlace": "冈比亚 · 巴瑟斯特（今班珠尔），麦卡锡广场（MacCarthy Square）",
+  "place": "巴瑟斯特（今班珠尔），麦卡锡广场（MacCarthy Square）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "冈比亚国家档案馆照片及影像访谈",
+    "沃洛夫",
+    "长衣",
+    "宽袖",
+    "头巾",
+    "公共仪式"
+  ],
+  "evidence": true,
+  "evidenceType": "冈比亚国家档案馆照片及影像访谈",
+  "material": "黑白照可辨浅色宽衣及浅色头巾；原来色值、头巾纤维和前襟缝线不详。",
+  "short": "照片中央持托盘的妇女穿浅色宽袖衣，头巾沿额上收拢，两侧露出垂垂的织物边。",
+  "background": "冈比亚殖民公共关系处拍摄纪念日队伍。冈比亚国家档案馆 PHO1 旧照及 Liam Buckley 的影像访谈指出，她当时在广场售卖纪念日罂粟花。",
+  "caveat": "托盘遮住前身，图版至多见腰际。长衣下摆、鞋及站姿为展示补足，黑白照片不足以确定配色。",
+  "sources": [
+    [
+      "Liam Buckley，《Photography and Photo-Elicitation after Colonialism》，正文与图 3",
+      "https://distantreader.org/stacks/journals-ojs/ca/ca-1667.htm"
+    ],
+    [
+      "原图图版，冈比亚国家档案馆 PHO1",
+      "https://www.academia.edu/figures/6843380/figure-3-photograph-produced-by-the-public-relations-office"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。核对中央托盘妇女所穿近白敞袖衣及浅头巾的轮廓，独立人物、下摆长度及鞋为展示补足。",
+    "promptSummary": "取托盘后妇女，展示浅色宽袖与围于头顶的浅巾，以不同人物和全身姿态呈现。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "gm-upper-river-rice-yellow-wrap-2014",
+  "title": "河上游稻田妇女的淡粉镂眼衫与亮黄腰围",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "上游河谷与巴塞",
+  "gambiaPeriod": "1997 年宪制以来",
+  "date": 2014,
+  "yearRange": [
+    2014,
+    2014
+  ],
+  "when": "2014 年 5 月 9 日（照片元数据）",
+  "indexPlace": "冈比亚 · 上河区（Upper River Region）；稻田具体村名未写明",
+  "place": "上河区（Upper River Region）；稻田具体村名未写明",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "实地彩色照片",
+    "水田劳作",
+    "镂眼上衫",
+    "印花围布",
+    "头巾"
+  ],
+  "evidence": true,
+  "evidenceType": "实地彩色照片",
+  "material": "照片可辨淡粉近紫的镂眼布、黄色几何印纹与绿色为主的彩印头巾；纤维未测。",
+  "short": "最左前景的插秧者穿淡粉的短袖镂眼衫，袖缘呈曲边。腰间是一段收拢至膝附近的亮黄印花围布，头缠绿、红、黄相间的布巾。",
+  "background": "摄影者记录在冈比亚上河区与家人一道插秧，照片保留了实际劳作时外衫、围布和头巾的配搭。",
+  "caveat": "原照人物弯身，正面系结、织物成分与下装垂长并未完整显露，站立图作近似处理。",
+  "sources": [
+    [
+      "Sheena，冈比亚上河区插秧照片与拍摄日期",
+      "https://www.flickr.com/photos/36753334@N04/19872147848"
+    ]
+  ],
+  "reference": "images/gm-upper-river-rice-yellow-wrap-2014-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "冈比亚前期图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。最左前景人物的浅粉镂眼上衣、亮黄大纹腰布与绿红黄包头均对应，系结与图案细部为概略。",
+    "promptSummary": "依最前方稻农的淡粉镂眼袖、黄底几何围布与综合色头巾，创作独立全身着装图。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Sheena，2014 年 5 月 9 日；Flickr 原页标注公有领域。转为 WebP。"
+}

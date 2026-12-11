@@ -1,0 +1,54 @@
+{
+  "id": "gm-serrekunda-indigo-market-waist-wrap-2010",
+  "title": "塞雷昆达市场的靛蓝腰间围布与圆纹长衣",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "大西洋沿岸、班珠尔与孔博",
+  "gambiaPeriod": "1997 年宪制以来",
+  "date": 2010,
+  "yearRange": [
+    2010,
+    2010
+  ],
+  "when": "2010 年 2 月 12 日（照片著录）",
+  "indexPlace": "冈比亚 · 塞雷昆达（Serrekunda）市场",
+  "place": "塞雷昆达（Serrekunda）市场",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地名和日期的纪实摄影",
+    "集市",
+    "头顶运载",
+    "印花布",
+    "腰裹"
+  ],
+  "evidence": true,
+  "evidenceType": "有地名和日期的纪实摄影",
+  "material": "彩照显示棕红色圆形及椭圆纹、浅底以及外裹的靛蓝布。靛蓝色围布的纤维与扎法不详。",
+  "short": "近中央背向镜头的妇女穿浅底圆纹长衣，腰至胯间加一层靛蓝布，头顶紫盆。",
+  "background": "Steve Wheeler 的市场现场照片可见两名以头顶携盆的妇女穿着不同样式的图案衣。本例展示图正中女子的单色腰裹。",
+  "caveat": "前襟未在原图中显露，裙长与花纹比例按背侧可见范围呈现，腰裹固定方式和鞋为示意。",
+  "sources": [
+    [
+      "Steve Wheeler，塞雷昆达市场拍摄影像与著录",
+      "https://commons.wikimedia.org/wiki/File:Gambia_Market.JPG"
+    ],
+    [
+      "参考图片授权",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ]
+  ],
+  "reference": "images/gm-serrekunda-indigo-market-waist-wrap-2010-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。照片右前位置可对照靛蓝围腰、浅底大圆纹和同料头巾；重新创作的姿势使背面可见。",
+    "promptSummary": "以新人物的背侧站姿展示靛蓝外裹布、浅底棕红圆纹长衣和紫色盆。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Steve Wheeler，Wikimedia Commons，《Gambia Market》，CC BY 3.0；缩放并转为 WebP。"
+}

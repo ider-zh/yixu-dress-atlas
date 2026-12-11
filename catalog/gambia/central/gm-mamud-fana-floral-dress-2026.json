@@ -1,0 +1,44 @@
+{
+  "id": "gm-mamud-fana-floral-dress-2026",
+  "title": "马穆德法纳女农人的浅底花纹长衣与深绿头巾",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "中游河谷与詹詹布雷",
+  "gambiaPeriod": "1997 年宪制以来",
+  "date": 2026,
+  "when": "2026 年 3 月 27 日报道发布，拍摄日未另注",
+  "indexPlace": "冈比亚 · 马穆德法纳（Mamud-Fana），中河区南部",
+  "place": "马穆德法纳（Mamud-Fana），中河区南部",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "发布时地明确的新闻彩图",
+    "日常长衣",
+    "植物印纹",
+    "头巾",
+    "农耕"
+  ],
+  "evidence": true,
+  "evidenceType": "发布时地明确的新闻彩图",
+  "material": "照片可见浅底深色小植物花纹、蓝紫下缘及深绿头巾；纤维种类未记录。",
+  "short": "田间人物穿宽松浅底短袖长衣，细小深叶与枝印纹密布，下缘近踝处另见紫蓝色一截。她的深绿色头巾紧贴前发际。",
+  "background": "联合国冈比亚办公室转载世界粮食计划署对马穆德法纳女农人与学校供餐采购的报道，照片展示当事人在种植地的日常穿着。",
+  "caveat": "照片下缘被作物遮挡，紫蓝色部分究竟是饰边还是另外一层难以确定。鞋与站姿用于展示。",
+  "sources": [
+    [
+      "联合国冈比亚·世界粮食计划署，马穆德法纳农人报道及照片",
+      "https://gambia.un.org/en/313904-how-one-young-farmer-feeding-minds-and-healing-land-gambia-hgsf-new-procurement-model"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "冈比亚前期图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。田间着装浅底密集小深花、深青绿头巾及下缘紫蓝色一段对应；下缘的缝合方式与鞋为推定。",
+    "promptSummary": "提取白底深色细花、松身短袖轮廓、紫蓝下缘与深绿色头巾，以独立人物和背景示意。"
+  }
+}

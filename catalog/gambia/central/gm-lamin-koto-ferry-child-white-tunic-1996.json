@@ -1,0 +1,47 @@
+{
+  "id": "gm-lamin-koto-ferry-child-white-tunic-1996",
+  "title": "拉明科托渡口儿童的浅色长袖衣裤",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "中游河谷与詹詹布雷",
+  "gambiaPeriod": "1994–1996 年过渡期",
+  "date": 1996,
+  "yearRange": [
+    1996,
+    1996
+  ],
+  "when": "1996 年 4 月（摄影档案图注）",
+  "indexPlace": "冈比亚 · 拉明科托（Lamin Koto）渡口，隔冈比亚河与詹詹布雷相望",
+  "place": "拉明科托（Lamin Koto）渡口，隔冈比亚河与詹詹布雷相望",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有年月和地点的纪实照片",
+    "儿童日常服饰",
+    "长袖套衣",
+    "渡口"
+  ],
+  "evidence": true,
+  "evidenceType": "有年月和地点的纪实照片",
+  "material": "彩照可见通身浅色织物、前中线和深色脚部；面料与鞋型不详。",
+  "short": "取彩照前景右侧较矮的儿童。浅色上衣长至髋下，长袖和下装都有直线轮廓；脚部有较深的色块。",
+  "background": "Momodou Camara 的冈比亚河影像档案记录了拉明科托渡口在 1996 年的活动，背景可见詹詹布雷。该张照片同时留下渡口儿童不同的日常穿搭。",
+  "caveat": "照片中领口、前襟扣合、裤边和鞋型不清楚，示意以朴素开领和鞋补足。",
+  "sources": [
+    [
+      "Momodou Camara，《Memories of the River Gambia》，尾图及年月地点图注",
+      "https://gambia.dk/boys.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "冈比亚近现代工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。在码头图前景两人中核对右侧小个子：素白长袖衣略盖臀，浅色分腿下装至脚踝，深色足部；领口和鞋具体样式无法辨清处作示意。",
+    "promptSummary": "新人物站姿展示渡口照片右侧较矮儿童的浅色直身长袖上衣、同色下装及深鞋。"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "gm-sir-dawda-blue-gingham-uniform-1984",
+  "title": "班珠尔学生的蓝白格校服与蓝色尖领",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "大西洋沿岸、班珠尔与孔博",
+  "gambiaPeriod": "第一共和国",
+  "date": 1984,
+  "yearRange": [
+    1984,
+    1984
+  ],
+  "when": "1984 年 4 月刊载（档案）",
+  "indexPlace": "冈比亚 · 班珠尔（档案著录），达乌达爵士小学",
+  "place": "班珠尔（档案著录），达乌达爵士小学",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "同期彩色摄影",
+    "校服",
+    "格纹",
+    "童装",
+    "校园"
+  ],
+  "evidence": true,
+  "evidenceType": "同期彩色摄影",
+  "material": "蓝白相间的小格织物或印花。宽尖领为单一蓝色；近处可辨白袜和深色鞋。",
+  "short": "合影前排偏左学生穿蓝白方格短袖校服，蓝尖领盖住胸上方，格纹自上身延至及膝裙摆。",
+  "background": "美方摄影档案记录该校学生合影，并将地点著录为班珠尔。照片刊于 1984 年 4 月的《All Hands》。",
+  "caveat": "照片不显示衣服背后；示意中的领口缝线、裙片接缝和姿势另作，照片以格纹和衣领为比较重点。",
+  "sources": [
+    [
+      "美国国家档案馆，馆藏影像 6397207",
+      "https://catalog.archives.gov/id/6397207"
+    ],
+    [
+      "PICRYL，影像记录与地点的原始著录",
+      "https://picryl.com/media/children-of-sir-dawda-elementary-school-037761"
+    ],
+    [
+      "Wikimedia Commons，公有领域档案副本",
+      "https://commons.wikimedia.org/wiki/File:Children_of_Sir_Dawda_Elementary_School.jpg"
+    ]
+  ],
+  "reference": "images/gm-sir-dawda-blue-gingham-uniform-1984-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。合照的蓝白格、纯蓝领袖、白袜与暗色鞋相符，站姿另作。",
+    "promptSummary": "用不同人物和姿势保留蓝白格、蓝色宽尖领、短袖、白短袜与深色鞋。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Jeffrey A. Salter，美国国家档案馆 6397207（美国联邦政府公有领域作品）；缩放并转为 WebP。"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "gm-bathurst-child-amulet-1948",
+  "title": "麦卡锡广场少年松领深衣与坠袋",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "大西洋沿岸、班珠尔与孔博",
+  "gambiaPeriod": "殖民地与保护地并行",
+  "date": 1948,
+  "yearRange": [
+    1948,
+    1948
+  ],
+  "when": "1948 年阵亡将士纪念日（研究著录）",
+  "indexPlace": "冈比亚 · 巴瑟斯特（今班珠尔），麦卡锡广场（MacCarthy Square）",
+  "place": "巴瑟斯特（今班珠尔），麦卡锡广场（MacCarthy Square）",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "冈比亚国家档案馆照片及影像访谈",
+    "少年服饰",
+    "颈绳",
+    "护符",
+    "街头服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "冈比亚国家档案馆照片及影像访谈",
+  "material": "照片可辨深色松领衣、挂绳和小型深色有棱边的坠袋；材质和内容物未载。",
+  "short": "取托盘左侧穿浅衫戴帽男孩旁的深衣少年。较长的深绳从颈部垂下，小袋落在胸口下方。",
+  "background": "冈比亚殖民公共关系处拍摄纪念日广场人群。Liam Buckley 记录冈比亚受访者辨认图中少年所佩为护符；这是后来的影像访谈释读。",
+  "caveat": "只记录可辨的绳、袋和衣领，鞋、裤及颜色均为全身展示补足。护符内容和佩戴者的确切年龄未载。",
+  "sources": [
+    [
+      "Liam Buckley，影像访谈正文与图 3",
+      "https://distantreader.org/stacks/journals-ojs/ca/ca-1667.htm"
+    ],
+    [
+      "原图图版，冈比亚国家档案馆 PHO1",
+      "https://www.academia.edu/figures/6843380/figure-3-photograph-produced-by-the-public-relations-office"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。放大托盘左方戴浅帽的男孩旁边，深衫上清楚见胸前吊方包和长绳，生成衣着保留对比；吊包穗长、裤装和足部作补足。",
+    "promptSummary": "以独立人物表现左侧排第二位深衣少年的松领及有坠袋的长颈绳，裤鞋中性处理。"
+  }
+}

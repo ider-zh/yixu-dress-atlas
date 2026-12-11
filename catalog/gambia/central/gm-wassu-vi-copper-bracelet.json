@@ -1,0 +1,50 @@
+{
+  "id": "gm-wassu-vi-copper-bracelet",
+  "title": "瓦苏第六石圈墓葬的开口铜腕环",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "中游河谷与詹詹布雷",
+  "gambiaPeriod": "早期河谷社会与区域王国",
+  "date": 1150,
+  "when": "遗址相关木炭校准年代为公元 927–1305 年；腕环本身未直接测年",
+  "indexPlace": "冈比亚 · 瓦苏（Wassu）第六石圈，冈比亚河中游、昆陶尔附近",
+  "place": "瓦苏（Wassu）第六石圈，冈比亚河中游、昆陶尔附近",
+  "group": [
+    "佩戴者身份未详"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古实物与发掘记录",
+    "腕环",
+    "铜合金",
+    "石圈墓葬"
+  ],
+  "evidence": true,
+  "evidenceType": "考古实物与发掘记录",
+  "material": "发掘简报鉴为铜或铜合金。图版可见素面带状环体和窄小开口。",
+  "short": "石圈中心墓葬记录一只手腕戴有素环。发掘图版左侧下方可辨环身呈椭圆、端部有开口，其中一端略不规则。",
+  "background": "1964–1965 年英冈联合调查发掘瓦苏第六石圈，正式管理计划记载腕环后来在班珠尔冈比亚国家博物馆陈列。入库日期采用遗址年代作为检索依据。",
+  "caveat": "木炭来自遗址相关发掘，报告中还存在根据类型推断较晚年代的意见。腕环外观以图版为证，合金配比、佩戴者面貌、衣着与左右手不明；示意采用当代素衣凸显开口腕环。",
+  "sources": [
+    [
+      "1965 年调查简报，器物图版和墓葬描述",
+      "https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FInstitue+of+African+Studies+Research+Review%2F1965v1n2%2Fasrv001002008.pdf#page=5"
+    ],
+    [
+      "世界遗产管理计划，瓦苏墓葬腕环与相关木炭年代",
+      "https://whc.unesco.org/document/160142#page=25"
+    ],
+    [
+      "联合国教科文组织，塞内冈比亚石圈",
+      "https://whc.unesco.org/en/list/1226"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "冈比亚近现代工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。刊图可见近 C 形小铜环；其开口和尺寸级别与示意的腕部细环相符。颜色、同时期服装及穿用者未立证，图中仅以现代素衣示意尺度和佩戴位置。",
+    "promptSummary": "依据图版左下素面开口铜环，以独立人物露出手腕展示环体及端口，衣着为当代陈列补足。"
+  }
+}
