@@ -1,0 +1,48 @@
+{
+  "id": "gm-kerewan-elder-feast-headwrap-c1991",
+  "title": "凯雷万节庆合照中的年长者包头布与深袍",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "下游河谷、北岸与下河区",
+  "gambiaPeriod": "第一共和国",
+  "date": 1991,
+  "when": "约 1991 年田野时期（照片未标精确日期；专著 1999 年出版）",
+  "indexPlace": "冈比亚 · 北岸凯雷万（Kerewan）一带，著作的具体拍摄点未列",
+  "place": "北岸凯雷万（Kerewan）一带，著作的具体拍摄点未列",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野著作所收照片",
+    "年长者",
+    "场合衣",
+    "包头布",
+    "节庆"
+  ],
+  "evidence": true,
+  "evidenceType": "田野著作所收照片",
+  "material": "灰阶图只支持区分头布的明暗叠缘、深袍和露出的浅胸缘；真实颜色及纤维未述。",
+  "short": "图 4 前排中央偏左的年长女子戴厚叠的包头布；宽松深色上衫胸前露出一角浅色布。头布的叠缘约沿前额折回。",
+  "background": "Richard A. Schroeder 以凯雷万及冈比亚北岸田野为中心研究妇女园艺和家庭开支。图 4 配合节庆衣物支出说明，原片记录一组妇女共同合照。",
+  "caveat": "图注着重说明节庆衣物支出，并未标明每人的身份、典礼名称、准确拍摄年或下身衣物。年代按主要田野期近似，图示重点是头布与深浅胸缘。",
+  "sources": [
+    [
+      "Richard A. Schroeder，《Shady Practices》，图 4 和凯雷万田野说明",
+      "https://publishing.cdlib.org/ucpressebooks/public/book/shady-practices-agroforestry-and-gender-politics-in-the-gambia.html"
+    ],
+    [
+      "期刊书评，作者重返田野的 1989 和 1991 年",
+      "https://journals.librarypublishing.arizona.edu/jpe/article/1726/galley/1983/download/#page=2"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "冈比亚前期图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。已核图4前排偏左长者的厚叠头布、暗宽衣与胸前浅角；下装、正面展开及颜色未知。",
+    "promptSummary": "用独立年长人物展示宽叠包头、深色松身袍和浅色胸缘，原图外下装及鞋只作示意。"
+  }
+}

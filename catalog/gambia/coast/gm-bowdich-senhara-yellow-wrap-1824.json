@@ -1,0 +1,54 @@
+{
+  "id": "gm-bowdich-senhara-yellow-wrap-1824",
+  "title": "巴瑟斯特记述中的黄色披衣与红色尖顶帽",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "大西洋沿岸、班珠尔与孔博",
+  "gambiaPeriod": "巴瑟斯特设立与殖民扩张",
+  "date": 1824,
+  "when": "档案标为 1824 年；版画收入 1825 年刊本",
+  "indexPlace": "冈比亚 · 巴瑟斯特（今班珠尔）相关记述；图版未标具体场地",
+  "place": "巴瑟斯特（今班珠尔）相关记述；图版未标具体场地",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "十九世纪彩色图版与文字记述",
+    "披衣",
+    "围裙",
+    "尖顶帽",
+    "颈饰"
+  ],
+  "evidence": true,
+  "evidenceType": "十九世纪彩色图版与文字记述",
+  "material": "彩印可辨鲜黄色外披、下层同色长围布、红黄帽面和多层颈饰；织物及珠饰材料未载。",
+  "short": "取版画右前方持伞女子。大幅金黄色披衣在身前形成明显弧褶，内层同色长裙近及脚面。尖顶红帽交叠黄带，前颈可见红色横项和多道浅金链。",
+  "background": "刊本图注将该女子称为 Senhara。学者 Florence Mahoney 引用鲍迪奇 1823 年对圣玛丽岛这类女性的记述来讨论早期巴瑟斯特社会。这里关注一件档案留存的衣着组合。",
+  "caveat": "彩印是服装颜色和轮廓的依据。帽体骨架、饰件材质、上衣的省缝和肩部固定法仍不详。",
+  "sources": [
+    [
+      "鲍迪奇刊本《Excursions in Madeira and Porto Santo》，插图目录",
+      "https://upload.wikimedia.org/wikipedia/commons/f/f5/Excursions_in_Madeira_and_Porto_Santo-_During_the_Autumn_of_1823_While_on_his_Third_Voyage_to_Africa_%28IA_dli.granth.34957%29.pdf#page=17"
+    ],
+    [
+      "莎拉·鲍迪奇，冈比亚服饰图版原色数字扫描",
+      "https://commons.wikimedia.org/wiki/File:Costume_of_the_Gambia.png"
+    ],
+    [
+      "Florence Mahoney，《Government and Opinion in The Gambia》，伦敦大学亚非学院库",
+      "https://eprints.soas.ac.uk/32195/1/Mahoney.pdf#page=73"
+    ]
+  ],
+  "reference": "images/gm-bowdich-senhara-yellow-wrap-1824-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "冈比亚近现代工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原图红尖帽的金黄交叉饰和尖端、黄袍大幅垂褶、胸前多层饰件与红鞋在独立站姿图中对应。无伞并保留鞋帽及褶量的示意。",
+    "promptSummary": "独立成人服饰摄影表现深黄色弧褶披衣、同色长围、红顶黄交叉帽饰及多层颈饰。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "莎拉·鲍迪奇绘，Wikimedia Commons 公有领域，数字图版裁取相应人物并转为 WebP。"
+}

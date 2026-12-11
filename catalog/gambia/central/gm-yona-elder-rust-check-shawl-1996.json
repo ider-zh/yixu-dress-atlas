@@ -1,0 +1,52 @@
+{
+  "id": "gm-yona-elder-rust-check-shawl-1996",
+  "title": "约纳村长者的浅袍与锈红细格披布",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "中游河谷与詹詹布雷",
+  "gambiaPeriod": "1994–1996 年过渡期",
+  "date": 1996,
+  "yearRange": [
+    1996,
+    1996
+  ],
+  "when": "1996 年 4 月（相册图注）",
+  "indexPlace": "冈比亚 · 中河区约纳（Yona，又作 Yonah），近孔廷",
+  "place": "中河区约纳（Yona，又作 Yonah），近孔廷",
+  "group": [
+    "男性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地名和日期的纪实摄影",
+    "披布",
+    "细格",
+    "长袍",
+    "长者"
+  ],
+  "evidence": true,
+  "evidenceType": "有地名和日期的纪实摄影",
+  "material": "浅色袍料与锈红和浅色细格披布可辨。格纹织法、纤维和头帽材质未记录。",
+  "short": "左前侧坐着的长者穿浅色宽松长袖袍，肩后披锈红与浅色交织的软布，手边为圆形浅色帽。",
+  "background": "冈比亚照片档案把这张约纳村长者合照标为 1996 年 4 月。约纳亦见中河区地名录，且与 Kunting 邻近。",
+  "caveat": "仅处理左前第一人的穿着。照片为坐姿，下装鞋履未全部显示；小帽按手边所见位置示意，披布不是地域专属样式的凭证。",
+  "sources": [
+    [
+      "Gambia.dk，约纳村长者纪实原像与日期",
+      "https://www.gambia.dk/elders.html"
+    ],
+    [
+      "Mapcarta，约纳别称、中河区与附近地名",
+      "https://mapcarta.com/17168998"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。最左长者的浅袍、红色细格披布和手中浅帽对应原照，袍底裤脚与鞋为补足。",
+    "promptSummary": "以新人物表现浅色长袖衣、锈红和浅色细格肩布，以及手中的素白小帽。"
+  }
+}

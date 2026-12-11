@@ -1,0 +1,53 @@
+{
+  "id": "gm-bathurst-path-pointed-cap-1824",
+  "title": "巴瑟斯特版画中的尖顶帽与斜披长衣",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "大西洋沿岸、班珠尔与孔博",
+  "gambiaPeriod": "巴瑟斯特设立与殖民扩张",
+  "date": 1824,
+  "yearRange": [
+    1824,
+    1824
+  ],
+  "when": "1824 年（版画著录）",
+  "indexPlace": "冈比亚 · 巴瑟斯特（今班珠尔），城镇前景步道",
+  "place": "巴瑟斯特（今班珠尔），城镇前景步道",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画",
+    "帽饰",
+    "斜披",
+    "长衣",
+    "城镇日常"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "版画可见帽的尖顶轮廓、斜垂的浅色肩部织物和较长下摆；原来的面料、颜色和系法不详。",
+  "short": "图中前景人列左起第三位人物戴窄尖顶帽，浅巾自肩斜垂，衣摆延至膝下。",
+  "background": "英国图书馆刊图记录了新设的巴瑟斯特定居点。前景数名走在街道上的人让彼此不同的帽形和披垂方式可供比较。",
+  "caveat": "只据画面重现可辨轮廓。人物身份、鞋样、服装层数及拼缝不可确证；面貌、站姿与鞋用于全身展示。",
+  "sources": [
+    [
+      "英国图书馆收藏，巴瑟斯特镇景原版画",
+      "https://www.flickr.com/photos/britishlibrary/11006190304/"
+    ],
+    [
+      "Wikimedia Commons，S. Bowdich 著录及图像",
+      "https://commons.wikimedia.org/wiki/File:1824_Bathurst_Sketch.png"
+    ]
+  ],
+  "reference": "images/gm-bathurst-path-pointed-cap-1824-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。独立核对画幅左下前列，尖帽、斜过肩部的浅布和宽长衣裾对应。原版画记录尺幅小，保留内层、鞋和实际颜色不详。",
+    "promptSummary": "新人物全身站姿，展示窄尖顶帽、浅色斜披下垂和及膝下的衣摆。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "英国图书馆，S. Bowdich《1824 Bathurst Sketch》，公有领域，裁取步道近景。"
+}

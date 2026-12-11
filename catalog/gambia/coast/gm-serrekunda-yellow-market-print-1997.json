@@ -1,0 +1,52 @@
+{
+  "id": "gm-serrekunda-yellow-market-print-1997",
+  "title": "塞雷昆达集市的芥黄密点印花围裙装",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "大西洋沿岸、班珠尔与孔博",
+  "gambiaPeriod": "1997 年宪制以来",
+  "date": 1997,
+  "yearRange": [
+    1997,
+    1997
+  ],
+  "when": "1997 年 11 月（相册图注）",
+  "indexPlace": "冈比亚 · 塞雷昆达（Serrekunda），西部沿海都市",
+  "place": "塞雷昆达（Serrekunda），西部沿海都市",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地名和日期的街景照片",
+    "印花",
+    "围裙式下装",
+    "头巾",
+    "集市"
+  ],
+  "evidence": true,
+  "evidenceType": "有地名和日期的街景照片",
+  "material": "黄色上、下装上重复深色小几何色点；原图光照与分辨率影响图案与材质辨认。",
+  "short": "人群中央近前的妇女穿黄底密布深色小点的短袖衣与同纹长裙，头巾包住头顶，组成醒目的同纹穿着。",
+  "background": "Gambia.dk 在 1997 年 11 月的街市系列中保留了沿街移动的人群，中央妇女的同纹衣裙与右侧另一位穿浅色衣的人形成对照。",
+  "caveat": "深点外轮廓、袖口长度和鞋面未完全读出。示意去掉手中物件，让印花与围裙轮廓可见。",
+  "sources": [
+    [
+      "Gambia.dk，《Serrekunda: a photographic record》，1997 年 11 月相册",
+      "https://www.gambia.dk/serrek.html"
+    ],
+    [
+      "相册原影像（1997 年第二幅）",
+      "https://www.gambia.dk/archive-assets/0c77951a3847f596.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。黄色细密深点上衣与下装、深色偏蓝头巾与图中抱包者相符，鞋及衣侧细节作示意。",
+    "promptSummary": "用新人物呈现芥黄与深色密点的相配上、下装和简单包头。"
+  }
+}

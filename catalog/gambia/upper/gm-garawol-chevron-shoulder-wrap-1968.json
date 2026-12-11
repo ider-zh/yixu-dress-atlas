@@ -1,0 +1,47 @@
+{
+  "id": "gm-garawol-chevron-shoulder-wrap-1968",
+  "title": "加拉沃尔院落中的折线纹披布",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "上游河谷与巴塞",
+  "gambiaPeriod": "独立初期",
+  "date": 1968,
+  "yearRange": [
+    1968,
+    1968
+  ],
+  "when": "1968 年（照片著录）",
+  "indexPlace": "冈比亚 · 加拉沃尔（Garawol），坎托拉区（Kantora），冈比亚河上游",
+  "place": "加拉沃尔（Garawol），坎托拉区（Kantora），冈比亚河上游",
+  "group": [
+    "成人",
+    "性别未详"
+  ],
+  "era": "近现代",
+  "tags": [
+    "地方生活历史照片",
+    "披布",
+    "折线纹",
+    "日常"
+  ],
+  "evidence": true,
+  "evidenceType": "地方生活历史照片",
+  "material": "黑白图中能辨线状折纹和浅色下层；纤维、织染法和实际颜色未记。",
+  "short": "院落照片右中部的人，肩身可见深底折线纹布，下方露出浅色的长下层。纹样为连续锯齿形，渐随布边垂落。",
+  "background": "照片档案标注冈比亚河上游坎托拉区的加拉沃尔聚落，记录河上游院落的屋舍与日常生活。取照片右中部屋间站立人物的穿着作展示。",
+  "caveat": "原照人物较小，布的前方系法、下衣是否有分腿、人物身份和鞋材不明。插图新造人物，以灰阶明暗呈现可辨折纹和叠穿。",
+  "sources": [
+    [
+      "Wikimedia Commons，1968 年加拉沃尔院落原图与地点著录",
+      "https://commons.wikimedia.org/wiki/File:Inside_a_compound._Garawol_village,_Kantora_District,_Upper_River_Division,_The_Gambia,_1968.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "冈比亚前期图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原图放大可核对单肩附近深浅锯齿纹及浅色下层、及小腿长度；人物性别、前襟包法与鞋属于展示推定。",
+    "promptSummary": "以画面右中人物的深浅折线披布与浅长下层为核心，独立全身站姿及中性色补全。"
+  }
+}

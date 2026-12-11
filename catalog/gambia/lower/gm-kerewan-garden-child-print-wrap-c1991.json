@@ -1,0 +1,48 @@
+{
+  "id": "gm-kerewan-garden-child-print-wrap-c1991",
+  "title": "北岸菜园年少女孩的浅短袖与叶纹围衣",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "下游河谷、北岸与下河区",
+  "gambiaPeriod": "第一共和国",
+  "date": 1991,
+  "when": "约 1991 年田野时期（照片未标精确日期；专著 1999 年出版）",
+  "indexPlace": "冈比亚 · 北岸凯雷万（Kerewan）园艺区一带；具体拍摄点未标",
+  "place": "北岸凯雷万（Kerewan）园艺区一带；具体拍摄点未标",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野著作所收照片",
+    "童装",
+    "短袖衫",
+    "印纹围布",
+    "菜园"
+  ],
+  "evidence": true,
+  "evidenceType": "田野著作所收照片",
+  "material": "灰阶照片可辨浅色短袖和明暗交替的叶状大纹；不能判断纤维、染料或真正颜色。",
+  "short": "图 6 近景左侧的女孩上穿一件宽松浅短袖，胸侧一小片笔迹般暗色；腰下的独立围布有明暗相间的大叶形或椭圆纹。",
+  "background": "研究图 6 紧随凯雷万母女共同园作的讨论，图注说明劳动协作和土地使用关系。在图中取左侧人物，避开外衣条纹及站位不同的右侧妇女。",
+  "caveat": "人物年龄仅以外观视作儿童，出版图注未报真名或岁数。摄影年份按作者北岸田野约定；站姿、领边和脚部做简约补足。",
+  "sources": [
+    [
+      "Richard A. Schroeder，《Shady Practices》，图 6 “Mother-daughter work tandems”",
+      "https://publishing.cdlib.org/ucpressebooks/public/book/shady-practices-agroforestry-and-gender-politics-in-the-gambia.html"
+    ],
+    [
+      "期刊书评，作者重返田野的 1989 和 1991 年",
+      "https://journals.librarypublishing.arizona.edu/jpe/article/1726/galley/1983/download/#page=2"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "冈比亚前期图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。已核图6近景短袖浅上衣、胸前小暗处与明暗大纹腰下布；鞋足与确切图案为展示推定。",
+    "promptSummary": "以浅短袖和灰阶叶状大纹的围衣为核心，将左侧女孩另作独立全身姿态。"
+  }
+}

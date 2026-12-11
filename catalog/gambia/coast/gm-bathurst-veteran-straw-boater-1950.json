@@ -1,0 +1,48 @@
+{
+  "id": "gm-bathurst-veteran-straw-boater-1950",
+  "title": "巴瑟斯特会所外成年男子的平顶编帽",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "大西洋沿岸、班珠尔与孔博",
+  "gambiaPeriod": "殖民地与保护地并行",
+  "date": 1950,
+  "when": "约 1942–1957 年间（国家档案相册编档日期）",
+  "indexPlace": "冈比亚 · 巴瑟斯特（今班珠尔），英国退伍军人协会会所外",
+  "place": "巴瑟斯特（今班珠尔），英国退伍军人协会会所外",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "冈比亚国家档案馆照片及影像访谈",
+    "平顶帽",
+    "编织帽",
+    "翻领夹衣",
+    "公共场合"
+  ],
+  "evidence": true,
+  "evidenceType": "冈比亚国家档案馆照片及影像访谈",
+  "material": "近景可辨平顶宽檐、横向编纹和单道深帽带；照片不能确定草材品种与本色。",
+  "short": "前景男子戴近于水平宽檐的浅平顶编帽，冠底套深帽带，身穿浅色翻领长袖外衣。",
+  "background": "Liam Buckley 在研究图 1 中刊登国家档案馆 PHO1 所藏巴瑟斯特会所照片，并记录受访者辨认戴帽者从内陆来到城中。",
+  "caveat": "公开图注仅给出相册整体年代；具体拍摄年、裤腿和鞋未注明。立姿与中性裤鞋为全身示意。",
+  "sources": [
+    [
+      "Liam Buckley，《Photography and Photo-Elicitation after Colonialism》，图 1 与正文",
+      "https://distantreader.org/stacks/journals-ojs/ca/ca-1667.htm"
+    ],
+    [
+      "原图图版，冈比亚国家档案馆 PHO1",
+      "https://www.academia.edu/figures/6843371/figure-1-photograph-produced-by-the-public-relations-office"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照原档前景人物，平顶编帽、硬宽平檐、深帽带与浅色翻领外套吻合；裤鞋未见，按中性示意。",
+    "promptSummary": "新人物全身站姿突出单深帽带、横编平顶与宽檐，以及浅色外衣。"
+  }
+}

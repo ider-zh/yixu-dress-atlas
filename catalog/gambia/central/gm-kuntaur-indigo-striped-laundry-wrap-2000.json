@@ -1,0 +1,47 @@
+{
+  "id": "gm-kuntaur-indigo-striped-laundry-wrap-2000",
+  "title": "孔陶尔河岸洗衣者的蓝紫细条围衣",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "中游河谷与詹詹布雷",
+  "gambiaPeriod": "1997 年宪制以来",
+  "date": 2000,
+  "yearRange": [
+    2000,
+    2000
+  ],
+  "when": "2000 年 11 月（原照图注）",
+  "indexPlace": "冈比亚 · 孔陶尔（Kuntaur）镇码头，冈比亚河中游",
+  "place": "孔陶尔（Kuntaur）镇码头，冈比亚河中游",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "具时地的生活照片",
+    "围布",
+    "蓝紫细条纹",
+    "家务"
+  ],
+  "evidence": true,
+  "evidenceType": "具时地的生活照片",
+  "material": "原照可辨浅蓝紫系并列细条纹；材质、纤度与纺织来源无明确记载。",
+  "short": "靠红桶右侧、弯腰的女子穿一件蓝紫细条布围衣，窄浅纹在肩背斜转，向腰以下延续。紧凑围裹便于在河岸俯身洗衣。",
+  "background": "Gambia.dk 分享的地方摄影档案记录 2000 年 11 月孔陶尔码头镇的日常河岸洗衣，给出该幅照片的镇名与月份。",
+  "caveat": "弯身和人物遮挡使上衣与围布的连接方式不可见。直立图仅就布纹、色调、覆盖范围进行近似呈现。",
+  "sources": [
+    [
+      "Gambia.dk，Women washing clothes at Kuntaur Wharf Town（2000 年 11 月）",
+      "https://gambia.dk/boys.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "冈比亚前期图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照红桶右侧蓝紫间浅条的围裹范围及主色可核，独立站姿图保留窄横纹；前面衣裤关系与系法仅作近似。",
+    "promptSummary": "从照片中央偏左的洗衣者提取蓝紫窄条、斜纹方向和实用围裹，以独立侧正站姿呈现。"
+  }
+}

@@ -4439,3 +4439,39 @@ test("Eswatini indexes independently reviewed clothes across regions and life st
   assert.equal(new Set(items.map(item => item.eswatiniPeriod)).size, 8);
   assert(items.every(item => item.eswatiniPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Gambia shows eight historical periods without clothing records", () => {
+  const atlas = load("?view=time&country=冈比亚",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "冈比亚"))');
+  assert.equal(atlas.node("#heading").textContent, "冈比亚服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 8);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#gambia-region-filter").hidden, true);
+});
+
+test("Gambia restores the Wassu record and filters from a link", () => {
+  const query = new URLSearchParams({ view: "time", country: "冈比亚",
+    gambiaRegion: "中游河谷与詹詹布雷", period: "早期河谷社会与区域王国" });
+  const atlas = load("?" + query + "#gm-wassu-vi-copper-bracelet");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#gambia-region").value, "中游河谷与詹詹布雷");
+  assert.equal(atlas.node("#period-jump").value, "早期河谷社会与区域王国");
+  atlas.evaluate('setCountry("斯威士兰")');
+  assert.equal(atlas.node("#gambia-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("gambiaRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 8);
+});
+
+test("Gambia indexes reviewed records across river regions, periods and documented ages", () => {
+  const atlas = load("?view=time&country=冈比亚");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("gm-"));
+  for (const region of ["大西洋沿岸、班珠尔与孔博", "下游河谷、北岸与下河区", "中游河谷与詹詹布雷", "上游河谷与巴塞"]) {
+    assert(items.some(item => item.gambiaRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(items.map(item => item.gambiaPeriod)).size, 8);
+  assert(items.every(item => item.gambiaPeriod && item.imageReview?.status === "verified"));
+});

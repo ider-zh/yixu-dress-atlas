@@ -1,0 +1,51 @@
+{
+  "id": "gm-serrekunda-man-loose-pale-tunic-1989",
+  "title": "塞雷昆达街头男子的浅色长上衣与裤装",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "大西洋沿岸、班珠尔与孔博",
+  "gambiaPeriod": "第一共和国",
+  "date": 1989,
+  "yearRange": [
+    1989,
+    1989
+  ],
+  "when": "1989 年 8 月（相册）",
+  "indexPlace": "冈比亚 · 塞雷昆达（Serrekunda），西部沿海都市",
+  "place": "塞雷昆达（Serrekunda），西部沿海都市",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有地名和日期的街景照片",
+    "街头日常",
+    "长上衣",
+    "长裤"
+  ],
+  "evidence": true,
+  "evidenceType": "有地名和日期的街景照片",
+  "material": "远景彩照显示浅色素面布料，织物纤维、光泽与具体原色未记录。",
+  "short": "图右侧中景的行人背对镜头，浅色衣身宽松，衣摆越过臀部，下配宽浅长裤和深鞋。",
+  "background": "Gambia.dk 的塞雷昆达影像相册记录了 1989 年至 2009 年的街市变化。本例选取 1989 年 8 月相片中右方穿全套浅衣的行人。",
+  "caveat": "源照以背面为主，布料是否纯白及前襟、袖口、鞋材都难辨；示意对这些部分采用素面处理。",
+  "sources": [
+    [
+      "Gambia.dk，《Serrekunda: a photographic record》，1989 年 8 月街市原影像",
+      "https://www.gambia.dk/serrek.html"
+    ],
+    [
+      "相册原影像（1989 年第一幅）",
+      "https://www.gambia.dk/archive-assets/98df19acc46bcc57.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱维护审查",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。背视中衣长、浅色裤及其轮廓对应相册图，正面领襟与鞋不确定。",
+    "promptSummary": "呈现背向行人的浅色宽松及大腿上衣身、同色长裤与深色足部，前襟示意。"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "gm-gambia-jalla-cotton-headband-1795",
+  "title": "冈比亚河流域的 Jalla 窄棉头带",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "中游河谷与詹詹布雷",
+  "gambiaPeriod": "河岸王国与大西洋贸易",
+  "date": 1795,
+  "yearRange": [
+    1795,
+    1795
+  ],
+  "when": "约 1795 年考察（1799 年初版）",
+  "indexPlace": "冈比亚 · 冈比亚河流域；记述写在皮萨尼亚（今卡兰塔巴滕达）驻留章节",
+  "place": "冈比亚河流域；记述写在皮萨尼亚（今卡兰塔巴滕达）驻留章节",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "早期旅行记述",
+    "Jalla",
+    "曼丁卡服饰",
+    "头衣",
+    "棉布",
+    "围裹"
+  ],
+  "evidence": true,
+  "evidenceType": "早期旅行记述",
+  "material": "叙述明确为窄条棉布。围绕前额的重叠层数、原色与宽度未量记。同期的曼丁卡服饰记述还提到上身披布及腰围布两片。",
+  "short": "窄棉条紧贴前额上方反复缠绕，发顶可见。作者在同一段也记有前胸和肩部的搭布，以及系于腰际、垂至足踝的围布。",
+  "background": "苏格兰旅行者芒戈·帕克在 1795 年抵达皮萨尼亚，在随后出版的见闻第 II 章称当地所见的冈比亚河一带妇女把这种窄额带叫作 Jalla。此处按记述情境归到中河，同时保留原文较广的地理范围。",
+  "caveat": "原文未指认某个佩戴者或村落，也没有逐件图像。插图的棉条形态依据文字，确切宽度、原色、绕法收结和搭配的细节均属展示推定。",
+  "sources": [
+    [
+      "芒戈·帕克，1799 年初版文本《Travels in the Interior Districts of Africa》，第 II 章",
+      "https://www.gutenberg.org/cache/epub/74976/pg74976-images.html"
+    ],
+    [
+      "同一记述的数字文本与 Jalla 段落",
+      "https://www.gutenberg.org/cache/epub/8564/pg8564-images.html"
+    ],
+    [
+      "《The Voice Gambia》，卡兰塔巴滕达与皮萨尼亚地点访谈",
+      "https://www.voicegambia.com/facelift-awaits-environment-of-mungo-park-memorial-obelisk-in-karantaba/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。逐句读同章史料：窄棉带多绕额上，另有胸肩搭布和及踝腰布；图中形态对照相符，具体色泽、结法和鞋为示意。",
+    "promptSummary": "据同期文献，以贴额多圈窄棉条为核心；两片素布示意同章所记围裹。"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "gm-bathurst-wellington-rounded-hat-1905",
+  "title": "惠灵顿街树旁男子的圆顶檐帽与浅色披布",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "大西洋沿岸、班珠尔与孔博",
+  "gambiaPeriod": "殖民地与保护地并行",
+  "date": 1905,
+  "yearRange": [
+    1905,
+    1905
+  ],
+  "when": "约 1905 年（明信片著录）",
+  "indexPlace": "冈比亚 · 巴瑟斯特（今班珠尔），惠灵顿街",
+  "place": "巴瑟斯特（今班珠尔），惠灵顿街",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史明信片照片",
+    "帽饰",
+    "短袖",
+    "肩披",
+    "街头服饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史明信片照片",
+  "material": "黑白照可见圆顶与前伸短檐、接近肘部的宽袖及浅色垂布；各件纤维、原来的颜色及帽身硬度不详。",
+  "short": "前景靠树人物戴浅色浅拱圆顶帽，露出宽短袖，外一层浅布由肩向胸前及侧面垂落。",
+  "background": "殖民时期的街景明信片以惠灵顿街的商街与运输线路为主体，树旁站者的衣着因位于前景可看见帽、袖与披布的相对形态。",
+  "caveat": "照片下方截断主衣下摆。全身示意补足裤鞋、衣长和衣领边界；不据黑白影像推定具体原色。",
+  "sources": [
+    [
+      "Wikimedia Commons，1905 年明信片及授权说明",
+      "https://commons.wikimedia.org/wiki/File:Wellington_Street,_Bathurst_(now_Banjul),_capital_city_of_The_Gambia_(West_Africa),_c._1905_(7826841010).jpg"
+    ],
+    [
+      "Flickr，gbaku 数字副本",
+      "https://www.flickr.com/photos/gbaku/7826841010/"
+    ]
+  ],
+  "reference": "images/gm-bathurst-wellington-rounded-hat-1905-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。树旁最前景人物的浅矮圆帽及浅色过肩布、露出的宽袖均与复原对应；裤腿及鞋依说明为补绘。",
+    "promptSummary": "独立人物和新站姿复原浅帽、宽短袖外衣和肩上折垂的素布。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "惠灵顿街明信片，数字副本 gbaku，CC BY-SA 2.0，裁取树旁人物；https://creativecommons.org/licenses/by-sa/2.0/。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "gm-bowdich-alcade-blue-wrap-1824",
+  "title": "鲍迪奇图版的地方长官蓝披衣与浅包头",
+  "country": "冈比亚",
+  "region": "非洲",
+  "gambiaRegion": "地点未详或跨境记录",
+  "gambiaPeriod": "巴瑟斯特设立与殖民扩张",
+  "date": 1824,
+  "when": "档案标为 1824 年；版画收入 1825 年刊本",
+  "indexPlace": "冈比亚 · 冈比亚河一带；图版未标地方长官所在城镇",
+  "place": "冈比亚河一带；图版未标地方长官所在城镇",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "十九世纪彩色图版",
+    "披布",
+    "包头",
+    "地方职务"
+  ],
+  "evidence": true,
+  "evidenceType": "十九世纪彩色图版",
+  "material": "彩印可见钴蓝衣面、浅帽上的红蓝纹、小坠饰和红缘深鞋，材质与染料不明。",
+  "short": "版画左前方男子用蓝布由双肩向下围裹，前缘收成深长褶。头顶是浅底带细纹包头，胸前可见细红带和小坠饰。",
+  "background": "鲍迪奇夫妇在 1823 年后旅行期间留下冈比亚服饰图版，刊本列蓝衣人物为 Alcade，即城镇地方长官。以图示立姿之外的独立站姿重现服饰轮廓。",
+  "caveat": "颜色重绘依据留存彩印，实际的穿系、衣料及城镇未能确认。图中的红带仅作服饰构件示意。",
+  "sources": [
+    [
+      "鲍迪奇刊本《Excursions in Madeira and Porto Santo》，插图目录",
+      "https://upload.wikimedia.org/wikipedia/commons/f/f5/Excursions_in_Madeira_and_Porto_Santo-_During_the_Autumn_of_1823_While_on_his_Third_Voyage_to_Africa_%28IA_dli.granth.34957%29.pdf#page=17"
+    ],
+    [
+      "莎拉·鲍迪奇，冈比亚服饰图版原色数字扫描",
+      "https://commons.wikimedia.org/wiki/File:Costume_of_the_Gambia.png"
+    ]
+  ],
+  "reference": "images/gm-bowdich-alcade-blue-wrap-1824-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "冈比亚近现代工作包独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。新版无文字标注；比对蓝色整幅垂褶、窄红斜带、带淡红纹的浅色圆包头、圆胸饰和红边深鞋。竖挂之物、原版画姿势和褶线逐根位置未作复制。",
+    "promptSummary": "新人物全身表现蓝布宽褶、白底纹包头、小坠饰和暗鞋浅红缘。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "莎拉·鲍迪奇绘，Wikimedia Commons 公有领域，数字图版裁取相应人物并转为 WebP。"
+}
