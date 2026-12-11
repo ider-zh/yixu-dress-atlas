@@ -1,0 +1,48 @@
+{
+  "id": "mw-ekwendeni-teacher-white-long-shirt-1895",
+  "title": "埃昆代尼教师的浅色长袖衫",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "北部高地与马拉维湖北岸",
+  "malawiPeriod": "保护地设立与英属中非时期",
+  "date": 1895,
+  "yearRange": [
+    1893,
+    1897
+  ],
+  "when": "约 1895 年（档案估年）",
+  "indexPlace": "马拉维 · 埃昆代尼（Ekwendeni），现北部区姆津巴一带",
+  "place": "埃昆代尼（Ekwendeni），现北部区姆津巴一带",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "教师",
+    "长袖衫",
+    "领口",
+    "传教站"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "影像可见浅色衣料和深色前襟。织物成分与未着色原貌未详。",
+  "short": "合影在地面就坐的最右侧一位教师，所穿浅色长袖衫领缘窄，前开口有短而深的边条。腿上堆着浅色布料。",
+  "background": "档案把这张约 1895 年的合影识别为埃尔姆斯利与埃昆代尼教师。队列里可见不同领口、前襟和外套，此例记一位教师的搭配。",
+  "caveat": "档案着色不能用于确定原色。坐姿和布料遮住衫长及下装构造，示意补作素色及膝衫、裤和简素足部。",
+  "sources": [
+    [
+      "爱丁堡大学世界基督教研究中心，GB 237 CSWC47/LS3/1/48",
+      "https://commons.wikimedia.org/wiki/File:%22Dr_Elmslie_and_Ekwendeni_Teachers,_Livingstonia%22_Malawi,_ca.1895_(imp-cswc-GB-237-CSWC47-LS3-1-048).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维南部服饰组独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。放大核对坐地最右教师的浅色长袖、紧窄圆领和深色纵向短襟；不同站姿的衣长、裤和鞋为注明的补足。",
+    "promptSummary": "用独立站姿男模示意原图浅衣、长袖与深色短襟，裤、衣长和足部作展陈补足。"
+  }
+}

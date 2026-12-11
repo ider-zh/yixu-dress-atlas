@@ -4329,3 +4329,40 @@ test("Zambia indexes reviewed records across regions, stages and documented ages
   assert.equal(new Set(items.map(item => item.zambiaPeriod)).size, 7);
   assert(items.every(item => item.zambiaPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Malawi renders seven historical stages without clothing records", () => {
+  const atlas = load("?view=time&country=马拉维",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "马拉维"))');
+  assert.equal(atlas.node("#heading").textContent, "马拉维服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 7);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#malawi-region-filter").hidden, true);
+});
+
+test("Malawi restores the rock-shelter record, region and stage from a link", () => {
+  const query = new URLSearchParams({ view: "time", country: "马拉维",
+    malawiRegion: "北部高地与马拉维湖北岸", period: "早期社会与区域王国" });
+  const atlas = load("?" + query + "#mw-kadawonda-cut-cowrie-600s");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#malawi-region").value, "北部高地与马拉维湖北岸");
+  assert.equal(atlas.node("#period-jump").value, "早期社会与区域王国");
+  atlas.evaluate('setCountry("赞比亚")');
+  assert.equal(atlas.node("#malawi-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("malawiRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+});
+
+test("Malawi indexes reviewed records across regions, stages and documented ages", () => {
+  const atlas = load("?view=time&country=马拉维");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("mw-"));
+  for (const region of ["北部高地与马拉维湖北岸", "马拉维湖中南岸与岛屿", "利隆圭与中部高原",
+    "希雷高地、布兰太尔与松巴", "希雷河下游与南部低地", "希雷高地以东与奇尔瓦湖"]) {
+    assert(items.some(item => item.malawiRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(items.map(item => item.malawiPeriod)).size, 7);
+  assert(items.every(item => item.malawiPeriod && item.imageReview?.status === "verified"));
+});

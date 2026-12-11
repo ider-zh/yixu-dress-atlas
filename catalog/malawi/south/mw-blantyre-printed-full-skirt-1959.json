@@ -1,0 +1,48 @@
+{
+  "id": "mw-blantyre-printed-full-skirt-1959",
+  "title": "布兰太尔城市女装的收腰印花大摆裙",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "希雷高地、布兰太尔与松巴",
+  "malawiPeriod": "中非联邦与自治进程",
+  "date": 1959,
+  "yearRange": [
+    1959,
+    1959
+  ],
+  "when": "1959 年 4 月 29 日（刊载）",
+  "indexPlace": "马拉维 · 布兰太尔（Blantyre）",
+  "place": "布兰太尔（Blantyre）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "报刊档案照片",
+    "连衣裙",
+    "印花",
+    "宽摆",
+    "城市青年"
+  ],
+  "evidence": true,
+  "evidenceType": "报刊档案照片",
+  "material": "报刊照片可辨浅底深色小纹样和放射形褶皱，织物原色及纤维未记。",
+  "short": "《Bwalo la Nyasaland》照片中的 Machinjili 穿无袖、收腰的印花连衣裙，密集裙褶从腰部向外展开，大摆铺在座椅和腿前。",
+  "background": "马拉维大学服饰史论文把这张照片用作 1950 年代布兰太尔城市青年女性时装实例，并讨论成衣进入本地城市消费的过程。",
+  "caveat": "原图为坐姿，裙末及鞋未入镜，故小腿长度、鞋型及背面为展示补足。黑白示意只表达源图可辨的相对明暗。",
+  "sources": [
+    [
+      "Ruth Mandala-Kalua，马拉维大学论文，图 4（印刷页 59），引《Bwalo la Nyasaland》",
+      "https://research.unima.ac.mw/research-theses/theses/Mandala%20R.%202017.pdf#page=75"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原图可辨无袖肩部、方形密纹、束腰和裙褶，独立站姿展示同一轮廓，裙长与鞋款补足。",
+    "promptSummary": "重新站立展示小几何纹样、收腰和宽摆褶裙，补足被坐姿遮住的长度和鞋。"
+  }
+}

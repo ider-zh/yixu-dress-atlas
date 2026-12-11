@@ -1,0 +1,48 @@
+{
+  "id": "mw-livingstonia-ngoni-coiled-neck-rings-1895",
+  "title": "利文斯托尼亚档案中恩戈尼女性的叠圈颈饰",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "北部高地与马拉维湖北岸",
+  "malawiPeriod": "保护地设立与英属中非时期",
+  "date": 1895,
+  "yearRange": [
+    1893,
+    1897
+  ],
+  "when": "约 1895 年（档案估年）",
+  "indexPlace": "马拉维 · 利文斯托尼亚（Livingstonia）传教站档案所记恩戈尼社区，具体拍摄地未详",
+  "place": "利文斯托尼亚（Livingstonia）传教站档案所记恩戈尼社区，具体拍摄地未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "颈饰",
+    "额带",
+    "肩披",
+    "恩戈尼"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "颈部紧密排列细圈，在着色档案上呈金色。合金与织物成分未详。",
+  "short": "侧面肖像可见一叠紧密颈圈、额前浅带，以及位置更高、带连排菱形的窄发带。浅边披布覆肩，前胸还可见深底圆纹衣料。",
+  "background": "玻璃幻灯片归入埃尔姆斯利相关的利文斯托尼亚传教档案。档案辨识为一名恩戈尼女性，并以她皈依传教站信仰的经历命名。",
+  "caveat": "肖像只展示头肩和部分胸部，照片着色不能确定饰件合金及纺织品原色。示意的发带配色参照幻灯片，内搭与下装为展陈补足。",
+  "sources": [
+    [
+      "爱丁堡大学世界基督教研究中心，GB 237 CSWC47/LS3/1/44",
+      "https://commons.wikimedia.org/wiki/File:%22First_Ngoni_Woman_Convert,_Livingstonia%22_Malawi,_ca.1895_(imp-cswc-GB-237-CSWC47-LS3-1-044).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维南部服饰组独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。相同位置的颈部密排细圈、双发额带、浅边披布和前胸圆花可逐一辨认；全身色彩参照着色档案且已注明。",
+    "promptSummary": "以独立全身模特展示密排颈环、两道发额带和浅边披布，衣底为中性补足。"
+  }
+}

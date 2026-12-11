@@ -1,0 +1,45 @@
+{
+  "id": "mw-blantyre-girl-guide-uniform-1950s",
+  "title": "布兰太尔女童军的浅色制服裙",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "希雷高地、布兰太尔与松巴",
+  "malawiPeriod": "中非联邦与自治进程",
+  "date": 1955,
+  "when": "20 世纪 50 年代（论文图注，具体年份未记）",
+  "indexPlace": "马拉维 · 布兰太尔（Blantyre）",
+  "place": "布兰太尔（Blantyre）",
+  "group": [
+    "女性",
+    "儿童",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "国家档案照片",
+    "女童军",
+    "制服",
+    "童装",
+    "裹帽"
+  ],
+  "evidence": true,
+  "evidenceType": "国家档案照片",
+  "material": "照片可见浅色素面衣和短袖轮廓；织物纤维及颜色未记。",
+  "short": "取照片中部几位排列的女童军，辨出浅色短袖、收腰衣身、约及膝裙摆及软式浅帽。近景其他成员的衣服亮度和花纹略有差异。",
+  "background": "马拉维大学的服饰史论文讨论布兰太尔青少年参与童军活动的穿着。图 3 引自马拉维国家档案馆 17/BSA/10/2，记录女童军列队且穿着制服。",
+  "caveat": "档案只标 20 世纪 50 年代，不能确定照片在联邦建立之前还是之后。示意按一组浅色轮廓绘制，鞋袜、领口与帽子细节按展陈补全。",
+  "sources": [
+    [
+      "Ruth Mandala-Kalua，马拉维大学论文，图 3（印刷页 57）",
+      "https://research.unima.ac.mw/research-theses/theses/Mandala%20R.%202017.pdf#page=73"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照中列确见浅色短袖、收腰及膝裙和贴头软帽，图示鞋袜与衣领按展览补足。",
+    "promptSummary": "保留队列中可读的浅色短袖、收腰、膝长裙和软帽，使用完全不同的人物与站姿。"
+  }
+}

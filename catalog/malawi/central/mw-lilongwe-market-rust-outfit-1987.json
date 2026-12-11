@@ -1,0 +1,48 @@
+{
+  "id": "mw-lilongwe-market-rust-outfit-1987",
+  "title": "利隆圭柑橘摊男子的砖红长袖衫与长裤",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "利隆圭与中部高原",
+  "malawiPeriod": "共和国与一党执政时期",
+  "date": 1987,
+  "yearRange": [
+    1987,
+    1987
+  ],
+  "when": "1987 年 6 月 27 日（摄影者题注）",
+  "indexPlace": "马拉维 · 利隆圭露天市场",
+  "place": "利隆圭露天市场",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "有日期的街头纪实照片",
+    "市集",
+    "翻领衬衫",
+    "长裤",
+    "劳动日常"
+  ],
+  "evidence": true,
+  "evidenceType": "有日期的街头纪实照片",
+  "material": "彩照可辨红棕布面和深色鞋底，纤维及制造工艺未著录。",
+  "short": "原照中间近处坐在柑橘旁的男子穿砖红翻领长袖衫，前襟开领，配颜色稍深的长裤，伸出的两脚可见深色低鞋。",
+  "background": "Chris Robart 的 1987 年利隆圭影像系列将这张照片标为市场柑橘摊。两类红棕色织物在日光中可辨，提供小贩服装与活动场景的同期图证。",
+  "caveat": "早期彩色底片的光照、扫描影响精确色相。原人物坐姿、衣物局部折叠，图示改为站姿，鞋面和裤腰按普通展陈补足。",
+  "sources": [
+    [
+      "Chris Robart，Market–Oranges, Lilongwe, Malawi，018-24",
+      "https://www.flickr.com/photos/crobart/49785280742/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维图录独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。比对画面前方柑橘摊坐姿人物，可见暖砖红开襟衫、同类色长裤及低鞋，新图改为全身站立。",
+    "promptSummary": "将照片中央坐姿小贩可见的砖红开领长袖衫、较深红棕长裤和低鞋换为独立站姿示意。"
+  }
+}

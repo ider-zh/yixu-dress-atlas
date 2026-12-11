@@ -1,0 +1,50 @@
+{
+  "id": "mw-hora-red-khami-glass-bead",
+  "title": "霍拉五号岩棚的红褐色玻璃珠",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "北部高地与马拉维湖北岸",
+  "malawiPeriod": "早期社会与区域王国",
+  "date": 1550,
+  "yearRange": [
+    1400,
+    1699
+  ],
+  "when": "约公元 15–17 世纪（相应玻璃珠的流通年代）",
+  "indexPlace": "马拉维 · 姆津巴地区卡西图河谷，霍拉五号（Hora 5）岩棚",
+  "place": "姆津巴地区卡西图河谷，霍拉五号（Hora 5）岩棚",
+  "group": [
+    "佩戴者身份未详"
+  ],
+  "era": "近现代",
+  "tags": [
+    "考古出土饰件",
+    "玻璃珠",
+    "珠饰",
+    "跨区域交换"
+  ],
+  "evidence": true,
+  "evidenceType": "考古出土饰件",
+  "material": "红褐玻璃，短圆环状，中心轴向穿孔。",
+  "short": "玻璃珠标本 HOR5-01 位于研究图 3 第一行最右。小珠呈暗红褐色，轮廓圆润，中部孔道可见。",
+  "background": "研究对来自卡西图河谷三个地点的珠饰作成分分析。HOR5-01 的玻璃成分与南亚查乌尔（Chaul）所见材料相符，相关玻璃珠在 15 至 17 世纪流通。",
+  "caveat": "流通年代由材质与比较样本推得。单粒照片无法确认原串、佩戴部位和出土前的最后穿用年代。绳、衣和模特均为示意。",
+  "sources": [
+    [
+      "Dussubieux 等，《European Trade in Malawi: The Glass Bead Evidence》，图 3 及 5，HOR5-01",
+      "https://link.springer.com/article/10.1007/s10437-022-09486-6"
+    ],
+    [
+      "耶鲁大学，考古团队对南亚标本与流通年代的说明",
+      "https://news.yale.edu/2022/09/15/beads-show-european-trade-african-interior-used-indigenous-routes"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维中部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。已将穿着图缩放前的胸前局部放大，确见一枚小型红褐近圆珠，轴向穿绳与图 3 第一行最右短圆环相符；细绳、模特和灰衣为明确注明的展陈。",
+    "promptSummary": "仅示意第一排右端的微型红褐圆环珠，另配展陈用细绳、单色布衣和新模特。"
+  }
+}

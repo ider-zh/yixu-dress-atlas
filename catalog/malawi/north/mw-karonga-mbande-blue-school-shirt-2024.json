@@ -1,0 +1,48 @@
+{
+  "id": "mw-karonga-mbande-blue-school-shirt-2024",
+  "title": "卡龙加姆班德小学的蓝色短袖衬衫",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "北部高地与马拉维湖北岸",
+  "malawiPeriod": "多党选举以来",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年（纪录照片及报道）",
+  "indexPlace": "马拉维 · 卡龙加区姆班德小学（Mbande Primary School）",
+  "place": "卡龙加区姆班德小学（Mbande Primary School）",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "机构纪实照片",
+    "上学日常",
+    "短袖衬衫",
+    "明线袋口",
+    "校服"
+  ],
+  "evidence": true,
+  "evidenceType": "机构纪实照片",
+  "material": "彩照可见蓝色素面织物、浅色纽扣及浅色细线袋口，纤维未公布。",
+  "short": "报道开头的课堂照片里，一位站在黑板前的男学生穿蓝紫色翻领短袖衫。浅扣前襟和胸袋上沿一条细浅线可见。",
+  "background": "联合国儿童基金会在 2024 年记录姆班德小学学生卫生社团。照片中的这件衬衫可以与同一教室中蓝色无袖罩衫配白衬衣的另一些学生区分开。",
+  "caveat": "下装和鞋在课堂原照不可见，以素裤和无标识低鞋作展陈补足。穿着示意采用独立人物和站姿。",
+  "sources": [
+    [
+      "联合国儿童基金会马拉维，Rogers Bekisa Siula 摄，姆班德小学卫生社团",
+      "https://www.unicef.org/malawi/stories/wash-school-club-transforms-lives"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维南部服饰组独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照黑板前男学生的蓝紫短袖翻领衫、浅扣和浅线胸袋；新站姿与深色长裤和鞋作为中性展陈。",
+    "promptSummary": "独立青少年模特呈示蓝紫色短袖衬衫、浅色纽扣和细浅线袋口，补中性裤鞋。"
+  }
+}

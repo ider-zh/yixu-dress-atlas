@@ -1,0 +1,45 @@
+{
+  "id": "mw-malawi-rural-market-waistcoat-1960",
+  "title": "乡村集市男性的深色马甲与长袖衬衫",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "马拉维境内地点未详",
+  "malawiPeriod": "中非联邦与自治进程",
+  "date": 1960,
+  "when": "约 1960 年（档案题注估年）",
+  "indexPlace": "马拉维 · 今马拉维境内乡村集市，地点未详",
+  "place": "今马拉维境内乡村集市，地点未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "市集",
+    "马甲",
+    "长袖衬衫"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白原照片可辨两层织物的明暗差异，未标纤维或色相。",
+  "short": "照片左前端坐在印字麻袋上的男子，在较浅的翻领长袖衬衫上套一件深色无袖马甲，配深色长裤，膝部可见布料褶皱。",
+  "background": "马拉维历史与科学学会图档把这件照片编入村庄生活卷，题注记作约 1960 年的市场，照片来自一位罗马天主教司铎。服装可通过照片左前端近处的人物辨认。",
+  "caveat": "收录页列出的 2014 年日期属于数字化档案。原摄月份、地区、马甲正面闭合和鞋款未能辨认。图示改为站姿，保留明暗，闭合和鞋是展陈补足。",
+  "sources": [
+    [
+      "马拉维历史与科学学会，Album 28: Village Life 3，第 32 页扫描件",
+      "https://commons.wikimedia.org/wiki/File:Malawian_rural_market,_c._1960.jpg"
+    ]
+  ],
+  "reference": "images/mw-malawi-rural-market-waistcoat-1960-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维图录独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照左前景可读浅长袖与深色马甲边缘。示意为独立站姿，衣襟、鞋及裤子补足已注明。",
+    "promptSummary": "取左前方坐在麻袋上的人物着装，示意浅色长袖衬衫、深无领马甲及长裤。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "马拉维历史与科学学会，CC BY-SA 4.0。已缩放并转为 WebP。"
+}

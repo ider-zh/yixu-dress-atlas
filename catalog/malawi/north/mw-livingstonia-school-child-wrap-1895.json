@@ -1,0 +1,47 @@
+{
+  "id": "mw-livingstonia-school-child-wrap-1895",
+  "title": "利文斯托尼亚课堂儿童的植物纹围布",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "北部高地与马拉维湖北岸",
+  "malawiPeriod": "保护地设立与英属中非时期",
+  "date": 1895,
+  "yearRange": [
+    1893,
+    1897
+  ],
+  "when": "约 1895 年（档案估年）",
+  "indexPlace": "马拉维 · 利文斯托尼亚（Livingstonia）传教站相关读课，北部",
+  "place": "利文斯托尼亚（Livingstonia）传教站相关读课，北部",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "儿童",
+    "围布",
+    "植物纹",
+    "上学日常"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "幻灯片可见小型浅色植物纹与宽幅连续织物，成分及原色未详。",
+  "short": "读课图中，长凳最右侧坐着的儿童背部裹着从腋下横围的深底浅色植物纹布。照片同场可见素色围布。",
+  "background": "爱丁堡大学所藏题为《字母的魔力》的玻璃幻灯片，记录一群儿童面对拼读字母卡的场景。观察对象取坐在长凳右端者，画面最右另有一位跪地儿童。",
+  "caveat": "从背面无法判断前结、实际布长或穿着者性别。示意采用馆图色调，增加不透明内搭，图案节奏和下摆作为中性展示补足。",
+  "sources": [
+    [
+      "爱丁堡大学世界基督教研究中心，GB 237 CSWC47/LS3/1/38",
+      "https://commons.wikimedia.org/wiki/File:%22Magic_of_Letters,_Livingstonia%22_Malawi,_ca.1895_(imp-cswc-GB-237-CSWC47-LS3-1-038).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维南部服饰组独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。档案凳上最右儿童与示意均有深底浅色细植物纹和腋下横围；示意采用另造人物、素色内搭与补足下摆。",
+    "promptSummary": "将右端坐姿儿童的深色细小植物纹围布以另造儿童全身站姿展示，增设不透明内搭。"
+  }
+}

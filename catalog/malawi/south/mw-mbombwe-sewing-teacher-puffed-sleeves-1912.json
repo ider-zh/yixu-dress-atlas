@@ -1,0 +1,50 @@
+{
+  "id": "mw-mbombwe-sewing-teacher-puffed-sleeves-1912",
+  "title": "姆邦韦缝纫课堂的深色隆肩衣",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "希雷高地、布兰太尔与松巴",
+  "malawiPeriod": "尼亚萨兰保护地时期",
+  "date": 1912,
+  "when": "约 1912 年（档案照片原题记）",
+  "indexPlace": "马拉维 · 希拉祖卢区姆邦韦（Mbombwe）的普罗维登斯工业传教站",
+  "place": "希拉祖卢区姆邦韦（Mbombwe）的普罗维登斯工业传教站",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "国家档案照片",
+    "缝纫教学",
+    "女装",
+    "深色衣身",
+    "隆肩"
+  ],
+  "evidence": true,
+  "evidenceType": "国家档案照片",
+  "material": "单色图可辨深色素衣与肩部隆褶，原色与纤维未记。",
+  "short": "档案照片正中、坐在缝纫机后的是伊达·奇伦布韦。她的深色上衣领缘靠近颈根，袖山处有明显向外隆起的褶量，与周围浅色女装形成对比。",
+  "background": "马拉维国家档案馆原题记称这是普罗维登斯工业传教站约 1912 年的一次缝纫演示。马拉维历史与科学学会会刊进一步把同一张照片定位在姆邦韦的课堂。",
+  "caveat": "只依照片表达上衣明暗、颈根处的领缘和明显隆肩。立领的具体高度、素色长裙、袖端与鞋为中性展示补足，桌布遮去腰及下身。",
+  "sources": [
+    [
+      "马拉维国家档案馆，《PIM sewing demo Mrs Chilembwe》，带原图题记",
+      "https://commons.wikimedia.org/wiki/File:PIM_sewing_demo_Mrs_Chilembwe.jpg"
+    ],
+    [
+      "The Society of Malaŵi Journal，第 74 卷第 2 期，印刷页 8–9，图像地点说明",
+      "https://online.flipbuilder.com/spmg/gbfr/files/basic-html/page20.html"
+    ]
+  ],
+  "reference": "images/mw-mbombwe-sewing-teacher-puffed-sleeves-1912-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维图录独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照居中人物的暗色颈根处领缘及上臂隆起轮廓可见。独立模特略立的领型、长裙和靴子为展陈补足。",
+    "promptSummary": "以不同人物和姿态展示深色衣身与隆起的肩袖褶，领型高度、裙、袖端和鞋属展陈补足。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "马拉维国家档案馆，经 Wikimedia Commons 发布，CC BY-SA 4.0。原图全幅转为 WebP。"
+}

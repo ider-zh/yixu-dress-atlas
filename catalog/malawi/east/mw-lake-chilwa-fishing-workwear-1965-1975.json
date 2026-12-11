@@ -1,0 +1,49 @@
+{
+  "id": "mw-lake-chilwa-fishing-workwear-1965-1975",
+  "title": "奇尔瓦湖渔获登岸时的软檐帽与褐色工作夹衣",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "希雷高地以东与奇尔瓦湖",
+  "malawiPeriod": "独立初期",
+  "date": 1965,
+  "when": "约 1965 年（摄影相册图注）；正文则写作 1975 年 3 月",
+  "indexPlace": "马拉维 · 奇尔瓦湖（Lake Chilwa）湖岸，具体登岸点未详",
+  "place": "奇尔瓦湖（Lake Chilwa）湖岸，具体登岸点未详",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "彩色摄影档案",
+    "湖岸劳动",
+    "软檐帽",
+    "长袖工作衣",
+    "卷裤脚"
+  ],
+  "evidence": true,
+  "evidenceType": "彩色摄影档案",
+  "material": "彩照可辨帽身橄榄灰褐、长袖夹衣深褐、裤腿灰蓝。纤维成分未记录。",
+  "short": "照片中偏左、正在提起编筐的男子戴压低的灰褐软檐帽，敞穿褪色褐色长袖夹衣，裤腿卷到膝下。周围人物的短袖或背心可见，穿着各异。",
+  "background": "家庭摄影集《Travels with my mother》保存奇尔瓦湖岸渔获登岸和交易的彩色照片。此图显示男子立于浅水，在独木舟及编筐之间搬运；该组合记录户外工作时使用的日常衣物。",
+  "caveat": "同页摄影组题注给出 1965 年，回忆正文写作 1975 年，现按题注用于排序并保留异文。双脚浸在水中，示意用赤足补全；衣料、衣袋和裤腿的确切结构未记。",
+  "sources": [
+    [
+      "Travels with my mother，Malawi 1965，Lake Chilwa photo trip 系列",
+      "https://travelswithmymother.co.uk/malawi-1965/#lake-chilwa-photo-trip"
+    ],
+    [
+      "奇尔瓦湖彩照原页中的对应帧",
+      "https://travelswithmymother.co.uk/wp-content/uploads/2024/12/lake_chilwa-5.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维北部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照左中提筐男子的低压帽、褐色罩衣及膝下卷裤和示意一致；鞋足被水遮挡、具体款式与拍摄年仍按条注保留。",
+    "promptSummary": "重绘左中提筐男子的低软檐帽、深褐长袖夹衣、卷收灰蓝裤；水下脚部为展陈补全。"
+  }
+}

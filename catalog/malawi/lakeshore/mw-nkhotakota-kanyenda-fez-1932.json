@@ -1,0 +1,52 @@
+{
+  "id": "mw-nkhotakota-kanyenda-fez-1932",
+  "title": "湖西岸卡尼恩达首领的高帽与条纹围布",
+  "country": "马拉维",
+  "region": "非洲",
+  "malawiRegion": "马拉维湖中南岸与岛屿",
+  "malawiPeriod": "尼亚萨兰保护地时期",
+  "date": 1932,
+  "yearRange": [
+    1932,
+    1932
+  ],
+  "when": "1932 年（照片档案题注）",
+  "indexPlace": "马拉维 · 恩科塔科塔（Nkhotakota）卡尼恩达首领辖区，马拉维湖西侧",
+  "place": "恩科塔科塔（Nkhotakota）卡尼恩达首领辖区，马拉维湖西侧",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "高帽",
+    "围布",
+    "首领",
+    "肩披"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白图中可分辨深色硬挺帽形、浅袖和深浅相间的围布，色彩及织物成分未明。",
+  "short": "坐像可见高而无檐的深帽、宽袖浅衫与搭在一侧肩部的有纹外布，膝前围布下缘排列数道深浅宽窄不同的条纹。",
+  "background": "马拉维历史与科学学会将照片标为 1932 年卡尼恩达首领坐在世袭座凳上。《非洲通史》将此首领传统置于马拉维湖西岸恩科塔科塔一带。",
+  "caveat": "示意保留可见的帽型、肩部叠搭和膝前条纹。围布末端、站姿下的衣长和脚部呈现为展陈补足，拍摄点未见进一步说明。",
+  "sources": [
+    [
+      "马拉维历史与科学学会照片，1932 年卡尼恩达首领",
+      "https://commons.wikimedia.org/wiki/File:1932._Nyasaland_Chief_Kanyenda_sitting_on_his_hereditary_stool.jpg"
+    ],
+    [
+      "《非洲通史》第五卷，第 623 页，卡尼恩达首领与恩科塔科塔",
+      "https://repository.out.ac.tz/407/1/Vol_5._Africa_from_the_Sixteenth_to_the_Eighteenth_Century_editor_B.A.OGOT%28FILEminimizer%29.pdf#page=650"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "马拉维南部服饰组独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。核对无檐高帽、宽浅袖、单肩有纹外布和膝前深浅条纹；站姿和围布下缘是另行展示。",
+    "promptSummary": "独立站姿模特，参照无檐高帽、浅宽袖、单肩外布和膝前条纹。"
+  }
+}
