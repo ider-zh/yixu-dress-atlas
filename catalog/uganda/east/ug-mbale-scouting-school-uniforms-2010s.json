@@ -1,0 +1,45 @@
+{
+  "id": "ug-mbale-scouting-school-uniforms-2010s",
+  "title": "姆巴莱马萨巴小学的绿衣帽与黄裙红领巾",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "东部布索加与埃尔贡山地",
+  "ugandaPeriod": "1986 年以来",
+  "date": 2011,
+  "when": "2010–2011 年（题注与文件日期有差异）",
+  "indexPlace": "乌干达 · 姆巴莱区马萨巴小学（Masaba Primary School）",
+  "place": "姆巴莱区马萨巴小学（Masaba Primary School）",
+  "group": [
+    "男性",
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "校园",
+    "校服",
+    "颈巾",
+    "植树"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "照片显示浅橄榄绿衣料、帽缘红线、淡黄色裙和红色领巾。纤维未详。",
+  "short": "植树照左中学生穿浅橄榄绿翻领短袖、短裤和窄沿折帽。画面中右侧学生穿淡黄色衣裙，系深边红领巾。",
+  "background": "Trees for the Future 的档案将植树活动列为马萨巴小学 2011 年照片。图片的文件日期显示 2010 年，地点以公开图注为据。",
+  "caveat": "档案未给出衣装的校规名称或活动组织。示范省略衣标，鞋与完整下摆属于展示补足。",
+  "sources": [
+    [
+      "Trees for the Future，马萨巴小学植树活动原照",
+      "https://www.flickr.com/photos/plant-trees/7017850157"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌干达西部衣饰研究复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照左中学生浅橄榄绿短袖衣裤与帽的细红沿，右侧数位浅黄衣裙、深夹边红色颈巾清晰对应。另造学生与姿态，纽扣、鞋及衣标省略属示范处理。",
+    "promptSummary": "示范原照可见的浅绿短衣裤、红缘折帽与淡黄衣裙配深边红领巾。"
+  }
+}

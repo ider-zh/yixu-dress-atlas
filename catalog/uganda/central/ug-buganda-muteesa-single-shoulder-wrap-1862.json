@@ -1,0 +1,51 @@
+{
+  "id": "ug-buganda-muteesa-single-shoulder-wrap-1862",
+  "title": "布干达宫廷版画中的浅色单肩长裹布",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "布干达、坎帕拉与中部湖岸",
+  "ugandaPeriod": "早期社会与区域王国",
+  "date": 1862,
+  "yearRange": [
+    1862,
+    1862
+  ],
+  "when": "1862 年场景，1864 年印本",
+  "indexPlace": "乌干达 · 布干达王国宫廷，今乌干达中部",
+  "place": "布干达王国宫廷，今乌干达中部",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "旅行版画",
+    "单肩裹衣",
+    "宫廷服饰",
+    "臂饰"
+  ],
+  "evidence": true,
+  "evidenceType": "旅行版画",
+  "material": "版画可见大幅浅色织物与深浅臂环轮廓，纤维及颜色不明。",
+  "short": "版画中央偏右、位于坐者之间的站立男子穿浅色长裹衣，布面自一肩横跨胸前并垂至脚踝，另一臂可见细带。",
+  "background": "斯皮克的尼罗河源游记把这幅场景题作布干达国王审视队列。1864 年纽约印本中的刻版反映欧洲出版物对姆特萨一世宫廷的描绘，可和同书 1862 年宫廷日记对读。",
+  "caveat": "刻版重现了作者观察，缺少可逐项确认的物料或结构信息。新造人物单独呈现披布，深色内搭、鞋及背部固定法为展示推定。",
+  "sources": [
+    [
+      "斯皮克游记 1864 年纽约印本，第 415 页前插图",
+      "https://upload.wikimedia.org/wikipedia/commons/9/9f/Journal_of_the_discovery_of_the_source_of_the_Nile_%28IA_journal00ofdiscovespekrich%29.pdf#page=478"
+    ],
+    [
+      "纽约公共图书馆，版画藏录",
+      "https://old-digitalcollections.nypl.org/items/510d47da-6e5b-a3d9-e040-e00a18064a99"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌干达北部图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。中央偏右站立者的单肩长布、斜绕躯干及垂近足踝的布面与示范相符；上臂横线只作轮廓提示。新面貌与灰阶内搭、鞋履是展示处理。",
+    "promptSummary": "以新模特、单色摄影呈现中央站立者的单肩长裹布、胸前横叠和臂侧细带，另加素底衣。"
+  }
+}

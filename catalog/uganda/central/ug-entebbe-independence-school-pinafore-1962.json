@@ -1,0 +1,47 @@
+{
+  "id": "ug-entebbe-independence-school-pinafore-1962",
+  "title": "恩德培独立庆祝人群中的浅翻领衫与深背带裙",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "布干达、坎帕拉与中部湖岸",
+  "ugandaPeriod": "独立初期",
+  "date": 1962,
+  "yearRange": [
+    1962,
+    1962
+  ],
+  "when": "1962 年 10 月 7 日",
+  "indexPlace": "乌干达 · 恩德培 Mugwanya 路，今乌干达中部",
+  "place": "恩德培 Mugwanya 路，今乌干达中部",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "学童衣着",
+    "背带裙",
+    "翻领短袖"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "档案为黑白照片，可见浅色衫及较深外裙。",
+  "short": "左中区、学生队列前侧的女童穿浅色短袖翻领衫，深色肩带和前胸片在其外。",
+  "background": "麦凯布拍摄的这组学生在恩德培街道观看乌干达独立的庆祝活动。馆藏题名给出 10 月 7 日的拍摄日期，与 10 月 9 日正式独立为同一庆典期。",
+  "caveat": "照片止于身腰附近，裙褶、裙长、背带后片及鞋用素面展示补足。示范另造人物且采用单色。",
+  "sources": [
+    [
+      "Getty ／赫尔顿档案，麦凯布《Independence In Uganda》1365177555",
+      "https://www.gettyimages.co.uk/detail/news-photo/schoolchildren-watching-the-ceremonies-marking-independence-news-photo/1365177555"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌干达北部图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照左侧第二排孩子的白色翻领短袖和深色肩带胸片结构可辨；另造模特，下摆、腰线及鞋按未入镜细节处理。",
+    "promptSummary": "对应队列左中女童的浅短袖翻领衫与深色背带；全身裙长与鞋为示范。"
+  }
+}

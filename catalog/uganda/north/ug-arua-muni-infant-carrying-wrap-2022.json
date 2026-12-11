@@ -1,0 +1,47 @@
+{
+  "id": "ug-arua-muni-infant-carrying-wrap-2022",
+  "title": "阿鲁阿穆尼生活照中的浅色背婴布",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "北部尼罗河流域与西尼罗",
+  "ugandaPeriod": "1986 年以来",
+  "date": 2022,
+  "yearRange": [
+    2022,
+    2022
+  ],
+  "when": "2022 年 4 月 12 日（摄影者标注）",
+  "indexPlace": "乌干达 · 乌干达西尼罗地区阿鲁阿，穆尼村",
+  "place": "乌干达西尼罗地区阿鲁阿，穆尼村",
+  "group": [
+    "女性",
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "当代现场照片",
+    "背婴布",
+    "劳动穿着",
+    "日常"
+  ],
+  "evidence": true,
+  "evidenceType": "当代现场照片",
+  "material": "浅色背婴布可见淡蓝绿印纹；穿戴者上衣为浅粉色，下衣灰色，纤维不详。",
+  "short": "原照中的取水者穿淡粉短袖、灰色下衣，以一片带淡色印纹的宽布贴背包裹幼儿，幼儿的后脑和脚露在布边外。",
+  "background": "摄影者 Guwo Josephine 为照片注明阿鲁阿穆尼村的溪边和日期。这张日常照片记录了背婴布与活动衣着的合用。",
+  "caveat": "原图从高处拍摄，布的前部固定法和幼儿内衣不可见。新作改用站立背侧视角，只示意围布位置；不以照片确认穿戴者年龄或族属。",
+  "sources": [
+    [
+      "Guwo Josephine 摄，《A girl fetching water》，维基共享资源原图及图注",
+      "https://commons.wikimedia.org/wiki/File:A_girl_fetching_water.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌干达中部图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅印纹宽布裹抱、粉短袖及灰色下衣与原高位生活照相符；新背侧站姿，幼儿腿脚遮入布中，灰裙式褶与鞋作展示处理。",
+    "promptSummary": "按淡粉短袖、灰色下衣和有淡蓝印纹的浅色背婴裹布示意叠穿，另造站姿。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ug-kampala-asian-floral-courtyard-dress-1972",
+  "title": "坎帕拉住家庭院中的深底花纹长衣",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "布干达、坎帕拉与中部湖岸",
+  "ugandaPeriod": "宪制变革与政权更迭",
+  "date": 1972,
+  "yearRange": [
+    1972,
+    1972
+  ],
+  "when": "1972 年（摄影档案标注）",
+  "indexPlace": "乌干达 · 坎帕拉一户亚裔乌干达居民庭院",
+  "place": "坎帕拉一户亚裔乌干达居民庭院",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "花纹长衣",
+    "家庭日常",
+    "城市衣着"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "黑白照片可辨深色织物上的多组浅花叶纹，材质和原色未明。",
+  "short": "照片左侧的女子穿较宽松的深底花纹长衣，袖部与垂近脚踝的衣身使用相近图案。",
+  "background": "穆罕默德·阿明基金会保存这幅坎帕拉庭院的生活场景。该图属于摄影者对 1972 年乌干达亚裔居民处境的记录，此处聚焦图中左侧居民的日常服装。",
+  "caveat": "仅从侧后方看到长衣，领口、鞋及正面结构为展示推定。低垂的暗色轮廓可能是头发，本条只取可见花衣。",
+  "sources": [
+    [
+      "穆罕默德·阿明基金会，1972 年坎帕拉家庭庭院原照",
+      "https://artsandculture.google.com/asset/a-courtyard-of-an-asian-household-in-kampala-uganda-0093/ZwEVQtPo5d_mBg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌干达北部图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照左侧女性的深底浅色散花长衣、宽身和短袖形制均有对应；另造面貌，正面领形、布纹精确排列和鞋未从侧照确定。",
+    "promptSummary": "用不同面孔及中性背景示范左侧女子衣着的黑白花叶纹、松袖和踝长外形。"
+  }
+}

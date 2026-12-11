@@ -1,0 +1,47 @@
+{
+  "id": "ug-kabale-children-shirt-skirt-2012",
+  "title": "卡巴莱郊外儿童的黄色短袖与浅底花纹裙",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "西南部安科莱与高地",
+  "ugandaPeriod": "1986 年以来",
+  "date": 2012,
+  "yearRange": [
+    2012,
+    2012
+  ],
+  "when": "2012 年 7 月 20 日",
+  "indexPlace": "乌干达 · 乌干达西南卡巴莱郊外",
+  "place": "乌干达西南卡巴莱郊外",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "田野照片",
+    "西南高地",
+    "日常衣着",
+    "短袖",
+    "裙"
+  ],
+  "evidence": true,
+  "evidenceType": "田野照片",
+  "material": "暖黄色上衣和浅底细线花纹裙，实际纤维未详。",
+  "short": "靠树的前景儿童穿宽松的黄色圆领短袖衫，衣边放在及小腿的浅底裙外，后者印有分散的小花轮廓。",
+  "background": "摄影者亚当·琼斯注明在乌干达西南卡巴莱郊外拍摄。照片提供当日儿童将短袖衫和裙装搭配的一例。",
+  "caveat": "原照没有学校服饰或使用者年龄详情。示范对原上衣的标记作省略，鞋与裙腰收合属补足，另选模特和场景。",
+  "sources": [
+    [
+      "Adam Jones，Young Kids – Outside Kabale，原图与地点日期（CC BY-SA 3.0）",
+      "https://commons.wikimedia.org/wiki/File:Young_Kids_-_Outside_Kabale_-_Southwestern_Uganda.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。前景儿童的黄圆领短袖、浅底花纹裙和过膝轮廓可对应。省略上衣字样，鞋和完整收腰细节为补足。",
+    "promptSummary": "以照片前景儿童的宽松黄色短袖、浅底稀疏花轮廓的裙为依据，独立展示并省去标记。"
+  }
+}

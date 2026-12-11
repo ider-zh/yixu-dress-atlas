@@ -1,0 +1,52 @@
+{
+  "id": "ug-jinja-nadiope-gold-yoke-robe-1954",
+  "title": "金贾欧文瀑布活动中的布索加深色袍",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "东部布索加与埃尔贡山地",
+  "ugandaPeriod": "战后保护地与自治进程",
+  "date": 1954,
+  "yearRange": [
+    1954,
+    1954
+  ],
+  "when": "1954 年，欧文瀑布水坝启用活动",
+  "indexPlace": "乌干达 · 金贾（Jinja）欧文瀑布水坝",
+  "place": "金贾（Jinja）欧文瀑布水坝",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "礼服",
+    "披袍",
+    "肩饰",
+    "布索加"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "印本显现深色袍身、金褐色肩饰与宽袖边，袖内另见浅衣。原布料成分不详。",
+  "short": "照片中左侧迎宾者穿深色长袖外袍，肩部有宽阔金褐饰片，袖缘也是较浅一带，内层袖料颜色更浅。",
+  "background": "乌干达基督教大学所存《布索加史》印页 377 刊出纳迪奥佩在金贾迎接伊丽莎白二世的照片。史密森档案为水坝启用提供 1954 年 4 月 29 日的事件日期。",
+  "caveat": "印本色调受取景与再印影响，下身被遮挡。配图仅以素鞋和暗色直垂下摆完成站立示范。",
+  "sources": [
+    [
+      "乌干达基督教大学电子档案，《布索加史》印页 377",
+      "https://ucudir.ucu.ac.ug/bitstreams/d8362250-74c4-4897-8ca7-f1d8c3ed0cb8/download#page=394"
+    ],
+    [
+      "史密森馆藏检索，欧文瀑布水坝与启用时间",
+      "https://collections.si.edu/search/results.htm?fq=place%3A%22Uganda%22&q=%22General+Electric%22"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌干达西部衣饰研究复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。同档案左侧成人深色宽袍的浅金肩部、成带袖缘及伸出的浅内袖均与独立新模特对应；正面开合及下身、鞋在原照不可完全辨。",
+    "promptSummary": "取左侧深袍的宽金褐肩饰、肘旁宽边和浅内袖，配新模特站姿与素色鞋。"
+  }
+}

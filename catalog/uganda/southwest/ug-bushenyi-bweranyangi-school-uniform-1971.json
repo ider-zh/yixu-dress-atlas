@@ -1,0 +1,52 @@
+{
+  "id": "ug-bushenyi-bweranyangi-school-uniform-1971",
+  "title": "布申伊女中学生的浅色短衫与 A 字裙",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "西南部安科莱与高地",
+  "ugandaPeriod": "宪制变革与政权更迭",
+  "date": 1971,
+  "yearRange": [
+    1971,
+    1971
+  ],
+  "when": "1971 年 8 月 13 日，学校颁奖活动",
+  "indexPlace": "乌干达 · 布申伊（Bushenyi），布韦拉尼扬吉女子中学（Bweranyangi Girls Secondary School）",
+  "place": "布申伊（Bushenyi），布韦拉尼扬吉女子中学（Bweranyangi Girls Secondary School）",
+  "group": [
+    "女性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "校服",
+    "女子中学",
+    "短袖",
+    "A 字裙"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "照片可辨浅色分体上衣、短袖与浅裙。原色与织物纤维未详。",
+  "short": "同一位领受奖品的学生在图右组的左中位置。她穿浅色短袖衫，衣边收进腰线明确的浅色 A 字裙里。图左组右方的同一穿者补充了背部和袖口视角。",
+  "background": "乌干达广播公司档案 3072–2 号底片组保存 1971 年 8 月 13 日布申伊布韦拉尼扬吉女子中学颁奖的两张同期照片。理查德·沃克斯在 2025 年发表的研究中将两幅图并列，以确认同一场合的两个机位。",
+  "caveat": "黑白影像只提供明暗，档案没有注明当日着装规则。鞋袜与前领细部属于站立示范补足，采用另选人物和背景。",
+  "sources": [
+    [
+      "Richard Vokes，2025，图 4，乌干达广播公司档案 3072–2",
+      "https://anthrosource.onlinelibrary.wiley.com/doi/full/10.1111/var.70012"
+    ],
+    [
+      "图 4 与学校、日期图注",
+      "https://www.researchgate.net/figure/Images-of-a-student-prize-giving-at-Bweranyangi-Girls-Secondary-School-Bushenyi-August_fig4_393503462"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。两幅原照可辨浅色短袖、衣边收腰和腰部以下的 A 字轮廓。展示用新模特，正面领口、裙摆精确长度和鞋袜依据不足而作补足。",
+    "promptSummary": "取同一名领受者的浅色短袖衫、衣腰收合和及膝线条进行新人物站立示范。"
+  }
+}
