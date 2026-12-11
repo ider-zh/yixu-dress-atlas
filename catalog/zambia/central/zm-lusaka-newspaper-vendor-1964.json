@@ -1,0 +1,44 @@
+{
+  "id": "zm-lusaka-newspaper-vendor-1964",
+  "title": "卢萨卡青年报贩的短袖开领衬衫",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "卢萨卡与中部高原",
+  "zambiaPeriod": "独立与第一共和国",
+  "date": 1964,
+  "when": "1964 年 12 月刊载，拍摄日未标",
+  "indexPlace": "赞比亚 · 卢萨卡",
+  "place": "卢萨卡",
+  "group": [
+    "男性",
+    "青少年"
+  ],
+  "era": "近现代",
+  "tags": [
+    "刊载档案照片",
+    "城市劳动",
+    "报贩",
+    "短袖衬衫",
+    "开领"
+  ],
+  "evidence": true,
+  "evidenceType": "刊载档案照片",
+  "material": "照片中衬衫呈浅色、可见褶皱，纤维及原色未标。",
+  "short": "街头售报的青年穿一件浅色宽松短袖衬衫，胸前开领，抬臂处可见宽而直的袖口。",
+  "background": "《The Commission》1964 年 12 月号以卢萨卡售报青年照片配发独立报道，图注写明售报地点与赞比亚在 10 月 24 日独立。摄影署名杰拉尔德·哈维。",
+  "caveat": "青年为图注的年龄表述，实际年龄未载，不能从刊期确定拍摄日。由于报纸和画面边缘遮挡下装，示例的及膝短裤和鞋属推定。",
+  "sources": [
+    [
+      "《The Commission》1964 年 12 月号，第 2 页",
+      "https://s3.amazonaws.com/media2.sbhla.org/missionjournals/commission/1964/com_1964_12.pdf#page=4"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚图录独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照片核对浅色开领短袖衫和襟前纵向开合，站姿、下装和鞋作展陈补足。",
+    "promptSummary": "新模特放低双手展示浅色开领短袖衬衫，配少量报纸及中性下装。"
+  }
+}

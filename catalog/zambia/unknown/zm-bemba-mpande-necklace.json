@@ -1,0 +1,43 @@
+{
+  "id": "zm-bemba-mpande-necklace",
+  "title": "贝姆巴女性的 Mpande 短颈饰与叠戴腕饰",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "赞比亚境内地点未详",
+  "zambiaPeriod": "北罗得西亚殖民时期",
+  "date": 1930,
+  "when": "约 1930–1931 年或 1933–1934 年（馆方估年）",
+  "indexPlace": "赞比亚 · 当时的北罗得西亚，贝姆巴社区，拍摄地未详",
+  "place": "当时的北罗得西亚，贝姆巴社区，拍摄地未详",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "颈饰",
+    "腕饰",
+    "贝姆巴"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "原照显示浅色角片与多圈腕饰，馆方辨识颈饰为 Mpande；贝种与腕饰材质不详。",
+  "short": "旧题记称画中两位女性为贝姆巴公主。左侧女性锁骨处可见数枚浅色角片连缀成短颈饰，双腕各有数圈浅色腕饰。",
+  "background": "剑桥大学考古与人类学博物馆将两件颈饰均辨识为 Mpande。两人颈饰的排布不同，显示这张照片记录了不止一种戴法。",
+  "caveat": "馆藏给出两段可能拍摄时段。示范依照原照左侧的角片和叠戴腕饰，素色上衣及裙子为现代展示底衣。",
+  "sources": [
+    [
+      "剑桥大学考古与人类学博物馆 · LS.125833.RHD",
+      "https://collections.maa.cam.ac.uk/photographs/419101/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚西部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。可见浅色短角片环列颈前与两腕叠圈，示意连结和躯体服装作中性补足，脚部完整。",
+    "promptSummary": "以现代素衣承托浅色角片短颈饰和双腕叠饰，另造脸与姿势。"
+  }
+}

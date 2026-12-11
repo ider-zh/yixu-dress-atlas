@@ -1,0 +1,43 @@
+{
+  "id": "zm-pemba-green-school-dress-2023",
+  "title": "彭巴小学深绿短袖校服裙",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "南部通加高地与赞比西河谷",
+  "zambiaPeriod": "第三共和国时期",
+  "date": 2023,
+  "when": "至迟 2023 年 3 月（新闻图发布时）",
+  "indexPlace": "赞比亚 · 南部省彭巴（Pemba）区一所小学",
+  "place": "南部省彭巴（Pemba）区一所小学",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "机构纪实照片",
+    "校服",
+    "裙装",
+    "校园"
+  ],
+  "evidence": true,
+  "evidenceType": "机构纪实照片",
+  "material": "深绿织物，纤维及后片结构未有说明。",
+  "short": "联合国新闻图中可见深绿短袖裙、翻领和前领附近露出的窄深色闭合部件。几位学生穿白袜，画面右下可见黑鞋。",
+  "background": "联合国新闻记录了彭巴区一所小学使用新洗手点的生活场景，同时留下这所学校的校服穿着例。",
+  "caveat": "横栏和手臂遮住前身。图中保持深绿翻领短袖和白袜的可见特征，闭合部件只显示领口附近，鞋面及背面作普通展陈补足。原图发布日期与拍摄日可不同。",
+  "sources": [
+    [
+      "联合国新闻转载，UNICEF／Karin Schermbrucker 的彭巴区小学照片",
+      "https://www.globalissues.org/news/2023/03/19/33362"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚中部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。深绿翻领短袖、领下窄闭合部件、白袜和深色低鞋均可见，整身与原场景不同，被横栏遮住处的普通补足已标明。",
+    "promptSummary": "以图中短袖深绿翻领直裙、白袜和黑鞋呈现单人全身；补足被洗手装置挡住的下摆与开合。"
+  }
+}

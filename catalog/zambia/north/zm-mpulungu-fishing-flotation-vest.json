@@ -1,0 +1,51 @@
+{
+  "id": "zm-mpulungu-fishing-flotation-vest",
+  "title": "姆普隆古渔夫的橙色浮力背心与长袖工作服",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "北部高地、卢阿普拉与大湖区",
+  "zambiaPeriod": "第三共和国时期",
+  "date": 2023,
+  "yearRange": [
+    2023,
+    2023
+  ],
+  "when": "2023 年 11 月 24 日（拍摄）",
+  "indexPlace": "赞比亚 · 北方省姆普隆古，坦噶尼喀湖岸",
+  "place": "北方省姆普隆古，坦噶尼喀湖岸",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "机构纪实照片",
+    "捕鱼",
+    "浮力背心",
+    "劳动服"
+  ],
+  "evidence": true,
+  "evidenceType": "机构纪实照片",
+  "material": "照片中可见橙色浮力背心及蓝灰色长袖外层，材料、填充与认证不详。",
+  "short": "粮农组织摄下渔民在主船上搬运小艇的场景。画面中央一名渔民在蓝灰长袖工作服外加橙色无袖浮力背心，衣物叠穿在背面清楚可见。",
+  "background": "坦噶尼喀湖的近岸小型渔业捕捞当地俗称 kapenta 的小型鱼类。粮农组织摄影师奇佩马·钦亚马记录了姆普隆古渔民出发前的船上劳动。一张同日照片还能看到其他颜色的浮力背心。",
+  "caveat": "该图记录一次作业，背心颜色与款式随装备而异。原照主要呈侧背面，船舷遮住脚部，示范中的鞋与下层裤作为展示补足。",
+  "sources": [
+    [
+      "联合国粮农组织 FISH4ACP · 奇佩马·钦亚马 2023 年 11 月 24 日照片",
+      "https://www.flickr.com/photos/faooftheun/53442314324/"
+    ],
+    [
+      "联合国粮农组织 · 赞比亚捕捞项目",
+      "https://www.fao.org/fish4acp/where-we-work/zambia/en"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚西部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。示意与 FAO 原照均见背面亮橙背心、外露蓝灰袖和及小腿长外层；裤鞋已列为补足。",
+    "promptSummary": "独立成年男性侧背示范橙色浮力背心与蓝灰长袖外层，补足裤鞋，不复刻渔民相貌。"
+  }
+}

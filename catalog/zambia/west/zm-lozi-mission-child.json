@@ -1,0 +1,46 @@
+{
+  "id": "zm-lozi-mission-child",
+  "title": "巴罗策兰传教站附近儿童的长袖衣",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "西部赞比西河上游与巴罗策兰",
+  "zambiaPeriod": "早期社会与区域王国",
+  "date": 1887,
+  "when": "约1887年，依相册转载说明",
+  "indexPlace": "赞比亚 · 巴罗策兰，今赞比亚西部赞比西河上游",
+  "place": "巴罗策兰，今赞比亚西部赞比西河上游",
+  "group": [
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "日常服",
+    "长袖上衣",
+    "传教网络"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "旧照可辨浅色织物，纤维与原色未确认。",
+  "short": "科亚尔相册的转载照片里，坐在谷物筛后的孩子穿浅色长袖衣，衣襟中线与袖口仍看得见。",
+  "background": "同一张照片记录儿童在传教站附近处理玉米的场景。旧照里的几人衣着各异，也可用来观察当时赞比西河上游的家庭劳动中出现的不同穿法。",
+  "caveat": "转载者给出的拍摄年代为约数。孩子的姓名、身份及性别未由相册条目单独确认。谷物筛遮住衣摆及下装，示意图补作长衣摆与长裤，颜色为中性推定。",
+  "sources": [
+    [
+      "Luangwa Blog · 科亚尔相册转载及说明",
+      "https://luangwablog.wordpress.com/2021/05/24/zambian-fashion-over-the-ages/"
+    ],
+    [
+      "Gwyn Prins · 19世纪末赞比亚西部的摄影史",
+      "https://www.africabib.org/rec.php?RID=064041719"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立审查员（北部资料组）",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅色长袖及前中合襟与档案一致；档案坐姿仅见上身，站姿、长下摆和裤为展示补足。",
+    "promptSummary": "按旧照右侧坐着的儿童还原浅色小领长袖上衣，使用不同站姿与面孔，未见的下装以朴素长裤补全。"
+  }
+}

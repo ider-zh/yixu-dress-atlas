@@ -1,0 +1,52 @@
+{
+  "id": "zm-lusaka-independence-flag-attendant-1964",
+  "title": "赞比亚独立仪式的浅色短袖礼服",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "卢萨卡与中部高原",
+  "zambiaPeriod": "独立与第一共和国",
+  "date": 1964,
+  "yearRange": [
+    1964,
+    1964
+  ],
+  "when": "1964 年 10 月 23–24 日午夜交接",
+  "indexPlace": "赞比亚 · 卢萨卡独立体育场（Independence Stadium）",
+  "place": "卢萨卡独立体育场（Independence Stadium）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "刊载档案照片",
+    "独立仪式",
+    "礼装",
+    "短袖",
+    "帽"
+  ],
+  "evidence": true,
+  "evidenceType": "刊载档案照片",
+  "material": "印制照片可辨浅色衣裙与深色鞋的明暗，未标纤维及原色。",
+  "short": "降旗者穿浅色短袖上衣与及膝裙状下装，帽沿有圆弧，肩臂处可见深色小记号，浅短袜外搭深色低鞋。",
+  "background": "《The Commission》独立报道的次页收录一幅据 Wide World Photos 刊出的降旗照片，图注说明旗帜在北罗得西亚转为赞比亚时降下。",
+  "caveat": "图注未说明当事人姓名、性别或职务。示例由成年女性展示，根据侧面照片补全正面的接缝与帽子结构。",
+  "sources": [
+    [
+      "《The Commission》1964 年 12 月号，第 3 页降旗图",
+      "https://s3.amazonaws.com/media2.sbhla.org/missionjournals/commission/1964/com_1964_12.pdf#page=5"
+    ],
+    [
+      "《Sixty Years Since Zambia’s Independence》，图 1 和独立体育场典礼的史料说明",
+      "https://www.tandfonline.com/doi/pdf/10.1080/02582473.2024.2441739#page=5"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚图录独立图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。已核对圆弧浅帽、浅色短袖与及膝下装、深低鞋和浅袜。袖侧记号可辨，正面接缝和人物身份为展陈推演。",
+    "promptSummary": "新模特展示浅色短袖的及膝礼装，搭配弧形浅帽、浅袜与深色低鞋。"
+  }
+}

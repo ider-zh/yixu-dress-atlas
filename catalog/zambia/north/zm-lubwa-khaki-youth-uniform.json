@@ -1,0 +1,48 @@
+{
+  "id": "zm-lubwa-khaki-youth-uniform",
+  "title": "卢布瓦年轻男性的卡其短袖制服",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "北部高地、卢阿普拉与大湖区",
+  "zambiaPeriod": "北罗得西亚殖民时期",
+  "date": 1925,
+  "yearRange": [
+    1905,
+    1940
+  ],
+  "when": "约 1905–1940 年（档案估年）",
+  "indexPlace": "赞比亚 · 穆钦加省钦萨利，卢布瓦传教站",
+  "place": "穆钦加省钦萨利，卢布瓦传教站",
+  "group": [
+    "男性",
+    "青少年",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "青年",
+    "制服",
+    "短裤"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "馆藏目录称为卡其色制服，织物纤维不详。",
+  "short": "卢布瓦传教站的早餐照片中，数名年轻男性穿卡其制服。画面近处可辨翻领短袖上衣、同色及膝短裤以及赤脚穿着。",
+  "background": "这张玻璃幻灯片是苏格兰教会海外传教档案的一部分，存于爱丁堡大学世界基督教研究中心。卢布瓦站位于赞比亚东北部钦萨利，1905 年开办学校。",
+  "caveat": "馆藏只给出宽日期区间，1925 年仅作年代索引。穿着者的精确年龄不详，目录称为青年。示范用另造站姿及自然光，衣袋细部按可见轮廓补足。",
+  "sources": [
+    [
+      "爱丁堡大学世界基督教研究中心 · 卢布瓦传教站早餐，GB 237 CSWC47/LS6/41（影像与目录副本）",
+      "https://commons.wikimedia.org/wiki/File:Breakfast_at_Lubwa_Mission,_Zambia,_ca.1905-ca.1940_(imp-cswc-GB-237-CSWC47-LS6-041).jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "赞比亚西部图像复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。浅卡其翻领短袖与及膝短裤对应画面前排可见组合，示意组合采用不同人物与站姿，手工着色的局限已说明。",
+    "promptSummary": "另造年轻模特，展示同色卡其翻领短袖、宽松及膝短裤与赤脚穿着。"
+  }
+}

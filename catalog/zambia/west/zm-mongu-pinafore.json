@@ -1,0 +1,47 @@
+{
+  "id": "zm-mongu-pinafore",
+  "title": "芒古河漫滩学校女童的无袖罩裙",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "西部赞比西河上游与巴罗策兰",
+  "zambiaPeriod": "第三共和国时期",
+  "date": 2012,
+  "yearRange": [
+    2012,
+    2012
+  ],
+  "when": "2012年11月15日，WorldFish 记录",
+  "indexPlace": "赞比亚 · 西部省芒古，巴罗策河漫滩上的纳卡耶韦基础学校",
+  "place": "西部省芒古，巴罗策河漫滩上的纳卡耶韦基础学校",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "纪实照片",
+    "上学穿着",
+    "罩裙",
+    "儿童日常服"
+  ],
+  "evidence": true,
+  "evidenceType": "纪实照片",
+  "material": "照片可辨浅色针织感短袖上衣与深色罩衣，成分未记。",
+  "short": "芒古纳卡耶韦基础学校的课堂照片里，左侧女童在白色圆领短袖上套着深绿宽带罩衣。",
+  "background": "WorldFish 的图注确定拍摄地点是巴罗策河漫滩上的学校。坐在一起的孩子也有不同上衣和裙装，课堂着装本身提供了西部儿童服饰的资料。",
+  "caveat": "照片被书桌遮挡，示意图仅依据可见的领口、袖形和罩衣肩带着色。裙长和鞋为中性补足。照片中的罩衣不能证明该校统一的校服规定。",
+  "sources": [
+    [
+      "WorldFish / Felix Clay · 2012年芒古学校课堂照片",
+      "https://www.flickr.com/photos/theworldfishcenter/9256949851"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立审查员（北部资料组）",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。白色圆领短袖与深绿宽肩带外罩层对应左侧女孩，裙摆和鞋被书桌遮挡，为示范补足。",
+    "promptSummary": "另绘穿白色短袖和深绿宽带罩裙的学童，保留可见领口与肩带，以普通平底鞋补足。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zm-barotse-imwiko-suit",
+  "title": "巴罗策兰王廷会客的男士西装",
+  "country": "赞比亚",
+  "region": "非洲",
+  "zambiaRegion": "西部赞比西河上游与巴罗策兰",
+  "zambiaPeriod": "北罗得西亚殖民时期",
+  "date": 1944,
+  "when": "1940年代中期，博物馆图注作1944年",
+  "indexPlace": "赞比亚 · 巴罗策兰，今赞比亚西部",
+  "place": "巴罗策兰，今赞比亚西部",
+  "group": [
+    "男性",
+    "成人",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "正式服",
+    "西式剪裁",
+    "巴罗策兰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "照片只确定视觉上深色的外套、长裤和领带，以及浅色有领衬衫，纤维未记录。",
+  "short": "赞比亚犹太博物馆的合影把中央男子标为伊姆维科。照片中可辨深色翻领外套、高腰直筒长裤、浅色衬衫及深领带。",
+  "background": "展页说明这次在王宫外的合影与一次商贸许可会见有关，提供了本地王廷会客时穿西式便服的个案。",
+  "caveat": "博物馆图注把照片标作1944年并称伊姆维科为首领，另有地方史研究把他继位定于1945年。以图注年份作检索点，称衔或为事后补注。示意用独立人物，服色与皮鞋细节为中性推定。",
+  "sources": [
+    [
+      "赞比亚犹太博物馆 · Cattle and Commerce 展页与原始合影",
+      "https://jewishmuseumofzambia.org/pdfs/Zambia%20Book%2010.pdf#page=1"
+    ],
+    [
+      "赞比亚大学研究论文 · Kuomboka 历史与1945年继位",
+      "https://dspace.unza.zm/server/api/core/bitstreams/8acf484e-f447-48be-ac9c-e152ebaf8401/content#page=24"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "独立审查员（北部资料组）",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。深翻领外套、浅衬衫与深窄领带均与中央人物相符，宽直长裤按下半身轮廓还原。",
+    "promptSummary": "只参考合影中央男子的单排深外套、挺领浅衬衫、领带及西裤，由另一位年长形象展示。"
+  }
+}
