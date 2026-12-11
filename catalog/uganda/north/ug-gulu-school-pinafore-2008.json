@@ -1,0 +1,48 @@
+{
+  "id": "ug-gulu-school-pinafore-2008",
+  "title": "古卢学童的白色翻领衫与深色背心裙",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "北部尼罗河流域与西尼罗",
+  "ugandaPeriod": "1986 年以来",
+  "date": 2008,
+  "yearRange": [
+    2008,
+    2008
+  ],
+  "when": "不晚于 2008 年 4 月（报告刊载）",
+  "indexPlace": "乌干达 · 乌干达北部古卢地区",
+  "place": "乌干达北部古卢地区",
+  "group": [
+    "女性",
+    "青少年",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "研究报告照片",
+    "校园",
+    "白衬衫",
+    "背心裙"
+  ],
+  "evidence": true,
+  "evidenceType": "研究报告照片",
+  "material": "白色衬衫料与深色背心式制服料，纤维不详。",
+  "short": "古卢学童图像靠左的女生穿白色短袖翻领衫，外罩深色无袖上装，肩部保留宽深色肩带。",
+  "background": "塔夫茨大学费恩斯坦国际中心等发布的乌干达北部女性青年调查以琳赛·斯塔克照片配教育章节。照片题注注明拍摄对象为古卢地区女生。",
+  "caveat": "照片具体拍摄日、人物准确年龄不详。课桌遮挡下装，示范用背心裙表现可辨叠穿，裙长与鞋作为展示补足。",
+  "sources": [
+    [
+      "北部乌干达女性青年调查第二阶段报告，图版第 17 页",
+      "https://fic.tufts.edu/wp-content/uploads/SWAYIIreporthighres.pdf#page=30"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌干达中部图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照左侧女童的白短袖翻领衫和宽深肩带在新全身照可辨；独立模特和姿态，完整裙身及鞋依条目推定。",
+    "promptSummary": "依据校照呈现白色翻领短袖衫、深色无袖宽肩带及可辨前胸轮廓。"
+  }
+}

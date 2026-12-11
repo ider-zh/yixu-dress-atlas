@@ -1,0 +1,48 @@
+{
+  "id": "ug-buganda-barkcloth-busuuti-1956",
+  "title": "布干达树皮布布苏蒂长衣",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "布干达、坎帕拉与中部湖岸",
+  "ugandaPeriod": "战后保护地与自治进程",
+  "date": 1956,
+  "yearRange": [
+    1956,
+    1957
+  ],
+  "when": "1956–1957 年（V&A 馆藏）",
+  "indexPlace": "乌干达 · 布干达地区，今乌干达中部",
+  "place": "布干达地区，今乌干达中部",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏实物",
+    "布苏蒂",
+    "戈梅西",
+    "榕树皮布",
+    "腰结"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏实物",
+  "material": "赭棕色捶制树皮布，腰带为同质材料。",
+  "short": "方领、领肩旁两粒纽扣、短泡袖及垂脚围裹裙同为布苏蒂（busuuti，又称 gomesi）的结构。同色腰带系结，两端向前垂下。",
+  "background": "V&A 收录实物 T.2425-2021。该衣为拉拉奇·鲍恩在 1950 年代收受的礼物，馆方指出当时的布干达仍有以树皮布制作日用布苏蒂的实例。",
+  "caveat": "馆藏实物可见褶、扣、袖和腰带，具体内衬、鞋履及模特身上的下摆位置属展示处理。",
+  "sources": [
+    [
+      "V&A，馆藏 T.2425-2021 与鲍恩旧藏说明",
+      "https://www.vam.ac.uk/articles/a-life-through-clothes-professor-lalage-bown-obe"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌干达北部图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。藏品的棕褐纤维表面、方领、蓬肩袖、侧扣、前腰系结和双长垂带均可逐一对应；穿着模特与鞋为展示。",
+    "promptSummary": "参照馆藏色泽、树皮纹理、方领、肩扣和同布前结，使用新模特示范。"
+  }
+}

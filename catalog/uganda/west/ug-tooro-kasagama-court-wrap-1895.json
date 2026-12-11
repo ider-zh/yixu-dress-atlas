@@ -1,0 +1,44 @@
+{
+  "id": "ug-tooro-kasagama-court-wrap-1895",
+  "title": "托罗王廷照中的深色围披与儿童浅裹衣",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "西部布尼奥罗与托罗",
+  "ugandaPeriod": "英国保护地初期",
+  "date": 1895,
+  "when": "约 1895 年，照片背题日期",
+  "indexPlace": "乌干达 · 托罗王国，照片拍摄地点未详",
+  "place": "托罗王国，照片拍摄地点未详",
+  "group": [
+    "男性",
+    "成人",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "托罗王廷",
+    "披布",
+    "儿童衣着"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "照片可辨衣片厚薄、深浅与部分镶边。纤维、染色及头饰材料未详。",
+  "short": "左侧成年男子内穿浅色衣，外围较深的大幅软布，前方形成多层斜褶并可见窄边。右侧儿童穿近足踝的浅裹衣并有浅色软帽状头饰。",
+  "background": "乌干达历史影像项目保存了教士 A. B. 费舍尔为托罗国王达乌迪·卡萨加马拍摄的三幅影像。此条依据最早一幅，在编目中保留原照片背题所记的约 1895 年及王廷关联。",
+  "caveat": "背题书写者与拍摄地点未详，照片为单色。示范采用两名另选模特，浅深衣片色泽、背面固定方式和儿童鞋为展示推定。",
+  "sources": [
+    [
+      "History In Progress Uganda，原照及 1895、1896、1901 年三幅王廷照比较",
+      "https://www.hipuganda.org/what-does-a-converted-king-look-like/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。档照左侧深边宽披、斜褶与浅内搭、右侧儿童浅裹衣及软帽均可对应。新模特与站姿，鞋和背面属于补足。",
+    "promptSummary": "另选成年及儿童模特，通过深外浅内和浅色儿童围衣呈现原照可见的叠穿关系。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ug-kampala-museum-light-childrens-dress-1975",
+  "title": "坎帕拉博物馆开幕档案中的浅色童裙",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "布干达、坎帕拉与中部湖岸",
+  "ugandaPeriod": "宪制变革与政权更迭",
+  "date": 1975,
+  "yearRange": [
+    1975,
+    1975
+  ],
+  "when": "1975 年 5 月 20 日",
+  "indexPlace": "乌干达 · 坎帕拉，乌干达博物馆",
+  "place": "坎帕拉，乌干达博物馆",
+  "group": [
+    "女性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "童装",
+    "浅色长袖裙",
+    "长袜"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "原照为黑白，衣、袜较浅，鞋的边缘较深。纤维与原色不详。",
+  "short": "前排偏左的儿童身着浅色长袖衣裙，膝上裙缘有褶纹，下穿浅色及膝袜。",
+  "background": "乌干达广播公司档案 UBC 4594-014 拍摄于乌干达博物馆一场展览开幕。同行评议文章重刊原照，图注保留地点与日期，使这套公共活动中的儿童衣着具有明确情境。",
+  "caveat": "手上所托物件挡住衣裙中腰，领缘、腰线和褶的排布为展示性推定。只示范服装，不复刻人物或开幕现场。",
+  "sources": [
+    [
+      "Peterson，《The Unseen Archive of Idi Amin》，图 3，乌干达广播公司 UBC 4594-014",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A3FFA73CD324320B6ED55DEA8C730A8A/S0010417520000365a.pdf/unseen_archive_of_idi_amin_making_history_in_a_tight_corner.pdf#page=9"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌干达北部图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。照片中儿童的浅色翻领长袖和裙下宽褶边、浅色长袜及深鞋均对应；模特、手势和布面纹理为独立示范，原照的细扣及确切色泽未定。",
+    "promptSummary": "仅参照图内前排偏左儿童的浅长袖、短裙褶、膝袜和深鞋，不保留器物或人物身份。"
+  }
+}

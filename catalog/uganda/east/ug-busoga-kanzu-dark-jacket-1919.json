@@ -1,0 +1,48 @@
+{
+  "id": "ug-busoga-kanzu-dark-jacket-1919",
+  "title": "布索加白长衣 kanzu 与深色外套",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "东部布索加与埃尔贡山地",
+  "ugandaPeriod": "两次世界大战之间与二战时期",
+  "date": 1919,
+  "yearRange": [
+    1919,
+    1920
+  ],
+  "when": "1919–1920 年",
+  "indexPlace": "乌干达 · 东部布索加（Busoga）",
+  "place": "东部布索加（Busoga）",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "档案照片",
+    "kanzu",
+    "翻领外套",
+    "长衣",
+    "穿衣叠搭"
+  ],
+  "evidence": true,
+  "evidenceType": "档案照片",
+  "material": "档案照可辨浅色长衣及深色布料外套。织物原色与纤维未详。",
+  "short": "男性侧面肖像所见浅色及踝长衣配一件深色西式外套，外套可见翻领和前侧衣扣。",
+  "background": "该影像属于剑桥大学考古与人类学博物馆罗思科旧藏 P.21124.ROS，馆方著录为 1919–1920 年间的布索加照片。馆方将白长衣辨认为 kanzu。",
+  "caveat": "穿着示意保持灰阶和外套敞开关系。原照为侧面，长衣完整前襟、背面与鞋是展示补足。",
+  "sources": [
+    [
+      "剑桥大学考古与人类学博物馆，P.21124.ROS",
+      "https://collections.maa.cam.ac.uk/photographs/314396/"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌干达西部衣饰研究复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照片外套深于长及踝的浅袍，长袖翻领、前襟敞开及上衣至近大腿的轮廓在独立站立照中可辨；鞋和转为正面的层次属于示范。",
+    "promptSummary": "长白 kanzu 叠穿深色平驳领及髋外套，调整真人模特、姿势和背景。"
+  }
+}

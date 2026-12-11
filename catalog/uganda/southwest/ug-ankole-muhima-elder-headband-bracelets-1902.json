@@ -1,0 +1,43 @@
+{
+  "id": "ug-ankole-muhima-elder-headband-bracelets-1902",
+  "title": "安科莱希马长者的小饰额带与细腕环",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "西南部安科莱与高地",
+  "ugandaPeriod": "英国保护地初期",
+  "date": 1902,
+  "when": "约 19 世纪末至 1902 年，1902 年刊行",
+  "indexPlace": "乌干达 · 安科莱，照片未细注地点",
+  "place": "安科莱，照片未细注地点",
+  "group": [
+    "女性",
+    "年长者"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "希马",
+    "额带",
+    "腕环"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "窄带或绳上分布浅色小饰，腕周可见光缘环。小饰与环的材质未详。",
+  "short": "书中第 343 幅半身像的长者在发际戴窄系带，数枚浅色略椭圆的小饰间隔排列。靠近面部的一只手腕有较亮的圆环，另一只近处细环较不明显。",
+  "background": "哈里·约翰斯顿 1902 年出版的《乌干达保护领》下卷，将这幅安科莱半身照著录为一位希马年长女子。条目仅依据发际与手腕处所见装饰。",
+  "caveat": "未有拍摄具体年份；黑白图像提供明暗关系。示范模特采用现代素衣及不同站姿，用以完整展示佩饰；并未推定额带小饰与腕环材质。",
+  "sources": [
+    [
+      "约翰斯顿《乌干达保护领》下卷，图 343，1902 年出版",
+      "https://upload.wikimedia.org/wikipedia/commons/7/7a/California_Digital_Library_%28IA_ugandaprotectora02john%29.pdf#page=175"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照的窄额带浅色间隔饰片和亮色圆腕环均可辨。现代素衣作展示衬底，发式与姿势为新造。",
+    "promptSummary": "以图 343 的发际疏排浅色小饰、亮色细腕环为依据，另选长者模特及无装饰全身底衣。"
+  }
+}

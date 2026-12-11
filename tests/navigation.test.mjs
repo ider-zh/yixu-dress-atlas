@@ -4255,3 +4255,40 @@ test("Benin indexes vetted evidence from regions, stages and documented ages", (
   assert.equal(new Set(items.map(item => item.beninPeriod)).size, 7);
   assert(items.every(item => item.beninPeriod && item.imageReview?.status === "verified"));
 });
+
+test("Uganda shows seven stages independently of available clothing records", () => {
+  const atlas = load("?view=time&country=乌干达",
+    'catalog.splice(0, catalog.length, ...catalog.filter(item => item.country !== "乌干达"))');
+  assert.equal(atlas.node("#heading").textContent, "乌干达服饰时间线");
+  const periods = atlas.node("#period-rail").children.slice(1);
+  assert.equal(periods.length, 7);
+  assert(periods.every(period => period.disabled));
+  assert.equal(atlas.node("#uganda-region-filter").hidden, true);
+});
+
+test("Uganda restores a Busoga record, region and stage from a link", () => {
+  const query = new URLSearchParams({ view: "time", country: "乌干达",
+    ugandaRegion: "东部布索加与埃尔贡山地", period: "两次世界大战之间与二战时期" });
+  const atlas = load("?" + query + "#ug-busoga-kanzu-dark-jacket-1919");
+  assert.equal(atlas.node("#detail").open, true);
+  assert.equal(atlas.node("#uganda-region").value, "东部布索加与埃尔贡山地");
+  assert.equal(atlas.node("#period-jump").value, "两次世界大战之间与二战时期");
+  atlas.evaluate('setCountry("贝宁")');
+  assert.equal(atlas.node("#uganda-region-filter").hidden, true);
+  assert.equal(atlas.writtenUrl().searchParams.has("ugandaRegion"), false);
+  assert.equal(atlas.node("#period-rail").children.slice(1).length, 7);
+});
+
+test("Uganda indexes reviewed records across regions, stages and documented ages", () => {
+  const atlas = load("?view=time&country=乌干达");
+  const items = atlas.evaluate("getItems()").filter(item => item.id.startsWith("ug-"));
+  for (const region of ["布干达、坎帕拉与中部湖岸", "东部布索加与埃尔贡山地", "西部布尼奥罗与托罗",
+    "西南部安科莱与高地", "北部尼罗河流域与西尼罗", "东北部卡拉莫贾"]) {
+    assert(items.some(item => item.ugandaRegion === region), region);
+  }
+  for (const group of ["男性", "女性", "成人", "婴幼儿", "儿童", "青少年", "年长者"]) {
+    assert(items.some(item => item.group.includes(group)), group);
+  }
+  assert.equal(new Set(items.map(item => item.ugandaPeriod)).size, 7);
+  assert(items.every(item => item.ugandaPeriod && item.imageReview?.status === "verified"));
+});

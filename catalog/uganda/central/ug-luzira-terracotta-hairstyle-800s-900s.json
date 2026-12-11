@@ -1,0 +1,58 @@
+{
+  "id": "ug-luzira-terracotta-hairstyle-800s-900s",
+  "title": "卢齐拉陶塑表现的外展发式",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "布干达、坎帕拉与中部湖岸",
+  "ugandaPeriod": "早期社会与区域王国",
+  "date": 900,
+  "yearRange": [
+    800,
+    999
+  ],
+  "when": "约公元 9–10 世纪（据研究估年）",
+  "indexPlace": "乌干达 · 坎帕拉卢齐拉（Luzira）",
+  "place": "坎帕拉卢齐拉（Luzira）",
+  "group": [
+    "人物身份未详"
+  ],
+  "era": "古代",
+  "tags": [
+    "考古造型与馆展复制品",
+    "发式",
+    "陶塑",
+    "头部装饰"
+  ],
+  "evidence": true,
+  "evidenceType": "考古造型与馆展复制品",
+  "material": "原件为陶土；头部历史材料和具体理发技法未详。",
+  "short": "陶塑发区在额上略平，两侧由颞部向耳旁外展，可见密集凸起。配图仅把轮廓转示为真人发式。",
+  "background": "1929 年卢齐拉遗址发现陶塑头部与其他陶塑碎片。《现代乌干达史》讨论其发式造型，并将陶塑年代置于公元九至十世纪。乌干达博物馆陈列的复制品可见阶状外轮廓。",
+  "caveat": "陶塑属于造型证据，无法确定当时梳理及固定头发的方式。示意以现代衣领、另一位模特和深色头发呈现轮廓，耳下及颈部陶塑结构未作佩戴复原。",
+  "sources": [
+    [
+      "剑桥大学出版社，《现代乌干达史》第一章",
+      "https://www.cambridge.org/core/books/history-of-modern-uganda/refractions/13EDE93689F6810E801FB3A5BAC3EEC3"
+    ],
+    [
+      "Reid 与 Ashley，卢齐拉陶塑的考古情境",
+      "https://www.cambridge.org/core/journals/antiquity/article/abs/context-for-the-luzira-head/50EA5E00E2597ABEBABFE382C4C89188"
+    ],
+    [
+      "剑桥大学考古与人类学博物馆，T.178546.JCP 及发辫著录",
+      "https://collections.maa.cam.ac.uk/photographs/473061/"
+    ],
+    [
+      "乌干达博物馆馆展复制品照片",
+      "https://commons.wikimedia.org/wiki/File:Luzira_Head._A_replica_displayed_in_Uganda_Museum,_Uganda_Kampala.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "乌干达西部衣饰研究复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。陶塑两侧凸出的近等长束辫形状与顶部集中发量为参考；真人显示近似发束轮廓，脸、织法和素衣只作发式演示。",
+    "promptSummary": "用真人发丝示意陶塑的平顶和两侧相对外展的发式，服装和发丝颜色为现代展陈补足。"
+  }
+}

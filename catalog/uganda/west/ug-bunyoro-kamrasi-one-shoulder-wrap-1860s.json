@@ -1,0 +1,47 @@
+{
+  "id": "ug-bunyoro-kamrasi-one-shoulder-wrap-1860s",
+  "title": "布尼奥罗卡姆拉西王的单肩长披布",
+  "country": "乌干达",
+  "region": "非洲",
+  "ugandaRegion": "西部布尼奥罗与托罗",
+  "ugandaPeriod": "早期社会与区域王国",
+  "date": 1862,
+  "when": "约 1862–1863 年所绘会面，19 世纪 60 年代刊行",
+  "indexPlace": "乌干达 · 布尼奥罗王国，具体绘图地点未详",
+  "place": "布尼奥罗王国，具体绘图地点未详",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画",
+    "布尼奥罗",
+    "单肩围披",
+    "王廷衣着"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "单色版画以线纹表示披布深浅和褶量，实际颜色与织物材料未详。",
+  "short": "画中高处中央的卡姆拉西王，将长披布自左肩垂下并在下身形成大幅弧形叠褶，腰间另见窄幅浅色层。",
+  "background": "斯皮克游记所刊版画出自格兰特的画稿，表现国王卡姆拉西会见来访者。纽约公共图书馆收录 1864 年印本，教学转载保留整幅画面。",
+  "caveat": "版画无法说明面料或拍摄式写实细节。索引依会面估年；内搭、鞋及坐姿所遮蔽的后幅由独立站姿示范补足。",
+  "sources": [
+    [
+      "纽约公共图书馆，斯皮克游记 1864 年印本的卡姆拉西版画",
+      "https://old-digitalcollections.nypl.org/items/510d47da-6dbb-a3d9-e040-e00a18064a99"
+    ],
+    [
+      "UCLA World History for Us All，整幅版画与出处，页 43",
+      "https://whfua.history.ucla.edu/units/seven/panorama/07_panorama.pdf#page=43"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "项目维护复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。版画中央人物的左肩披布、腰部窄浅层和向腿部下垂的大幅衣片均可辨。现代底衣、鞋和完整站姿为展示补足。",
+    "promptSummary": "区别原画坐姿与展示站姿，用另选模特呈现左肩长披、窄腰层和宽褶下围。"
+  }
+}
