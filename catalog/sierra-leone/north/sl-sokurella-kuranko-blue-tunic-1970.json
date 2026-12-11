@@ -1,0 +1,52 @@
+{
+  "id": "sl-sokurella-kuranko-blue-tunic-1970",
+  "title": "洛马山麓库兰科男童的蓝色敞领衣",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "北部沿海、罗克尔河谷与高地",
+  "sierraLeonePeriod": "独立初期",
+  "date": 1970,
+  "yearRange": [
+    1970,
+    1970
+  ],
+  "when": "1970 年 3 月（摄影者说明）",
+  "indexPlace": "塞拉利昂 · 北部洛马山，索库雷拉（Sokurella）村",
+  "place": "北部洛马山，索库雷拉（Sokurella）村",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色照片",
+    "儿童日常",
+    "库兰科",
+    "敞领",
+    "宽袖"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色照片",
+  "material": "显蓝绿色的直身衣带较深的开领，敞口有布边，宽袖过肘，前摆近大腿上部。",
+  "short": "照片中央男童穿单色蓝衣，领口开缝偏深，宽袖在肘下收边。",
+  "background": "Finer 的说明将这张照片定在 1970 年 3 月的索库雷拉之行。同一行程的另篇图文描写了村内儿童的日常活动。",
+  "caveat": "以摄影者的正文日期为准，网络图档名含有 1969。照片未显示脚和完整下装，示意的裤鞋、面貌以及蓝色色值为推测。",
+  "sources": [
+    [
+      "Chad Finer，《Kuranko Boy in Blue》，男童原照及拍摄说明",
+      "https://sierraleoneii1968-70.blogspot.com/2013/07/kuranko-boy-in-blue.html"
+    ],
+    [
+      "Chad Finer，《Sokurella》，村落与 1970 年行程",
+      "https://sierraleoneii1968-70.blogspot.com/2016/03/sokurella-remote-village-at-base-of.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sl_early",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。深开领与宽及肘袖准确；蓝绿颜色接近，裤鞋按提示补全",
+    "promptSummary": "用虚构男童展示蓝绿色、深开领和过肘宽袖，补全裤鞋。"
+  }
+}

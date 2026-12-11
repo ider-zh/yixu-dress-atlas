@@ -1,0 +1,53 @@
+{
+  "id": "sl-soolima-dancer-wrap-beads-1825",
+  "title": "苏利马舞者的裹裙、肩布与腕踝珠串",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "北部沿海、罗克尔河谷与高地",
+  "sierraLeonePeriod": "弗里敦建立与殖民地扩展",
+  "date": 1822,
+  "when": "1822 年旅程所见，1825 年刊印",
+  "indexPlace": "塞拉利昂 · 苏利马历史区域，今塞拉利昂北部法拉巴一带",
+  "place": "苏利马历史区域，今塞拉利昂北部法拉巴一带",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画及游记",
+    "舞蹈",
+    "裹裙",
+    "肩布",
+    "串珠",
+    "盘结发饰"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画及游记",
+  "material": "版画中央人物可见条纹裹裙、垂落的肩布和踝部珠饰。莱恩游记另记载发结饰有珠、贝和红布片，腕踝饰多股珠串，并提及部分舞者使用丝绸或塔夫绸。",
+  "short": "1825 年版画以三种姿态绘出苏利马舞者。中央人物的斜垂肩布、及膝裹裙和腕踝装饰形成一组可辨的服装线索。",
+  "background": "亚历山大·戈登·莱恩于 1822 年抵达苏利马都城法拉巴。其游记将舞蹈服饰写入正文第 310 至 311 页，并在第 312 页对页刊印舞者版画。",
+  "caveat": "配图为全身展示补充了遮覆胸前的布料。个人动作、色彩及珠串细部为示意，未把这一舞蹈场合推广为周边所有妇女的日常服装。",
+  "sources": [
+    [
+      "纽约公共图书馆朔姆堡中心，1825 年原版画，图像号 1257456",
+      "https://old-digitalcollections.nypl.org/items/510d47da-6fb5-a3d9-e040-e00a18064a99"
+    ],
+    [
+      "Slavery Images，SI-OB-599，舞者服装与游记引文",
+      "https://www.slaveryimages.org/database/image-result.php?objectid=599"
+    ],
+    [
+      "普林斯顿大学图书馆，莱恩 1822 年行程与法拉巴",
+      "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/laing/laing.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "塞拉利昂地区图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。检查发结珠饰、贴肩垂布、浅条膝下裹裙、腕踝饰可辨，胸前另加覆盖符合条目说明。",
+    "promptSummary": "取中央舞者的条纹及膝裹裙、垂布、腕踝串珠和盘结头发，增加遮覆胸前的布料。"
+  }
+}

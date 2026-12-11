@@ -1,0 +1,48 @@
+{
+  "id": "sl-kenema-school-market-striped-dress-1968",
+  "title": "凯内马校旁集市女商贩的蓝条纹裙与橙头巾",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "东部凯内马、科诺与凯拉洪",
+  "sierraLeonePeriod": "独立初期",
+  "date": 1969,
+  "yearRange": [
+    1968,
+    1970
+  ],
+  "when": "1968–1970 年（摄影者驻留期）",
+  "indexPlace": "塞拉利昂 · 东部凯内马，大马路校舍外",
+  "place": "东部凯内马，大马路校舍外",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色照片",
+    "女商贩",
+    "条纹裙",
+    "头巾",
+    "市场日常"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色照片",
+  "material": "摄影者指认照片中的女商贩穿蓝条纹连衣裙，搭配橙色包头。",
+  "short": "女商贩在校舍围栏旁弯腰，原说明指出蓝条连衣裙与橙头巾的配搭。",
+  "background": "摄影者回忆，在大马路校舍东侧，附近妇女日间支起小市，给学生售卖点心和水果，留下一张工作场景照片。",
+  "caveat": "人物弯身且前方有遮挡。条纹的实际方向、领口、下摆和鞋的细节不清，图示对此作出补全。",
+  "sources": [
+    [
+      "Chad Finer，《The School Market》，校旁集市原照",
+      "https://sierraleoneii1968-70.blogspot.com/2008/12/school-market.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sl_early",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。摄影者正文确认蓝条裙和橙头巾，弯腰人部分遮挡，线向与鞋已披露为补全",
+    "promptSummary": "以虚构女商贩展示蓝条纹连衣裙、橙色头巾与朴素平底鞋。"
+  }
+}

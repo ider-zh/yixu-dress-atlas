@@ -1,0 +1,48 @@
+{
+  "id": "sl-freetown-purple-print-wrap-2000",
+  "title": "弗里敦妇女的深紫花上衣与浅色裹裙",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "西部半岛与弗里敦",
+  "sierraLeonePeriod": "内战时期",
+  "date": 2000,
+  "yearRange": [
+    2000,
+    2000
+  ],
+  "when": "2000 年 5 月 7 日",
+  "indexPlace": "塞拉利昂 · 西部区，弗里敦",
+  "place": "西部区，弗里敦",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻彩色档案照片",
+    "城市日常",
+    "花纹上衣",
+    "围裹式下装",
+    "短袖"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻彩色档案照片",
+  "material": "左前景妇女身着深茄紫底带斑驳浅色花纹的短袖上衣、膝旁垂褶的浅色围裹下装。纤维和原来围系方法不详。",
+  "short": "照片中的妇女以深色细花上衣搭浅色围裹下装，行走时膝旁显出布褶。",
+  "background": "伊苏夫·萨诺戈拍摄的法新社新闻照记录了妇女通过弗里敦的一处检查站，左前景人物头顶负重，其上、下装组合依然清楚。",
+  "caveat": "示意图去除头顶负重，补画简素包头带和凉鞋。照片分辨率不足以识别花纹细部或判断足部衣着。",
+  "sources": [
+    [
+      "伊苏夫·萨诺戈／法新社，弗里敦检查站档案照片 1252390174",
+      "https://www.gettyimages.ae/detail/news-photo/soldiers-of-the-un-peacekeeping-force-in-sierra-leone-stand-news-photo/1252390174"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱编辑复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照左侧妇女身着紫花短袖与及膝浅腰围，色组和长度对得上；头巾打结、部分花纹与鞋履为补绘。",
+    "promptSummary": "简素站姿展示深茄紫短袖细花上衣和浅色及膝裹裙，保留轻微不对称布褶。"
+  }
+}

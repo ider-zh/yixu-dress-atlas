@@ -1,0 +1,48 @@
+{
+  "id": "sl-sapi-womens-bordered-skirt-c1500",
+  "title": "约 1500 年塞拉利昂沿海雕像的双边短围裙",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "地点未详或跨境记录",
+  "sierraLeonePeriod": "沿海贸易与区域政权",
+  "date": 1510,
+  "yearRange": [
+    1490,
+    1530
+  ],
+  "when": "约 1490—1530 年（馆藏断代）",
+  "indexPlace": "塞拉利昂 · 塞拉利昂沿海，大都会艺术博物馆归为萨皮（滕姆尼或布洛姆）",
+  "place": "塞拉利昂沿海，大都会艺术博物馆归为萨皮（滕姆尼或布洛姆）",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏象牙雕刻的服饰形象",
+    "围裙",
+    "饰带"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏象牙雕刻的服饰形象",
+  "material": "证物为象牙雕塑；原衣纤维与配色未载。",
+  "short": "雕像女像下身有两道点状纵边，裙脚的横边连接左右；上臂有环形装饰，胸前有交叉线条。",
+  "background": "大都会艺术博物馆藏 1991.435a,b 为西非萨皮雕工制作的盐器，底座保存两位着相近围裙的女像。裙边与饰物可通过不同拍摄角度互证。",
+  "caveat": "外形取自雕像。图中上衣、面料、配色、围裙的打结法及具体比例为展示设定。人物身份、社区和确切产地未定。",
+  "sources": [
+    [
+      "大都会艺术博物馆藏 Lidded saltcellar，1991.435a,b",
+      "https://www.metmuseum.org/art/collection/search/316442"
+    ]
+  ],
+  "reference": "images/sl-sapi-womens-bordered-skirt-c1500-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "modern packet reviewer",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。Front view shows paired side borders, an uninterrupted horizontal hem band, upper arm bands and crossing chest lines. The cream coverage layer and blue colors are disclosed. The dotted carving is simplified in the margins; the solid blue panels should not be described as a recovered dot pattern.",
+    "promptSummary": "照录女像双纵边、平裙脚、交叉饰线与上臂饰带，配素色上衣。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "大都会艺术博物馆，1991.435a,b，馆方开放获取照片局部，公共领域。"
+}

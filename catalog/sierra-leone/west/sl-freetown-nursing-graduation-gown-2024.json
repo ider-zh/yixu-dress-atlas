@@ -1,0 +1,49 @@
+{
+  "id": "sl-freetown-nursing-graduation-gown-2024",
+  "title": "弗里敦新生儿专科护理结业的方帽与长袍",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "西部半岛与弗里敦",
+  "sierraLeonePeriod": "2002 年战后以来",
+  "date": 2024,
+  "yearRange": [
+    2024,
+    2024
+  ],
+  "when": "2024 年（照片署名日期）",
+  "indexPlace": "塞拉利昂 · 西部区，弗里敦",
+  "place": "西部区，弗里敦",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会仪式照片",
+    "职业培训",
+    "结业礼服",
+    "方帽",
+    "长袍",
+    "挂领"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会仪式照片",
+  "material": "活动照可见深色方帽、近脚踝的深色宽袖袍和有蓝、绿、白横色带的窄挂领。纤维及色带象征含义未获著录。",
+  "short": "结业人员在深色宽袖袍之上戴方帽，前身窄挂领以蓝、绿和白色横带装饰。",
+  "background": "联合国儿童基金会的报道记录了塞拉利昂多地新生儿护理人员参加专科培训。这套衣着见于 2024 年在弗里敦举行的培训结业授证仪式。",
+  "caveat": "示意图按授证照片显示的礼服外形再现，省去证书、会场及参与人员身份细节。",
+  "sources": [
+    [
+      "联合国儿童基金会塞拉利昂办公室，弗里敦专科护理结业授证照片",
+      "https://www.unicef.org/sierraleone/stories/new-training-nurses-special-care-baby-units-enhances-survival-rates-premature-babies"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱编辑复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。对照典礼原照核对黑色方帽、宽袖长礼袍及披带上绿白蓝横条，条带组数、另一侧轮廓与鞋作为补绘。",
+    "promptSummary": "成年护理结业者戴黑方帽、穿及踝黑袍和蓝绿白横带窄挂领。"
+  }
+}

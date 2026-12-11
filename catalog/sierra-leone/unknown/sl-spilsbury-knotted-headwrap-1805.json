@@ -1,0 +1,54 @@
+{
+  "id": "sl-spilsbury-knotted-headwrap-1805",
+  "title": "斯皮尔斯伯里版画中的格纹头巾、系带上衣与花纹长裙",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "地点未详或跨境记录",
+  "sierraLeonePeriod": "弗里敦建立与殖民地扩展",
+  "date": 1805,
+  "yearRange": [
+    1805,
+    1805
+  ],
+  "when": "1805 年写生（1807 年刊印）",
+  "indexPlace": "塞拉利昂 · 塞拉利昂，具体地点未载",
+  "place": "塞拉利昂，具体地点未载",
+  "group": [
+    "女性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史版画",
+    "头巾",
+    "珠串",
+    "系带上衣",
+    "花纹长裙"
+  ],
+  "evidence": true,
+  "evidenceType": "历史版画",
+  "material": "右侧女子着浅色袖衣，胸下以条纹布束系，裙面分布密集小花纹。头巾额前有格状纹，颈部可见重叠的短珠串。版画未能确认织物纤维或原色。",
+  "short": "版画右侧女子以高束头巾搭配系带上衣和及踝花纹裙，胸下系带与颈边叠戴的珠串均可辨。",
+  "background": "医官弗朗西斯·布罗克尔·斯皮尔斯伯里随舰到访西非时绘制现场草图。这幅版画见于其 1807 年航海记第 21 页对页，左侧女子另戴有檐帽，同一版中可见两种头饰与不同的裙面处理。",
+  "caveat": "全身示意取右侧人物服装。五官、动作、纺织材质和用色均属展示处理；未把两人的衣物组成一套。",
+  "sources": [
+    [
+      "Slavery Images，SI-OB-572，航海记原版画著录",
+      "https://www.slaveryimages.org/database/image-result.php?objectid=572"
+    ],
+    [
+      "Wikimedia Commons，1807 年版画公有领域扫描",
+      "https://commons.wikimedia.org/wiki/File:Negresses_of_Sierra_Leone,_by_F._B._Spilsbury.jpg"
+    ]
+  ],
+  "reference": "images/sl-spilsbury-knotted-headwrap-1805-reference.webp",
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "塞拉利昂地区图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。检查头巾、条纹束带、小花长裙和双层珠串与版画右人对应，人物独立、手脚与头部完整。",
+    "promptSummary": "取版画右侧人物的格纹束头巾、两圈短珠串、胸下条纹系结和及踝密纹裙。"
+  },
+  "referenceKind": "证据参考图",
+  "caption": "Francis Brockell Spilsbury，1807 年刊印版画，Wikimedia Commons 公有领域扫描。"
+}

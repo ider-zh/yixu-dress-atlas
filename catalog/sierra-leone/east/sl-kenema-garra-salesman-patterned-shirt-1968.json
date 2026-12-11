@@ -1,0 +1,48 @@
+{
+  "id": "sl-kenema-garra-salesman-patterned-shirt-1968",
+  "title": "凯内马布商的赭黄几何纹宽袖衫",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "东部凯内马、科诺与凯拉洪",
+  "sierraLeonePeriod": "独立初期",
+  "date": 1969,
+  "yearRange": [
+    1968,
+    1970
+  ],
+  "when": "1968–1970 年（摄影者驻留期）",
+  "indexPlace": "塞拉利昂 · 东部凯内马市区",
+  "place": "东部凯内马市区",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史彩色照片",
+    "宽袖",
+    "几何纹",
+    "福拉",
+    "纺织贸易"
+  ],
+  "evidence": true,
+  "evidenceType": "历史彩色照片",
+  "material": "前排商贩的宽袖上衣有赭黄、深黑和红褐相间的成片斜纹，长裤呈灰紫色；小帽贴头。",
+  "short": "出售 garrah 的男子中，前排靠右的一位穿黄黑相间的宽衫，配灰紫色长裤。",
+  "background": "Chad Finer 在市区记录到被其著录为福拉（Fula）人的布商。在摄影者的叙记中，garrah 布交易是凯内马沿街商业的一部分。",
+  "caveat": "照片只说明人物售卖 garrah。上衣自身的染整工艺、纤维、具体日期及鞋型未获证实。图示概括原来可见的配色和大纹样。",
+  "sources": [
+    [
+      "Chad Finer，《Kenema》，福拉布贩和市区贸易原照",
+      "https://sierraleoneii1968-70.blogspot.com/2011/09/kenema.html"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sl_early",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。赭黄色宽衫、黑斜纹、紫灰裤、贴头小帽均对照可见",
+    "promptSummary": "虚构布商穿赭黄色宽衫、黑色斜纹、红褐小帽与灰紫长裤。"
+  }
+}

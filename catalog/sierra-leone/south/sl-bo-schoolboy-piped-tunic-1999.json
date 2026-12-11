@@ -1,0 +1,52 @@
+{
+  "id": "sl-bo-schoolboy-piped-tunic-1999",
+  "title": "博城男童的浅色前襟滚边衣",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "南部博城、莫扬巴与舍布罗",
+  "sierraLeonePeriod": "内战时期",
+  "date": 1999,
+  "yearRange": [
+    1999,
+    1999
+  ],
+  "when": "1999 年 10 月",
+  "indexPlace": "塞拉利昂 · 南部博城，学校餐厅",
+  "place": "南部博城，学校餐厅",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻纪实黑白照片",
+    "儿童日常",
+    "滚边",
+    "无翻领",
+    "学校"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻纪实黑白照片",
+  "material": "画面中央男童穿一件黑白照中显浅色的上衣，领口不见翻领，前襟有两条近直线的窄边。",
+  "short": "男童在餐桌前穿素面浅调衣，前领开缝有窄条边饰。",
+  "background": "Tim Hetherington 1999 年 10 月摄于博城。原说明记下了学校餐厅中儿童一起用餐的情景。",
+  "caveat": "黑白照片没有真实色彩信息，桌子挡住了衣服下半。前胸极浅的口袋轮廓未收入图示，袖长、下摆、裤鞋与人物面孔为补全，照片没有说明这是制服。",
+  "sources": [
+    [
+      "Tim Hetherington，博城学校用餐说明，Network Photographers Online",
+      "https://www.networkphotographersonline.com/new-gallery-2"
+    ],
+    [
+      "Tim Hetherington，博城学校照片 NYC131272",
+      "https://images.squarespace-cdn.com/content/v1/5aaa88deec4eb7c093c186a2/1527875199465-SENLZ2A3G28AVMSBTB2C/NYC131272.jpg"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "sl_early",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。无翻领浅调罩衣和相对细窄的直式门襟符合；原照胸袋未见于复原",
+    "promptSummary": "以虚构男童展示浅调无翻领衣及前襟的窄滚边。"
+  }
+}

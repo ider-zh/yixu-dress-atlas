@@ -1,0 +1,48 @@
+{
+  "id": "sl-freetown-independence-tee-1961",
+  "title": "弗里敦独立庆典的浅色印字圆领衫",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "西部半岛与弗里敦",
+  "sierraLeonePeriod": "独立初期",
+  "date": 1961,
+  "yearRange": [
+    1961,
+    1961
+  ],
+  "when": "1961 年 4 月 27 日",
+  "indexPlace": "塞拉利昂 · 西部区，弗里敦",
+  "place": "西部区，弗里敦",
+  "group": [
+    "男性",
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "博物馆档案照片",
+    "独立庆典",
+    "圆领衫",
+    "短袖",
+    "长裤"
+  ],
+  "evidence": true,
+  "evidenceType": "博物馆档案照片",
+  "material": "黑白照可见浅色短袖圆领衫、胸前弧排印字和颜色较深的高腰长裤。纤维与原色不详。",
+  "short": "庆典护栏后多名成年男子穿相近的印字短袖衫，部分人将下摆扎进高腰长裤。",
+  "background": "捷克国家博物馆保藏摄影师韦拉·什乔维奇科娃－赫罗尔多娃的黑白底片。馆刊图版 7 将拍摄场景著录为弗里敦的塞拉利昂独立宣告庆祝活动。",
+  "caveat": "原照部分文字受折痕和护栏遮挡。示意图以模糊色块表示印刷位置，裤腿下端和鞋按可见轮廓补足，服装用灰度呈现。",
+  "sources": [
+    [
+      "捷克国家博物馆馆刊，图版 7，底片 Af I 6213 b",
+      "https://publikace.nm.cz/file/9e8aa5ad748ab7caaaafea920c60618b/53479/Annalls_46_2_Sejbl_web.pdf#page=22"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱编辑复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照可核对浅色短袖衫及部分穿着者的较深高腰裤；复原图保留浅淡弧形印记，省略原照具体文字和较深墨色。",
+    "promptSummary": "浅色圆领短袖与深色高腰长裤，胸前弧排印记以无字笔触示意。"
+  }
+}

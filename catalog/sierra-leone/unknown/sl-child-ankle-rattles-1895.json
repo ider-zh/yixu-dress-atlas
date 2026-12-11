@@ -1,0 +1,45 @@
+{
+  "id": "sl-child-ankle-rattles-1895",
+  "title": "儿童装束照片中的缀饰短衣、束腿裤与脚铃",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "地点未详或跨境记录",
+  "sierraLeonePeriod": "弗里敦建立与殖民地扩展",
+  "date": 1895,
+  "when": "约 1890–1900 年",
+  "indexPlace": "塞拉利昂 · 塞拉利昂，拍摄地点未载",
+  "place": "塞拉利昂，拍摄地点未载",
+  "group": [
+    "男性",
+    "儿童"
+  ],
+  "era": "近现代",
+  "tags": [
+    "历史照片",
+    "儿童穿着",
+    "脚铃",
+    "头饰",
+    "缀饰短衣",
+    "束腿裤"
+  ],
+  "evidence": true,
+  "evidenceType": "历史照片",
+  "material": "照片上的短衣胸前、腰边与腕部可见成簇装饰；档案明确认出踝间的响饰。各件纤维、装饰物材料和响饰构造不详。",
+  "short": "一名男孩以头饰、胸腰缀饰、束于小腿的裤腿和成组踝部响饰组成一身装束。",
+  "background": "奥尔德里奇拍下这位站在建筑旁空地上的儿童。布莱顿博物馆把服装和头饰著录为装饰复杂的装束，并特别指出踝部响饰。",
+  "caveat": "馆藏日期跨越 1896 年，界面索引年用于浏览。拍摄地、参与场合、孩子的年龄与身份未确证；示意图取衣裤、系缀与赤足等可见形态。",
+  "sources": [
+    [
+      "布莱顿博物馆，经 Sierra Leone Heritage 展示，BMAG:WA900294",
+      "https://www.sierraleoneheritage.org/item/BMAG:WA900294/photographic-print"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "塞拉利昂地区图像独立复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。检查小孩的短衣成簇饰物、腰饰与踝部环饰，短裤及赤足完整，头部形态属示意。",
+    "promptSummary": "以全身儿童模特示意短袖衣、腰腕缀饰、收口裤腿和脚踝成组响饰。"
+  }
+}

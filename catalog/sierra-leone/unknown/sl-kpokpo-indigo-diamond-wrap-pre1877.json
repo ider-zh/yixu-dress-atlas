@@ -1,0 +1,42 @@
+{
+  "id": "sl-kpokpo-indigo-diamond-wrap-pre1877",
+  "title": "1877 年以前的 Kpokpo 靛蓝菱纹拼布",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "地点未详或跨境记录",
+  "sierraLeonePeriod": "弗里敦建立与殖民地扩展",
+  "date": 1876,
+  "when": "1877 年以前（入藏上限），制作年份未载",
+  "indexPlace": "塞拉利昂 · 塞拉利昂，馆藏所记具体制作地未详",
+  "place": "塞拉利昂，馆藏所记具体制作地未详",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "馆藏织物",
+    "腰围",
+    "条幅织造",
+    "靛蓝"
+  ],
+  "evidence": true,
+  "evidenceType": "馆藏织物",
+  "material": "本白棉布由八条窄幅拼合，短边织入靛蓝横条与间隔排列的深蓝几何图案。",
+  "short": "拼布两端有成组靛蓝横条；布面深蓝小块内留本白菱形。此类织物可作盖布或围布。",
+  "background": "馆藏 Af.WA.3 记录 Kpokpo 的条幅拼合构造与用途，实物照片能看出本白底色及短边深色条带。",
+  "caveat": "布幅和图案依据实物。人物配衣、围裹高度、固定位置与露出的菱纹位置按展示安排。",
+  "sources": [
+    [
+      "塞拉利昂遗产平台与英国博物馆馆藏 Af.WA.3",
+      "https://sierraleoneheritage.org/item/BM:Af.WA.3/kpokpo-cloth"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "modern packet reviewer",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。Off-white base, cobalt triple-band border, repeated geometric reserves with pale centers and a seam are visible. The synthetic wrap only exposes one of the original cloth’s two short edges, as expected.",
+    "promptSummary": "保留本白窄幅接缝、端部靛蓝横条及稀疏双菱纹，演示围布用途。"
+  }
+}

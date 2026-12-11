@@ -1,0 +1,47 @@
+{
+  "id": "sl-kroo-bay-toddler-print-top-2025",
+  "title": "克鲁湾一岁幼儿的浅底散花短袖衫",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "西部半岛与弗里敦",
+  "sierraLeonePeriod": "2002 年战后以来",
+  "date": 2025,
+  "yearRange": [
+    2025,
+    2025
+  ],
+  "when": "2025 年 1 月 30 日（报道纪日）",
+  "indexPlace": "塞拉利昂 · 西部区，弗里敦克鲁湾",
+  "place": "西部区，弗里敦克鲁湾",
+  "group": [
+    "婴幼儿"
+  ],
+  "era": "近现代",
+  "tags": [
+    "联合国儿童基金会纪实照片",
+    "幼儿日常",
+    "短袖",
+    "圆领",
+    "散花"
+  ],
+  "evidence": true,
+  "evidenceType": "联合国儿童基金会纪实照片",
+  "material": "照片可见近淡灰白的柔软圆领短袖，带低对比蓝灰和粉珊瑚色小花纹。原件纤维、开合和下身长度不详。",
+  "short": "祖母抱着的一岁女童身穿浅底小印花圆领短袖，领口有窄包边。",
+  "background": "联合国儿童基金会 2025 年对克鲁湾社区卫生中心的报道，以祖母抱着一岁孙女的照片开篇，为当地一次就诊场景中的幼儿日常着装提供了直接影像。",
+  "caveat": "原图仅清楚展示上衣。示意图以不同的虚构幼儿和坐姿展示衣服，浅色下装和软鞋用于补足全身。",
+  "sources": [
+    [
+      "拉里·塔克／联合国儿童基金会塞拉利昂办公室，克鲁湾卫生中心报道首图",
+      "https://www.unicef.org/sierraleone/stories/fighting-malnutrition-stories-hope-and-recovery-sierra-leone"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱编辑复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。原照可见浅底散花圆领短袖，复原吻合；坐姿、短裤和软鞋为补绘。",
+    "promptSummary": "新幼儿全身坐姿，展示浅灰白散花圆领短袖，衣服以简素下装和软鞋补足。"
+  }
+}

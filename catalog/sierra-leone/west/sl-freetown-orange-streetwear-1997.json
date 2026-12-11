@@ -1,0 +1,47 @@
+{
+  "id": "sl-freetown-orange-streetwear-1997",
+  "title": "弗里敦市中心的橙色短袖与同色下装",
+  "country": "塞拉利昂",
+  "region": "非洲",
+  "sierraLeoneRegion": "西部半岛与弗里敦",
+  "sierraLeonePeriod": "内战时期",
+  "date": 1997,
+  "yearRange": [
+    1997,
+    1997
+  ],
+  "when": "1997 年 11 月",
+  "indexPlace": "塞拉利昂 · 西部区，弗里敦市中心",
+  "place": "西部区，弗里敦市中心",
+  "group": [
+    "成人"
+  ],
+  "era": "近现代",
+  "tags": [
+    "新闻彩色档案照片",
+    "城市日常",
+    "短袖",
+    "同色搭配",
+    "包头布"
+  ],
+  "evidence": true,
+  "evidenceType": "新闻彩色档案照片",
+  "material": "画面可见橙色短袖衣片、深色内搭、深蓝头部织物与橙色下装。织物和上衣、下装的接合方式未能辨清。",
+  "short": "彩色街景前景的橙衣路人以深色内层、深蓝头部织物衬出橙色上下装。",
+  "background": "法国新闻社记者伊苏夫·萨诺戈拍摄的档案照记录了 1997 年 11 月弗里敦市中心的行人。图片后来随新闻重发，图注另提到的战事发生在拍摄之后。",
+  "caveat": "原照截去下腿与足部，橙色下装按直腿裤示意，鞋、腰部折叠和真实身份未能从照片中判定。",
+  "sources": [
+    [
+      "伊苏夫·萨诺戈／法新社，弗里敦市中心档案照片 1135936157",
+      "https://www.gettyimages.ie/detail/news-photo/picture-dated-november-1997-showing-residents-walking-the-news-photo/1135936157"
+    ]
+  ],
+  "reference": null,
+  "imageReview": {
+    "status": "verified",
+    "reviewer": "图谱编辑复核",
+    "generatedAt": "2026-12-11",
+    "method": "由另一位审查者逐张对照原始证据。街拍左前侧橙色衣着、深色领内层及同色下装可核对。图中束带固定方式、裤管下部与鞋为补绘。",
+    "promptSummary": "橙色 V 形短袖叠加深色内搭、深蓝包头布及示意橙色直腿裤。"
+  }
+}
